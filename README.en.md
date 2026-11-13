@@ -12,7 +12,7 @@
 <a href="indexes/zh/openai/README.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
 <a href="digests/"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
-### Follow the research. Discover what comes next.
+### Learn from the Blog
 
 Official articles from OpenAI and Anthropic.<br />Explore AI research and applications through Chinese summaries, archived originals, and topic indexes.
 

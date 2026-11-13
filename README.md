@@ -12,7 +12,7 @@
 <a href="indexes/zh/openai/README.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
 <a href="digests/"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
-### 读懂模型进展，发现应用可能。
+### Learn from the Blog
 
 收集 OpenAI 与 Anthropic 的官方文章，<br />以中文摘要、原文归档和专题索引，串联 AI 的研究与应用。
 
