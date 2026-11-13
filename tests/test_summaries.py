@@ -118,3 +118,33 @@ def test_reading_indexes_separate_publishers_and_resolve_nested_links(tmp_path, 
         for target in re.findall(r'\]\(([^)]+)\)', page.read_text()):
             if not target.startswith('#'):
                 assert (page.parent/target).exists(), (page, target)
+
+
+def test_year_topics_keep_overlaps_other_articles_and_bounded_tables(tmp_path, monkeypatch):
+    import re
+    import archive.summaries as s
+    monkeypatch.setattr(s, 'ROOT', tmp_path)
+    rows = [dict(article_id=f'a{i:02}', publisher='openai', published_at='2026-03-01',
+                 title_zh='测试 | 标题 [附录]', path=f'articles/a{i:02}/summary.zh.md',
+                 source_url='https://example.org/article(test)', tags=['llm']) for i in range(28)]
+    rows[0]['tags'] = ['llm', 'life-sciences']
+    rows += [dict(article_id='other', publisher='openai', published_at='2026-04-02',
+                  title_zh='其他文章', path='articles/other/summary.zh.md', tags=[])]
+    page = tmp_path / 'indexes/zh/openai/by-year/2026.md'
+    s.write_year_index(page, 'OpenAI · 2026', rows, '')
+    text = page.read_text()
+    sections = dict(re.findall(r'<a id="(llm|productivity|life-sciences|other)"></a>(.*?)(?=<a id=|\Z)', text, re.S))
+    assert 'a00/summary.zh.md' in sections['llm'] and 'a00/summary.zh.md' in sections['life-sciences']
+    assert 'other/summary.zh.md' in sections['other'] and 'other/summary.zh.md' not in sections['llm']
+    assert '暂无文章' in sections['productivity']
+    assert '**29 篇文章**' in text
+    assert '&#124;' in text and '\\[附录\\]' in text
+    assert 'article%28test%29' in text
+    assert '<details open' not in text
+    for block in re.findall(r'<details>(.*?)</details>', text, re.S):
+        assert 1 <= block.count('/summary.zh.md') <= 25
+    assert set(re.findall(r'articles/(.*?)/summary.zh.md', text)) == {r['article_id'] for r in rows}
+    rows[0]['published_at'] = None
+    s.write_year_index(page, '未标注日期', rows[:1], '')
+    assert '未标注日期</strong>' in page.read_text()
+    assert '| — |' in page.read_text()

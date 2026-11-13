@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
+from html import escape
 import json
 from pathlib import Path
 import posixpath
@@ -52,6 +53,55 @@ def write_article_index(page, title, rows, navigation):
     page.write_text('\n'.join(lines)+'\n')
 
 
+def write_year_index(page, title, rows, navigation):
+    page.parent.mkdir(parents=True, exist_ok=True)
+    ordered = sorted(rows, key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True)
+    sections = [
+        ('llm', '🧠 大模型技术与能力'),
+        ('productivity', '💼 办公与生产力'),
+        ('life-sciences', '🧬 生物医药与生命科学'),
+    ]
+    groups = {topic: [r for r in ordered if topic in r.get('tags', [])] for topic, _ in sections}
+    other = [r for r in ordered if not set(r.get('tags', [])) & set(FOCUS)]
+    if other:
+        sections.append(('other', '📁 其他文章'))
+        groups['other'] = other
+    lines = [f'# {title}', '', '<a id="top"></a>', '', navigation, '',
+             f'**{len(rows):,} 篇文章** · 中文摘要与原文链接', '',
+             '| 分类 | 文章数 |', '| :--- | ---: |']
+    for topic, label in sections:
+        lines.append(f'| [{label}](#{topic}) | {len(groups[topic]):,} |')
+    lines += ['', '点击月份展开列表，点击标题查看中文摘要。多专题文章会在对应分类中重复出现。', '']
+    for topic, label in sections:
+        lines += [f'<a id="{topic}"></a>', '', f'## {label}', '']
+        months = {}
+        for row in groups[topic]:
+            month = row['published_at'][5:7] + ' 月' if row.get('published_at') else '未标注日期'
+            months.setdefault(month, []).append(row)
+        if not months:
+            lines += ['暂无文章。', '']
+        batches = []
+        for month, articles in months.items():
+            for start in range(0, len(articles), 25):
+                chunk = articles[start:start + 25]
+                label = f'{month}（{start + 1}–{start + len(chunk)} / {len(articles)}）' if len(articles) > 25 else month
+                batches.append((label, chunk))
+        for month, articles in batches:
+            lines += ['<details>', f'<summary><strong>{month}</strong> · {len(articles)} 篇</summary>', '',
+                      '| 日期 | 文章（中文摘要） | 原&#8288;文 |', '| :--- | :--- | :---: |']
+            for row in articles:
+                text = escape(row['title_zh']).replace('|', '&#124;').replace('\n', ' ')
+                text = re.sub(r'([\\\[\]*_`])', r'\\\1', text)
+                target = posixpath.relpath(row['path'], page.parent.relative_to(ROOT).as_posix())
+                source = row.get('source_url', '').replace('(', '%28').replace(')', '%29')
+                original_link = f'[↗]({source})' if source else '—'
+                date = row['published_at'][5:].replace('-', '&#8209;') if row.get('published_at') else '—'
+                lines.append(f'| {date} | [{text}]({target}) | {original_link} |')
+            lines += ['', '</details>', '']
+        lines += ['[返回分类](#top)', '', '---', '']
+    page.write_text('\n'.join(lines) + '\n')
+
+
 def write_reading_indexes(rows):
     root = ROOT / 'indexes/zh'
     root.mkdir(parents=True, exist_ok=True)
@@ -71,7 +121,7 @@ def write_reading_indexes(rows):
             years.setdefault(year, []).append(row)
         for year, articles in years.items():
             year_label = '未标注日期' if year == 'undated' else year
-            write_article_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
+            write_year_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
                                 f'[{label} 文章索引](../README.md) · [全部文章](../all.md)')
         page = folder / 'README.md'
         lines = [f'# {label} 文章索引', '', '[返回仓库首页](../../../README.md)', '',

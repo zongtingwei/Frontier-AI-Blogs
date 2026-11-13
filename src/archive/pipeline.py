@@ -362,6 +362,26 @@ def write_digest(records, digest, data):
     digest.with_suffix('.md').write_text('\n'.join(lines) + '\n')
 
 
+def write_year_directories(records):
+    """Keep legacy year links as company selectors for the categorized pages."""
+    rows = [r for r in records.values() if r['status'] == 'archived']
+    year_of = lambda r: r['published_at'][:4] if r.get('published_at') else 'undated'
+    for year in sorted({year_of(r) for r in rows}):
+        path = ROOT / 'indexes/by-year' / f'{year}.md'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        label = '未标注日期' if year == 'undated' else year
+        lines = [f'# {label} · 按公司浏览', '', '[返回仓库首页](../../README.md)', '',
+                 '选择公司，按专题和月份查看文章。', '', '| 公司 | 已归档文章 |', '| :--- | ---: |']
+        for publisher, company in [('openai', 'OpenAI'), ('anthropic', 'Anthropic')]:
+            count = sum(r['publisher'] == publisher and year_of(r) == year for r in rows)
+            if count:
+                target = f'../zh/{publisher}/by-year/{year}.md'
+                if not (path.parent / target).exists():
+                    target = f'../zh/{publisher}/README.md'
+                lines.append(f'| [{company}]({target}) | {count:,} |')
+        path.write_text('\n'.join(lines) + '\n')
+
+
 def publish(records, source_states, events, started, mode):
     rows = sorted(records.values(), key=lambda x: (x.get('published_at') or '', x['id']), reverse=True)
     (ROOT / 'indexes').mkdir(exist_ok=True)
@@ -374,11 +394,7 @@ def publish(records, source_states, events, started, mode):
     for name, subset in [(k, [r for r in rows if k in r.get('tags', [])]) for k in topics]:
         path = ROOT / 'indexes/by-topic' / f'{name}.md'; path.parent.mkdir(exist_ok=True)
         path.write_text(f"# {topics[name]['label']}\n\n" + ''.join(f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})\n" for r in subset))
-    year_of = lambda r: r['published_at'][:4] if r.get('published_at') else 'undated'
-    years = sorted({year_of(r) for r in rows})
-    for year in years:
-        path = ROOT / 'indexes/by-year' / f'{year}.md'; path.parent.mkdir(exist_ok=True)
-        path.write_text(f'# {year}\n\n' + ''.join(f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})\n" for r in rows if year_of(r) == year))
+    write_year_directories(records)
     write_coverage(records)
     partial = bool(pending or any(s.get('errors') or s.get('discovery_health') == 'failed' for s in source_states.values()))
     result = dict(started_at=started, finished_at=now(), mode=mode, status='partial' if partial else 'success',
