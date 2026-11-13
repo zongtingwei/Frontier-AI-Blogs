@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-13T06:28:03.474002+00:00",
+  "checked_at": "2026-11-13T06:37:33+00:00",
   "reviewer": "primary Codex assistant",
   "scope": "Selected semantic checks against archived originals, not independent fact verification or a human review of every summary.",
   "articles": [
@@ -72,6 +72,20 @@
       "summary_path": "articles/anthropic/2026/26b4e01c469da5ded830/summary.zh.md",
       "checks": "核对资助区间：原文 $5–30 million，摘要 500 万至 3,000 万美元，单位换算正确。",
       "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "b0bfca7aae4b9f5b8008",
+      "source_content_hash": "dc414199b1bf36d97b9ab3ad555219b30201070a41219cb4604babd5c046cb0a",
+      "summary_path": "articles/openai/2025/b0bfca7aae4b9f5b8008/summary.zh.md",
+      "checks": "阅读全文核对德国电信合作目标及 2026 年预期上线安排；修正原输出中拼接了不相邻句子的短引文。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "a00fc889a2dd293b4204",
+      "source_content_hash": "e3d3ac3c977005129c022a2644aa9148b6142ecb527dc94e401e2fcb1025bbbb",
+      "summary_path": "articles/openai/2026/a00fc889a2dd293b4204/summary.zh.md",
+      "checks": "阅读全文核对十亿周活、250 万企业、模型/算力/收入相互支持的战略叙述及芯片测试口径；更换跨 Markdown 链接的引文。",
+      "result": "selected claims supported by archived source"
     }
   ]
 }

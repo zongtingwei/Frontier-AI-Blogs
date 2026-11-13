@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-13T06:31:05+00:00",
-  "batch_summaries_checked": 515,
+  "checked_at": "2026-11-13T06:51:30+00:00",
+  "batch_summaries_checked": 1023,
   "legacy_summaries_checked": 3,
-  "pending_summaries": 2191,
+  "pending_summaries": 1683,
   "errors": {},
   "checks": [
     "article ID",

@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-11-13T06:31:04+00:00",
+  "updated_at": "2026-11-13T06:51:28+00:00",
   "catalog_total": 2711,
   "originals_available": 2709,
-  "current_summaries": 518,
-  "pending_summaries": 2191,
+  "current_summaries": 1026,
+  "pending_summaries": 1683,
   "missing_originals": 2,
-  "priority_pending": 1824,
+  "priority_pending": 1316,
   "publishers": {
     "openai": {
       "total": 1487,
-      "summarized": 297
+      "summarized": 590
     },
     "anthropic": {
       "total": 1222,
-      "summarized": 221
+      "summarized": 436
     }
   },
   "topics": {
     "life-sciences": {
       "total": 337,
-      "summarized": 174
+      "summarized": 337
     },
     "llm": {
       "total": 1828,
-      "summarized": 298
+      "summarized": 580
     },
     "productivity": {
       "total": 1798,
-      "summarized": 427
+      "summarized": 864
     }
   }
 }
