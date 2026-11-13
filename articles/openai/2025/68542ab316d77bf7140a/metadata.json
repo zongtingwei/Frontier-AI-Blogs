@@ -1,0 +1,41 @@
+{
+  "id": "68542ab316d77bf7140a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-10-23T06:35:38.677Z",
+  "title": "Accelerating AI adoption in Europe",
+  "published_at": "2025-10-06",
+  "last_attempt_at": "2026-11-13T05:08:00+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+  "description": "OpenAI and Allied for Startups release the Hacktivate AI report with 20 actionable policy ideas to accelerate AI adoption in Europe, boost competitiveness, and empower innovators.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/8d3c7c97-ae26-4844-a9d3-a5d51aba99ba/hactivate-ai.pdf",
+    "https://cdn.openai.com/pdf/3c7f7e1b-36c4-446b-916c-11183e4266b7/chatgpt-usage-and-adoption-patterns-at-work.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e1abcf0d2c043fe11dd0eb453341dca75e53310f29268324d5d0df3a48e00ed5",
+  "word_count": 665,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+  "last_checked_at": "2026-11-13T05:08:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:02+00:00",
+  "content_updated_at": "2026-11-13T05:08:02+00:00",
+  "path": "articles/openai/2025/68542ab316d77bf7140a",
+  "feed_published_at": "2025-10-06"
+}

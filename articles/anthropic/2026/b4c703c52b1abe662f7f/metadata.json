@@ -1,0 +1,47 @@
+{
+  "id": "b4c703c52b1abe662f7f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/1m-context-ga",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:55+00:00",
+  "title": "1M context is now generally available for Opus 4.6 and Sonnet 4.6",
+  "published_at": "2026-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/1m-context-ga",
+  "description": "Standard pricing now applies across the full 1M window for both models, with no long-context premium. Media limits expand to 600 images or PDF pages.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "dd583ca60e4e1c6df21dde9db89a5648e846d46a45428f99278a0f8daf92c108",
+  "word_count": 759,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/1m-context-ga",
+  "last_checked_at": "2026-11-13T05:10:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:56+00:00",
+  "content_updated_at": "2026-11-13T05:10:56+00:00",
+  "path": "articles/anthropic/2026/b4c703c52b1abe662f7f"
+}

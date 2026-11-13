@@ -1,0 +1,51 @@
+{
+  "id": "1e032b3767d6bbcd1e13",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/wellbeing-research-grants",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:08:36.000Z",
+  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "title": "Funding better evaluations of AI’s impact on wellbeing",
+  "published_at": "2026-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/wellbeing-research-grants",
+  "description": "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e4e9f2ef9bb138ad97e3815d6b107b575b6cd0b076f7f2a3180f29c36d0cf086",
+  "word_count": 545,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/wellbeing-research-grants",
+  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "path": "articles/anthropic/2026/1e032b3767d6bbcd1e13"
+}

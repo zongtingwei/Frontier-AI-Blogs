@@ -1,0 +1,42 @@
+{
+  "id": "8431b973880dedc40f9e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/spring-update",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-22T16:04:01.060Z",
+  "title": "Spring Update",
+  "published_at": "2024-05-13",
+  "last_attempt_at": "2026-11-13T05:15:34+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/8431b973880dedc40f9e",
+  "feed_published_at": "2024-05-13",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/spring-update",
+  "description": "Introducing GPT-4o and making more capabilities available for free in ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-05-13",
+  "content_hash": "fcc654bff259971c4b489b4a222a68a3f834be3ba0336ba3546a3d2c39aa0a79",
+  "word_count": 71,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/spring-update",
+  "last_checked_at": "2026-11-13T05:15:38+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:38+00:00",
+  "content_updated_at": "2026-11-13T05:15:38+00:00"
+}

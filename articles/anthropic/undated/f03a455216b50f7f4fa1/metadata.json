@@ -1,0 +1,50 @@
+{
+  "id": "f03a455216b50f7f4fa1",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2022/solu/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Softmax Linear Units",
+  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2022/solu/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0aaf269ef184a6410ca0777367b28e90b64f1b8777cba2fab457b0dd3bf86296",
+  "word_count": 11807,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "interpretability",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2022/solu/index.html",
+  "last_checked_at": "2026-11-13T05:13:20+00:00",
+  "last_error": null,
+  "etag": "W/\"997b9c5de5093f4103d9d559dc590668\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:18 GMT",
+  "first_archived_at": "2026-11-13T05:13:20+00:00",
+  "content_updated_at": "2026-11-13T05:13:20+00:00",
+  "path": "articles/anthropic/undated/f03a455216b50f7f4fa1",
+  "feed_updated_at": "2022-06-27T00:00:00+00:00"
+}

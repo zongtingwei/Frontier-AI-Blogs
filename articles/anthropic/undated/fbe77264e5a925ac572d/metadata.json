@@ -1,0 +1,48 @@
+{
+  "id": "fbe77264e5a925ac572d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/graph",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:43+00:00",
+  "title": "LaunchNotes pioneers next-gen engineering team productivity with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/graph",
+  "description": "LaunchNotes identifies incidents 5x faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8695493a4a181a2920379434ba58b4571c8f4d05d7cf31d9f4a457611dbec99b",
+  "word_count": 832,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/graph",
+  "last_checked_at": "2026-11-13T05:13:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:44+00:00",
+  "content_updated_at": "2026-11-13T05:13:44+00:00",
+  "path": "articles/anthropic/undated/fbe77264e5a925ac572d"
+}

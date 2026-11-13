@@ -1,0 +1,50 @@
+{
+  "id": "48c97f53119b58865b35",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/milan-office-opening",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:30.000Z",
+  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "title": "Anthropic opens Milan office to support Italian enterprise, research, and developers",
+  "published_at": "2026-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/milan-office-opening",
+  "description": "We're opening a new office in Milan, our sixth in Europe.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "966cab4f4803946176e73925b41064f57a31e88b92a7c2eb811873c37e8443af",
+  "word_count": 496,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "presentation",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/milan-office-opening",
+  "last_checked_at": "2026-11-13T05:06:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:41+00:00",
+  "content_updated_at": "2026-11-13T05:06:41+00:00",
+  "path": "articles/anthropic/2026/48c97f53119b58865b35"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "e5eab8c7beb031d29418",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/conde-nast",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-30T20:50:12.565Z",
+  "title": "OpenAI partners with Condé Nast",
+  "published_at": "2024-08-20",
+  "last_attempt_at": "2026-11-13T05:12:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/conde-nast",
+  "description": "Condé Nast",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4619b02b53e7e965ce1d0a69c9af59c9ce84b492b299ec68378b1049e0db3c17",
+  "word_count": 271,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/conde-nast",
+  "last_checked_at": "2026-11-13T05:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:52+00:00",
+  "content_updated_at": "2026-11-13T05:12:52+00:00",
+  "path": "articles/openai/2024/e5eab8c7beb031d29418",
+  "feed_published_at": "2024-08-20"
+}

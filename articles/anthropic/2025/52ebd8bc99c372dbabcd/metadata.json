@@ -1,0 +1,46 @@
+{
+  "id": "52ebd8bc99c372dbabcd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-partners-with-the-university-of-chicago-s-becker-friedman-institute-on-ai-economic",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:49:30.000Z",
+  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "title": "Anthropic partners with the University of Chicago’s Becker Friedman Institute on AI economic research",
+  "published_at": "2025-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-partners-with-the-university-of-chicago-s-becker-friedman-institute-on-ai-economic",
+  "description": "Anthropic collaborates with the Becker Friedman Institute to research AI's effects on labor markets, productivity, and economic distribution.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "faf02dcf1cc66186f1549353b320ff701e511988433bf7e5b246a113408da45a",
+  "word_count": 374,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-partners-with-the-university-of-chicago-s-becker-friedman-institute-on-ai-economic",
+  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "path": "articles/anthropic/2025/52ebd8bc99c372dbabcd"
+}

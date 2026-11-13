@@ -1,0 +1,54 @@
+{
+  "id": "6418997d2f37f29f2c98",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:48+00:00",
+  "title": "Claude models explained: choosing the best model for your use case",
+  "published_at": "2026-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
+  "description": "Anthropic's guide to choosing the best Claude model for your use case — how Fable, Opus, Sonnet, and Haiku differ in intelligence, speed, and cost, and when to use each.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "a9cb15a3fe7afff38ecb6dad17d6204b9f8fce0a5f954bc2ce2d43064c6d2777",
+  "word_count": 1101,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "excel",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
+  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:50+00:00",
+  "content_updated_at": "2026-11-13T05:07:50+00:00",
+  "path": "articles/anthropic/2026/6418997d2f37f29f2c98"
+}

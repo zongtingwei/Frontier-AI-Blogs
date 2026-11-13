@@ -1,0 +1,58 @@
+{
+  "id": "7d4417b6f1fa840b3406",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-baselines-acktr-a2c",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-23T21:56:01.303Z",
+  "title": "OpenAI Baselines: ACKTR & A2C",
+  "published_at": "2017-08-18",
+  "last_attempt_at": "2026-11-13T05:08:46+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-baselines-acktr-a2c",
+  "description": "We’re releasing two new OpenAI Baselines implementations: ACKTR and A2C. A2C is a synchronous, deterministic variant of Asynchronous Advantage Actor Critic (A3C) which we’ve found gives equal performance. ACKTR is a more sample-efficient reinforcement learning algorithm than TRPO and A2C, and requires only slightly more computation than A2C per update.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1502.05477",
+    "https://arxiv.org/abs/1503.05671",
+    "https://arxiv.org/abs/1602.01407",
+    "https://arxiv.org/abs/1602.01783",
+    "https://arxiv.org/abs/1611.01224",
+    "https://arxiv.org/abs/1611.05763",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/1708.05144",
+    "https://github.com/openai",
+    "https://github.com/openai/baselines",
+    "https://github.com/openai/baselines-results",
+    "https://jimmylba.github.io/papers/nsync.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "0f07d28e462d2c707ac7a41b9d01fde343d1d4437dbaf163d9ea1b2458883f9e",
+  "word_count": 796,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-baselines-acktr-a2c",
+  "last_checked_at": "2026-11-13T05:08:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:50+00:00",
+  "content_updated_at": "2026-11-13T05:08:50+00:00",
+  "path": "articles/openai/2017/7d4417b6f1fa840b3406",
+  "feed_published_at": "2017-08-18"
+}

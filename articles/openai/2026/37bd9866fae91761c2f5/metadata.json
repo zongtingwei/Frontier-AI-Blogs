@@ -1,0 +1,46 @@
+{
+  "id": "37bd9866fae91761c2f5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/taisei",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:09.744Z",
+  "title": "Taisei Corporation shapes the next generation of talent with AI",
+  "published_at": "2026-01-29",
+  "last_attempt_at": "2026-11-13T05:05:58+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/taisei",
+  "description": "Taisei Corporation’s HR team is leading the rollout of ChatGPT Enterprise to drive AI-powered talent development across the organization.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2d47860fde5a1c846d1f63dff6b1a0bb149c2a2b47b41fe01f93f5c54d63e7de",
+  "word_count": 609,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/taisei",
+  "last_checked_at": "2026-11-13T05:06:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:01+00:00",
+  "content_updated_at": "2026-11-13T05:06:01+00:00",
+  "path": "articles/openai/2026/37bd9866fae91761c2f5",
+  "feed_published_at": "2026-01-29"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b26e424f8812827c3494",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-to-configure-hooks",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:50+00:00",
+  "title": "Claude Code power user customization: How to configure hooks",
+  "published_at": "2025-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-to-configure-hooks",
+  "description": "Learn how to configure Claude Code hooks to automate repetitive tasks, enforce project rules, and inject dynamic context into your coding sessions. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d06ba351e40a62226c24a4ff6278fc92c8216bd02e7c267021355e459eda7c37",
+  "word_count": 2620,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-to-configure-hooks",
+  "last_checked_at": "2026-11-13T05:10:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:52+00:00",
+  "content_updated_at": "2026-11-13T05:10:52+00:00",
+  "path": "articles/anthropic/2025/b26e424f8812827c3494"
+}

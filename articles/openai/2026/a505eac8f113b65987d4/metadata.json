@@ -1,0 +1,53 @@
+{
+  "id": "a505eac8f113b65987d4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:05:15.138Z",
+  "title": "Scaling Trusted Access for Cyber with GPT‑5.5 and GPT‑5.5‑Cyber",
+  "published_at": "2026-05-07",
+  "last_attempt_at": "2026-11-13T05:10:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
+  "description": "OpenAI expands Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber, helping verified defenders accelerate vulnerability research and protect critical infrastructure.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "052389aa5b1ec143d4ec59c654dcf6995de2584e4244f69e87aca62a17a2223d",
+  "word_count": 1718,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
+  "last_checked_at": "2026-11-13T05:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:21+00:00",
+  "content_updated_at": "2026-11-13T05:10:21+00:00",
+  "path": "articles/openai/2026/a505eac8f113b65987d4",
+  "feed_published_at": "2026-05-07"
+}

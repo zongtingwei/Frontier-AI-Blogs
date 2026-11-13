@@ -1,0 +1,44 @@
+{
+  "id": "dde2d19b4466ceb525f3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-platform-compliance-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:29+00:00",
+  "title": "Audit Claude Platform activity with the Compliance API",
+  "published_at": "2026-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-platform-compliance-api",
+  "description": "The Compliance API gives admins programmatic access to audit logs across their Claude Platform organization.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "3806ef231e72fabba261256c345875f7b31ef9e526998ac5f1f797e34bedb20e",
+  "word_count": 351,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-platform-compliance-api",
+  "last_checked_at": "2026-11-13T05:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:30+00:00",
+  "content_updated_at": "2026-11-13T05:12:30+00:00",
+  "path": "articles/anthropic/2026/dde2d19b4466ceb525f3"
+}

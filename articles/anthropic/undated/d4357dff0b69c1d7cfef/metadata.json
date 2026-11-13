@@ -1,0 +1,41 @@
+{
+  "id": "d4357dff0b69c1d7cfef",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/rainn",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:06+00:00",
+  "title": "RAINN brings crisis support to encrypted messaging platforms with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/rainn",
+  "description": "A conversation with RAINN’s CTO on expanding encrypted crisis support to Signal in 30 days. Read the case study to see how they use Claude Code. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "19f46b5e3b8b8110a278c51907610700f750e75fa89557cb2533d8ef8ee987bb",
+  "word_count": 2108,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "powerpoint"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/rainn",
+  "last_checked_at": "2026-11-13T05:12:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:07+00:00",
+  "content_updated_at": "2026-11-13T05:12:07+00:00",
+  "path": "articles/anthropic/undated/d4357dff0b69c1d7cfef"
+}

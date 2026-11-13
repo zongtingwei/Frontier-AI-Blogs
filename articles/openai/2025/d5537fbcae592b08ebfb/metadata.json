@@ -1,0 +1,45 @@
+{
+  "id": "d5537fbcae592b08ebfb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/mental-health-litigation-approach",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:02:40.838Z",
+  "last_attempt_at": "2026-11-13T05:16:40+00:00",
+  "title": "Our approach to mental health-related litigation",
+  "published_at": "2025-11-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/mental-health-litigation-approach",
+  "description": "We’re sharing our approach to mental health-related litigation. O handle sensitive cases with care, transparency, and respect while continuing to strengthen safety and support in ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "29358517ab1ba38adfdd5b26be73757adaa7543ebfa2923d37243537d955956c",
+  "word_count": 454,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/mental-health-litigation-approach",
+  "last_checked_at": "2026-11-13T05:16:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:11+00:00",
+  "content_updated_at": "2026-11-13T05:12:11+00:00",
+  "path": "articles/openai/2025/d5537fbcae592b08ebfb",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

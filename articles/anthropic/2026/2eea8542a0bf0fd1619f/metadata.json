@@ -1,0 +1,46 @@
+{
+  "id": "2eea8542a0bf0fd1619f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/dashboards-and-motion",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:34+00:00",
+  "title": "Build live dashboards and animate explainers with Claude ",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/dashboards-and-motion",
+  "description": "Starting today, Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are out of beta and on every Claude plan, including Free.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2e5d60caa9503e5fc5964d5244d258b1c7f0a7c6f705ebc9ff1bc1feb17dd729",
+  "word_count": 963,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "powerpoint",
+      "presentation",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/dashboards-and-motion",
+  "last_checked_at": "2026-11-13T05:05:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:35+00:00",
+  "content_updated_at": "2026-11-13T05:05:35+00:00",
+  "path": "articles/anthropic/2026/2eea8542a0bf0fd1619f"
+}

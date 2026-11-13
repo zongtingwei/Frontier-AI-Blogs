@@ -1,0 +1,54 @@
+{
+  "id": "39071a9443e5c8dd9f08",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-2",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:26:48.000Z",
+  "last_attempt_at": "2026-11-13T05:06:03+00:00",
+  "title": "Claude 2",
+  "published_at": "2023-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-2",
+  "description": "Claude 2 brings improved performance, a 100K token context window, and 2x better harmlessness, available via API and the claude.ai beta.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf",
+    "https://github.com/openai/human-eval"
+  ],
+  "language": "en",
+  "content_hash": "518d63f1d293e05e471e0ffd328410cf21b47f36c5d7199db79515ab426a5453",
+  "word_count": 883,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-2",
+  "last_checked_at": "2026-11-13T05:06:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:04+00:00",
+  "content_updated_at": "2026-11-13T05:06:04+00:00",
+  "path": "articles/anthropic/2023/39071a9443e5c8dd9f08"
+}

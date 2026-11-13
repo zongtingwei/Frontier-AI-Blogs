@@ -1,0 +1,40 @@
+{
+  "id": "b11d4bd5436401db7d0e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-whatsapp-transition",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:51.161Z",
+  "title": "Continuing your ChatGPT experience beyond WhatsApp",
+  "published_at": "2025-10-21",
+  "last_attempt_at": "2026-11-13T05:10:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-whatsapp-transition",
+  "description": "ChatGPT will no longer be available on WhatsApp after January 15, 2026. Learn how to link your ChatGPT account and continue your conversations across devices.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "69128d30a53b619b8a8cfd3095dbceb391ff052d538c7cb107ef770a8ab629a3",
+  "word_count": 260,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-whatsapp-transition",
+  "last_checked_at": "2026-11-13T05:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:50+00:00",
+  "content_updated_at": "2026-11-13T05:10:50+00:00",
+  "path": "articles/openai/2025/b11d4bd5436401db7d0e",
+  "feed_published_at": "2025-10-21"
+}

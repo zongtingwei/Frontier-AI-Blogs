@@ -1,0 +1,49 @@
+{
+  "id": "ee4c22366ef7e7abd786",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:40.414Z",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+  "published_at": "2026-10-23",
+  "last_attempt_at": "2026-11-13T05:13:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+  "description": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "69755064572758ff57833d60c8a6e87275d8b1a2caa8ea64a0cf9e68d7eaf65a",
+  "word_count": 3759,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+  "last_checked_at": "2026-11-13T05:13:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:17+00:00",
+  "content_updated_at": "2026-11-13T05:13:17+00:00",
+  "path": "articles/openai/2026/ee4c22366ef7e7abd786",
+  "feed_published_at": "2026-10-23"
+}

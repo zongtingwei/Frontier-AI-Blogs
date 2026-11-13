@@ -1,0 +1,50 @@
+{
+  "id": "f5041642fb213c07c28b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/introducing-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:31:55.000Z",
+  "last_attempt_at": "2026-11-13T05:13:29+00:00",
+  "title": "Introducing Claude",
+  "published_at": "2023-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/introducing-claude",
+  "description": "Claude is a next-generation AI assistant available via chat interface and API, with early partners including Notion, Quora, and DuckDuckGo.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/b0d46f8c8e2f4cca2833c17cb68435035c0bb5a9.pdf"
+  ],
+  "language": "en",
+  "content_hash": "ffc3c288909e9e53c8cb8cc06dcaab2b7c96681b3ec790dcad194c57734389a5",
+  "word_count": 961,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/introducing-claude",
+  "last_checked_at": "2026-11-13T05:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:30+00:00",
+  "content_updated_at": "2026-11-13T05:13:30+00:00",
+  "path": "articles/anthropic/2023/f5041642fb213c07c28b"
+}

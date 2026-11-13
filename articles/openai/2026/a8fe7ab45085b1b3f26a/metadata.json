@@ -1,0 +1,48 @@
+{
+  "id": "a8fe7ab45085b1b3f26a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T08:52:07.733Z",
+  "title": "Data science workflows with ChatGPT Work",
+  "published_at": "2026-07-14",
+  "feed_published_at": "2026-07-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:48+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+  "description": "Learn practical ChatGPT Work workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-07-14",
+  "content_hash": "b4b0ae96e3ae261315da4085d784dc62c48dc243fc33d39cf702a94d6e557e65",
+  "word_count": 169,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+  "last_checked_at": "2026-11-13T05:15:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:52+00:00",
+  "content_updated_at": "2026-11-13T05:15:52+00:00",
+  "path": "articles/openai/2026/a8fe7ab45085b1b3f26a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "feaf558fb03af3df9810",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/expanding-stargate-to-michigan",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:07:36.622Z",
+  "title": "Expanding Stargate to Michigan",
+  "published_at": "2025-10-30",
+  "last_attempt_at": "2026-11-13T05:13:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/expanding-stargate-to-michigan",
+  "description": "OpenAI is expanding Stargate to Michigan with a new one-gigawatt campus that strengthens America’s AI infrastructure. The project will create jobs, drive investment, and support economic growth across the Midwest.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/21b88bb5-10a3-4566-919d-f9a6b9c3e632/openai-ostp-rfi-oct-27-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d3e6084f1e22ec105115af8d5af6824e670a649c45210d1ace91632947c445c0",
+  "word_count": 369,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/expanding-stargate-to-michigan",
+  "last_checked_at": "2026-11-13T05:13:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:51+00:00",
+  "content_updated_at": "2026-11-13T05:13:51+00:00",
+  "path": "articles/openai/2025/feaf558fb03af3df9810",
+  "feed_published_at": "2025-10-30"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "efcf83fe8f60704b70d9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/zapier",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:18+00:00",
+  "title": "Zapier builds an AI-first remote culture with Claude Enterprise",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/zapier",
+  "description": "Zapier hit 89% AI adoption and 800+ internal agents. Read the case study to see how they use Claude Enterprise.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "3bc6eb3a30ec2dd7e02d1fddcf05baef5c1b01dc520d6a877e953c7d0519416d",
+  "word_count": 852,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/zapier",
+  "last_checked_at": "2026-11-13T05:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:21+00:00",
+  "content_updated_at": "2026-11-13T05:13:21+00:00",
+  "path": "articles/anthropic/undated/efcf83fe8f60704b70d9"
+}

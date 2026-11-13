@@ -1,0 +1,47 @@
+{
+  "id": "9d653677d03c2df3fb43",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/sabotage-evaluations",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T16:54:10.000Z",
+  "last_attempt_at": "2026-11-13T05:10:01+00:00",
+  "title": "Sabotage evaluations for frontier models",
+  "published_at": "2024-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/sabotage-evaluations",
+  "description": "A new paper on AI safety evaluations from Anthropic's Alignment Science team",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/377027d5b36ac1eb/original/Sabotage-Evaluations-for-Frontier-Models.pdf"
+  ],
+  "language": "en",
+  "content_hash": "f6cd25164e49ddf46f6804210fe8fc7683ea8accc299f24688bff350013212de",
+  "word_count": 1443,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/sabotage-evaluations",
+  "last_checked_at": "2026-11-13T05:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:02+00:00",
+  "content_updated_at": "2026-11-13T05:10:02+00:00",
+  "path": "articles/anthropic/2024/9d653677d03c2df3fb43"
+}

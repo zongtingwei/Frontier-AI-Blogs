@@ -1,0 +1,46 @@
+{
+  "id": "1ee19958e991279907de",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:39:19.400Z",
+  "title": "Disrupting malicious uses of AI: October 2025",
+  "published_at": "2025-10-07",
+  "last_attempt_at": "2026-11-13T05:04:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
+  "description": "Discover how OpenAI is detecting and disrupting malicious uses of AI in our October 2025 report. Learn how we’re countering misuse, enforcing policies, and protecting users from real-world harms.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b6fdea0d987ce3c8542edfb69c624ef39b58d102bcc9497fa2399774eb7db1ab",
+  "word_count": 205,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
+  "last_checked_at": "2026-11-13T05:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:56+00:00",
+  "content_updated_at": "2026-11-13T05:04:56+00:00",
+  "path": "articles/openai/2025/1ee19958e991279907de",
+  "feed_published_at": "2025-10-07"
+}

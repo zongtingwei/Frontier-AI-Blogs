@@ -1,0 +1,61 @@
+{
+  "id": "a4370d55931e80165395",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Pre-deployment auditing can catch an overt saboteur",
+  "last_attempt_at": "2026-11-13T05:16:33+00:00",
+  "published_at": "2026-01-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://alignment.anthropic.com/2025/petri/",
+    "https://alignment.anthropic.com/2025/sabotage-risk-report/",
+    "https://arxiv.org/abs/2310.06770",
+    "https://arxiv.org/abs/2311.12022",
+    "https://arxiv.org/abs/2503.10965",
+    "https://arxiv.org/abs/2507.14805",
+    "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+    "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7cd885b7a1eb82c899553a34f79b1c79948d28c9dec98dad31d7732a388d0c59",
+  "word_count": 5409,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
+  "last_checked_at": "2026-11-13T05:16:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:19+00:00",
+  "content_updated_at": "2026-11-13T05:10:19+00:00",
+  "path": "articles/anthropic/2026/a4370d55931e80165395",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

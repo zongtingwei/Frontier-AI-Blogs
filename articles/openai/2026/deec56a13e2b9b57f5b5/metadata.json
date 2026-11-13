@@ -1,0 +1,47 @@
+{
+  "id": "deec56a13e2b9b57f5b5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-03T10:19:58.243Z",
+  "title": "How we built a realtime system for responsive voice AI in six months",
+  "published_at": "2026-08-03",
+  "last_attempt_at": "2026-11-13T05:12:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+  "description": "GPT-Live enables continuous voice interaction with AI, using a turnless speech model and low-latency architecture for faster, more natural conversations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "95678f20164679d78ddc411c9115b7dd9c2019e5686028913f8b41513ed5b055",
+  "word_count": 2625,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+  "last_checked_at": "2026-11-13T05:12:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:34+00:00",
+  "content_updated_at": "2026-11-13T05:12:34+00:00",
+  "path": "articles/openai/2026/deec56a13e2b9b57f5b5",
+  "feed_published_at": "2026-08-03"
+}

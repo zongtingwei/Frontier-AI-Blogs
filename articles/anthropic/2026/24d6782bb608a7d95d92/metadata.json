@@ -1,0 +1,54 @@
+{
+  "id": "24d6782bb608a7d95d92",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/labor-market-impacts",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:21.000Z",
+  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "title": "Labor market impacts of AI: A new measure and early evidence",
+  "published_at": "2026-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/labor-market-impacts",
+  "description": "We introduce \"observed exposure,\" combining LLM capability with real Claude usage data, and share early evidence on employment effects.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Maxim Massenkoff"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter McCrory"
+    }
+  ],
+  "resources": [
+    "https://cdn.sanity.io/files/4zrzovbb/website/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
+    "https://cdn.sanity.io/files/4zrzovbb/website/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf"
+  ],
+  "language": "en",
+  "content_hash": "c1a5d0dca058063bb3691993a42c31a65c71f5579646f92fea64109789da3d11",
+  "word_count": 3613,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/labor-market-impacts",
+  "last_checked_at": "2026-11-13T05:05:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:10+00:00",
+  "content_updated_at": "2026-11-13T05:05:10+00:00",
+  "path": "articles/anthropic/2026/24d6782bb608a7d95d92"
+}

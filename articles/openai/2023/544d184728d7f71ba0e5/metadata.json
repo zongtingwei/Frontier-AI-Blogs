@@ -1,0 +1,49 @@
+{
+  "id": "544d184728d7f71ba0e5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/moving-ai-governance-forward",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-27T18:49:51.410Z",
+  "title": "Moving AI governance forward",
+  "published_at": "2023-07-21",
+  "last_attempt_at": "2026-11-13T05:07:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/moving-ai-governance-forward",
+  "description": "OpenAI and other leading labs reinforce AI safety, security and trustworthiness through voluntary commitments.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "353e9a2397e13a12e94c3e0a75bceeb4d45f9e1830a60db652b59b4d4e98b50c",
+  "word_count": 1435,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/moving-ai-governance-forward",
+  "last_checked_at": "2026-11-13T05:07:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:09+00:00",
+  "content_updated_at": "2026-11-13T05:07:09+00:00",
+  "path": "articles/openai/2023/544d184728d7f71ba0e5",
+  "feed_published_at": "2023-07-21"
+}

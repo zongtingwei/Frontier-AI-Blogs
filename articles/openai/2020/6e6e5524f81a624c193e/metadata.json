@@ -1,0 +1,50 @@
+{
+  "id": "6e6e5524f81a624c193e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/microscope",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T02:19:49.112Z",
+  "title": "OpenAI Microscope",
+  "published_at": "2020-04-14",
+  "last_attempt_at": "2026-11-13T05:08:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/microscope",
+  "description": "We’re introducing OpenAI Microscope, a collection of visualizations of every significant layer and neuron of eight vision “model organisms” which are often studied in interpretability. Microscope makes it easier to analyze the features that form inside these neural networks, and we hope it will help the research community as we move towards understanding these complicated systems.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/tensorflow/lucid/"
+  ],
+  "language": "en-US",
+  "content_hash": "8325f8c1b1ae499ac3c40e60e92bddcf0e7469de6cbd68fca460b20fe234520e",
+  "word_count": 528,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/microscope",
+  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:18+00:00",
+  "content_updated_at": "2026-11-13T05:08:18+00:00",
+  "path": "articles/openai/2020/6e6e5524f81a624c193e",
+  "feed_published_at": "2020-04-14"
+}

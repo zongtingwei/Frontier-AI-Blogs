@@ -1,0 +1,47 @@
+{
+  "id": "7e3bc4021aef0b668771",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/dxc",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:49+00:00",
+  "title": "DXC brings Claude to the insurance backbone running billions of policies",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/dxc",
+  "description": "DXC cut claims document backlogs from days to minutes. Read the case study to see how they build on the Claude Platform. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2b6164bfc0e3d2176daf1ae14e402480db7b059048b57104a896e9531603b191",
+  "word_count": 1544,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/dxc",
+  "last_checked_at": "2026-11-13T05:08:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:50+00:00",
+  "content_updated_at": "2026-11-13T05:08:50+00:00",
+  "path": "articles/anthropic/undated/7e3bc4021aef0b668771"
+}

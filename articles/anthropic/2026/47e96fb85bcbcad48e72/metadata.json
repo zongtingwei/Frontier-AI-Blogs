@@ -1,0 +1,52 @@
+{
+  "id": "47e96fb85bcbcad48e72",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:14:12.000Z",
+  "last_attempt_at": "2026-11-13T05:06:39+00:00",
+  "title": "Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+  "description": "Anthropic opens in Seoul and announces new partnerships across the Korean AI ecosystem.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "9336d92c2156196fd4f8b37ad4eddfbf7802199bc57c662e52fa83121a742539",
+  "word_count": 825,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+  "last_checked_at": "2026-11-13T05:06:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:40+00:00",
+  "content_updated_at": "2026-11-13T05:06:40+00:00",
+  "path": "articles/anthropic/2026/47e96fb85bcbcad48e72"
+}

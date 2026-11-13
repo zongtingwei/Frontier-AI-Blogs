@@ -1,0 +1,15 @@
+# OpenAI acquires Global Illumination
+
+Source: https://openai.com/index/openai-acquires-global-illumination
+
+![Black and white pixel art of a shaded square.](https://images.ctfassets.net/kftzwdyauwt9/72aEvlRh7u6gDKnqw27zVw/f33382b217a75388eebc2d4eaf9c69d6/OpenAI_acquires_Global_Illumination.png?w=3840&q=90&fm=webp)
+
+OpenAI has acquired the team at [Global Illumination(opens in a new window)](https://ill.inc/), a company founded by Thomas Dimson, Taylor Gordon, and Joey Flynn. The entire team has joined OpenAI to work on our core products including ChatGPT. Global Illumination is a company that has been leveraging AI to build creative tools, infrastructure, and digital experiences. The team previously designed and built products early on at Instagram and Facebook and have also made significant contributions at YouTube, Google, Pixar, Riot Games, and other notable companies. We’re very excited for the impact they’ll have here at OpenAI.
+
+## Author
+
+OpenAI
+
+## Related articles
+
+[View all](https://openai.com/news/)

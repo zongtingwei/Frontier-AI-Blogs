@@ -1,0 +1,58 @@
+{
+  "id": "a05ac2a749c14fc0e372",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:46.000Z",
+  "last_attempt_at": "2026-11-13T05:10:09+00:00",
+  "title": "A statement from Dario Amodei on Anthropic's commitment to American AI leadership",
+  "published_at": "2025-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+  "description": "A statement from Anthropic CEO, Dario Amodei, on Anthropic’s commitment to advancing America's leadership in building powerful and beneficial AI",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+    "https://assets.anthropic.com/m/99128ddd009bdcb/Claude-Haiku-4-5-System-Card.pdf",
+    "https://www.scag.gov/media/opvgxagq/2025-05-15-letter-to-congress-re-proposed-ai-preemption-_final.pdf"
+  ],
+  "language": "en",
+  "content_hash": "3ce831f7b832430e9be515c5806a627dccd4b99d71ef7742ecc2a098f1b884b2",
+  "word_count": 1203,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+  "last_checked_at": "2026-11-13T05:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:10+00:00",
+  "content_updated_at": "2026-11-13T05:10:10+00:00",
+  "path": "articles/anthropic/2025/a05ac2a749c14fc0e372"
+}

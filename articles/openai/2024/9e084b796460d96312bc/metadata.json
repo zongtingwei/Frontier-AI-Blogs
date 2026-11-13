@@ -1,0 +1,43 @@
+{
+  "id": "9e084b796460d96312bc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sora-minne-atairu",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-sora/",
+    "https://openai.com/sitemap.xml/sora/"
+  ],
+  "sitemap_lastmod": "2026-10-23T05:55:51.016Z",
+  "title": "Minne Atairu & Sora",
+  "published_at": "2024-12-09",
+  "last_attempt_at": "2026-11-13T05:15:43+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/9e084b796460d96312bc",
+  "feed_published_at": "2024-12-09",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sora-minne-atairu",
+  "description": "Interdisciplinary artist Minne Atairu discusses how Sora helps realize her vision.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-12-09",
+  "content_hash": "fac487fb73a1fcb7c69c4d30c7cabf15252c48b06bb4de7bc29b3b1906233f5b",
+  "word_count": 50,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sora-minne-atairu",
+  "last_checked_at": "2026-11-13T05:15:47+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:47+00:00",
+  "content_updated_at": "2026-11-13T05:15:47+00:00"
+}

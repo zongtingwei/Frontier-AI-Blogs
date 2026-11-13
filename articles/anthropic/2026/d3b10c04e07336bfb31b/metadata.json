@@ -1,0 +1,53 @@
+{
+  "id": "d3b10c04e07336bfb31b",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/lie-detectors",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Fine-Tuned Lie Detectors Failed to Generalize",
+  "last_attempt_at": "2026-11-13T05:16:39+00:00",
+  "published_at": "2026-08-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/lie-detectors",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://alignment.anthropic.com/2025/wont-vs-cant/",
+    "https://arxiv.org/abs/2407.12831",
+    "https://arxiv.org/abs/2503.03750",
+    "https://arxiv.org/pdf/2505.13787",
+    "https://huggingface.co/datasets/Noddybear/lies"
+  ],
+  "language": "en",
+  "content_hash": "412db777b6c3f0aab9e47ebc6445b8e9c5275b0d5f3fed2f8e80c118f9cd7757",
+  "word_count": 4891,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "interpretability",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/lie-detectors",
+  "last_checked_at": "2026-11-13T05:16:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:06+00:00",
+  "content_updated_at": "2026-11-13T05:12:06+00:00",
+  "path": "articles/anthropic/2026/d3b10c04e07336bfb31b",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

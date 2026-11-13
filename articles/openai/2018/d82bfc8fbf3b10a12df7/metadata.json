@@ -1,0 +1,65 @@
+{
+  "id": "d82bfc8fbf3b10a12df7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ingredients-for-robotics-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T02:50:21.413Z",
+  "title": "Ingredients for robotics research",
+  "published_at": "2018-02-26",
+  "last_attempt_at": "2026-11-13T05:12:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ingredients-for-robotics-research",
+  "description": "We’re releasing eight simulated robotics environments and a Baselines implementation of Hindsight Experience Replay, all developed for our research over the past year. We’ve used these environments to train models which work on physical robots. We’re also releasing a set of requests for robotics research.",
+  "author": null,
+  "resources": [
+    "http://proceedings.mlr.press/v37/schaul15.pdf",
+    "https://arxiv.org/abs/1509.02971",
+    "https://arxiv.org/abs/1511.05952",
+    "https://arxiv.org/abs/1603.00748",
+    "https://arxiv.org/abs/1704.06440",
+    "https://arxiv.org/abs/1707.01495",
+    "https://arxiv.org/abs/1707.05300",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/1707.06887",
+    "https://arxiv.org/abs/1711.06006",
+    "https://arxiv.org/abs/1712.00948",
+    "https://arxiv.org/abs/1801.01290",
+    "https://arxiv.org/abs/1802.09464",
+    "https://arxiv.org/pdf/1703.01327.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/baselines",
+    "https://github.com/openai/gym",
+    "https://github.com/openai/gym/blob/master/gym/envs/mujoco/walker2d.py",
+    "https://github.com/openai/gym/blob/master/gym/envs/mujoco/walker2d.py#L16-L18"
+  ],
+  "language": "en-US",
+  "content_hash": "f4fb898e8b0f569c3a53945130fa42469eb3b81f56beefee192230b32e6158bb",
+  "word_count": 1617,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ingredients-for-robotics-research",
+  "last_checked_at": "2026-11-13T05:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "path": "articles/openai/2018/d82bfc8fbf3b10a12df7",
+  "feed_published_at": "2018-02-26"
+}

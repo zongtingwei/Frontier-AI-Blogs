@@ -1,0 +1,40 @@
+{
+  "id": "565b5fa1fe378b99c964",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:12+00:00",
+  "title": "We’re expanding the Claude Startups program to help founders build ",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
+  "description": "A year of the Claude Team plan, API credits, special offers on tools that help with running an AI-native company, and more.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "6fe5309b30fbc000ad6970e45af14930bc7a24307d6fff487410a29bf788803e",
+  "word_count": 682,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
+  "last_checked_at": "2026-11-13T05:07:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:14+00:00",
+  "content_updated_at": "2026-11-13T05:07:14+00:00",
+  "path": "articles/anthropic/2026/565b5fa1fe378b99c964"
+}

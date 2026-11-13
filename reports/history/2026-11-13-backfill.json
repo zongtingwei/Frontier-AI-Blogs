@@ -1,0 +1,43 @@
+{
+  "completed_at": "2026-11-13T05:20:26.394717+00:00",
+  "scope": "Configured official default-language blog/article sources; publicly discoverable history",
+  "records": 2711,
+  "archived": 2709,
+  "missing_originals": [
+    {
+      "id": "dbc8e9cacc7f3ff00257",
+      "url": "https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
+      "reason": "404 Client Error: Not Found for url: https://openai.com/index/inworld-ai-do-not-publish/"
+    },
+    {
+      "id": "b522b06b102381ec85d5",
+      "url": "https://www.anthropic.com/path-to-hope",
+      "reason": "incomplete extraction: 11 words"
+    }
+  ],
+  "recheck_failures_with_original": [
+    {
+      "id": "ea7e93607e815b640b53",
+      "url": "https://openai.com/index/zalando",
+      "reason": "403 Client Error: Forbidden for url: https://openai.com/index/zalando"
+    },
+    {
+      "id": "040418985c59b1ef62b4",
+      "url": "https://openai.com/index/detecting-wildfires-early",
+      "reason": "403 Client Error: Forbidden for url: https://openai.com/index/detecting-wildfires-early"
+    },
+    {
+      "id": "feab5aa3e5e0b8139ad8",
+      "url": "https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy",
+      "reason": "403 Client Error: Forbidden for url: https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy"
+    },
+    {
+      "id": "5c738935151fe00f4928",
+      "url": "https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan",
+      "reason": "403 Client Error: Forbidden for url: https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan"
+    }
+  ],
+  "earliest_published_at": "2015-12-11",
+  "unit_tests_passed": 12,
+  "hash_validation": "passed"
+}

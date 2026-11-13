@@ -1,0 +1,53 @@
+{
+  "id": "eb6095ff0b5831e15475",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-system-card",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:36.241Z",
+  "title": "GPT‑5 System Card",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:13:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-system-card",
+  "description": "This GPT-5 system card explains how a unified model routing system powers fast and smart responses using gpt-5-main, gpt-5-thinking, and lightweight versions like gpt-5-thinking-nano, optimized for different tasks and developer use.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2601.03267",
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4e0967883328401cc73d0fc8ea7f0f7eb0c0121329cdefda44c465b644be9538",
+  "word_count": 399,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-system-card",
+  "last_checked_at": "2026-11-13T05:13:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:07+00:00",
+  "content_updated_at": "2026-11-13T05:13:07+00:00",
+  "path": "articles/openai/2025/eb6095ff0b5831e15475",
+  "feed_published_at": "2025-08-07"
+}

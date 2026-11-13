@@ -1,0 +1,53 @@
+{
+  "id": "f30d1324bc3796457e64",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:23+00:00",
+  "title": "Building agents with the Claude Agent SDK",
+  "published_at": "2025-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
+  "description": "How to get started with the Claude Agent SDK and best practices for using it.",
+  "author": null,
+  "resources": [
+    "https://github.com/modelcontextprotocol/servers"
+  ],
+  "language": "en",
+  "content_hash": "a5cf1a298547769f5cf1d0c6114ad3df637d86fbb2df17307f0ab3d33c402ca6",
+  "word_count": 2143,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "powerpoint",
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
+  "last_checked_at": "2026-11-13T05:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:24+00:00",
+  "content_updated_at": "2026-11-13T05:13:24+00:00",
+  "path": "articles/anthropic/2025/f30d1324bc3796457e64"
+}

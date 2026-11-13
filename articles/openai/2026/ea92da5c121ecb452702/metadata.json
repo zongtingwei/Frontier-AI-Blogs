@@ -1,0 +1,45 @@
+{
+  "id": "ea92da5c121ecb452702",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/building-chatgpt-ad-stack",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:55:14.148Z",
+  "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:13:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/building-chatgpt-ad-stack",
+  "description": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a2a70bc96266a57953229b8e169c1f89b0d017583a07ad11434e23d7d8fc1b0e",
+  "word_count": 2918,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/building-chatgpt-ad-stack",
+  "last_checked_at": "2026-11-13T05:13:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:05+00:00",
+  "content_updated_at": "2026-11-13T05:13:05+00:00",
+  "path": "articles/openai/2026/ea92da5c121ecb452702",
+  "feed_published_at": "2026-10-21"
+}

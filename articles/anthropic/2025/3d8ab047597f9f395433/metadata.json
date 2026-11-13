@@ -1,0 +1,47 @@
+{
+  "id": "3d8ab047597f9f395433",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/cyber-toolkits",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:37.000Z",
+  "last_attempt_at": "2026-11-13T05:06:14+00:00",
+  "title": "LLMs with cyber toolkits can conduct multistage cyber operations on business-sized computer networks",
+  "published_at": "2025-06-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/cyber-toolkits",
+  "description": "LLMs not fine-tuned for cybersecurity can succeed in multistage attacks on networks with dozens of hosts when equipped with a novel toolkit.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2501.16466"
+  ],
+  "language": "en",
+  "content_hash": "e483d6add42e0b2a2e003ea3d6358c5cf930b80950c3a5ec843fd9756435eee7",
+  "word_count": 560,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/cyber-toolkits",
+  "last_checked_at": "2026-11-13T05:06:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:15+00:00",
+  "content_updated_at": "2026-11-13T05:06:15+00:00",
+  "path": "articles/anthropic/2025/3d8ab047597f9f395433"
+}

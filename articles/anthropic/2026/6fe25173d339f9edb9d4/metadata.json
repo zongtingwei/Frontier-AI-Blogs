@@ -1,0 +1,48 @@
+{
+  "id": "6fe25173d339f9edb9d4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-managed-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:18+00:00",
+  "title": "Claude Managed Agents: get to production 10x faster",
+  "published_at": "2026-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-managed-agents",
+  "description": "Claude Managed Agents is Anthropic's suite of composable APIs for building and deploying cloud-hosted agents at scale. See what's new and how to get started.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "04d7dae2b0439af89b4fd35ad3d8bb9f1aa05b214dc13e56f8ecc90677e8fdb7",
+  "word_count": 1460,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-managed-agents",
+  "last_checked_at": "2026-11-13T05:08:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:20+00:00",
+  "content_updated_at": "2026-11-13T05:08:20+00:00",
+  "path": "articles/anthropic/2026/6fe25173d339f9edb9d4"
+}

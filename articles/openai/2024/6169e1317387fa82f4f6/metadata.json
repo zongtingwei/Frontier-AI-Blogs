@@ -1,0 +1,49 @@
+{
+  "id": "6169e1317387fa82f4f6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/asu",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:11:12.126Z",
+  "title": "Arizona State University personalizes learning and advances research with ChatGPT",
+  "published_at": "2024-08-26",
+  "last_attempt_at": "2026-11-13T05:07:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/asu",
+  "description": "Arizona State University embraces ChatGPT campus-wide to personalize learning, advance research, and prepare students for the future",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "522202d2d607b897a1872ed94410ed56de089dd1bb3aede939fd3ad7923d05f3",
+  "word_count": 1033,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/asu",
+  "last_checked_at": "2026-11-13T05:07:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:44+00:00",
+  "content_updated_at": "2026-11-13T05:07:44+00:00",
+  "path": "articles/openai/2024/6169e1317387fa82f4f6",
+  "feed_published_at": "2024-08-26"
+}

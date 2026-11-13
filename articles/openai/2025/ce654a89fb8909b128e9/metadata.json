@@ -1,0 +1,47 @@
+{
+  "id": "ce654a89fb8909b128e9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/bbva-2025",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:42.569Z",
+  "last_attempt_at": "2026-11-13T05:16:39+00:00",
+  "title": "How BBVA is scaling AI from pilot to practice across the org",
+  "published_at": "2025-11-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/bbva-2025",
+  "description": "BBVA is embedding ChatGPT Enterprise into daily work, saving employee hours each week, creating 20,000+ custom GPTs, and achieving up to 80% efficiency gains.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4abf2b8c5ececcb183a81c16f5be7702b4d8ee001bdde6c7f45074d088b2b60a",
+  "word_count": 634,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/bbva-2025",
+  "last_checked_at": "2026-11-13T05:16:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:56+00:00",
+  "content_updated_at": "2026-11-13T05:11:56+00:00",
+  "path": "articles/openai/2025/ce654a89fb8909b128e9",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

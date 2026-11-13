@@ -1,0 +1,48 @@
+{
+  "id": "9760a485466b9acd2e0e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "title": "Code w/ Claude London 2026: Rethinking how we build",
+  "published_at": "2026-05-26",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build",
+  "description": "Couldn't make it to London? Check out our Code w/ Claude London event recap and watch our session recordings. ",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-cookbooks/tree/main/managed_agents/self_hosted_sandboxes"
+  ],
+  "language": "en",
+  "content_hash": "0f9881cc1983b06534ff125c220a78ea6bfc856288ae94b8abaa7e9d6169c7da",
+  "word_count": 490,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build",
+  "last_checked_at": "2026-11-13T05:09:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:51+00:00",
+  "content_updated_at": "2026-11-13T05:09:51+00:00",
+  "path": "articles/anthropic/2026/9760a485466b9acd2e0e"
+}

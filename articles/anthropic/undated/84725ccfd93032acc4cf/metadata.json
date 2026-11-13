@@ -1,0 +1,42 @@
+{
+  "id": "84725ccfd93032acc4cf",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/claude-cowork-product-guide",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:03+00:00",
+  "title": "Claude Cowork product guide",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/claude-cowork-product-guide",
+  "description": "Learn how Claude Cowork turns ideas into decks, docs, and more: setup, plugins, six workflows to try today, and best practices for better results.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/ea738626e8e62361b11c53310fcbe4067e34f314.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "03227967605fc996dcee287ba6035ad2fb790ed01c584114bef9b58cac3f0fd2",
+  "word_count": 102,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "spreadsheet"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/claude-cowork-product-guide",
+  "last_checked_at": "2026-11-13T05:09:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:04+00:00",
+  "content_updated_at": "2026-11-13T05:09:04+00:00",
+  "path": "articles/anthropic/undated/84725ccfd93032acc4cf"
+}

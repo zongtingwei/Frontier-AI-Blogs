@@ -1,0 +1,54 @@
+{
+  "id": "5653f7b5490c7b84d4aa",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Automating repetitive work at OpenAI with Codex",
+  "last_attempt_at": "2026-11-13T05:19:37+00:00",
+  "published_at": "2026-08-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
+  "description": "How Runme and WebMCP turn recurring engineering tasks into reviewable, reusable workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook",
+    "https://github.com/runmedev/web",
+    "https://github.com/runmedev/web/blob/4a74e79efa18d78d63930112818b560bb10a0bb3/app/src/components/WebMcp/WebMcpToolRegistrationHost.tsx#L65",
+    "https://github.com/webmachinelearning/webmcp"
+  ],
+  "language": "en",
+  "content_hash": "47d8acf97fb6e7f21ff6411ac31ce653b5ae80ae82fb32f06dfb92998154af3a",
+  "word_count": 1017,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
+  "last_checked_at": "2026-11-13T05:19:41+00:00",
+  "last_error": null,
+  "etag": "W/\"ff1c0da08610d190d6782c8152784271\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:13:36 GMT",
+  "first_archived_at": "2026-11-13T05:07:15+00:00",
+  "content_updated_at": "2026-11-13T05:07:15+00:00",
+  "path": "articles/openai/2026/5653f7b5490c7b84d4aa",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

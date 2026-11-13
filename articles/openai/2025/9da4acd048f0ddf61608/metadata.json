@@ -1,0 +1,39 @@
+{
+  "id": "9da4acd048f0ddf61608",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/announcing-devday-2025",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-07-29T03:13:09.583Z",
+  "title": "OpenAI DevDay is back and bigger than ever",
+  "published_at": "2025-07-23",
+  "last_attempt_at": "2026-11-13T05:10:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/announcing-devday-2025",
+  "description": "We’re hosting our third annual OpenAI DevDay on October 6, 2025 at Fort Mason in San Francisco.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "517bb6c47ff2bd20c8e9da412c6ffac6e2f0a3d40cd64bb1c6c0cfed2bff7222",
+  "word_count": 253,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/announcing-devday-2025",
+  "last_checked_at": "2026-11-13T05:10:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:03+00:00",
+  "content_updated_at": "2026-11-13T05:10:03+00:00",
+  "path": "articles/openai/2025/9da4acd048f0ddf61608",
+  "feed_published_at": "2025-07-23"
+}

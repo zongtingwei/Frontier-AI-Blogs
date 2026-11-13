@@ -1,0 +1,67 @@
+{
+  "id": "9e5e9682128d06c87f34",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-06T03:24:40.000Z",
+  "title": "When AI builds itself",
+  "last_attempt_at": "2026-11-13T05:19:27+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/institute/recursive-self-improvement",
+  "description": "Our progress toward recursive self-improvement, and its implications.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+    "https://arxiv.org/abs/2409.11363",
+    "https://arxiv.org/pdf/2507.09089",
+    "https://arxiv.org/pdf/2601.19532",
+    "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+    "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+    "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+    "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+  ],
+  "language": "en",
+  "content_hash": "af8fb25cdd9e31f357a305f1c32a59ee9becd091a215a094ab0a7187f4fe3f1e",
+  "word_count": 5719,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment",
+      "context",
+      "recursive self-improvement"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/institute/recursive-self-improvement",
+  "last_checked_at": "2026-11-13T05:19:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:06+00:00",
+  "content_updated_at": "2026-11-13T05:10:06+00:00",
+  "path": "articles/anthropic/undated/9e5e9682128d06c87f34",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

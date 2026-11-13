@@ -1,0 +1,46 @@
+{
+  "id": "e7991bf0b3d104e75a0d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:55+00:00",
+  "title": "Claude Design now stays on brand for daily work",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work",
+  "description": "Claude Design now sticks to your design system across projects, works fluidly with Claude Code, lets you edit directly on the canvas, and connects to more tools you already use. It has a new home in the sidebar on the Claude desktop app; you can also find it at claude.ai/design.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "487c86ea153f25649e4f751027d47778160b4de509d8e132990f60916f47ef98",
+  "word_count": 1173,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "powerpoint",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work",
+  "last_checked_at": "2026-11-13T05:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:56+00:00",
+  "content_updated_at": "2026-11-13T05:12:56+00:00",
+  "path": "articles/anthropic/2026/e7991bf0b3d104e75a0d"
+}

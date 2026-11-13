@@ -1,0 +1,40 @@
+{
+  "id": "07e86769b8d77d53b2af",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/copy-ai",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:57+00:00",
+  "title": "Copy.ai accelerates content creation and reduces costs with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/copy-ai",
+  "description": "Copy.ai helps teams 4x content output. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "af10eb45b4fe32a7105d55e4b326591533b5543f04a6227b781ba2667d057916",
+  "word_count": 798,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/copy-ai",
+  "last_checked_at": "2026-11-13T05:03:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:59+00:00",
+  "content_updated_at": "2026-11-13T05:03:59+00:00",
+  "path": "articles/anthropic/undated/07e86769b8d77d53b2af"
+}

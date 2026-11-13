@@ -1,0 +1,51 @@
+{
+  "id": "a1b72811dd254b5043b5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/1password",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:50:49.944Z",
+  "title": "1Password increases engineering productivity 21% with Codex",
+  "published_at": "2026-09-08",
+  "last_attempt_at": "2026-11-13T05:10:12+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/1password",
+  "description": "Engineers at 1Password use Codex to rapidly build new features and internal tools, reaching production-readiness while maintaining rigorous security policies.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2ce086bf97b3d74c18880971b3a0ef2522385531ead623a472f08d8978822cf6",
+  "word_count": 1043,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/1password",
+  "last_checked_at": "2026-11-13T05:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:15+00:00",
+  "content_updated_at": "2026-11-13T05:10:15+00:00",
+  "path": "articles/openai/2026/a1b72811dd254b5043b5",
+  "feed_published_at": "2026-09-08"
+}

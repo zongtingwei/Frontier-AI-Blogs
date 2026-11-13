@@ -1,0 +1,42 @@
+{
+  "id": "e270f5ba4688033de075",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/empowering-cyber-defenders",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:38:08.271Z",
+  "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:12:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/empowering-cyber-defenders",
+  "description": "OpenAI outlines a blueprint for empowering cyber defenders with frontier AI, stronger safeguards, modernized cybersecurity, and more resilient public institutions.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf",
+    "https://cdn.openai.com/pdf/8c2f4a91-7d63-4b0e-9f25-a1d8c6e70342/cybersecurity-2-0-blueprint.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "cb8f8691d4ac7e3667d562f72dbf7336c20198580a9c1cadb741588f71de911f",
+  "word_count": 296,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/empowering-cyber-defenders",
+  "last_checked_at": "2026-11-13T05:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:45+00:00",
+  "content_updated_at": "2026-11-13T05:12:45+00:00",
+  "path": "articles/openai/2026/e270f5ba4688033de075",
+  "feed_published_at": "2026-10-21"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "3043e32bee1c77986969",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:39+00:00",
+  "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
+  "description": "Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud. ",
+  "author": null,
+  "resources": [
+    "https://github.com/Google-Cloud-AI/partner-ai-anthropic/tree/main/01-quickstart/otlp-to-telemetry-api",
+    "https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code"
+  ],
+  "language": "en",
+  "content_hash": "fe5d2fdff4c97a3d663989ae167a3c47a5aaac2c9f5e64417ab9d55eadcf3dc5",
+  "word_count": 2632,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
+  "last_checked_at": "2026-11-13T05:05:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:40+00:00",
+  "content_updated_at": "2026-11-13T05:05:40+00:00",
+  "path": "articles/anthropic/2026/3043e32bee1c77986969"
+}

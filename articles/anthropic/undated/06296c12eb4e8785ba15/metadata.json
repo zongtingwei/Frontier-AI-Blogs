@@ -1,0 +1,42 @@
+{
+  "id": "06296c12eb4e8785ba15",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/campfire",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:53+00:00",
+  "title": "Campfire accelerates accounting with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/campfire",
+  "description": "Campfire cuts monthly close time by 3 days. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics"
+  ],
+  "language": "en",
+  "content_hash": "8773d1ec311a2e2f93ceb4bddd9973d5254556217fe9759bdd05518d6d500844",
+  "word_count": 677,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/campfire",
+  "last_checked_at": "2026-11-13T05:03:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:55+00:00",
+  "content_updated_at": "2026-11-13T05:03:55+00:00",
+  "path": "articles/anthropic/undated/06296c12eb4e8785ba15"
+}

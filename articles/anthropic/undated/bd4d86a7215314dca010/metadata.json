@@ -1,0 +1,46 @@
+{
+  "id": "bd4d86a7215314dca010",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/smartsheet",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:16+00:00",
+  "title": "Smartsheet builds conversational AI into work management with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/smartsheet",
+  "description": "Smartsheet hit 1.76M MCP tool calls in 30 days. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "21652fecf814d5af147177cb5a2104db4805c97821302b4d3198c4b56f6c31eb",
+  "word_count": 1193,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/smartsheet",
+  "last_checked_at": "2026-11-13T05:11:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:18+00:00",
+  "content_updated_at": "2026-11-13T05:11:18+00:00",
+  "path": "articles/anthropic/undated/bd4d86a7215314dca010"
+}

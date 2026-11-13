@@ -1,0 +1,46 @@
+{
+  "id": "81a665efcb32ae13d41e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/asymmetric-actor-critic-for-image-based-robot-learning",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-06-03T04:01:00.302Z",
+  "title": "Asymmetric actor critic for image-based robot learning",
+  "published_at": "2017-10-18",
+  "last_attempt_at": "2026-11-13T05:08:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/asymmetric-actor-critic-for-image-based-robot-learning",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1710.06542",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "432a0c479e964be492705c400204b99742895570dd57325538c40cff632cf86d",
+  "word_count": 203,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/asymmetric-actor-critic-for-image-based-robot-learning",
+  "last_checked_at": "2026-11-13T05:09:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:00+00:00",
+  "content_updated_at": "2026-11-13T05:09:00+00:00",
+  "path": "articles/openai/2017/81a665efcb32ae13d41e",
+  "feed_published_at": "2017-10-18"
+}

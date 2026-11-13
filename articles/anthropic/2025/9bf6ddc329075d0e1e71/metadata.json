@@ -1,0 +1,55 @@
+{
+  "id": "9bf6ddc329075d0e1e71",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/introspection",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T17:00:55.000Z",
+  "last_attempt_at": "2026-11-13T05:09:59+00:00",
+  "title": "Signs of introspection in large language models",
+  "published_at": "2025-10-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/introspection",
+  "description": "Research on the ability of large language models to introspect on their own internal states.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2207.05221",
+    "https://arxiv.org/abs/2310.02207",
+    "https://arxiv.org/abs/2310.06824",
+    "https://arxiv.org/abs/2404.13076",
+    "https://arxiv.org/abs/2410.13787",
+    "https://arxiv.org/abs/2411.14257",
+    "https://arxiv.org/abs/2501.11120"
+  ],
+  "language": "en",
+  "content_hash": "befe1dc14596d58098c23de78b91c2eab4388105d9a08adda3c5a6315e0e9838",
+  "word_count": 3416,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/introspection",
+  "last_checked_at": "2026-11-13T05:10:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:00+00:00",
+  "content_updated_at": "2026-11-13T05:10:00+00:00",
+  "path": "articles/anthropic/2025/9bf6ddc329075d0e1e71"
+}

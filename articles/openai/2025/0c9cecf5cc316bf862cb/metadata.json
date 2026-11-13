@@ -1,0 +1,52 @@
+{
+  "id": "0c9cecf5cc316bf862cb",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/what-makes-a-great-chatgpt-app",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "What makes a great ChatGPT app",
+  "last_attempt_at": "2026-11-13T05:19:33+00:00",
+  "published_at": "2025-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/what-makes-a-great-chatgpt-app",
+  "description": "How to build capabilities that make conversations better.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "075273c3fb6cb31356539531f51ff8b3329e67f55c3820794b0f20ccea5b3503",
+  "word_count": 2699,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "presentation",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/what-makes-a-great-chatgpt-app",
+  "last_checked_at": "2026-11-13T05:19:38+00:00",
+  "last_error": null,
+  "etag": "W/\"f20ea07e423900f238efec582928c69d\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:39:18 GMT",
+  "first_archived_at": "2026-11-13T05:04:12+00:00",
+  "content_updated_at": "2026-11-13T05:04:12+00:00",
+  "path": "articles/openai/2025/0c9cecf5cc316bf862cb",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "0d3aedc15fd9cfcfdd01",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/pushing-voice-agents-further",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Pushing voice agents further: inside four GPT-Live builds",
+  "last_attempt_at": "2026-11-13T05:19:33+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/pushing-voice-agents-further",
+  "description": "A startup showcase on how teams delegate work, prompt for voice, and evaluate what happens in real conversations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook",
+    "https://www.cs.columbia.edu/speech/PaperFiles/2016/rivka_interspeech_16.pdf"
+  ],
+  "language": "en",
+  "content_hash": "fabea7eb0ba77d135897393b1adfc25e4cd61756e6dd9945e73763fbc2726bad",
+  "word_count": 5164,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/pushing-voice-agents-further",
+  "last_checked_at": "2026-11-13T05:19:36+00:00",
+  "last_error": null,
+  "etag": "W/\"0794d414e326ab98d2b01f6a7c228c6c\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:35:08 GMT",
+  "first_archived_at": "2026-11-13T05:04:13+00:00",
+  "content_updated_at": "2026-11-13T05:04:13+00:00",
+  "path": "articles/openai/2026/0d3aedc15fd9cfcfdd01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

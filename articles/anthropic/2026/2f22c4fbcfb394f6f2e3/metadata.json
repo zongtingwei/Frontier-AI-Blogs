@@ -1,0 +1,58 @@
+{
+  "id": "2f22c4fbcfb394f6f2e3",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/emotion-concepts-function",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T02:12:05.000Z",
+  "last_attempt_at": "2026-11-13T05:05:35+00:00",
+  "title": "Emotion concepts and their function in a large language model",
+  "published_at": "2026-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/emotion-concepts-function",
+  "description": "All modern language models sometimes act like they have emotions. What’s behind these behaviors? Our interpretability team investigates.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
+  ],
+  "language": "en",
+  "content_hash": "241a14d509d4545e242cf023109e39bc9514179268da3b7f6a609af29124d735",
+  "word_count": 2840,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "pretraining",
+      "post-training",
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/emotion-concepts-function",
+  "last_checked_at": "2026-11-13T05:05:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:36+00:00",
+  "content_updated_at": "2026-11-13T05:05:36+00:00",
+  "path": "articles/anthropic/2026/2f22c4fbcfb394f6f2e3"
+}

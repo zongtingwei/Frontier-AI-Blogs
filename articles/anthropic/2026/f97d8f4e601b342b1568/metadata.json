@@ -1,0 +1,44 @@
+{
+  "id": "f97d8f4e601b342b1568",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/agent-view-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:37+00:00",
+  "title": "Agent view in Claude Code",
+  "published_at": "2026-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/agent-view-in-claude-code",
+  "description": "Today we're introducing agent view in Claude Code: one place to manage all your Claude Code sessions. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "16943ef97f1699d7b33600c3dfcddebc8ed576513d49a082d826d6c45490596c",
+  "word_count": 417,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/agent-view-in-claude-code",
+  "last_checked_at": "2026-11-13T05:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:39+00:00",
+  "content_updated_at": "2026-11-13T05:13:39+00:00",
+  "path": "articles/anthropic/2026/f97d8f4e601b342b1568"
+}

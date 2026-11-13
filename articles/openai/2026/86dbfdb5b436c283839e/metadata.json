@@ -1,0 +1,51 @@
+{
+  "id": "86dbfdb5b436c283839e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/grupo-boticario",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:33.955Z",
+  "title": "How Grupo Boticário uses AI to strengthen human connections",
+  "published_at": "2026-10-16",
+  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/grupo-boticario",
+  "description": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4260831e5a5b8c0334aebe80234922ec826e5279a8a48cd1625b095fda09e297",
+  "word_count": 1462,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/grupo-boticario",
+  "last_checked_at": "2026-11-13T05:09:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:12+00:00",
+  "content_updated_at": "2026-11-13T05:09:12+00:00",
+  "path": "articles/openai/2026/86dbfdb5b436c283839e",
+  "feed_published_at": "2026-10-16"
+}

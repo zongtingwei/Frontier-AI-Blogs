@@ -1,0 +1,53 @@
+{
+  "id": "8a8601b30dd910cc816f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T18:17:26.566Z",
+  "title": "Why Codex Security Doesn’t Include a SAST Report",
+  "published_at": "2026-03-16",
+  "last_attempt_at": "2026-11-13T05:09:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
+  "description": "A deep dive into why Codex Security doesn’t rely on traditional SAST, instead using AI-driven constraint reasoning and validation to find real vulnerabilities with fewer false positives.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "92a4be6c80163675b8b4af819c6a21b60ea99a26fe52e19891a22435f53eace8",
+  "word_count": 1423,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
+  "last_checked_at": "2026-11-13T05:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:22+00:00",
+  "content_updated_at": "2026-11-13T05:09:22+00:00",
+  "path": "articles/openai/2026/8a8601b30dd910cc816f",
+  "feed_published_at": "2026-03-16"
+}

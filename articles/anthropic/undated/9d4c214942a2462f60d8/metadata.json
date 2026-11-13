@@ -1,0 +1,67 @@
+{
+  "id": "9d4c214942a2462f60d8",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Agentic Misalignment in Summer 2026",
+  "last_attempt_at": "2026-11-13T05:16:31+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/recommended-directions/",
+    "https://arxiv.org/abs/2212.08073",
+    "https://arxiv.org/abs/2305.04388",
+    "https://arxiv.org/abs/2309.00267",
+    "https://arxiv.org/abs/2311.08379",
+    "https://arxiv.org/abs/2312.06942",
+    "https://arxiv.org/abs/2504.10374",
+    "https://arxiv.org/abs/2504.15416",
+    "https://arxiv.org/abs/2505.05410",
+    "https://arxiv.org/abs/2506.15740",
+    "https://arxiv.org/abs/2506.18032",
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/abs/2507.16795",
+    "https://arxiv.org/abs/2602.20628",
+    "https://arxiv.org/pdf/2509.15541",
+    "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+    "https://github.com/openclaw/openclaw",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
+  ],
+  "language": "en",
+  "content_hash": "be1bb1b84e4a6dc7a488c1cbcb8746c0e480a718893ff2dc77c4d5f9f8a0c24b",
+  "word_count": 12924,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026",
+  "last_checked_at": "2026-11-13T05:16:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:02+00:00",
+  "content_updated_at": "2026-11-13T05:10:02+00:00",
+  "path": "articles/anthropic/undated/9d4c214942a2462f60d8",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

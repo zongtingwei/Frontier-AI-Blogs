@@ -1,0 +1,46 @@
+{
+  "id": "d505c1fa06f78e8b2754",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/on-first-order-meta-learning-algorithms",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T07:45:56.759Z",
+  "title": "On first-order meta-learning algorithms",
+  "published_at": "2018-03-08",
+  "last_attempt_at": "2026-11-13T05:12:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/on-first-order-meta-learning-algorithms",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1803.02999",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "dd5b00bc86d21253adc105d5697064ba3d162d0068dd728ad4f01586f88ff963",
+  "word_count": 163,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/on-first-order-meta-learning-algorithms",
+  "last_checked_at": "2026-11-13T05:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:10+00:00",
+  "content_updated_at": "2026-11-13T05:12:10+00:00",
+  "path": "articles/openai/2018/d505c1fa06f78e8b2754",
+  "feed_published_at": "2018-03-08"
+}

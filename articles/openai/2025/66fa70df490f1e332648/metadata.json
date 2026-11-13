@@ -1,0 +1,52 @@
+{
+  "id": "66fa70df490f1e332648",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/invideo-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:39:44.593Z",
+  "title": "Invideo AI enables anyone with an idea to produce high-quality videos",
+  "published_at": "2025-07-17",
+  "last_attempt_at": "2026-11-13T05:07:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/invideo-ai",
+  "description": "Invideo AI uses OpenAI’s GPT-4.1, gpt-image-1, and text-to-speech models to transform creative ideas into professional videos in minutes.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "030f031b4592ad678226b1e3865709726cdc6ee3e0b4f61ed654cfb89e33cbcb",
+  "word_count": 673,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/invideo-ai",
+  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:59+00:00",
+  "content_updated_at": "2026-11-13T05:07:59+00:00",
+  "path": "articles/openai/2025/66fa70df490f1e332648",
+  "feed_published_at": "2025-07-17"
+}

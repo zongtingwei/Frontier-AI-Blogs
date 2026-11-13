@@ -1,0 +1,41 @@
+{
+  "id": "f9f61bb291c6103ba55c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:38+00:00",
+  "title": "Using Claude Code: session management and 1M context",
+  "published_at": "2026-04-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
+  "description": "Learn how to manage context in Claude Code—when to continue, rewind, compact, or clear a session, and how subagents keep parent context clean.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0cb5c3566ec113676b45116417d3485b74163120a99b0ae3eed83ca8b7b1cae3",
+  "word_count": 1387,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
+  "last_checked_at": "2026-11-13T05:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:39+00:00",
+  "content_updated_at": "2026-11-13T05:13:39+00:00",
+  "path": "articles/anthropic/2026/f9f61bb291c6103ba55c"
+}

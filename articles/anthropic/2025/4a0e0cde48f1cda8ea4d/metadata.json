@@ -1,0 +1,49 @@
+{
+  "id": "4a0e0cde48f1cda8ea4d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:27:52.000Z",
+  "title": "A postmortem of three recent issues",
+  "last_attempt_at": "2026-11-13T05:06:44+00:00",
+  "published_at": "2025-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+  "description": "A technical report on three bugs that intermittently degraded Claude's responses: what happened, why fixes took time, and what we're changing.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2206.14286",
+    "https://github.com/tensorflow/tensorflow/blob/f41959ccb2d9d4c722fe8fc3351401d53bcf4900/tensorflow/core/framework/bfloat16.h"
+  ],
+  "language": "en",
+  "content_hash": "3b599b4113ccddefb1e7e982ca6f8429dae656ea465c32da759ceb03393071b2",
+  "word_count": 1938,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+  "last_checked_at": "2026-11-13T05:06:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:45+00:00",
+  "content_updated_at": "2026-11-13T05:06:45+00:00",
+  "path": "articles/anthropic/2025/4a0e0cde48f1cda8ea4d"
+}

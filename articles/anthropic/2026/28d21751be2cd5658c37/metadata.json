@@ -1,0 +1,59 @@
+{
+  "id": "28d21751be2cd5658c37",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/msm",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Model Spec Midtraining: Improving How Alignment Training Generalizes",
+  "last_attempt_at": "2026-11-13T05:16:20+00:00",
+  "published_at": "2026-05-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/msm",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2405.01576",
+    "https://arxiv.org/abs/2412.14093",
+    "https://arxiv.org/abs/2412.16339",
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/abs/2510.05179",
+    "https://arxiv.org/abs/2605.02087",
+    "https://github.com/chloeli-15/model_spec_midtraining"
+  ],
+  "language": "en",
+  "content_hash": "066f1bad60137d539283dc112395d5a6344a4d9c343ad9a79a06f1f1585d60bb",
+  "word_count": 1616,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "post-training",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/msm",
+  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:19+00:00",
+  "content_updated_at": "2026-11-13T05:05:19+00:00",
+  "path": "articles/anthropic/2026/28d21751be2cd5658c37",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "e53d362bf380fa3a299a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-17T05:44:23.000Z",
+  "title": "Investigating unintended model actions in our evaluations and internal use",
+  "last_attempt_at": "2026-11-13T05:12:48+00:00",
+  "published_at": "2026-10-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-17",
+  "canonical_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf"
+  ],
+  "language": "en",
+  "content_hash": "f142ac9477fb7080370050acc9a7dc15d6f0a469bbf08bc62d64cb1e1fd4da52",
+  "word_count": 3109,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+  "last_checked_at": "2026-11-13T05:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:49+00:00",
+  "content_updated_at": "2026-11-13T05:12:49+00:00",
+  "path": "articles/anthropic/2026/e53d362bf380fa3a299a"
+}

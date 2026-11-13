@@ -1,0 +1,52 @@
+{
+  "id": "56afb76f078d2ef26a80",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/our-approach-to-frontier-risk",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:52:41.163Z",
+  "last_attempt_at": "2026-11-13T05:19:22+00:00",
+  "title": "OpenAI’s Approach to Frontier Risk",
+  "published_at": "2023-10-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/our-approach-to-frontier-risk",
+  "description": "An Update for the UK AI Safety Summit",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5a002e5ec95e788b6df8cb1f51ef40f37df6abae8b8a8a794cb71e2b2e46a9e9",
+  "word_count": 2761,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/our-approach-to-frontier-risk",
+  "last_checked_at": "2026-11-13T05:19:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:17+00:00",
+  "content_updated_at": "2026-11-13T05:07:17+00:00",
+  "path": "articles/openai/2023/56afb76f078d2ef26a80",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "8efbeb265a015eab771e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/research",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:29+00:00",
+  "title": "Claude takes research to new places",
+  "published_at": "2025-04-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/research",
+  "description": "Claude can now conduct in-depth Research by searching across the web and your Google Workspace to deliver comprehensive answers in minutes. Earlier this year, we introduced our vision for Claude as your collaborative partner that delivers hours of work in minutes.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f08f34eee727673d949dd8af10f46eb45bf88c2c6b67e6a02092fe4684342268",
+  "word_count": 829,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/research",
+  "last_checked_at": "2026-11-13T05:09:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:30+00:00",
+  "content_updated_at": "2026-11-13T05:09:30+00:00",
+  "path": "articles/anthropic/2025/8efbeb265a015eab771e"
+}

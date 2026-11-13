@@ -1,0 +1,44 @@
+{
+  "id": "464bf0d59ec424c21033",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/warp",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:36+00:00",
+  "title": "Warp rebuilds the terminal for AI coding with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/warp",
+  "description": "Warp’s terminal has run 10M Claude Code sessions for 800K developers. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "10733e8caae4ac3936ca65975c5adb41ad6311c8fbe14f40b3af6ae7dd702d16",
+  "word_count": 1110,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/warp",
+  "last_checked_at": "2026-11-13T05:06:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:38+00:00",
+  "content_updated_at": "2026-11-13T05:06:38+00:00",
+  "path": "articles/anthropic/undated/464bf0d59ec424c21033"
+}

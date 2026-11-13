@@ -1,0 +1,42 @@
+{
+  "id": "a315f70061d32781b3fc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-medical-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:57:16.478Z",
+  "title": "GPT‑5: Medical Research",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:15:47+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/a315f70061d32781b3fc",
+  "feed_published_at": "2025-08-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-medical-research",
+  "description": "Learn how GPT-5 is used for medical research.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-08-07",
+  "content_hash": "f9358f187ebbf553aa80b412a3da15f0def18e1b50cf9af5a8cecece2a84382f",
+  "word_count": 61,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-medical-research",
+  "last_checked_at": "2026-11-13T05:15:50+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:50+00:00",
+  "content_updated_at": "2026-11-13T05:15:50+00:00"
+}

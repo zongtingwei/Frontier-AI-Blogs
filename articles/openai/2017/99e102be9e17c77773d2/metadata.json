@@ -1,0 +1,40 @@
+{
+  "id": "99e102be9e17c77773d2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/spam-detection-in-the-physical-world",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-07-30T01:22:06.188Z",
+  "title": "Spam detection in the physical world",
+  "published_at": "2017-04-01",
+  "last_attempt_at": "2026-11-13T05:09:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/spam-detection-in-the-physical-world",
+  "description": "We’ve created the world’s first Spam-detecting AI trained entirely in simulation and deployed on a physical robot.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1703.06907",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "386088b84a9b24241a39ccce8445ddfad25b6ed966f97a8a239d41827881f8ed",
+  "word_count": 330,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/spam-detection-in-the-physical-world",
+  "last_checked_at": "2026-11-13T05:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:58+00:00",
+  "content_updated_at": "2026-11-13T05:09:58+00:00",
+  "path": "articles/openai/2017/99e102be9e17c77773d2",
+  "feed_published_at": "2017-04-01"
+}

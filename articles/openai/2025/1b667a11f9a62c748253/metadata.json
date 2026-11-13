@@ -1,0 +1,47 @@
+{
+  "id": "1b667a11f9a62c748253",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:40:42.788Z",
+  "title": "Estimating worst case frontier risks of open weight LLMs",
+  "published_at": "2025-08-05",
+  "last_attempt_at": "2026-11-13T05:04:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+  "description": "In this paper, we study the worst-case frontier risks of releasing gpt-oss. We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible in two domains: biology and cybersecurity.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3533277c1b64be750652d6fdd6f53bb6bbaa1f823e7c5ebcd8bf1ac792fe8605",
+  "word_count": 180,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+  "last_checked_at": "2026-11-13T05:04:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:48+00:00",
+  "content_updated_at": "2026-11-13T05:04:48+00:00",
+  "path": "articles/openai/2025/1b667a11f9a62c748253",
+  "feed_published_at": "2025-08-05"
+}

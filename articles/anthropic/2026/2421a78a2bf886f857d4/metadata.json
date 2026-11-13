@@ -1,0 +1,55 @@
+{
+  "id": "2421a78a2bf886f857d4",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/ust-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:39:35.000Z",
+  "last_attempt_at": "2026-11-13T05:05:07+00:00",
+  "title": "UST is bringing Claude to physical AI",
+  "published_at": "2026-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/ust-claude",
+  "description": "UST will train 20,000 engineers on Claude and deploy it across semiconductor, automotive, IoT, healthcare, telecom, and banking workflows.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "1ae5a5c8175c95067b08b83d5bed27323a5eb89ad8dd13581e02b321604902c5",
+  "word_count": 1011,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/ust-claude",
+  "last_checked_at": "2026-11-13T05:05:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:08+00:00",
+  "content_updated_at": "2026-11-13T05:05:08+00:00",
+  "path": "articles/anthropic/2026/2421a78a2bf886f857d4"
+}

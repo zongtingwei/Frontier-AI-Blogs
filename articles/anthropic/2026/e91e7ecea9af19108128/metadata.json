@@ -1,0 +1,52 @@
+{
+  "id": "e91e7ecea9af19108128",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:58+00:00",
+  "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
+  "published_at": "2026-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+  "description": "How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Shahboz Ibragimov"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "0100c06fc85519ecf7abd8fb76f88e24cb1c087d4c1a5272bbfde301accc0e41",
+  "word_count": 2455,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+  "last_checked_at": "2026-11-13T05:12:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:59+00:00",
+  "content_updated_at": "2026-11-13T05:12:59+00:00",
+  "path": "articles/anthropic/2026/e91e7ecea9af19108128"
+}

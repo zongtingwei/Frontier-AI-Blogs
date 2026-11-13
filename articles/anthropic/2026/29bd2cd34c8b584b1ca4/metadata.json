@@ -1,0 +1,44 @@
+{
+  "id": "29bd2cd34c8b584b1ca4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/cowork-for-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:21+00:00",
+  "title": "Making Claude Cowork ready for enterprise",
+  "published_at": "2026-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/cowork-for-enterprise",
+  "description": "Claude Cowork from Anthropic is now generally available on all paid plans. Within companies, Claude Cowork has become a key part of how teams operate: handling tasks, drafting project deliverables, and keeping teams up to date. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "02ead1e69d044a912b2d9ecd2db1e8edfae9cc08d6b31e69620abe1e9a832796",
+  "word_count": 842,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/cowork-for-enterprise",
+  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:22+00:00",
+  "content_updated_at": "2026-11-13T05:05:22+00:00",
+  "path": "articles/anthropic/2026/29bd2cd34c8b584b1ca4"
+}

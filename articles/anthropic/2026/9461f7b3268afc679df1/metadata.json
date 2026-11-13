@@ -1,0 +1,52 @@
+{
+  "id": "9461f7b3268afc679df1",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+  "discovered_via": [
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-24",
+  "last_attempt_at": "2026-11-13T05:09:41+00:00",
+  "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
+  "published_at": "2026-09-22",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+  "description": "How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "b9e8b8be39519deff29f4d0ad757a13f864b6decf23377882da7dfe4e019e408",
+  "word_count": 2192,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "document",
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+  "last_checked_at": "2026-11-13T05:09:42+00:00",
+  "last_error": null,
+  "etag": "W/\"1ab0f3929842508df660c1f8f6d1504f\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:42+00:00",
+  "content_updated_at": "2026-11-13T05:09:42+00:00",
+  "path": "articles/anthropic/2026/9461f7b3268afc679df1"
+}

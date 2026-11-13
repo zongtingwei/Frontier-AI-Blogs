@@ -1,0 +1,48 @@
+{
+  "id": "952d2516af2e905436ad",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/control-room",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:47.666Z",
+  "title": "Control Room",
+  "published_at": "2026-11-09",
+  "last_attempt_at": "2026-11-13T05:09:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/control-room",
+  "description": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "907951e42f8ea913a00f83b8e201ad66346e12b12341e97062cb3b856f5d5868",
+  "word_count": 992,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/control-room",
+  "last_checked_at": "2026-11-13T05:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:46+00:00",
+  "content_updated_at": "2026-11-13T05:09:46+00:00",
+  "path": "articles/openai/2026/952d2516af2e905436ad",
+  "feed_published_at": "2026-11-09"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "94927537ade92e465c80",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/openai-o1-contributions",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-23T05:53:27.508Z",
+  "title": "OpenAI o1 Contributions",
+  "published_at": "2024-09-12",
+  "feed_published_at": "2024-09-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/openai-o1-contributions",
+  "description": "OpenAI o1 Contributions",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "cd960398f0c111f913bd7f871bb55b7903655aca3e1694430c6ad967abd5a785",
+  "word_count": 738,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/openai-o1-contributions",
+  "last_checked_at": "2026-11-13T05:15:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:41+00:00",
+  "content_updated_at": "2026-11-13T05:15:41+00:00",
+  "path": "articles/openai/2024/94927537ade92e465c80"
+}

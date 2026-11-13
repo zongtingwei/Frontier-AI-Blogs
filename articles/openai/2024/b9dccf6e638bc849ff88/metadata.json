@@ -1,0 +1,47 @@
+{
+  "id": "b9dccf6e638bc849ff88",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:48.090Z",
+  "title": "SweetSpecter: China-linked cyber activity",
+  "published_at": "2024-10-01",
+  "last_attempt_at": "2026-11-13T05:11:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+  "description": "OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing activity.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "be0fa5174d8f7455b4d3fc6db5405fa5a5ad87e9206e34e1915eaad147b9d700",
+  "word_count": 916,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+  "last_checked_at": "2026-11-13T05:11:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:08+00:00",
+  "content_updated_at": "2026-11-13T05:11:08+00:00",
+  "path": "articles/openai/2024/b9dccf6e638bc849ff88",
+  "feed_published_at": "2024-10-01"
+}

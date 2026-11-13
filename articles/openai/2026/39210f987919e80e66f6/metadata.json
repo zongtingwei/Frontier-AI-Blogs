@@ -1,0 +1,48 @@
+{
+  "id": "39210f987919e80e66f6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:35.867Z",
+  "title": "Safety overview: GPT‑6 Astra",
+  "published_at": "2026-09-03",
+  "last_attempt_at": "2026-11-13T05:06:04+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/safety-overview-gpt-6-astra",
+  "description": "GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b341f09f043c363d50b0471392b7b35dcf36ea7e598eb36c8a24781cfafc7733",
+  "word_count": 902,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/safety-overview-gpt-6-astra",
+  "last_checked_at": "2026-11-13T05:06:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:06+00:00",
+  "content_updated_at": "2026-11-13T05:06:06+00:00",
+  "path": "articles/openai/2026/39210f987919e80e66f6",
+  "feed_published_at": "2026-09-03"
+}

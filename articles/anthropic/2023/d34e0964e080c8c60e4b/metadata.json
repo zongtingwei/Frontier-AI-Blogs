@@ -1,0 +1,47 @@
+{
+  "id": "d34e0964e080c8c60e4b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:12:04+00:00",
+  "title": "Studying large language model generalization with influence functions",
+  "published_at": "2023-08-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions",
+  "description": "An EK-FAC approximation makes influence functions orders of magnitude faster on LLMs up to 52B parameters, revealing how models generalize.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2308.03296"
+  ],
+  "language": "en",
+  "content_hash": "7e86f2a7a05a482ab8d3c3f293d510334e63d4a2136f8a17596f80920a6dfcee",
+  "word_count": 229,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions",
+  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "path": "articles/anthropic/2023/d34e0964e080c8c60e4b"
+}

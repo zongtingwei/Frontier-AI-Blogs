@@ -1,0 +1,42 @@
+{
+  "id": "34ebf0489b34a5fc34cd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:52+00:00",
+  "title": "Anthropic’s approach to teaching and learning AI",
+  "published_at": "2026-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai",
+  "description": "Claude Academy gives users the educational tools they need to learn how to use AI effectively. In this post, we highlight why we’re launching it and how our own approach to teaching and learning influenced its development. ",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/skills/tree/main/skills/claude-academy-guide"
+  ],
+  "language": "en",
+  "content_hash": "2a874d3f514c4230017c7c86e4aef818060ad98d228d67cb9f449e15f884d98f",
+  "word_count": 1309,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai",
+  "last_checked_at": "2026-11-13T05:05:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:54+00:00",
+  "content_updated_at": "2026-11-13T05:05:54+00:00",
+  "path": "articles/anthropic/2026/34ebf0489b34a5fc34cd"
+}

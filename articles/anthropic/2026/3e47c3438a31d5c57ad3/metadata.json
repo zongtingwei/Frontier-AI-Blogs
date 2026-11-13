@@ -1,0 +1,42 @@
+{
+  "id": "3e47c3438a31d5c57ad3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/building-ai-agents-for-the-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:16+00:00",
+  "title": "Building AI agents for the enterprise",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-ai-agents-for-the-enterprise",
+  "description": "In this guide, we share how leading organizations are using agents to transform their work today, and how Claude Cowork brings these capabilities to every team.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/facbb36f20bcded62b3295402d5ba517a4eac900.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e67678894027f06880aa3fef5cd18689385d10523ae09cb927e4e3d4a7562e98",
+  "word_count": 304,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/building-ai-agents-for-the-enterprise",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/anthropic/2026/3e47c3438a31d5c57ad3"
+}

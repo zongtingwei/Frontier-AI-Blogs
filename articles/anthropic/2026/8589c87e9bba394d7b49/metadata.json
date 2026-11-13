@@ -1,0 +1,39 @@
+{
+  "id": "8589c87e9bba394d7b49",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
+  "last_attempt_at": "2026-11-13T05:09:07+00:00",
+  "title": "Anthropic expands partnership with Google and Broadcom for multiple gigawatts of next-generation compute",
+  "published_at": "2026-04-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+  "description": "Anthropic secures multiple gigawatts of next-generation TPU capacity starting in 2027, its largest compute commitment to date.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "fdcdce703e537a36d79db5a955188bf33af6b8a88548f2c09d8cd152ba2125f3",
+  "word_count": 337,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+  "last_checked_at": "2026-11-13T05:09:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:08+00:00",
+  "content_updated_at": "2026-11-13T05:09:08+00:00",
+  "path": "articles/anthropic/2026/8589c87e9bba394d7b49"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "6aa7a091427c87028d43",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-in-xcode",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:21:52.000Z",
+  "last_attempt_at": "2026-11-13T05:08:05+00:00",
+  "title": "Claude is now generally available in Xcode",
+  "published_at": "2025-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-in-xcode",
+  "description": "Connect your Claude account to Xcode 26 for AI-powered coding assistance. Debug, refactor, and build Apple apps faster with Claude Sonnet 4 by Anthropic.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "bb9531d76cc1ffe1d6782380ea02b6fb8693c8d333a77a5ed555f48c1a59318e",
+  "word_count": 250,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-in-xcode",
+  "last_checked_at": "2026-11-13T05:08:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:06+00:00",
+  "content_updated_at": "2026-11-13T05:08:06+00:00",
+  "path": "articles/anthropic/2025/6aa7a091427c87028d43"
+}

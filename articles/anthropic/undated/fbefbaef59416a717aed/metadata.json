@@ -1,0 +1,45 @@
+{
+  "id": "fbefbaef59416a717aed",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/thomson-reuters",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:43+00:00",
+  "title": "Thomson Reuters enhances tax guidance with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/thomson-reuters",
+  "description": "Thomson Reuters delivers 3,000+ experts’ knowledge via CoCounsel. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "aebf3de4c15f98e5679e32fec52dce502f81f1836cec7e4076f12d8a7fa4d65c",
+  "word_count": 929,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/thomson-reuters",
+  "last_checked_at": "2026-11-13T05:13:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:45+00:00",
+  "content_updated_at": "2026-11-13T05:13:45+00:00",
+  "path": "articles/anthropic/undated/fbefbaef59416a717aed"
+}

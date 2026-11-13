@@ -1,0 +1,51 @@
+{
+  "id": "02e9abf47eaf3fa01f98",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/coderabbit-codex-daybreak",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:46.455Z",
+  "title": "CodeRabbit scales agentic software development and ships 20x more",
+  "published_at": "2026-11-09",
+  "last_attempt_at": "2026-11-13T05:03:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/coderabbit-codex-daybreak",
+  "description": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "67a80e7751111cab8c44708a90c61d65537d96a1c4b0f76a0e8ed020645a9596",
+  "word_count": 966,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/coderabbit-codex-daybreak",
+  "last_checked_at": "2026-11-13T05:03:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:45+00:00",
+  "content_updated_at": "2026-11-13T05:03:45+00:00",
+  "path": "articles/openai/2026/02e9abf47eaf3fa01f98",
+  "feed_published_at": "2026-11-09"
+}

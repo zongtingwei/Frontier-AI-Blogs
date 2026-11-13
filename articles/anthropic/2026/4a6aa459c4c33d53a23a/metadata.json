@@ -1,0 +1,51 @@
+{
+  "id": "4a6aa459c4c33d53a23a",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-01",
+  "title": "Getting started with Claude Code mods",
+  "last_attempt_at": "2026-11-13T05:06:45+00:00",
+  "published_at": "2026-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
+  "description": "Mods are hooks that ship inside plugins and run inside your Claude Code session. Build one from an empty folder, then tour two larger mods.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [
+    "https://github.com/anthropics/claude-code",
+    "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods",
+    "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/blast-radius",
+    "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/replay-theater",
+    "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/token-weather"
+  ],
+  "language": "en",
+  "content_hash": "5a6a7b0ed431630375fdeffa123162d99e75e627c0fc0848cdb37e3a77a02a14",
+  "word_count": 3922,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
+  "last_checked_at": "2026-11-13T05:06:46+00:00",
+  "last_error": null,
+  "etag": "W/\"4680837cd09fbc2e3781b73b4b512d99\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:46+00:00",
+  "content_updated_at": "2026-11-13T05:06:46+00:00",
+  "path": "articles/anthropic/2026/4a6aa459c4c33d53a23a"
+}

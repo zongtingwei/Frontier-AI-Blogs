@@ -1,0 +1,53 @@
+{
+  "id": "4bd4f467e5f14f910cc4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:49+00:00",
+  "title": "Agent Harness Design: 3 Patterns for Harnessing Claude's Intelligence",
+  "published_at": "2026-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+  "description": "Agent harness design is deciding what scaffolding your agent needs—and what it doesn't. Three patterns from Anthropic for building harnesses that improve as Claude does.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2504.12516",
+    "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+    "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+    "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+    "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+  ],
+  "language": "en",
+  "content_hash": "4d5a472db0d66be126a63bc0a91b5878f412444fcb889285543816b2f2d87a2e",
+  "word_count": 1892,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+  "last_checked_at": "2026-11-13T05:06:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:50+00:00",
+  "content_updated_at": "2026-11-13T05:06:50+00:00",
+  "path": "articles/anthropic/2026/4bd4f467e5f14f910cc4"
+}

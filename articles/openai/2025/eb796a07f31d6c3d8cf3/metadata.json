@@ -1,0 +1,49 @@
+{
+  "id": "eb796a07f31d6c3d8cf3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/thrive-holdings",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:53:01.827Z",
+  "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
+  "published_at": "2025-12-01",
+  "last_attempt_at": "2026-11-13T05:17:48+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/eb796a07f31d6c3d8cf3",
+  "feed_published_at": "2025-12-01",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/thrive-holdings",
+  "description": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption, embedding frontier research and engineering directly into accounting and IT services to boost speed, accuracy, and efficiency while creating a scalable model for industry-wide transformation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-12-01",
+  "content_hash": "65a13d7c1033f6f3e5fd398b955ead5e139076c5583474151a1a7fa1b6f09cf5",
+  "word_count": 297,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/thrive-holdings",
+  "last_checked_at": "2026-11-13T05:17:51+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:51+00:00",
+  "content_updated_at": "2026-11-13T05:17:51+00:00"
+}

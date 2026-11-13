@@ -1,0 +1,59 @@
+{
+  "id": "6d32c6450e41928930d3",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09",
+  "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
+  "last_attempt_at": "2026-11-13T05:08:13+00:00",
+  "published_at": "2026-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
+  "description": "Which Claude model to pick, what they cost, and how to use them together.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "0c089a4ba91c7b03536eceefb7598061499364d0266780eb77fe2a83d0a4ab0e",
+  "word_count": 3448,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
+  "last_checked_at": "2026-11-13T05:08:14+00:00",
+  "last_error": null,
+  "etag": "W/\"cfdc5dbaad1aa420fc36bcaf574cadc1\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:14+00:00",
+  "content_updated_at": "2026-11-13T05:08:14+00:00",
+  "path": "articles/anthropic/2026/6d32c6450e41928930d3"
+}

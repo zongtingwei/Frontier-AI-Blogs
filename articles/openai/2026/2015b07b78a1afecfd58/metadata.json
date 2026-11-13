@@ -1,0 +1,56 @@
+{
+  "id": "2015b07b78a1afecfd58",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:56.942Z",
+  "title": "ChatGPT is now a partner for your most ambitious work",
+  "published_at": "2026-07-09",
+  "last_attempt_at": "2026-11-13T05:04:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+  "description": "ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d22beb9ffe8fc1e2941e13e2397e637b9c2766abc4d0ce2ecc1996e3c51cf95a",
+  "word_count": 1951,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "presentation",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+  "last_checked_at": "2026-11-13T05:04:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:58+00:00",
+  "content_updated_at": "2026-11-13T05:04:58+00:00",
+  "path": "articles/openai/2026/2015b07b78a1afecfd58",
+  "feed_published_at": "2026-07-09"
+}

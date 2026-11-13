@@ -1,0 +1,56 @@
+{
+  "id": "7f5353232f4b451a60dd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T08:11:58.756Z",
+  "title": "Discovering types for entity disambiguation",
+  "published_at": "2018-02-07",
+  "last_attempt_at": "2026-11-13T05:08:52+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
+  "description": "We’ve built a system for automatically figuring out which object is meant by a word by having a neural network decide if the word belongs to each of about 100 automatically-discovered “types” (non-exclusive categories).",
+  "author": null,
+  "resources": [
+    "http://www.di.unipi.it/~ferragin/cikm2010.pdf",
+    "https://arxiv.org/abs/1601.01343",
+    "https://arxiv.org/abs/1705.02494",
+    "https://arxiv.org/abs/1802.01021",
+    "https://github.com/openai",
+    "https://github.com/openai/deeptype",
+    "https://pdfs.semanticscholar.org/b7fb/11ef06b0dcdc89ef0a5507c6c9ccea4206d8.pdf",
+    "https://www.researchgate.net/profile/Faegheh_Hasibi/publication/299394512_On_the_Reproducibility_of_the_TAGME_Entity_Linking_System/links/588fa3f192851c9794c49a71/On-the-Reproducibility-of-the-TAGME-Entity-Linking-System.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "1c7a5641a3fe7cfd4709189d29a67f8b739a877f7be6992cd0672048d73c3588",
+  "word_count": 1516,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
+  "last_checked_at": "2026-11-13T05:08:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:55+00:00",
+  "content_updated_at": "2026-11-13T05:08:55+00:00",
+  "path": "articles/openai/2018/7f5353232f4b451a60dd",
+  "feed_published_at": "2018-02-07"
+}

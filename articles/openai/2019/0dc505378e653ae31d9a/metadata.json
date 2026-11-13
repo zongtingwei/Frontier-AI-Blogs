@@ -1,0 +1,45 @@
+{
+  "id": "0dc505378e653ae31d9a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-scholars-2020",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T08:01:45.942Z",
+  "title": "OpenAI Scholars 2020: Applications open",
+  "published_at": "2019-10-11",
+  "last_attempt_at": "2026-11-13T05:04:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-scholars-2020",
+  "description": "We are now accepting applications for our third class of OpenAI Scholars.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ac08a9aec8839f77112b84cb3cc08a9a35db413b8ec98e1897d72b8a746be10c",
+  "word_count": 633,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-scholars-2020",
+  "last_checked_at": "2026-11-13T05:04:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:14+00:00",
+  "content_updated_at": "2026-11-13T05:04:14+00:00",
+  "path": "articles/openai/2019/0dc505378e653ae31d9a",
+  "feed_published_at": "2019-10-11"
+}

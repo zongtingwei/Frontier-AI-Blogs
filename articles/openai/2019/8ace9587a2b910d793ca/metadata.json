@@ -1,0 +1,61 @@
+{
+  "id": "8ace9587a2b910d793ca",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/learning-day",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-02T22:20:48.873Z",
+  "title": "Learning Day",
+  "published_at": "2019-08-01",
+  "last_attempt_at": "2026-11-13T05:09:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/learning-day",
+  "description": "At OpenAI, each Thursday is Learning Day: a day where employees have the option to self-study technical skills that will make them better at their job but which aren’t being learned from daily work.",
+  "author": null,
+  "resources": [
+    "http://perceptual.actor/assets/main_paper.pdf",
+    "https://arxiv.org/abs/1803.02999",
+    "https://arxiv.org/abs/1810.01392",
+    "https://arxiv.org/abs/1811.12359",
+    "https://arxiv.org/abs/1903.08254",
+    "https://arxiv.org/abs/1905.05393",
+    "https://arxiv.org/abs/1906.00410",
+    "https://arxiv.org/abs/1906.04358",
+    "https://arxiv.org/pdf/1905.12887.pdf",
+    "https://github.com/google/jax",
+    "https://github.com/openai",
+    "https://github.com/openai/sparse_attention"
+  ],
+  "language": "en-US",
+  "content_hash": "2bc54124bd40a1004c00b9788a4897d6c080916fd3b9b895c2102d6b44739827",
+  "word_count": 925,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/learning-day",
+  "last_checked_at": "2026-11-13T05:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:22+00:00",
+  "content_updated_at": "2026-11-13T05:09:22+00:00",
+  "path": "articles/openai/2019/8ace9587a2b910d793ca",
+  "feed_published_at": "2019-08-01"
+}

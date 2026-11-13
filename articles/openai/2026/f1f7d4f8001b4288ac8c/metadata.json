@@ -1,0 +1,46 @@
+{
+  "id": "f1f7d4f8001b4288ac8c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-02T14:07:55.556Z",
+  "title": "Core dump epidemiology: fixing an 18-year-old bug",
+  "published_at": "2026-06-30",
+  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
+  "description": "OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a hardware fault and a long-standing software bug.",
+  "author": null,
+  "resources": [
+    "https://github.com/libunwind/libunwind/commit/a9b9293b286c14b9ed19db501aa347b46edd8a28",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "fe0055f737cac3181449cb5172a7233569a816389725c22d44871c5c91ed6a6c",
+  "word_count": 3551,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
+  "last_checked_at": "2026-11-13T05:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:24+00:00",
+  "content_updated_at": "2026-11-13T05:13:24+00:00",
+  "path": "articles/openai/2026/f1f7d4f8001b4288ac8c",
+  "feed_published_at": "2026-06-30"
+}

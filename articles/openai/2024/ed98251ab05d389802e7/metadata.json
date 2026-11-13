@@ -1,0 +1,55 @@
+{
+  "id": "ed98251ab05d389802e7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:09:20.212Z",
+  "title": "Introducing Structured Outputs in the API",
+  "published_at": "2024-08-06",
+  "last_attempt_at": "2026-11-13T05:13:11+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
+  "description": "We are introducing Structured Outputs in the API—model outputs now reliably adhere to developer-supplied JSON Schemas.",
+  "author": null,
+  "resources": [
+    "https://github.com/1rgs/jsonformer",
+    "https://github.com/dottxt-ai/outlines",
+    "https://github.com/guidance-ai/guidance",
+    "https://github.com/instructor-ai/instructor",
+    "https://github.com/lark-parser/lark",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2a6981128dca4f1da610981e28c5fd8e30150c567c1fd075a6aaa716892679f0",
+  "word_count": 1896,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
+  "last_checked_at": "2026-11-13T05:13:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:13+00:00",
+  "content_updated_at": "2026-11-13T05:13:13+00:00",
+  "path": "articles/openai/2024/ed98251ab05d389802e7",
+  "feed_published_at": "2024-08-06"
+}

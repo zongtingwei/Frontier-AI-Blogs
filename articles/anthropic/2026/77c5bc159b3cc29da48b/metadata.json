@@ -1,0 +1,49 @@
+{
+  "id": "77c5bc159b3cc29da48b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-commerce-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:34+00:00",
+  "title": "Building commerce agents with Claude",
+  "published_at": "2026-09-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-commerce-agents",
+  "description": "We're launching a blueprint to help build commerce agents on Claude. It contains the harnesses, patterns, and guardrails an engineering team needs to get a commerce agent running in days.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/commerce-agents"
+  ],
+  "language": "en",
+  "content_hash": "97622c644b7a48a2d77984f783e251bd690fed3005352c0ef186de0cf5dcfa56",
+  "word_count": 1522,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-commerce-agents",
+  "last_checked_at": "2026-11-13T05:08:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:37+00:00",
+  "content_updated_at": "2026-11-13T05:08:37+00:00",
+  "path": "articles/anthropic/2026/77c5bc159b3cc29da48b"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "0b8a27d6cb1c43641cbd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-10-21T06:08:48.602Z",
+  "title": "Scaling Kubernetes to 7,500 nodes",
+  "published_at": "2021-01-25",
+  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
+  "description": "We’ve scaled Kubernetes clusters to 7,500 nodes, producing a scalable infrastructure for large models like GPT-3, CLIP, and DALL·E, but also for rapid small-scale iterative research such as Scaling Laws for Neural Language Models.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2001.08361",
+    "https://arxiv.org/abs/2005.14165",
+    "https://github.com/NVIDIA/gpu-monitoring-tools#dcgm-exporter",
+    "https://github.com/coreos/kube-prometheus",
+    "https://github.com/kubernetes/enhancements/pull/1463",
+    "https://github.com/madron/iptables-exporter/",
+    "https://github.com/openai",
+    "https://github.com/openai/prometheus/pull/1",
+    "https://github.com/prometheus/prometheus/issues/5547#issuecomment-592797528"
+  ],
+  "language": "en-US",
+  "content_hash": "31c7f15dc0c3b9a92635b9a122763db4970dbc7f6aba71dacc65e72c5e911aa0",
+  "word_count": 3261,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
+  "last_checked_at": "2026-11-13T05:04:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:09+00:00",
+  "content_updated_at": "2026-11-13T05:04:09+00:00",
+  "path": "articles/openai/2021/0b8a27d6cb1c43641cbd",
+  "feed_published_at": "2021-01-25"
+}

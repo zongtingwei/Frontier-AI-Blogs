@@ -1,0 +1,49 @@
+{
+  "id": "796000f78fab5e9a772a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-apps-in-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-04T22:58:51.219Z",
+  "title": "Introducing apps in ChatGPT and the new Apps SDK",
+  "published_at": "2025-10-06",
+  "last_attempt_at": "2026-11-13T05:08:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-apps-in-chatgpt",
+  "description": "We’re introducing a new generation of apps you can chat with, right inside ChatGPT. Developers can start building them today with the new Apps SDK, available in preview.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3f9aae848868528930adb2eed40be0cb60e25b27aea585f318faaad6b2dfd9f7",
+  "word_count": 1011,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-apps-in-chatgpt",
+  "last_checked_at": "2026-11-13T05:08:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:41+00:00",
+  "content_updated_at": "2026-11-13T05:08:41+00:00",
+  "path": "articles/openai/2025/796000f78fab5e9a772a",
+  "feed_published_at": "2025-10-06"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "75487ef850f807dc84af",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-managed-agents-memory",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "title": "Built-in memory for Claude Managed Agents",
+  "published_at": "2026-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-managed-agents-memory",
+  "description": "Memory for Claude Managed Agents is a built-in memory layer that lets agents learn across sessions, improve over time, and share what they've learned.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4693d249925e74602897f51519e2df8d82b2fc78b0394843017e80f26ed0fe2b",
+  "word_count": 621,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-managed-agents-memory",
+  "last_checked_at": "2026-11-13T05:08:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:32+00:00",
+  "content_updated_at": "2026-11-13T05:08:32+00:00",
+  "path": "articles/anthropic/2026/75487ef850f807dc84af"
+}

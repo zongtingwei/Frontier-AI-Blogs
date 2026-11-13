@@ -1,0 +1,40 @@
+{
+  "id": "0605a392d7b00cad2311",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/your-thinking-partner",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:52+00:00",
+  "title": "What’s new in Claude: Turning Claude into your thinking partner",
+  "published_at": "2025-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/your-thinking-partner",
+  "description": "Your best work takes iteration. Claude now stays with you through the process—remembering context, talking through ideas, and turning them into real work.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7e08dfa5c0c38d9de1ca00c97dfe300684b1deec1e7a1066cf72bda30e7ae113",
+  "word_count": 323,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/your-thinking-partner",
+  "last_checked_at": "2026-11-13T05:03:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:53+00:00",
+  "content_updated_at": "2026-11-13T05:03:53+00:00",
+  "path": "articles/anthropic/2025/0605a392d7b00cad2311"
+}

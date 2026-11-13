@@ -1,0 +1,58 @@
+{
+  "id": "a9914f0c8b63a36e5e70",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-code-best-practices",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-29T17:35:57.000Z",
+  "title": "Claude Code: Best practices for agentic coding",
+  "last_attempt_at": "2026-11-13T05:10:28+00:00",
+  "published_at": "2025-04-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-29",
+  "canonical_url": "https://www.anthropic.com/research/claude-code-best-practices",
+  "description": "A blog post covering tips and tricks that have proven effective for using Claude Code across various codebases, languages, and environments. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/claude-code-action/blob/main/action.yml",
+    "https://github.com/anthropics/claude-code/blob/main/.github/actions/claude-issue-triage-action/action.yml",
+    "https://github.com/anthropics/claude-code/tree/main/.devcontainer",
+    "https://github.com/joshuayoes/ios-simulator-mcp",
+    "https://github.com/modelcontextprotocol/servers/tree/c19925b8f0f2815ad72b08d2368f0007c86eb8e6/src/puppeteer"
+  ],
+  "language": "en",
+  "content_hash": "1e3712ad70dcc6bd458483449446a3e19830322d7b977a367d26bbd956e6e0de",
+  "word_count": 4044,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-code-best-practices",
+  "last_checked_at": "2026-11-13T05:10:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:29+00:00",
+  "content_updated_at": "2026-11-13T05:10:29+00:00",
+  "path": "articles/anthropic/2025/a9914f0c8b63a36e5e70"
+}

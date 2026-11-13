@@ -1,0 +1,62 @@
+{
+  "id": "078f0d540d88f110b4f1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-gpt-rosalind",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:50.705Z",
+  "title": "Introducing GPT‑Rosalind for life sciences research",
+  "published_at": "2026-04-16",
+  "last_attempt_at": "2026-11-13T05:03:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-rosalind",
+  "description": "OpenAI introduces GPT-Rosalind, a frontier reasoning model built to accelerate drug discovery, genomics analysis, protein reasoning, and scientific research workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/plugins/tree/main/plugins/life-science-research"
+  ],
+  "language": "en-US",
+  "content_hash": "8b399cef3ae6e7ba48bf6306bf27f8b67b33466be76d88fc94e5e29ef793d9e8",
+  "word_count": 1445,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark"
+    ],
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "protein",
+      "genomics",
+      "life sciences",
+      "clinical",
+      "medicine",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-gpt-rosalind",
+  "last_checked_at": "2026-11-13T05:04:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:00+00:00",
+  "content_updated_at": "2026-11-13T05:04:00+00:00",
+  "path": "articles/openai/2026/078f0d540d88f110b4f1",
+  "feed_published_at": "2026-04-16"
+}

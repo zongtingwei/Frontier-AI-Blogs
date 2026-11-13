@@ -1,0 +1,49 @@
+{
+  "id": "0b992bc46863ad9fa5c1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-chatgpt-pulse",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:43.179Z",
+  "title": "Introducing ChatGPT Pulse",
+  "published_at": "2025-09-25",
+  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-chatgpt-pulse",
+  "description": "Today we’re releasing a preview of ChatGPT Pulse to Pro users on mobile. Pulse is a new experience where ChatGPT proactively does research to deliver personalized updates based on your chats, feedback, and connected apps like your calendar. ",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c9150c29176ac17d5aafaa7a34915995bbc4d80ca159ee87e9527f9a1575eb1c",
+  "word_count": 958,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-chatgpt-pulse",
+  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:10+00:00",
+  "content_updated_at": "2026-11-13T05:04:10+00:00",
+  "path": "articles/openai/2025/0b992bc46863ad9fa5c1",
+  "feed_published_at": "2025-09-25"
+}

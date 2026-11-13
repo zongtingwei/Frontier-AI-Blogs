@@ -1,0 +1,39 @@
+{
+  "id": "d9a5dabd128446629be8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/retool",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T16:56:02.492Z",
+  "title": "Retool",
+  "published_at": "2023-10-11",
+  "last_attempt_at": "2026-11-13T05:12:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/retool",
+  "description": "Retool uses GPT-4 to give businesses a fast, secure way to build AI-powered apps.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "af42fba6c1992367a8c95eb3ab9b0d036d9baad2c013e295812f9a65ee1ac921",
+  "word_count": 389,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/retool",
+  "last_checked_at": "2026-11-13T05:12:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:18+00:00",
+  "content_updated_at": "2026-11-13T05:12:18+00:00",
+  "path": "articles/openai/2023/d9a5dabd128446629be8",
+  "feed_published_at": "2023-10-11"
+}

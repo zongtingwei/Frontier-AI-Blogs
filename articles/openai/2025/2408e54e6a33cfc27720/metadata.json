@@ -1,0 +1,47 @@
+{
+  "id": "2408e54e6a33cfc27720",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/introducing-chatgpt-gov",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:49:05.672Z",
+  "last_attempt_at": "2026-11-13T05:19:17+00:00",
+  "title": "Introducing ChatGPT Gov",
+  "published_at": "2025-01-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/introducing-chatgpt-gov",
+  "description": "ChatGPT Gov is designed to streamline government agencies’ access to OpenAI’s frontier models.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1e64122a8ca0bbddc13b247b6766cb7c9b3f77fdea5826af6fdf38d840fd0ef4",
+  "word_count": 654,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/introducing-chatgpt-gov",
+  "last_checked_at": "2026-11-13T05:19:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:08+00:00",
+  "content_updated_at": "2026-11-13T05:05:08+00:00",
+  "path": "articles/openai/2025/2408e54e6a33cfc27720",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

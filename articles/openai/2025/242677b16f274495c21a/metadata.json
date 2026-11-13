@@ -1,0 +1,47 @@
+{
+  "id": "242677b16f274495c21a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T08:33:38.633Z",
+  "title": "Argentina’s AI opportunity",
+  "published_at": "2025-10-14",
+  "last_attempt_at": "2026-11-13T05:05:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
+  "description": "OpenAI and Sur Energy are exploring Argentina’s first Stargate project—an AI and clean energy collaboration that could make Argentina a Latin American leader in artificial intelligence, sustainable infrastructure, and digital innovation.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/0802f1d7-68bc-4325-8b88-30125a6f0aa1/argentina-productivity-report-october-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b148c14912901702ac656c6076ded9274a92afa1d5163c49824ae45d630f2e59",
+  "word_count": 494,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
+  "last_checked_at": "2026-11-13T05:05:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:10+00:00",
+  "content_updated_at": "2026-11-13T05:05:10+00:00",
+  "path": "articles/openai/2025/242677b16f274495c21a",
+  "feed_published_at": "2025-10-14"
+}

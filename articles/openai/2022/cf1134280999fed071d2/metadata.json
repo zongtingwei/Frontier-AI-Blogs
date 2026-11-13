@@ -1,0 +1,50 @@
+{
+  "id": "cf1134280999fed071d2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dall-e-2-pre-training-mitigations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:24:07.707Z",
+  "title": "DALL·E 2 pre-training mitigations",
+  "published_at": "2022-06-28",
+  "last_attempt_at": "2026-11-13T05:11:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dall-e-2-pre-training-mitigations",
+  "description": "In order to share the magic of DALL·E 2 with a broad audience, we needed to reduce the risks associated with powerful image generation models. To this end, we put various guardrails in place to prevent generated images from violating our content policy.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1910.12008",
+    "https://arxiv.org/abs/2112.10741",
+    "https://arxiv.org/abs/2202.06539",
+    "https://arxiv.org/abs/2202.07646",
+    "https://github.com/openai",
+    "https://github.com/openai/dalle-2-preview/blob/main/system-card.md"
+  ],
+  "language": "en-US",
+  "content_hash": "9016946fb80e38bb4b68cde290b1777923f9381ca9d2b0d8d4d63def1768899d",
+  "word_count": 3168,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dall-e-2-pre-training-mitigations",
+  "last_checked_at": "2026-11-13T05:11:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:57+00:00",
+  "content_updated_at": "2026-11-13T05:11:57+00:00",
+  "path": "articles/openai/2022/cf1134280999fed071d2",
+  "feed_published_at": "2022-06-28"
+}

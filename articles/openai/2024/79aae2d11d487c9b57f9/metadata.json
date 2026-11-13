@@ -1,0 +1,46 @@
+{
+  "id": "79aae2d11d487c9b57f9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-04T14:09:35.538Z",
+  "title": "Disrupting deceptive uses of AI by covert influence operations",
+  "published_at": "2024-05-30",
+  "last_attempt_at": "2026-11-13T05:08:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
+  "description": "We’ve terminated accounts linked to covert influence operations; no significant audience increase due to our services. ",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b2fd4627a5a440f64e6c9308af774188aaebddcc035c924dd7d6d31f624c2496",
+  "word_count": 1366,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
+  "last_checked_at": "2026-11-13T05:08:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:42+00:00",
+  "content_updated_at": "2026-11-13T05:08:42+00:00",
+  "path": "articles/openai/2024/79aae2d11d487c9b57f9",
+  "feed_published_at": "2024-05-30"
+}

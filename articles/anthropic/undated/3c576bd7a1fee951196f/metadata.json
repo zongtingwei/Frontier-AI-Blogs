@@ -1,0 +1,48 @@
+{
+  "id": "3c576bd7a1fee951196f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cognition",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:11+00:00",
+  "title": "Building an autonomous AI engineer: A Q&A with Cognition",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cognition",
+  "description": "Cognition’s Devin tripled merged PRs per week. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4c2c789ce37178ef45e8d8bdb9d4dc9ccea26ea7a0551ea20349d3527dbca862",
+  "word_count": 1606,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cognition",
+  "last_checked_at": "2026-11-13T05:06:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:12+00:00",
+  "content_updated_at": "2026-11-13T05:06:12+00:00",
+  "path": "articles/anthropic/undated/3c576bd7a1fee951196f"
+}

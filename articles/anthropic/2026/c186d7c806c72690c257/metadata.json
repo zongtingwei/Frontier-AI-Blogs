@@ -1,0 +1,45 @@
+{
+  "id": "c186d7c806c72690c257",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:24+00:00",
+  "title": "Increase web search accuracy and efficiency with dynamic filtering",
+  "published_at": "2026-02-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
+  "description": "Claude's web search and web fetch tools now use code execution to dynamically filter results before they reach the context window. Benchmarks show accuracy gains averaging 11% while using 24% fewer input tokens. Available now on the API.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e907129b0ffdac0da675bf7f20fac9589f1355ee9a23c20abdf0f9c76aec2e2e",
+  "word_count": 849,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
+  "last_checked_at": "2026-11-13T05:11:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:25+00:00",
+  "content_updated_at": "2026-11-13T05:11:25+00:00",
+  "path": "articles/anthropic/2026/c186d7c806c72690c257"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "6ee48cf53e3e3c9e322b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:25.000Z",
+  "last_attempt_at": "2026-11-13T05:08:17+00:00",
+  "title": "Progress from our Frontier Red Team",
+  "published_at": "2025-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team",
+  "description": "What we've learned about the trajectory of national security risks from frontier AI models, and best practices for evaluating those risks.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2501.16466"
+  ],
+  "language": "en",
+  "content_hash": "8300603ff74c5692da91178a0f380d50906580dce067fa668cfaf93dcf2551e4",
+  "word_count": 1713,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "protein",
+      "wet-lab"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team",
+  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:18+00:00",
+  "content_updated_at": "2026-11-13T05:08:18+00:00",
+  "path": "articles/anthropic/2025/6ee48cf53e3e3c9e322b"
+}

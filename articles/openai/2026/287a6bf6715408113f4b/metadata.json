@@ -1,0 +1,53 @@
+{
+  "id": "287a6bf6715408113f4b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:28.758Z",
+  "title": "Reasoning models struggle to control their chains of thought, and that’s good",
+  "published_at": "2026-03-05",
+  "last_attempt_at": "2026-11-13T05:05:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+  "description": "OpenAI introduces CoT-Control and finds reasoning models struggle to control their chains of thought, reinforcing monitorability as an AI safety safeguard.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/abs/2603.05706",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "49909b0a6711a26508a5bbdebb1c6d05763321914f4fc6406ee1fa7a75ba0b94",
+  "word_count": 1133,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "post-training",
+      "agent",
+      "benchmark",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+  "last_checked_at": "2026-11-13T05:05:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:20+00:00",
+  "content_updated_at": "2026-11-13T05:05:20+00:00",
+  "path": "articles/openai/2026/287a6bf6715408113f4b",
+  "feed_published_at": "2026-03-05"
+}

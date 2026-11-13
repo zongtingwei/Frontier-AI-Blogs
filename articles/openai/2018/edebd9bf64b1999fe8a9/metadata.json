@@ -1,0 +1,47 @@
+{
+  "id": "edebd9bf64b1999fe8a9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/variational-option-discovery-algorithms",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:06:11.618Z",
+  "title": "Variational option discovery algorithms",
+  "published_at": "2018-07-26",
+  "last_attempt_at": "2026-11-13T05:13:11+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/variational-option-discovery-algorithms",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1807.10299",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7e0f13e248f5d786e5df975e56dc6a2ffe4b8a1250eaeb9611f7f8092780912b",
+  "word_count": 177,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/variational-option-discovery-algorithms",
+  "last_checked_at": "2026-11-13T05:13:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:14+00:00",
+  "content_updated_at": "2026-11-13T05:13:14+00:00",
+  "path": "articles/openai/2018/edebd9bf64b1999fe8a9",
+  "feed_published_at": "2018-07-26"
+}

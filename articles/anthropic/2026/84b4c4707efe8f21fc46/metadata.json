@@ -1,0 +1,46 @@
+{
+  "id": "84b4c4707efe8f21fc46",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:04+00:00",
+  "title": "IDC brings Quanta into Claude and adopts Claude across the company",
+  "published_at": "2026-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+  "description": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "423500177ed3a9a83f827ebc4b472797e7dfd3080cc4fb57af3d973c9ecb4144",
+  "word_count": 916,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+  "last_checked_at": "2026-11-13T05:09:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:05+00:00",
+  "content_updated_at": "2026-11-13T05:09:05+00:00",
+  "path": "articles/anthropic/2026/84b4c4707efe8f21fc46"
+}

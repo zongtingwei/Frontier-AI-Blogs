@@ -1,0 +1,52 @@
+{
+  "id": "1ae41af387a9ae9436bf",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-openai-frontier",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:40.494Z",
+  "title": "Introducing OpenAI Frontier",
+  "published_at": "2026-02-05",
+  "last_attempt_at": "2026-11-13T05:04:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-openai-frontier",
+  "description": "OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "464bec031d718f544b97a0141fcba2acce2a2657cfa706093223c75105188b60",
+  "word_count": 1494,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-openai-frontier",
+  "last_checked_at": "2026-11-13T05:04:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:46+00:00",
+  "content_updated_at": "2026-11-13T05:04:46+00:00",
+  "path": "articles/openai/2026/1ae41af387a9ae9436bf",
+  "feed_published_at": "2026-02-05"
+}

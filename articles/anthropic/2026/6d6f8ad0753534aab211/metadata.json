@@ -1,0 +1,62 @@
+{
+  "id": "6d6f8ad0753534aab211",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15",
+  "title": "How the Claude Code team does code review",
+  "last_attempt_at": "2026-11-13T05:08:13+00:00",
+  "published_at": "2026-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+  "description": "How do you review code at the volume agents produce it? On the Claude Code team, once we had high coverage and deep reviews, we started optimizing for the minimum amount of human review time that doesn't raise reverts or incidents.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Addy Osmani"
+    },
+    {
+      "@type": "Person",
+      "name": "Morgan Westlee Lunt"
+    },
+    {
+      "@type": "Person",
+      "name": "Qing Wang"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "542cfec8d2fb023d264bc204330a86f08bd0eaa8b2ab3bfcd024264bee6df719",
+  "word_count": 3153,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+  "last_checked_at": "2026-11-13T05:08:14+00:00",
+  "last_error": null,
+  "etag": "W/\"1d6960e4a1f6919828fdd0d912516f13\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:14+00:00",
+  "content_updated_at": "2026-11-13T05:08:14+00:00",
+  "path": "articles/anthropic/2026/6d6f8ad0753534aab211"
+}

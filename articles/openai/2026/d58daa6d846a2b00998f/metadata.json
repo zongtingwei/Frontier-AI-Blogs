@@ -1,0 +1,39 @@
+{
+  "id": "d58daa6d846a2b00998f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-08T16:03:17.741Z",
+  "title": "Powering Product Discovery in ChatGPT",
+  "published_at": "2026-03-24",
+  "last_attempt_at": "2026-11-13T05:12:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+  "description": "ChatGPT introduces richer, visually immersive shopping powered by the Agentic Commerce Protocol, enabling product discovery, side-by-side comparisons, and merchant integration.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0daa2cfd665fe8fa2663b92366c28d95b3d1a0efc6177272c5619631ba3b3a19",
+  "word_count": 849,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+  "last_checked_at": "2026-11-13T05:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:12+00:00",
+  "content_updated_at": "2026-11-13T05:12:12+00:00",
+  "path": "articles/openai/2026/d58daa6d846a2b00998f",
+  "feed_published_at": "2026-03-24"
+}

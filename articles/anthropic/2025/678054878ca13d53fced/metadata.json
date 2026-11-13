@@ -1,0 +1,53 @@
+{
+  "id": "678054878ca13d53fced",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:26:39.000Z",
+  "title": "Effective harnesses for long-running agents",
+  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "published_at": "2025-11-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+  "description": "How an initializer agent and an incremental coding agent help the Claude Agent SDK make steady progress across many context windows.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/claude-quickstarts/tree/main/autonomous-coding"
+  ],
+  "language": "en",
+  "content_hash": "288e58c789c3f9be7f32ca37e381f456b9544def9dd243e04ddfc60f5d52b084",
+  "word_count": 1637,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:59+00:00",
+  "content_updated_at": "2026-11-13T05:07:59+00:00",
+  "path": "articles/anthropic/2025/678054878ca13d53fced"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "b148f67806152803c5ee",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-3-apps",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-06-03T18:57:41.174Z",
+  "title": "GPT‑3 powers the next generation of apps",
+  "published_at": "2021-03-25",
+  "last_attempt_at": "2026-11-13T05:10:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-3-apps",
+  "description": "Over 300 applications are delivering GPT-3–powered search, conversation, text completion, and other advanced AI features through our API.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9a5166dfda0b4f32419bd67463f6752972ff6c752d8c9cf276f755d41a2d5910",
+  "word_count": 1332,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "spreadsheet",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-3-apps",
+  "last_checked_at": "2026-11-13T05:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:50+00:00",
+  "content_updated_at": "2026-11-13T05:10:50+00:00",
+  "path": "articles/openai/2021/b148f67806152803c5ee",
+  "feed_published_at": "2021-03-25"
+}

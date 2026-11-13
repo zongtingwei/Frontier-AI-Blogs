@@ -1,0 +1,46 @@
+{
+  "id": "45d6a2b79938283a07ca",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/legalon-halves-codex-costs",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:14.835Z",
+  "title": "LegalOn halves Codex costs while maintaining development speed",
+  "published_at": "2026-10-08",
+  "last_attempt_at": "2026-11-13T05:06:35+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/legalon-halves-codex-costs",
+  "description": "LegalOn cut estimated daily Codex costs by 65% while maintaining development speed. It matched Astra, Sol, and Luna to tasks and managed budgets strategically.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "32c6bf7a5669118a23cc2b336e24c49d59a3e446c1b08180bd6800d37a4d3feb",
+  "word_count": 1147,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/legalon-halves-codex-costs",
+  "last_checked_at": "2026-11-13T05:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:36+00:00",
+  "content_updated_at": "2026-11-13T05:06:36+00:00",
+  "path": "articles/openai/2026/45d6a2b79938283a07ca",
+  "feed_published_at": "2026-10-08"
+}

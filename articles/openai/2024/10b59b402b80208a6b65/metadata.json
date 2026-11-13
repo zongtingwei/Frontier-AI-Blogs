@@ -1,0 +1,55 @@
+{
+  "id": "10b59b402b80208a6b65",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-swe-bench-verified",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:10:34.922Z",
+  "title": "Introducing SWE-bench Verified",
+  "published_at": "2024-08-13",
+  "last_attempt_at": "2026-11-13T05:04:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-swe-bench-verified",
+  "description": "We’re releasing a human-validated subset of SWE-bench that more reliably evaluates AI models’ ability to solve real-world software issues.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/introducing-swe-bench-verified/swe-b-annotation-instructions.pdf",
+    "https://github.com/openai",
+    "https://github.com/princeton-nlp/SWE-bench/tree/main/docs/20240627_docker",
+    "https://github.com/scikit-learn/scikit-learn/issues/14501",
+    "https://github.com/scikit-learn/scikit-learn/pull/14520",
+    "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified"
+  ],
+  "language": "en-US",
+  "content_hash": "ee87bb2a00e509a6d0ada95353fdc1413e75c42f5d8e262f69e184ddf0245373",
+  "word_count": 2712,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-swe-bench-verified",
+  "last_checked_at": "2026-11-13T05:04:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:24+00:00",
+  "content_updated_at": "2026-11-13T05:04:24+00:00",
+  "path": "articles/openai/2024/10b59b402b80208a6b65",
+  "feed_published_at": "2024-08-13"
+}

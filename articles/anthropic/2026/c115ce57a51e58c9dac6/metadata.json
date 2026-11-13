@@ -1,0 +1,41 @@
+{
+  "id": "c115ce57a51e58c9dac6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:24+00:00",
+  "title": "Claude now works with Google Docs, Sheets, and Slides",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+  "description": "With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "20b295386d1bc2c0c4d1cd00e9885fbe30e80e29b41b4de3141ea41fee1e6496",
+  "word_count": 718,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+  "last_checked_at": "2026-11-13T05:11:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:25+00:00",
+  "content_updated_at": "2026-11-13T05:11:25+00:00",
+  "path": "articles/anthropic/2026/c115ce57a51e58c9dac6"
+}

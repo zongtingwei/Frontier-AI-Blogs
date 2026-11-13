@@ -1,0 +1,49 @@
+{
+  "id": "97222a7cf729db25b226",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:31.000Z",
+  "last_attempt_at": "2026-11-13T05:09:48+00:00",
+  "title": "Red teaming language models to reduce harms: methods, scaling behaviors, and lessons learned",
+  "published_at": "2022-08-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned",
+  "description": "Red teaming models across scales shows RLHF models become harder to attack as they grow, with a released dataset of 38,961 attacks.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2209.07858",
+    "https://assets.claude.com/82564d4ec2451b2eed2e0796b7c658fc989f0c1a.pdf"
+  ],
+  "language": "en",
+  "content_hash": "332e2b214b9fb2a6952eff3afeeab80e2b5abcc06f023e8fb19578c9ad4451a7",
+  "word_count": 204,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned",
+  "last_checked_at": "2026-11-13T05:09:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:49+00:00",
+  "content_updated_at": "2026-11-13T05:09:49+00:00",
+  "path": "articles/anthropic/2022/97222a7cf729db25b226"
+}

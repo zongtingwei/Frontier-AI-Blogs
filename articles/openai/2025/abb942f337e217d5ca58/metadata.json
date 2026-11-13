@@ -1,0 +1,58 @@
+{
+  "id": "abb942f337e217d5ca58",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:24.663Z",
+  "title": "Introducing Codex",
+  "published_at": "2025-05-16",
+  "last_attempt_at": "2026-11-13T05:10:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-codex",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bdbeb60cb0bb033b68fb8a6eeb2f598f7b3e5a4011b286695f5260c314801130",
+  "word_count": 1971,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-codex",
+  "last_checked_at": "2026-11-13T05:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:36+00:00",
+  "content_updated_at": "2026-11-13T05:10:36+00:00",
+  "path": "articles/openai/2025/abb942f337e217d5ca58",
+  "feed_published_at": "2025-05-16"
+}

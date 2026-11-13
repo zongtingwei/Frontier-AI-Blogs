@@ -1,0 +1,45 @@
+{
+  "id": "69e481323262afa1b521",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T14:03:17.863Z",
+  "title": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC",
+  "published_at": "2026-07-21",
+  "last_attempt_at": "2026-11-13T05:08:03+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
+  "description": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC, bringing global leadership in finance, technology, and governance.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "35b778595ef7c32b5859ab6937ec82ea274d1e06b6ad0bee5a817add3301a841",
+  "word_count": 650,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
+  "last_checked_at": "2026-11-13T05:08:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:05+00:00",
+  "content_updated_at": "2026-11-13T05:08:05+00:00",
+  "path": "articles/openai/2026/69e481323262afa1b521",
+  "feed_published_at": "2026-07-21"
+}

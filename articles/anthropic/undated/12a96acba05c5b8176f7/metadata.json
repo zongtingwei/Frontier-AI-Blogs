@@ -1,0 +1,47 @@
+{
+  "id": "12a96acba05c5b8176f7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/gumroad",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:25+00:00",
+  "title": "Gumroad’s customer support team ships code with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/gumroad",
+  "description": "Gumroad shipped 300% more features to production. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "55095ce314281b8e5f8e4f0a6cc2143cede48b31a21a3562d24d627b46f337b2",
+  "word_count": 852,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/gumroad",
+  "last_checked_at": "2026-11-13T05:04:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:27+00:00",
+  "content_updated_at": "2026-11-13T05:04:27+00:00",
+  "path": "articles/anthropic/undated/12a96acba05c5b8176f7"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "1788dc6f8f5e431e6cf8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:35+00:00",
+  "title": "Building AI agents for healthcare and life sciences",
+  "published_at": "2025-10-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences",
+  "description": "AI agents are delivering measurable results in healthcare and life sciences while navigating the industry's unique regulatory complexity and safety standards. Here's how.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8d4aa2d9837703b185bc4c6022d68c3df5acc69edf9610b52aa5c211273ffd55",
+  "word_count": 1998,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "workflow",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "drug development",
+      "life sciences",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences",
+  "last_checked_at": "2026-11-13T05:04:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:37+00:00",
+  "content_updated_at": "2026-11-13T05:04:37+00:00",
+  "path": "articles/anthropic/2025/1788dc6f8f5e431e6cf8"
+}

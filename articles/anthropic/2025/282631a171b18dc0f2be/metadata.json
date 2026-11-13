@@ -1,0 +1,47 @@
+{
+  "id": "282631a171b18dc0f2be",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-legal",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:16+00:00",
+  "title": "How Anthropic's legal team cut review times from days to hours with Claude",
+  "published_at": "2025-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-legal",
+  "description": "Marketers spend hours creating ad variations and refreshing copy across platforms. Learn how Anthropic's growth team uses Claude Code to cut ad creation from 30 minutes to 30 seconds—no coding required.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f2b2d60e4c05340b8201a241bb73e70d6b79a99ad92d73c413fd8ab74301eca2",
+  "word_count": 1455,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-legal",
+  "last_checked_at": "2026-11-13T05:05:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:18+00:00",
+  "content_updated_at": "2026-11-13T05:05:18+00:00",
+  "path": "articles/anthropic/2025/282631a171b18dc0f2be"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "5838a1fb2a7322c084d7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/genmab",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:11:07.747Z",
+  "title": "Genmab launches “AI Everywhere”",
+  "published_at": "2024-09-19",
+  "last_attempt_at": "2026-11-13T05:07:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/genmab",
+  "description": "Genmab embraces ChatGPT Enterprise, supported by OpenAI’s commitment to security and privacy",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bf1c90b493844d098950aab07c300ac60882464d4c991c929531ce1cd1ea50d8",
+  "word_count": 794,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "antibody",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/genmab",
+  "last_checked_at": "2026-11-13T05:07:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:23+00:00",
+  "content_updated_at": "2026-11-13T05:07:23+00:00",
+  "path": "articles/openai/2024/5838a1fb2a7322c084d7",
+  "feed_published_at": "2024-09-19"
+}

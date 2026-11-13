@@ -1,0 +1,50 @@
+# ChatGPT for customer success teams
+
+Source: https://openai.com/academy/customer-success
+
+# ChatGPT for customer success teams
+
+Manage accounts, improve communication, and drive better customer outcomes.
+
+Customer success work blends relationship management with operational follow-through—onboarding, adoption, troubleshooting, renewals, and cross-functional coordination. The challenge is often the overhead including pulling context from calls and tickets, turning notes into plans, writing clear follow-ups, and keeping everyone aligned on next steps.
+
+ChatGPT helps reduce that overhead by turning scattered inputs into clear, structured outputs so teams can focus more on customers and less on coordination.
+
+- **Turns scattered customer context into a clear plan.** CSMs often have the information—they just don’t have it in one place. ChatGPT can synthesize notes, emails, and product signals into a simple view of goals, current state, risks, and a concrete action plan you can share internally and with the customer.
+- **Makes customer communication clearer and easier to act on.** Follow-ups, escalations, and QBR narratives need to be concise, accurate, and aligned to outcomes. ChatGPT can draft structured first-pass messaging that clearly outlines what was discussed, what’s recommended, and what happens next—so you spend time validating, not formatting.
+- **Run a steadier operating cadence across accounts.** Work like onboarding, health checks, and renewals repeats across accounts. ChatGPT helps standardize templates and outputs so customers get a more consistent experience and internal teams know what to expect.
+
+| **Area** | **Common scenarios** | **What ChatGPT can produce** | 
+|---|---|---|
+| Onboarding and launch | Plan kickoffs, define success criteria, and coordinate implementation. | Onboarding plans, workback schedules, success metrics, and owner mapping. | 
+| Adoption and enablement | Educate customers, run training, and follow up on usage. | Enablement summaries, training agendas, step-by-step guides, and FAQs. | 
+| Account health and risk | Monitor account health, flag risks, and update stakeholders. | Health summaries, risk registers, mitigation plans, and targeted outreach. | 
+| Meeting prep and follow-up | Prepare QBRs/EBRs, clean up notes, and send recaps. | Briefs, agendas, call summaries, action items, and follow-up messages. | 
+| Cross-functional coordination | Manage escalations and align with product and support. | Escalation write-ups, decision logs, internal status updates, and owner tracking. | 
+| Renewals and expansion | Manage renewals and identify growth opportunities. | Renewal plans, value summaries, expansion angles, and stakeholder mapping. | 
+| Voice of customer | Collect feedback, analyze themes, and prioritize requests. | Theme analysis, VOC summaries, impact framing, and request write-ups. | 
+
+Deep research and connected sources are most effective when they help you build a complete picture of the account and turn it into clear communication. Use them to combine inputs like product usage, past conversations, stakeholder context, and recent developments into a single, structured view before a renewal, escalation, or executive check-in.
+
+It’s also especially useful for content creation in the flow of work: turning meeting notes into recaps, adapting updates for different audiences, and drafting success plans or renewal summaries.
+
+The best results come when teams use both sides of the tool—research to understand what’s happening in the account, and content creation to communicate it clearly and move the relationship forward.
+
+| **Feature**  | **How customer success teams use it** | 
+|---|---|
+| [**Projects**](https://openai.com/academy/projects/): Keep multi-step work organized over time. | Keep everything for a strategic account in one place, including success plans, renewal prep, meeting notes, and open risks. Build a workspace for onboarding a new customer with milestones, stakeholder context, and enablement materials. Track an at-risk account over time with product feedback, support themes, action plans, and internal updates. Create a shared hub for cross-functional account work across success, sales, support, and product. | 
+| [**Skills**](https://openai.com/academy/skills/): Standardize work you do repeatedly. | Turn raw call notes into a clean recap with decisions, action items, and owners. Summarize product feedback across meetings so teams can quickly spot recurring themes. Pull out renewal risks, expansion signals, or adoption blockers from account notes and transcripts. Convert scattered account updates into a structured status summary for internal handoffs or leadership reviews. | 
+| [**Data analysis**](https://openai.com/academy/data-analysis/): Spot patterns, surface risks early, and turn spreadsheets or raw data into decisions. | Look at usage and engagement patterns to understand which accounts may need support sooner. Identify where onboarding is going smoothly and where customers tend to stall. Review trends across renewals, churn reasons, or support issues to find the biggest drivers of customer outcomes. Compare adoption signals across accounts to prioritize outreach and success efforts more effectively. | 
+| [**Apps or files**](https://openai.com/academy/working-with-files/): Bring in internal context. | Build a unified account view across tools. Turn transcripts from customer conversations into actionable follow-ups. Summarize customer email threads into a clean decision brief. | 
+| [**Deep research or search**](https://openai.com/academy/research/): Bring in external context. | Write an account intelligence briefing before a QBR. Draft competitive positioning before a renewal. Diagnosing churn risk based on external market signals. | 
+| [**Image generation**](https://openai.com/academy/image-generation/): Create and refine visual content to make materials more engaging. | Create simple visuals to explain adoption progress, success plans, or account health in internal reviews. Generate polished graphics for customer presentations, business reviews, or enablement materials. Mock up lightweight diagrams that help illustrate a workflow, rollout plan, or stakeholder journey. Produce visual aids for training, onboarding sessions, or internal playbooks used by the success team. | 
+
+For customer success leaders, impact often shows up first in the team’s operating rhythm—faster follow-ups, more consistent recaps, stronger renewal and risk summaries, and less time spent stitching together context.
+
+Over time, this translates into measurable outcomes such as faster turnaround times on customer communications, earlier identification of churn risk and expansion opportunities, improved account documentation, and more consistent execution across the team.
+
+## Continue learning with OpenAI Academy
+
+## Keep reading
+
+[View all](https://openai.com/news/)

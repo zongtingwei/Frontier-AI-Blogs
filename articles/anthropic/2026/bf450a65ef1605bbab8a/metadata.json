@@ -1,0 +1,45 @@
+{
+  "id": "bf450a65ef1605bbab8a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:20+00:00",
+  "title": "Claude Tag now supports personal connectors in channels",
+  "published_at": "2026-09-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
+  "description": "Claude Tag can now use your connectors for requests you make in a channel. Nobody else can use them, and you're in control of how to present the output. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c66ce4ef603511ab5ea3e66a7d7b44b47ab91d4e2915eb79a8db5f0d84dbe049",
+  "word_count": 658,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
+  "last_checked_at": "2026-11-13T05:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:21+00:00",
+  "content_updated_at": "2026-11-13T05:11:21+00:00",
+  "path": "articles/anthropic/2026/bf450a65ef1605bbab8a"
+}

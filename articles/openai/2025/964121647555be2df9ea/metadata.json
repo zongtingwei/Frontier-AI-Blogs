@@ -1,0 +1,63 @@
+{
+  "id": "964121647555be2df9ea",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-gpt-5-for-developers",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:47.957Z",
+  "title": "Introducing GPT‑5 for developers",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:09:46+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-5-for-developers",
+  "description": "Introducing GPT-5 in our API platform—offering high reasoning performance, new controls for devs, and best-in-class results on real coding tasks.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2305.14251",
+    "https://arxiv.org/abs/2403.18802",
+    "https://arxiv.org/abs/2406.18521",
+    "https://arxiv.org/abs/2501.17399",
+    "https://arxiv.org/pdf/2307.08689",
+    "https://arxiv.org/pdf/2506.07982",
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/openai/BrowseCompLongContext",
+    "https://huggingface.co/datasets/openai/mrcr"
+  ],
+  "language": "en-US",
+  "content_hash": "ddef7c057e3cf14ac3aed8088a208438773952bc9c127e8b13590646b4f61f9c",
+  "word_count": 3265,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "reinforcement learning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-gpt-5-for-developers",
+  "last_checked_at": "2026-11-13T05:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:48+00:00",
+  "content_updated_at": "2026-11-13T05:09:48+00:00",
+  "path": "articles/openai/2025/964121647555be2df9ea",
+  "feed_published_at": "2025-08-07"
+}

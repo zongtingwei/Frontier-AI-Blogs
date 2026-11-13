@@ -1,0 +1,51 @@
+{
+  "id": "d481cd87ba49c2ba4153",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:10:28.000Z",
+  "last_attempt_at": "2026-11-13T05:12:07+00:00",
+  "title": "Prompt engineering for business performance",
+  "published_at": "2024-02-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
+  "description": "Prompt engineering techniques that raised a Fortune 500 company's chat assistant accuracy by 20%, from few-shot examples to prompt chaining.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "567ab9fabab7a6b753df22e409b7bc5c74878129a133f469a43fb2ecbfa66562",
+  "word_count": 1397,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
+  "last_checked_at": "2026-11-13T05:12:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:08+00:00",
+  "content_updated_at": "2026-11-13T05:12:08+00:00",
+  "path": "articles/anthropic/2024/d481cd87ba49c2ba4153"
+}

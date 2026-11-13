@@ -1,0 +1,39 @@
+{
+  "id": "5a81a35f01891896cff8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/ben-bernanke",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:39.000Z",
+  "last_attempt_at": "2026-11-13T05:07:25+00:00",
+  "title": "Ben Bernanke appointed to Anthropic’s Long-Term Benefit Trust ",
+  "published_at": "2026-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/ben-bernanke",
+  "description": "Former Federal Reserve Chair Ben Bernanke has been appointed to Anthropic's Long-Term Benefit Trust, bringing expertise on AI's economic impacts.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "eff53e451de1092b066937b37602e18926bfa1ced1eedb8c3d963b02b005da17",
+  "word_count": 559,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/ben-bernanke",
+  "last_checked_at": "2026-11-13T05:07:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:26+00:00",
+  "content_updated_at": "2026-11-13T05:07:26+00:00",
+  "path": "articles/anthropic/2026/5a81a35f01891896cff8"
+}

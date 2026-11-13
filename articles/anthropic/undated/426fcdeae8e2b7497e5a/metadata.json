@@ -1,0 +1,44 @@
+{
+  "id": "426fcdeae8e2b7497e5a",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "27c989cd461e9f970f248b86ddba4c9ac0183c33519e598fb689c44871b16b42",
+  "word_count": 21412,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_error": null,
+  "etag": "\"90478a5414b669dc874555ff557d1e13-2\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:38 GMT",
+  "first_archived_at": "2026-11-13T05:06:32+00:00",
+  "content_updated_at": "2026-11-13T05:06:32+00:00",
+  "path": "articles/anthropic/undated/426fcdeae8e2b7497e5a",
+  "feed_updated_at": "2024-05-21T00:00:00+00:00"
+}

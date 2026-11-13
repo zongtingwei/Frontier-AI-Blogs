@@ -1,0 +1,45 @@
+{
+  "id": "dfb06c3eab32e7183fe3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/bunq",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:35+00:00",
+  "title": "bunq builds intelligent banking assistant Finn with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/bunq",
+  "description": "bunq automates about 80% of support tickets. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "cd92f404035883082282ec42373645fb20014db647b33ce75e00dc5118d26c8c",
+  "word_count": 793,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/bunq",
+  "last_checked_at": "2026-11-13T05:12:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:36+00:00",
+  "content_updated_at": "2026-11-13T05:12:36+00:00",
+  "path": "articles/anthropic/undated/dfb06c3eab32e7183fe3"
+}

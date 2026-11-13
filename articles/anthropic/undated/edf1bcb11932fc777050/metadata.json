@@ -1,0 +1,45 @@
+{
+  "id": "edf1bcb11932fc777050",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/rakuten-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:12+00:00",
+  "title": "Inside Rakuten’s plan to turn every employee into a builder with Claude Managed Agents",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/rakuten-qa",
+  "description": "Rakuten ships major releases every two weeks with agents. Read the case study to see how they build with Claude Managed Agents.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "cc9f6295a7f84039d6ca8cf5e98fbef1ceec51e8ba68dae3d2ad0a11c1352b65",
+  "word_count": 1379,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/rakuten-qa",
+  "last_checked_at": "2026-11-13T05:13:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:13+00:00",
+  "content_updated_at": "2026-11-13T05:13:13+00:00",
+  "path": "articles/anthropic/undated/edf1bcb11932fc777050"
+}

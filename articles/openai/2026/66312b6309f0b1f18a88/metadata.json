@@ -1,0 +1,53 @@
+{
+  "id": "66312b6309f0b1f18a88",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/nvidia",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:40.079Z",
+  "title": "How NVIDIA engineers and researchers build with Codex",
+  "published_at": "2026-05-12",
+  "last_attempt_at": "2026-11-13T05:07:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/nvidia",
+  "description": "Teams use Codex with GPT-5.5 to ship production systems and turn research ideas into runnable experiments.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "deb908ceeff1139e2d38dd1a13ce59e4ea7936e64d88cb7b1d787b67e23039ff",
+  "word_count": 632,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/nvidia",
+  "last_checked_at": "2026-11-13T05:07:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:57+00:00",
+  "content_updated_at": "2026-11-13T05:07:57+00:00",
+  "path": "articles/openai/2026/66312b6309f0b1f18a88",
+  "feed_published_at": "2026-05-12"
+}

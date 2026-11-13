@@ -1,0 +1,46 @@
+{
+  "id": "fb121103dc704c8c7824",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:42+00:00",
+  "title": "Multi-agent coordination patterns: Five approaches and when to use them",
+  "published_at": "2026-04-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+  "description": "Five multi-agent coordination patterns, their trade-offs, and when to evolve from one to another.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "bbb0e5b49aa7e492dcd6d6a12d02bb31b5f10ce69de8b9f3c64eba7933b9212b",
+  "word_count": 2690,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+  "last_checked_at": "2026-11-13T05:13:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:43+00:00",
+  "content_updated_at": "2026-11-13T05:13:43+00:00",
+  "path": "articles/anthropic/2026/fb121103dc704c8c7824"
+}

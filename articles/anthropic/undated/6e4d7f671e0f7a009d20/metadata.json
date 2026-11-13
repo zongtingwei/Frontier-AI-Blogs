@@ -1,0 +1,55 @@
+{
+  "id": "6e4d7f671e0f7a009d20",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/august-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - August 2024",
+  "last_attempt_at": "2026-11-13T05:08:15+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/august-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2401.06102",
+    "https://arxiv.org/abs/2403.10949",
+    "https://arxiv.org/abs/2404.16014",
+    "https://arxiv.org/abs/2407.14435",
+    "https://cdn.openai.com/papers/sparse-autoencoders.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e6b7fa63b34dc2ced0f47b71d39eba9647f15f5a4bb4f06583470e48eb6b2c32",
+  "word_count": 3368,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability",
+      "context",
+      "recursive self-improvement"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/august-update/index.html",
+  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_error": null,
+  "etag": "W/\"5390ee2104d1be36b7995bae0d323848\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:28 GMT",
+  "first_archived_at": "2026-11-13T05:08:16+00:00",
+  "content_updated_at": "2026-11-13T05:08:16+00:00",
+  "path": "articles/anthropic/undated/6e4d7f671e0f7a009d20",
+  "feed_updated_at": "2024-09-06T00:00:00+00:00"
+}

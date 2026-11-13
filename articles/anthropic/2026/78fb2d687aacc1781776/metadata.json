@@ -1,0 +1,46 @@
+{
+  "id": "78fb2d687aacc1781776",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:36+00:00",
+  "title": "Claude in Chrome is generally available ",
+  "published_at": "2026-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
+  "description": "Claude in Chrome is now available on every paid plan and can work through browser tasks without approving each step, with a safety check on every action. Here's how we tested it against prompt injection.",
+  "author": null,
+  "resources": [
+    "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf#page=76.73"
+  ],
+  "language": "en",
+  "content_hash": "822da07e9b9e836178d96a5700880ff3304cc0361732086f9022254c2844ad41",
+  "word_count": 1034,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
+  "last_checked_at": "2026-11-13T05:08:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:37+00:00",
+  "content_updated_at": "2026-11-13T05:08:37+00:00",
+  "path": "articles/anthropic/2026/78fb2d687aacc1781776"
+}

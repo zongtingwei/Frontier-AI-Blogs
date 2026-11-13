@@ -1,0 +1,54 @@
+{
+  "id": "4f322e0f26962a2f6360",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/financial-services",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T08:17:14.840Z",
+  "title": "Financial services",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/financial-services",
+  "description": "Explore AI resources for financial services, including prompt packs, GPTs, guides, and tools to help institutions deploy and scale AI securely.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf",
+    "https://cdn.openai.com/business-guides-and-resources/from-experiments-to-deployments_whitepaper_11-25.pdf",
+    "https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf",
+    "https://cdn.openai.com/pdf/ae250928-4029-4f26-9e23-afac1fcee14c/staying-ahead-in-the-age-of-ai.pdf",
+    "https://cdn.openai.com/pdf/b96a6047-53b2-43bd-85b9-44885cf4007a%20/chatgpt-enterprise-prompt-pack-for-financial-services.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "66024da35b7d2b0b602001b95a015426cb334ede5ddc930d2549013754e50d96",
+  "word_count": 188,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/financial-services",
+  "last_checked_at": "2026-11-13T05:15:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:24+00:00",
+  "content_updated_at": "2026-11-13T05:15:24+00:00",
+  "path": "articles/openai/2026/4f322e0f26962a2f6360"
+}

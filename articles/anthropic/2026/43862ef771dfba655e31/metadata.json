@@ -1,0 +1,76 @@
+{
+  "id": "43862ef771dfba655e31",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/provable-inference",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09T09:39:55.000Z",
+  "title": "Progress on provable inference for large language models",
+  "last_attempt_at": "2026-11-13T05:06:29+00:00",
+  "published_at": "2026-11-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-09",
+  "canonical_url": "https://www.anthropic.com/research/provable-inference",
+  "description": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2004.07213",
+    "https://arxiv.org/abs/2210.08674",
+    "https://arxiv.org/abs/2307.03718",
+    "https://arxiv.org/abs/2402.08797",
+    "https://arxiv.org/abs/2404.16109",
+    "https://arxiv.org/abs/2410.20247",
+    "https://arxiv.org/abs/2504.04715",
+    "https://arxiv.org/abs/2506.15867",
+    "https://arxiv.org/abs/2507.07031",
+    "https://arxiv.org/abs/2507.15916",
+    "https://arxiv.org/abs/2511.02620",
+    "https://arxiv.org/abs/2511.20621",
+    "https://ddkang.github.io/papers/2024/zkml-eurosys.pdf",
+    "https://eprint.iacr.org/2025/1184.pdf",
+    "https://github.com/JamesPetrie/VerInf",
+    "https://github.com/anthropics/FlashProve",
+    "https://github.com/anthropics/FlashProve/blob/main/lean/STATEMENTS.html",
+    "https://github.com/anthropics/FlashProve/blob/main/paper/paper.pdf",
+    "https://github.com/anthropics/FlashProve/tree/main/lean",
+    "https://github.com/anthropics/FlashProve/tree/main/prover",
+    "https://github.com/anthropics/FlashProve/tree/main/tools/lean-verify",
+    "https://github.com/anthropics/FlashProve/tree/main/verifier",
+    "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "https://proceedings.neurips.cc/paper_files/paper/2017/file/6048ff4e8cb07aa60b6777b6f7384d52-Paper.pdf"
+  ],
+  "language": "en",
+  "content_hash": "8c00ff2050a11820224c212aba75162950ca07f3024a55d8ac14a10d2b31be9e",
+  "word_count": 4538,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/provable-inference",
+  "last_checked_at": "2026-11-13T05:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:30+00:00",
+  "content_updated_at": "2026-11-13T05:06:30+00:00",
+  "path": "articles/anthropic/2026/43862ef771dfba655e31"
+}

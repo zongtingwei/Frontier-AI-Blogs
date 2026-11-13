@@ -1,0 +1,54 @@
+{
+  "id": "620341b6212c2365ae58",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/subliminal-learning",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Subliminal Learning: Language Models Transmit Behavioral Traits via Hidden Signals in Data",
+  "last_attempt_at": "2026-11-13T05:16:24+00:00",
+  "published_at": "2025-07-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/subliminal-learning",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/1503.02531",
+    "https://arxiv.org/abs/1805.04770",
+    "https://arxiv.org/abs/2212.10560",
+    "https://arxiv.org/abs/2412.14093",
+    "https://arxiv.org/abs/2412.16339",
+    "https://arxiv.org/abs/2507.14805",
+    "https://github.com/MinhxLe/subliminal-learning",
+    "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf#page=74"
+  ],
+  "language": "en",
+  "content_hash": "f383b64794b04bae0e1c92fd92de2c480e852091541e7531f0120a3c7a987f4a",
+  "word_count": 963,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/subliminal-learning",
+  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:44+00:00",
+  "content_updated_at": "2026-11-13T05:07:44+00:00",
+  "path": "articles/anthropic/2025/620341b6212c2365ae58",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

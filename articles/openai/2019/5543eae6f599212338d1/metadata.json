@@ -1,0 +1,55 @@
+{
+  "id": "5543eae6f599212338d1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/neural-mmo",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-20T22:46:46.854Z",
+  "title": "Neural MMO: A massively multiagent game environment",
+  "published_at": "2019-03-04",
+  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/neural-mmo",
+  "description": "We’re releasing a Neural MMO, a massively multiagent game environment for reinforcement learning agents. Our platform supports a large, variable number of agents within a persistent and open-ended task. The inclusion of many agents and species leads to better exploration, divergent niche formation, and greater overall competence.",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/abs/1903.00784",
+    "https://arxiv.org/abs/1207.4708",
+    "https://arxiv.org/abs/1709.04511",
+    "https://arxiv.org/abs/1712.00600",
+    "https://arxiv.org/abs/1812.07019",
+    "https://arxiv.org/abs/1902.00506",
+    "https://github.com/jsuarez5341/neural-mmo-client",
+    "https://github.com/openai",
+    "https://github.com/openai/neural-mmo"
+  ],
+  "language": "en-US",
+  "content_hash": "146d01288c43f5511f414fe784bbb4cbd0decf530142c4a1bb368f002880c361",
+  "word_count": 1237,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/neural-mmo",
+  "last_checked_at": "2026-11-13T05:07:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:10+00:00",
+  "content_updated_at": "2026-11-13T05:07:10+00:00",
+  "path": "articles/openai/2019/5543eae6f599212338d1",
+  "feed_published_at": "2019-03-04"
+}

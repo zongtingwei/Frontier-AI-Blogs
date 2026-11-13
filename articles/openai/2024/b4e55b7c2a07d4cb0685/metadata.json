@@ -1,0 +1,43 @@
+{
+  "id": "b4e55b7c2a07d4cb0685",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/fine-tuning-gpt-4o-webinar",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/learn-webinars/"
+  ],
+  "sitemap_lastmod": "2026-11-10T21:09:49.430Z",
+  "title": "Fine-tuning GPT‑4o",
+  "published_at": "2024-08-26",
+  "feed_published_at": "2024-08-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:45+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/b4e55b7c2a07d4cb0685",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/fine-tuning-gpt-4o-webinar",
+  "description": "Fine-Tuning GPT-4o Webinar",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-08-26",
+  "content_hash": "294190052863e2f2cbe70e9f693ba7a696cbb442c841bae387229ec80faa1ee6",
+  "word_count": 36,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/fine-tuning-gpt-4o-webinar",
+  "last_checked_at": "2026-11-13T05:17:48+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:48+00:00",
+  "content_updated_at": "2026-11-13T05:17:48+00:00"
+}

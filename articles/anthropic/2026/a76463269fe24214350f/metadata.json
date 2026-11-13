@@ -1,0 +1,53 @@
+{
+  "id": "a76463269fe24214350f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/managed-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-30T15:51:07.000Z",
+  "title": "Scaling Managed Agents: Decoupling the brain from the hands",
+  "last_attempt_at": "2026-11-13T05:10:23+00:00",
+  "published_at": "2026-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-30",
+  "canonical_url": "https://www.anthropic.com/research/managed-agents",
+  "description": "Harnesses encode assumptions that go stale as models improve. See how Managed Agents is built around interfaces that stay stable as harnesses change.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2512.24601"
+  ],
+  "language": "en",
+  "content_hash": "57ca825361a3b86df4b90fd25191fc6b770efa2be67ed3eefdc553fba4606833",
+  "word_count": 2026,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "excel"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/managed-agents",
+  "last_checked_at": "2026-11-13T05:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:25+00:00",
+  "content_updated_at": "2026-11-13T05:10:25+00:00",
+  "path": "articles/anthropic/2026/a76463269fe24214350f"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "0606f63a1fb875903957",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/response-to-nyt-data-demands",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-04T12:53:10.733Z",
+  "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+  "published_at": "2025-06-05",
+  "last_attempt_at": "2026-11-13T05:03:52+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/response-to-nyt-data-demands",
+  "description": "OpenAI is fighting a court order at the demands of The New York Times and plaintiffs, which involves retention of consumer ChatGPT and API user data indefinitely. Learn how we’re working to uphold user privacy, address legal requirements, and stay true to our data protection commitments.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5c97c8d3c7dda155b5cb6861e1270dbbae1811e78599b8c96d5d62b5650ffda8",
+  "word_count": 1289,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/response-to-nyt-data-demands",
+  "last_checked_at": "2026-11-13T05:03:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:55+00:00",
+  "content_updated_at": "2026-11-13T05:03:55+00:00",
+  "path": "articles/openai/2025/0606f63a1fb875903957",
+  "feed_published_at": "2025-06-05"
+}

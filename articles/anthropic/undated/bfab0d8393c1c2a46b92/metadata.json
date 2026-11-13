@@ -1,0 +1,46 @@
+{
+  "id": "bfab0d8393c1c2a46b92",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/sett",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:21+00:00",
+  "title": "Sett scales gaming ad production with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/sett",
+  "description": "Sett cut playable ad production from a week to 75 minutes. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7f84a1ea4e80a19d7b173faf33792008f3b0a30828bbc8f26e5164d0d4e49d7f",
+  "word_count": 843,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/sett",
+  "last_checked_at": "2026-11-13T05:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:22+00:00",
+  "content_updated_at": "2026-11-13T05:11:22+00:00",
+  "path": "articles/anthropic/undated/bfab0d8393c1c2a46b92"
+}

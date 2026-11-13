@@ -1,0 +1,47 @@
+{
+  "id": "65961389283dcb76bda2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/working-at-the-frontier-cursor",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "title": "Working at the frontier: How Cursor knew Claude Fable 5 was ready for the hardest 1% of problems",
+  "published_at": "2026-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/working-at-the-frontier-cursor",
+  "description": "How Anthropic's Claude Fable 5 beat CursorBench and expanded what's possible for Cursor and agentic coding.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f5e3bf7c046b5c29fec2e0a225b7432e08fcd68748894f1ab17b3f4cccc93a00",
+  "word_count": 1177,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/working-at-the-frontier-cursor",
+  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:54+00:00",
+  "content_updated_at": "2026-11-13T05:07:54+00:00",
+  "path": "articles/anthropic/2026/65961389283dcb76bda2"
+}

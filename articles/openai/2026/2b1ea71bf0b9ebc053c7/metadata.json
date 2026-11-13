@@ -1,0 +1,47 @@
+{
+  "id": "2b1ea71bf0b9ebc053c7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/vfl-wolfsburg",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:52.322Z",
+  "title": "VfL Wolfsburg turns ChatGPT into a club-wide capability",
+  "published_at": "2026-03-05",
+  "last_attempt_at": "2026-11-13T05:05:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/vfl-wolfsburg",
+  "description": "By focusing on people, not pilots, the Bundesliga club is scaling efficiency, creativity, and knowledge—without losing its football identity.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "880528d88220b4ea6601b17402d61d9bedd48f1c2828d14ece373487e03a30cf",
+  "word_count": 693,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/vfl-wolfsburg",
+  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:26+00:00",
+  "content_updated_at": "2026-11-13T05:05:26+00:00",
+  "path": "articles/openai/2026/2b1ea71bf0b9ebc053c7",
+  "feed_published_at": "2026-03-05"
+}

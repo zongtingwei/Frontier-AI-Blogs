@@ -1,0 +1,53 @@
+{
+  "id": "ceee0da278a4d968792b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/trustworthy-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:19.000Z",
+  "last_attempt_at": "2026-11-13T05:11:55+00:00",
+  "title": "Trustworthy agents in practice",
+  "published_at": "2026-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/trustworthy-agents",
+  "description": "Five principles for building AI agents that balance autonomy with safety, with defenses spanning the model, harness, tools, and environment.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/43ec7e770925deabc3f0bc1dbf0133769fd03812.pdf"
+  ],
+  "language": "en",
+  "content_hash": "741e5efa6e12b4baf6d3585d78fc4dbb71164e615c06a43c26c690e01b160be9",
+  "word_count": 1939,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/trustworthy-agents",
+  "last_checked_at": "2026-11-13T05:11:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:56+00:00",
+  "content_updated_at": "2026-11-13T05:11:56+00:00",
+  "path": "articles/anthropic/2026/ceee0da278a4d968792b"
+}

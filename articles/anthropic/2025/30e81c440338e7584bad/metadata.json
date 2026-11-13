@@ -1,0 +1,55 @@
+{
+  "id": "30e81c440338e7584bad",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/open-source-circuit-tracing",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T17:55:00.000Z",
+  "last_attempt_at": "2026-11-13T05:05:40+00:00",
+  "title": "Open-sourcing circuit tracing tools",
+  "published_at": "2025-05-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/research/open-source-circuit-tracing",
+  "description": "Our open-source tools generate attribution graphs showing how language models reach decisions.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/safety-research/circuit-tracer",
+    "https://github.com/safety-research/circuit-tracer/blob/main/demos/circuit_tracing_tutorial.ipynb"
+  ],
+  "language": "en",
+  "content_hash": "b8b49501c6a3cc41ef73686b9eaa679cbdb6306db133eaab217841cdbe778f4d",
+  "word_count": 363,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/open-source-circuit-tracing",
+  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "path": "articles/anthropic/2025/30e81c440338e7584bad"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "67b9d6d5f2f5e1969020",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "title": "Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5",
+  "published_at": "2026-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
+  "description": "Why Rakuten thinks Claude Fable 5 is a step change in model intelligence, transforming how long-running work is done. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0070f170f0ccf02a9ca60d6046523aff020ac4112399056f90fd4ba4666dbf6c",
+  "word_count": 1351,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
+  "last_checked_at": "2026-11-13T05:08:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:00+00:00",
+  "content_updated_at": "2026-11-13T05:08:00+00:00",
+  "path": "articles/anthropic/2026/67b9d6d5f2f5e1969020"
+}

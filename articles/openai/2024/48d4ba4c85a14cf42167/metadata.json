@@ -1,0 +1,40 @@
+{
+  "id": "48d4ba4c85a14cf42167",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:43:43.660Z",
+  "title": "Simplifying, stabilizing, and scaling continuous-time consistency models",
+  "published_at": "2024-10-23",
+  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models",
+  "description": "We’ve simplified, stabilized, and scaled continuous-time consistency models, achieving comparable sample quality to leading diffusion models, while using only two sampling steps.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2410.11081",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5bf17f713f290e24c3281fab6236eecb70fb6a980a2c267dc2059aa5e7bd2e94",
+  "word_count": 995,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models",
+  "last_checked_at": "2026-11-13T05:06:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:43+00:00",
+  "content_updated_at": "2026-11-13T05:06:43+00:00",
+  "path": "articles/openai/2024/48d4ba4c85a14cf42167",
+  "feed_published_at": "2024-10-23"
+}

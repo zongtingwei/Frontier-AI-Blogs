@@ -1,0 +1,58 @@
+{
+  "id": "1c93d6c1c7251e5ff843",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:11:33.674Z",
+  "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+  "published_at": "2026-05-20",
+  "last_attempt_at": "2026-11-13T05:04:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+  "description": "An OpenAI model solved the 80-year-old unit distance problem, disproving a major conjecture in discrete geometry and marking a milestone in AI-driven mathematics.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/1625eff6-5ac1-40d8-b1db-5d5cf925de8b/unit-distance-cot.pdf",
+    "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf",
+    "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c87a197a8b704f7c7be9cbd526351fd29829476c66f8a0e3652c81b87e2b9578",
+  "word_count": 1579,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+  "last_checked_at": "2026-11-13T05:04:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:51+00:00",
+  "content_updated_at": "2026-11-13T05:04:51+00:00",
+  "path": "articles/openai/2026/1c93d6c1c7251e5ff843",
+  "feed_published_at": "2026-05-20"
+}

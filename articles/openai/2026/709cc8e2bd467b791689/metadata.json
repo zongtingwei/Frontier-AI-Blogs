@@ -1,0 +1,52 @@
+{
+  "id": "709cc8e2bd467b791689",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/legora",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:16.117Z",
+  "title": "Legora is building the agentic operating system for legal work",
+  "published_at": "2026-10-28",
+  "last_attempt_at": "2026-11-13T05:08:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/legora",
+  "description": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2e560471ca001a797ae0996b7a393adcc90e91e0fb27811a73d0405c6e47e874",
+  "word_count": 1265,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/legora",
+  "last_checked_at": "2026-11-13T05:08:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:22+00:00",
+  "content_updated_at": "2026-11-13T05:08:22+00:00",
+  "path": "articles/openai/2026/709cc8e2bd467b791689",
+  "feed_published_at": "2026-10-28"
+}

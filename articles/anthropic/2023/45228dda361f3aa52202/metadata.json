@@ -1,0 +1,49 @@
+{
+  "id": "45228dda361f3aa52202",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/circuits-updates-may-2023",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:24:26.000Z",
+  "last_attempt_at": "2026-11-13T05:15:18+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/2023/45228dda361f3aa52202",
+  "title": "Circuits Updates — May 2023",
+  "published_at": "2023-05-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/circuits-updates-may-2023",
+  "description": "Developing interpretability ideas on dictionary learning, defining features, and the possibility of superposition in attention heads.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://transformer-circuits.pub/2023/may-update/index.html"
+  ],
+  "language": "en",
+  "content_hash": "5c4f3aff01edb2be0271d836a9f2eddf809a3bbfb06fc42297aa981159a261fc",
+  "word_count": 63,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/circuits-updates-may-2023",
+  "last_checked_at": "2026-11-13T05:15:19+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:19+00:00",
+  "content_updated_at": "2026-11-13T05:15:19+00:00"
+}

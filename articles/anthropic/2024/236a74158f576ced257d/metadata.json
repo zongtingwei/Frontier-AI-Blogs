@@ -1,0 +1,46 @@
+{
+  "id": "236a74158f576ced257d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:05+00:00",
+  "title": "Claude for Enterprise",
+  "published_at": "2024-09-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-enterprise",
+  "description": "The Claude for Enterprise plan helps organizations drive cross-functional collaboration with AI at scale. Today, we’re announcing the Claude Enterprise plan to help organizations securely collaborate with Claude using internal knowledge. Teams with more context do better work.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "074828bcc892cea8c3c84003e2ef8b530324de86c0c6012e17e3832d1537c7cb",
+  "word_count": 664,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-enterprise",
+  "last_checked_at": "2026-11-13T05:05:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:06+00:00",
+  "content_updated_at": "2026-11-13T05:05:06+00:00",
+  "path": "articles/anthropic/2024/236a74158f576ced257d"
+}

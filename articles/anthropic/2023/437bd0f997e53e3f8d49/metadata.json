@@ -1,0 +1,45 @@
+{
+  "id": "437bd0f997e53e3f8d49",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:06:29+00:00",
+  "title": "Privileged bases in the transformer residual stream",
+  "published_at": "2023-03-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
+  "description": "Individual coordinates in the residual stream show unexpected privileged basis behavior, provisionally attributed to Adam's per-dimension normalizers.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "90d1e55e9aa09b51e2cb3ab3f8044f75001283ea286bbbef077893d7ec159b5a",
+  "word_count": 106,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
+  "last_checked_at": "2026-11-13T05:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:30+00:00",
+  "content_updated_at": "2026-11-13T05:06:30+00:00",
+  "path": "articles/anthropic/2023/437bd0f997e53e3f8d49"
+}

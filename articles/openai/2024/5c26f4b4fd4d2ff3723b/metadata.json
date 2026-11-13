@@ -1,0 +1,46 @@
+{
+  "id": "5c26f4b4fd4d2ff3723b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-03T12:43:53.134Z",
+  "title": "Introducing GPT‑4o and more tools to ChatGPT free users",
+  "published_at": "2024-05-13",
+  "last_attempt_at": "2026-11-13T05:07:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free",
+  "description": "Introducing GPT-4o and more tools to ChatGPT free users\nWe are launching our newest flagship model and making more capabilities available for free in ChatGPT. ",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0aafbdaf13be6cc4c9b23e00dada643be62c81e57a2cb6ff27cdf010d8652380",
+  "word_count": 723,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free",
+  "last_checked_at": "2026-11-13T05:07:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:31+00:00",
+  "content_updated_at": "2026-11-13T05:07:31+00:00",
+  "path": "articles/openai/2024/5c26f4b4fd4d2ff3723b",
+  "feed_published_at": "2024-05-13"
+}

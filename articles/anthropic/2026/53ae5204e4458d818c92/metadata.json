@@ -1,0 +1,47 @@
+{
+  "id": "53ae5204e4458d818c92",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-amazon-compute",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:45.000Z",
+  "last_attempt_at": "2026-11-13T05:07:05+00:00",
+  "title": "Anthropic and Amazon expand collaboration for up to 5 gigawatts of new compute",
+  "published_at": "2026-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-amazon-compute",
+  "description": "Anthropic commits over $100 billion to AWS over the next decade and secures up to 5 gigawatts of compute to train and serve Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "befcbb066f11943435c9b66c64c30836bb8f6c8115f9dbb2999cda04bad50bcd",
+  "word_count": 646,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-amazon-compute",
+  "last_checked_at": "2026-11-13T05:07:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:06+00:00",
+  "content_updated_at": "2026-11-13T05:07:06+00:00",
+  "path": "articles/anthropic/2026/53ae5204e4458d818c92"
+}

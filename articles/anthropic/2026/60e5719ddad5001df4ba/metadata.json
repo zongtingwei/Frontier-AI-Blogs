@@ -1,0 +1,44 @@
+{
+  "id": "60e5719ddad5001df4ba",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/projects-redesigned",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:41+00:00",
+  "title": "Projects redesigned: from folder to conversation",
+  "published_at": "2026-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/projects-redesigned",
+  "description": "A new experience for Claude projects, now available in beta in Claude Code",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c208a5b13d654c58b767cb0ae3a82fe6307eb232e7ad6f976c36329a5b4ee56a",
+  "word_count": 711,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/projects-redesigned",
+  "last_checked_at": "2026-11-13T05:07:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:42+00:00",
+  "content_updated_at": "2026-11-13T05:07:42+00:00",
+  "path": "articles/anthropic/2026/60e5719ddad5001df4ba"
+}

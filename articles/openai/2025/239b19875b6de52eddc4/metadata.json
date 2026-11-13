@@ -1,0 +1,45 @@
+{
+  "id": "239b19875b6de52eddc4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-appoints-denise-dresser",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T23:02:28.259Z",
+  "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
+  "published_at": "2025-12-09",
+  "last_attempt_at": "2026-11-13T05:05:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-appoints-denise-dresser",
+  "description": "Denise Dresser is joining as Chief Revenue Officer, overseeing OpenAI’s global revenue strategy across enterprise and customer success. She will help more businesses put AI to work in their day-to-day operations as OpenAI continues to scale.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4410345aa227c9c2a5bfef0b60da1a86b576d15b55d249c35f55274af6563b2c",
+  "word_count": 408,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-appoints-denise-dresser",
+  "last_checked_at": "2026-11-13T05:05:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:06+00:00",
+  "content_updated_at": "2026-11-13T05:05:06+00:00",
+  "path": "articles/openai/2025/239b19875b6de52eddc4",
+  "feed_published_at": "2025-12-09"
+}

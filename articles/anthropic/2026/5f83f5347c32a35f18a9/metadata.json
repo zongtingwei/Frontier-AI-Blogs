@@ -1,0 +1,60 @@
+{
+  "id": "5f83f5347c32a35f18a9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:35.000Z",
+  "title": "Discovering cryptographic weaknesses with Claude",
+  "last_attempt_at": "2026-11-13T05:07:37+00:00",
+  "published_at": "2026-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+  "description": "Anthropic researchers find weaknesses in cryptographic algorithms with Claude Mythos Preview",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://anthropic.com/document/aes_mobius_bridge.pdf",
+    "https://anthropic.com/document/aes_mobius_bridge_cot.pdf",
+    "https://anthropic.com/document/hawk_key_recovery.pdf",
+    "https://arxiv.org/abs/2607.18538",
+    "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/round-1/spec-files/hawk-spec-web.pdf",
+    "https://github.com/anthropics/cryptography-research-demo"
+  ],
+  "language": "en",
+  "content_hash": "65ee9d0763c9aab06b3fe5be925f6b02007cc8c84c96a4e69dd2669f938e7c94",
+  "word_count": 3653,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+  "last_checked_at": "2026-11-13T05:07:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:38+00:00",
+  "content_updated_at": "2026-11-13T05:07:38+00:00",
+  "path": "articles/anthropic/2026/5f83f5347c32a35f18a9"
+}

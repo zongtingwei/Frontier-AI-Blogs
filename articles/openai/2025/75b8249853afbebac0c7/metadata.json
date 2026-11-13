@@ -1,0 +1,42 @@
+{
+  "id": "75b8249853afbebac0c7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-demos/"
+  ],
+  "sitemap_lastmod": "2026-10-23T00:34:42.478Z",
+  "title": "Automate complex workflows with OpenAI o3",
+  "published_at": "2025-05-08",
+  "feed_published_at": "2025-05-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
+  "description": "See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "ca88773a5e5ef96b8795f3dd6dc99976a11f1c5db5b77d8296cac4354f51ca85",
+  "word_count": 22,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
+  "last_checked_at": "2026-11-13T05:15:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:34+00:00",
+  "content_updated_at": "2026-11-13T05:15:34+00:00",
+  "path": "articles/openai/2025/75b8249853afbebac0c7"
+}

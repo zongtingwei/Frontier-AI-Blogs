@@ -1,0 +1,56 @@
+{
+  "id": "98839a3f342e5eefdb4d",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/rosalind-workbench",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Meet Rosalind Workbench:\nEmpowering every scientist to be their own research team",
+  "last_attempt_at": "2026-11-13T05:19:42+00:00",
+  "published_at": "2026-08-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/rosalind-workbench",
+  "description": "How guided tasks, scientific viewers, and sequencing analysis help researchers follow a question from data to evidence.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "cc01a4d505a3d756e07be08c7b43421cd819bd983188d5a69445018699515068",
+  "word_count": 1011,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "life-sciences": [
+      "protein",
+      "genomics",
+      "single-cell",
+      "wet-lab",
+      "life sciences",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/rosalind-workbench",
+  "last_checked_at": "2026-11-13T05:19:45+00:00",
+  "last_error": null,
+  "etag": "W/\"0fb2e68ce148dba65b74fd15bfb4c200\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:33:11 GMT",
+  "first_archived_at": "2026-11-13T05:09:52+00:00",
+  "content_updated_at": "2026-11-13T05:09:52+00:00",
+  "path": "articles/openai/2026/98839a3f342e5eefdb4d",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

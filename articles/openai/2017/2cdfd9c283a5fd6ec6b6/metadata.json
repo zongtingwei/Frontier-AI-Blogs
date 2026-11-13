@@ -1,0 +1,42 @@
+{
+  "id": "2cdfd9c283a5fd6ec6b6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/robots-that-learn",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T03:34:31.668Z",
+  "title": "Robots that learn",
+  "published_at": "2017-05-16",
+  "last_attempt_at": "2026-11-13T05:05:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/robots-that-learn",
+  "description": "We’ve created a robotics system, trained entirely in simulation and deployed on a physical robot, which can learn a new task after seeing it done once.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1409.0473",
+    "https://arxiv.org/abs/1703.06907",
+    "https://arxiv.org/abs/1703.07326",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "837585d71528955a5ebb386f2c74d96c2d055f21658a10beaa4d12f32dc4cde2",
+  "word_count": 663,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/robots-that-learn",
+  "last_checked_at": "2026-11-13T05:05:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:30+00:00",
+  "content_updated_at": "2026-11-13T05:05:30+00:00",
+  "path": "articles/openai/2017/2cdfd9c283a5fd6ec6b6",
+  "feed_published_at": "2017-05-16"
+}

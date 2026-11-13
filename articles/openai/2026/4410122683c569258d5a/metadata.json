@@ -1,0 +1,52 @@
+{
+  "id": "4410122683c569258d5a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:46.402Z",
+  "title": "How to connect AI usage to business value",
+  "published_at": "2026-09-16",
+  "last_attempt_at": "2026-11-13T05:06:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
+  "description": "Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3b71e62b2f7fbd82b2b0c5c904c4f1e3c7bd6af7a4cffdd6789d75e5a6c6520e",
+  "word_count": 1572,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
+  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:32+00:00",
+  "content_updated_at": "2026-11-13T05:06:32+00:00",
+  "path": "articles/openai/2026/4410122683c569258d5a",
+  "feed_published_at": "2026-09-16"
+}

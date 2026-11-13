@@ -1,0 +1,55 @@
+{
+  "id": "1ae1242aef833c9bb3be",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/assistant-axis",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T16:59:08.000Z",
+  "last_attempt_at": "2026-11-13T05:04:44+00:00",
+  "title": "The assistant axis: situating and stabilizing the character of large language models",
+  "published_at": "2026-01-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/assistant-axis",
+  "description": "Who is the Assistant? We investigate the character that most modern language models inhabit when interacting with users.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2507.19218",
+    "https://arxiv.org/abs/2601.10387"
+  ],
+  "language": "en",
+  "content_hash": "8afc7479c6289b4173ed41487cde66eafbf43b66d530670dc64560f5b521ee6e",
+  "word_count": 2251,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "post-training",
+      "alignment"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/assistant-axis",
+  "last_checked_at": "2026-11-13T05:04:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:45+00:00",
+  "content_updated_at": "2026-11-13T05:04:45+00:00",
+  "path": "articles/anthropic/2026/1ae1242aef833c9bb3be"
+}

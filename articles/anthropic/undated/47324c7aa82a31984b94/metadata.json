@@ -1,0 +1,43 @@
+{
+  "id": "47324c7aa82a31984b94",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/policy",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "title": "Policy",
+  "last_attempt_at": "2026-11-13T05:19:20+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/news/policy",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f0aaa21d8508feceae00eb1fb0c861b9da37e5cf45f6aacb7f0cc72e39c16745",
+  "word_count": 1518,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/policy",
+  "last_checked_at": "2026-11-13T05:19:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:38+00:00",
+  "content_updated_at": "2026-11-13T05:06:38+00:00",
+  "path": "articles/anthropic/undated/47324c7aa82a31984b94",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "a30b39b771ccfce5099d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/deep-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-10-22T18:18:31.852Z",
+  "title": "OpenAI deep research",
+  "published_at": "2025-02-02",
+  "last_attempt_at": "2026-11-13T05:15:46+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/a30b39b771ccfce5099d",
+  "feed_published_at": "2025-02-02",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/deep-research",
+  "description": "How OpenAI deep research helps Bain & Company understand complex industry trends.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-02-02",
+  "content_hash": "84a1d356de757ca025a23759ab06eed5f645fddaa63c0bdca819e05d28d5bfb6",
+  "word_count": 71,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/deep-research",
+  "last_checked_at": "2026-11-13T05:15:50+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:50+00:00",
+  "content_updated_at": "2026-11-13T05:15:50+00:00"
+}

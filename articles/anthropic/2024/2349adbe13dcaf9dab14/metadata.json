@@ -1,0 +1,53 @@
+{
+  "id": "2349adbe13dcaf9dab14",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:05:55.000Z",
+  "last_attempt_at": "2026-11-13T05:05:04+00:00",
+  "title": "Testing and mitigating elections-related risks",
+  "published_at": "2024-06-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
+  "description": "This blog provides a snapshot of the work we've done since last summer to test our models for elections-related risks. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/Anthropic/election_questions"
+  ],
+  "language": "en",
+  "content_hash": "bc216b7afb32c930a093ab29fa690f2d012823c769da4bc3560081508b98e4b5",
+  "word_count": 2519,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
+  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:05+00:00",
+  "content_updated_at": "2026-11-13T05:05:05+00:00",
+  "path": "articles/anthropic/2024/2349adbe13dcaf9dab14"
+}

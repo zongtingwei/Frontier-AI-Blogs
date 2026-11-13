@@ -1,0 +1,48 @@
+{
+  "id": "830cb52fd987688037ba",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/o1-economics",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-10-26T20:56:38.411Z",
+  "title": "Tyler Cowen: OpenAI o1 & Economics",
+  "published_at": "2024-09-12",
+  "last_attempt_at": "2026-11-13T05:17:45+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/830cb52fd987688037ba",
+  "feed_published_at": "2024-09-12",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/o1-economics",
+  "description": "Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-09-12",
+  "content_hash": "19c59da35a53c0e4380421de89b4c05cdfd828272798ce5e09939eb4f39b64bc",
+  "word_count": 78,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/o1-economics",
+  "last_checked_at": "2026-11-13T05:17:47+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:47+00:00",
+  "content_updated_at": "2026-11-13T05:17:47+00:00"
+}

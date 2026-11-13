@@ -1,0 +1,48 @@
+{
+  "id": "ca09c6abd8b94b8c5e5a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/jetbrains",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:44+00:00",
+  "title": "JetBrains builds developer tools with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/jetbrains",
+  "description": "JetBrains improved refactoring success 59%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "45ad10578e9001d2f74ffef659dea19e3cf127c527cfcb602b986a095215a1a2",
+  "word_count": 874,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/jetbrains",
+  "last_checked_at": "2026-11-13T05:11:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:45+00:00",
+  "content_updated_at": "2026-11-13T05:11:45+00:00",
+  "path": "articles/anthropic/undated/ca09c6abd8b94b8c5e5a"
+}

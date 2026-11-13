@@ -1,0 +1,53 @@
+{
+  "id": "5e5eae4e6ca4537acb6f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/elation-health",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "title": "Elation Health delivers faster clinical insights with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/elation-health",
+  "description": "Elation Health cut time to first chart insight 61%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "81a768afd7d0615ce1b4f1fe97d3afee1dbac6ec45cb1da43250d971a3bd8ad3",
+  "word_count": 997,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/elation-health",
+  "last_checked_at": "2026-11-13T05:07:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:35+00:00",
+  "content_updated_at": "2026-11-13T05:07:35+00:00",
+  "path": "articles/anthropic/undated/5e5eae4e6ca4537acb6f"
+}

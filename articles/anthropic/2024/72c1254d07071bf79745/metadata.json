@@ -1,0 +1,63 @@
+{
+  "id": "72c1254d07071bf79745",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T17:02:25.000Z",
+  "last_attempt_at": "2026-11-13T05:08:23+00:00",
+  "title": "Simple probes can catch sleeper agents",
+  "published_at": "2024-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
+  "description": "Linear classifiers trained on model activations detect when sleeper-agent models are about to defect, with AUROC above 99%.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1906.01820",
+    "https://arxiv.org/abs/2102.12452",
+    "https://arxiv.org/abs/2112.00861",
+    "https://arxiv.org/abs/2309.15840",
+    "https://arxiv.org/abs/2401.05566",
+    "https://arxiv.org/pdf/1610.01644",
+    "https://arxiv.org/pdf/2308.15605",
+    "https://arxiv.org/pdf/2310.01405",
+    "https://arxiv.org/pdf/2312.01037",
+    "https://arxiv.org/pdf/2312.06942.pdf"
+  ],
+  "language": "en",
+  "content_hash": "293b58f457226c23b081ec76eba312f699c162896c15549553460d4c22fc8e18",
+  "word_count": 2635,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
+  "last_checked_at": "2026-11-13T05:08:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:24+00:00",
+  "content_updated_at": "2026-11-13T05:08:24+00:00",
+  "path": "articles/anthropic/2024/72c1254d07071bf79745"
+}

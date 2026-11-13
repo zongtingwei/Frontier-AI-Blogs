@@ -1,0 +1,43 @@
+{
+  "id": "f2323421e5e51bb84aa7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:18.000Z",
+  "title": "Reviewing the evidence on worker retraining programs",
+  "last_attempt_at": "2026-11-13T05:13:22+00:00",
+  "published_at": "2026-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
+  "description": "An evidence review from Anthropic's Economic Research team",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7f25264d688118ea56cd631ad3907375603a94d2be8f67ec87e635a5d5fb98be",
+  "word_count": 322,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
+  "last_checked_at": "2026-11-13T05:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:23+00:00",
+  "content_updated_at": "2026-11-13T05:13:23+00:00",
+  "path": "articles/anthropic/2026/f2323421e5e51bb84aa7"
+}

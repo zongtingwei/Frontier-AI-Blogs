@@ -1,0 +1,39 @@
+{
+  "id": "874dd2c7317a726d66d9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T20:26:30.413Z",
+  "title": "A joint statement from OpenAI and Microsoft",
+  "published_at": "2025-09-11",
+  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+  "description": "OpenAI and Microsoft sign a new MOU, reinforcing their partnership and shared commitment to AI safety and innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2d3527f217cc33c16edd587e2a59f4e12be14925a0ad523beabfdff1119f6352",
+  "word_count": 94,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+  "last_checked_at": "2026-11-13T05:09:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:14+00:00",
+  "content_updated_at": "2026-11-13T05:09:14+00:00",
+  "path": "articles/openai/2025/874dd2c7317a726d66d9",
+  "feed_published_at": "2025-09-11"
+}

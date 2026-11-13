@@ -1,0 +1,52 @@
+{
+  "id": "39f0f33146d8dde05c82",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:07+00:00",
+  "title": "Onboarding Claude Code like a new developer: Lessons from 17 years of development",
+  "published_at": "2026-04-28",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
+  "description": "The methodology that onboards new developers to MacCoss Lab's 700,000-line codebase works on Claude Code, too. Here's how Brendan MacLean, a Claude Developer Ambassador whose lab is part of our Claude for Open Source program, did it.",
+  "author": null,
+  "resources": [
+    "https://github.com/ProteoWizard/pwiz-ai"
+  ],
+  "language": "en",
+  "content_hash": "823fac16350e8be4ca21effac8df77e99d15779e3e9b54f051d09850cad0cae4",
+  "word_count": 1413,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ],
+    "life-sciences": [
+      "drug development",
+      "protein"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
+  "last_checked_at": "2026-11-13T05:06:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:08+00:00",
+  "content_updated_at": "2026-11-13T05:06:08+00:00",
+  "path": "articles/anthropic/2026/39f0f33146d8dde05c82"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "5019b9256d83a04c46e7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T18:00:10.000Z",
+  "last_attempt_at": "2026-11-13T05:06:57+00:00",
+  "title": "Mapping the mind of a large language model",
+  "published_at": "2024-05-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/research/mapping-mind-language-model",
+  "description": "We identified how millions of concepts are represented inside Claude Sonnet, the first detailed look inside a production-grade language model.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2001.08361",
+    "https://arxiv.org/abs/2310.03693",
+    "https://arxiv.org/abs/2310.13548",
+    "https://arxiv.org/abs/2403.19647",
+    "https://arxiv.org/abs/2404.16014",
+    "https://github.com/openai/transformer-debugger",
+    "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e8f42502fb9a6d04bf7ca1b19b370a14e996912b611aca2bf8c5e388c71d361c",
+  "word_count": 1767,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/mapping-mind-language-model",
+  "last_checked_at": "2026-11-13T05:06:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:58+00:00",
+  "content_updated_at": "2026-11-13T05:06:58+00:00",
+  "path": "articles/anthropic/2024/5019b9256d83a04c46e7"
+}

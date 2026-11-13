@@ -1,0 +1,53 @@
+{
+  "id": "25001ee07686a3044fff",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/south-korea-economic-blueprint",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:29:28.614Z",
+  "title": "AI in South Korea—OpenAI’s Economic Blueprint",
+  "published_at": "2025-10-23",
+  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/south-korea-economic-blueprint",
+  "description": "OpenAI's Korea Economic Blueprint outlines how South Korea can scale trusted AI through sovereign capabilities and strategic partnerships to drive growth.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ef168c8c3fe33f434356a52876d527ff43c6cea8e87e9741f4f57d65dcb1c159",
+  "word_count": 777,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/south-korea-economic-blueprint",
+  "last_checked_at": "2026-11-13T05:05:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:11+00:00",
+  "content_updated_at": "2026-11-13T05:05:11+00:00",
+  "path": "articles/openai/2025/25001ee07686a3044fff",
+  "feed_published_at": "2025-10-23"
+}

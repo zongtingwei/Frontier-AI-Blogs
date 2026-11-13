@@ -1,0 +1,55 @@
+{
+  "id": "0c639b1e2fc3a32978d8",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/backdooring-classifiers",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Poisoning Fine-tuning Datasets of Constitutional Classifiers",
+  "last_attempt_at": "2026-11-13T05:16:18+00:00",
+  "published_at": "2026-04-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/backdooring-classifiers",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/1712.05526",
+    "https://arxiv.org/abs/2009.03300",
+    "https://arxiv.org/abs/2206.14486",
+    "https://arxiv.org/abs/2303.09540",
+    "https://arxiv.org/abs/2311.12022",
+    "https://arxiv.org/abs/2405.01470",
+    "https://arxiv.org/abs/2501.18837",
+    "https://arxiv.org/abs/2510.07192",
+    "https://arxiv.org/abs/2601.04603"
+  ],
+  "language": "en",
+  "content_hash": "e60160dca9f0a8008992195631dc2fd22d6ab7af927eb3cc0756d967b79fe2f3",
+  "word_count": 3162,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/backdooring-classifiers",
+  "last_checked_at": "2026-11-13T05:16:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:12+00:00",
+  "content_updated_at": "2026-11-13T05:04:12+00:00",
+  "path": "articles/anthropic/2026/0c639b1e2fc3a32978d8",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

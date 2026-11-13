@@ -1,0 +1,41 @@
+{
+  "id": "d1f20e9cdb470b5ab1a0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/pensive",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:00+00:00",
+  "title": "Pensive offers personalized AI teaching assistants for higher ed with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/pensive",
+  "description": "Pensive delivers grading feedback 60x faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "3078979d2e6d94cb55e8bd32c26c35c8087c10cc453b459cd4ac576e21c7f7ef",
+  "word_count": 969,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/pensive",
+  "last_checked_at": "2026-11-13T05:12:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:01+00:00",
+  "content_updated_at": "2026-11-13T05:12:01+00:00",
+  "path": "articles/anthropic/undated/d1f20e9cdb470b5ab1a0"
+}

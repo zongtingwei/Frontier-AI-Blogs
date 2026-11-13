@@ -1,0 +1,36 @@
+{
+  "id": "f47bb06473feda24b8d3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/deploying-claude-across-your-organization",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:26+00:00",
+  "title": "Deploying Claude across your organization: How Anthropic uses Cowork",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/deploying-claude-across-your-organization",
+  "description": "Learn how to deploy Claude Cowork across your organization: pilot structure, adoption levels, plugins, and real workflows from Anthropic teams.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/e784e0ee3705d9dbdbc6f3fa2a8fb8eee319b3cf.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "dc690817a3a23670bfa46f25efff7c653cea9ad508058215d76568ac68b0a09b",
+  "word_count": 87,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/deploying-claude-across-your-organization",
+  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:29+00:00",
+  "content_updated_at": "2026-11-13T05:13:29+00:00",
+  "path": "articles/anthropic/undated/f47bb06473feda24b8d3"
+}

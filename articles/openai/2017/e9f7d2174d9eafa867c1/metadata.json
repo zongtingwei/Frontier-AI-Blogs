@@ -1,0 +1,55 @@
+{
+  "id": "e9f7d2174d9eafa867c1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-baselines-dqn",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T00:24:22.979Z",
+  "title": "OpenAI Baselines: DQN",
+  "published_at": "2017-05-24",
+  "last_attempt_at": "2026-11-13T05:13:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-baselines-dqn",
+  "description": "We’re open-sourcing OpenAI Baselines, our internal effort to reproduce reinforcement learning algorithms with performance on par with published results. We’ll release the algorithms over upcoming months; today’s release includes DQN and three of its variants.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1509.06461",
+    "https://arxiv.org/abs/1511.05952",
+    "https://arxiv.org/abs/1511.06581",
+    "https://github.com/devsisters/DQN-tensorflow/issues/16",
+    "https://github.com/ibab/tensorflow-wavenet/issues/29",
+    "https://github.com/openai",
+    "https://github.com/openai/baselines",
+    "https://github.com/openai/baselines-results/blob/master/dqn_results.ipynb",
+    "https://github.com/openai/gym/blob/master/gym/utils/play.py",
+    "https://github.com/trigeorgis/mdm/issues/6"
+  ],
+  "language": "en-US",
+  "content_hash": "0f11c1a7f38e64c281a4383d1c52197aca286f194d7ea4847f66343443e55471",
+  "word_count": 965,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-baselines-dqn",
+  "last_checked_at": "2026-11-13T05:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:03+00:00",
+  "content_updated_at": "2026-11-13T05:13:03+00:00",
+  "path": "articles/openai/2017/e9f7d2174d9eafa867c1",
+  "feed_published_at": "2017-05-24"
+}

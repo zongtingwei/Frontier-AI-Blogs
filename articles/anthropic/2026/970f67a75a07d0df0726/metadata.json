@@ -1,0 +1,42 @@
+{
+  "id": "970f67a75a07d0df0726",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/unified-claude-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:48+00:00",
+  "title": "Claude Cowork and chat come together for Enterprise",
+  "published_at": "2026-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/unified-claude-enterprise",
+  "description": "Chat and Cowork first came together for Pro and Max plans in September. The same unified experience is now generally available for Claude Enterprise plans.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "dc4a2b0f4d4bc85347a6488aebe7233917ad19c18badaffe3897e63899c5687b",
+  "word_count": 760,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/unified-claude-enterprise",
+  "last_checked_at": "2026-11-13T05:09:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:49+00:00",
+  "content_updated_at": "2026-11-13T05:09:49+00:00",
+  "path": "articles/anthropic/2026/970f67a75a07d0df0726"
+}

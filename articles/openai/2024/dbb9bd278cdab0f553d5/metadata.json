@@ -1,0 +1,52 @@
+{
+  "id": "dbb9bd278cdab0f553d5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openais-approach-to-ai-and-national-security",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-04T16:35:29.319Z",
+  "last_attempt_at": "2026-11-13T05:19:31+00:00",
+  "title": "OpenAI’s approach to AI and national security",
+  "published_at": "2024-10-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openais-approach-to-ai-and-national-security",
+  "description": "OpenAI’s approach to AI and national security",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b545c0714563628edf3bd04d5dadf4ea357d3bc09db580462cf2538d835f2a82",
+  "word_count": 760,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openais-approach-to-ai-and-national-security",
+  "last_checked_at": "2026-11-13T05:19:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:24+00:00",
+  "content_updated_at": "2026-11-13T05:12:24+00:00",
+  "path": "articles/openai/2024/dbb9bd278cdab0f553d5",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

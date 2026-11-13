@@ -1,0 +1,39 @@
+{
+  "id": "d2a689f5a249254524b9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-02T13:25:02.987Z",
+  "title": "Sam Altman returns as CEO, OpenAI has a new initial board",
+  "published_at": "2023-11-29",
+  "last_attempt_at": "2026-11-13T05:12:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board",
+  "description": "Mira Murati as CTO, Greg Brockman returns as President. Read messages from CEO Sam Altman and board chair Bret Taylor.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d5972a2e6f92658250fa8655ecc101bf058ab6f9c28b378c3966e61b87006faf",
+  "word_count": 1438,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board",
+  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "path": "articles/openai/2023/d2a689f5a249254524b9",
+  "feed_published_at": "2023-11-29"
+}

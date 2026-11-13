@@ -1,0 +1,50 @@
+{
+  "id": "cc11c3d17afdd315ba23",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/openai-findings",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Findings from a Pilot Anthropic—OpenAI Alignment Evaluation Exercise",
+  "last_attempt_at": "2026-11-13T05:16:38+00:00",
+  "published_at": "2025-08-27",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/openai-findings",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://arxiv.org/pdf/2502.15840",
+    "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
+    "https://github.com/anthropic-experimental/automated-auditing/blob/main/investigator_agent/prompts/auditing_game/full_audit_instructions.txt"
+  ],
+  "language": "en",
+  "content_hash": "dc4489c1ead31ddd77040d433da2f7e42a75f759c48951704836893c70600450",
+  "word_count": 8862,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/openai-findings",
+  "last_checked_at": "2026-11-13T05:16:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:50+00:00",
+  "content_updated_at": "2026-11-13T05:11:50+00:00",
+  "path": "articles/anthropic/2025/cc11c3d17afdd315ba23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "3cfde46429d5cbfeda4b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:10:46.160Z",
+  "title": "ChatGPT usage and adoption patterns at work",
+  "published_at": "2026-01-22",
+  "feed_published_at": "2026-01-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
+  "description": "A data-driven report on how workers across industries use ChatGPT—covering adoption trends, top tasks, departmental patterns, and the future of AI at work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-01-22",
+  "content_hash": "b9ea2bdcfb9ac3cb12f4e6f25f9ad9ecbf0e50a4d719aefa983198a6fe92cc23",
+  "word_count": 2522,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
+  "last_checked_at": "2026-11-13T05:15:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:20+00:00",
+  "content_updated_at": "2026-11-13T05:15:20+00:00",
+  "path": "articles/openai/2026/3cfde46429d5cbfeda4b"
+}

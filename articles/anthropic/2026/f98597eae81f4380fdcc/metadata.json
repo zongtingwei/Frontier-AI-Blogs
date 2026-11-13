@@ -1,0 +1,51 @@
+{
+  "id": "f98597eae81f4380fdcc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:14.000Z",
+  "title": "GLM-5.3 and the spread of advanced cyber capabilities",
+  "last_attempt_at": "2026-11-13T05:13:38+00:00",
+  "published_at": "2026-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+  "description": "GLM-5.3 can autonomously build end-to-end cyber exploits, but unlike other frontier models, it was released without meaningful safeguards to limit misuse.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2406.11717",
+    "https://arxiv.org/abs/2605.14153"
+  ],
+  "language": "en",
+  "content_hash": "12bc658f9b5140042e77c8b7888c6b65ecee0fe8e4296c4ff1578ae8d1aaecea",
+  "word_count": 2158,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+  "last_checked_at": "2026-11-13T05:13:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:38+00:00",
+  "content_updated_at": "2026-11-13T05:13:38+00:00",
+  "path": "articles/anthropic/2026/f98597eae81f4380fdcc"
+}

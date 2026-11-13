@@ -1,0 +1,40 @@
+{
+  "id": "4a8bccb8dab122d77840",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dall-e-2",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:30.027Z",
+  "last_attempt_at": "2026-11-13T05:16:22+00:00",
+  "title": "DALL·E 2",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dall-e-2",
+  "description": "This page introduced DALL·E 2, OpenAI’s 2022 system for creating realistic images and art from natural-language descriptions. Explore ChatGPT Images 2.5.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/dalle-2-preview/blob/main/system-card.md"
+  ],
+  "language": "en-US",
+  "content_hash": "562a4a2d3c528a326debac7ca1fbf9fedb83a0add89b026fcf40071f2732cda3",
+  "word_count": 543,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dall-e-2",
+  "last_checked_at": "2026-11-13T05:16:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:49+00:00",
+  "content_updated_at": "2026-11-13T05:06:49+00:00",
+  "path": "articles/openai/undated/4a8bccb8dab122d77840",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

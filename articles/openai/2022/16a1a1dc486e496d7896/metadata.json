@@ -1,0 +1,45 @@
+{
+  "id": "16a1a1dc486e496d7896",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dall-e-now-available-in-beta",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-06-03T18:57:25.052Z",
+  "title": "DALL·E now available in beta",
+  "published_at": "2022-07-20",
+  "last_attempt_at": "2026-11-13T05:04:33+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dall-e-now-available-in-beta",
+  "description": "We’ll invite 1 million people from our waitlist over the coming weeks. Users can create with DALL·E using free credits that refill every month, and buy additional credits in 115-generation increments for $15.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "87a1377db6e5a9cab2dbaeec7bcd366a99bd76c10cd50ac1d3523cdbfe40b81f",
+  "word_count": 700,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dall-e-now-available-in-beta",
+  "last_checked_at": "2026-11-13T05:04:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:35+00:00",
+  "content_updated_at": "2026-11-13T05:04:35+00:00",
+  "path": "articles/openai/2022/16a1a1dc486e496d7896",
+  "feed_published_at": "2022-07-20"
+}

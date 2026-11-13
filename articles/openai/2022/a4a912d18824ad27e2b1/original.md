@@ -1,0 +1,13 @@
+# Teaching models to express their uncertainty in words
+
+Source: https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words
+
+![Teaching Models To Express Their Uncertainty In Words](https://images.ctfassets.net/kftzwdyauwt9/9f70aeba-b612-4cef-d7df9f5c7878/6e6817fe19f2fcd8f369855232dd5785/GPT-3.5_16.9.png?w=3840&q=90&fm=webp)
+
+We show that a GPT‑3 model can learn to express uncertainty about its own answers in natural language—without use of model logits. When given a question, the model generates both an answer and a level of confidence (e.g. "90% confidence" or "high confidence"). These levels map to probabilities that are well calibrated. The model also remains moderately calibrated under distribution shift, and is sensitive to uncertainty in its own answers, rather than imitating human examples. To our knowledge, this is the first time a model has been shown to express calibrated uncertainty about its own answers in natural language. For testing calibration, we introduce the CalibratedMath suite of tasks. We compare the calibration of uncertainty expressed in words ("verbalized probability") to uncertainty extracted from model logits. Both kinds of uncertainty are capable of generalizing calibration under distribution shift. We also provide evidence that GPT‑3's ability to generalize calibration depends on pre-trained latent representations that correlate with epistemic uncertainty over its answers.
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

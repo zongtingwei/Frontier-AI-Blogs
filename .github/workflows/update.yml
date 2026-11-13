@@ -1,0 +1,19 @@
+name: Daily blog update
+on:
+  schedule:
+    # Asia/Shanghai 07:17 and 08:17; retry is idempotent.
+    - cron: '17 23,0 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Maximum pages to fetch (0 means unlimited)
+        default: '600'
+        required: false
+permissions:
+  contents: write
+jobs:
+  update:
+    uses: ./.github/workflows/archive.yml
+    with:
+      mode: daily
+      limit: ${{ fromJSON(inputs.limit || '600') }}

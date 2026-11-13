@@ -1,0 +1,52 @@
+{
+  "id": "bd647c68a11953f3de3e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:24.000Z",
+  "last_attempt_at": "2026-11-13T05:11:17+00:00",
+  "title": "Anthropic Economic Index: Insights from Claude 3.7 Sonnet",
+  "published_at": "2025-03-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+  "description": "The second update from the Anthropic Economic Index on how people are using AI.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/"
+  ],
+  "language": "en",
+  "content_hash": "03ea3005fe60bdfa750e448e42df913d48b2828dcf0c94cd11af1881878b55c5",
+  "word_count": 2026,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+  "last_checked_at": "2026-11-13T05:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:17+00:00",
+  "content_updated_at": "2026-11-13T05:11:17+00:00",
+  "path": "articles/anthropic/2025/bd647c68a11953f3de3e"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "9c25f4ae7a186d68926f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:37.066Z",
+  "title": "Pacing model development in an era of cyber-critical capabilities",
+  "published_at": "2026-08-18",
+  "last_attempt_at": "2026-11-13T05:09:59+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+  "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "848a58c9555012a3bc37659c3e0b1cb10de589d61fb8633179903a0801961687",
+  "word_count": 1387,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+  "last_checked_at": "2026-11-13T05:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:02+00:00",
+  "content_updated_at": "2026-11-13T05:10:02+00:00",
+  "path": "articles/openai/2026/9c25f4ae7a186d68926f",
+  "feed_published_at": "2026-08-18"
+}

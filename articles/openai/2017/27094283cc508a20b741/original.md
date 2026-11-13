@@ -1,0 +1,15 @@
+# Teacher–student curriculum learning
+
+Source: https://openai.com/index/teacher-student-curriculum-learning
+
+![Teacherstudent Curriculum Learning](https://images.ctfassets.net/kftzwdyauwt9/148d294b-3911-49de-a544323f63ca/23f3ff032bd8371759fe67bf4b9ad631/image-69.webp?w=3840&q=90&fm=webp)
+
+## Abstract
+
+We propose Teacher–Student Curriculum Learning (TSCL), a framework for automatic curriculum learning, where the Student tries to learn a complex task and the Teacher automatically chooses subtasks from a given set for the Student to train on. We describe a family of Teacher algorithms that rely on the intuition that the Student should practice more those tasks on which it makes the fastest progress, i.e. where the slope of the learning curve is highest. In addition, the Teacher algorithms address the problem of forgetting by also choosing tasks where the Student's performance is getting worse. We demonstrate that TSCL matches or surpasses the results of carefully hand-crafted curricula in two tasks: addition of decimal numbers with LSTM and navigation in Minecraft. Using our automatically generated curriculum enabled to solve a Minecraft maze that could not be solved at all when training directly on solving the maze, and the learning was an order of magnitude faster than uniform sampling of subtasks.
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

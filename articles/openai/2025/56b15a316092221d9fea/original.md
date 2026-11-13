@@ -1,0 +1,32 @@
+# Introducing OpenAI Academy for News Organizations
+
+Source: https://openai.com/index/openai-academy-for-news-organizations
+
+# Introducing OpenAI Academy for News Organizations
+
+Working with the American Journalism Project and The Lenfest Institute to launch a new learning hub for journalists and publishers using AI.
+
+At OpenAI, we believe journalism is essential to a healthy democracy. People depend on reliable local and national reporting to understand their communities and the world around them, and we’re committed to being a strong partner to news organizations—supporting their work and convening the right people to move the industry forward.
+
+We’re building on our partnership with the [<u>American Journalism Project</u>(opens in a new window)](https://www.theajp.org/) and [<u>The Lenfest Institute for Journalism</u>(opens in a new window)](https://www.lenfestinstitute.org/) to launch [**OpenAI Academy for News Organizations**(opens in a new window)](https://academy.openai.com/public/clubs/news-organizations-b9osl/overview), a new learning hub for journalists, editors, and publishers using AI.
+
+We shared this initiative yesterday at the [<u>AI and Journalism Summit</u>(opens in a new window)](https://brown.columbia.edu/ai-summit/), which we co-hosted with the Brown Institute for Media Innovation and Hearst, which brought together leaders from the newsroom, academic, and technology community. The OpenAI Academy for News Organizations goes live today with hands-on training, playbooks, and real-world examples that help teams save time and focus on high-impact journalism – from reporting and fact-gathering, to the business and operational work that keeps news organizations strong.
+
+At launch, the OpenAI Academy for News Organizations includes:
+
+- **On-demand training**, including *AI Essentials for Journalists*, which introduces core AI concepts and newsroom-relevant use cases, along with sessions for more technical and product-focused teams exploring advanced tools and custom solutions to their business needs.
+- **Practical use cases** focusing on investigative and background research, translation and multilingual reporting, data analysis, and production efficiency.
+- **Open-source projects and shared resources** to make it easier for other news organizations to adapt for their own needs.
+- **Guidance on responsible uses,** including tips and examples for developing internal policies and governance frameworks.
+
+The OpenAI Academy for News Organizations builds on years of collaboration with the journalism community, including our ongoing work with American Journalism Project and The Lenfest Institute to support local news organizations as they responsibly adopt AI to assist in critical newsroom research and investigative work, accelerate product development, and explore new ways of using AI to improve business sustainability. Those efforts, alongside partnerships with publishers and industry groups around the world, helped inform the new Academy’s emphasis on practical guidance, transparency, and shared learning grounded in real newsroom needs.
+
+AI is already reshaping how newsrooms work, and the Academy is intended to provide immediate value. We recognize that adopting new technology raises important questions for journalists and publishers, including concerns about trust, accuracy, and jobs. The Academy is built with those realities in mind.
+
+We’ve invested for years in supporting a healthy news ecosystem while helping more than 800 million weekly ChatGPT users access timely, high-quality information from trusted news outlets. Today, that work includes partnerships with organizations such as News Corp, Axios, the Financial Times, Condé Nast, and Hearst as well as collaborations with groups like AJP, The Lenfest Institute, the World Association of News Publishers (WAN-IFRA), and the International News Media Association (INMA) that focus on shared learning and capacity building across the industry. Together, these partners provide content in more than 20 languages globally.
+
+In the year ahead, we plan to work with additional news organizations and industry partners to expand the Academy with new courses, case studies, and live programming. Through this effort, we’ll provide tools to help journalists everywhere do their work even better and support news organizations as they build for the future.
+
+## Keep reading
+
+[View all](https://openai.com/news/)

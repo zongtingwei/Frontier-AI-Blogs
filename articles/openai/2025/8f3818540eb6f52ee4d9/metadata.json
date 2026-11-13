@@ -1,0 +1,45 @@
+{
+  "id": "8f3818540eb6f52ee4d9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/my-dog-the-math-tutor",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:49:09.916Z",
+  "title": "My dog, the maths tutor",
+  "published_at": "2025-02-04",
+  "last_attempt_at": "2026-11-13T05:09:29+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/my-dog-the-math-tutor",
+  "description": "ChatGPT and personal tutoring\n",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bf811613d8144fe2379d3ca3bca1d82916691781267802c88f9bf3e88dc457e7",
+  "word_count": 761,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/my-dog-the-math-tutor",
+  "last_checked_at": "2026-11-13T05:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:32+00:00",
+  "content_updated_at": "2026-11-13T05:09:32+00:00",
+  "path": "articles/openai/2025/8f3818540eb6f52ee4d9",
+  "feed_published_at": "2025-02-04"
+}

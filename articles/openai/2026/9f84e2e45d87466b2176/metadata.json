@@ -1,0 +1,53 @@
+{
+  "id": "9f84e2e45d87466b2176",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/accelerating-the-next-phase-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-21T14:18:55.203Z",
+  "title": "OpenAI raises $122 billion to accelerate the next phase of AI",
+  "published_at": "2026-03-31",
+  "last_attempt_at": "2026-11-13T05:10:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/accelerating-the-next-phase-ai",
+  "description": "OpenAI raises $122 billion in new funding to expand frontier AI globally, invest in next-generation compute, and meet growing demand for ChatGPT, Codex, and enterprise AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e76ef6c7b9db9d89b73ea92ce71135bbc46cda0308b4564dd59fe13a3c9e21a1",
+  "word_count": 1312,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "multimodal"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/accelerating-the-next-phase-ai",
+  "last_checked_at": "2026-11-13T05:10:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:08+00:00",
+  "content_updated_at": "2026-11-13T05:10:08+00:00",
+  "path": "articles/openai/2026/9f84e2e45d87466b2176",
+  "feed_published_at": "2026-03-31"
+}

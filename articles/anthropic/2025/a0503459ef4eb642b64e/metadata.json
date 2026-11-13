@@ -1,0 +1,56 @@
+{
+  "id": "a0503459ef4eb642b64e",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/believe-it-or-not",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Believe It or Not: How Deeply do LLMs Believe Implanted Facts?",
+  "last_attempt_at": "2026-11-13T05:16:32+00:00",
+  "published_at": "2025-10-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/believe-it-or-not",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://arxiv.org/abs/2304.13734",
+    "https://arxiv.org/abs/2310.06824v3",
+    "https://arxiv.org/abs/2410.02355",
+    "https://arxiv.org/abs/2510.17941",
+    "https://github.com/safety-research/believe-it-or-not"
+  ],
+  "language": "en",
+  "content_hash": "2ced90b4cd31054605e62871f2b6c57813b312942f70774bc1c1fee8dd564900",
+  "word_count": 977,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/believe-it-or-not",
+  "last_checked_at": "2026-11-13T05:16:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:09+00:00",
+  "content_updated_at": "2026-11-13T05:10:09+00:00",
+  "path": "articles/anthropic/2025/a0503459ef4eb642b64e",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

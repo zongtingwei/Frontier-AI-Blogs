@@ -1,0 +1,45 @@
+{
+  "id": "f086061a9e86f7b55db4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/api-model-distillation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:04:12.659Z",
+  "title": "Model Distillation in the API",
+  "published_at": "2024-10-01",
+  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/api-model-distillation",
+  "description": "Fine-tune a cost-efficient model with the outputs of a large frontier model–all on the OpenAI platform",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9e60dd397498329872c48ec9dbd3a8973c15957e08c8c009c13c4c721f4869d6",
+  "word_count": 761,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/api-model-distillation",
+  "last_checked_at": "2026-11-13T05:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:21+00:00",
+  "content_updated_at": "2026-11-13T05:13:21+00:00",
+  "path": "articles/openai/2024/f086061a9e86f7b55db4",
+  "feed_published_at": "2024-10-01"
+}

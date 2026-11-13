@@ -1,0 +1,60 @@
+{
+  "id": "123becb44b2f0998fa07",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/jan-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - January 2024",
+  "last_attempt_at": "2026-11-13T05:04:24+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/jan-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2106.06981",
+    "https://arxiv.org/abs/2210.01117",
+    "https://arxiv.org/abs/2211.15661",
+    "https://arxiv.org/abs/2301.05217",
+    "https://arxiv.org/abs/2302.03025",
+    "https://arxiv.org/abs/2305.13673",
+    "https://arxiv.org/abs/2306.17844",
+    "https://arxiv.org/abs/2309.08600",
+    "https://arxiv.org/abs/2310.15916",
+    "https://arxiv.org/abs/2310.16028",
+    "https://arxiv.org/abs/2311.08360"
+  ],
+  "language": "en",
+  "content_hash": "41d8d3736da79ecb9a05c9fb37ad3723313909304ad4bd08a581ac2de9ea6859",
+  "word_count": 5276,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/jan-update/index.html",
+  "last_checked_at": "2026-11-13T05:04:24+00:00",
+  "last_error": null,
+  "etag": "W/\"bb6d5f0fa37347bc1a85a38cc9c68ff1\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:32 GMT",
+  "first_archived_at": "2026-11-13T05:04:24+00:00",
+  "content_updated_at": "2026-11-13T05:04:24+00:00",
+  "path": "articles/anthropic/undated/123becb44b2f0998fa07",
+  "feed_updated_at": "2024-01-23T00:00:00+00:00"
+}

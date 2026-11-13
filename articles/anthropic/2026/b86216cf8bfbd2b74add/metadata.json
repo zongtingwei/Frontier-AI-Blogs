@@ -1,0 +1,54 @@
+{
+  "id": "b86216cf8bfbd2b74add",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/teaching-claude-why",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:54.000Z",
+  "last_attempt_at": "2026-11-13T05:11:03+00:00",
+  "title": "Teaching Claude why",
+  "published_at": "2026-05-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/teaching-claude-why",
+  "description": "New research on how we've reduced agentic misalignment",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+  ],
+  "language": "en",
+  "content_hash": "0d2ce196113f103ae533363df011e757fdcc0db7bfc581480af68df2c8e3ae57",
+  "word_count": 2547,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "post-training",
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/teaching-claude-why",
+  "last_checked_at": "2026-11-13T05:11:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:04+00:00",
+  "content_updated_at": "2026-11-13T05:11:04+00:00",
+  "path": "articles/anthropic/2026/b86216cf8bfbd2b74add"
+}

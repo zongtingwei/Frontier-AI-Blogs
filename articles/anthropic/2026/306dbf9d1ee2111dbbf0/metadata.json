@@ -1,0 +1,58 @@
+{
+  "id": "306dbf9d1ee2111dbbf0",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/modular-pretraining",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Modular Pretraining Enables Access Control",
+  "last_attempt_at": "2026-11-13T05:16:21+00:00",
+  "published_at": "2026-07-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/modular-pretraining",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/selective-gradient-masking/",
+    "https://arxiv.org/abs/2108.05036",
+    "https://arxiv.org/abs/2203.15556",
+    "https://arxiv.org/abs/2410.04332",
+    "https://arxiv.org/abs/2504.09184",
+    "https://arxiv.org/abs/2512.05648",
+    "https://arxiv.org/abs/2606.13873",
+    "https://arxiv.org/abs/2607.08077",
+    "https://github.com/agencyenterprise/modular-pretraining"
+  ],
+  "language": "en",
+  "content_hash": "8d481e073b56a8a4793c6b34b5d54f01a03c26673101b4bc02fdd0bdb88b9295",
+  "word_count": 2190,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "pretraining",
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/modular-pretraining",
+  "last_checked_at": "2026-11-13T05:16:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "path": "articles/anthropic/2026/306dbf9d1ee2111dbbf0",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

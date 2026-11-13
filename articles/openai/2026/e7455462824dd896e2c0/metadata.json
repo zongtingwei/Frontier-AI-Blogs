@@ -1,0 +1,45 @@
+{
+  "id": "e7455462824dd896e2c0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-launches-the-deployment-company",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:20:29.610Z",
+  "title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence",
+  "published_at": "2026-05-11",
+  "last_attempt_at": "2026-11-13T05:12:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-launches-the-deployment-company",
+  "description": "OpenAI launches DeployCo, a new enterprise deployment company built to help organizations bring frontier AI into production and turn it into measurable business impact.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bc0b4a9c969ea65756f0e2c294aa94dbb49a79f5e938cc356243a48ba923ea2b",
+  "word_count": 1031,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-launches-the-deployment-company",
+  "last_checked_at": "2026-11-13T05:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:57+00:00",
+  "content_updated_at": "2026-11-13T05:12:57+00:00",
+  "path": "articles/openai/2026/e7455462824dd896e2c0",
+  "feed_published_at": "2026-05-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "30b7f980daa1314cab44",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/syracuse",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:40+00:00",
+  "title": "How Syracuse University deployed Claude to every student, faculty member, and staff",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/syracuse",
+  "description": "Syracuse University hit 80-90% weekly active Claude usage. Read the case study to see how they use Claude Enterprise.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "79b42b513a013f33c3dc1d3e9bdd5829b74ed078d3e0aac4f6ed60b92ef4edab",
+  "word_count": 1673,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/syracuse",
+  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "path": "articles/anthropic/undated/30b7f980daa1314cab44"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "482b7139a29a7e0dc418",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:16.000Z",
+  "last_attempt_at": "2026-11-13T05:06:40+00:00",
+  "title": "Building AI for cyber defenders",
+  "published_at": "2025-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
+  "description": "How we've improved Claude's cyber defense skills.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2206.07682",
+    "https://arxiv.org/abs/2506.02548",
+    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7b0d67bf3b18f5a85cae64557b2e711a5e259b67029b668fa1e87e44289ff8e8",
+  "word_count": 2023,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
+  "last_checked_at": "2026-11-13T05:06:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:41+00:00",
+  "content_updated_at": "2026-11-13T05:06:41+00:00",
+  "path": "articles/anthropic/2025/482b7139a29a7e0dc418"
+}

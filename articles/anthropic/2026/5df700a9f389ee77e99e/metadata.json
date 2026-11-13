@@ -1,0 +1,49 @@
+{
+  "id": "5df700a9f389ee77e99e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-kpmg",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:53:35.000Z",
+  "last_attempt_at": "2026-11-13T05:07:33+00:00",
+  "title": "KPMG integrates Claude across its core business and workforce of more than 276,000 in strategic alliance",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-kpmg",
+  "description": "KPMG makes Claude available to 276,000+ employees and embeds it in its Digital Gateway platform for tax, legal, and private equity clients.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "86031585cff6f80ef8bca9b882ab89612f4a661571a0755df2ca6e2ee9f80189",
+  "word_count": 877,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-kpmg",
+  "last_checked_at": "2026-11-13T05:07:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:34+00:00",
+  "content_updated_at": "2026-11-13T05:07:34+00:00",
+  "path": "articles/anthropic/2026/5df700a9f389ee77e99e"
+}

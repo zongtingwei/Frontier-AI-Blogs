@@ -1,0 +1,50 @@
+{
+  "id": "f72ae7e022a7cf910596",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/lokalise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:33+00:00",
+  "title": "Lokalise improves translation quality with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/lokalise",
+  "description": "Lokalise hit an 82.6% AI translation acceptance rate. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4de492afd3af1d074f4bd1917697be5e91c66555648dda672eb1918b62ffeead",
+  "word_count": 821,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/lokalise",
+  "last_checked_at": "2026-11-13T05:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:34+00:00",
+  "content_updated_at": "2026-11-13T05:13:34+00:00",
+  "path": "articles/anthropic/undated/f72ae7e022a7cf910596"
+}

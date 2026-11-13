@@ -1,0 +1,19 @@
+{
+  "62791a623aed557b705f": {
+    "id": "62791a623aed557b705f",
+    "source": "anthropic",
+    "publisher": "anthropic",
+    "status": "pending",
+    "first_seen_at": "2026-11-13T05:03:14+00:00",
+    "url": "https://www.anthropic.com/news/product",
+    "discovered_via": [
+      "https://www.anthropic.com/news",
+      "https://www.anthropic.com/sitemap.xml"
+    ],
+    "title": "Product",
+    "last_attempt_at": "2026-11-13T05:07:45+00:00",
+    "last_error": "incomplete extraction: 45 words",
+    "path": "articles/anthropic/undated/62791a623aed557b705f",
+    "exclusion_reason": "URL outside configured article scope"
+  }
+}

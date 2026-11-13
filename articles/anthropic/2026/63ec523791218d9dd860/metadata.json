@@ -1,0 +1,47 @@
+{
+  "id": "63ec523791218d9dd860",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "title": "Deploying Claude across financial services",
+  "published_at": "2026-05-05",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
+  "description": "In this guide, we share how financial services firms are using Claude to compress their most time-consuming work, including customer examples and a practical adoption roadmap.",
+  "author": null,
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7eddae56e8249fd6a0b921e5e72347323d9acc0946dfd332efb8b8706616bf51",
+  "word_count": 285,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "excel",
+      "powerpoint"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
+  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:50+00:00",
+  "content_updated_at": "2026-11-13T05:07:50+00:00",
+  "path": "articles/anthropic/2026/63ec523791218d9dd860"
+}

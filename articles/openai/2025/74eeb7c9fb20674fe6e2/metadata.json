@@ -1,0 +1,61 @@
+{
+  "id": "74eeb7c9fb20674fe6e2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/computer-using-agent",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:44.634Z",
+  "title": "Computer-Using Agent",
+  "published_at": "2025-01-23",
+  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/computer-using-agent",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2307.13854",
+    "https://arxiv.org/abs/2401.13919",
+    "https://arxiv.org/abs/2404.07972",
+    "https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf",
+    "https://cdn.openai.com/cua/CUA_eval_extra_information.pdf",
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://github.com/openai",
+    "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard"
+  ],
+  "language": "en-US",
+  "content_hash": "5572a427e4dde6891dbebdc46c9b1f4b90820f701d8d8c37ce14dfc55273f0f3",
+  "word_count": 2728,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/computer-using-agent",
+  "last_checked_at": "2026-11-13T05:08:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:32+00:00",
+  "content_updated_at": "2026-11-13T05:08:32+00:00",
+  "path": "articles/openai/2025/74eeb7c9fb20674fe6e2",
+  "feed_published_at": "2025-01-23"
+}

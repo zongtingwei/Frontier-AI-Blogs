@@ -1,0 +1,47 @@
+{
+  "id": "54922ab5d21b9a6b43c1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:07+00:00",
+  "title": "Choosing a Claude model and effort level in Claude Code",
+  "published_at": "2026-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
+  "description": "Anthropic's guide to the Claude Code effort level and model selection: when to raise or lower effort—low, medium, high, and max—and how to choose between Claude Fable, Opus, and Sonnet.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lydia Hallie",
+      "jobTitle": "Member of Technical Staff @ Anthropic"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "d757149efa50d09cebdf28822dd7d609fdf5b2b8d8b7127104f549f43b1c543d",
+  "word_count": 2153,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
+  "last_checked_at": "2026-11-13T05:07:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:09+00:00",
+  "content_updated_at": "2026-11-13T05:07:09+00:00",
+  "path": "articles/anthropic/2026/54922ab5d21b9a6b43c1"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "b44184323beb3e9e36c8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/10bedicu",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T09:29:08.880Z",
+  "title": "10BedICU",
+  "published_at": "2024-06-06",
+  "last_attempt_at": "2026-11-13T05:10:53+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/10bedicu",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f9f67819dfc0021f07ab295a247c8568749e684d36fb716203633d938dfa2ed5",
+  "word_count": 836,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "multimodal"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/10bedicu",
+  "last_checked_at": "2026-11-13T05:10:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:55+00:00",
+  "content_updated_at": "2026-11-13T05:10:55+00:00",
+  "path": "articles/openai/2024/b44184323beb3e9e36c8",
+  "feed_published_at": "2024-06-06"
+}

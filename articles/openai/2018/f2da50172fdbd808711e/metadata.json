@@ -1,0 +1,54 @@
+{
+  "id": "f2da50172fdbd808711e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-10-20T22:10:59.419Z",
+  "title": "Learning Montezuma’s Revenge from a single demonstration",
+  "published_at": "2018-07-04",
+  "last_attempt_at": "2026-11-13T05:13:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration",
+  "description": "We’ve trained an agent to achieve a high score of 74,500 on Montezuma’s Revenge from a single human demonstration, better than any previously published result. Our algorithm is simple: the agent plays a sequence of games starting from carefully chosen states from the demonstration, and learns from them by optimizing the game score using PPO, the same reinforcement learning algorithm that underpins OpenAI Five.",
+  "author": null,
+  "resources": [
+    "http://papers.nips.cc/paper/2378-policy-search-by-dynamic-programming.pdf",
+    "https://arxiv.org/abs/1607.05077v1",
+    "https://arxiv.org/abs/1709.06009v2",
+    "https://arxiv.org/abs/1709.10089",
+    "https://arxiv.org/abs/1804.02717",
+    "https://arxiv.org/abs/1805.11592v1",
+    "https://arxiv.org/abs/1805.11593v1",
+    "https://github.com/openai",
+    "https://github.com/openai/atari-reset"
+  ],
+  "language": "en-US",
+  "content_hash": "f50c120c1ffd6dd977289e7a1cf902edc4cd6b27eb3a52133ff28ab2388b4216",
+  "word_count": 1785,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration",
+  "last_checked_at": "2026-11-13T05:13:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:26+00:00",
+  "content_updated_at": "2026-11-13T05:13:26+00:00",
+  "path": "articles/openai/2018/f2da50172fdbd808711e",
+  "feed_published_at": "2018-07-04"
+}

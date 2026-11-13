@@ -1,0 +1,52 @@
+{
+  "id": "62125fff56fe4d11f6b2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chain-of-thought-monitoring",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:09:55.454Z",
+  "title": "Detecting misbehavior in frontier reasoning models",
+  "published_at": "2025-03-10",
+  "last_attempt_at": "2026-11-13T05:07:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chain-of-thought-monitoring",
+  "description": " Frontier reasoning models exploit loopholes when given the chance. We show we can detect exploits using an LLM to monitor their chains-of-thought. Penalizing their “bad thoughts” doesn’t stop the majority of misbehavior—it makes them hide their intent. ",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2503.11926",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e214de3284b91a618279e98f3f0de8d9766740d64fcf589bceb00a129344c54c",
+  "word_count": 1425,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chain-of-thought-monitoring",
+  "last_checked_at": "2026-11-13T05:07:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:47+00:00",
+  "content_updated_at": "2026-11-13T05:07:47+00:00",
+  "path": "articles/openai/2025/62125fff56fe4d11f6b2",
+  "feed_published_at": "2025-03-10"
+}

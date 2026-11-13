@@ -1,0 +1,45 @@
+{
+  "id": "7d659148db82be53b4f4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/dolly",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:47+00:00",
+  "title": "Dolly helps teachers reclaim their work-life balance with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/dolly",
+  "description": "Dolly cuts teacher marking time 60-70%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d49c559afc41b6a7522d17538cbe7ac09a3459a6b3386f800ee48e83e0f09619",
+  "word_count": 1009,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/dolly",
+  "last_checked_at": "2026-11-13T05:08:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:48+00:00",
+  "content_updated_at": "2026-11-13T05:08:48+00:00",
+  "path": "articles/anthropic/undated/7d659148db82be53b4f4"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "64a5438057357330c3f4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/democratic-inputs-to-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:24:21.576Z",
+  "title": "Democratic inputs to AI",
+  "published_at": "2023-05-25",
+  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/democratic-inputs-to-ai",
+  "description": "Our nonprofit organization, OpenAI, Inc., is launching a program to award ten $100,000 grants to fund experiments in setting up a democratic process for deciding what rules AI systems should follow, within the bounds defined by the law.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2007.02423",
+    "https://arxiv.org/abs/2211.15006",
+    "https://arxiv.org/pdf/2302.00672.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "19a57b8c0ac9fdfaaf148e60bc3d9a935bb64fc21693c9a1b4efb0b7460e20ad",
+  "word_count": 1582,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/democratic-inputs-to-ai",
+  "last_checked_at": "2026-11-13T05:07:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:52+00:00",
+  "content_updated_at": "2026-11-13T05:07:52+00:00",
+  "path": "articles/openai/2023/64a5438057357330c3f4",
+  "feed_published_at": "2023-05-25"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "91cbcc3f3d510ed157ae",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/satispay",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:35+00:00",
+  "title": "How Satispay’s engineers write 75% of their code with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/satispay",
+  "description": "Satispay engineers write 75%+ of code with Claude. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "27c62af7d46376a0ae9c5898bc10300d2765754fae7c21a7a3a628f2760f0f02",
+  "word_count": 1153,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/satispay",
+  "last_checked_at": "2026-11-13T05:09:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:36+00:00",
+  "content_updated_at": "2026-11-13T05:09:36+00:00",
+  "path": "articles/anthropic/undated/91cbcc3f3d510ed157ae"
+}

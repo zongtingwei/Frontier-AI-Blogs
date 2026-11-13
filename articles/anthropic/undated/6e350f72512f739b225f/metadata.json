@@ -1,0 +1,46 @@
+{
+  "id": "6e350f72512f739b225f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/doordash-boris-office-hours",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "title": "Office Hours: Building the case for leaders who ship with DoorDash",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/doordash-boris-office-hours",
+  "description": "DoorDash co-founder and CTO Andy Fang joins Boris Cherny on raising AI fluency across all 4,000 employees. Watch the episode and read the full transcript.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "bcd121004187518d52116495294350988889ad04d2713d941e201fe2529ad9e3",
+  "word_count": 5648,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/doordash-boris-office-hours",
+  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:16+00:00",
+  "content_updated_at": "2026-11-13T05:08:16+00:00",
+  "path": "articles/anthropic/undated/6e350f72512f739b225f"
+}

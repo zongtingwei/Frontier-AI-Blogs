@@ -1,0 +1,55 @@
+{
+  "id": "b34c98233be7b51ec97b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-should-ai-systems-behave",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-27T20:09:30.734Z",
+  "title": "How should AI systems behave, and who should decide?",
+  "published_at": "2023-02-16",
+  "last_attempt_at": "2026-11-13T05:10:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-should-ai-systems-behave",
+  "description": "We’re clarifying how ChatGPT’s behavior is shaped and our plans for improving that behavior, allowing more user customization, and getting more public input into our decision-making in these areas.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2209.14375",
+    "https://arxiv.org/abs/2212.08073",
+    "https://cdn.openai.com/snapshot-of-chatgpt-model-behavior-guidelines.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/dalle-2-preview/blob/main/system-card.md"
+  ],
+  "language": "en-US",
+  "content_hash": "30d574506451e2163f27491f5a7b9b860d101b2b477e33d56fcad20b921191d2",
+  "word_count": 1501,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-should-ai-systems-behave",
+  "last_checked_at": "2026-11-13T05:10:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:53+00:00",
+  "content_updated_at": "2026-11-13T05:10:53+00:00",
+  "path": "articles/openai/2023/b34c98233be7b51ec97b",
+  "feed_published_at": "2023-02-16"
+}

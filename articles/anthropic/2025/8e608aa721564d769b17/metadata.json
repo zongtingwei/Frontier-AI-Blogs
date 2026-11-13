@@ -1,0 +1,52 @@
+{
+  "id": "8e608aa721564d769b17",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/values-wild",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:16.000Z",
+  "last_attempt_at": "2026-11-13T05:09:27+00:00",
+  "title": "Values in the wild: Discovering and analyzing values in real-world language model interactions",
+  "published_at": "2025-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/values-wild",
+  "description": "Anthropic research analyzing which values AI models express in real-world language model interactions.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.08073",
+    "https://arxiv.org/abs/2310.13548",
+    "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+    "https://huggingface.co/datasets/Anthropic/values-in-the-wild/"
+  ],
+  "language": "en",
+  "content_hash": "1fc98231ca283186cb144050b2d0a7118255eaa576dcef6c0e6e37c6bc968799",
+  "word_count": 1510,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/values-wild",
+  "last_checked_at": "2026-11-13T05:09:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:28+00:00",
+  "content_updated_at": "2026-11-13T05:09:28+00:00",
+  "path": "articles/anthropic/2025/8e608aa721564d769b17"
+}

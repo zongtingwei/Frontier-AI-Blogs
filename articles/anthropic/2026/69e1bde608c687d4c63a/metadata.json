@@ -1,0 +1,46 @@
+{
+  "id": "69e1bde608c687d4c63a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:03+00:00",
+  "title": "How our partners are putting Opus to work for cybersecurity",
+  "published_at": "2026-05-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
+  "description": "Learn how companies like Wiz, Palo Alto Networks, and Accenture are using Claude Opus to find and fix vulnerabilities faster and deploy AI defense at scale.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fbd045488695f1799be6900270c0a2f0a2c0aee20c3972686148ef056a7a4473",
+  "word_count": 1137,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
+  "last_checked_at": "2026-11-13T05:08:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:04+00:00",
+  "content_updated_at": "2026-11-13T05:08:04+00:00",
+  "path": "articles/anthropic/2026/69e1bde608c687d4c63a"
+}

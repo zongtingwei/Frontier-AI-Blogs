@@ -1,0 +1,53 @@
+{
+  "id": "9092d5eb66f29547408d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/singapore-airlines-travel-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:29.153Z",
+  "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+  "published_at": "2026-11-10",
+  "last_attempt_at": "2026-11-13T05:09:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/singapore-airlines-travel-work",
+  "description": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ba7f984e1bb390aa8a3b42fd7536894d18fd2078eb8d6eae9e0451acd978754d",
+  "word_count": 1123,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "powerpoint",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/singapore-airlines-travel-work",
+  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "path": "articles/openai/2026/9092d5eb66f29547408d",
+  "feed_published_at": "2026-11-10"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2ffdfecb06b48aa98d53",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/cowork-built-in-browser",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:37+00:00",
+  "title": "Claude gets its own browser in Cowork",
+  "published_at": "2026-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/cowork-built-in-browser",
+  "description": "Claude now has its own browser inside the Cowork desktop app. It opens sites, reads pages, and works in them while you keep working. No extension, and your own tabs and logins stay out of it.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7eb871a60e37d3d8987fafcb2bef793f9b57ea3b1336478d1da8e3a55e589038",
+  "word_count": 584,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/cowork-built-in-browser",
+  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:39+00:00",
+  "content_updated_at": "2026-11-13T05:05:39+00:00",
+  "path": "articles/anthropic/2026/2ffdfecb06b48aa98d53"
+}

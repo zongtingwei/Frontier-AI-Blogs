@@ -1,0 +1,48 @@
+{
+  "id": "5a51bac8c3b3abfebea1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/frontier-model-security",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:34:25.000Z",
+  "last_attempt_at": "2026-11-13T05:07:25+00:00",
+  "title": "Frontier model security",
+  "published_at": "2023-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/frontier-model-security",
+  "description": "Cybersecurity best practices for frontier AI labs, including two-party control and treating frontier AI as critical infrastructure.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www.sqfi.com/wp-content/uploads/2018/08/FSMA-FAQs-for-website-.pdf"
+  ],
+  "language": "en",
+  "content_hash": "ea52871ca9268860d3ae74f32b100e76ff8858e5d80a3dbd461fbbbc217d1310",
+  "word_count": 985,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/frontier-model-security",
+  "last_checked_at": "2026-11-13T05:07:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:25+00:00",
+  "content_updated_at": "2026-11-13T05:07:25+00:00",
+  "path": "articles/anthropic/2023/5a51bac8c3b3abfebea1"
+}

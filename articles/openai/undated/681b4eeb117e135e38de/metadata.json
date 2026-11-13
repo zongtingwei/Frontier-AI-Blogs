@@ -1,0 +1,39 @@
+{
+  "id": "681b4eeb117e135e38de",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:11:52.740Z",
+  "last_attempt_at": "2026-11-13T05:15:27+00:00",
+  "title": "Download the ChatGPT Work guide for data teams",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams",
+  "description": "Download the guide to see how OpenAI’s data team uses ChatGPT Work to investigate business questions, build dashboards, and turn findings into clear next steps.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "cca6c0f0f8c25563b5373d639f4cefce714dce1a0304fdbb6e4c51743ed4053a",
+  "word_count": 48,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams",
+  "last_checked_at": "2026-11-13T05:15:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:30+00:00",
+  "content_updated_at": "2026-11-13T05:15:30+00:00",
+  "path": "articles/openai/undated/681b4eeb117e135e38de"
+}

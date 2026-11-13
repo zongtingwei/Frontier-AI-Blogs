@@ -1,0 +1,52 @@
+{
+  "id": "681449a16b86505f9479",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/notion",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "title": "Notion builds agent orchestration where teams and Claude collaborate on real work",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/notion",
+  "description": "Notion reduced costs by 90% and latency 85% with prompt caching. Read the case study to see how they build with Claude Managed Agents.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b1cb062771ec75bebff65a699bf7d3668dadcafb6ee2bffc8631db577e671f7c",
+  "word_count": 1313,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/notion",
+  "last_checked_at": "2026-11-13T05:08:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:01+00:00",
+  "content_updated_at": "2026-11-13T05:08:01+00:00",
+  "path": "articles/anthropic/undated/681449a16b86505f9479"
+}

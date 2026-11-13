@@ -1,0 +1,57 @@
+{
+  "id": "059597e6b10663e40960",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T11:07:14.219Z",
+  "title": "1 million business customers: the fastest-growing business platform in history",
+  "published_at": "2025-11-05",
+  "last_attempt_at": "2026-11-13T05:03:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
+  "description": "More than 1 million business customers around the world now use OpenAI. Across healthcare, life sciences, financial services, and more, ChatGPT and our APIs are driving a new era of intelligent, AI-powered work.",
+  "author": null,
+  "resources": [
+    "https://ai.wharton.upenn.edu/wp-content/uploads/2025/10/2025-Wharton-GBK-AI-Adoption-Report_Full-Report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0f8234ad10d3a7155b8edff15854d36bd973d26cd9e5256db3e63f864ee3ec08",
+  "word_count": 702,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "multimodal"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
+  "last_checked_at": "2026-11-13T05:03:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:54+00:00",
+  "content_updated_at": "2026-11-13T05:03:54+00:00",
+  "path": "articles/openai/2025/059597e6b10663e40960",
+  "feed_published_at": "2025-11-05"
+}

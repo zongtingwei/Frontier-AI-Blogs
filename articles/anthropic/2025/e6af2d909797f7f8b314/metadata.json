@@ -1,0 +1,51 @@
+{
+  "id": "e6af2d909797f7f8b314",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:54+00:00",
+  "title": "How enterprises are building AI agents in 2026",
+  "published_at": "2025-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026",
+  "description": "New research from 500+ technical leaders reveals how enterprises are deploying AI agents in 2026—and why 80% already report measurable ROI.",
+  "author": null,
+  "resources": [
+    "https://cdn.sanity.io/files/4zrzovbb/website/cd77281ebc251e6b860543d8943ede8d06c4ef50.pdf"
+  ],
+  "language": "en",
+  "content_hash": "b523305a61b27219088dd0d4a31c2ddd9448053b2e6b748b805b2552a09523ac",
+  "word_count": 553,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026",
+  "last_checked_at": "2026-11-13T05:12:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:55+00:00",
+  "content_updated_at": "2026-11-13T05:12:55+00:00",
+  "path": "articles/anthropic/2025/e6af2d909797f7f8b314"
+}

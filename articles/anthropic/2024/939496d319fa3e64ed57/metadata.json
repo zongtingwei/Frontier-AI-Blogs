@@ -1,0 +1,49 @@
+{
+  "id": "939496d319fa3e64ed57",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/transformer-circuits",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:02.000Z",
+  "last_attempt_at": "2026-11-13T05:15:38+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/2024/939496d319fa3e64ed57",
+  "title": "Reflections on qualitative research",
+  "published_at": "2024-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/transformer-circuits",
+  "description": "Why qualitative research plays a central role in interpretability, with heuristics for judging the quality of qualitative work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://transformer-circuits.pub/2024/qualitative-essay/index.html"
+  ],
+  "language": "en",
+  "content_hash": "0ac582bff2d053a18255e8f34b45a1f345d15339c369103870278d7930416a57",
+  "word_count": 54,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/transformer-circuits",
+  "last_checked_at": "2026-11-13T05:15:39+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:39+00:00",
+  "content_updated_at": "2026-11-13T05:15:39+00:00"
+}

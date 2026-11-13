@@ -1,0 +1,62 @@
+{
+  "id": "a1369f340608f6330eec",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Towards training-time mitigations for alignment faking in RL",
+  "last_attempt_at": "2026-11-13T05:16:32+00:00",
+  "published_at": "2025-12-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://arxiv.org/abs/2105.14111",
+    "https://arxiv.org/abs/2210.01790",
+    "https://arxiv.org/abs/2401.06102",
+    "https://arxiv.org/abs/2402.03300",
+    "https://arxiv.org/abs/2402.04249",
+    "https://arxiv.org/abs/2406.14546",
+    "https://arxiv.org/abs/2412.14093",
+    "https://arxiv.org/abs/2505.23836",
+    "https://arxiv.org/abs/2506.18032",
+    "https://huggingface.co/datasets/Anthropic/alignment-faking-rl"
+  ],
+  "language": "en",
+  "content_hash": "24442f6e270bb150eb848904fbb0ca9ea1cd881eb2eabecdeae7219cf9f11b35",
+  "word_count": 20390,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations",
+  "last_checked_at": "2026-11-13T05:16:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:11+00:00",
+  "content_updated_at": "2026-11-13T05:10:11+00:00",
+  "path": "articles/anthropic/2025/a1369f340608f6330eec",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

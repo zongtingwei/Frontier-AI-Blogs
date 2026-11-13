@@ -1,0 +1,44 @@
+{
+  "id": "07fce78e11bb5f9dbe8e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/supermetrics",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:58+00:00",
+  "title": "Supermetrics lets marketers manage ad campaigns from a conversation with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/supermetrics",
+  "description": "Supermetrics lets marketers query live ad data and adjust campaigns in Claude — 250% monthly user growth and 10-hour client reports done in 20 minutes.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d3daa34aefd2755ec6d8b8df91463c8c9f0b6cfdbfc77067be61e96e25a2cdc4",
+  "word_count": 1052,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "spreadsheet"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/supermetrics",
+  "last_checked_at": "2026-11-13T05:03:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:59+00:00",
+  "content_updated_at": "2026-11-13T05:03:59+00:00",
+  "path": "articles/anthropic/undated/07fce78e11bb5f9dbe8e"
+}

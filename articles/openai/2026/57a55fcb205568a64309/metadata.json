@@ -1,0 +1,53 @@
+{
+  "id": "57a55fcb205568a64309",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-b2b-signals",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:47.818Z",
+  "title": "How frontier firms are pulling ahead",
+  "published_at": "2026-05-06",
+  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-b2b-signals",
+  "description": "OpenAI’s B2B Signals research shows how frontier enterprises deepen AI adoption, scale Codex-powered agentic workflows, and build durable competitive advantage.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ee7c9b73d9eb2463d8ff0cc6752ece4afe811f5fe70054d4a66f74b5199d30d5",
+  "word_count": 1140,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-b2b-signals",
+  "last_checked_at": "2026-11-13T05:07:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:20+00:00",
+  "content_updated_at": "2026-11-13T05:07:20+00:00",
+  "path": "articles/openai/2026/57a55fcb205568a64309",
+  "feed_published_at": "2026-05-06"
+}

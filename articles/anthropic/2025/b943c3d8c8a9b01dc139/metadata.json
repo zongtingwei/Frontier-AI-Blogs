@@ -1,0 +1,44 @@
+{
+  "id": "b943c3d8c8a9b01dc139",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-powered-artifacts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:05+00:00",
+  "title": "Build and share AI-powered apps with Claude",
+  "published_at": "2025-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-powered-artifacts",
+  "description": "Build and share AI-powered apps directly in Claude. ‍ Update: Now available on Team and Enterprise plans. (July 31, 2025) Update: Upload PDFs, images, and more into your artifact.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "80b01dfc29a19576feb2ce03af2162e44adabfc5811fec7c8c1416e9ffd35f54",
+  "word_count": 397,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-powered-artifacts",
+  "last_checked_at": "2026-11-13T05:11:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:06+00:00",
+  "content_updated_at": "2026-11-13T05:11:06+00:00",
+  "path": "articles/anthropic/2025/b943c3d8c8a9b01dc139"
+}

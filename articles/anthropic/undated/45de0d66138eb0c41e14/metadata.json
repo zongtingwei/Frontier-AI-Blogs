@@ -1,0 +1,46 @@
+{
+  "id": "45de0d66138eb0c41e14",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Distributed Representations: Composition & Superposition",
+  "last_attempt_at": "2026-11-13T05:06:35+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "5f2fcce982faaff63e8cc5ee3f55dec7c0d32e7159e3113fc658251dd7f2248f",
+  "word_count": 2041,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+  "last_checked_at": "2026-11-13T05:06:36+00:00",
+  "last_error": null,
+  "etag": "W/\"ac6403c5670f40b96a9e823aa42a3e4a\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:25 GMT",
+  "first_archived_at": "2026-11-13T05:06:36+00:00",
+  "content_updated_at": "2026-11-13T05:06:36+00:00",
+  "path": "articles/anthropic/undated/45de0d66138eb0c41e14",
+  "feed_updated_at": "2023-05-04T00:00:00+00:00"
+}

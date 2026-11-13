@@ -1,0 +1,55 @@
+{
+  "id": "b085c7f1762bfee8ae1c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-21T19:53:59.000Z",
+  "last_attempt_at": "2026-11-13T05:10:44+00:00",
+  "title": "Developing Enterprise Frontier Safeguards with our customers",
+  "published_at": "2026-09-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-21",
+  "canonical_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "af8acac351e705f4b6db7dacc7a9eae54bb9c3b1429173a4bd5f029319dbf157",
+  "word_count": 1072,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+  "last_checked_at": "2026-11-13T05:10:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:45+00:00",
+  "content_updated_at": "2026-11-13T05:10:45+00:00",
+  "path": "articles/anthropic/2026/b085c7f1762bfee8ae1c"
+}

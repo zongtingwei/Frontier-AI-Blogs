@@ -1,0 +1,48 @@
+{
+  "id": "fb38965b12e07c81862a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/strengthening-the-us-ai-supply-chain",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:42.859Z",
+  "title": "Strengthening the US AI supply chain through domestic manufacturing",
+  "published_at": "2026-01-15",
+  "last_attempt_at": "2026-11-13T05:13:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/strengthening-the-us-ai-supply-chain",
+  "description": "OpenAI launches a new RFP to strengthen the U.S. AI supply chain by accelerating domestic manufacturing, creating jobs, and scaling AI infrastructure.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/21b88bb5-10a3-4566-919d-f9a6b9c3e632/%5BOpenAI_OSTP%20RFI%20Oct%2027%202025%5D.pdf",
+    "https://cdn.openai.com/pdf/rfp-for-us-hardware-manufacturing.pdf",
+    "https://github.com/openai",
+    "https://openaiassets.blob.core.windows.net/$web/pdf/rfp-for-us-hardware-manufacturing.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "cace44e4902632788e168ddcd70b00107b6bab280e158936c383ef75e8e9df41",
+  "word_count": 487,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/strengthening-the-us-ai-supply-chain",
+  "last_checked_at": "2026-11-13T05:13:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:44+00:00",
+  "content_updated_at": "2026-11-13T05:13:44+00:00",
+  "path": "articles/openai/2026/fb38965b12e07c81862a",
+  "feed_published_at": "2026-01-15"
+}

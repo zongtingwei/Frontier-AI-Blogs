@@ -1,0 +1,42 @@
+{
+  "id": "1a062c1f06a2c908795f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/reversia",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:42+00:00",
+  "title": "Reversia translates e-commerce stores across 110+ languages with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/reversia",
+  "description": "Reversia translates stores across 110+ languages at 99% accuracy. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "aad1de28f43abfc0907f100c6d57df7e94f004d0f34ed28b0e2e3b952397f420",
+  "word_count": 977,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/reversia",
+  "last_checked_at": "2026-11-13T05:04:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:45+00:00",
+  "content_updated_at": "2026-11-13T05:04:45+00:00",
+  "path": "articles/anthropic/undated/1a062c1f06a2c908795f"
+}

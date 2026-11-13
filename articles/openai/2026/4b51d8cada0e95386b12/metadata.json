@@ -1,0 +1,52 @@
+{
+  "id": "4b51d8cada0e95386b12",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/figma-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:49.861Z",
+  "title": "OpenAI Codex and Figma launch seamless code-to-design experience",
+  "published_at": "2026-02-26",
+  "last_attempt_at": "2026-11-13T05:06:48+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/figma-partnership",
+  "description": "OpenAI and Figma launch a new Codex integration that connects code and design, enabling teams to move between implementation and the Figma canvas to iterate and ship faster.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f10f9331ff6145c71e4672d75041c2c471eb16ec642ecf51d66b2a12b5cb1382",
+  "word_count": 702,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/figma-partnership",
+  "last_checked_at": "2026-11-13T05:06:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:51+00:00",
+  "content_updated_at": "2026-11-13T05:06:51+00:00",
+  "path": "articles/openai/2026/4b51d8cada0e95386b12",
+  "feed_published_at": "2026-02-26"
+}

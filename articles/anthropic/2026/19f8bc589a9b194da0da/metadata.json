@@ -1,0 +1,41 @@
+{
+  "id": "19f8bc589a9b194da0da",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Your apps can now open in Claude, and Claude can work in them",
+  "last_attempt_at": "2026-11-13T05:04:42+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+  "description": "Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "e0950d6dc14dc06cd1c499b94ca8edc7b9a20582f8c51e28f0777a0dcfa917cb",
+  "word_count": 666,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+  "last_checked_at": "2026-11-13T05:04:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:43+00:00",
+  "content_updated_at": "2026-11-13T05:04:43+00:00",
+  "path": "articles/anthropic/2026/19f8bc589a9b194da0da"
+}

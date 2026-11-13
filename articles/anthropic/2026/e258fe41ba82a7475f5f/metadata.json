@@ -1,0 +1,54 @@
+{
+  "id": "e258fe41ba82a7475f5f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/distillation-defenses",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-17T05:44:23.000Z",
+  "title": "Strengthening our defenses against distillation attacks",
+  "last_attempt_at": "2026-11-13T05:12:42+00:00",
+  "published_at": "2026-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-17",
+  "canonical_url": "https://www.anthropic.com/news/distillation-defenses",
+  "description": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2608.09867"
+  ],
+  "language": "en",
+  "content_hash": "076a592481e7e6dd75270bd223c4880ad4ba8eda3c55bf68903f6a697cbc2c5f",
+  "word_count": 2037,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/distillation-defenses",
+  "last_checked_at": "2026-11-13T05:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:42+00:00",
+  "content_updated_at": "2026-11-13T05:12:42+00:00",
+  "path": "articles/anthropic/2026/e258fe41ba82a7475f5f"
+}

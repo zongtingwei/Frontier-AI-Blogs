@@ -1,0 +1,59 @@
+{
+  "id": "fdf79b14e258280c0a44",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/petri",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Petri: An open-source auditing tool to accelerate AI safety research",
+  "last_attempt_at": "2026-11-13T05:16:43+00:00",
+  "published_at": "2025-10-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/petri",
+  "description": null,
+  "author": null,
+  "resources": [
+    "http://github.com/safety-research/petri",
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://alignment.anthropic.com/2025/openai-findings/",
+    "https://arxiv.org/pdf/2210.01240",
+    "https://github.com/safety-research/petri",
+    "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf"
+  ],
+  "language": "en",
+  "content_hash": "d9a3f72e6cf49a5d86c6be040e478baff56115952a9b42ac97ae453717e3c439",
+  "word_count": 6871,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/petri",
+  "last_checked_at": "2026-11-13T05:16:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:48+00:00",
+  "content_updated_at": "2026-11-13T05:13:48+00:00",
+  "path": "articles/anthropic/2025/fdf79b14e258280c0a44",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "441c60b2d154befcfa01",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:30+00:00",
+  "title": "How to create Skills: Key steps, limitations, and examples",
+  "published_at": "2025-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
+  "description": "Learn how to write custom skills that extend Claude's capabilities. Follow our 5-step guide with real examples to build specialized workflows for your tasks.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/skills",
+    "https://github.com/anthropics/skills/blob/main/brand-guidelines/SKILL.md?plain=1",
+    "https://github.com/anthropics/skills/tree/main/document-skills/docx",
+    "https://github.com/anthropics/skills/tree/main/skill-creator"
+  ],
+  "language": "en",
+  "content_hash": "4f4fb49c8a3d51788d74027208d787561a1442e2bbf3749563f435f674b42997",
+  "word_count": 4269,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
+  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:32+00:00",
+  "content_updated_at": "2026-11-13T05:06:32+00:00",
+  "path": "articles/anthropic/2025/441c60b2d154befcfa01"
+}

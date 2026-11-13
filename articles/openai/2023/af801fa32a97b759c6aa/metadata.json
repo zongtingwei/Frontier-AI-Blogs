@@ -1,0 +1,39 @@
+{
+  "id": "af801fa32a97b759c6aa",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-plus",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:42:55.723Z",
+  "title": "Introducing ChatGPT Plus",
+  "published_at": "2023-02-01",
+  "last_attempt_at": "2026-11-13T05:10:40+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-plus",
+  "description": "We’re launching a pilot subscription plan for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e414995cb70d224ec10e14c2d6744398ed7148d68ae3a7a3edac13320dfd6bde",
+  "word_count": 253,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-plus",
+  "last_checked_at": "2026-11-13T05:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "path": "articles/openai/2023/af801fa32a97b759c6aa",
+  "feed_published_at": "2023-02-01"
+}

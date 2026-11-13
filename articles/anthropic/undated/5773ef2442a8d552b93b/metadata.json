@@ -1,0 +1,38 @@
+{
+  "id": "5773ef2442a8d552b93b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:15:21+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/undated/5773ef2442a8d552b93b",
+  "title": "The Financial Services Guide to Building Autonomous AI Agents",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents",
+  "description": "Learn how financial institutions build AI agents with Claude and Amazon Bedrock: use cases, architecture patterns, timelines, and team structures.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/c74f4d9a496fad49b7a1d50a8bfcd7334d74f73a.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "2748c33a9281e781ad089e5eb3d214fb975859baf90d4e1c604680f0e31edd22",
+  "word_count": 68,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents",
+  "last_checked_at": "2026-11-13T05:15:22+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:22+00:00",
+  "content_updated_at": "2026-11-13T05:15:22+00:00"
+}

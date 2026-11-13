@@ -1,0 +1,54 @@
+{
+  "id": "4fb73cf59fb260602a79",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:10:25.128Z",
+  "title": "OpenAI and Los Alamos National Laboratory announce bioscience research partnership",
+  "published_at": "2024-07-10",
+  "last_attempt_at": "2026-11-13T05:06:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
+  "description": "OpenAI and Los Alamos National Laboratory are working to develop safety evaluations to assess and measure biological capabilities and risks associated with frontier models.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "091be6e9f4c91a01fad230f5633dc593a4781c50b6aa5e9c1b6ecb8c896b1f4c",
+  "word_count": 843,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "multimodal"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
+  "last_checked_at": "2026-11-13T05:07:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:00+00:00",
+  "content_updated_at": "2026-11-13T05:07:00+00:00",
+  "path": "articles/openai/2024/4fb73cf59fb260602a79",
+  "feed_published_at": "2024-07-10"
+}

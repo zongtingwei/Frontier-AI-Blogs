@@ -1,0 +1,55 @@
+{
+  "id": "8a424d75a52656da5062",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-07T23:12:43.000Z",
+  "title": "Teaching AI to build scientific models",
+  "last_attempt_at": "2026-11-13T05:09:18+00:00",
+  "published_at": "2026-11-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-07",
+  "canonical_url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+  "description": "AI for Science grantees Jakob Macke, Daniel Gedon, and Stefan Wahl on how AI is starting to change how scientific models are built and interpreted.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2506.13131",
+    "https://arxiv.org/abs/2607.17540",
+    "https://arxiv.org/abs/2608.09696"
+  ],
+  "language": "en",
+  "content_hash": "d5aeaa84401d38c3e30f9c96c0711c5637636a25040c0ee95aa5826c48d5a7fb",
+  "word_count": 3348,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "life-sciences": [
+      "protein",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+  "last_checked_at": "2026-11-13T05:09:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:19+00:00",
+  "content_updated_at": "2026-11-13T05:09:19+00:00",
+  "path": "articles/anthropic/2026/8a424d75a52656da5062"
+}

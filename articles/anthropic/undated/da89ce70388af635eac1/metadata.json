@@ -1,0 +1,56 @@
+{
+  "id": "da89ce70388af635eac1",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/bumpers",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Putting up Bumpers",
+  "last_attempt_at": "2026-11-13T05:16:40+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/bumpers",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+    "https://arxiv.org/abs/2202.03286",
+    "https://arxiv.org/abs/2312.06942",
+    "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+    "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf"
+  ],
+  "language": "en",
+  "content_hash": "0f765a25216bc71608c97f7131c84454e076a1c72ba294de8973c4100ab1ec8e",
+  "word_count": 4754,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "agent",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/bumpers",
+  "last_checked_at": "2026-11-13T05:16:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:19+00:00",
+  "content_updated_at": "2026-11-13T05:12:19+00:00",
+  "path": "articles/anthropic/undated/da89ce70388af635eac1",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

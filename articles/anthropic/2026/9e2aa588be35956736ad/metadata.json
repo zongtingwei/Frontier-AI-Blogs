@@ -1,0 +1,45 @@
+{
+  "id": "9e2aa588be35956736ad",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "title": "How Anthropic's cybersecurity team built a threat detection platform with Claude Code",
+  "published_at": "2026-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity",
+  "description": "Jackie Bow, technical lead for Anthropic's Detection Platform Engineering team, shares how her team uses Claude Code to build tools that automate alert triage, accelerate investigations, and transform how security analysts work.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1494a927e6e8a91f2bbf8d8e605034a8debdb4352b24a8acace64d7a166e4a9b",
+  "word_count": 1682,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity",
+  "last_checked_at": "2026-11-13T05:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:05+00:00",
+  "content_updated_at": "2026-11-13T05:10:05+00:00",
+  "path": "articles/anthropic/2026/9e2aa588be35956736ad"
+}

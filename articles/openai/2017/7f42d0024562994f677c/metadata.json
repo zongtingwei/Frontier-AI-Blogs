@@ -1,0 +1,46 @@
+{
+  "id": "7f42d0024562994f677c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:28:21.222Z",
+  "title": "Emergence of grounded compositional language in multi-agent populations",
+  "published_at": "2017-03-15",
+  "last_attempt_at": "2026-11-13T05:08:52+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1703.04908",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8200e08019d2d9f1b91544f2becfc50aca8abac9319ed91c06e7b5697c2c6a13",
+  "word_count": 156,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations",
+  "last_checked_at": "2026-11-13T05:08:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:54+00:00",
+  "content_updated_at": "2026-11-13T05:08:54+00:00",
+  "path": "articles/openai/2017/7f42d0024562994f677c",
+  "feed_published_at": "2017-03-15"
+}

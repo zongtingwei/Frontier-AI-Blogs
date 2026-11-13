@@ -1,0 +1,51 @@
+{
+  "id": "89c09d6960f28f3fc2da",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-infosys",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:40:30.000Z",
+  "last_attempt_at": "2026-11-13T05:09:16+00:00",
+  "title": "Anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries",
+  "published_at": "2026-02-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-infosys",
+  "description": "Anthropic and Infosys will build AI agents for telecom, financial services, manufacturing, and other regulated industries.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "478781d3dc90f7f1a6887128855da7701dc483fdb734688b21a391cc740db0ae",
+  "word_count": 586,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-infosys",
+  "last_checked_at": "2026-11-13T05:09:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:17+00:00",
+  "content_updated_at": "2026-11-13T05:09:17+00:00",
+  "path": "articles/anthropic/2026/89c09d6960f28f3fc2da"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3696e67c2c9e8aaad24a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/patch-the-planet",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T05:11:22.933Z",
+  "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+  "published_at": "2026-06-22",
+  "last_attempt_at": "2026-11-13T05:05:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/patch-the-planet",
+  "description": "OpenAI introduces Patch the Planet, a Daybreak initiative helping open-source maintainers find, validate, and fix vulnerabilities with AI and expert review.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openbsd/src/commit/1957873d2063db11dab780eca75b5e629d1e838d"
+  ],
+  "language": "en-US",
+  "content_hash": "1d3d08a5e3581458390ec21f7174ad35f372fcab619d4e6b61a626bec3276118",
+  "word_count": 1640,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/patch-the-planet",
+  "last_checked_at": "2026-11-13T05:05:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:59+00:00",
+  "content_updated_at": "2026-11-13T05:05:59+00:00",
+  "path": "articles/openai/2026/3696e67c2c9e8aaad24a",
+  "feed_published_at": "2026-06-22"
+}

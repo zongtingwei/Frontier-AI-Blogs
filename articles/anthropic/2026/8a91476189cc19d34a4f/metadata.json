@@ -1,0 +1,49 @@
+{
+  "id": "8a91476189cc19d34a4f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:19.000Z",
+  "title": "Launching an opt-in vulnerability-finding service for open-source software",
+  "last_attempt_at": "2026-11-13T05:09:19+00:00",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
+  "description": "We’re launching OSS Scanner, an opt-in vulnerability scanner for the open-source ecosystem informed by our experience using Claude to find vulnerabilities during Project Glasswing. Projects that join will receive thorough, periodic security scans by our strongest models at no cost.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2506.02548",
+    "https://github.com/anthropics/oss-scanner"
+  ],
+  "language": "en",
+  "content_hash": "13fd8b51487f67bd27d2260fbf4776e819fd3a5e5643cf7118b7871549f64e5f",
+  "word_count": 970,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
+  "last_checked_at": "2026-11-13T05:09:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:20+00:00",
+  "content_updated_at": "2026-11-13T05:09:20+00:00",
+  "path": "articles/anthropic/2026/8a91476189cc19d34a4f"
+}

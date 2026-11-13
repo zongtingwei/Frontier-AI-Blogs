@@ -1,0 +1,57 @@
+{
+  "id": "6d7ad609a0608e58395a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:28:08.000Z",
+  "title": "Effective context engineering for AI agents",
+  "last_attempt_at": "2026-11-13T05:08:13+00:00",
+  "published_at": "2025-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "description": "In this post, we explore strategies for effectively curating and managing their context.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1706.03762",
+    "https://arxiv.org/pdf/2306.15595",
+    "https://huggingface.co/blog/Esmail-AGumaan/attention-is-all-you-need"
+  ],
+  "language": "en",
+  "content_hash": "d80609f225bd0628a9dd5d89a07f87d097332ea55d1e49975ce66730f9bf3022",
+  "word_count": 3013,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "last_checked_at": "2026-11-13T05:08:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:14+00:00",
+  "content_updated_at": "2026-11-13T05:08:14+00:00",
+  "path": "articles/anthropic/2025/6d7ad609a0608e58395a"
+}

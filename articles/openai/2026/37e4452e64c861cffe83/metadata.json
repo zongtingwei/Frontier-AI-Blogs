@@ -1,0 +1,52 @@
+{
+  "id": "37e4452e64c861cffe83",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/cogent-security",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-13T01:53:50.372Z",
+  "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+  "published_at": "2026-11-10",
+  "last_attempt_at": "2026-11-13T05:05:58+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/cogent-security",
+  "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b0a7d7aeaee1933cef507507db9e49147ea1ec2a25d69e5cd5d3cabeca8f8b24",
+  "word_count": 985,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/cogent-security",
+  "last_checked_at": "2026-11-13T05:06:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:01+00:00",
+  "content_updated_at": "2026-11-13T05:06:01+00:00",
+  "path": "articles/openai/2026/37e4452e64c861cffe83",
+  "feed_published_at": "2026-11-10"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "39358eeccb703a6614c0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+  "last_attempt_at": "2026-11-13T05:06:04+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+  "description": "Anthropic introduces Claude Sheets and Claude Whiteboards, and an upgrade to interactive connectors. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b882b094527e76238f0f0227f3767299acca7daf49887ed3b9874735007318b6",
+  "word_count": 1236,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "document",
+      "meeting",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+  "last_checked_at": "2026-11-13T05:06:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:06+00:00",
+  "content_updated_at": "2026-11-13T05:06:06+00:00",
+  "path": "articles/anthropic/2026/39358eeccb703a6614c0"
+}

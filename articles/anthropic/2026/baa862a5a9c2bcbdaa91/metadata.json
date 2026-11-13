@@ -1,0 +1,51 @@
+{
+  "id": "baa862a5a9c2bcbdaa91",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/spending-your-effort",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-25",
+  "title": "Using Claude Code: Spending your effort",
+  "last_attempt_at": "2026-11-13T05:11:08+00:00",
+  "published_at": "2026-09-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/spending-your-effort",
+  "description": "What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.",
+  "author": {
+    "@type": "Person",
+    "name": "Thariq Shihipar"
+  },
+  "resources": [
+    "https://github.com/harbor-framework/terminal-bench/releases/tag/v3.0.0"
+  ],
+  "language": "en",
+  "content_hash": "ab45331307ed4f2cf0e579aebef7f1c657259de29f7769a7a72478d456d3d24b",
+  "word_count": 2055,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/spending-your-effort",
+  "last_checked_at": "2026-11-13T05:11:09+00:00",
+  "last_error": null,
+  "etag": "W/\"cde8e9cc5d5c283bf6835df7649fef43\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:09+00:00",
+  "content_updated_at": "2026-11-13T05:11:09+00:00",
+  "path": "articles/anthropic/2026/baa862a5a9c2bcbdaa91"
+}

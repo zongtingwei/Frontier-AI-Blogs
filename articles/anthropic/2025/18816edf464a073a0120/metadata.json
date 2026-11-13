@@ -1,0 +1,62 @@
+{
+  "id": "18816edf464a073a0120",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:09:08.000Z",
+  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "title": "Introducing Claude Sonnet 4.5",
+  "published_at": "2025-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+  "description": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2407.01489",
+    "https://cdn.openai.com/gpt-5-system-card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "06437e1cee7913a412f89f955ee4d5ef0c11e1fd9073a9c655ac956e355091e7",
+  "word_count": 1481,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "coding"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+  "last_checked_at": "2026-11-13T05:04:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:38+00:00",
+  "content_updated_at": "2026-11-13T05:04:38+00:00",
+  "path": "articles/anthropic/2025/18816edf464a073a0120"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ca2bdfcccfa09e4deb3b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/statement-comments-secretary-war",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:31:34.000Z",
+  "last_attempt_at": "2026-11-13T05:11:44+00:00",
+  "title": "Statement on the comments from Secretary of War Pete Hegseth",
+  "published_at": "2026-02-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/statement-comments-secretary-war",
+  "description": "Anthropic's response to the Secretary of War and advice for customers",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "c3e49abcbd7ea30490381fa0b8a2e98048d85ca31b65afaf9ddaf0932e14d740",
+  "word_count": 534,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/statement-comments-secretary-war",
+  "last_checked_at": "2026-11-13T05:11:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:45+00:00",
+  "content_updated_at": "2026-11-13T05:11:45+00:00",
+  "path": "articles/anthropic/2026/ca2bdfcccfa09e4deb3b"
+}

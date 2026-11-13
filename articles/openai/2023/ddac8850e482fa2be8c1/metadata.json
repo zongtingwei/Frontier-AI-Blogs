@@ -1,0 +1,47 @@
+{
+  "id": "ddac8850e482fa2be8c1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:09:47.564Z",
+  "title": "New AI classifier for indicating AI-written text",
+  "published_at": "2023-01-31",
+  "last_attempt_at": "2026-11-13T05:12:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+  "description": "We’re launching a classifier trained to distinguish between AI-written and human-written text.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/gpt-2-output-dataset/tree/master/detector"
+  ],
+  "language": "en-US",
+  "content_hash": "265b0a1f7d7aba8f3800d125502be6a7f3ca31569b7134bf2d77d163b65dd943",
+  "word_count": 842,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "pretraining"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+  "last_checked_at": "2026-11-13T05:12:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:31+00:00",
+  "content_updated_at": "2026-11-13T05:12:31+00:00",
+  "path": "articles/openai/2023/ddac8850e482fa2be8c1",
+  "feed_published_at": "2023-01-31"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "68ffcf2c57450e50fe4e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-opus-4-1",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:03:26.000Z",
+  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "title": "Claude Opus 4.1",
+  "published_at": "2025-08-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-opus-4-1",
+  "description": "Claude Opus 4.1 is an upgrade over Opus 4 in agentic tasks, real-world coding, and reasoning.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+    "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9dc27078b9dcec547449919dc853537f948974fa523075ed34a51fa674dd6863",
+  "word_count": 546,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-opus-4-1",
+  "last_checked_at": "2026-11-13T05:08:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:02+00:00",
+  "content_updated_at": "2026-11-13T05:08:02+00:00",
+  "path": "articles/anthropic/2025/68ffcf2c57450e50fe4e"
+}

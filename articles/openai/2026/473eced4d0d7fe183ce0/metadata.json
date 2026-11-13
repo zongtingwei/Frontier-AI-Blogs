@@ -1,0 +1,49 @@
+{
+  "id": "473eced4d0d7fe183ce0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-for-knowledge-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:34.523Z",
+  "title": "Codex is becoming a productivity tool for everyone",
+  "published_at": "2026-06-02",
+  "last_attempt_at": "2026-11-13T05:06:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-for-knowledge-work",
+  "description": "The Next Era of Knowledge Work report explores how Codex is transforming productivity through AI-powered research, data analysis, workflow automation, and content creation.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/the-next-era-of-knowledge-work.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "18c0f1c8ac66b8e6033ef26df8dd4729e5b4e0b36729270e298d822708d98f36",
+  "word_count": 281,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "workflow",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-for-knowledge-work",
+  "last_checked_at": "2026-11-13T05:06:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:38+00:00",
+  "content_updated_at": "2026-11-13T05:06:38+00:00",
+  "path": "articles/openai/2026/473eced4d0d7fe183ce0",
+  "feed_published_at": "2026-06-02"
+}

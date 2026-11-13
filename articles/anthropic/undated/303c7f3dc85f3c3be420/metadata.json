@@ -1,0 +1,50 @@
+{
+  "id": "303c7f3dc85f3c3be420",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2026/october-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates â October 2026",
+  "last_attempt_at": "2026-11-13T05:05:38+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/october-update/index.html",
+  "description": "A short update on an extension to the Jacobian lens.",
+  "author": null,
+  "resources": [
+    "https://github.com/safety-research/jpp_lens",
+    "https://huggingface.co/koayon/jpp-lenses"
+  ],
+  "language": "en",
+  "content_hash": "fddca16dea84555f093e6d367bfcd465f3633fa5b271ed9b0b142cd0f6a59c4e",
+  "word_count": 324,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2026/october-update/index.html",
+  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_error": null,
+  "etag": "W/\"54327844052a54ffa72360149f1b455c\"",
+  "http_last_modified": "Thu, 29 Oct 2026 23:01:54 GMT",
+  "first_archived_at": "2026-11-13T05:05:39+00:00",
+  "content_updated_at": "2026-11-13T05:05:39+00:00",
+  "path": "articles/anthropic/undated/303c7f3dc85f3c3be420",
+  "feed_updated_at": "2026-10-29T00:00:00+00:00"
+}

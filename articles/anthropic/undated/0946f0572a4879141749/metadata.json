@@ -1,0 +1,46 @@
+{
+  "id": "0946f0572a4879141749",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+  "last_attempt_at": "2026-11-13T05:04:02+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1601.03764",
+    "https://github.com/neelnanda-io/1L-Sparse-Autoencoder"
+  ],
+  "language": "en",
+  "content_hash": "e50f8765b3bc504e3ac1232b77d29948bab2d6ed272cb5d6069d1d5fe6351548",
+  "word_count": 24578,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+  "last_checked_at": "2026-11-13T05:04:06+00:00",
+  "last_error": null,
+  "etag": "\"93e79f2e5c2d6b890d7b488716c36d3b-3\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:23 GMT",
+  "first_archived_at": "2026-11-13T05:04:06+00:00",
+  "content_updated_at": "2026-11-13T05:04:06+00:00",
+  "path": "articles/anthropic/undated/0946f0572a4879141749",
+  "feed_updated_at": "2023-10-04T00:00:00+00:00"
+}

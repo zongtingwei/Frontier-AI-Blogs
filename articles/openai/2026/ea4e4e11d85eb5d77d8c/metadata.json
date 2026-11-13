@@ -1,0 +1,48 @@
+{
+  "id": "ea4e4e11d85eb5d77d8c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:54.305Z",
+  "title": "The next chapter for AI in the EU",
+  "published_at": "2026-01-28",
+  "last_attempt_at": "2026-11-13T05:13:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
+  "description": "OpenAI launches the EU Economic Blueprint 2.0 with new data, partnerships, and initiatives to accelerate AI adoption, skills, and growth across Europe.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/openai-eu-economic-blueprint-jan-2026.pdf",
+    "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/106920.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "41ef30d6b61e9f73585f25121bda9fedb6ee2b3de65b20be926871575e5d9cca",
+  "word_count": 784,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
+  "last_checked_at": "2026-11-13T05:13:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:04+00:00",
+  "content_updated_at": "2026-11-13T05:13:04+00:00",
+  "path": "articles/openai/2026/ea4e4e11d85eb5d77d8c",
+  "feed_published_at": "2026-01-28"
+}

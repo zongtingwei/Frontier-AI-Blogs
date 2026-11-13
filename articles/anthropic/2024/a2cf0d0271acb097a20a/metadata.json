@@ -1,0 +1,55 @@
+{
+  "id": "a2cf0d0271acb097a20a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-3-family",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:17:22.000Z",
+  "last_attempt_at": "2026-11-13T05:10:16+00:00",
+  "title": "Introducing the next generation of Claude",
+  "published_at": "2024-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-3-family",
+  "description": "The Claude 3 model family—Haiku, Sonnet, and Opus—sets new industry benchmarks across a wide range of cognitive tasks.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/microsoft/promptbase"
+  ],
+  "language": "en",
+  "content_hash": "04b78e4328b6ddcc91d4aef6072af34792b1c0d4900c22fea7bf74839a8ccdea",
+  "word_count": 1421,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-3-family",
+  "last_checked_at": "2026-11-13T05:10:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:16+00:00",
+  "content_updated_at": "2026-11-13T05:10:16+00:00",
+  "path": "articles/anthropic/2024/a2cf0d0271acb097a20a"
+}

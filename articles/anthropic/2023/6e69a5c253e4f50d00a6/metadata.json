@@ -1,0 +1,45 @@
+{
+  "id": "6e69a5c253e4f50d00a6",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/interpretability-dreams",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:08:16+00:00",
+  "title": "Interpretability dreams",
+  "published_at": "2023-05-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/interpretability-dreams",
+  "description": "An informal essay on Anthropic's long-term vision for mechanistic interpretability, starting with solving superposition.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "cb1101992a908c8eb9a9026510cb123d673b4b30f98bf1db57444de1e6e7c22d",
+  "word_count": 129,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/interpretability-dreams",
+  "last_checked_at": "2026-11-13T05:08:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:17+00:00",
+  "content_updated_at": "2026-11-13T05:08:17+00:00",
+  "path": "articles/anthropic/2023/6e69a5c253e4f50d00a6"
+}

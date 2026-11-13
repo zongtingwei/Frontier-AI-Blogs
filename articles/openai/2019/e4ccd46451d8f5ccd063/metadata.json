@@ -1,0 +1,57 @@
+{
+  "id": "e4ccd46451d8f5ccd063",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-activation-atlases",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-19T11:20:44.435Z",
+  "title": "Introducing Activation Atlases",
+  "published_at": "2019-03-06",
+  "last_attempt_at": "2026-11-13T05:17:48+00:00",
+  "last_error": null,
+  "path": "articles/openai/2019/e4ccd46451d8f5ccd063",
+  "feed_published_at": "2019-03-06",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-activation-atlases",
+  "description": "We’ve created activation atlases (in collaboration with Google researchers), a new technique for visualizing what interactions between neurons can represent. As AI systems are deployed in increasingly sensitive contexts, having a better understanding of their internal decision-making processes will let us identify weaknesses and investigate failures.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/1312.6034v2.pdf",
+    "https://arxiv.org/pdf/1312.6199.pdf",
+    "https://arxiv.org/pdf/1712.09665.pdf",
+    "https://github.com/openai",
+    "https://github.com/tensorflow/lucid/#activation-atlas-notebooks",
+    "https://pdfs.semanticscholar.org/65d9/94fb778a8d9e0f632659fb33a082949a50d3.pdf"
+  ],
+  "language": "en-US",
+  "page_published_at": "2019-03-06",
+  "content_hash": "15dc963ef51b84d42fd9116ca11c72d6d1efa852331f2f23a45e9aa000c6e662",
+  "word_count": 667,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-activation-atlases",
+  "last_checked_at": "2026-11-13T05:17:50+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:50+00:00",
+  "content_updated_at": "2026-11-13T05:17:50+00:00"
+}

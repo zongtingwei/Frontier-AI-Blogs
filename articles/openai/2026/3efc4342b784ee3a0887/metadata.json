@@ -1,0 +1,59 @@
+{
+  "id": "3efc4342b784ee3a0887",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-openai-privacy-filter",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:24.480Z",
+  "title": "Introducing OpenAI Privacy Filter",
+  "published_at": "2026-04-22",
+  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-openai-privacy-filter",
+  "description": "OpenAI Privacy Filter is an open-weight model for detecting and redacting personally identifiable information (PII) in text with state-of-the-art accuracy",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/privacy-filter",
+    "https://huggingface.co/datasets/ai4privacy/pii-masking-300k",
+    "https://huggingface.co/openai/privacy-filter"
+  ],
+  "language": "en-US",
+  "content_hash": "9a55848e322390f3431cb14121daa533b671b72a049d6b0e4d34345dc2adc402",
+  "word_count": 1386,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "post-training",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-openai-privacy-filter",
+  "last_checked_at": "2026-11-13T05:06:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:19+00:00",
+  "content_updated_at": "2026-11-13T05:06:19+00:00",
+  "path": "articles/openai/2026/3efc4342b784ee3a0887",
+  "feed_published_at": "2026-04-22"
+}

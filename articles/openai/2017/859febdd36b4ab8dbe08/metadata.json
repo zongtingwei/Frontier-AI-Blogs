@@ -1,0 +1,57 @@
+{
+  "id": "859febdd36b4ab8dbe08",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/learning-to-cooperate-compete-and-communicate",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T10:54:03.578Z",
+  "title": "Learning to cooperate, compete, and communicate",
+  "published_at": "2017-06-08",
+  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/learning-to-cooperate-compete-and-communicate",
+  "description": "Multiagent environments where agents compete for resources are stepping stones on the path to AGI. Multiagent environments have two useful properties: first, there is a natural curriculum—the difficulty of the environment is determined by the skill of your competitors (and if you’re competing against clones of yourself, the environment exactly matches your skill level). Second, a multiagent environment has no stable equilibrium: no matter how smart an agent is, there’s always pressure to get smarter. These environments have a very different feel from traditional environments, and it’ll take a lot more research before we become good at them.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1509.02971",
+    "https://arxiv.org/abs/1605.06676",
+    "https://arxiv.org/abs/1605.07736",
+    "https://arxiv.org/abs/1703.01161",
+    "https://arxiv.org/abs/1705.08926",
+    "https://arxiv.org/abs/1706.02275",
+    "https://github.com/openai",
+    "https://github.com/openai/multiagent-particle-envs"
+  ],
+  "language": "en-US",
+  "content_hash": "07afbf1c55a32e30b47d9e98b30c89c131e9dc0f7fb1da869bce892a26a7e419",
+  "word_count": 955,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/learning-to-cooperate-compete-and-communicate",
+  "last_checked_at": "2026-11-13T05:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:10+00:00",
+  "content_updated_at": "2026-11-13T05:09:10+00:00",
+  "path": "articles/openai/2017/859febdd36b4ab8dbe08",
+  "feed_published_at": "2017-06-08"
+}

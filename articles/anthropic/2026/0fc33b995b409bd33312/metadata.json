@@ -1,0 +1,60 @@
+{
+  "id": "0fc33b995b409bd33312",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/exploit-evals",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:17.000Z",
+  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "title": "Measuring LLMs’ ability to develop exploits",
+  "published_at": "2026-05-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/exploit-evals",
+  "description": "Two new academic benchmarks measure AI models' ability to develop exploits, plus an updated benchmark for smart contract exploitation.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2605.11086",
+    "https://exploitbench.ai/exploitbench.pdf",
+    "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main/src/test/2026-01",
+    "https://github.com/anthropics/scone-bench",
+    "https://github.com/google/oss-fuzz",
+    "https://github.com/leesh3288",
+    "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+  ],
+  "language": "en",
+  "content_hash": "348c575d9bee5b38c124f2593ccea816c1871202d3e935a65042afc96a571543",
+  "word_count": 2156,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "benchmark"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/exploit-evals",
+  "last_checked_at": "2026-11-13T05:04:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:18+00:00",
+  "content_updated_at": "2026-11-13T05:04:18+00:00",
+  "path": "articles/anthropic/2026/0fc33b995b409bd33312"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "d925d8c91f460a44f070",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:06:37.445Z",
+  "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+  "published_at": "2026-07-21",
+  "last_attempt_at": "2026-11-13T05:12:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+  "description": "OpenAI and Hugging Face share early findings from a security incident during AI model evaluation, highlighting advanced cyber capabilities and lessons for defenders.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2605.11086",
+    "https://github.com/openai",
+    "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+    "https://huggingface.co/blog/security-incident-july-2026"
+  ],
+  "language": "en-US",
+  "content_hash": "6e83a4b46484fb589d3bfa9477fd33dde3ef63543f3ae3beff7c216643625a12",
+  "word_count": 1489,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+  "last_checked_at": "2026-11-13T05:12:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:17+00:00",
+  "content_updated_at": "2026-11-13T05:12:17+00:00",
+  "path": "articles/openai/2026/d925d8c91f460a44f070",
+  "feed_published_at": "2026-07-21"
+}

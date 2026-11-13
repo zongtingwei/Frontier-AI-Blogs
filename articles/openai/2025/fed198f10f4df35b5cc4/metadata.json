@@ -1,0 +1,55 @@
+{
+  "id": "fed198f10f4df35b5cc4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-aardvark",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:28.516Z",
+  "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
+  "published_at": "2025-10-30",
+  "last_attempt_at": "2026-11-13T05:13:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-aardvark",
+  "description": "OpenAI introduces Aardvark, an AI-powered security researcher that autonomously finds, validates, and helps fix software vulnerabilities at scale. The system is in private beta—sign up to join early testing.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "da04e95384c9d6e2474c04b6a6ffbca75514db55841069ddce06c0b64f0b099f",
+  "word_count": 838,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-aardvark",
+  "last_checked_at": "2026-11-13T05:13:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:51+00:00",
+  "content_updated_at": "2026-11-13T05:13:51+00:00",
+  "path": "articles/openai/2025/fed198f10f4df35b5cc4",
+  "feed_published_at": "2025-10-30"
+}

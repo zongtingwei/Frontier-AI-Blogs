@@ -1,0 +1,46 @@
+{
+  "id": "d163670fb22ce1f94653",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-ai-uses",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:05:17.197Z",
+  "title": "Disrupting malicious uses of AI",
+  "published_at": "2026-02-25",
+  "last_attempt_at": "2026-11-13T05:12:00+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-ai-uses",
+  "description": "Our latest threat report examines how malicious actors combine AI models with websites and social platforms—and what it means for detection and defense.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "67c684269a1b7a59c915b786ee427dfe030031724ef234b4c2d8e0c81c3d8089",
+  "word_count": 164,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-ai-uses",
+  "last_checked_at": "2026-11-13T05:12:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:02+00:00",
+  "content_updated_at": "2026-11-13T05:12:02+00:00",
+  "path": "articles/openai/2026/d163670fb22ce1f94653",
+  "feed_published_at": "2026-02-25"
+}

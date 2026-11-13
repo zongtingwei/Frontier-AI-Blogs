@@ -1,0 +1,44 @@
+{
+  "id": "231dafae70811070f59b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/panorama",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:03+00:00",
+  "title": "Panorama unlocks student success with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/panorama",
+  "description": "Panorama serves 25% of the U.S. student population. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d75f18e0e1c3952d3192cf3d6f1c211a79d1b32c607ea1e2e14550836ab6f817",
+  "word_count": 709,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/panorama",
+  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:05+00:00",
+  "content_updated_at": "2026-11-13T05:05:05+00:00",
+  "path": "articles/anthropic/undated/231dafae70811070f59b"
+}

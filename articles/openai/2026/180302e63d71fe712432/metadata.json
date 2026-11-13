@@ -1,0 +1,40 @@
+{
+  "id": "180302e63d71fe712432",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:50.723Z",
+  "title": "Cybersecurity in the Intelligence Age",
+  "published_at": "2026-04-29",
+  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
+  "description": "OpenAI outlines a five-part action plan for strengthening cybersecurity in the Intelligence Age, focused on democratizing AI-powered cyber defense and protecting critical systems.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/7ca95dce-4424-4b62-9eab-89233bb38f82/oai-cybersecurity-action-plan.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f640936e1798d8ed4ca009e64c339e3ec5c2688dcbaf86e41a80b1a051808520",
+  "word_count": 224,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
+  "last_checked_at": "2026-11-13T05:04:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:39+00:00",
+  "content_updated_at": "2026-11-13T05:04:39+00:00",
+  "path": "articles/openai/2026/180302e63d71fe712432",
+  "feed_published_at": "2026-04-29"
+}

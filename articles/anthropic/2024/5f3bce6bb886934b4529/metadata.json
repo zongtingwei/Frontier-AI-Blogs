@@ -1,0 +1,48 @@
+{
+  "id": "5f3bce6bb886934b4529",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/third-party-testing",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-16T22:08:15.000Z",
+  "last_attempt_at": "2026-11-13T05:07:37+00:00",
+  "title": "Third-party testing as a key ingredient of AI policy",
+  "published_at": "2024-03-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-16",
+  "canonical_url": "https://www.anthropic.com/news/third-party-testing",
+  "description": "Why the AI sector needs effective third-party testing for frontier AI systems, informed by industry, government, and academia.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2304.04914",
+    "https://arxiv.org/abs/2312.03689"
+  ],
+  "language": "en",
+  "content_hash": "0cbeb7a356818c21e0e403d077c72f7b51fc9edef9dc33ac21fd3ecfa6dd65eb",
+  "word_count": 3480,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/third-party-testing",
+  "last_checked_at": "2026-11-13T05:07:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:38+00:00",
+  "content_updated_at": "2026-11-13T05:07:38+00:00",
+  "path": "articles/anthropic/2024/5f3bce6bb886934b4529"
+}

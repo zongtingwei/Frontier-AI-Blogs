@@ -1,0 +1,51 @@
+{
+  "id": "dd83ecd40f2ff4074504",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/autoscout24",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:47:08.436Z",
+  "title": "AutoScout24 scales engineering with AI-powered workflows",
+  "published_at": "2026-05-12",
+  "last_attempt_at": "2026-11-13T05:12:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/autoscout24",
+  "description": "Learn how AutoScout24 Group uses Codex and ChatGPT to speed development cycles, improve code quality, and expand AI adoption.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "05304e2952cb8a0bf0d39b4b079fb5c8828fbc153ec33c28b7dd104ab3b9164f",
+  "word_count": 634,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/autoscout24",
+  "last_checked_at": "2026-11-13T05:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:29+00:00",
+  "content_updated_at": "2026-11-13T05:12:29+00:00",
+  "path": "articles/openai/2026/dd83ecd40f2ff4074504",
+  "feed_published_at": "2026-05-12"
+}

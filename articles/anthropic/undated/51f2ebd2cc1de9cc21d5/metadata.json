@@ -1,0 +1,50 @@
+{
+  "id": "51f2ebd2cc1de9cc21d5",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/september-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - September 2024",
+  "last_attempt_at": "2026-11-13T05:07:01+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/september-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2310.04625",
+    "https://arxiv.org/abs/2312.09230"
+  ],
+  "language": "en",
+  "content_hash": "49f7f732514c1ce88a057ddd0e5ef3bf01a9e4577a9e6b1bbba9fa10c0724a58",
+  "word_count": 1465,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/september-update/index.html",
+  "last_checked_at": "2026-11-13T05:07:02+00:00",
+  "last_error": null,
+  "etag": "W/\"047264f34554e99651f7cdd95dab55a6\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:39 GMT",
+  "first_archived_at": "2026-11-13T05:07:02+00:00",
+  "content_updated_at": "2026-11-13T05:07:02+00:00",
+  "path": "articles/anthropic/undated/51f2ebd2cc1de9cc21d5",
+  "feed_updated_at": "2024-10-01T00:00:00+00:00"
+}

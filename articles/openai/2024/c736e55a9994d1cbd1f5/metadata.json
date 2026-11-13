@@ -1,0 +1,48 @@
+{
+  "id": "c736e55a9994d1cbd1f5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/o1-genetics",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-07-31T09:02:24.485Z",
+  "title": "Catherine Brownstein: OpenAI o1 & Genetics",
+  "published_at": "2024-09-12",
+  "last_attempt_at": "2026-11-13T05:15:58+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/c736e55a9994d1cbd1f5",
+  "feed_published_at": "2024-09-12",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/o1-genetics",
+  "description": "Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of diagnosing rare medical challenges.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-09-12",
+  "content_hash": "332dea507396801d1481c41d94faa8ad900b4f2a815b4e00bbc3f0159f48d9f2",
+  "word_count": 70,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/o1-genetics",
+  "last_checked_at": "2026-11-13T05:16:01+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:01+00:00",
+  "content_updated_at": "2026-11-13T05:16:01+00:00"
+}

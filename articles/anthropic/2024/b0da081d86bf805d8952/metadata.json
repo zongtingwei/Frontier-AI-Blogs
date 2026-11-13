@@ -1,0 +1,45 @@
+{
+  "id": "b0da081d86bf805d8952",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T16:56:25.000Z",
+  "last_attempt_at": "2026-11-13T05:10:46+00:00",
+  "title": "Jay Kreps appointed to Anthropic's Board of Directors",
+  "published_at": "2024-05-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
+  "description": "Confluent co-founder and CEO Jay Kreps joins Anthropic's Board of Directors as the company prepares for its next phase of growth.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "cd26f56ccfa738a088d8857f5430cfbe946316dc30e4eae3cc2297946c1ec1d1",
+  "word_count": 382,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
+  "last_checked_at": "2026-11-13T05:10:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:47+00:00",
+  "content_updated_at": "2026-11-13T05:10:47+00:00",
+  "path": "articles/anthropic/2024/b0da081d86bf805d8952"
+}

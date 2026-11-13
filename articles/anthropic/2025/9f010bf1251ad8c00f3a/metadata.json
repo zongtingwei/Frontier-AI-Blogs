@@ -1,0 +1,49 @@
+{
+  "id": "9f010bf1251ad8c00f3a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
+  "last_attempt_at": "2026-11-13T05:10:05+00:00",
+  "title": "The need for transparency in Frontier AI",
+  "published_at": "2025-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
+  "description": "A targeted approach to increasing transparency in frontier AI development, focusing on safety standards and accountability measures for advanced AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf",
+    "https://www-cdn.anthropic.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf"
+  ],
+  "language": "en",
+  "content_hash": "0fb5d619edbbdef6c329ec01e11a58ad9864768731ca84b3d01fb7e32cc18af6",
+  "word_count": 903,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "drug discovery",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
+  "last_checked_at": "2026-11-13T05:10:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:06+00:00",
+  "content_updated_at": "2026-11-13T05:10:06+00:00",
+  "path": "articles/anthropic/2025/9f010bf1251ad8c00f3a"
+}

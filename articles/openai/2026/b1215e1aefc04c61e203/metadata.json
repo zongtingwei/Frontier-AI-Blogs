@@ -1,0 +1,45 @@
+{
+  "id": "b1215e1aefc04c61e203",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-10T12:56:56.431Z",
+  "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:10:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+  "description": "From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "73e27f71ebfce4062fdee4681cbb3ddd8ce187457e828f81790aa3f294bcea33",
+  "word_count": 527,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+  "last_checked_at": "2026-11-13T05:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:50+00:00",
+  "content_updated_at": "2026-11-13T05:10:50+00:00",
+  "path": "articles/openai/2026/b1215e1aefc04c61e203",
+  "feed_published_at": "2026-10-21"
+}

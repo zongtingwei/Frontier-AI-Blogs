@@ -1,0 +1,50 @@
+{
+  "id": "45d11625eb45b7a731ae",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/model-diffing/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Stage-Wise Model Diffing",
+  "last_attempt_at": "2026-11-13T05:06:34+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/model-diffing/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9c386b07a42bf32ba15150d433430df9d551b91f7763256ea8f1bf6c0e28cc22",
+  "word_count": 3531,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/model-diffing/index.html",
+  "last_checked_at": "2026-11-13T05:06:35+00:00",
+  "last_error": null,
+  "etag": "W/\"2bd51ad90c744ace8916aefae7ac83d7\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:36 GMT",
+  "first_archived_at": "2026-11-13T05:06:35+00:00",
+  "content_updated_at": "2026-11-13T05:06:35+00:00",
+  "path": "articles/anthropic/undated/45d11625eb45b7a731ae",
+  "feed_updated_at": "2024-12-11T00:00:00+00:00"
+}

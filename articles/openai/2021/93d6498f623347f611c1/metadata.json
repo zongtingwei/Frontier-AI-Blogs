@@ -1,0 +1,58 @@
+{
+  "id": "93d6498f623347f611c1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/multimodal-neurons",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-20T01:21:59.017Z",
+  "title": "Multimodal neurons in artificial neural networks",
+  "published_at": "2021-03-04",
+  "last_attempt_at": "2026-11-13T05:09:40+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/multimodal-neurons",
+  "description": "We’ve discovered neurons in CLIP that respond to the same concept whether presented literally, symbolically, or conceptually. This may explain CLIP’s accuracy in classifying surprising visual renditions of concepts, and is also an important step toward understanding the associations and biases that CLIP and similar models learn.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1301.3781",
+    "https://arxiv.org/abs/1312.6199",
+    "https://arxiv.org/abs/1412.0035",
+    "https://arxiv.org/abs/1602.03616",
+    "https://arxiv.org/abs/1605.09304",
+    "https://arxiv.org/abs/1704.01444",
+    "https://arxiv.org/abs/1712.09665",
+    "https://github.com/openai",
+    "https://github.com/openai/CLIP",
+    "https://github.com/openai/CLIP-featurevis",
+    "https://github.com/openai/CLIP/blob/main/model-card.md",
+    "https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf",
+    "https://www.researchgate.net/profile/Aaron_Courville/publication/265022827_Visualizing_Higher-Layer_Features_of_a_Deep_Network/links/53ff82b00cf24c81027da530.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "e6a36e1638248cf2a7d9c399e5381e27515c81e53eab25b6fc8cc0f314651326",
+  "word_count": 1579,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/multimodal-neurons",
+  "last_checked_at": "2026-11-13T05:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:43+00:00",
+  "content_updated_at": "2026-11-13T05:09:43+00:00",
+  "path": "articles/openai/2021/93d6498f623347f611c1",
+  "feed_published_at": "2021-03-04"
+}

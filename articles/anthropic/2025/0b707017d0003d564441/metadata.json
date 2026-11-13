@@ -1,0 +1,54 @@
+{
+  "id": "0b707017d0003d564441",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/auditing-hidden-objectives",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:24.000Z",
+  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "title": "Auditing language models for hidden objectives",
+  "published_at": "2025-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/auditing-hidden-objectives",
+  "description": "A collaboration between Anthropic's Alignment Science and Interpretability teams",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2503.10965"
+  ],
+  "language": "en",
+  "content_hash": "c1658543f04153b98e24dd8346a3f17b74d74b42fc13889bbc70e96f90b5ded5",
+  "word_count": 2597,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reinforcement learning",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/auditing-hidden-objectives",
+  "last_checked_at": "2026-11-13T05:04:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:08+00:00",
+  "content_updated_at": "2026-11-13T05:04:08+00:00",
+  "path": "articles/anthropic/2025/0b707017d0003d564441"
+}

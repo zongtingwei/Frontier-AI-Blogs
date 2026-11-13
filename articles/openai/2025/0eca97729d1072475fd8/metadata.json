@@ -1,0 +1,53 @@
+{
+  "id": "0eca97729d1072475fd8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-new-era-of-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-03T20:24:21.557Z",
+  "title": "GPT‑5 and the new era of work",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:04:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-new-era-of-work",
+  "description": "GPT-5 is OpenAI’s most advanced model—transforming enterprise AI, automation, and workforce productivity in the new era of intelligent work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3db06e5f33d22302725c97366f0546ce5cfd282392d46e2e436a566ffffff0d3",
+  "word_count": 312,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-new-era-of-work",
+  "last_checked_at": "2026-11-13T05:04:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:16+00:00",
+  "content_updated_at": "2026-11-13T05:04:16+00:00",
+  "path": "articles/openai/2025/0eca97729d1072475fd8",
+  "feed_published_at": "2025-08-07"
+}

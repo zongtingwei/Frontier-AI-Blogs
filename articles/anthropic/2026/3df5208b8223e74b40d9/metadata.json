@@ -1,0 +1,56 @@
+{
+  "id": "3df5208b8223e74b40d9",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/training-alignment-auditors",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Training Alignment Auditors via Reinforcement Learning",
+  "last_attempt_at": "2026-11-13T05:16:21+00:00",
+  "published_at": "2026-10-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/training-alignment-auditors",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://alignment.anthropic.com/2025/petri/",
+    "https://alignment.anthropic.com/2026/coding-audit-realism/",
+    "https://arxiv.org/abs/2412.13678",
+    "https://arxiv.org/abs/2602.22755",
+    "https://arxiv.org/abs/2608.25460",
+    "https://github.com/paulrosu11/training-auditing-agents-public"
+  ],
+  "language": "en",
+  "content_hash": "ce571a240c9c5e4e1f7d854cc7fa7ef7540e5b6cc85fb026ff7271f397916701",
+  "word_count": 446,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/training-alignment-auditors",
+  "last_checked_at": "2026-11-13T05:16:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:16+00:00",
+  "content_updated_at": "2026-11-13T05:06:16+00:00",
+  "path": "articles/anthropic/2026/3df5208b8223e74b40d9",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "8cacb4e71c60b669691f",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/introspection-adapters",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
+  "last_attempt_at": "2026-11-13T05:16:29+00:00",
+  "published_at": "2026-04-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/introspection-adapters",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/auditing-mo-replication/",
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://arxiv.org/abs/2204.05862",
+    "https://arxiv.org/abs/2305.04388",
+    "https://arxiv.org/abs/2305.18290",
+    "https://arxiv.org/abs/2402.01306",
+    "https://arxiv.org/abs/2406.20053",
+    "https://arxiv.org/abs/2407.21783",
+    "https://arxiv.org/abs/2410.13787",
+    "https://arxiv.org/abs/2501.11120",
+    "https://arxiv.org/abs/2503.10965",
+    "https://arxiv.org/abs/2505.09388",
+    "https://arxiv.org/abs/2508.17158",
+    "https://arxiv.org/abs/2510.05092",
+    "https://arxiv.org/abs/2510.13900",
+    "https://arxiv.org/abs/2510.17941",
+    "https://arxiv.org/abs/2512.07810",
+    "https://arxiv.org/abs/2512.15674",
+    "https://arxiv.org/abs/2602.22755v1",
+    "https://arxiv.org/pdf/2604.16812",
+    "https://github.com/safety-research/introspection-adapters",
+    "https://huggingface.co/introspection-auditing/collections"
+  ],
+  "language": "en",
+  "content_hash": "15e0caefa33c628d2fcc8aae85d51c40af7888a1330b3a48ee007fc330236769",
+  "word_count": 2955,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/introspection-adapters",
+  "last_checked_at": "2026-11-13T05:16:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:26+00:00",
+  "content_updated_at": "2026-11-13T05:09:26+00:00",
+  "path": "articles/anthropic/2026/8cacb4e71c60b669691f",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

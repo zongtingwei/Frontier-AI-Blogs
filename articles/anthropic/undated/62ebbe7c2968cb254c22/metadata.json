@@ -1,0 +1,49 @@
+{
+  "id": "62ebbe7c2968cb254c22",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Insights on Crosscoder Model Diffing",
+  "last_attempt_at": "2026-11-13T05:07:46+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b35238be10c6f4583059724708a954e65851054ae4fec8f0d8184e77e6b0c20b",
+  "word_count": 2374,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "agent",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
+  "last_checked_at": "2026-11-13T05:07:47+00:00",
+  "last_error": null,
+  "etag": "W/\"a90ee93a36f51efffcedce9370dacb61\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:48 GMT",
+  "first_archived_at": "2026-11-13T05:07:47+00:00",
+  "content_updated_at": "2026-11-13T05:07:47+00:00",
+  "path": "articles/anthropic/undated/62ebbe7c2968cb254c22",
+  "feed_updated_at": "2025-02-19T00:00:00+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2f8a38bafb20c66e7d55",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-4-5-system-card",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:43.610Z",
+  "title": "OpenAI GPT‑4.5 System Card",
+  "published_at": "2025-02-27",
+  "last_attempt_at": "2026-11-13T05:05:36+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4-5-system-card",
+  "description": "We’re releasing a research preview of OpenAI GPT‑4.5, our largest and most knowledgeable model yet.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/gpt-4-5-system-card-2272025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b537322cc4787402ed9158c39ae068d5ba5881fe81fa9940e71035c0e499e6be",
+  "word_count": 250,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4-5-system-card",
+  "last_checked_at": "2026-11-13T05:05:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:38+00:00",
+  "content_updated_at": "2026-11-13T05:05:38+00:00",
+  "path": "articles/openai/2025/2f8a38bafb20c66e7d55",
+  "feed_published_at": "2025-02-27"
+}

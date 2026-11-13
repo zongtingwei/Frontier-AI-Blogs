@@ -1,0 +1,39 @@
+{
+  "id": "0c5a5a7224ec3b73f96e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/gpt-live-1-webinar",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-22T02:48:44.212Z",
+  "last_attempt_at": "2026-11-13T05:17:33+00:00",
+  "last_error": null,
+  "path": "articles/openai/undated/0c5a5a7224ec3b73f96e",
+  "title": "Building with GPT‑Live‑1 and Cognition",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/gpt-live-1-webinar",
+  "description": "After Cognition integrated GPT‑Live‑1 into Devin, sessions increased by 40% and merged PRs increased 60%. Watch Cognition’s Head of Product Growth Theodor Marcu and OpenAI’s Alex Gamble discuss what they built, see Devin in action, and explore how full-duplex voice makes conversations with apps feel more natural.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "515020dbf4942d0830be77a6036793fc73befa3f869ec2cd9c481cdcfaf1f92f",
+  "word_count": 65,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/gpt-live-1-webinar",
+  "last_checked_at": "2026-11-13T05:17:37+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:37+00:00",
+  "content_updated_at": "2026-11-13T05:17:37+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "581dd87d0e73fa146e82",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/competitive-self-play",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-06-03T04:01:21.129Z",
+  "title": "Competitive self-play",
+  "published_at": "2017-10-11",
+  "last_attempt_at": "2026-11-13T05:07:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/competitive-self-play",
+  "description": "We’ve found that self-play allows simulated AIs to discover physical skills like tackling, ducking, faking, kicking, catching, and diving for the ball, without explicitly designing an environment with these skills in mind. Self-play ensures that the environment is always the right difficulty for an AI to improve. Taken alongside our Dota 2 self-play results, we have increasing confidence that self-play will be a core part of powerful AI systems in the future.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1506.02438",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/1710.03748",
+    "https://github.com/openai",
+    "https://github.com/openai/multiagent-competition"
+  ],
+  "language": "en-US",
+  "content_hash": "919c742047c0895b8119e64f7b31990f091e06ce51e18102bad179700a105588",
+  "word_count": 637,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/competitive-self-play",
+  "last_checked_at": "2026-11-13T05:07:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:23+00:00",
+  "content_updated_at": "2026-11-13T05:07:23+00:00",
+  "path": "articles/openai/2017/581dd87d0e73fa146e82",
+  "feed_published_at": "2017-10-11"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "adf2b885ae8ce00c2e7c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/pictet",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:38+00:00",
+  "title": "Pictet turns weeks of work into hours with Claude Code",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/pictet",
+  "description": "Pictet generates working prototypes in two hours instead of two weeks. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d005a46810d537b0648c49ff63c273441f775adfdb4d8b6cfae30cfcfcf7d2b0",
+  "word_count": 1351,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "powerpoint",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/pictet",
+  "last_checked_at": "2026-11-13T05:10:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:40+00:00",
+  "content_updated_at": "2026-11-13T05:10:40+00:00",
+  "path": "articles/anthropic/undated/adf2b885ae8ce00c2e7c"
+}

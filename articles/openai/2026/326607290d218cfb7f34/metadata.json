@@ -1,0 +1,51 @@
+{
+  "id": "326607290d218cfb7f34",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sea-david-chen",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:45.744Z",
+  "title": "Sea's View on the Future of Agentic Software Development with Codex",
+  "published_at": "2026-05-14",
+  "last_attempt_at": "2026-11-13T05:05:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sea-david-chen",
+  "description": "Sea Limited's CPO explains why the company is deploying Codex across engineering teams to accelerate AI-native software development in Asia.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "663bbebb9292c77eb5f7cbca0ed001bec36bbffd0a894feb7e391017831b84f9",
+  "word_count": 805,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "productivity",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sea-david-chen",
+  "last_checked_at": "2026-11-13T05:05:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:46+00:00",
+  "content_updated_at": "2026-11-13T05:05:46+00:00",
+  "path": "articles/openai/2026/326607290d218cfb7f34",
+  "feed_published_at": "2026-05-14"
+}

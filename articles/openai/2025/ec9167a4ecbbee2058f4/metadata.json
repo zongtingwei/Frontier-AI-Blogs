@@ -1,0 +1,40 @@
+{
+  "id": "ec9167a4ecbbee2058f4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/mixpanel-incident",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:05:35.321Z",
+  "title": "What to know about a recent Mixpanel security incident",
+  "published_at": "2025-11-26",
+  "last_attempt_at": "2026-11-13T05:13:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/mixpanel-incident",
+  "description": "OpenAI shares details about a Mixpanel security incident involving limited API analytics data. No API content, credentials, or payment details were exposed. Learn what happened and how we’re protecting users.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "04cab31c638ce13266f5b40048d0674f3c35ac181c6092369aed366aab0597aa",
+  "word_count": 1105,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/mixpanel-incident",
+  "last_checked_at": "2026-11-13T05:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:11+00:00",
+  "content_updated_at": "2026-11-13T05:13:11+00:00",
+  "path": "articles/openai/2025/ec9167a4ecbbee2058f4",
+  "feed_published_at": "2025-11-26"
+}

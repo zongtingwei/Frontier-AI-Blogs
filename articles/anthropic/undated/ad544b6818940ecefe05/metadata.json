@@ -1,0 +1,36 @@
+{
+  "id": "ad544b6818940ecefe05",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "title": "The Complete Guide to Building Skills for Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude",
+  "description": "Learn how to build effective skills for Claude: technical requirements, design patterns, testing, and distribution. Build your first skill in one sitting.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/3678ba816db40b2e13bd5f00af201fc9e4b95b12.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "c86da360c7edf3884fb861f28f79ed9e07ef3a4d3c8cc965009f912dc711fce4",
+  "word_count": 100,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude",
+  "last_checked_at": "2026-11-13T05:10:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:38+00:00",
+  "content_updated_at": "2026-11-13T05:10:38+00:00",
+  "path": "articles/anthropic/undated/ad544b6818940ecefe05"
+}

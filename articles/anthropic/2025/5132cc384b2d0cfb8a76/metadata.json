@@ -1,0 +1,56 @@
+{
+  "id": "5132cc384b2d0cfb8a76",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:26:58.000Z",
+  "title": "Equipping agents for the real world with Agent Skills",
+  "last_attempt_at": "2026-11-13T05:06:59+00:00",
+  "published_at": "2025-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "description": "Introducing Agent Skills: organized folders of instructions, scripts, and resources that give Claude the procedural knowledge real work requires.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/claude-cookbooks/tree/main/skills",
+    "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
+  ],
+  "language": "en",
+  "content_hash": "0ab123de8f835e81a5b17ffc7b1b1ce3de6984269b415016cced25029576c013",
+  "word_count": 1379,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "last_checked_at": "2026-11-13T05:06:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:59+00:00",
+  "content_updated_at": "2026-11-13T05:06:59+00:00",
+  "path": "articles/anthropic/2025/5132cc384b2d0cfb8a76"
+}

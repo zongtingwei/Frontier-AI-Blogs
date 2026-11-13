@@ -1,0 +1,51 @@
+{
+  "id": "b8c0dad5b7cbd1eb0930",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/petri-v2",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Petri 2.0: New Scenarios, New Model Comparisons, and Improved Eval-Awareness Mitigations",
+  "last_attempt_at": "2026-11-13T05:16:36+00:00",
+  "published_at": "2026-01-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/petri-v2",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/petri/",
+    "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+    "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+    "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6927663ba1576c0a2acb3cba_UK_AISI_Alignment_Testing_Case_Study%20(1)%20(1).pdf",
+    "https://github.com/safety-research/petri"
+  ],
+  "language": "en",
+  "content_hash": "605ee576bd5212e8249867d00e7daabf0372664bbd1a24aa62ff27f3e4cfd1d4",
+  "word_count": 2054,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/petri-v2",
+  "last_checked_at": "2026-11-13T05:16:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:04+00:00",
+  "content_updated_at": "2026-11-13T05:11:04+00:00",
+  "path": "articles/anthropic/2026/b8c0dad5b7cbd1eb0930",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

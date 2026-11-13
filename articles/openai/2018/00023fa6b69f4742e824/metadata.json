@@ -1,0 +1,47 @@
+{
+  "id": "00023fa6b69f4742e824",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/multi-goal-reinforcement-learning",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T14:59:21.917Z",
+  "title": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
+  "published_at": "2018-02-26",
+  "last_attempt_at": "2026-11-13T05:03:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/multi-goal-reinforcement-learning",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1802.09464",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b1dda2b86830a5e700e749c7ea040e5cc574804ee929990e767a6ae3559049a8",
+  "word_count": 166,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/multi-goal-reinforcement-learning",
+  "last_checked_at": "2026-11-13T05:03:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:24+00:00",
+  "content_updated_at": "2026-11-13T05:03:24+00:00",
+  "path": "articles/openai/2018/00023fa6b69f4742e824",
+  "feed_published_at": "2018-02-26"
+}

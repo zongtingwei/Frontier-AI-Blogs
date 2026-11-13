@@ -1,0 +1,52 @@
+{
+  "id": "4ba107b71a0707f9baeb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T03:28:51.000Z",
+  "last_attempt_at": "2026-11-13T05:06:49+00:00",
+  "title": "Disrupting the first reported AI-orchestrated cyber espionage campaign",
+  "published_at": "2025-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+  "description": "A report describing a highly sophisticated AI-led cyberattack and how we disrupted it.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf"
+  ],
+  "language": "en",
+  "content_hash": "d4c6d5f879ba4de511e501944055e101e814b8abc3813266140f9162259995fc",
+  "word_count": 1363,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+  "last_checked_at": "2026-11-13T05:06:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:50+00:00",
+  "content_updated_at": "2026-11-13T05:06:50+00:00",
+  "path": "articles/anthropic/2025/4ba107b71a0707f9baeb"
+}

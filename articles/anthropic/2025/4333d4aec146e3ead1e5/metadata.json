@@ -1,0 +1,55 @@
+{
+  "id": "4333d4aec146e3ead1e5",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/political-even-handedness",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:23.000Z",
+  "last_attempt_at": "2026-11-13T05:06:28+00:00",
+  "title": "Measuring political bias in Claude",
+  "published_at": "2025-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/political-even-handedness",
+  "description": "We introduce and open-source an automated evaluation for political even-handedness, testing six models across 1,350 prompt pairs.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/6d60bab0580089e2/original/Appendix-to-Measuring-political-bias-in-Claude.pdf",
+    "https://github.com/anthropics/political-neutrality-eval",
+    "https://github.com/xai-org/grok-prompts/blob/main/grok4_system_turn_prompt_v8.j2"
+  ],
+  "language": "en",
+  "content_hash": "c7ff1c2a5b76b2352e800b1e2c598c73d4518d1e3547f9445e7c2fa574cee63a",
+  "word_count": 2736,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "multimodal"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/political-even-handedness",
+  "last_checked_at": "2026-11-13T05:06:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:29+00:00",
+  "content_updated_at": "2026-11-13T05:06:29+00:00",
+  "path": "articles/anthropic/2025/4333d4aec146e3ead1e5"
+}

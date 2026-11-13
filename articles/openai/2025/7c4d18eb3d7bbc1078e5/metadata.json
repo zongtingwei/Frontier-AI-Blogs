@@ -1,0 +1,47 @@
+{
+  "id": "7c4d18eb3d7bbc1078e5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-at-the-paris-ai-action-summit",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T12:50:49.998Z",
+  "last_attempt_at": "2026-11-13T05:19:24+00:00",
+  "title": "OpenAI at the Paris  AI Action Summit",
+  "published_at": "2025-02-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-at-the-paris-ai-action-summit",
+  "description": "OpenAI looks forward to engaging with global leaders on AI’s role in shaping innovation and economic prosperity.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/paris-summit-update-on-voluntary-commitments-20250207.pdf",
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8c67b5665b7c5390068c43e61fd33c5c8811964a7d2d2b3f03988725da3dbd57",
+  "word_count": 912,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-at-the-paris-ai-action-summit",
+  "last_checked_at": "2026-11-13T05:19:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:46+00:00",
+  "content_updated_at": "2026-11-13T05:08:46+00:00",
+  "path": "articles/openai/2025/7c4d18eb3d7bbc1078e5",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

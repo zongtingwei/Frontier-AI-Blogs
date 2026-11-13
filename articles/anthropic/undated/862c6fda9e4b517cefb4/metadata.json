@@ -1,0 +1,44 @@
+{
+  "id": "862c6fda9e4b517cefb4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/steno",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "title": "Steno helps attorneys find the critical insights in legal transcripts with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/steno",
+  "description": "Steno helps 1,200+ law firms analyze legal transcripts faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a6eb3152b2d61a40943d40f956f98147a57febe37eb649bff6b939ca03f40270",
+  "word_count": 688,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/steno",
+  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:11+00:00",
+  "content_updated_at": "2026-11-13T05:09:11+00:00",
+  "path": "articles/anthropic/undated/862c6fda9e4b517cefb4"
+}

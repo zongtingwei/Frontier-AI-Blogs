@@ -1,0 +1,56 @@
+{
+  "id": "a3c8e138d995ff558ec9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/life-sciences-verification-program",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:07:45.000Z",
+  "last_attempt_at": "2026-11-13T05:10:18+00:00",
+  "title": "Introducing the Life Sciences Verification Program",
+  "published_at": "2026-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/life-sciences-verification-program",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "b06f258fcb1b15c10e9bbebe3b825060d0ac56291e7021d354a1f2c5c86f51c0",
+  "word_count": 1241,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "life sciences",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/life-sciences-verification-program",
+  "last_checked_at": "2026-11-13T05:10:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:19+00:00",
+  "content_updated_at": "2026-11-13T05:10:19+00:00",
+  "path": "articles/anthropic/2026/a3c8e138d995ff558ec9"
+}

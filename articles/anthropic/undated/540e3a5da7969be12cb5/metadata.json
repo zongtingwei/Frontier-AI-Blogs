@@ -1,0 +1,47 @@
+{
+  "id": "540e3a5da7969be12cb5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/pressmaster",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:06+00:00",
+  "title": "How Pressmaster turns a 10-minute conversation into a content strategy",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/pressmaster",
+  "description": "Pressmaster cut content production time 90%+. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "984db1b69f6f8248354f5fc8d1ad3492c2e30953aaea1632d3c2767d5fb824b5",
+  "word_count": 1185,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/pressmaster",
+  "last_checked_at": "2026-11-13T05:07:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:08+00:00",
+  "content_updated_at": "2026-11-13T05:07:08+00:00",
+  "path": "articles/anthropic/undated/540e3a5da7969be12cb5"
+}

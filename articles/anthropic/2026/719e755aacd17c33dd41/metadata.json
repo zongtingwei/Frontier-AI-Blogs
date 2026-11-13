@@ -1,0 +1,67 @@
+{
+  "id": "719e755aacd17c33dd41",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:21+00:00",
+  "title": "How Anthropic enables self-service data analytics with Claude",
+  "published_at": "2026-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude",
+  "description": "How Anthropic enables self-service data analytics with Claude: the governed data foundations, sources of truth, skills, and validation techniques that make AI-driven analytics trustworthy.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Josh Cherry"
+    },
+    {
+      "@type": "Person",
+      "name": "Clement Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Johanne Jiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Justin Leder"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Chang"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "0756137e3331a8f58a716d3afb2ce592d84ae4f3a381b730888b9c6f5853f355",
+  "word_count": 4932,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude",
+  "last_checked_at": "2026-11-13T05:08:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:23+00:00",
+  "content_updated_at": "2026-11-13T05:08:23+00:00",
+  "path": "articles/anthropic/2026/719e755aacd17c33dd41"
+}

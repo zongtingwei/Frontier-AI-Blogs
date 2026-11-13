@@ -1,0 +1,45 @@
+{
+  "id": "3ac21b56f945c96438ff",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-higher-education-initiatives",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:12:47.000Z",
+  "last_attempt_at": "2026-11-13T05:06:07+00:00",
+  "title": "Anthropic launches higher education advisory board and AI Fluency courses",
+  "published_at": "2025-08-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-higher-education-initiatives",
+  "description": "Anthropic announces a Higher Education Advisory Board chaired by Rick Levin and three Creative Commons AI Fluency courses for institutions.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "3b11d65f9e56bee9ca32e7d0bc67c2f98fb8106c8476d5c7fab6be171eebaf9a",
+  "word_count": 720,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-higher-education-initiatives",
+  "last_checked_at": "2026-11-13T05:06:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:08+00:00",
+  "content_updated_at": "2026-11-13T05:06:08+00:00",
+  "path": "articles/anthropic/2025/3ac21b56f945c96438ff"
+}

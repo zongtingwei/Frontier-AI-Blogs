@@ -1,0 +1,37 @@
+{
+  "id": "6707bcac492ed9242ac7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:57+00:00",
+  "title": "Automate security reviews with Claude Code",
+  "published_at": "2025-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
+  "description": "Meta Description (238 characters): \"Introducing automated security reviews in Claude Code. Use the new /security-review command and GitHub Actions integration to identify and fix vulnerabilities before they reach production. Catch SQL injection, XSS, and authentication flaws automatically.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-code-security-review",
+    "https://github.com/anthropics/claude-code-security-review/tree/main?tab=readme-ov-file#security-review-slash-command"
+  ],
+  "language": "en",
+  "content_hash": "4889b0d2b2eaf25c7168fd97f67e6200349332199f3e9737d5a9b69dde1a2fb8",
+  "word_count": 535,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
+  "last_checked_at": "2026-11-13T05:07:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:58+00:00",
+  "content_updated_at": "2026-11-13T05:07:58+00:00",
+  "path": "articles/anthropic/2025/6707bcac492ed9242ac7"
+}

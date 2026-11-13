@@ -1,0 +1,47 @@
+{
+  "id": "416f58d7dd3c4c03b9cd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/orange",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "title": "Orange localizes manga at an unprecedented scale with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/orange",
+  "description": "Orange localizes manga 5-7x more efficiently. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "aff5b6640532a06992503a1b4621a5b4145034567320b56b14319fdbce7c87d7",
+  "word_count": 706,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/orange",
+  "last_checked_at": "2026-11-13T05:06:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:25+00:00",
+  "content_updated_at": "2026-11-13T05:06:25+00:00",
+  "path": "articles/anthropic/undated/416f58d7dd3c4c03b9cd"
+}

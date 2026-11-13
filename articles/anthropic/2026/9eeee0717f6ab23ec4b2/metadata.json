@@ -1,0 +1,48 @@
+{
+  "id": "9eeee0717f6ab23ec4b2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:05+00:00",
+  "title": "A complete guide to building skills for Claude",
+  "published_at": "2026-01-29",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude",
+  "description": "How to build skills that give Claude reusable context for your workflows. Covers technical requirements, testing approaches, and workflow patterns from early adopters.",
+  "author": null,
+  "resources": [
+    "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en"
+  ],
+  "language": "en",
+  "content_hash": "9065452d565a7fb13e391d1395f4b431e02b83879f9c5112b7aa40f3c4aee9e7",
+  "word_count": 306,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude",
+  "last_checked_at": "2026-11-13T05:10:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:06+00:00",
+  "content_updated_at": "2026-11-13T05:10:06+00:00",
+  "path": "articles/anthropic/2026/9eeee0717f6ab23ec4b2"
+}

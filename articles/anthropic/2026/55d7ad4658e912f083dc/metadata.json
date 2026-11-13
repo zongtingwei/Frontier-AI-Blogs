@@ -1,0 +1,48 @@
+{
+  "id": "55d7ad4658e912f083dc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:10+00:00",
+  "title": "How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book",
+  "published_at": "2026-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book",
+  "description": "Travis Bryant, Head of US Mid-Market GTM at Anthropic, shares how he uses Claude Cowork to prepare customer briefs and weekly forecasts, and to run an overnight territory scoring that used to take cross-functional teams hundreds of hours.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "6d01d705dc0d4d9f1156e72a84e15503892f1068a918346c56ee53eca56cbcc1",
+  "word_count": 1114,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "meeting"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book",
+  "last_checked_at": "2026-11-13T05:07:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:11+00:00",
+  "content_updated_at": "2026-11-13T05:07:11+00:00",
+  "path": "articles/anthropic/2026/55d7ad4658e912f083dc"
+}

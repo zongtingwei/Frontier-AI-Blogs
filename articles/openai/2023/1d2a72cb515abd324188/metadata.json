@@ -1,0 +1,45 @@
+{
+  "id": "1d2a72cb515abd324188",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ironclad",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T06:01:26.548Z",
+  "title": "Ironclad",
+  "published_at": "2023-10-11",
+  "last_attempt_at": "2026-11-13T05:04:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ironclad",
+  "description": "Ironclad uses GPT-4 to simplify the contract review process.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2345f8a9b110fca858b70af56c5dac543e43e9e602796437c283c79f381fd7ea",
+  "word_count": 476,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ironclad",
+  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "path": "articles/openai/2023/1d2a72cb515abd324188",
+  "feed_published_at": "2023-10-11"
+}

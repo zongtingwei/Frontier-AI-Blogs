@@ -1,0 +1,52 @@
+{
+  "id": "21d9f9e8fe5603f483fe",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/scaling-cyber-defenders-with-daybreak",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Scaling cyber defenders with Daybreak",
+  "last_attempt_at": "2026-11-13T05:19:34+00:00",
+  "published_at": "2026-08-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/scaling-cyber-defenders-with-daybreak",
+  "description": "Use ChatGPT, Codex Security, and open-source tools to investigate threats, validate vulnerabilities, and move from findings to reviewed, verified fixes.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/codex-security",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "0cd4413b8a93f00e87b84d60090de2f5f0f7fed9813b30200bb3575738e08531",
+  "word_count": 1847,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/scaling-cyber-defenders-with-daybreak",
+  "last_checked_at": "2026-11-13T05:19:37+00:00",
+  "last_error": null,
+  "etag": "W/\"7a1f4e8c769f937aae027407ac66cf11\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:05:02 GMT",
+  "first_archived_at": "2026-11-13T05:05:05+00:00",
+  "content_updated_at": "2026-11-13T05:05:05+00:00",
+  "path": "articles/openai/2026/21d9f9e8fe5603f483fe",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

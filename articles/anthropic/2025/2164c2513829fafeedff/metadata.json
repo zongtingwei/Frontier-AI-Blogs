@@ -1,0 +1,53 @@
+{
+  "id": "2164c2513829fafeedff",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/crosscoder-model-diffing",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T17:55:27.000Z",
+  "last_attempt_at": "2026-11-13T05:15:06+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/2025/2164c2513829fafeedff",
+  "title": "Insights on crosscoder model diffing",
+  "published_at": "2025-02-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/research/crosscoder-model-diffing",
+  "description": "Preliminary interpretability work on crosscoder model diffing, a method for understanding how two models differ.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html"
+  ],
+  "language": "en",
+  "content_hash": "e45ebd2c93e4b16709a14c859a312f5cb2c4ecd8f2fe8f6371ea61c0c9caaa19",
+  "word_count": 63,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/crosscoder-model-diffing",
+  "last_checked_at": "2026-11-13T05:15:08+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:08+00:00",
+  "content_updated_at": "2026-11-13T05:15:08+00:00"
+}

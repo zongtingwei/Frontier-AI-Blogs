@@ -1,0 +1,39 @@
+{
+  "id": "b5a9527bbe99fa73d9df",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-scholars-2018-meet-our-scholars",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T02:18:17.975Z",
+  "title": "OpenAI Scholars 2018: Meet our Scholars",
+  "published_at": "2018-07-25",
+  "last_attempt_at": "2026-11-13T05:10:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-scholars-2018-meet-our-scholars",
+  "description": "Our first class of OpenAI Scholars is underway, and you can now follow along as this group of experienced software developers becomes machine learning practitioners.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c943d755d2f669f37626decf8cc5b98b8510131f5748f05fae58389d5525dddb",
+  "word_count": 300,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-scholars-2018-meet-our-scholars",
+  "last_checked_at": "2026-11-13T05:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:59+00:00",
+  "content_updated_at": "2026-11-13T05:10:59+00:00",
+  "path": "articles/openai/2018/b5a9527bbe99fa73d9df",
+  "feed_published_at": "2018-07-25"
+}

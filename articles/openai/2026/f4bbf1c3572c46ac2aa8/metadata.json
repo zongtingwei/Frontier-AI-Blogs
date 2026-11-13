@@ -1,0 +1,55 @@
+{
+  "id": "f4bbf1c3572c46ac2aa8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/snowflake-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:43.569Z",
+  "title": "Snowflake and OpenAI partner to bring frontier intelligence to enterprise data",
+  "published_at": "2026-02-02",
+  "last_attempt_at": "2026-11-13T05:13:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/snowflake-partnership",
+  "description": "OpenAI and Snowflake partner in a $200M agreement to bring frontier intelligence into enterprise data, enabling AI agents and insights directly in Snowflake.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7348e63ac44c285592effcbf22fd59db6b1e6e928270daa46718ccbcd2672b55",
+  "word_count": 788,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "multimodal"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/snowflake-partnership",
+  "last_checked_at": "2026-11-13T05:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:30+00:00",
+  "content_updated_at": "2026-11-13T05:13:30+00:00",
+  "path": "articles/openai/2026/f4bbf1c3572c46ac2aa8",
+  "feed_published_at": "2026-02-02"
+}

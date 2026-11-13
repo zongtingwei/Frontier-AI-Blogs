@@ -1,0 +1,54 @@
+{
+  "id": "adc2fb98c295eaf3fc52",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/codex-as-a-platform",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Codex as a platform: build on the open agent harness",
+  "last_attempt_at": "2026-11-13T05:19:42+00:00",
+  "published_at": "2026-08-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/codex-as-a-platform",
+  "description": "Build Codex into the products and workflows your users already know.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/codex",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "553e05142d8f0d99ac8dc169ee520d1e6dc162dbf56e4624eb78f9af0998461c",
+  "word_count": 1266,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/codex-as-a-platform",
+  "last_checked_at": "2026-11-13T05:19:46+00:00",
+  "last_error": null,
+  "etag": "W/\"a3ce759116f2f3081eb451da65778a82\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:33:20 GMT",
+  "first_archived_at": "2026-11-13T05:10:39+00:00",
+  "content_updated_at": "2026-11-13T05:10:39+00:00",
+  "path": "articles/openai/2026/adc2fb98c295eaf3fc52",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

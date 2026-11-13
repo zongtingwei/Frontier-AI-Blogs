@@ -1,0 +1,47 @@
+{
+  "id": "76aa88e8f675765d5538",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:08:32+00:00",
+  "title": "Question decomposition improves the faithfulness of model-generated reasoning",
+  "published_at": "2023-07-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning",
+  "description": "Breaking complex questions into subquestions produces more faithful reasoning than chain-of-thought while retaining accuracy gains.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/8154fb1d828cdc390dc1fa442d84034948679c47.pdf"
+  ],
+  "language": "en",
+  "content_hash": "a9766f6e6779765fc1804f07053e1d9a9c5341aeb46f9ff7e7ec30fcbd993276",
+  "word_count": 193,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning",
+  "last_checked_at": "2026-11-13T05:08:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:34+00:00",
+  "content_updated_at": "2026-11-13T05:08:34+00:00",
+  "path": "articles/anthropic/2023/76aa88e8f675765d5538"
+}

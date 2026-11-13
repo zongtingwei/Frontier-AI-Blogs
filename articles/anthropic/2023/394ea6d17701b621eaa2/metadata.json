@@ -1,0 +1,50 @@
+{
+  "id": "394ea6d17701b621eaa2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:26:43.000Z",
+  "last_attempt_at": "2026-11-13T05:06:05+00:00",
+  "title": "Introducing Anthropic's Responsible Scaling Policy",
+  "published_at": "2023-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+  "description": "Our Responsible Scaling Policy is a series of technical and organizational protocols to manage the risks of increasingly capable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "5e5d1e744a3017606bd5256130eddec814bc6a425b11967910726124c404c212",
+  "word_count": 850,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+  "last_checked_at": "2026-11-13T05:06:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:05+00:00",
+  "content_updated_at": "2026-11-13T05:06:05+00:00",
+  "path": "articles/anthropic/2023/394ea6d17701b621eaa2"
+}

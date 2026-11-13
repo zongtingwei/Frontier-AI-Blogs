@@ -1,0 +1,50 @@
+{
+  "id": "db3a843a73941eaa84c1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/salesforce",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:11:01.399Z",
+  "title": "Salesforce",
+  "published_at": "2024-03-18",
+  "last_attempt_at": "2026-11-13T05:16:03+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/db3a843a73941eaa84c1",
+  "feed_published_at": "2024-03-18",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/salesforce",
+  "description": "Salesforce integrates OpenAI’s enterprise-ready LLMs to transform customer applications.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "2cb2775f890f5fe32abd272d14d272b88093ece169551b39ed33ba7ad91005b3",
+  "word_count": 551,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/salesforce",
+  "last_checked_at": "2026-11-13T05:16:06+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:06+00:00",
+  "content_updated_at": "2026-11-13T05:16:06+00:00"
+}

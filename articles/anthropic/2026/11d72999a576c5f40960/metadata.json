@@ -1,0 +1,46 @@
+{
+  "id": "11d72999a576c5f40960",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:23+00:00",
+  "title": "Meet the winners of our Claude Opus 4.8 Build Day hackathon",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
+  "description": "From reconstructing Tang Dynasty architecture to polling a synthetic San Francisco, see what the winners of our latest hackathon built with Claude Opus 4.8 in a day.",
+  "author": null,
+  "resources": [
+    "https://github.com/jss8649/image-edit-realtime-hackathon",
+    "https://github.com/tangxiya-star/Tekton",
+    "https://github.com/tejasprabhune/simfrancisco"
+  ],
+  "language": "en",
+  "content_hash": "5bd8586f6f88b3e3596a3d306bcfca77f23c360890ee0eb44d7889f66f42e287",
+  "word_count": 1234,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "post-training",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
+  "last_checked_at": "2026-11-13T05:04:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:24+00:00",
+  "content_updated_at": "2026-11-13T05:04:24+00:00",
+  "path": "articles/anthropic/2026/11d72999a576c5f40960"
+}

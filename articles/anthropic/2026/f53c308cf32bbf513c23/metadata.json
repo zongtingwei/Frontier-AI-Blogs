@@ -1,0 +1,50 @@
+{
+  "id": "f53c308cf32bbf513c23",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/higher-limits-spacex",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:22:58.000Z",
+  "last_attempt_at": "2026-11-13T05:13:29+00:00",
+  "title": "Higher usage limits for Claude and a compute deal with SpaceX",
+  "published_at": "2026-05-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/higher-limits-spacex",
+  "description": "We’ve raised Claude's usage limits and agreed a new compute partnership with SpaceX that will substantially increase our capacity in the near term. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "8264aaaecd68364c10c1aada8fe1b42908eecdb53c62af1047639dbad39dbde3",
+  "word_count": 442,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/higher-limits-spacex",
+  "last_checked_at": "2026-11-13T05:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:31+00:00",
+  "content_updated_at": "2026-11-13T05:13:31+00:00",
+  "path": "articles/anthropic/2026/f53c308cf32bbf513c23"
+}

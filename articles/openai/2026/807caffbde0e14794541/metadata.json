@@ -1,0 +1,45 @@
+{
+  "id": "807caffbde0e14794541",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/update-on-mental-health-related-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:39:59.940Z",
+  "title": "An update on our mental health-related work",
+  "published_at": "2026-02-27",
+  "last_attempt_at": "2026-11-13T05:08:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/update-on-mental-health-related-work",
+  "description": "OpenAI shares updates on its mental health safety work, including parental controls, trusted contacts, improved distress detection, and recent litigation developments.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "978f81a6420ebbd1a3ab79c885bcca14f1e2fa1f621547e4a5a5d51c17629b18",
+  "word_count": 582,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/update-on-mental-health-related-work",
+  "last_checked_at": "2026-11-13T05:08:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:58+00:00",
+  "content_updated_at": "2026-11-13T05:08:58+00:00",
+  "path": "articles/openai/2026/807caffbde0e14794541",
+  "feed_published_at": "2026-02-27"
+}

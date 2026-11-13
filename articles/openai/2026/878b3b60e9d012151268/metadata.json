@@ -1,0 +1,52 @@
+{
+  "id": "878b3b60e9d012151268",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/descript",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:31:54.417Z",
+  "title": "How Descript engineers multilingual video dubbing at scale",
+  "published_at": "2026-03-06",
+  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/descript",
+  "description": "Using OpenAI reasoning models, Descript unlocked automatic localization of large content libraries without losing timing or meaning.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c2cdeb006ba1482516e2fb88157190033359fcf6876642246dbef3bbf7cf5403",
+  "word_count": 1276,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/descript",
+  "last_checked_at": "2026-11-13T05:09:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:14+00:00",
+  "content_updated_at": "2026-11-13T05:09:14+00:00",
+  "path": "articles/openai/2026/878b3b60e9d012151268",
+  "feed_published_at": "2026-03-06"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "db7b9e6fe248e3146f87",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/oracle",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:53.679Z",
+  "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
+  "published_at": "2026-10-08",
+  "last_attempt_at": "2026-11-13T05:12:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/oracle",
+  "description": "Across recruiting, engineering, and operations, Oracle turns specialist knowledge into fast, repeatable workflows with ChatGPT Work and Codex.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8da46dd9968a36a36d7bf8ce0770015c2339fb211efdaced6ad93261b6d54e7f",
+  "word_count": 778,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/oracle",
+  "last_checked_at": "2026-11-13T05:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:22+00:00",
+  "content_updated_at": "2026-11-13T05:12:22+00:00",
+  "path": "articles/openai/2026/db7b9e6fe248e3146f87",
+  "feed_published_at": "2026-10-08"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f786a482028906933936",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/qodo",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:34+00:00",
+  "title": "Qodo helps developers ship quality code faster with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/qodo",
+  "description": "Qodo reviews 1 million pull requests a quarter. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b4c3ad4b144382b95c8f2bf6198f6dd314fb31e432b9835b4000f359469a3133",
+  "word_count": 918,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/qodo",
+  "last_checked_at": "2026-11-13T05:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:35+00:00",
+  "content_updated_at": "2026-11-13T05:13:35+00:00",
+  "path": "articles/anthropic/undated/f786a482028906933936"
+}

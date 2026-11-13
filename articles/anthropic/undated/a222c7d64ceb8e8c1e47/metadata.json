@@ -1,0 +1,45 @@
+{
+  "id": "a222c7d64ceb8e8c1e47",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/rocket",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:15+00:00",
+  "title": "Rocket generates agency-grade websites from a single prompt with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/rocket",
+  "description": "Rocket builds agency-grade websites for $200, not $20,000. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f6194a80af9ec6cfe3bbaed7f864f52ee3b92b327ecadd6b4a3fe9b506235dc2",
+  "word_count": 961,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/rocket",
+  "last_checked_at": "2026-11-13T05:10:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:16+00:00",
+  "content_updated_at": "2026-11-13T05:10:16+00:00",
+  "path": "articles/anthropic/undated/a222c7d64ceb8e8c1e47"
+}

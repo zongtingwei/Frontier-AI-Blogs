@@ -1,0 +1,52 @@
+{
+  "id": "1dbe22633003a2af4fdd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/low-resource-programming-languages",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:25.252Z",
+  "title": "[ COBOL ] [ OCaml] [ Fortran] [ Visual Basic ] Advancing coding in low‑resource programming languages",
+  "published_at": "2026-10-19",
+  "last_attempt_at": "2026-11-13T05:04:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/low-resource-programming-languages",
+  "description": "Learn how OpenAI is improving ChatGPT across low-resource programming languages, with new evaluations for software engineering, SQLite, and COBOL migration.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/MultiLangBench"
+  ],
+  "language": "en-US",
+  "content_hash": "7555cb08cce3750003f9dd0da63519a2a7f442986f3fbc57c56b365e70ae5cde",
+  "word_count": 1006,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/low-resource-programming-languages",
+  "last_checked_at": "2026-11-13T05:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:54+00:00",
+  "content_updated_at": "2026-11-13T05:04:54+00:00",
+  "path": "articles/openai/2026/1dbe22633003a2af4fdd",
+  "feed_published_at": "2026-10-19"
+}

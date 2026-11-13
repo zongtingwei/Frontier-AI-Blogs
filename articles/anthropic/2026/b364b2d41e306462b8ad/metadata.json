@@ -1,0 +1,47 @@
+{
+  "id": "b364b2d41e306462b8ad",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:51+00:00",
+  "title": "Bain & Company joins the Claude Partner Network as a Global Premier partner",
+  "published_at": "2026-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
+  "description": "Anthropic and Bain & Company are partnering to help enterprises deploy AI, building on Bain's rollout of Claude to its 19,000 employees.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "07a1184f61183aeb57395babc93b07e493d4feafd9c103d279a98e48583e5c37",
+  "word_count": 505,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
+  "last_checked_at": "2026-11-13T05:10:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:53+00:00",
+  "content_updated_at": "2026-11-13T05:10:53+00:00",
+  "path": "articles/anthropic/2026/b364b2d41e306462b8ad"
+}

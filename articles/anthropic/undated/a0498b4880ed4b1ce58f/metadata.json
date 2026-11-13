@@ -1,0 +1,41 @@
+{
+  "id": "a0498b4880ed4b1ce58f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/newfront",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:08+00:00",
+  "title": "Newfront modernizes insurance experiences with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/newfront",
+  "description": "Newfront cut document processing costs 60%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1398f9f13d607e51f2dce5602fe2d4f839bcd9c50a75501d123ecd00d0705a3a",
+  "word_count": 700,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/newfront",
+  "last_checked_at": "2026-11-13T05:10:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:09+00:00",
+  "content_updated_at": "2026-11-13T05:10:09+00:00",
+  "path": "articles/anthropic/undated/a0498b4880ed4b1ce58f"
+}

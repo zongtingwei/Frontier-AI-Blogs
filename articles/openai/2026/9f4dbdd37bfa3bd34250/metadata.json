@@ -1,0 +1,55 @@
+{
+  "id": "9f4dbdd37bfa3bd34250",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-01T23:16:49.566Z",
+  "title": "Improving health intelligence in ChatGPT",
+  "published_at": "2026-06-18",
+  "last_attempt_at": "2026-11-13T05:15:44+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/9f4dbdd37bfa3bd34250",
+  "feed_published_at": "2026-06-18",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
+  "description": "Learn how GPT-5.5 Instant improves ChatGPT’s health and wellness responses with stronger reasoning, better context, clearer communication, and physician-informed evaluations.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2604.27470v1",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-06-18",
+  "content_hash": "877216e8d742a0258ff0486be111188fb914609831dd10d4e669a7cf62999e76",
+  "word_count": 868,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
+  "last_checked_at": "2026-11-13T05:15:47+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:47+00:00",
+  "content_updated_at": "2026-11-13T05:15:47+00:00"
+}

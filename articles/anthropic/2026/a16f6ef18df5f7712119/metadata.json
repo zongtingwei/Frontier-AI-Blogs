@@ -1,0 +1,46 @@
+{
+  "id": "a16f6ef18df5f7712119",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:12+00:00",
+  "title": "A field guide to Claude Fable 5: Finding your unknowns",
+  "published_at": "2026-07-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
+  "description": "Practical patterns for agentic coding with Claude Fable: how to find your unknowns before, during, and after implementation, from the team at Anthropic.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "172be892c2132a6f09c3bb0305c97282cf120b22ce603bf6c78c8e51b30bd103",
+  "word_count": 2130,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
+  "last_checked_at": "2026-11-13T05:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:13+00:00",
+  "content_updated_at": "2026-11-13T05:10:13+00:00",
+  "path": "articles/anthropic/2026/a16f6ef18df5f7712119"
+}

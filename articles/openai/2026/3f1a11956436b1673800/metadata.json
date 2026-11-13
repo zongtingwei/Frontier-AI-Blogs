@@ -1,0 +1,46 @@
+{
+  "id": "3f1a11956436b1673800",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/broad-access-through-consistent-standards",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T10:45:31.039Z",
+  "title": "Broad access through consistent standards",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/broad-access-through-consistent-standards",
+  "description": "How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "eb8a559ca8a8b371d57824a32925773fc710f162e20acdd4b601372a06e87b8f",
+  "word_count": 611,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/broad-access-through-consistent-standards",
+  "last_checked_at": "2026-11-13T05:06:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:20+00:00",
+  "content_updated_at": "2026-11-13T05:06:20+00:00",
+  "path": "articles/openai/2026/3f1a11956436b1673800",
+  "feed_published_at": "2026-10-21"
+}

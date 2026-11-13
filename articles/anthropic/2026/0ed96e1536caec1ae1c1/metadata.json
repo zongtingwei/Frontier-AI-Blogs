@@ -1,0 +1,49 @@
+{
+  "id": "0ed96e1536caec1ae1c1",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/claude-code-in-the-cloud",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06",
+  "title": "Claude Code in the cloud: a field guide to cloud sessions",
+  "last_attempt_at": "2026-11-13T05:04:15+00:00",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/claude-code-in-the-cloud",
+  "description": "Cloud sessions run Claude Code on a fresh VM for each task. Four real sessions, seven workflows that suit them, and how to connect GitHub without getting stuck.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "a1bf7aabadfa8fd1679f01da78a1379a625e3657045403eb5b06086a0161e853",
+  "word_count": 4149,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/claude-code-in-the-cloud",
+  "last_checked_at": "2026-11-13T05:04:16+00:00",
+  "last_error": null,
+  "etag": "W/\"0ff73b83125df8eebe60ee3ea58e7b25\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:16+00:00",
+  "content_updated_at": "2026-11-13T05:04:16+00:00",
+  "path": "articles/anthropic/2026/0ed96e1536caec1ae1c1"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2b20a8623e337127048f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-04T18:24:01.187Z",
+  "title": "How OpenAI is approaching 2024 worldwide elections",
+  "published_at": "2024-01-15",
+  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
+  "description": "We’re working to prevent abuse, provide transparency on AI-generated content, and improve access to accurate voting information.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e4db6354d7b374da81e0a339340f5d28ec1e04444f2de915d86f7ba1395b4bf1",
+  "word_count": 1607,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
+  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:26+00:00",
+  "content_updated_at": "2026-11-13T05:05:26+00:00",
+  "path": "articles/openai/2024/2b20a8623e337127048f",
+  "feed_published_at": "2024-01-15"
+}

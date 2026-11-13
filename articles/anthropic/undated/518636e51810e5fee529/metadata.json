@@ -1,0 +1,50 @@
+{
+  "id": "518636e51810e5fee529",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/zingage",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:00+00:00",
+  "title": "How Zingage automates care coordination for 400+ home care agencies with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/zingage",
+  "description": "Zingage cut after-hours labor costs 82% for home care. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b87f347df706fd62a77e2aa971d49117ac505e1da628ad9350aba14d6a2ebddb",
+  "word_count": 1185,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/zingage",
+  "last_checked_at": "2026-11-13T05:07:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:01+00:00",
+  "content_updated_at": "2026-11-13T05:07:01+00:00",
+  "path": "articles/anthropic/undated/518636e51810e5fee529"
+}

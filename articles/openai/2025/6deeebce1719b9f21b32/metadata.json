@@ -1,0 +1,56 @@
+{
+  "id": "6deeebce1719b9f21b32",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-upgrades-to-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:42.186Z",
+  "title": "Introducing upgrades to Codex",
+  "published_at": "2025-09-15",
+  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-upgrades-to-codex",
+  "description": "Codex just got faster, more reliable, and better at real-time collaboration and tackling tasks independently anywhere you develop—whether via the terminal, IDE, web, or even your phone.",
+  "author": null,
+  "resources": [
+    "https://github.com/go-gitea/gitea/commit/fd7d83ace60258acf7139c4c787aa8af75b7ba8c",
+    "https://github.com/openai",
+    "https://github.com/openai/codex"
+  ],
+  "language": "en-US",
+  "content_hash": "434b6d2bc5e1f913ed81cd5edf3c77215dced218dfa53a72b0c5818dc6425779",
+  "word_count": 1964,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-upgrades-to-codex",
+  "last_checked_at": "2026-11-13T05:08:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:15+00:00",
+  "content_updated_at": "2026-11-13T05:08:15+00:00",
+  "path": "articles/openai/2025/6deeebce1719b9f21b32",
+  "feed_published_at": "2025-09-15"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "6bee37ad1816e7ba8bd7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/endex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T00:44:21.597Z",
+  "title": "Endex builds the future of financial analysis, powered by OpenAI’s reasoning models",
+  "published_at": "2025-02-27",
+  "last_attempt_at": "2026-11-13T05:08:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/endex",
+  "description": "Endex builds the future of financial analysis, powered by OpenAI’s reasoning models.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "972ed40493012734ff2f1732a3988aa2a00e75f7a6bad7a2b414928791f37249",
+  "word_count": 963,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "excel",
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/endex",
+  "last_checked_at": "2026-11-13T05:08:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:12+00:00",
+  "content_updated_at": "2026-11-13T05:08:12+00:00",
+  "path": "articles/openai/2025/6bee37ad1816e7ba8bd7",
+  "feed_published_at": "2025-02-27"
+}

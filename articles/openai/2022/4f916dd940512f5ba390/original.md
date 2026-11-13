@@ -1,0 +1,21 @@
+# New and improved content moderation tooling
+
+Source: https://openai.com/index/new-and-improved-content-moderation-tooling
+
+![New And Improved Content Moderation Tooling](https://images.ctfassets.net/kftzwdyauwt9/5772930c-1b4d-40cf-bf103c8dd331/1933ee15c42afd6a78b56802bd4abdda/image-24.webp?w=3840&q=90&fm=webp)
+
+To help developers protect their applications against possible misuse, we are introducing the faster and more accurate [Moderation endpoint(opens in a new window)](https://beta.openai.com/docs/api-reference/moderations). This endpoint provides OpenAI API developers with free access to [GPT‑based](https://openai.com/index/customized-gpt-3/) classifiers that detect undesired content—an instance of [using AI systems](https://openai.com/index/critiques/) to assist with human supervision of these systems. We have also released both a [technical paper(opens in a new window)](https://arxiv.org/abs/2208.03274) describing our methodology and the [dataset(opens in a new window)](https://github.com/openai/moderation-api-release) used for evaluation.
+
+When given a text input, the Moderation endpoint assesses whether the content is sexual, hateful, violent, or promotes self-harm—content prohibited by our [content policy(opens in a new window)](https://beta.openai.com/docs/usage-guidelines/content-policy). The endpoint has been trained to be quick, accurate, and to perform robustly across a range of applications. Importantly, this reduces the chances of products “saying” the wrong thing, even when deployed to users at-scale. As a consequence, AI can unlock benefits in sensitive settings, like education, where it could not otherwise be used with confidence.
+
+The Moderation endpoint helps developers to benefit from our infrastructure investments. Rather than build and maintain their own classifiers—an extensive process, as we document in our [paper(opens in a new window)](https://arxiv.org/abs/2208.03274)—they can instead access accurate classifiers through a single API call.
+
+As part of OpenAI’s [commitment](https://openai.com/charter/) to [making the AI ecosystem safer](https://openai.com/index/best-practices-for-deploying-language-models/), we are providing this endpoint to allow free moderation of all OpenAI API-generated content. For instance, [Inworld(opens in a new window)](https://www.inworld.ai/), an OpenAI API customer, uses the Moderation endpoint to help their AI-based virtual characters remain appropriate for their audiences. By leveraging OpenAI’s technology, Inworld can focus on their core product: creating memorable characters. We currently do not support monitoring of third-party traffic.
+
+Get started with the Moderation endpoint by checking out [the documentation(opens in a new window)](https://beta.openai.com/docs/guides/moderation/overview). More details of the training process and model performance are available in our [paper(opens in a new window)](https://arxiv.org/abs/2208.03274). We have also released an [evaluation dataset(opens in a new window)](https://github.com/openai/moderation-api-release), featuring Common Crawl data labeled within these categories, which we hope will spur further research in this area.
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

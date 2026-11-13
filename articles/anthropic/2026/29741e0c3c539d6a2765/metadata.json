@@ -1,0 +1,67 @@
+{
+  "id": "29741e0c3c539d6a2765",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:20+00:00",
+  "title": "How healthcare organizations use Claude Tag",
+  "published_at": "2026-09-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
+  "description": "How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Camy Pearson"
+    },
+    {
+      "@type": "Person",
+      "name": "Maria Howe"
+    },
+    {
+      "@type": "Person",
+      "name": "Araba Koomson",
+      "jobTitle": "Account Executive @ Anthropic"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "5c7e12cae0c92c885a3a4b851a6346bfb84451eefdd8c242ce0496a4bad115dc",
+  "word_count": 1538,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "document",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
+  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:22+00:00",
+  "content_updated_at": "2026-11-13T05:05:22+00:00",
+  "path": "articles/anthropic/2026/29741e0c3c539d6a2765"
+}

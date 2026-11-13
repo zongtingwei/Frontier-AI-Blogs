@@ -1,0 +1,46 @@
+{
+  "id": "998ccb28de62a1f50207",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/gitlab",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:53+00:00",
+  "title": "GitLab powers stable, secure software development with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/gitlab",
+  "description": "GitLab sees 25-50% productivity gains across workflows. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b935f0e8268668ed79b39e7ff0882804c1ba0d47bd1ec83a797ea5d6b7ea98a1",
+  "word_count": 617,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/gitlab",
+  "last_checked_at": "2026-11-13T05:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:54+00:00",
+  "content_updated_at": "2026-11-13T05:09:54+00:00",
+  "path": "articles/anthropic/undated/998ccb28de62a1f50207"
+}

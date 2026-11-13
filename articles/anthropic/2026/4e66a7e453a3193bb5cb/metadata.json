@@ -1,0 +1,40 @@
+{
+  "id": "4e66a7e453a3193bb5cb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:52:01.000Z",
+  "title": "2026 Usage Policy update",
+  "last_attempt_at": "2026-11-13T05:06:55+00:00",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/2026-usage-policy-update",
+  "description": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "549c2bc5890957f8c4cec7eb6caa5584548a7d9194d642b24c0fc92992aa43af",
+  "word_count": 1116,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/2026-usage-policy-update",
+  "last_checked_at": "2026-11-13T05:06:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:56+00:00",
+  "content_updated_at": "2026-11-13T05:06:56+00:00",
+  "path": "articles/anthropic/2026/4e66a7e453a3193bb5cb"
+}

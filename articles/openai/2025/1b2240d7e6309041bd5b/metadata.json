@@ -1,0 +1,52 @@
+{
+  "id": "1b2240d7e6309041bd5b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-04T13:39:41.901Z",
+  "title": "Combating online child sexual exploitation & abuse",
+  "published_at": "2025-09-29",
+  "last_attempt_at": "2026-11-13T05:04:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
+  "description": "Discover how OpenAI combats online child sexual exploitation and abuse with strict usage policies, advanced detection tools, and industry collaboration to block, report, and prevent AI misuse.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/ce2e5c25-d75e-44d5-8586-42f048344def/ny-a3997-updates-to-child-sexual-abuse-material-prevention-act-memo-of-support.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c95f6f69a411418183ecea4f23a2a3a7bab8b257a41fa0567eba0425e3da0da1",
+  "word_count": 1196,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
+  "last_checked_at": "2026-11-13T05:04:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:46+00:00",
+  "content_updated_at": "2026-11-13T05:04:46+00:00",
+  "path": "articles/openai/2025/1b2240d7e6309041bd5b",
+  "feed_published_at": "2025-09-29"
+}

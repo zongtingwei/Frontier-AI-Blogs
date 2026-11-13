@@ -1,0 +1,39 @@
+{
+  "id": "08dfc80ca8207b95c813",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/index/openai-o1-system-card/external-testers-acknowledgements",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-10-19T07:42:57.475Z",
+  "last_attempt_at": "2026-11-13T05:14:55+00:00",
+  "title": "OpenAI o1 System Card External Testers Acknowledgements",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-o1-system-card/external-testers-acknowledgements",
+  "description": "OpenAI o1 system card external testers acknowledgements",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ac9a647a9e705e24483e79de87ab94dc47ed0642f5ae699f2f5e57f0136489bd",
+  "word_count": 166,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-o1-system-card/external-testers-acknowledgements",
+  "last_checked_at": "2026-11-13T05:14:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:14:59+00:00",
+  "content_updated_at": "2026-11-13T05:14:59+00:00",
+  "path": "articles/openai/undated/08dfc80ca8207b95c813"
+}

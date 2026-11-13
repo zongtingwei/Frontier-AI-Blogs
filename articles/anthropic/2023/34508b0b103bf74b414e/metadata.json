@@ -1,0 +1,53 @@
+{
+  "id": "34508b0b103bf74b414e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/prompting-long-context",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:26:12.000Z",
+  "last_attempt_at": "2026-11-13T05:05:49+00:00",
+  "title": "Prompt engineering for Claude's long context window",
+  "published_at": "2023-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/prompting-long-context",
+  "description": "Two techniques improve Claude's long-document Q&A: extracting relevant quotes first and providing in-context examples.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2307.03172",
+    "https://assets.claude.com/d1198e53f52c64b6f647fa49fc3399c7eafb2b78.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9cb3d21bb4de830921297bf5dbeb413f1e1e4392033fe298898314f43a94fcb4",
+  "word_count": 1507,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/prompting-long-context",
+  "last_checked_at": "2026-11-13T05:05:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:50+00:00",
+  "content_updated_at": "2026-11-13T05:05:50+00:00",
+  "path": "articles/anthropic/2023/34508b0b103bf74b414e"
+}

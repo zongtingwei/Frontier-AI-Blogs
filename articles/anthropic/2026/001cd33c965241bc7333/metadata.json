@@ -1,0 +1,44 @@
+{
+  "id": "001cd33c965241bc7333",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
+  "last_attempt_at": "2026-11-13T05:03:23+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+  "description": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8adedad76009fef10bb2b3aaa3506440a2aa94f582297c4d4940a2d1c62a07ec",
+  "word_count": 816,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+  "last_checked_at": "2026-11-13T05:03:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:24+00:00",
+  "content_updated_at": "2026-11-13T05:03:24+00:00",
+  "path": "articles/anthropic/2026/001cd33c965241bc7333"
+}

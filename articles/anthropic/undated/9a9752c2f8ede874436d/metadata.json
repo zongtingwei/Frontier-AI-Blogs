@@ -1,0 +1,46 @@
+{
+  "id": "9a9752c2f8ede874436d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/carvana",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:56+00:00",
+  "title": "Carvana turns Slack alerts into production fixes with Claude Tag",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/carvana",
+  "description": "Carvana cut production alerts 56% by fixing root causes. Read the case study to see how they use Claude Tag.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0c88d052f3774a81654a814b9ad67f02344069cd83db8ebd7c1b0c61ebf11577",
+  "word_count": 1672,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/carvana",
+  "last_checked_at": "2026-11-13T05:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:57+00:00",
+  "content_updated_at": "2026-11-13T05:09:57+00:00",
+  "path": "articles/anthropic/undated/9a9752c2f8ede874436d"
+}

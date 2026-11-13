@@ -1,0 +1,52 @@
+{
+  "id": "769a7338a0018a03d2cd",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Building frontend UIs with Codex and Figma",
+  "last_attempt_at": "2026-11-13T05:19:39+00:00",
+  "published_at": "2026-02-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
+  "description": "Use Codex and Figma to bring real, running interfaces into Figma, refine them, and bring changes back to Codex.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "4a16dfc0b131a42c8b6a6c7a8b9823ebd3244619584057c635deb2ee223a2a91",
+  "word_count": 839,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
+  "last_checked_at": "2026-11-13T05:19:43+00:00",
+  "last_error": null,
+  "etag": "W/\"62698af3482aa5fa01547db919a82ddb\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:08:34 GMT",
+  "first_archived_at": "2026-11-13T05:08:35+00:00",
+  "content_updated_at": "2026-11-13T05:08:35+00:00",
+  "path": "articles/openai/2026/769a7338a0018a03d2cd",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

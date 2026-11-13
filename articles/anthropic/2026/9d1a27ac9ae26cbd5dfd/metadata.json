@@ -1,0 +1,57 @@
+{
+  "id": "9d1a27ac9ae26cbd5dfd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:01+00:00",
+  "title": "How to prepare for AI-driven code modernization projects ",
+  "published_at": "2026-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
+  "description": "Agents can finish code modernizations in months, but change management still sets the pace. Six steps to define the target, certificate, and promotion policy.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jonah Ezekiel"
+    },
+    {
+      "@type": "Person",
+      "name": "Lexie Tonelli"
+    }
+  ],
+  "resources": [
+    "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization"
+  ],
+  "language": "en",
+  "content_hash": "751cf0ce6dd329c9c9001efe029ad4f1a24f81fbdbf3be7720fb4be30cdf57ad",
+  "word_count": 3024,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
+  "last_checked_at": "2026-11-13T05:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:02+00:00",
+  "content_updated_at": "2026-11-13T05:10:02+00:00",
+  "path": "articles/anthropic/2026/9d1a27ac9ae26cbd5dfd"
+}

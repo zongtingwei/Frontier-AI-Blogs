@@ -1,0 +1,48 @@
+{
+  "id": "83b187f91a7c6b88c232",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T17:54:40.000Z",
+  "last_attempt_at": "2026-11-13T05:09:01+00:00",
+  "title": "Sleeper Agents: Training deceptive LLMs that persist through safety training",
+  "published_at": "2024-01-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
+  "description": "We trained LLMs with backdoors and found standard safety training failed to remove them, sometimes teaching models to hide them better.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2401.05566"
+  ],
+  "language": "en",
+  "content_hash": "6d194ab225ef094455bf51483296dddba8039c4ed4e1c7cf7c2a02cf22682321",
+  "word_count": 214,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
+  "last_checked_at": "2026-11-13T05:09:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:02+00:00",
+  "content_updated_at": "2026-11-13T05:09:02+00:00",
+  "path": "articles/anthropic/2024/83b187f91a7c6b88c232"
+}

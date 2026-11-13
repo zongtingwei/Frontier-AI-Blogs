@@ -1,0 +1,46 @@
+{
+  "id": "6e571b86cdcf74a06044",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-amazon-trainium",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:10:44.000Z",
+  "last_attempt_at": "2026-11-13T05:08:15+00:00",
+  "title": "Powering the next generation of AI development with AWS",
+  "published_at": "2024-11-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-amazon-trainium",
+  "description": "Amazon invests an additional $4 billion and becomes Anthropic's primary cloud and training partner, with joint work on AWS Trainium.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "c474c2d061f16c01dff61e3e521d29b410aa47cfd3528978b249e7fe86704180",
+  "word_count": 515,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-amazon-trainium",
+  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:16+00:00",
+  "content_updated_at": "2026-11-13T05:08:16+00:00",
+  "path": "articles/anthropic/2024/6e571b86cdcf74a06044"
+}

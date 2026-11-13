@@ -1,0 +1,50 @@
+{
+  "id": "091b61caa9d6ad3b4714",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:38:12.000Z",
+  "last_attempt_at": "2026-11-13T05:04:01+00:00",
+  "title": "Claude is a space to think",
+  "published_at": "2026-02-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
+  "description": "Claude will remain ad-free. We explain why advertising incentives are incompatible with a helpful AI assistant.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "91e0ae619a40715649723988ec59e79362cc98d225213b30708e25caadb93c2d",
+  "word_count": 1130,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
+  "last_checked_at": "2026-11-13T05:04:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:02+00:00",
+  "content_updated_at": "2026-11-13T05:04:02+00:00",
+  "path": "articles/anthropic/2026/091b61caa9d6ad3b4714"
+}

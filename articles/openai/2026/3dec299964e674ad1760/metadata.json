@@ -1,0 +1,46 @@
+{
+  "id": "3dec299964e674ad1760",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:05:15.614Z",
+  "title": "Designing AI agents to resist prompt injection",
+  "published_at": "2026-03-11",
+  "last_attempt_at": "2026-11-13T05:06:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+  "description": "How ChatGPT defends against prompt injection and social engineering by constraining risky actions and protecting sensitive data in agent workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f793990cb28bb9f37d905315163e25043b12021c08e798ece58eff963309e86e",
+  "word_count": 1162,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+  "last_checked_at": "2026-11-13T05:06:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:17+00:00",
+  "content_updated_at": "2026-11-13T05:06:17+00:00",
+  "path": "articles/openai/2026/3dec299964e674ad1760",
+  "feed_published_at": "2026-03-11"
+}

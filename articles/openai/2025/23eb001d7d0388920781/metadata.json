@@ -1,0 +1,45 @@
+{
+  "id": "23eb001d7d0388920781",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/speak-connor-zwick",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/api/"
+  ],
+  "sitemap_lastmod": "2026-10-30T00:35:10.500Z",
+  "title": "Speak is personalizing language learning with AI",
+  "published_at": "2025-04-22",
+  "last_attempt_at": "2026-11-13T05:05:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/speak-connor-zwick",
+  "description": "A conversation with Connor Zwick, CEO & Co-founder of Speak.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "77dc3906b3a9b4885bd177062e611aaa611b596a95c71c5ed9d00622c315fbbf",
+  "word_count": 1037,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/speak-connor-zwick",
+  "last_checked_at": "2026-11-13T05:05:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:08+00:00",
+  "content_updated_at": "2026-11-13T05:05:08+00:00",
+  "path": "articles/openai/2025/23eb001d7d0388920781",
+  "feed_published_at": "2025-04-22"
+}

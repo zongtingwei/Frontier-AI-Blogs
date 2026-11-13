@@ -1,0 +1,46 @@
+{
+  "id": "1f0252bf99a87e8b1408",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/rocket-money",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:54+00:00",
+  "title": "How Rocket Money built its personal finance agent with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/rocket-money",
+  "description": "Rocket Money grew code commits 11x building its financial agent Rowan. Read the case study to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "269e98cf1d4e02a95ece69a07f846082c3b8b93229af0d0e9050fccc08df01fe",
+  "word_count": 1337,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/rocket-money",
+  "last_checked_at": "2026-11-13T05:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:56+00:00",
+  "content_updated_at": "2026-11-13T05:04:56+00:00",
+  "path": "articles/anthropic/undated/1f0252bf99a87e8b1408"
+}

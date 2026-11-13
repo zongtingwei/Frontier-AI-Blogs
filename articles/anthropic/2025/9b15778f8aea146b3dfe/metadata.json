@@ -1,0 +1,55 @@
+{
+  "id": "9b15778f8aea146b3dfe",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:26:15.000Z",
+  "title": "Code execution with MCP: Building more efficient agents",
+  "last_attempt_at": "2026-11-13T05:09:57+00:00",
+  "published_at": "2025-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/code-execution-with-mcp",
+  "description": "Learn how code execution with the Model Context Protocol enables agents to handle more tools while using fewer tokens, reducing context overhead by up to 98.7%.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/modelcontextprotocol/servers"
+  ],
+  "language": "en",
+  "content_hash": "75e58ce4f7cb83d6a93a8065580430b46964fab48bcdbd9ac1ac1a24d752788b",
+  "word_count": 1389,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/code-execution-with-mcp",
+  "last_checked_at": "2026-11-13T05:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:58+00:00",
+  "content_updated_at": "2026-11-13T05:09:58+00:00",
+  "path": "articles/anthropic/2025/9b15778f8aea146b3dfe"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "a6ebb163a6c3bf175c39",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-code-expertise",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:32.000Z",
+  "last_attempt_at": "2026-11-13T05:10:22+00:00",
+  "title": "Agentic coding and persistent returns to expertise ",
+  "published_at": "2026-06-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/claude-code-expertise",
+  "description": "New Anthropic research looking at interactive agentic coding. We evaluate the composition of tasks, human-AI collaboration, and success rates.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2601.18341",
+    "https://arxiv.org/abs/2604.20779",
+    "https://arxiv.org/abs/2606.07448",
+    "https://cdn.sanity.io/files/4zrzovbb/website/433472e34b60db1a52ebf0b8c6600f057b6908c5.pdf",
+    "https://cdn.sanity.io/files/4zrzovbb/website/a94728142a45694292336165947f8d6e3e1a357e.pdf",
+    "https://huggingface.co/datasets/SALT-NLP/SWE-chat",
+    "https://suproteem.cc/agents.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/7426c33b0e75ab4771c465d30d5bc1019bdd0c9c.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/a94728142a45694292336165947f8d6e3e1a357e.pdf"
+  ],
+  "language": "en",
+  "content_hash": "ffcb174551f5cebb8c269d064f1417c1db2bc24a41507f449d09b86c61de9c7f",
+  "word_count": 4007,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-code-expertise",
+  "last_checked_at": "2026-11-13T05:10:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:24+00:00",
+  "content_updated_at": "2026-11-13T05:10:24+00:00",
+  "path": "articles/anthropic/2026/a6ebb163a6c3bf175c39"
+}

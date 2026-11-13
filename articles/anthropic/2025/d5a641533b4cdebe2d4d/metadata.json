@@ -1,0 +1,54 @@
+{
+  "id": "d5a641533b4cdebe2d4d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-accenture-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:45:46.000Z",
+  "last_attempt_at": "2026-11-13T05:12:10+00:00",
+  "title": "Accenture and Anthropic launch multi-year partnership to move enterprises from AI pilots to production",
+  "published_at": "2025-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-accenture-partnership",
+  "description": "A multi-year partnership creates the Accenture Anthropic Business Group, with 30,000 professionals trained on Claude to move enterprises to production.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "e678a1baca52ef9ca022b05bf8779221b85d2506406d5deef7944444b2a972bb",
+  "word_count": 1027,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-accenture-partnership",
+  "last_checked_at": "2026-11-13T05:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:10+00:00",
+  "content_updated_at": "2026-11-13T05:12:10+00:00",
+  "path": "articles/anthropic/2025/d5a641533b4cdebe2d4d"
+}

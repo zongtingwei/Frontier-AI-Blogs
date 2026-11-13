@@ -1,0 +1,50 @@
+{
+  "id": "5bd932ab7f49df706824",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:48.238Z",
+  "title": "Extending single-minus amplitudes to gravitons",
+  "published_at": "2026-03-04",
+  "last_attempt_at": "2026-11-13T05:07:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
+  "description": "A new preprint extends single-minus amplitudes to gravitons, with GPT-5.2 Pro helping derive and verify nonzero graviton tree amplitudes in quantum gravity.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/gluon-to-graviton-paper.pdf",
+    "https://cdn.openai.com/pdf/graviton.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "abc2a99a97c1ea079cb1be2d100a0fc53ed36d72a215232cff50dbc0662a3b7d",
+  "word_count": 813,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
+  "last_checked_at": "2026-11-13T05:07:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:29+00:00",
+  "content_updated_at": "2026-11-13T05:07:29+00:00",
+  "path": "articles/openai/2026/5bd932ab7f49df706824",
+  "feed_published_at": "2026-03-04"
+}

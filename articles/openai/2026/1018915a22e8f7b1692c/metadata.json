@@ -1,0 +1,52 @@
+{
+  "id": "1018915a22e8f7b1692c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T08:52:05.728Z",
+  "title": "Sales workflows with ChatGPT Work",
+  "published_at": "2026-07-14",
+  "feed_published_at": "2026-07-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:37+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/1018915a22e8f7b1692c",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+  "description": "Learn practical ChatGPT Work workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-07-14",
+  "content_hash": "030ac9d7e4490f491ecef8ca2dab118ae231be1c2a66179d6cae0f95bc3bbadf",
+  "word_count": 276,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+  "last_checked_at": "2026-11-13T05:17:39+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:39+00:00",
+  "content_updated_at": "2026-11-13T05:17:39+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "1e1f2389348ed1246dff",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
+  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "title": "Rahul Patil joins Anthropic as Chief Technology Officer",
+  "published_at": "2025-10-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+  "description": "Rahul Patil brings 20+ years of infrastructure experience from Stripe, AWS, Microsoft, and Oracle Cloud to lead engineering at Anthropic.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "25e492730d3241b8161011aaaec7c1aab7effab6588fbefed37732b26fb8a197",
+  "word_count": 286,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+  "last_checked_at": "2026-11-13T05:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:54+00:00",
+  "content_updated_at": "2026-11-13T05:04:54+00:00",
+  "path": "articles/anthropic/2025/1e1f2389348ed1246dff"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "6cb38313411a649d5ba9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/workload-identity-federation",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:11+00:00",
+  "title": "Secure access to the Claude Platform with Workload Identity Federation",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/workload-identity-federation",
+  "description": "WIF replaces static API keys with short-lived, scoped credentials issued at request time. WIF is compatible with any OIDC-compliant identity provider and covers all Claude API endpoints",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "40fa6e2a1e03e638b7901e76b1a0d4ecb4d788813592643410b7cf47fa3df762",
+  "word_count": 387,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/workload-identity-federation",
+  "last_checked_at": "2026-11-13T05:08:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:13+00:00",
+  "content_updated_at": "2026-11-13T05:08:13+00:00",
+  "path": "articles/anthropic/2026/6cb38313411a649d5ba9"
+}

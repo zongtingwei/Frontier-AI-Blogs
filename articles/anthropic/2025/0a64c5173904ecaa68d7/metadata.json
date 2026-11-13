@@ -1,0 +1,42 @@
+{
+  "id": "0a64c5173904ecaa68d7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-code-on-the-web",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:05+00:00",
+  "title": "Claude Code on the web",
+  "published_at": "2025-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-code-on-the-web",
+  "description": "Today, we're introducing Claude Code on the web, a new way to delegate coding tasks directly from your browser. Now in beta as a research preview, you can assign multiple coding tasks to Claude that run on Anthropic-managed cloud infrastructure, perfect for tackling bug backlogs, routine fixes, or...",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4dbe98556d5cdb6fca65a6d52f54053f6648ff2a5ea800345fe9deee66c4360c",
+  "word_count": 455,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-code-on-the-web",
+  "last_checked_at": "2026-11-13T05:04:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:07+00:00",
+  "content_updated_at": "2026-11-13T05:04:07+00:00",
+  "path": "articles/anthropic/2025/0a64c5173904ecaa68d7"
+}

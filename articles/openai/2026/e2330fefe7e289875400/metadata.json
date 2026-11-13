@@ -1,0 +1,47 @@
+{
+  "id": "e2330fefe7e289875400",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-maxxing-long-running-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/ai-adoption/",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:12:35.920Z",
+  "title": "Codex-maxxing for long-running work",
+  "published_at": "2026-06-22",
+  "last_attempt_at": "2026-11-13T05:12:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-maxxing-long-running-work",
+  "description": "Learn how Jason Liu uses Codex to preserve context, manage complex projects, and help work continue beyond a single prompt.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/8a9f00cf-d379-4e20-b06f-dd7ba5196a11/OAI_WhitePaper_Codex-maxxing26.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f776bcfb80bee56376f6a1fa075ab4919318cd4c0e426400566228c9c4c580b5",
+  "word_count": 101,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-maxxing-long-running-work",
+  "last_checked_at": "2026-11-13T05:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:44+00:00",
+  "content_updated_at": "2026-11-13T05:12:44+00:00",
+  "path": "articles/openai/2026/e2330fefe7e289875400",
+  "feed_published_at": "2026-06-22"
+}

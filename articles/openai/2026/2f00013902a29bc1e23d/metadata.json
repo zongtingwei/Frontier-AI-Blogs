@@ -1,0 +1,47 @@
+{
+  "id": "2f00013902a29bc1e23d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/replit",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:58:48.109Z",
+  "title": "Replit expands access to software creation with GPT‑5.6 Luna",
+  "published_at": "2026-08-19",
+  "last_attempt_at": "2026-11-13T05:05:35+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/replit",
+  "description": "Replit introduces Free Mode, powered by GPT-5.6 Luna, so anyone can turn ideas into working software without worrying about token costs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4f8f76bc824653b9f861d570c03c0f3e4400efe4cfe601ca554d85b6bfed3032",
+  "word_count": 530,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/replit",
+  "last_checked_at": "2026-11-13T05:05:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:37+00:00",
+  "content_updated_at": "2026-11-13T05:05:37+00:00",
+  "path": "articles/openai/2026/2f00013902a29bc1e23d",
+  "feed_published_at": "2026-08-19"
+}

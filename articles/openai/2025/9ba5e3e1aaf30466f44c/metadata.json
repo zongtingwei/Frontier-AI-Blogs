@@ -1,0 +1,52 @@
+{
+  "id": "9ba5e3e1aaf30466f44c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/canva-cam-adams",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-28T15:45:09.162Z",
+  "title": "Canva enables creativity with AI",
+  "published_at": "2025-04-07",
+  "last_attempt_at": "2026-11-13T05:15:41+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/9ba5e3e1aaf30466f44c",
+  "feed_published_at": "2025-04-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/canva-cam-adams",
+  "description": "A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-04-07",
+  "content_hash": "065a3be63401f4969bf7ca7fafd6c690ccddf0b0f3eed0dc1bba5747134e41f1",
+  "word_count": 1328,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "presentation",
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/canva-cam-adams",
+  "last_checked_at": "2026-11-13T05:15:45+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:45+00:00",
+  "content_updated_at": "2026-11-13T05:15:45+00:00"
+}

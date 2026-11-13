@@ -1,0 +1,53 @@
+{
+  "id": "d0817155767aa3ab4345",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T03:29:32.000Z",
+  "title": "Designing more efficient quantum circuits with Claude",
+  "last_attempt_at": "2026-11-13T05:11:58+00:00",
+  "published_at": "2026-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
+  "description": "Working largely on its own, Claude designed quantum circuits that improve on the best published versions, in some cases by an order of magnitude or more.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2408.08292",
+    "https://arxiv.org/abs/2502.15882",
+    "https://arxiv.org/abs/2510.10967",
+    "https://arxiv.org/abs/2606.02235",
+    "https://arxiv.org/abs/2607.13816",
+    "https://arxiv.org/abs/2610.22367"
+  ],
+  "language": "en",
+  "content_hash": "79a742ccb5b64816416ca2c3eb05c361e7f1239d011567c6624bc49cfc158ad0",
+  "word_count": 3357,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
+  "last_checked_at": "2026-11-13T05:11:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:59+00:00",
+  "content_updated_at": "2026-11-13T05:11:59+00:00",
+  "path": "articles/anthropic/2026/d0817155767aa3ab4345"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "414643f6da55f247f347",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:11:02.608Z",
+  "title": "OpenAI’s letter to Governor Newsom on harmonized regulation",
+  "published_at": "2025-08-12",
+  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+  "description": "We’ve just sent a letter to Gov. Gavin Newsom calling for California to lead the way in harmonizing state-based AI regulation with national—and, by virtue of US leadership, emerging global—standards.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/oai_ca-safety-letter_8-11-25.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "031c11e162449b53032d7791ece5ce7374b7bdba6d13e8a50fdd58688446e0e5",
+  "word_count": 625,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+  "last_checked_at": "2026-11-13T05:06:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:26+00:00",
+  "content_updated_at": "2026-11-13T05:06:26+00:00",
+  "path": "articles/openai/2025/414643f6da55f247f347",
+  "feed_published_at": "2025-08-12"
+}

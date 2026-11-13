@@ -1,0 +1,42 @@
+{
+  "id": "7270457062ab576b0613",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:22+00:00",
+  "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+  "published_at": "2026-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+  "description": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "373e3704b8aaa152653177646f37bf836116ad62671445ca2de15daf894b5d7e",
+  "word_count": 933,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "spreadsheet",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+  "last_checked_at": "2026-11-13T05:08:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:24+00:00",
+  "content_updated_at": "2026-11-13T05:08:24+00:00",
+  "path": "articles/anthropic/2026/7270457062ab576b0613"
+}

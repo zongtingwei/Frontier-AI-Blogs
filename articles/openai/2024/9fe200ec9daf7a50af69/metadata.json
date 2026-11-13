@@ -1,0 +1,41 @@
+{
+  "id": "9fe200ec9daf7a50af69",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-11T00:15:44.977Z",
+  "title": "Operation “A2Z”: Multilingual influence activity",
+  "published_at": "2024-10-01",
+  "last_attempt_at": "2026-11-13T05:10:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
+  "description": "OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about elections, Ukraine, and politics across platforms.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "11cc2918ceb4934530ad42b581e4bf477bd480e3a70f3aba84339ad90cb80568",
+  "word_count": 1758,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
+  "last_checked_at": "2026-11-13T05:10:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:09+00:00",
+  "content_updated_at": "2026-11-13T05:10:09+00:00",
+  "path": "articles/openai/2024/9fe200ec9daf7a50af69",
+  "feed_published_at": "2024-10-01"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "19d5ee572735a4ab26c8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/intelligence-at-work-financial-services",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/learn-webinars/"
+  ],
+  "sitemap_lastmod": "2026-10-25T19:36:14.236Z",
+  "last_attempt_at": "2026-11-13T05:15:02+00:00",
+  "title": "Intelligence at Work: Financial Services",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/intelligence-at-work-financial-services",
+  "description": "Register to watch the Financial Services Summit keynote and learn how leaders are using frontier AI to transform industry workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "01293cf454c9c78857d56f54968fffa2bce6ddf413f97a19bfdef90833ea6cc2",
+  "word_count": 56,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/intelligence-at-work-financial-services",
+  "last_checked_at": "2026-11-13T05:15:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:05+00:00",
+  "content_updated_at": "2026-11-13T05:15:05+00:00",
+  "path": "articles/openai/undated/19d5ee572735a4ab26c8"
+}

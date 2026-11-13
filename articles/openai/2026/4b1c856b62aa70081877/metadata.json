@@ -1,0 +1,57 @@
+{
+  "id": "4b1c856b62aa70081877",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/one-year-of-responses",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "From prompts to products: One year of Responses",
+  "last_attempt_at": "2026-11-13T05:19:37+00:00",
+  "published_at": "2026-03-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/one-year-of-responses",
+  "description": "Five stories from developers building agentic products with the Responses API in its first year.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "b4d82c7c0f704aa9c45b047889334524bd3d2245f1fe11b71e320908db2658b9",
+  "word_count": 2326,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/one-year-of-responses",
+  "last_checked_at": "2026-11-13T05:19:41+00:00",
+  "last_error": null,
+  "etag": "W/\"de6143d08199e67661360a0f875a35eb\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:06:48 GMT",
+  "first_archived_at": "2026-11-13T05:06:49+00:00",
+  "content_updated_at": "2026-11-13T05:06:49+00:00",
+  "path": "articles/openai/2026/4b1c856b62aa70081877",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

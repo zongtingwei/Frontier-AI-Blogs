@@ -1,0 +1,44 @@
+{
+  "id": "aebe4f8c6530e2214e49",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/ramp",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "title": "How Ramp’s engineering operates at hyperspeed with Claude Code",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/ramp",
+  "description": "Ramp shipped 1M+ lines of AI code in 30 days. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b86f810103fc3e3983e1c41abb012d88bd24796045f3d754a0b69e5cb5157aff",
+  "word_count": 961,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/ramp",
+  "last_checked_at": "2026-11-13T05:10:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:41+00:00",
+  "content_updated_at": "2026-11-13T05:10:41+00:00",
+  "path": "articles/anthropic/undated/aebe4f8c6530e2214e49"
+}

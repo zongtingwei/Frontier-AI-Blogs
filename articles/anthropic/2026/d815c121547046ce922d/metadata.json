@@ -1,0 +1,47 @@
+{
+  "id": "d815c121547046ce922d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:14+00:00",
+  "title": "How CodeRabbit used Claude to build an agent orchestration system",
+  "published_at": "2026-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
+  "description": "CodeRabbit built a layer on Claude that sits between a coding request and a coding agent, producing a structured coding plan the team can review before any code gets generated.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "dc8aaeab0589464ab3c1b56537fd5bf4b96b8a1d77770faba798d346e657f29a",
+  "word_count": 1228,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
+  "last_checked_at": "2026-11-13T05:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "path": "articles/anthropic/2026/d815c121547046ce922d"
+}

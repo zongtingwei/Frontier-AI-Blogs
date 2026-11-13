@@ -1,0 +1,49 @@
+{
+  "id": "7948c39493cbd65ea48c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/teen-development-research-grants",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:26.572Z",
+  "title": "Funding grants for new research into AI and teen development",
+  "published_at": "2026-09-08",
+  "last_attempt_at": "2026-11-13T05:08:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/teen-development-research-grants",
+  "description": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a23be7e309e150b78916c6606469049be38c3b21022ca85ac36204b156c74bd9",
+  "word_count": 1409,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/teen-development-research-grants",
+  "last_checked_at": "2026-11-13T05:08:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:40+00:00",
+  "content_updated_at": "2026-11-13T05:08:40+00:00",
+  "path": "articles/openai/2026/7948c39493cbd65ea48c",
+  "feed_published_at": "2026-09-08"
+}

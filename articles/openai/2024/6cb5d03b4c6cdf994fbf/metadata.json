@@ -1,0 +1,50 @@
+{
+  "id": "6cb5d03b4c6cdf994fbf",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-s-comment-to-the-ntia-on-open-model-weights",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:50:20.818Z",
+  "last_attempt_at": "2026-11-13T05:19:23+00:00",
+  "title": "OpenAI’s comment to the NTIA on open model weights",
+  "published_at": "2024-03-27",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-s-comment-to-the-ntia-on-open-model-weights",
+  "description": "OpenAI’s comment to the NTIA on open model weights\n\nThis comment was submitted by OpenAI in response to NTIA’s March 2024 Request for Information on Dual-Use Foundation Models with Widely Available Weights.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2001.08361",
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "cb3658a9b69c8ac443f345bb53ccb81a6036b102d886d31aac11f72a3ebfe1ff",
+  "word_count": 2252,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-s-comment-to-the-ntia-on-open-model-weights",
+  "last_checked_at": "2026-11-13T05:19:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:14+00:00",
+  "content_updated_at": "2026-11-13T05:08:14+00:00",
+  "path": "articles/openai/2024/6cb5d03b4c6cdf994fbf",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

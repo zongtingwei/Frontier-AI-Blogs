@@ -1,0 +1,39 @@
+{
+  "id": "a3c3ebce61894cfcfe16",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/introducing-claude-to-canada",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:19:12.000Z",
+  "last_attempt_at": "2026-11-13T05:10:17+00:00",
+  "title": "Introducing Claude to Canada",
+  "published_at": "2024-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/introducing-claude-to-canada",
+  "description": "Claude is now available in Canada. Starting today, people and businesses across the country will be able to access Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "191a1c393c0ad650cb9f496e15bb972252a8cecdda1f2308a0d866355d0dd45a",
+  "word_count": 193,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/introducing-claude-to-canada",
+  "last_checked_at": "2026-11-13T05:10:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:18+00:00",
+  "content_updated_at": "2026-11-13T05:10:18+00:00",
+  "path": "articles/anthropic/2024/a3c3ebce61894cfcfe16"
+}

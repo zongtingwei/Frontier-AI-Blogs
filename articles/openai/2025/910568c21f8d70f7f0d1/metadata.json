@@ -1,0 +1,47 @@
+{
+  "id": "910568c21f8d70f7f0d1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/announcing-the-stargate-project",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:49:21.318Z",
+  "title": "Announcing The Stargate Project",
+  "published_at": "2025-01-21",
+  "last_attempt_at": "2026-11-13T05:09:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/announcing-the-stargate-project",
+  "description": "Announcing The Stargate Project",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/sg/stargate-request-for-proposal-rfp.pdf",
+    "https://cdn.openai.com/sg/stargate-request-for-qualification-rfq.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "10d51c1fbfbeadf2eea46a0b4ac48e92e2988a06a8ffb0a0b6dc1e4dbf442525",
+  "word_count": 390,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/announcing-the-stargate-project",
+  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "path": "articles/openai/2025/910568c21f8d70f7f0d1",
+  "feed_published_at": "2025-01-21"
+}

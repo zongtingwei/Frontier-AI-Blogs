@@ -1,0 +1,52 @@
+{
+  "id": "77bcdf2c55ab0fc29b5b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/introducing-anthropic-science",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T01:43:43.000Z",
+  "last_attempt_at": "2026-11-13T05:08:34+00:00",
+  "title": "Introducing our Science Blog",
+  "published_at": "2026-03-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/introducing-anthropic-science",
+  "description": "A new blog covering how AI is accelerating biology, physics, and chemistry research, with features, workflows, and field notes from scientists.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf",
+    "https://www.biorxiv.org/content/10.1101/2025.05.26.656231v1.full.pdf"
+  ],
+  "language": "en",
+  "content_hash": "3c0f1a58940ee06e1d9ac6bf1d99d19b7f908d509590b1d1e4e5ea5023768871",
+  "word_count": 589,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/introducing-anthropic-science",
+  "last_checked_at": "2026-11-13T05:08:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:35+00:00",
+  "content_updated_at": "2026-11-13T05:08:35+00:00",
+  "path": "articles/anthropic/2026/77bcdf2c55ab0fc29b5b"
+}

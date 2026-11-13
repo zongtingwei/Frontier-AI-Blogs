@@ -1,0 +1,51 @@
+{
+  "id": "4eb52a51fe3e0f9ebb16",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/economic-index-geography",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:25.000Z",
+  "last_attempt_at": "2026-11-13T05:06:56+00:00",
+  "title": "Anthropic Economic Index: Tracking AI’s role in the US and global economy",
+  "published_at": "2025-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/economic-index-geography",
+  "description": "New research from the Anthropic Economic Index exploring geographic patterns of AI use across the US and the global economy.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+  ],
+  "language": "en",
+  "content_hash": "a2b94799cb823e41b095b6f89241718d7a4575ef614710d85212e289b294ddf1",
+  "word_count": 2453,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/economic-index-geography",
+  "last_checked_at": "2026-11-13T05:06:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:56+00:00",
+  "content_updated_at": "2026-11-13T05:06:56+00:00",
+  "path": "articles/anthropic/2025/4eb52a51fe3e0f9ebb16"
+}

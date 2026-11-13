@@ -1,0 +1,44 @@
+{
+  "id": "577050e8b91f97b665d9",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Superposition, Memorization, and Double Descent",
+  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f35a0bc6fa4ba5b29d0755a8cb57aa2b1987d13bd1eb1975a1720dbc0b334f02",
+  "word_count": 2856,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+  "last_checked_at": "2026-11-13T05:07:18+00:00",
+  "last_error": null,
+  "etag": "W/\"d323423b57dd053b6c76c2e6d6097540\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:26 GMT",
+  "first_archived_at": "2026-11-13T05:07:18+00:00",
+  "content_updated_at": "2026-11-13T05:07:18+00:00",
+  "path": "articles/anthropic/undated/577050e8b91f97b665d9",
+  "feed_updated_at": "2023-01-05T00:00:00+00:00"
+}

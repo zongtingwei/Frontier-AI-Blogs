@@ -1,0 +1,49 @@
+{
+  "id": "b06606b88a53f0bda59a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:50.061Z",
+  "title": "EMEA Youth & Wellbeing Grant",
+  "published_at": "2026-01-28",
+  "last_attempt_at": "2026-11-13T05:10:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+  "description": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5ad351a65df64d963a86b20341375b474a53ba3f185d8f934e8fbfd73d71a3c5",
+  "word_count": 747,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+  "last_checked_at": "2026-11-13T05:10:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:47+00:00",
+  "content_updated_at": "2026-11-13T05:10:47+00:00",
+  "path": "articles/openai/2026/b06606b88a53f0bda59a",
+  "feed_published_at": "2026-01-28"
+}

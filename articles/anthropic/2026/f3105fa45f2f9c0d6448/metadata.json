@@ -1,0 +1,47 @@
+{
+  "id": "f3105fa45f2f9c0d6448",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/donate-public-first-action",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:25.000Z",
+  "last_attempt_at": "2026-11-13T05:13:24+00:00",
+  "title": "Anthropic is donating $20 million to Public First Action",
+  "published_at": "2026-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/donate-public-first-action",
+  "description": "Anthropic is donating $20 million to Public First Action, a 501(c)(4) focused on AI issues in the public interest.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf"
+  ],
+  "language": "en",
+  "content_hash": "910c9a2cb4230cfad9cefc982d2c12a9a29db3675aaf5007b10d97f350f4ca6f",
+  "word_count": 613,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/donate-public-first-action",
+  "last_checked_at": "2026-11-13T05:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:24+00:00",
+  "content_updated_at": "2026-11-13T05:13:24+00:00",
+  "path": "articles/anthropic/2026/f3105fa45f2f9c0d6448"
+}

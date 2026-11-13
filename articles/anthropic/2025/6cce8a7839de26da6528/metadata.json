@@ -1,0 +1,45 @@
+{
+  "id": "6cce8a7839de26da6528",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/agent-capabilities-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:12+00:00",
+  "title": "New capabilities for building agents on the Anthropic API",
+  "published_at": "2025-05-22",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/agent-capabilities-api",
+  "description": "Claude now offers code execution, MCP server connections, file storage, and extended prompt caching through the API—giving developers powerful tools to build agents that analyze data, connect to external systems, and maintain context for longer periods of time.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d13ca9e61b27157ef9512e16b08450a208c279b1fc81069b179acf6926ebdd18",
+  "word_count": 876,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/agent-capabilities-api",
+  "last_checked_at": "2026-11-13T05:08:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:14+00:00",
+  "content_updated_at": "2026-11-13T05:08:14+00:00",
+  "path": "articles/anthropic/2025/6cce8a7839de26da6528"
+}

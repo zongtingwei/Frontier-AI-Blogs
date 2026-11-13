@@ -1,0 +1,52 @@
+{
+  "id": "4c9c2f788cfedfab4c17",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:20:46.642Z",
+  "title": "Scaling Kubernetes to 2,500 nodes",
+  "published_at": "2018-01-18",
+  "last_attempt_at": "2026-11-13T05:06:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/DataDog/dd-agent/issues/3381",
+    "https://github.com/axboe/fio",
+    "https://github.com/coreos/etcd",
+    "https://github.com/coreos/kube-prometheus",
+    "https://github.com/kubernetes/kubernetes/issues/50568",
+    "https://github.com/kubernetes/kubernetes/tree/master/cluster/addons/dns",
+    "https://github.com/openai",
+    "https://github.com/openai/kubernetes-ec2-autoscaler"
+  ],
+  "language": "en-US",
+  "content_hash": "52a4ca4e183f45b1fac7edd8559d7afd7cb25d747a74c36216737c94d69129f9",
+  "word_count": 1633,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
+  "last_checked_at": "2026-11-13T05:06:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:53+00:00",
+  "content_updated_at": "2026-11-13T05:06:53+00:00",
+  "path": "articles/openai/2018/4c9c2f788cfedfab4c17",
+  "feed_published_at": "2018-01-18"
+}

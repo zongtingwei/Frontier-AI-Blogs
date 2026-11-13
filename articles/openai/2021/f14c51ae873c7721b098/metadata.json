@@ -1,0 +1,69 @@
+{
+  "id": "f14c51ae873c7721b098",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dall-e",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-28T23:56:27.516Z",
+  "title": "DALL·E: Creating images from text",
+  "published_at": "2021-01-05",
+  "last_attempt_at": "2026-11-13T05:13:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dall-e",
+  "description": "We’ve trained a neural network called DALL·E that creates images from text captions for a wide range of concepts expressible in natural language.",
+  "author": null,
+  "resources": [
+    "http://www.cap-lore.com/RWC97-kanerva.pdf",
+    "http://www.lscp.net/persons/dupoux/teaching/AT1_2014/papers/Smolensky_1990_TensorProductVariableBinding.AI.pdf",
+    "https://arxiv.org/abs/1312.6114",
+    "https://arxiv.org/abs/1401.4082",
+    "https://arxiv.org/abs/1605.05396",
+    "https://arxiv.org/abs/1610.02454",
+    "https://arxiv.org/abs/1611.00712",
+    "https://arxiv.org/abs/1611.01144",
+    "https://arxiv.org/abs/1612.00005",
+    "https://arxiv.org/abs/1612.03242",
+    "https://arxiv.org/abs/1710.10916",
+    "https://arxiv.org/abs/1711.00482",
+    "https://arxiv.org/abs/1711.00937",
+    "https://arxiv.org/abs/1711.10485",
+    "https://arxiv.org/abs/1902.10740",
+    "https://arxiv.org/abs/1906.00446",
+    "https://arxiv.org/abs/2005.14165",
+    "https://arxiv.org/abs/2009.11278",
+    "https://arxiv.org/abs/2011.03775",
+    "https://arxiv.org/abs/2102.12092",
+    "https://github.com/openai",
+    "https://www.ijcai.org/Proceedings/91-1/Papers/006.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "0b093b7707cc84373cfc79527884caf6aa3f551079188499da3bf3e9036a7e7a",
+  "word_count": 1606,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "context",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dall-e",
+  "last_checked_at": "2026-11-13T05:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:22+00:00",
+  "content_updated_at": "2026-11-13T05:13:22+00:00",
+  "path": "articles/openai/2021/f14c51ae873c7721b098",
+  "feed_published_at": "2021-01-05"
+}

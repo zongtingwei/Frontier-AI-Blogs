@@ -1,0 +1,54 @@
+{
+  "id": "25e141fd02c9e561491c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ramp",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:50:46.048Z",
+  "title": "How Ramp engineers accelerate code review with Codex",
+  "published_at": "2026-05-20",
+  "last_attempt_at": "2026-11-13T05:15:09+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/25e141fd02c9e561491c",
+  "feed_published_at": "2026-05-20",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ramp",
+  "description": "How Ramp engineers use Codex with GPT-5.5 to review code and ship improvements, allowing them to get substantive feedback in minutes instead of hours.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-20",
+  "content_hash": "3356a18fda231d7e84cfa443ba8f533f46d49dd7fe18180b6e932d624433b458",
+  "word_count": 803,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ramp",
+  "last_checked_at": "2026-11-13T05:15:12+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:12+00:00",
+  "content_updated_at": "2026-11-13T05:15:12+00:00"
+}

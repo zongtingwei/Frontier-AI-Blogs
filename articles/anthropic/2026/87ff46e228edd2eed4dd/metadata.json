@@ -1,0 +1,61 @@
+{
+  "id": "87ff46e228edd2eed4dd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/healthcare-life-sciences",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T23:54:41.000Z",
+  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "title": "Advancing Claude in healthcare and the life sciences",
+  "published_at": "2026-01-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/healthcare-life-sciences",
+  "description": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "45844b768bb3f02ea45ba7f063fba5ad58ce04bf06868ed99dd6eb4bc59ea140",
+  "word_count": 1670,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "genomics",
+      "life sciences",
+      "biomedical",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/healthcare-life-sciences",
+  "last_checked_at": "2026-11-13T05:09:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:12+00:00",
+  "content_updated_at": "2026-11-13T05:09:12+00:00",
+  "path": "articles/anthropic/2026/87ff46e228edd2eed4dd"
+}

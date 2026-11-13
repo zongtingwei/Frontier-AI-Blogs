@@ -1,0 +1,53 @@
+{
+  "id": "cdb1d51fae0431106fed",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/claude-haiku-5-5",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-30T17:27:32.000Z",
+  "title": "Claude Haiku 5.5",
+  "last_attempt_at": "2026-11-13T05:16:38+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-haiku-5-5",
+  "description": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "853fd1531a467b301494981b04c27340dfc295284af7ff571b94cd1ddf43d8e2",
+  "word_count": 1106,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/claude-haiku-5-5",
+  "last_checked_at": "2026-11-13T05:16:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:54+00:00",
+  "content_updated_at": "2026-11-13T05:11:54+00:00",
+  "path": "articles/anthropic/undated/cdb1d51fae0431106fed",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

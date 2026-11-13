@@ -1,0 +1,55 @@
+{
+  "id": "b5be9ced97749de83cb1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:18:47.000Z",
+  "last_attempt_at": "2026-11-13T05:10:56+00:00",
+  "title": "Anthropic raises Series E at $61.5B post-money valuation",
+  "published_at": "2025-03-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+  "description": "Anthropic has raised $3.5 billion at a $61.5 billion post-money valuation in a round led by Lightspeed Venture Partners.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "cb8ac68ee2f35674773dd316fce8a2c5d7b535d1c708ad42a7abec616b10d527",
+  "word_count": 263,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+  "last_checked_at": "2026-11-13T05:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:58+00:00",
+  "content_updated_at": "2026-11-13T05:10:58+00:00",
+  "path": "articles/anthropic/2025/b5be9ced97749de83cb1"
+}

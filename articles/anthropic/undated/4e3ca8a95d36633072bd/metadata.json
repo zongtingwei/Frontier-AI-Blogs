@@ -1,0 +1,58 @@
+{
+  "id": "4e3ca8a95d36633072bd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/claude-sonnet-5-5",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T17:00:48.000Z",
+  "title": "Claude Sonnet 5.5",
+  "last_attempt_at": "2026-11-13T05:19:21+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-sonnet-5-5",
+  "description": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c9574516dac95be94a647a84c31595d7882d1cb4da72cba020486c2818488cb4",
+  "word_count": 2009,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/claude-sonnet-5-5",
+  "last_checked_at": "2026-11-13T05:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:55+00:00",
+  "content_updated_at": "2026-11-13T05:06:55+00:00",
+  "path": "articles/anthropic/undated/4e3ca8a95d36633072bd",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

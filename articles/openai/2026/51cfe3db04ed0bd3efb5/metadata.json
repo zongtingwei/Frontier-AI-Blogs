@@ -1,0 +1,53 @@
+{
+  "id": "51cfe3db04ed0bd3efb5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:32.910Z",
+  "title": "The full stack behind abundant intelligence",
+  "published_at": "2026-08-25",
+  "last_attempt_at": "2026-11-13T05:07:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+  "description": "OpenAI CFO Sarah Friar explains how advances across chips, compute, models, and products compound to deliver more useful intelligence at greater scale and lower cost.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4d6d82c51b951b7c339e33feb944ff2554827cfdc55b5d189a2a53c4f34de8f2",
+  "word_count": 723,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+  "last_checked_at": "2026-11-13T05:07:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:04+00:00",
+  "content_updated_at": "2026-11-13T05:07:04+00:00",
+  "path": "articles/openai/2026/51cfe3db04ed0bd3efb5",
+  "feed_published_at": "2026-08-25"
+}

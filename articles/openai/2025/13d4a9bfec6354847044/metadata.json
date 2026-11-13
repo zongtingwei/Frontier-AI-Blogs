@@ -1,0 +1,56 @@
+{
+  "id": "13d4a9bfec6354847044",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:40:27.281Z",
+  "title": "GPT‑5.1‑Codex‑Max System Card",
+  "published_at": "2025-11-19",
+  "last_attempt_at": "2026-11-13T05:04:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
+  "description": "This system card outlines the comprehensive safety measures implemented for GPT‑5.1-CodexMax. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7529721bd710d8635a8bf9c23473fdaa993bc732ee42bdd15907421730075e19",
+  "word_count": 207,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
+  "last_checked_at": "2026-11-13T05:04:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:31+00:00",
+  "content_updated_at": "2026-11-13T05:04:31+00:00",
+  "path": "articles/openai/2025/13d4a9bfec6354847044",
+  "feed_published_at": "2025-11-19"
+}

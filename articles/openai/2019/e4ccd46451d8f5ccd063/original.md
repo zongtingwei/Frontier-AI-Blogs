@@ -1,0 +1,45 @@
+# Introducing Activation Atlases
+
+Source: https://openai.com/index/introducing-activation-atlases
+
+# Introducing Activation Atlases
+
+![Introducing Activation Atlases](https://images.ctfassets.net/kftzwdyauwt9/b34269e0-a42b-44bd-478f46bf97c4/596c1fd1f91833900a3a6c1f1b08667f/image-22.webp?w=3840&q=90&fm=webp)
+
+We’ve created [*activation atlases*(opens in a new window)](https://distill.pub/2019/activation-atlas) (in [collaboration(opens in a new window)](https://ai.googleblog.com/2019/03/exploring-neural-networks.html) with Google researchers), a new technique for visualizing what interactions between neurons can represent. As AI systems are deployed in increasingly sensitive contexts, having a better understanding of their internal decision-making processes will let us identify weaknesses and investigate failures.
+
+Modern neural networks are [often(opens in a new window)](https://www.technologyreview.com/s/604087/the-dark-secret-at-the-heart-of-ai/) [criticized(opens in a new window)](https://www.nytimes.com/2017/11/21/magazine/can-ai-be-taught-to-explain-itself.html) as being a “black box.” Despite their success at a variety of problems, we have a limited understanding of how they make decisions internally. Activation atlases are a new way to see some of what goes on inside that box.
+
+![Visualization of an image atlas](https://images.ctfassets.net/kftzwdyauwt9/e8983184-36f0-4b5b-971757756ba0/57ca9f8026e727185c1087636361112d/atlas-jpg-80.jpg?w=3840&q=90&fm=webp)
+
+Activation atlases build on feature visualization, a technique for studying what the hidden layers of neural networks can represent. [Early(opens in a new window)](https://pdfs.semanticscholar.org/65d9/94fb778a8d9e0f632659fb33a082949a50d3.pdf) [work(opens in a new window)](https://arxiv.org/pdf/1312.6034v2.pdf) in feature visualization primarily focused on [individual neurons(opens in a new window)](https://distill.pub/2017/feature-visualization/). By collecting hundreds of thousands of examples of neurons interacting and visualizing those, activation atlases move from individual neurons to visualizing the space those neurons jointly represent.
+
+![Visualization of an image mapping process](https://images.ctfassets.net/kftzwdyauwt9/8cf29c43-9a72-49b6-2ff4cdda2da9/3307ed75446f4f58b27908f4d78af725/process.png?w=3840&q=90&fm=webp)
+
+Understanding what’s going on inside neural nets isn’t solely a question of scientific curiosity—our lack of understanding handicaps our ability to audit neural networks and, in high stakes contexts, ensure they are safe. Normally, if one was going to deploy a critical piece of software one could review all the paths through the code, or even do formal verification, but with neural networks, our ability to do this kind of review has presently been much more limited. With activation atlases humans can discover unanticipated issues in neural networks—for example, places where the network is relying on spurious correlations to classify images, or where re-using a feature between two classes leads to strange bugs. Humans can even use this understanding to “[attack(opens in a new window)](https://arxiv.org/pdf/1312.6199.pdf)” the model, modifying images to fool it.
+
+For example, a special kind of activation atlas can be created to show how a network tells apart frying pans and woks. Many of the things we see are what one expects. Frying pans are more squarish, while woks are rounder and deeper. But it also seems like the model has learned that frying pans and woks can also be distinguished by food around them—in particular, wok is supported by the presence of noodles. Adding noodles to the corner of the image will fool the model 45% of the time! This is similar to work like [adversarial patches(opens in a new window)](https://arxiv.org/pdf/1712.09665.pdf), but based on human understanding.
+
+![Wok Atlas](https://images.ctfassets.net/kftzwdyauwt9/f7db0d72-d631-44cb-9c7b8e15a3fb/9f995c253caceafed6874b009c181368/wok-atlas.png?w=3840&q=90&fm=webp)
+
+Other human-designed attacks based on the network overloading certain feature detectors are often more effective (some succeed as often as 93% of the time). But the noodle example is particularly interesting because it’s a case of the model picking up on something that is correlated, but not causal, with the correct answer. This has structural similarities to types of errors we might be particularly worried about, such as fairness and bias issues.
+
+Activation atlases worked better than we anticipated and seem to strongly suggest that neural network activations can be meaningful to humans. This gives us increased optimism that it is possible to achieve interpretability in vision models in a strong sense.
+
+We’re excited to have done this work in [collaboration(opens in a new window)](https://ai.googleblog.com/2019/03/exploring-neural-networks.html) with researchers at Google. We believe that working together on safety-relevant research helps us all ensure the best outcome for society as AI research progresses.
+
+*Want to make neural networks not be a black box? Apply**to work at OpenAI.*
+
+## Authors
+
+## Acknowledgments
+
+Thanks to our co-authors at Google: Shan Carter, Zan Armstrong and Ian Johnson.
+
+Thanks to Greg Brockman, Dario Amodei, Jack Clark and Ashley Pilipiszyn for feedback on this blog post.
+
+We also thank Christian Howard for his help in coordination from the Google side, Phillip Isola for being Distill’s acting editor and Arvind Satyanarayan for feedback on our paper.
+
+## Related articles
+
+[View all](https://openai.com/news/)

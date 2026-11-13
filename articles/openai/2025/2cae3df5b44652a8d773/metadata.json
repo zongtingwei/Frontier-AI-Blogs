@@ -1,0 +1,53 @@
+{
+  "id": "2cae3df5b44652a8d773",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-mathematical-discovery",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:10:36.228Z",
+  "title": "How GPT‑5 helped mathematician Ernest Ryu solve a 40-year-old open problem",
+  "published_at": "2025-11-24",
+  "last_attempt_at": "2026-11-13T05:05:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-mathematical-discovery",
+  "description": "UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing AI’s role in accelerating mathematical discovery.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2510.23513",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "21767b576ddf3165c2af27c0039fb044e5f8a6a5045f0bfed0cc4a0934d34018",
+  "word_count": 2142,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-mathematical-discovery",
+  "last_checked_at": "2026-11-13T05:05:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:30+00:00",
+  "content_updated_at": "2026-11-13T05:05:30+00:00",
+  "path": "articles/openai/2025/2cae3df5b44652a8d773",
+  "feed_published_at": "2025-11-24"
+}

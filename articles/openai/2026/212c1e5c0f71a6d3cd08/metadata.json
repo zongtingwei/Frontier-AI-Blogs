@@ -1,0 +1,53 @@
+{
+  "id": "212c1e5c0f71a6d3cd08",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Designing delightful frontends with GPT-5.4",
+  "last_attempt_at": "2026-11-13T05:19:34+00:00",
+  "published_at": "2026-03-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4",
+  "description": "Practical techniques for steering GPT-5.4 toward polished, production-ready frontend designs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook",
+    "https://github.com/openai/skills/tree/main/skills/.curated/frontend-skill"
+  ],
+  "language": "en",
+  "content_hash": "93a00a9faee4a2fb13f50adb721fa966f67beb01cfb9cdf738f97d5c0ec4cee0",
+  "word_count": 2872,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4",
+  "last_checked_at": "2026-11-13T05:19:37+00:00",
+  "last_error": null,
+  "etag": "W/\"bdb72ec3740b706fc84b9dc7f4ff6c3c\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:30:02 GMT",
+  "first_archived_at": "2026-11-13T05:05:01+00:00",
+  "content_updated_at": "2026-11-13T05:05:01+00:00",
+  "path": "articles/openai/2026/212c1e5c0f71a6d3cd08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a001136e3c2bdf2e42b8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-appoints-irina-ghose-as-managing-director-of-india",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:34.000Z",
+  "last_attempt_at": "2026-11-13T05:10:07+00:00",
+  "title": "Anthropic appoints Irina Ghose as Managing Director of India ahead of Bengaluru office opening",
+  "published_at": "2026-01-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-appoints-irina-ghose-as-managing-director-of-india",
+  "description": "Former Microsoft India MD Irina Ghose will lead Anthropic's first Bengaluru office, focusing on enterprise adoption and developer partnerships.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "f65d2f089aa090a9581839d164ced68793b211b9b85a6da2a0b12b203e66b978",
+  "word_count": 269,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-appoints-irina-ghose-as-managing-director-of-india",
+  "last_checked_at": "2026-11-13T05:10:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:08+00:00",
+  "content_updated_at": "2026-11-13T05:10:08+00:00",
+  "path": "articles/anthropic/2026/a001136e3c2bdf2e42b8"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3024d5d772528ab991c2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
+  "last_attempt_at": "2026-11-13T05:05:37+00:00",
+  "title": "A General Language Assistant as a Laboratory for Alignment",
+  "published_at": "2021-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment",
+  "description": "A general language assistant as a testbed for alignment, where preference modeling outperforms imitation learning and scales better.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2112.00861"
+  ],
+  "language": "en",
+  "content_hash": "5f20ed5da1f9d12f36a8875373644510715a3bb82cfec574e0c00897f8f1c72f",
+  "word_count": 156,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment",
+  "last_checked_at": "2026-11-13T05:05:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:38+00:00",
+  "content_updated_at": "2026-11-13T05:05:38+00:00",
+  "path": "articles/anthropic/2021/3024d5d772528ab991c2"
+}

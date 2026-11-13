@@ -1,0 +1,45 @@
+{
+  "id": "828f0f4e3985e01a995f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cox-automotive",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:59+00:00",
+  "title": "Cox Automotive transforms car sales with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cox-automotive",
+  "description": "Cox Automotive doubled consumer lead responses and test drives. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c905fdcca303b98338d5b7f90477010afa6e161c51ac1089e966e77a81884f36",
+  "word_count": 838,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cox-automotive",
+  "last_checked_at": "2026-11-13T05:09:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:00+00:00",
+  "content_updated_at": "2026-11-13T05:09:00+00:00",
+  "path": "articles/anthropic/undated/828f0f4e3985e01a995f"
+}

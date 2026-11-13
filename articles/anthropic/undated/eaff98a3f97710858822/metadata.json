@@ -1,0 +1,54 @@
+{
+  "id": "eaff98a3f97710858822",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/institute/econ-scenarios",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
+  "title": "What will our economic future look like?",
+  "last_attempt_at": "2026-11-13T05:19:32+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/institute/econ-scenarios",
+  "description": "The Anthropic Economics Team models the effects of AI on the economy of 2030.",
+  "author": null,
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf"
+  ],
+  "language": "en",
+  "content_hash": "a9493ae50dcea9f7a699328643adbcc23ec34bd2e1754cd295549af58b9b2dec",
+  "word_count": 2766,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "recursive self-improvement"
+    ],
+    "productivity": [
+      "productivity",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/institute/econ-scenarios",
+  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:05+00:00",
+  "content_updated_at": "2026-11-13T05:13:05+00:00",
+  "path": "articles/anthropic/undated/eaff98a3f97710858822",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

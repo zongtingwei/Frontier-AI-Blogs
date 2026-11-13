@@ -1,0 +1,51 @@
+{
+  "id": "27d219dd79b5e1d1b433",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/datadog",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:09:03.288Z",
+  "title": "Datadog uses Codex for system-level code review",
+  "published_at": "2026-01-09",
+  "last_attempt_at": "2026-11-13T05:05:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/datadog",
+  "description": "OpenAI and Datadog brand graphic with the OpenAI wordmark on the left, the Datadog logo on the right, and a central abstract brown fur-like texture panel on a white background.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d048acc38d154f98aa02c88b3d625d8b64c9865d490654d47bfccf9165fa2c28",
+  "word_count": 897,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/datadog",
+  "last_checked_at": "2026-11-13T05:05:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:19+00:00",
+  "content_updated_at": "2026-11-13T05:05:19+00:00",
+  "path": "articles/openai/2026/27d219dd79b5e1d1b433",
+  "feed_published_at": "2026-01-09"
+}

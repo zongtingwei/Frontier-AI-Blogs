@@ -1,0 +1,53 @@
+{
+  "id": "d3b9ba6f7bd01af06315",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/localiza-generative-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:14.035Z",
+  "title": "How Localiza reorganized work around generative AI",
+  "published_at": "2026-10-16",
+  "last_attempt_at": "2026-11-13T05:12:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/localiza-generative-ai",
+  "description": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "cd7ec66707fa80d30f788553b2f7e5bb89bdc262d77f68b8f941cd0af209c0a1",
+  "word_count": 1298,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/localiza-generative-ai",
+  "last_checked_at": "2026-11-13T05:12:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:08+00:00",
+  "content_updated_at": "2026-11-13T05:12:08+00:00",
+  "path": "articles/openai/2026/d3b9ba6f7bd01af06315",
+  "feed_published_at": "2026-10-16"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "35305757066a6f711440",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T01:56:42.000Z",
+  "last_attempt_at": "2026-11-13T05:05:54+00:00",
+  "title": "Previewing the Model Hardware Standard",
+  "published_at": "2026-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+  "description": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "8c4b0799b99761b7fdf11677a720675735945f58dd7abf79f68a822f4c3bc89a",
+  "word_count": 1854,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "protein",
+      "biomedical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+  "last_checked_at": "2026-11-13T05:05:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:54+00:00",
+  "content_updated_at": "2026-11-13T05:05:54+00:00",
+  "path": "articles/anthropic/2026/35305757066a6f711440"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "770b565132155c1db526",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/our-approach-to-ai-safety",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-27T09:44:58.233Z",
+  "title": "Our approach to AI safety",
+  "published_at": "2023-04-05",
+  "last_attempt_at": "2026-11-13T05:08:33+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/our-approach-to-ai-safety",
+  "description": "Ensuring that AI systems are built, deployed, and used safely is critical to our mission.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "fc0cd2ab176bb81857971668d58b29218514f783036bc9e6d829ee1dc4b16c87",
+  "word_count": 1211,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/our-approach-to-ai-safety",
+  "last_checked_at": "2026-11-13T05:08:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:35+00:00",
+  "content_updated_at": "2026-11-13T05:08:35+00:00",
+  "path": "articles/openai/2023/770b565132155c1db526",
+  "feed_published_at": "2023-04-05"
+}

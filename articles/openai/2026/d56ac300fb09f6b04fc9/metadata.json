@@ -1,0 +1,46 @@
+{
+  "id": "d56ac300fb09f6b04fc9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/advancing-independent-research-ai-alignment",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "title": "Advancing independent research on AI alignment",
+  "published_at": "2026-02-19",
+  "last_attempt_at": "2026-11-13T05:12:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-independent-research-ai-alignment",
+  "description": "OpenAI commits $7.5M to The Alignment Project to fund independent AI alignment research, strengthening global efforts to address AGI safety and security risks.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "640577950ef55b92de5f4cb093a4e48316052a48702f6dbaf3343cc4a6e44a83",
+  "word_count": 710,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/advancing-independent-research-ai-alignment",
+  "last_checked_at": "2026-11-13T05:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:12+00:00",
+  "content_updated_at": "2026-11-13T05:12:12+00:00",
+  "path": "articles/openai/2026/d56ac300fb09f6b04fc9",
+  "feed_published_at": "2026-02-19"
+}

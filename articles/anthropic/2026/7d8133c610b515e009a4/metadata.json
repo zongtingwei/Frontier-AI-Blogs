@@ -1,0 +1,47 @@
+{
+  "id": "7d8133c610b515e009a4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/the-advisor-strategy",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:47+00:00",
+  "title": "The advisor strategy: Give agents an intelligence boost",
+  "published_at": "2026-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/the-advisor-strategy",
+  "description": "Pair Opus as an advisor with Sonnet or Haiku as an executor, and get Opus-level intelligence in your agents at a fraction of the cost.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9773e37fea8da1728cdfdb1f75c9c98d707621643a01fe28a247512b1bef36d3",
+  "word_count": 959,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/the-advisor-strategy",
+  "last_checked_at": "2026-11-13T05:08:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:48+00:00",
+  "content_updated_at": "2026-11-13T05:08:48+00:00",
+  "path": "articles/anthropic/2026/7d8133c610b515e009a4"
+}

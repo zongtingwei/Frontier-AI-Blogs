@@ -1,0 +1,41 @@
+{
+  "id": "1d02e71017bc20f7c188",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/policy-recap-q4-2023",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:29:56.000Z",
+  "last_attempt_at": "2026-11-13T05:04:50+00:00",
+  "title": "Thoughts on the US Executive Order, G7 Code of Conduct, and Bletchley Park Summit",
+  "published_at": "2023-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/policy-recap-q4-2023",
+  "description": "Anthropic's thoughts on the US Executive Order on AI, the G7 Code of Conduct, and the UK AI Safety Summit.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www.whitehouse.gov/wp-content/uploads/2023/09/Voluntary-AI-Commitments-September-2023.pdf"
+  ],
+  "language": "en",
+  "content_hash": "8433e97bf5309ff551d480ff1780dc609b3b5203397ac6d25346f2da791cf0ee",
+  "word_count": 912,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/policy-recap-q4-2023",
+  "last_checked_at": "2026-11-13T05:04:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:51+00:00",
+  "content_updated_at": "2026-11-13T05:04:51+00:00",
+  "path": "articles/anthropic/2023/1d02e71017bc20f7c188"
+}

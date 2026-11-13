@@ -1,0 +1,52 @@
+{
+  "id": "a907415b440a72c97ae1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:42.256Z",
+  "title": "Why teens deserve access to safe AI",
+  "published_at": "2026-07-16",
+  "last_attempt_at": "2026-11-13T05:15:49+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/a907415b440a72c97ae1",
+  "feed_published_at": "2026-07-16",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+  "description": "Learn how OpenAI is making ChatGPT safer for teens with age-appropriate protections, learning tools, parental controls, and expert partnerships.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/a-family-guide-to-help-teens-use-ai-responsibly.pdf",
+    "https://cdn.openai.com/pdf/chatgpt-at-home.pdf",
+    "https://cdn.openai.com/pdf/tips-for-talking-to-your-teen-about-ai.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-07-16",
+  "content_hash": "e6e707c9385fb16675c2e97d880e1871a3f76ed924bab5863012461851c11cdf",
+  "word_count": 1378,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+  "last_checked_at": "2026-11-13T05:15:52+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:52+00:00",
+  "content_updated_at": "2026-11-13T05:15:52+00:00"
+}

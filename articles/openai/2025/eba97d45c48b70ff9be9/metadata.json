@@ -1,0 +1,56 @@
+{
+  "id": "eba97d45c48b70ff9be9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/healthbench",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:30.325Z",
+  "title": "Introducing HealthBench",
+  "published_at": "2025-05-12",
+  "last_attempt_at": "2026-11-13T05:13:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/healthbench",
+  "description": "HealthBench is a new evaluation benchmark for AI in healthcare which evaluates models in realistic scenarios. Built with input from 250+ physicians, it aims to provide a shared standard for model performance and safety in health.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/simple-evals"
+  ],
+  "language": "en-US",
+  "content_hash": "5e28186f7051b917b5d6e2d9052ce3b04e4864d9e99ff63481df227ea3959a7e",
+  "word_count": 3269,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "life-sciences": [
+      "genomics",
+      "clinical",
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/healthbench",
+  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:09+00:00",
+  "content_updated_at": "2026-11-13T05:13:09+00:00",
+  "path": "articles/openai/2025/eba97d45c48b70ff9be9",
+  "feed_published_at": "2025-05-12"
+}

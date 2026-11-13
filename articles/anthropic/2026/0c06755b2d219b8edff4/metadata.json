@@ -1,0 +1,58 @@
+{
+  "id": "0c06755b2d219b8edff4",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-institute-agenda",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T18:07:49.000Z",
+  "last_attempt_at": "2026-11-13T05:04:09+00:00",
+  "title": "Focus areas for The Anthropic Institute",
+  "published_at": "2026-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
+  "description": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd2.pdf",
+    "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+  ],
+  "language": "en",
+  "content_hash": "6c546a9cf3bfd4fee77d183b41f68a9de4493f7e6434ae327e68392daa5be97b",
+  "word_count": 2659,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "recursive self-improvement"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
+  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:10+00:00",
+  "content_updated_at": "2026-11-13T05:04:10+00:00",
+  "path": "articles/anthropic/2026/0c06755b2d219b8edff4",
+  "aliases": [
+    "https://www.anthropic.com/research/anthropic-institute-agenda"
+  ]
+}

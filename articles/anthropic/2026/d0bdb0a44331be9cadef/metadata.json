@@ -1,0 +1,57 @@
+{
+  "id": "d0bdb0a44331be9cadef",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/getting-started-with-loops",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:58+00:00",
+  "title": "Loop engineering: Getting started with loops",
+  "published_at": "2026-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/getting-started-with-loops",
+  "description": "Loop engineering with Anthropic's Claude Code: design turn-based, goal, time, and proactive agent loops that run to a stop condition.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Delba de Oliveira"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "93be4c541354cb104e13c24a4410c23bafe78b14141206a2d764014280c70388",
+  "word_count": 1645,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/getting-started-with-loops",
+  "last_checked_at": "2026-11-13T05:12:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:00+00:00",
+  "content_updated_at": "2026-11-13T05:12:00+00:00",
+  "path": "articles/anthropic/2026/d0bdb0a44331be9cadef"
+}

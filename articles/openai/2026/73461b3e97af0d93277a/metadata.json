@@ -1,0 +1,58 @@
+{
+  "id": "73461b3e97af0d93277a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:54.500Z",
+  "title": "Introducing GPT‑6 Sol and Luna",
+  "published_at": "2026-09-22",
+  "last_attempt_at": "2026-11-13T05:15:29+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/73461b3e97af0d93277a",
+  "feed_published_at": "2026-09-22",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+  "description": "Meet GPT-6 Sol and Luna, two models that bring frontier intelligence to everyday work with different balances of capability and cost.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "349ac30b3cb5ea79fa7dca351aecc7146d207c46369fc829fe791546b0e12526",
+  "word_count": 1637,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+  "last_checked_at": "2026-11-13T05:15:33+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:33+00:00",
+  "content_updated_at": "2026-11-13T05:15:33+00:00"
+}

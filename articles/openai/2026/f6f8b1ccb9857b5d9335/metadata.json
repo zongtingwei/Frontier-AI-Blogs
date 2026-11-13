@@ -1,0 +1,39 @@
+{
+  "id": "f6f8b1ccb9857b5d9335",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-grove",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:53:01.620Z",
+  "title": "Apply to OpenAI Grove",
+  "published_at": "2026-01-02",
+  "last_attempt_at": "2026-11-13T05:13:33+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-grove",
+  "description": "Applications are now open for OpenAI Grove Cohort 2, a 5-week founder program designed for individuals at any stage, from pre-idea to product. Participants receive $50K in API credits, early access to AI tools, and hands-on mentorship from the OpenAI team.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7bc86ef831f9b356258979037e30113d2d0e887db1b293ad86a5fb25e902a2da",
+  "word_count": 215,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-grove",
+  "last_checked_at": "2026-11-13T05:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:35+00:00",
+  "content_updated_at": "2026-11-13T05:13:35+00:00",
+  "path": "articles/openai/2026/f6f8b1ccb9857b5d9335",
+  "feed_published_at": "2026-01-02"
+}

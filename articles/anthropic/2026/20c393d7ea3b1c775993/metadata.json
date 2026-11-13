@@ -1,0 +1,42 @@
+{
+  "id": "20c393d7ea3b1c775993",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:57+00:00",
+  "title": "Claude for Teachers, now available for U.S. K-12 schools and districts",
+  "published_at": "2026-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
+  "description": "Starting today, Claude for Teachers is available to U.S. K-12 schools and districts as a free Enterprise offering.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/k12-teacher-skills"
+  ],
+  "language": "en",
+  "content_hash": "4bdd918f98507a76ce4c02b27f76638b2d47ad0f9e32ab2c646a067442df0e26",
+  "word_count": 611,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
+  "last_checked_at": "2026-11-13T05:05:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:00+00:00",
+  "content_updated_at": "2026-11-13T05:05:00+00:00",
+  "path": "articles/anthropic/2026/20c393d7ea3b1c775993"
+}

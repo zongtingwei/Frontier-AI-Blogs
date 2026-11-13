@@ -1,0 +1,56 @@
+{
+  "id": "2759900a2af00962512c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:14+00:00",
+  "title": "Meet the winners of the Built with Opus 4.7 Claude Code hackathon",
+  "published_at": "2026-06-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
+  "description": "We chatted with the winners of our Built with Opus 4.7 hackathon about their projects, tackling medical training, electronics repair, computer science education, interactive play, home repair, and factory maintenance. ",
+  "author": null,
+  "resources": [
+    "https://github.com/Junkz3/wrench-board",
+    "https://github.com/bedriyan/medkit-app",
+    "https://github.com/rhmoller/virtual-puppet-theater",
+    "https://github.com/zestones/Aria"
+  ],
+  "language": "en",
+  "content_hash": "426b83b318d3d9ac134dfff44708240915d94679df35a64bc51eeb30a861dd9c",
+  "word_count": 2651,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
+  "last_checked_at": "2026-11-13T05:05:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:15+00:00",
+  "content_updated_at": "2026-11-13T05:05:15+00:00",
+  "path": "articles/anthropic/2026/2759900a2af00962512c"
+}

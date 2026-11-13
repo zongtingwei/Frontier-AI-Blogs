@@ -1,0 +1,39 @@
+{
+  "id": "7ea50d6cbd108bb657c6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/aft",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:31.688Z",
+  "title": "Working with 400,000 teachers to shape the future of AI in schools",
+  "published_at": "2025-07-08",
+  "last_attempt_at": "2026-11-13T05:08:50+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/aft",
+  "description": "OpenAI partners with the American Federation of Teachers to launch a 5-year initiative equipping 400,000 K-12 educators to lead AI innovation in classrooms.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9d6eddfb844649562515ac26f491d1815b448361211c7a6b9d651737782a946a",
+  "word_count": 772,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/aft",
+  "last_checked_at": "2026-11-13T05:08:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:53+00:00",
+  "content_updated_at": "2026-11-13T05:08:53+00:00",
+  "path": "articles/openai/2025/7ea50d6cbd108bb657c6",
+  "feed_published_at": "2025-07-08"
+}

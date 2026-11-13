@@ -1,0 +1,55 @@
+{
+  "id": "0ef58dbb67f9059c580c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/uber",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:03:39.482Z",
+  "title": "Uber uses OpenAI to help people earn smarter and book faster",
+  "published_at": "2026-05-06",
+  "last_attempt_at": "2026-11-13T05:14:58+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/0ef58dbb67f9059c580c",
+  "feed_published_at": "2026-05-06",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/uber",
+  "description": "Uber uses OpenAI to power AI assistants and voice features that help drivers earn smarter and riders book faster across a global real-time marketplace.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-06",
+  "content_hash": "6201bee0af6579f1a4243550d5e9e36745a1ed00e524631d3bd87db1f5152dc1",
+  "word_count": 1283,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/uber",
+  "last_checked_at": "2026-11-13T05:15:02+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:02+00:00",
+  "content_updated_at": "2026-11-13T05:15:02+00:00"
+}

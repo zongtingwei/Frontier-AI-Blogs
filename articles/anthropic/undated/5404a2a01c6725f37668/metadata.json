@@ -1,0 +1,47 @@
+{
+  "id": "5404a2a01c6725f37668",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/circleci",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:06+00:00",
+  "title": "How CircleCI built a code validation agent with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/circleci",
+  "description": "CircleCI cut average test run time 75%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c1cde5bfb9f5c41c181cf84f0768a4e73827f05c37a5f2a2311e2035ed5ba3b1",
+  "word_count": 986,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/circleci",
+  "last_checked_at": "2026-11-13T05:07:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:08+00:00",
+  "content_updated_at": "2026-11-13T05:07:08+00:00",
+  "path": "articles/anthropic/undated/5404a2a01c6725f37668"
+}

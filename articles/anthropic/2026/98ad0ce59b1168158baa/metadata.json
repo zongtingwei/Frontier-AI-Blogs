@@ -1,0 +1,56 @@
+{
+  "id": "98ad0ce59b1168158baa",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/automated-alignment-researchers",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T16:50:19.000Z",
+  "last_attempt_at": "2026-11-13T05:09:51+00:00",
+  "title": "Automated Alignment Researchers: Using large language models to scale scalable oversight",
+  "published_at": "2026-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/automated-alignment-researchers",
+  "description": "Nine Claude instances worked autonomously on an alignment problem for five days. Results on using language models to scale scalable oversight.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2211.03540",
+    "https://arxiv.org/pdf/2312.09390",
+    "https://github.com/safety-research/automated-w2s-research"
+  ],
+  "language": "en",
+  "content_hash": "3fa4238b78772613299974e9808141241aa7113c1458503a7886a66dff61e69a",
+  "word_count": 1921,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/automated-alignment-researchers",
+  "last_checked_at": "2026-11-13T05:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:52+00:00",
+  "content_updated_at": "2026-11-13T05:09:52+00:00",
+  "path": "articles/anthropic/2026/98ad0ce59b1168158baa"
+}

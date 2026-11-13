@@ -1,0 +1,44 @@
+{
+  "id": "bcfd989b7c39dd672e01",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-code-and-slack",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:16+00:00",
+  "title": "Claude Code and Slack",
+  "published_at": "2025-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-code-and-slack",
+  "description": "Now you can tag @Claude in Slack to spin up Claude Code sessions automatically. Turn bug reports and feature requests into code fixes, get status updates in your thread, and open pull requests—all without leaving Slack.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "406a0a38d827b0eeeb5dbc855cbde331c5df976408b5827d85126e95b6d068fe",
+  "word_count": 362,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-code-and-slack",
+  "last_checked_at": "2026-11-13T05:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:17+00:00",
+  "content_updated_at": "2026-11-13T05:11:17+00:00",
+  "path": "articles/anthropic/2025/bcfd989b7c39dd672e01"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "f688037bba7de7edbeea",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-indqa",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:44.636Z",
+  "title": "Introducing IndQA",
+  "published_at": "2025-11-03",
+  "last_attempt_at": "2026-11-13T05:13:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-indqa",
+  "description": "OpenAI introduces IndQA, a new benchmark for evaluating AI systems in Indian languages. Built with domain experts, IndQA tests cultural understanding and reasoning across 12 languages and 10 knowledge areas.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/openai/MMMLU"
+  ],
+  "language": "en-US",
+  "content_hash": "2109063878516250ddc5fb9e654cc892be2153cd5c773dff3bf3134f329a19e9",
+  "word_count": 1011,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-indqa",
+  "last_checked_at": "2026-11-13T05:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:34+00:00",
+  "content_updated_at": "2026-11-13T05:13:34+00:00",
+  "path": "articles/openai/2025/f688037bba7de7edbeea",
+  "feed_published_at": "2025-11-03"
+}

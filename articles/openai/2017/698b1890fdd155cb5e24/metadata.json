@@ -1,0 +1,50 @@
+{
+  "id": "698b1890fdd155cb5e24",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gathering-human-feedback",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T00:23:43.518Z",
+  "title": "Gathering human feedback",
+  "published_at": "2017-08-03",
+  "last_attempt_at": "2026-11-13T05:08:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gathering-human-feedback",
+  "description": "RL-Teacher is an open-source implementation of our interface to train AIs via occasional human feedback rather than hand-crafted reward functions. The underlying technique was developed as a step towards safe AI systems, but also applies to reinforcement learning problems with rewards that are hard to specify.",
+  "author": null,
+  "resources": [
+    "https://github.com/nottombrown/rl-teacher",
+    "https://github.com/nottombrown/rl-teacher/blob/master/rl_teacher/teach.py",
+    "https://github.com/nottombrown/rl-teacher/tree/master/agents",
+    "https://github.com/nottombrown/rl-teacher/tree/master/human-feedback-api",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d8f5d83fecf1be352c0328e291aae96c5532aaa56f01fb1a293c6e41752917ca",
+  "word_count": 233,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gathering-human-feedback",
+  "last_checked_at": "2026-11-13T05:08:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:04+00:00",
+  "content_updated_at": "2026-11-13T05:08:04+00:00",
+  "path": "articles/openai/2017/698b1890fdd155cb5e24",
+  "feed_published_at": "2017-08-03"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "d686ab2925f32586115d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/lex",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:12+00:00",
+  "title": "Lex streamlines the writing process with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/lex",
+  "description": "Lex drew 25,000 signups within 24 hours of launch. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9446da45961f3e7fcc3b226311c88d04e1838d5ab751fa976fff34bcf1604a1a",
+  "word_count": 747,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/lex",
+  "last_checked_at": "2026-11-13T05:12:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:13+00:00",
+  "content_updated_at": "2026-11-13T05:12:13+00:00",
+  "path": "articles/anthropic/undated/d686ab2925f32586115d"
+}

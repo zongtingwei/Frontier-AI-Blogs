@@ -1,0 +1,54 @@
+{
+  "id": "e91e6f80eaaceb584f23",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:24:58.000Z",
+  "last_attempt_at": "2026-11-13T05:12:57+00:00",
+  "title": "Claude 3.5 Sonnet",
+  "published_at": "2024-06-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+  "description": "Introducing Claude 3.5 Sonnet—our most intelligent model yet. Sonnet now outperforms competitor models and Claude 3 Opus on key evaluations, at twice the speed.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf"
+  ],
+  "language": "en",
+  "content_hash": "b8c91d6aff45e08295d9bc582b2cdca11cfd4733368d47db42f67e21219d1fd2",
+  "word_count": 902,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+  "last_checked_at": "2026-11-13T05:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:58+00:00",
+  "content_updated_at": "2026-11-13T05:12:58+00:00",
+  "path": "articles/anthropic/2024/e91e6f80eaaceb584f23"
+}

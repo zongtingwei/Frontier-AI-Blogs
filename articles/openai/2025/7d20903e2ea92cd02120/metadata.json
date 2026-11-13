@@ -1,0 +1,51 @@
+{
+  "id": "7d20903e2ea92cd02120",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/estonia-schools-and-chatgpt",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:06:30.681Z",
+  "last_attempt_at": "2026-11-13T05:19:24+00:00",
+  "title": "Estonia and OpenAI to bring ChatGPT to schools nationwide",
+  "published_at": "2025-02-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/estonia-schools-and-chatgpt",
+  "description": "Estonia and OpenAI to bring ChatGPT to schools nationwide. OpenAI will work with the Estonian Government to provide students and teachers in the secondary school system with access to ChatGPT Edu.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b0f122dc04ba9b381779bca20d2ee1b8adf8ecda6acb70828e6dd1f6dfb7bdb5",
+  "word_count": 861,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/estonia-schools-and-chatgpt",
+  "last_checked_at": "2026-11-13T05:19:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:49+00:00",
+  "content_updated_at": "2026-11-13T05:08:49+00:00",
+  "path": "articles/openai/2025/7d20903e2ea92cd02120",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

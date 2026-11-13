@@ -1,0 +1,48 @@
+{
+  "id": "536268ff23b766545845",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-api-skill",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:05+00:00",
+  "title": "Claude API skill now in CodeRabbit, JetBrains, Resolve AI, and Warp",
+  "published_at": "2026-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-api-skill",
+  "description": "Today, CodeRabbit, JetBrains, Resolve AI, and Warp are bundling the claude-api skill, giving developers production-ready Claude API code wherever they build. First introduced in Claude Code in March, the skill is now in more of the tools developers already use.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/skills/tree/main/skills/claude-api"
+  ],
+  "language": "en",
+  "content_hash": "c4314e931c643a7c6bfacdba69eb9d44e2e3d8a9e1c70268e8b4944ba08793b6",
+  "word_count": 529,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-api-skill",
+  "last_checked_at": "2026-11-13T05:07:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:06+00:00",
+  "content_updated_at": "2026-11-13T05:07:06+00:00",
+  "path": "articles/anthropic/2026/536268ff23b766545845"
+}

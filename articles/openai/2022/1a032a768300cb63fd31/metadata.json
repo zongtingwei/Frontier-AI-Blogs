@@ -1,0 +1,47 @@
+{
+  "id": "1a032a768300cb63fd31",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-laws-for-reward-model-overoptimization",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-04T00:39:29.323Z",
+  "title": "Scaling laws for reward model overoptimization",
+  "published_at": "2022-10-19",
+  "last_attempt_at": "2026-11-13T05:04:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-laws-for-reward-model-overoptimization",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2210.10760",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bdfd9f46b58d4c39e4137ff9b5f2b4f5a3c0d668808875597947d6003877809b",
+  "word_count": 216,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-laws-for-reward-model-overoptimization",
+  "last_checked_at": "2026-11-13T05:04:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:43+00:00",
+  "content_updated_at": "2026-11-13T05:04:43+00:00",
+  "path": "articles/openai/2022/1a032a768300cb63fd31",
+  "feed_published_at": "2022-10-19"
+}

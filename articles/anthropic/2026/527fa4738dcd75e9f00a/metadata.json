@@ -1,0 +1,49 @@
+{
+  "id": "527fa4738dcd75e9f00a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-plays-robotics",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:34.000Z",
+  "title": "Claude plays robotics",
+  "last_attempt_at": "2026-11-13T05:07:03+00:00",
+  "published_at": "2026-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/claude-plays-robotics",
+  "description": "Do language models’ strengths transfer to robotics? Can a model perceive a scene, understand a particular robot’s state, and issue actions that reliably effect change in the physical world? We ran tests to find out.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "30ccbc4eb284b450e659a54343ed84ade62f7c6c45e522f62a067595e3cc0032",
+  "word_count": 8269,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-plays-robotics",
+  "last_checked_at": "2026-11-13T05:07:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:04+00:00",
+  "content_updated_at": "2026-11-13T05:07:04+00:00",
+  "path": "articles/anthropic/2026/527fa4738dcd75e9f00a"
+}

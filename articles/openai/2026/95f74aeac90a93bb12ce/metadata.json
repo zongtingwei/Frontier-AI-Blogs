@@ -1,0 +1,56 @@
+{
+  "id": "95f74aeac90a93bb12ce",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/model-ml",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:26:54.648Z",
+  "title": "Model ML completes finance work more efficiently with GPT‑5.6 Sol",
+  "published_at": "2026-08-10",
+  "last_attempt_at": "2026-11-13T05:09:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/model-ml",
+  "description": "Model ML uses GPT-5.6 Sol to carry finance work from research and analysis through editable, traceable PowerPoint decks and Excel workbooks.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4561e36fa4d9c1d631cad33a4824b0f3669a130825b74bf69ceb3dc89ca92283",
+  "word_count": 1101,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "powerpoint",
+      "document",
+      "workflow",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/model-ml",
+  "last_checked_at": "2026-11-13T05:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:47+00:00",
+  "content_updated_at": "2026-11-13T05:09:47+00:00",
+  "path": "articles/openai/2026/95f74aeac90a93bb12ce",
+  "feed_published_at": "2026-08-10"
+}

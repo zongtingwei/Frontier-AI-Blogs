@@ -1,0 +1,53 @@
+{
+  "id": "8eb6001a836a6e50b8fb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:55:05.943Z",
+  "title": "Working with academic communities to build scientific understanding",
+  "published_at": "2026-10-26",
+  "last_attempt_at": "2026-11-13T05:09:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+  "description": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/math/blob/main/lean/docs/079.md",
+    "https://github.com/openai/math/blob/main/lean/docs/378.md",
+    "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
+    "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+    "https://www.claymath.org/library/annual_report/douglas_quantum_yang_mills.pdf",
+    "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "6adc05b43b43125ab0437fd326ed75085ebb1b543bb517da1bb1ae4a8f585a6e",
+  "word_count": 1845,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+  "last_checked_at": "2026-11-13T05:09:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:30+00:00",
+  "content_updated_at": "2026-11-13T05:09:30+00:00",
+  "path": "articles/openai/2026/8eb6001a836a6e50b8fb",
+  "feed_published_at": "2026-10-26"
+}

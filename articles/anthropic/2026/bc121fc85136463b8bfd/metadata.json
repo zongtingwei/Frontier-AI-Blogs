@@ -1,0 +1,42 @@
+{
+  "id": "bc121fc85136463b8bfd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Introducing Claude for Manufacturing",
+  "last_attempt_at": "2026-11-13T05:11:13+00:00",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-manufacturing",
+  "description": "Claude for Manufacturing drafts quotes, quality reports, and supplier requests from your plant’s own records, for your team to review and approve.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fc10b6ea2688e40889bd8664b85b1b3a251f6b5c19ec2b610989d25bcaa543e4",
+  "word_count": 855,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-manufacturing",
+  "last_checked_at": "2026-11-13T05:11:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:14+00:00",
+  "content_updated_at": "2026-11-13T05:11:14+00:00",
+  "path": "articles/anthropic/2026/bc121fc85136463b8bfd"
+}

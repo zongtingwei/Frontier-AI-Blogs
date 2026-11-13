@@ -1,0 +1,56 @@
+{
+  "id": "0c8cda120d5678536a4a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "The Claude Tag guide for startups",
+  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+  "description": "Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    },
+    {
+      "@type": "Person",
+      "name": "Jacqueline Wibowo"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "db8178a49606017490c5d51b20d9cf204a79953044e4b8c35ca2f777c3c9606c",
+  "word_count": 3379,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+  "last_checked_at": "2026-11-13T05:04:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:12+00:00",
+  "content_updated_at": "2026-11-13T05:04:12+00:00",
+  "path": "articles/anthropic/2026/0c8cda120d5678536a4a"
+}

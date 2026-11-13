@@ -1,0 +1,55 @@
+{
+  "id": "10538c022345675d1abd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/building-standards-next-phase-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:49.440Z",
+  "title": "Building standards for the next phase of AI",
+  "published_at": "2026-09-21",
+  "last_attempt_at": "2026-11-13T05:04:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/building-standards-next-phase-ai",
+  "description": "OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7465ecb96d46ccd322686ca677736d50d8b7822afa35ab8c5af266d358a77fc6",
+  "word_count": 1659,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "recursive self-improvement"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/building-standards-next-phase-ai",
+  "last_checked_at": "2026-11-13T05:04:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:22+00:00",
+  "content_updated_at": "2026-11-13T05:04:22+00:00",
+  "path": "articles/openai/2026/10538c022345675d1abd",
+  "feed_published_at": "2026-09-21"
+}

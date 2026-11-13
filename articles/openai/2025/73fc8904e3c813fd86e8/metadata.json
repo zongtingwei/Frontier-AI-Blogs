@@ -1,0 +1,47 @@
+{
+  "id": "73fc8904e3c813fd86e8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/doordash-mariana-garavaglia",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-08-07T09:03:20.188Z",
+  "title": "How DoorDash is scaling AI to empower employees to build, learn, and innovate faster",
+  "published_at": "2025-08-18",
+  "last_attempt_at": "2026-11-13T05:08:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/doordash-mariana-garavaglia",
+  "description": "Learn how DoorDash is scaling AI adoption to empower employees to build, learn, and innovate faster in a conversation with Chief People Officer Mariana Garavaglia.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "470d0ada363eb3e930dca081fc3eea2f3907a68036fb6f827e6d0795c2cf86e6",
+  "word_count": 1132,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/doordash-mariana-garavaglia",
+  "last_checked_at": "2026-11-13T05:08:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:28+00:00",
+  "content_updated_at": "2026-11-13T05:08:28+00:00",
+  "path": "articles/openai/2025/73fc8904e3c813fd86e8",
+  "feed_published_at": "2025-08-18"
+}

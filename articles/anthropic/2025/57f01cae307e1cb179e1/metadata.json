@@ -1,0 +1,58 @@
+{
+  "id": "57f01cae307e1cb179e1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-opus-4-5",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T23:48:16.000Z",
+  "last_attempt_at": "2026-11-13T05:07:19+00:00",
+  "title": "Introducing Claude Opus 4.5",
+  "published_at": "2025-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-opus-4-5",
+  "description": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2508.06600",
+    "https://github.com/sierra-research/tau2-bench"
+  ],
+  "language": "en",
+  "content_hash": "bd9f7908cc93f92d7ce334ea9dcf9af3ec71f2b655c480537035ca17efe7daa6",
+  "word_count": 1274,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
+  "last_checked_at": "2026-11-13T05:07:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:20+00:00",
+  "content_updated_at": "2026-11-13T05:07:20+00:00",
+  "path": "articles/anthropic/2025/57f01cae307e1cb179e1"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2b67a4bdb9b2cb7d736c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cyera-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "title": "Cyera on making Claude Cowork the front door to 40 tools",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cyera-qa",
+  "description": "Cyera runs 1,000+ events a year through agents and grew signups from 105 to 400+ in a day. Read the case study to see how they use Claude Cowork.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4d40661d0479a0e73bef8c21cd492ef4401458289dca2577893b4847a3557e3a",
+  "word_count": 2007,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cyera-qa",
+  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:26+00:00",
+  "content_updated_at": "2026-11-13T05:05:26+00:00",
+  "path": "articles/anthropic/undated/2b67a4bdb9b2cb7d736c"
+}

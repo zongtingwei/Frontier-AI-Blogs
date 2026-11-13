@@ -1,0 +1,49 @@
+{
+  "id": "91e2c5c547bba5d64830",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/strengthening-red-teams",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Strengthening Red Teams: A Modular Scaffold for Control Evaluations",
+  "last_attempt_at": "2026-11-13T05:16:30+00:00",
+  "published_at": "2025-11-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/strengthening-red-teams",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/2511.02823",
+    "https://arxiv.org/abs/2511.02997",
+    "https://arxiv.org/pdf/2312.06942",
+    "https://arxiv.org/pdf/2506.15740"
+  ],
+  "language": "en",
+  "content_hash": "b538308a697abb06c2fe4201988a5784b808719425233677b2465e1daa0c0250",
+  "word_count": 1946,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/strengthening-red-teams",
+  "last_checked_at": "2026-11-13T05:16:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:36+00:00",
+  "content_updated_at": "2026-11-13T05:09:36+00:00",
+  "path": "articles/anthropic/2025/91e2c5c547bba5d64830",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

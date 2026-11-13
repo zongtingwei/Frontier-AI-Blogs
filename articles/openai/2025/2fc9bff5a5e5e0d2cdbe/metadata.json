@@ -1,0 +1,39 @@
+{
+  "id": "2fc9bff5a5e5e0d2cdbe",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:29:27.347Z",
+  "title": "Statement on OpenAI’s Nonprofit and PBC",
+  "published_at": "2025-09-11",
+  "last_attempt_at": "2026-11-13T05:05:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+  "description": "OpenAI reaffirms its nonprofit leadership with a new structure granting equity in its PBC, enabling over $100B in resources to advance safe, beneficial AI for humanity.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "484d619144e186c630b388e9bd1661f729cef6eac7c375a66c44bbc6c12e1506",
+  "word_count": 333,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+  "last_checked_at": "2026-11-13T05:05:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:40+00:00",
+  "content_updated_at": "2026-11-13T05:05:40+00:00",
+  "path": "articles/openai/2025/2fc9bff5a5e5e0d2cdbe",
+  "feed_published_at": "2025-09-11"
+}

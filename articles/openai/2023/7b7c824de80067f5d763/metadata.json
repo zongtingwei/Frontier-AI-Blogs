@@ -1,0 +1,45 @@
+{
+  "id": "7b7c824de80067f5d763",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/bug-bounty-program",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:53:20.924Z",
+  "title": "Announcing OpenAI’s Bug Bounty Program",
+  "published_at": "2023-04-11",
+  "last_attempt_at": "2026-11-13T05:08:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/bug-bounty-program",
+  "description": "This initiative is essential to our commitment to develop safe and advanced AI. As we create technology and services that are secure, reliable, and trustworthy, we need your help.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "06225039e73b01d12782f74e728c3bba1190d64bbac80c740dd733eb41afcd23",
+  "word_count": 347,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/bug-bounty-program",
+  "last_checked_at": "2026-11-13T05:08:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:44+00:00",
+  "content_updated_at": "2026-11-13T05:08:44+00:00",
+  "path": "articles/openai/2023/7b7c824de80067f5d763",
+  "feed_published_at": "2023-04-11"
+}

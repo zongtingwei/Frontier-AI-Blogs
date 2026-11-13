@@ -1,0 +1,45 @@
+{
+  "id": "97c582cac173ba0ce62b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
+  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "title": "Expanding our use of Google Cloud TPUs and Services",
+  "published_at": "2025-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+  "description": "Announcing a dramatic increase in Anthropic's compute resources through an expanded partnership with Google Cloud.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "78166180344b01a37794d8fe3dbaa2c8b2cae20bc94c69c5a0658895c60125ba",
+  "word_count": 349,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+  "last_checked_at": "2026-11-13T05:09:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:50+00:00",
+  "content_updated_at": "2026-11-13T05:09:50+00:00",
+  "path": "articles/anthropic/2025/97c582cac173ba0ce62b"
+}

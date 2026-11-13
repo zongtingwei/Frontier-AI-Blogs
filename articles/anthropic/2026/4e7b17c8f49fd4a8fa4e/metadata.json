@@ -1,0 +1,55 @@
+{
+  "id": "4e7b17c8f49fd4a8fa4e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-the-legal-industry",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:55+00:00",
+  "title": "Claude for the legal industry",
+  "published_at": "2026-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-the-legal-industry",
+  "description": "We're releasing 20+ new MCP connectors that link Claude to the software that the legal industry runs on and 12 new plugins tailored specific legal work and practice areas. ",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-for-legal"
+  ],
+  "language": "en",
+  "content_hash": "a346f414cce1c0085aab64dd0276bb266e650c9259c5b460ab867279714becd5",
+  "word_count": 2588,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "powerpoint",
+      "document",
+      "enterprise",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-the-legal-industry",
+  "last_checked_at": "2026-11-13T05:06:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:57+00:00",
+  "content_updated_at": "2026-11-13T05:06:57+00:00",
+  "path": "articles/anthropic/2026/4e7b17c8f49fd4a8fa4e"
+}

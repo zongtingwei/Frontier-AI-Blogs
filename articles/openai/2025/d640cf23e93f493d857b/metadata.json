@@ -1,0 +1,48 @@
+{
+  "id": "d640cf23e93f493d857b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-coding-design",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-api/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:29:30.209Z",
+  "title": "GPT‑5: Coding & Design",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:16:02+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/d640cf23e93f493d857b",
+  "feed_published_at": "2025-08-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-coding-design",
+  "description": "Learn how GPT-5 unlocks new possibilities in coding and design.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-08-07",
+  "content_hash": "3da1709f42d95b6ca6c18bee36ccb22d25ae238821d553ed384cef88ed8e638e",
+  "word_count": 62,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-coding-design",
+  "last_checked_at": "2026-11-13T05:16:05+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:05+00:00",
+  "content_updated_at": "2026-11-13T05:16:05+00:00"
+}

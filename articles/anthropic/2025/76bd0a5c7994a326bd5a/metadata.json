@@ -1,0 +1,52 @@
+{
+  "id": "76bd0a5c7994a326bd5a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T05:57:13.000Z",
+  "last_attempt_at": "2026-11-13T05:08:32+00:00",
+  "title": "Our approach to understanding and addressing AI harms",
+  "published_at": "2025-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
+  "description": "Anthropic's framework for identifying, classifying, and mitigating potential harms from AI systems to support responsible development.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+    "https://www-cdn.anthropic.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
+  ],
+  "language": "en",
+  "content_hash": "55b212a35e1c673ad0fcb52de5f6112780819f2977865161631e2a4235251a0c",
+  "word_count": 906,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
+  "last_checked_at": "2026-11-13T05:08:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:33+00:00",
+  "content_updated_at": "2026-11-13T05:08:33+00:00",
+  "path": "articles/anthropic/2025/76bd0a5c7994a326bd5a"
+}

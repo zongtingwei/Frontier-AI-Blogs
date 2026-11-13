@@ -1,0 +1,59 @@
+{
+  "id": "454ed7542563ef9c3388",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:54.914Z",
+  "title": "Evaluating chain-of-thought monitorability",
+  "published_at": "2025-12-18",
+  "last_attempt_at": "2026-11-13T05:06:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+  "description": "OpenAI introduces a new framework and evaluation suite for chain-of-thought monitorability, covering 13 evaluations across 24 environments. Our findings show that monitoring a model’s internal reasoning is far more effective than monitoring outputs alone, offering a promising path toward scalable control as AI systems grow more capable.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2305.04388",
+    "https://arxiv.org/abs/2501.08156",
+    "https://arxiv.org/abs/2505.05410",
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/abs/2511.11584",
+    "https://arxiv.org/abs/2512.18311",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "39b1eeb52305e6f6c398f8481fe845c1887b29ec7855a06927229110e6f466d2",
+  "word_count": 2952,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "reinforcement learning",
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+  "last_checked_at": "2026-11-13T05:06:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:35+00:00",
+  "content_updated_at": "2026-11-13T05:06:35+00:00",
+  "path": "articles/openai/2025/454ed7542563ef9c3388",
+  "feed_published_at": "2025-12-18"
+}

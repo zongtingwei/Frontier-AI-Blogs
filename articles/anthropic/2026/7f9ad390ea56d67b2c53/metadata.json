@@ -1,0 +1,46 @@
+{
+  "id": "7f9ad390ea56d67b2c53",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:53+00:00",
+  "title": "COBOL Modernization with AI: Breaking the Cost Barrier",
+  "published_at": "2026-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization",
+  "description": "Anthropic's guide to AI-driven COBOL modernization: how Claude Code maps dependencies, documents lost logic, and cuts timelines from years to quarters.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "99990c3560ed91bf9435e041d372b0e160ff8d64ed180ae852b78b9d90b456a2",
+  "word_count": 1149,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization",
+  "last_checked_at": "2026-11-13T05:08:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:54+00:00",
+  "content_updated_at": "2026-11-13T05:08:54+00:00",
+  "path": "articles/anthropic/2026/7f9ad390ea56d67b2c53"
+}

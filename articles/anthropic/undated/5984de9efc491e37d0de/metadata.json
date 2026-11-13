@@ -1,0 +1,46 @@
+{
+  "id": "5984de9efc491e37d0de",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/panther",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:24+00:00",
+  "title": "Panther launches AI security teams can trust, powered by Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/panther",
+  "description": "Panther cut alert fatigue up to 70%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ef0dd4c9ca4cb3ea847fe47bcceef7cebc480dcb8e6da29d001ae0ab9fba30cf",
+  "word_count": 895,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/panther",
+  "last_checked_at": "2026-11-13T05:07:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:25+00:00",
+  "content_updated_at": "2026-11-13T05:07:25+00:00",
+  "path": "articles/anthropic/undated/5984de9efc491e37d0de"
+}

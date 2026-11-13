@@ -1,0 +1,51 @@
+{
+  "id": "83a834f6928a70ba238b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs-news-listed/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:42.470Z",
+  "title": "New tools for understanding AI and learning outcomes",
+  "published_at": "2026-03-04",
+  "last_attempt_at": "2026-11-13T05:09:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
+  "description": "OpenAI introduces the Learning Outcomes Measurement Suite to assess AI’s impact on student learning across diverse educational environments over time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ed1147a307d9a5a60440f1838e6f2389e7a4f951ba0a5ab0a1085f76aaff8985",
+  "word_count": 1808,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
+  "last_checked_at": "2026-11-13T05:09:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:03+00:00",
+  "content_updated_at": "2026-11-13T05:09:03+00:00",
+  "path": "articles/openai/2026/83a834f6928a70ba238b",
+  "feed_published_at": "2026-03-04"
+}

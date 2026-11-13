@@ -1,0 +1,14 @@
+name: Weekly historical reconciliation
+on:
+  schedule:
+    # Monday 04:23 Asia/Shanghai.
+    - cron: '23 20 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    uses: ./.github/workflows/archive.yml
+    with:
+      mode: reconcile
+      limit: 1000

@@ -1,0 +1,41 @@
+{
+  "id": "19aa2dcabb0b262d82ca",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/cyber-toolkits-update",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:37.000Z",
+  "last_attempt_at": "2026-11-13T05:04:40+00:00",
+  "title": "AI models are showing a greater ability to find and exploit vulnerabilities on realistic cyber ranges",
+  "published_at": "2026-01-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/cyber-toolkits-update",
+  "description": "Current Claude models can succeed at multistage attacks on networks with dozens of hosts using only standard, open-source tools.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "16dd8edca0569742982e9b413747d5b2ee9aed8536a761397a694dffb0814e71",
+  "word_count": 19212,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/cyber-toolkits-update",
+  "last_checked_at": "2026-11-13T05:04:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:41+00:00",
+  "content_updated_at": "2026-11-13T05:04:41+00:00",
+  "path": "articles/anthropic/2026/19aa2dcabb0b262d82ca"
+}

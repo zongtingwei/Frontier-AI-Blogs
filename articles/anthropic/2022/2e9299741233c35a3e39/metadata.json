@@ -1,0 +1,43 @@
+{
+  "id": "2e9299741233c35a3e39",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/toy-models-of-superposition",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:15:14+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/2022/2e9299741233c35a3e39",
+  "title": "Toy models of superposition",
+  "published_at": "2022-09-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/toy-models-of-superposition",
+  "description": "Small networks can represent more features than they have dimensions when features are sparse, a phenomenon called superposition.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://transformer-circuits.pub/2022/toy_model/index.html"
+  ],
+  "language": "en",
+  "content_hash": "227253f8041c09cb88f2d5a2d2dd6a9d6f217755a78d3c455efc409541e81f11",
+  "word_count": 63,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/toy-models-of-superposition",
+  "last_checked_at": "2026-11-13T05:15:16+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:16+00:00",
+  "content_updated_at": "2026-11-13T05:15:16+00:00"
+}

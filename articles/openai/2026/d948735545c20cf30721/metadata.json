@@ -1,0 +1,45 @@
+{
+  "id": "d948735545c20cf30721",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ropes-gray-ai-diligence",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:36.255Z",
+  "title": "How Ropes & Gray is developing AI for transactional diligence",
+  "published_at": "2026-10-29",
+  "last_attempt_at": "2026-11-13T05:12:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ropes-gray-ai-diligence",
+  "description": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5c5d3a20661ad57cad9ef09751f0a07e7a9b45dd2b72144676bbd554210ffaa4",
+  "word_count": 887,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ropes-gray-ai-diligence",
+  "last_checked_at": "2026-11-13T05:12:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:17+00:00",
+  "content_updated_at": "2026-11-13T05:12:17+00:00",
+  "path": "articles/openai/2026/d948735545c20cf30721",
+  "feed_published_at": "2026-10-29"
+}

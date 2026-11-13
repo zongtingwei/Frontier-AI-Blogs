@@ -1,0 +1,39 @@
+{
+  "id": "d3ae286e89daf4597a58",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/where-stand-department-war",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
+  "last_attempt_at": "2026-11-13T05:12:05+00:00",
+  "title": "Where things stand with the Department of War",
+  "published_at": "2026-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/where-stand-department-war",
+  "description": "A statement from Dario Amodei",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "775c80fd57374c3da3c758146e12f5cdd6d6ce64a625237e71b6b34c1987fb49",
+  "word_count": 634,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/where-stand-department-war",
+  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "path": "articles/anthropic/2026/d3ae286e89daf4597a58"
+}

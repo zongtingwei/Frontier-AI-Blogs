@@ -1,0 +1,57 @@
+{
+  "id": "ac92bb3d5c094aced476",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/employment-at-anthropic",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:24.000Z",
+  "title": "How employment is changing at Anthropic",
+  "last_attempt_at": "2026-11-13T05:10:36+00:00",
+  "published_at": "2026-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/employment-at-anthropic",
+  "description": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/72628f1863c53432195db83279252dfd2cb53158.pdf",
+    "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf"
+  ],
+  "language": "en",
+  "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
+  "word_count": 5163,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/employment-at-anthropic",
+  "last_checked_at": "2026-11-13T05:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:37+00:00",
+  "content_updated_at": "2026-11-13T05:10:37+00:00",
+  "path": "articles/anthropic/2026/ac92bb3d5c094aced476"
+}

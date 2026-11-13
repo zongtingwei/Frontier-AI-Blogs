@@ -1,0 +1,27 @@
+# Sales workflows with ChatGPT Work
+
+Source: https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex
+
+# Sales workflows with ChatGPT Work
+
+Explore how sales teams can use ChatGPT Work to turn account context, customer conversations, and deal signals into pipeline briefs, meeting packs, forecast reviews, and account plans.
+
+Sales work often lives across CRM fields, call notes, email threads, Slack discussions, decks, customer docs, and account signals. ChatGPT Work helps pull that context together and produce the first usable version of the artifact, whether that is a prioritized account brief, meeting prep packet, forecast risk review, account strategy pack, or stalled-deal diagnosis. Sellers and managers still own the relationship strategy and judgment; ChatGPT Work helps get the working draft in front of the team faster.
+
+![Cover image for How sales teams use Codex webinar](https://images.ctfassets.net/kftzwdyauwt9/4uAF2eygEqdddeqvA8dpx9/cd35d0ea2fc231128bd48f3a87ca2792/How_sales_teams_use_Codex.jpg?w=3840&q=90&fm=webp)
+
+Watch ***How sales teams use Codex*** on-demand [**here**(opens in a new window)](https://academy.openai.com/home/clubs/work-users-ynjqu/videos/how-sales-teams-use-codex-recording-2026-06-10).
+
+**Note:** This webinar was recorded when these workflows lived in the former Codex app. You can now follow along using ChatGPT Work at chatgpt.com or in the ChatGPT desktop app.
+
+The ChatGPT Work **sales plugin** helps sales teams bring customer context into the work that moves deals forward. Sales teams can find high-priority accounts and signals, prepare for customer meetings, complete follow-ups, update customer records, build close plans, and review deals at risk using tools like Salesforce, HubSpot, Slack, Outreach, Clay, Rox, and Actively. Already have ChatGPT Work installed? Click [**here**(opens in a new window)](https://chatgpt.com/plugins/share/22ec24462a4a410bba1c56c099f6101c) to install the Sales plugin.
+
+Ready to try ChatGPT Work on real sales work? Check out our use cases [here.(opens in a new window)](https://learn.chatgpt.com/use-cases/collections/sales)
+
+For related tools and guidance, explore [ChatGPT solutions for sales teams](https://openai.com/business/solutions/sales/) and [the Salesforce integration](https://openai.com/business/plugins/salesforce/).
+
+## Continue learning with OpenAI Academy
+
+## Keep reading
+
+[View all](https://openai.com/news/)

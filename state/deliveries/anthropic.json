@@ -1,0 +1,235 @@
+{
+  "publisher": "anthropic",
+  "items": [
+    {
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "779abe288b1c01daf6b7",
+      "content_hash": "e7398f88516348459aedd5ebe823e104b60b210c29d98197c519fdc6fc62da07",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "21c1ce1eda763bf0a9ff",
+      "content_hash": "790f648c31c6fca34c1b6d6e3001dbf24de9a1c8986915341e3cc5eb05b2736c",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "0c8cda120d5678536a4a",
+      "content_hash": "db8178a49606017490c5d51b20d9cf204a79953044e4b8c35ca2f777c3c9606c",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "bc121fc85136463b8bfd",
+      "content_hash": "fc10b6ea2688e40889bd8664b85b1b3a251f6b5c19ec2b610989d25bcaa543e4",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/claude-electronics-design",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "0c77ff5e2b269a81b0d4",
+      "content_hash": "52f02fde9cb101bd41c16ea25283f4187dc95c9863a175b5171f8a7d3d8067c1",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/message-threads",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "b22d8c99fffc95fe1ddb",
+      "content_hash": "cd044544897b43fd2b6d925c140bfacef4c99c41d1406ff181ae687916c55d27",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/provable-inference",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "43862ef771dfba655e31",
+      "content_hash": "8c00ff2050a11820224c212aba75162950ca07f3024a55d8ac14a10d2b31be9e",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "49b5a8702a50f62ba5fd",
+      "content_hash": "aaacc369b42dec3f979e72a2721d769e9c32de9889b57ba6c072096979b31e7d",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "7951c5b8003d194fd80a",
+      "content_hash": "6b8331972da4c82f7d91c70da39a50085e71f022bdafc431504e9aca6b22f6a2",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "delivered_at": "2026-11-13T04:31:57.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "6f42239c080ae4968575",
+      "content_hash": "d14c080f5146cfb3f7f96578d232ce3c4e712e8543c73ac5f8039735c233a437",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "delivered_at": "2026-11-12T17:21:32.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "9e5e9682128d06c87f34",
+      "content_hash": "af8fb25cdd9e31f357a305f1c32a59ee9becd091a215a094ab0a7187f4fe3f1e",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+      "delivered_at": "2026-11-12T17:21:32.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "044e6af5229b55736c8e",
+      "content_hash": "4150fdfce355370a3ffa934418ed9382ee5d824100baba0c606305f97ad069b3",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
+      "delivered_at": "2026-11-12T17:21:32.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "8364a6f5d060be25da16",
+      "content_hash": "ef28f77fd2061459bd8cbe4cfb9923a204d227ba8a8f4f3352c651c8cb901d34",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "a989f1582084d0cf153c",
+      "content_hash": "472c1bd78ab1f1de670d886984fb94f07720f76df7f37823cd06552d45513e7d",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "f0247d2be6d23fda2798",
+      "content_hash": "835b5b6c4b855b15d76f4c35216eaec9c1cef2ba68fd7a3afe737ed288f2efa8",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "329d2b046e0b85f79ce8",
+      "content_hash": "94dd600ac4e349807c4428813143f2d1eaa813982b6edc0ba3591f4417f9d9bb",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "c3d1bbdfab443c537394",
+      "content_hash": "ef7a2c7aa6ca4184714e15651d6f791082056cdbafbb1492aa1d93d05cd2df36",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "001cd33c965241bc7333",
+      "content_hash": "8adedad76009fef10bb2b3aaa3506440a2aa94f582297c4d4940a2d1c62a07ec",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "19f8bc589a9b194da0da",
+      "content_hash": "e0950d6dc14dc06cd1c499b94ca8edc7b9a20582f8c51e28f0777a0dcfa917cb",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "39358eeccb703a6614c0",
+      "content_hash": "b882b094527e76238f0f0227f3767299acca7daf49887ed3b9874735007318b6",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "8a424d75a52656da5062",
+      "content_hash": "d5aeaa84401d38c3e30f9c96c0711c5637636a25040c0ee95aa5826c48d5a7fb",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "dcad83d827337ce853e7",
+      "content_hash": "772e15dce104a9fc4a97a0699304c1d70f2346422ab7e9e51880b1c1a677a293",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "delivered_at": "2026-11-12T17:08:53.000Z",
+      "thread_id": "01a1d06a-6853-7292-b842-6ac463ad536c",
+      "origin": "existing_thread_history",
+      "article_id": "e63c44ee253751eb72ae",
+      "content_hash": "96613e6284ae94ab32f23eb2cbb16189dd199aa5a599dbb1d48a26ede8faa3c6",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ea4c8c0811ff2652bca9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/lazy-ai",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:01+00:00",
+  "title": "Lazy AI speeds up internal software development for businesses who are adopting AI software with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/lazy-ai",
+  "description": "Lazy AI cut code needing multiple fixes 51%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f7b79fe79c890a7c5e8e65b03421dff8b56c8c2f646799fbc40476bfe5c1159b",
+  "word_count": 668,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/lazy-ai",
+  "last_checked_at": "2026-11-13T05:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:02+00:00",
+  "content_updated_at": "2026-11-13T05:13:02+00:00",
+  "path": "articles/anthropic/undated/ea4c8c0811ff2652bca9"
+}

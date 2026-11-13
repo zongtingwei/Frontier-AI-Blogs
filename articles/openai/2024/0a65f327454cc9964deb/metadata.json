@@ -1,0 +1,46 @@
+{
+  "id": "0a65f327454cc9964deb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/holiday-extras",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-28T21:37:22.994Z",
+  "title": "Holiday Extras",
+  "published_at": "2024-03-18",
+  "last_attempt_at": "2026-11-13T05:04:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/holiday-extras",
+  "description": "Holiday Extras rolls out ChatGPT Enterprise across every team, boosting productivity by 500 hours weekly.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f3244a4ae14784de2f428302166f5aa2455f72752cc78140effd64e99304f32a",
+  "word_count": 893,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/holiday-extras",
+  "last_checked_at": "2026-11-13T05:04:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:07+00:00",
+  "content_updated_at": "2026-11-13T05:04:07+00:00",
+  "path": "articles/openai/2024/0a65f327454cc9964deb",
+  "feed_published_at": "2024-03-18"
+}

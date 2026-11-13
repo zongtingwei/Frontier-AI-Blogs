@@ -1,0 +1,49 @@
+{
+  "id": "ae8c199b25ef4069d00e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:10:19.394Z",
+  "last_attempt_at": "2026-11-13T05:15:51+00:00",
+  "title": "Download the Gartner ® Magic Quadrant™ for Enterprise AI Assistants",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader",
+  "description": "Read the 2026 Gartner Magic Quadrant for Enterprise AI Assistants and explore how ChatGPT Work helps teams turn company context into finished work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ed5ff239a8fb25106c95e8c8ee5bc9c9202f23e491fc2ed7caf22f294d89245a",
+  "word_count": 254,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader",
+  "last_checked_at": "2026-11-13T05:15:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:55+00:00",
+  "content_updated_at": "2026-11-13T05:15:55+00:00",
+  "path": "articles/openai/undated/ae8c199b25ef4069d00e"
+}

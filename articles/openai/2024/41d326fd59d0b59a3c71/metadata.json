@@ -1,0 +1,52 @@
+{
+  "id": "41d326fd59d0b59a3c71",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-academy",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:42:57.716Z",
+  "last_attempt_at": "2026-11-13T05:19:18+00:00",
+  "title": "Introducing the OpenAI Academy",
+  "published_at": "2024-09-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-academy",
+  "description": "New initiative will fuel innovation by investing in developers and organizations leveraging AI, starting in low- and middle-income countries.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/o1-system-card.pdf",
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/openai/MMMLU"
+  ],
+  "language": "en-US",
+  "content_hash": "f246ddf93373f48d881d0345f0a3f60cec21faa6ebf4c0e5574ca7f2d629a6f1",
+  "word_count": 512,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-academy",
+  "last_checked_at": "2026-11-13T05:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:27+00:00",
+  "content_updated_at": "2026-11-13T05:06:27+00:00",
+  "path": "articles/openai/2024/41d326fd59d0b59a3c71",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

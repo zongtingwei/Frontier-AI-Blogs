@@ -1,0 +1,51 @@
+{
+  "id": "f3fa4bc0e5def4830999",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/developing-computer-use",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:22:05.000Z",
+  "last_attempt_at": "2026-11-13T05:13:25+00:00",
+  "title": "Developing a computer use model",
+  "published_at": "2024-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/developing-computer-use",
+  "description": "Developing a computer use model",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/anthropic-quickstarts/tree/main/computer-use-demo"
+  ],
+  "language": "en",
+  "content_hash": "1226fbb34d2b6be8f6db2085905196786d821e567eaaa909900a8377f9207513",
+  "word_count": 1368,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/developing-computer-use",
+  "last_checked_at": "2026-11-13T05:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:27+00:00",
+  "content_updated_at": "2026-11-13T05:13:27+00:00",
+  "path": "articles/anthropic/2024/f3fa4bc0e5def4830999"
+}

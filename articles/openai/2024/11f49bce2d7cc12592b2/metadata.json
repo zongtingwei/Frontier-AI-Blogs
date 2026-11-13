@@ -1,0 +1,47 @@
+{
+  "id": "11f49bce2d7cc12592b2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/paf",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:11:18.405Z",
+  "title": "Paf’s engineering team creates 85 custom GPTs to surge developer productivity",
+  "published_at": "2024-06-18",
+  "last_attempt_at": "2026-11-13T05:04:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/paf",
+  "description": "Paf adopted ChatGPT Enterprise across its entire company, with engineers using custom GPTs on a daily basis to speed up routine development tasks. Paf also integrated ChatGPT Enterprise into the grit:lab coding academy (gritlab.ax), training the next generation of software developers using an AI-augmented, systems-architecture mindset from day one. In addition to the wide range of use cases for developers and grit:lab students, 70% of Paf employees actively use ChatGPT Enterprise, spanning business teams like finance, HR, marketing, and customer support. ",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0af0bd5eec3b873bfe9d5d58563acea21a09b4ebe4ac0b824f36e03c6e04d2cc",
+  "word_count": 902,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/paf",
+  "last_checked_at": "2026-11-13T05:04:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:26+00:00",
+  "content_updated_at": "2026-11-13T05:04:26+00:00",
+  "path": "articles/openai/2024/11f49bce2d7cc12592b2",
+  "feed_published_at": "2024-06-18"
+}

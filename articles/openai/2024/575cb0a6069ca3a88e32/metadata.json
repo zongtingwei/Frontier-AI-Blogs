@@ -1,0 +1,47 @@
+{
+  "id": "575cb0a6069ca3a88e32",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:23:54.590Z",
+  "title": "Finding GPT‑4’s mistakes with GPT‑4",
+  "published_at": "2024-06-27",
+  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
+  "description": "CriticGPT, a model based on GPT-4, writes critiques of ChatGPT responses to help human trainers spot mistakes during RLHF",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2407.00215",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ac291345f6d448ca374d881f9012b8fc3a6af18857f1be319573235d300d2b72",
+  "word_count": 809,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
+  "last_checked_at": "2026-11-13T05:07:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:19+00:00",
+  "content_updated_at": "2026-11-13T05:07:19+00:00",
+  "path": "articles/openai/2024/575cb0a6069ca3a88e32",
+  "feed_published_at": "2024-06-27"
+}

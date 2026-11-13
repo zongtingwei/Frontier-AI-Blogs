@@ -1,0 +1,39 @@
+{
+  "id": "a32f47107a40f3dce2fd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-welcomes-cfo-cpo",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T21:40:16.765Z",
+  "title": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)",
+  "published_at": "2024-06-10",
+  "last_attempt_at": "2026-11-13T05:10:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-welcomes-cfo-cpo",
+  "description": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "fc5a96f9af10325b5625e350021b5a7d7a6efa930c8c3ba983ca548492e138ab",
+  "word_count": 420,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-welcomes-cfo-cpo",
+  "last_checked_at": "2026-11-13T05:10:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:18+00:00",
+  "content_updated_at": "2026-11-13T05:10:18+00:00",
+  "path": "articles/openai/2024/a32f47107a40f3dce2fd",
+  "feed_published_at": "2024-06-10"
+}

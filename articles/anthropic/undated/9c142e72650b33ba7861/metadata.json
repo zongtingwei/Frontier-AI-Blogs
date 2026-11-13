@@ -1,0 +1,63 @@
+{
+  "id": "9c142e72650b33ba7861",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/march-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - March 2024",
+  "last_attempt_at": "2026-11-13T05:09:59+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/march-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2202.05262",
+    "https://arxiv.org/abs/2210.10749",
+    "https://arxiv.org/abs/2210.13382",
+    "https://arxiv.org/abs/2211.00593",
+    "https://arxiv.org/abs/2304.14767",
+    "https://arxiv.org/abs/2305.00586",
+    "https://arxiv.org/abs/2307.15771",
+    "https://arxiv.org/abs/2309.08600",
+    "https://arxiv.org/abs/2309.16042",
+    "https://arxiv.org/abs/2310.04625",
+    "https://arxiv.org/abs/2310.10348",
+    "https://arxiv.org/abs/2402.07321",
+    "https://arxiv.org/abs/2402.09268",
+    "https://arxiv.org/abs/2402.12201",
+    "https://arxiv.org/abs/2402.15390",
+    "https://arxiv.org/abs/2403.00745"
+  ],
+  "language": "en",
+  "content_hash": "b30e8b2cc102401b08aec4a6a45ebe1fc0f5d07b5d4ec170ceb4c38892db6427",
+  "word_count": 3039,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/march-update/index.html",
+  "last_checked_at": "2026-11-13T05:10:00+00:00",
+  "last_error": null,
+  "etag": "W/\"cecd1567f3353db361f9d38d8c57fbf9\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:35 GMT",
+  "first_archived_at": "2026-11-13T05:10:00+00:00",
+  "content_updated_at": "2026-11-13T05:10:00+00:00",
+  "path": "articles/anthropic/undated/9c142e72650b33ba7861",
+  "feed_updated_at": "2024-03-21T00:00:00+00:00"
+}

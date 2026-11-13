@@ -1,0 +1,54 @@
+{
+  "id": "20e34cbfb714919ccbb0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-for-almost-everything",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:13.698Z",
+  "title": "Codex for (almost) everything",
+  "published_at": "2026-04-16",
+  "last_attempt_at": "2026-11-13T05:15:04+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/20e34cbfb714919ccbb0",
+  "feed_published_at": "2026-04-16",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-for-almost-everything",
+  "description": "The updated Codex app for macOS and Windows adds computer use, in-app browsing, image generation, memory, and plugins to accelerate developer workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-16",
+  "content_hash": "9c38e8aac35b4c42a0b767aad3bbab3afb1e63e5786eeca8bab97524810ece6a",
+  "word_count": 784,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-for-almost-everything",
+  "last_checked_at": "2026-11-13T05:15:08+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:08+00:00",
+  "content_updated_at": "2026-11-13T05:15:08+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "add96b07db001d000e95",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/bito",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:38+00:00",
+  "title": "Bito powers agentic AI tools for software development with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/bito",
+  "description": "Bito cut pull request cycles 89%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ef6b30cb5d262fff8b9f656a6b2636fa834b87a462c5d1a148cd6b61f6c35029",
+  "word_count": 828,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/bito",
+  "last_checked_at": "2026-11-13T05:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:39+00:00",
+  "content_updated_at": "2026-11-13T05:10:39+00:00",
+  "path": "articles/anthropic/undated/add96b07db001d000e95"
+}

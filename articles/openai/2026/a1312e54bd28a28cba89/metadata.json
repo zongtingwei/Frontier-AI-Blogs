@@ -1,0 +1,53 @@
+{
+  "id": "a1312e54bd28a28cba89",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:12:12.876Z",
+  "title": "Helping ChatGPT better recognize context in sensitive conversations",
+  "published_at": "2026-05-14",
+  "last_attempt_at": "2026-11-13T05:15:46+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/a1312e54bd28a28cba89",
+  "feed_published_at": "2026-05-14",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations",
+  "description": "Learn how new ChatGPT safety updates improve context awareness in sensitive conversations, helping detect risk over time and respond more safely.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-14",
+  "content_hash": "8770edcacf59a4dc350ee7119c436248f448647ef8901f9d4873d1872673cd68",
+  "word_count": 1030,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations",
+  "last_checked_at": "2026-11-13T05:15:49+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:49+00:00",
+  "content_updated_at": "2026-11-13T05:15:49+00:00"
+}

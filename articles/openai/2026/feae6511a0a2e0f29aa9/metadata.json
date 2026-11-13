@@ -1,0 +1,51 @@
+{
+  "id": "feae6511a0a2e0f29aa9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/first-proof-submissions",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:10:56.915Z",
+  "title": "Our First Proof submissions",
+  "published_at": "2026-02-20",
+  "last_attempt_at": "2026-11-13T05:13:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/first-proof-submissions",
+  "description": "We share our AI model’s proof attempts for the First Proof math challenge, testing research-grade reasoning on expert-level problems.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/26177a73-3b75-4828-8c91-e8f1cf27aaa0/oai_first_proof.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "cf8e643ef5b23c71ba945d2c8ef4c55b6e17d34043b9a5fac65041790757e07f",
+  "word_count": 751,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/first-proof-submissions",
+  "last_checked_at": "2026-11-13T05:13:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:50+00:00",
+  "content_updated_at": "2026-11-13T05:13:50+00:00",
+  "path": "articles/openai/2026/feae6511a0a2e0f29aa9",
+  "feed_published_at": "2026-02-20"
+}

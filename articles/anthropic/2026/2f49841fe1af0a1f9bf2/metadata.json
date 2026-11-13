@@ -1,0 +1,54 @@
+{
+  "id": "2f49841fe1af0a1f9bf2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/skills-explained",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:35+00:00",
+  "title": "Skills explained: How Skills compares to prompts, Projects, MCP, and subagents ",
+  "published_at": "2026-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/skills-explained",
+  "description": "Skills are an increasingly powerful tool for creating custom AI workflows and agents, but where do they fit in the Claude stack? We explain what tool to use when - and how they all work together.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/skills",
+    "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines"
+  ],
+  "language": "en",
+  "content_hash": "ab698ade3bf5691dd54af5195cb5a822f7b0e430f1e74ca9feaff32b1e388f09",
+  "word_count": 2751,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "document",
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/skills-explained",
+  "last_checked_at": "2026-11-13T05:05:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:37+00:00",
+  "content_updated_at": "2026-11-13T05:05:37+00:00",
+  "path": "articles/anthropic/2026/2f49841fe1af0a1f9bf2"
+}

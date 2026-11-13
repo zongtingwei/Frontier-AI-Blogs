@@ -1,0 +1,60 @@
+{
+  "id": "1c9b44953320e0b2e76c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:33.957Z",
+  "title": "Strengthening societal resilience with Rosalind Biodefense",
+  "published_at": "2026-05-29",
+  "last_attempt_at": "2026-11-13T05:15:02+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/1c9b44953320e0b2e76c",
+  "feed_published_at": "2026-05-29",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
+  "description": "OpenAI launches Rosalind Biodefense, expanding trusted access to GPT-Rosalind for vetted developers and U.S. government partners advancing biodefense, public health, and pandemic preparedness through frontier AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-29",
+  "content_hash": "31237cb5fe3e10ac2f8dda3408ffaf75f9c0bd08aac16ad81994a0e86fb13d4e",
+  "word_count": 1236,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "protein",
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
+  "last_checked_at": "2026-11-13T05:15:06+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:06+00:00",
+  "content_updated_at": "2026-11-13T05:15:06+00:00"
+}

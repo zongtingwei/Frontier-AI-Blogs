@@ -1,0 +1,49 @@
+{
+  "id": "d7d85a7e9e59476d9d9d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/elections-ai-2024",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:12:42.000Z",
+  "last_attempt_at": "2026-11-13T05:12:14+00:00",
+  "title": "Elections and AI in 2024: Observations and learnings",
+  "published_at": "2024-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/elections-ai-2024",
+  "description": "Lessons and observations from generative AI in the first major election year since Claude has been available.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "db4e3d5ae2eca86f99a069a988166b90c0c3e5f5969f4e9b01b11e01878f6a1f",
+  "word_count": 759,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/elections-ai-2024",
+  "last_checked_at": "2026-11-13T05:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:15+00:00",
+  "content_updated_at": "2026-11-13T05:12:15+00:00",
+  "path": "articles/anthropic/2024/d7d85a7e9e59476d9d9d"
+}

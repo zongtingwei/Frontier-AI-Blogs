@@ -1,0 +1,50 @@
+{
+  "id": "c4aa44bd800790555be1",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2026/june-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates – June 2026",
+  "last_attempt_at": "2026-11-13T05:11:34+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/june-update/index.html",
+  "description": "A short update on turn-averaged sparse autoencoders.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2606.28548",
+    "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf"
+  ],
+  "language": "en",
+  "content_hash": "416c63da6556bd1c7af00efdba0c1435e4fc291fee993e13629017bed6ad44bf",
+  "word_count": 751,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2026/june-update/index.html",
+  "last_checked_at": "2026-11-13T05:11:35+00:00",
+  "last_error": null,
+  "etag": "W/\"97c72dd723b4da3494aeb4afbd27ebf0\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:35:00 GMT",
+  "first_archived_at": "2026-11-13T05:11:35+00:00",
+  "content_updated_at": "2026-11-13T05:11:35+00:00",
+  "path": "articles/anthropic/undated/c4aa44bd800790555be1",
+  "feed_updated_at": "2026-06-30T00:00:00+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "1667df8c425045fb8a67",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-first-hire-small-business",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:58.767Z",
+  "title": "AI is becoming a first hire for small businesses",
+  "published_at": "2026-05-25",
+  "last_attempt_at": "2026-11-13T05:04:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-first-hire-small-business",
+  "description": "New research shows how 4 million Americans use ChatGPT to start, run, and grow small businesses, lowering the cost of entrepreneurship with AI.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/32153121-f87f-4320-a725-9c94ee8d9b30/empowering-entrepreneurship-in-chatgpt-report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b1f7e89a1950cf37d775b2790a0e0a134d9b751946241ddd3db29004904fb073",
+  "word_count": 673,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-first-hire-small-business",
+  "last_checked_at": "2026-11-13T05:04:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:35+00:00",
+  "content_updated_at": "2026-11-13T05:04:35+00:00",
+  "path": "articles/openai/2026/1667df8c425045fb8a67",
+  "feed_published_at": "2026-05-25"
+}

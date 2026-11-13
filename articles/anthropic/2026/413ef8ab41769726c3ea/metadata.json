@@ -1,0 +1,59 @@
+{
+  "id": "413ef8ab41769726c3ea",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/rare-disease-research-grants",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:19:07.000Z",
+  "last_attempt_at": "2026-11-13T05:06:22+00:00",
+  "title": "Apply for Anthropic’s AI for Science rare disease research grants",
+  "published_at": "2026-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/rare-disease-research-grants",
+  "description": "Researchers can apply for up to $50,000 in Claude credits over six months to study rare genetic diseases as part of Anthropic's AI for Science program.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/monarch-initiative/dismech"
+  ],
+  "language": "en",
+  "content_hash": "e7c64bca4bc611bffd7fdb24030a2c38829adaa9aaef76437d9ceaa7cafbf5d5",
+  "word_count": 1506,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug development",
+      "genomics",
+      "clinical",
+      "biological data"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/rare-disease-research-grants",
+  "last_checked_at": "2026-11-13T05:06:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:23+00:00",
+  "content_updated_at": "2026-11-13T05:06:23+00:00",
+  "path": "articles/anthropic/2026/413ef8ab41769726c3ea"
+}

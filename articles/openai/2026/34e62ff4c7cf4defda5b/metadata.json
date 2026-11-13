@@ -1,0 +1,56 @@
+{
+  "id": "34e62ff4c7cf4defda5b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:34.845Z",
+  "title": "The Hugging Face incident and the road ahead",
+  "published_at": "2026-08-26",
+  "last_attempt_at": "2026-11-13T05:05:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+  "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "44af38163d438f4b8604ea7c42b4f234feec24acb0ddd7450298b459ebcd1a66",
+  "word_count": 4336,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "powerpoint"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+  "last_checked_at": "2026-11-13T05:05:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:55+00:00",
+  "content_updated_at": "2026-11-13T05:05:55+00:00",
+  "path": "articles/openai/2026/34e62ff4c7cf4defda5b",
+  "feed_published_at": "2026-08-26"
+}

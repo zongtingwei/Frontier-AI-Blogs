@@ -1,0 +1,54 @@
+{
+  "id": "64510e405cf637dde150",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/skills-shell-tips",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Shell + Skills + Compaction: Tips for long-running agents that do real work",
+  "last_attempt_at": "2026-11-13T05:19:38+00:00",
+  "published_at": "2026-02-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/skills-shell-tips",
+  "description": "Practical patterns for building with skills, hosted shell, and server-side compaction in the Responses API.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "480f3d1becc4e98a2ad9c375b7bc0ccdf8740924f4669a5f6c9433167a645ed5",
+  "word_count": 1759,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "workflow",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/skills-shell-tips",
+  "last_checked_at": "2026-11-13T05:19:42+00:00",
+  "last_error": null,
+  "etag": "W/\"25f22bf6fd4f194c3e94e7ba6c5ea012\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:14:19 GMT",
+  "first_archived_at": "2026-11-13T05:07:51+00:00",
+  "content_updated_at": "2026-11-13T05:07:51+00:00",
+  "path": "articles/openai/2026/64510e405cf637dde150",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

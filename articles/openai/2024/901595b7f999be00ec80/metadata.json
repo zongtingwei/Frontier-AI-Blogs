@@ -1,0 +1,49 @@
+{
+  "id": "901595b7f999be00ec80",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gedi",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-29T00:25:46.888Z",
+  "title": "OpenAI and GEDI partner for Italian news content",
+  "published_at": "2024-09-26",
+  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gedi",
+  "description": "OpenAI and GEDI announce strategic partnership to bring Italian-language news content to ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2614f98b188de30bd8705c61be28fd317390d1b407db8a34c50a38b833874a7c",
+  "word_count": 312,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gedi",
+  "last_checked_at": "2026-11-13T05:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:33+00:00",
+  "content_updated_at": "2026-11-13T05:09:33+00:00",
+  "path": "articles/openai/2024/901595b7f999be00ec80",
+  "feed_published_at": "2024-09-26"
+}

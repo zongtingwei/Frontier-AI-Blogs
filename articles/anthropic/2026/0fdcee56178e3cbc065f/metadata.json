@@ -1,0 +1,53 @@
+{
+  "id": "0fdcee56178e3cbc065f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:46.000Z",
+  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "title": "How AI assistance impacts the formation of coding skills",
+  "published_at": "2026-01-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+  "description": "A randomized trial with 52 developers found AI assistance lowered comprehension scores, except when used for explanations rather than delegation.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2302.06590",
+    "https://arxiv.org/abs/2507.09089",
+    "https://arxiv.org/abs/2601.20245",
+    "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf"
+  ],
+  "language": "en",
+  "content_hash": "660e95388f314495626951144414dc3634888017c33ffa4bb3f00e1375137614",
+  "word_count": 2184,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+  "last_checked_at": "2026-11-13T05:04:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:18+00:00",
+  "content_updated_at": "2026-11-13T05:04:18+00:00",
+  "path": "articles/anthropic/2026/0fdcee56178e3cbc065f"
+}

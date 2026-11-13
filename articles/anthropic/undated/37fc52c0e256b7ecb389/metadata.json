@@ -1,0 +1,49 @@
+{
+  "id": "37fc52c0e256b7ecb389",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/august-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - August 2025",
+  "last_attempt_at": "2026-11-13T05:05:58+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/august-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "005bf1d85698da0e3ac33ce3641a6fbfa10e721e73e80fa6964a6a3ca0bad71f",
+  "word_count": 877,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "post-training",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/august-update/index.html",
+  "last_checked_at": "2026-11-13T05:05:59+00:00",
+  "last_error": null,
+  "etag": "W/\"ef79ebaf4d57e0d56cc1c66d15660892\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:46 GMT",
+  "first_archived_at": "2026-11-13T05:05:59+00:00",
+  "content_updated_at": "2026-11-13T05:05:59+00:00",
+  "path": "articles/anthropic/undated/37fc52c0e256b7ecb389",
+  "feed_updated_at": "2025-08-28T00:00:00+00:00"
+}

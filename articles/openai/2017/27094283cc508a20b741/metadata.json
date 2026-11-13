@@ -1,0 +1,40 @@
+{
+  "id": "27094283cc508a20b741",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/teacher-student-curriculum-learning",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T02:50:14.208Z",
+  "title": "Teacher–student curriculum learning",
+  "published_at": "2017-07-01",
+  "last_attempt_at": "2026-11-13T05:05:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/teacher-student-curriculum-learning",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1707.00183",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "542771e423b475daf84ff0f6ecca984b2cb750c01277681c94cc73be571a4bd0",
+  "word_count": 172,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/teacher-student-curriculum-learning",
+  "last_checked_at": "2026-11-13T05:05:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:16+00:00",
+  "content_updated_at": "2026-11-13T05:05:16+00:00",
+  "path": "articles/openai/2017/27094283cc508a20b741",
+  "feed_published_at": "2017-07-01"
+}

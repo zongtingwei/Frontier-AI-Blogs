@@ -1,0 +1,56 @@
+{
+  "id": "4307222bc7e5f2e47115",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-sonnet-5",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:02:58.000Z",
+  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "title": "Introducing Claude Sonnet 5",
+  "published_at": "2026-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-sonnet-5",
+  "description": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2504.12516",
+    "https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "4f4fd8383873d88a5b22b21725ebd6296ff1c5bb0400d751f66a894c039fb0df",
+  "word_count": 1092,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark"
+    ],
+    "productivity": [
+      "enterprise",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-sonnet-5",
+  "last_checked_at": "2026-11-13T05:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:30+00:00",
+  "content_updated_at": "2026-11-13T05:06:30+00:00",
+  "path": "articles/anthropic/2026/4307222bc7e5f2e47115"
+}

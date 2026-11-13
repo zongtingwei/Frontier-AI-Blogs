@@ -1,0 +1,46 @@
+{
+  "id": "621a51d04d384ebd1a71",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/semgrep",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:44+00:00",
+  "title": "How Semgrep delivers AI-powered code security with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/semgrep",
+  "description": "Semgrep cut false-positive security alerts 20%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "83bb64dc6405bc4d667314a3d30403dbf5270f81760af63910bc42f9f6e222d1",
+  "word_count": 1212,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/semgrep",
+  "last_checked_at": "2026-11-13T05:07:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:45+00:00",
+  "content_updated_at": "2026-11-13T05:07:45+00:00",
+  "path": "articles/anthropic/undated/621a51d04d384ebd1a71"
+}

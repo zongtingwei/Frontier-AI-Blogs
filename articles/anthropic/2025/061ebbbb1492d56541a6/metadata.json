@@ -1,0 +1,58 @@
+{
+  "id": "061ebbbb1492d56541a6",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/project-vend-1",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:34.000Z",
+  "last_attempt_at": "2026-11-13T05:03:53+00:00",
+  "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
+  "published_at": "2025-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/project-vend-1",
+  "description": "We let Claude run a small shop in the Anthropic office. Here's what happened.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2502.15840",
+    "https://arxiv.org/abs/2503.14499",
+    "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+  ],
+  "language": "en",
+  "content_hash": "06fbc3c12234e85a8d418d1c6ad9650919e71f4e5b0ecf52b0872b85b4645f6f",
+  "word_count": 2371,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/project-vend-1",
+  "last_checked_at": "2026-11-13T05:03:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:54+00:00",
+  "content_updated_at": "2026-11-13T05:03:54+00:00",
+  "path": "articles/anthropic/2025/061ebbbb1492d56541a6"
+}

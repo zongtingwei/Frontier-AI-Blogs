@@ -1,0 +1,55 @@
+{
+  "id": "feff5c589b8ce53b1458",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:10:15.897Z",
+  "title": "A practical guide to building with GPT‑5",
+  "published_at": "2026-01-15",
+  "feed_published_at": "2026-01-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:16:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
+  "description": "A practical guide for startups on migrating to the Responses API, designing agents, tuning prompts, steering GPT-5 models, and building reliable AI workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/completions-responses-migration-pack"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-01-15",
+  "content_hash": "48e47e1beb7ab1d5f97a51910e48a0accf80148f8466a728633845620fcb2c1a",
+  "word_count": 1228,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
+  "last_checked_at": "2026-11-13T05:16:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:20+00:00",
+  "content_updated_at": "2026-11-13T05:16:20+00:00",
+  "path": "articles/openai/2026/feff5c589b8ce53b1458"
+}

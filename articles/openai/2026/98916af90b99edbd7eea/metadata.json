@@ -1,0 +1,39 @@
+{
+  "id": "98916af90b99edbd7eea",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-submits-confidential-s-1",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:37.389Z",
+  "title": "Confidential submission of draft S-1 to the SEC",
+  "published_at": "2026-06-08",
+  "last_attempt_at": "2026-11-13T05:09:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-submits-confidential-s-1",
+  "description": "OpenAI confirms a confidential S-1 submission to the SEC and has not yet determined timing for further action.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1216fdd7d88c9738dc7b73753f7f8f45d291a38476699f51bc817fc161721838",
+  "word_count": 144,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-submits-confidential-s-1",
+  "last_checked_at": "2026-11-13T05:09:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:53+00:00",
+  "content_updated_at": "2026-11-13T05:09:53+00:00",
+  "path": "articles/openai/2026/98916af90b99edbd7eea",
+  "feed_published_at": "2026-06-08"
+}

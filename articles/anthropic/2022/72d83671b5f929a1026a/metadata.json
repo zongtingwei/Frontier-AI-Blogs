@@ -1,0 +1,41 @@
+{
+  "id": "72d83671b5f929a1026a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:08:24+00:00",
+  "title": "Measuring progress on scalable oversight for large language models",
+  "published_at": "2022-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
+  "description": "Humans working with an unreliable LLM assistant outperformed both the model alone and unaided humans on challenging question answering.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2211.03540"
+  ],
+  "language": "en",
+  "content_hash": "582d3fe415d818dce03423ce2606588118794272f98297244d5294ba582db242",
+  "word_count": 200,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
+  "last_checked_at": "2026-11-13T05:08:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:25+00:00",
+  "content_updated_at": "2026-11-13T05:08:25+00:00",
+  "path": "articles/anthropic/2022/72d83671b5f929a1026a"
+}

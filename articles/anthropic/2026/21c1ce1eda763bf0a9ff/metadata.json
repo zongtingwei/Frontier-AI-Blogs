@@ -1,0 +1,58 @@
+{
+  "id": "21c1ce1eda763bf0a9ff",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+  "last_attempt_at": "2026-11-13T05:05:01+00:00",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+  "description": "Here's Opus 5.5 compares with Anthropic's other models for daily work.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aleksandra Todorova"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "790f648c31c6fca34c1b6d6e3001dbf24de9a1c8986915341e3cc5eb05b2736c",
+  "word_count": 2076,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "powerpoint",
+      "presentation",
+      "document",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+  "last_checked_at": "2026-11-13T05:05:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:03+00:00",
+  "content_updated_at": "2026-11-13T05:05:03+00:00",
+  "path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff"
+}

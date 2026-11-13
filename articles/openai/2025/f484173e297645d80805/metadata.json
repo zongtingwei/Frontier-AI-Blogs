@@ -1,0 +1,57 @@
+{
+  "id": "f484173e297645d80805",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/accelerating-science-gpt-5",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:45.349Z",
+  "title": "Early experiments in accelerating science with GPT‑5",
+  "published_at": "2025-11-20",
+  "last_attempt_at": "2026-11-13T05:13:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/accelerating-science-gpt-5",
+  "description": "OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science. Explore how AI and researchers collaborate to generate proofs, uncover new insights, and reshape the pace of discovery.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2503.10138",
+    "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "41600ef544df2699f5283f50f24d5c13f16326cba574631de59b01ad5130d694",
+  "word_count": 1186,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow"
+    ],
+    "life-sciences": [
+      "protein"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/accelerating-science-gpt-5",
+  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:29+00:00",
+  "content_updated_at": "2026-11-13T05:13:29+00:00",
+  "path": "articles/openai/2025/f484173e297645d80805",
+  "feed_published_at": "2025-11-20"
+}

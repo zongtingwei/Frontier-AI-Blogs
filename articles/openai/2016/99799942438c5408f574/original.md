@@ -1,0 +1,29 @@
+# Concrete AI safety problems
+
+Source: https://openai.com/index/concrete-ai-safety-problems
+
+![Concrete AI Safety Problems](https://images.ctfassets.net/kftzwdyauwt9/0aff0ce5-9c07-4b0a-4c54e76f57b4/89443b196e0c2d6f3c83d1efec8dfdfe/image_144.png?w=3840&q=90&fm=webp)
+
+We (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, [Concrete Problems in AI Safety(opens in a new window)](https://arxiv.org/abs/1606.06565). The paper explores many research problems around ensuring that modern machine learning systems operate as intended.
+
+We (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, [Concrete Problems in AI Safety(opens in a new window)](https://arxiv.org/abs/1606.06565). The paper explores many research problems around ensuring that modern machine learning systems operate as intended. (The problems are very practical, and we’ve already seen some being integrated into [OpenAI Gym(opens in a new window)](https://gym.openai.com/envs#safety).)
+
+Advancing AI requires making AI systems smarter, but it also requires preventing accidents—that is, ensuring that AI systems do what people actually want them to do. There’s been an increasing focus on [safety research(opens in a new window)](http://futureoflife.org/background/benefits-risks-of-artificial-intelligence/) from the machine learning community, such as a recent [paper(opens in a new window)](https://intelligence.org/files/Interruptibility.pdf) from [DeepMind(opens in a new window)](https://deepmind.com/) and [FHI(opens in a new window)](https://www.fhi.ox.ac.uk/). Still, many machine learning researchers have wondered just how much safety research can be done today.
+
+The authors discuss five areas:
+
+- **Safe exploration**. *Can reinforcement learning*(opens in a new window)*(RL) agents learn about their environment without executing catastrophic actions?* For example, can an RL agent learn to navigate an environment without ever falling off a ledge?
+- **Robustness to distributional shift**. *Can machine learning systems be robust to changes in the data distribution, or at least fail gracefully?* For example, can we build [image classifiers(opens in a new window)](https://www.tensorflow.org/versions/r0.9/tutorials/deep_cnn/index.html) that indicate appropriate uncertainty when shown new kinds of images, instead of confidently trying to use its [potentially inapplicable(opens in a new window)](http://arxiv.org/abs/1412.6572) learned model?
+- **Avoiding negative side effects**. *Can we transform an RL agent’s reward function*(opens in a new window)*to avoid undesired effects on the environment?* For example, can we build a robot that will move an object while avoiding knocking anything over or breaking anything, without manually programming a separate penalty for each possible bad behavior?
+- **Avoiding “reward hacking” and “wireheading**(opens in a new window)**”**. *Can we prevent agents from “gaming” their reward functions, such as by distorting their observations?* For example, can we train an RL agent to minimize the number of dirty surfaces in a building, without causing it to avoid looking for dirty surfaces or to create new dirty surfaces to clean up?
+- **Scalable oversight**. *Can RL agents efficiently achieve goals for which feedback is very expensive?* For example, can we build an agent that tries to clean a room in the way the user would be happiest with, even though feedback from the user is very rare and we have to use cheap approximations (like the presence of visible dirt) during training? The divergence between cheap approximations and what we actually care about is an important source of accident risk.
+
+Many of the problems are not new, but the paper explores them in the context of cutting-edge systems. We hope they’ll inspire more people to work on AI safety research, whether [at OpenAI](https://openai.com/careers/) or elsewhere.
+
+We’re particularly excited to have participated in this paper as a cross-institutional collaboration. We think that broad AI safety collaborations will enable everyone to build better machine learning systems. [Let us know(opens in a new window)](https://gitter.im/openai/research) if you have a future paper you’d like to collaborate on!
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

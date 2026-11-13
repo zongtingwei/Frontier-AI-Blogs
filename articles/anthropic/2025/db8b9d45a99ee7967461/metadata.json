@@ -1,0 +1,52 @@
+{
+  "id": "db8b9d45a99ee7967461",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/cognizant-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:03:10.000Z",
+  "last_attempt_at": "2026-11-13T05:12:20+00:00",
+  "title": "Cognizant will make Claude available to 350,000 employees, accelerating enterprise AI adoption and internal transformation",
+  "published_at": "2025-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/cognizant-partnership",
+  "description": "Cognizant will deploy Claude across its global workforce to accelerate enterprise AI adoption, legacy modernization, and agent orchestration.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "bf71687bf2e684425252a851ceb84aa14c3e8e5d11cd7e17944eeabaaa02eb9a",
+  "word_count": 550,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/cognizant-partnership",
+  "last_checked_at": "2026-11-13T05:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:20+00:00",
+  "content_updated_at": "2026-11-13T05:12:20+00:00",
+  "path": "articles/anthropic/2025/db8b9d45a99ee7967461"
+}

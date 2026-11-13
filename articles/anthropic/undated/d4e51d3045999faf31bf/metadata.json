@@ -1,0 +1,57 @@
+{
+  "id": "d4e51d3045999faf31bf",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/bluenote",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:08+00:00",
+  "title": "Bluenote powers intelligent agents for life sciences with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/bluenote",
+  "description": "Bluenote accelerates regulatory docs 50-75%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "44ffe214fa9cd97cc37337031e1f516ca18053bbce4f2d9f4af98c0ddf1f0723",
+  "word_count": 1160,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug development",
+      "life sciences",
+      "biomedical",
+      "clinical",
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/bluenote",
+  "last_checked_at": "2026-11-13T05:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:09+00:00",
+  "content_updated_at": "2026-11-13T05:12:09+00:00",
+  "path": "articles/anthropic/undated/d4e51d3045999faf31bf"
+}

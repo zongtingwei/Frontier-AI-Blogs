@@ -1,0 +1,58 @@
+{
+  "id": "d5d36adbb328c2b54918",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/evolution-strategies",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T02:59:35.490Z",
+  "title": "Evolution strategies as a scalable alternative to reinforcement learning",
+  "published_at": "2017-03-24",
+  "last_attempt_at": "2026-11-13T05:12:10+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/evolution-strategies",
+  "description": "We’ve discovered that evolution strategies (ES), an optimization technique that’s been known for decades, rivals the performance of standard reinforcement learning (RL) techniques on modern RL benchmarks (e.g. Atari/MuJoCo), while overcoming many of RL’s inconveniences.",
+  "author": null,
+  "resources": [
+    "http://www-anw.cs.umass.edu/~barto/courses/cs687/williams92simple.pdf",
+    "http://www.jmlr.org/papers/volume15/wierstra14a/wierstra14a.pdf",
+    "https://arxiv.org/abs/1312.5602",
+    "https://arxiv.org/abs/1404.7828",
+    "https://arxiv.org/abs/1502.05477",
+    "https://arxiv.org/abs/1606.02580",
+    "https://arxiv.org/abs/1606.03498",
+    "https://arxiv.org/abs/1609.09106",
+    "https://arxiv.org/abs/1703.01041",
+    "https://arxiv.org/abs/1703.03864",
+    "https://gist.github.com/karpathy/77fbb6a8dac5395f1b73e7a89300318d",
+    "https://github.com/openai",
+    "https://github.com/openai/evolution-strategies-starter"
+  ],
+  "language": "en-US",
+  "content_hash": "15b8758c80558a44ba352e0f10b1258edbad22d7a6c2dff6370a08c0809a784e",
+  "word_count": 2866,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/evolution-strategies",
+  "last_checked_at": "2026-11-13T05:12:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:13+00:00",
+  "content_updated_at": "2026-11-13T05:12:13+00:00",
+  "path": "articles/openai/2017/d5d36adbb328c2b54918",
+  "feed_published_at": "2017-03-24"
+}

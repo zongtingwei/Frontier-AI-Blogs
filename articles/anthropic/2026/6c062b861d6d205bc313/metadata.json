@@ -1,0 +1,46 @@
+{
+  "id": "6c062b861d6d205bc313",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-11T01:24:14.000Z",
+  "title": "Building on our commitment to American scientific discovery",
+  "last_attempt_at": "2026-11-13T05:08:09+00:00",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-11",
+  "canonical_url": "https://www.anthropic.com/news/genesis-mission-commitment",
+  "description": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ca55eab96cbb90b7a1f88f37ca93291bbe6d839306c4879fd33d4b51983b5170",
+  "word_count": 367,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/genesis-mission-commitment",
+  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:11+00:00",
+  "content_updated_at": "2026-11-13T05:08:11+00:00",
+  "path": "articles/anthropic/2026/6c062b861d6d205bc313"
+}

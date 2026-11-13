@@ -1,0 +1,40 @@
+{
+  "id": "22405ea1e27b33a112e5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-joins-ports-pike-project",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:38.272Z",
+  "title": "OpenAI joins PORTS-Pike project",
+  "published_at": "2026-08-17",
+  "last_attempt_at": "2026-11-13T05:05:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-joins-ports-pike-project",
+  "description": "OpenAI joins PORTS-Pike project, expanding community investment and supporting thousands of Southern Ohio jobs",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2fc60deaced1ad62d2015a3816eafcbfeac7031606c6b4357faa8bdc57be17d9",
+  "word_count": 1405,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-joins-ports-pike-project",
+  "last_checked_at": "2026-11-13T05:05:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:04+00:00",
+  "content_updated_at": "2026-11-13T05:05:04+00:00",
+  "path": "articles/openai/2026/22405ea1e27b33a112e5",
+  "feed_published_at": "2026-08-17"
+}

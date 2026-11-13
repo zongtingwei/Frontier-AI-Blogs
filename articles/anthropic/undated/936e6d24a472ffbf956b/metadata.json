@@ -1,0 +1,46 @@
+{
+  "id": "936e6d24a472ffbf956b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/zencoder",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:39+00:00",
+  "title": "Zencoder unlocks double-digit productivity gains with Claude Code SDK",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/zencoder",
+  "description": "Zencoder cut AI code churn 2x. Read the case study to see how they build on the Claude Agent SDK.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f8453a1f7994ad68364195110eae56722ef272ad74d73355680d7f07ab31908f",
+  "word_count": 818,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/zencoder",
+  "last_checked_at": "2026-11-13T05:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:40+00:00",
+  "content_updated_at": "2026-11-13T05:09:40+00:00",
+  "path": "articles/anthropic/undated/936e6d24a472ffbf956b"
+}

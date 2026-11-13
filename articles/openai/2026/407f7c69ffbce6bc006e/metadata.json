@@ -1,0 +1,48 @@
+{
+  "id": "407f7c69ffbce6bc006e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-result-theoretical-physics",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:56:53.752Z",
+  "title": "GPT‑5.2 derives a new result in theoretical physics",
+  "published_at": "2026-02-13",
+  "last_attempt_at": "2026-11-13T05:06:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-result-theoretical-physics",
+  "description": "A new preprint shows GPT-5.2 proposing a new formula for a gluon amplitude, later formally proved and verified by OpenAI and academic collaborators.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2602.12176",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3bb22a84289f3fb174f8c382c62d37ee24509586fc5513e2ff1dbd030784d446",
+  "word_count": 937,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-result-theoretical-physics",
+  "last_checked_at": "2026-11-13T05:06:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:24+00:00",
+  "content_updated_at": "2026-11-13T05:06:24+00:00",
+  "path": "articles/openai/2026/407f7c69ffbce6bc006e",
+  "feed_published_at": "2026-02-13"
+}

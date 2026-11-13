@@ -1,0 +1,45 @@
+{
+  "id": "d2d165078e5dd023c5b6",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/eu-code-practice",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:48:34.000Z",
+  "last_attempt_at": "2026-11-13T05:12:03+00:00",
+  "title": "Anthropic to sign the EU Code of Practice",
+  "published_at": "2025-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/eu-code-practice",
+  "description": "Anthropic will sign the EU's General-Purpose AI Code of Practice, which aligns with our transparency, safety, and accountability commitments.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "474a8a682a23ed2a6ecaf39d64a504483b2199701bba503d888a656d3f4c6e93",
+  "word_count": 475,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "drug discovery"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/eu-code-practice",
+  "last_checked_at": "2026-11-13T05:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:04+00:00",
+  "content_updated_at": "2026-11-13T05:12:04+00:00",
+  "path": "articles/anthropic/2025/d2d165078e5dd023c5b6"
+}

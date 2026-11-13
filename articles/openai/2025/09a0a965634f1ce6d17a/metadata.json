@@ -1,0 +1,49 @@
+{
+  "id": "09a0a965634f1ce6d17a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-08-07T09:02:34.367Z",
+  "title": "Using AI to focus on the big picture",
+  "published_at": "2025-02-13",
+  "last_attempt_at": "2026-11-13T05:04:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
+  "description": "A conversation with Andrea Ellis, Chief Financial Officer of Fanatics Betting and Gaming.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b4b75ad7c0a6508a0aab26b8cc6bb752a8ec4537dcca47a2acfc43c4269c5a90",
+  "word_count": 996,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
+  "last_checked_at": "2026-11-13T05:04:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:06+00:00",
+  "content_updated_at": "2026-11-13T05:04:06+00:00",
+  "path": "articles/openai/2025/09a0a965634f1ce6d17a",
+  "feed_published_at": "2025-02-13"
+}

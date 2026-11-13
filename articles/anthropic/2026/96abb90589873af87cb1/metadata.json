@@ -1,0 +1,45 @@
+{
+  "id": "96abb90589873af87cb1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/reflect-with-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T04:59:17.000Z",
+  "last_attempt_at": "2026-11-13T05:09:47+00:00",
+  "title": "Introducing a way to reflect on how you use Claude",
+  "published_at": "2026-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/reflect-with-claude",
+  "description": "A new feature lets you track and visualize how you use Claude, and decide whether that time aligns with your goals.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "f1008fd61f8b35f2ccab97b23645c84dca5d25bb18932575bcbf91470a24500d",
+  "word_count": 682,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/reflect-with-claude",
+  "last_checked_at": "2026-11-13T05:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:48+00:00",
+  "content_updated_at": "2026-11-13T05:09:48+00:00",
+  "path": "articles/anthropic/2026/96abb90589873af87cb1"
+}

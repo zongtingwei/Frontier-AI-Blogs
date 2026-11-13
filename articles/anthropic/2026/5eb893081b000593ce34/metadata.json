@@ -1,0 +1,51 @@
+{
+  "id": "5eb893081b000593ce34",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/apple-xcode-claude-agent-sdk",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:37:10.000Z",
+  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "title": "Apple’s Xcode now supports the Claude Agent SDK",
+  "published_at": "2026-02-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/apple-xcode-claude-agent-sdk",
+  "description": "Xcode 26.3 integrates the Claude Agent SDK, letting developers use Claude for autonomous, long-running coding tasks on Apple platforms.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "3ba0a60db4dceec05037f297ed6a28d9192337a1ea4126a932685e764c57ac69",
+  "word_count": 471,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/apple-xcode-claude-agent-sdk",
+  "last_checked_at": "2026-11-13T05:07:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:35+00:00",
+  "content_updated_at": "2026-11-13T05:07:35+00:00",
+  "path": "articles/anthropic/2026/5eb893081b000593ce34"
+}

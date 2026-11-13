@@ -1,0 +1,41 @@
+{
+  "id": "5a67e1abb891f2e03cc5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:55.081Z",
+  "title": "Scam operations: Online fraud networks",
+  "published_at": "2025-10-01",
+  "last_attempt_at": "2026-11-13T05:07:25+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
+  "description": "OpenAI banned accounts tied to online fraud networks using AI to support scam scripts, impersonation, translation, and victim engagement.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8b5a5563c7f1b41c14e9e42a5c066705697015084891cf45f78dedff794c6b68",
+  "word_count": 1308,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
+  "last_checked_at": "2026-11-13T05:07:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:27+00:00",
+  "content_updated_at": "2026-11-13T05:07:27+00:00",
+  "path": "articles/openai/2025/5a67e1abb891f2e03cc5",
+  "feed_published_at": "2025-10-01"
+}

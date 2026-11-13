@@ -1,0 +1,51 @@
+{
+  "id": "80be7b11f160a2b0eb61",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/doctolib",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:56+00:00",
+  "title": "Doctolib accelerates developer productivity with Claude Code",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/doctolib",
+  "description": "Doctolib migrated legacy testing in hours instead of weeks. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d3171b8f6d470d018453ae07b1558260e592c413ca5a9bda44ab4f0874dd36e3",
+  "word_count": 1190,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/doctolib",
+  "last_checked_at": "2026-11-13T05:08:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:57+00:00",
+  "content_updated_at": "2026-11-13T05:08:57+00:00",
+  "path": "articles/anthropic/undated/80be7b11f160a2b0eb61"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "6b89bea3012e9afe8184",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/meta-learning-for-wrestling",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T07:45:58.483Z",
+  "title": "Meta-learning for wrestling",
+  "published_at": "2017-10-11",
+  "last_attempt_at": "2026-11-13T05:08:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/meta-learning-for-wrestling",
+  "description": "We show that for the task of simulated robot wrestling, a meta-learning agent can learn to quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent can adapt to physical malfunction.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1703.03400",
+    "https://arxiv.org/abs/1710.03641",
+    "https://github.com/openai",
+    "https://github.com/openai/robosumo"
+  ],
+  "language": "en-US",
+  "content_hash": "741e79e343833455d173ddaf47ac207e96d6de288678aec5be7648a7179be6fd",
+  "word_count": 361,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/meta-learning-for-wrestling",
+  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:11+00:00",
+  "content_updated_at": "2026-11-13T05:08:11+00:00",
+  "path": "articles/openai/2017/6b89bea3012e9afe8184",
+  "feed_published_at": "2017-10-11"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5b887db0974bdb3b63df",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/distill-paraphrases",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Do reasoning models use their scratchpad like we do? Evidence from distilling paraphrases",
+  "last_attempt_at": "2026-11-13T05:16:23+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/distill-paraphrases",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2103.03874",
+    "https://arxiv.org/abs/2307.13702",
+    "https://arxiv.org/abs/2501.12948"
+  ],
+  "language": "en",
+  "content_hash": "a1491f06f79eac366f1ad89d4c8ac6cedfc2169f136306288bc0755fea940906",
+  "word_count": 3940,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/distill-paraphrases",
+  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:28+00:00",
+  "content_updated_at": "2026-11-13T05:07:28+00:00",
+  "path": "articles/anthropic/undated/5b887db0974bdb3b63df",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

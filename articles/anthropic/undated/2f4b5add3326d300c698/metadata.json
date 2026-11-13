@@ -1,0 +1,48 @@
+{
+  "id": "2f4b5add3326d300c698",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/eve-legal",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:36+00:00",
+  "title": "Eve Legal helps plaintiff law firms settle cases 60 days faster with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/eve-legal",
+  "description": "Eve Legal helps plaintiff law firms settle cases up to 60 days faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "6cae8ec1a19af94f009dd01db69e7824091f12400d1080920a9c32e67345a4cb",
+  "word_count": 1282,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/eve-legal",
+  "last_checked_at": "2026-11-13T05:05:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:37+00:00",
+  "content_updated_at": "2026-11-13T05:05:37+00:00",
+  "path": "articles/anthropic/undated/2f4b5add3326d300c698"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0cede79b9ce5e98c09ea",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:11+00:00",
+  "title": "How Anthropic's finance team uses Claude to shape the narrative behind the numbers",
+  "published_at": "2026-05-22",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
+  "description": "Alice Fong, on the corporate finance and strategy team at Anthropic, shares how she uses Claude to maintain a single coherent financial narrative for the CFO and board, and free up 10 to 20 hours a week for higher-impact work.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d8c69dc0327b2d2e8e362595d911e85bc18d69684120ee26f3b0292aa4d7ffe3",
+  "word_count": 1371,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
+  "last_checked_at": "2026-11-13T05:04:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:13+00:00",
+  "content_updated_at": "2026-11-13T05:04:13+00:00",
+  "path": "articles/anthropic/2026/0cede79b9ce5e98c09ea"
+}

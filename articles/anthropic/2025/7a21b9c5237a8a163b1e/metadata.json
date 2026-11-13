@@ -1,0 +1,59 @@
+{
+  "id": "7a21b9c5237a8a163b1e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08T00:42:16.000Z",
+  "last_attempt_at": "2026-11-13T05:08:39+00:00",
+  "title": "From shortcuts to sabotage: Natural emergent misalignment from reward hacking",
+  "published_at": "2025-11-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+  "description": "We show for the first time that realistic AI training processes can accidentally produce misaligned models.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2510.04340",
+    "https://arxiv.org/abs/2510.05024",
+    "https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf",
+    "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "89a1bb57393343c3f13303112e3190815074e59d89fc1c5fa7a6bf696705189c",
+  "word_count": 2134,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "reinforcement learning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+  "last_checked_at": "2026-11-13T05:08:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:40+00:00",
+  "content_updated_at": "2026-11-13T05:08:40+00:00",
+  "path": "articles/anthropic/2025/7a21b9c5237a8a163b1e"
+}

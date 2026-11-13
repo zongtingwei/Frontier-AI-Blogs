@@ -1,0 +1,52 @@
+{
+  "id": "91278540ba0226570b0c",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/october-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - October 2025",
+  "last_attempt_at": "2026-11-13T05:09:33+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/october-update/index.html",
+  "description": "Visual Features Across Modalities: SVG and ASCII Art Reveal Cross-Modal Understanding; Data Point Initialization for Dictionary Models",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1502.01852",
+    "https://arxiv.org/abs/2502.12892",
+    "https://arxiv.org/html/2501.16615v2#:~:text=Abstract,-Report%20issue%20for&text=Sparse%20autoencoders%20(SAEs)%20are%20a,truly%20used%E2%80%9D%20by%20the%20model.",
+    "https://github.com/simonw/pelican-bicycle"
+  ],
+  "language": "en",
+  "content_hash": "394eb05045f6f6be1f17199d4ea710ea3ffb896b38cacc72d0f6be1cfa4b9f23",
+  "word_count": 2047,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/october-update/index.html",
+  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_error": null,
+  "etag": "W/\"6bc4d230f917c3c58fdf06a00ea4c7cf\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:56 GMT",
+  "first_archived_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "path": "articles/anthropic/undated/91278540ba0226570b0c",
+  "feed_updated_at": "2025-10-24T00:00:00+00:00"
+}

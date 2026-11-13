@@ -1,0 +1,51 @@
+{
+  "id": "69dcd4141a73ff97c0fd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/solving-rubiks-cube",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-11-04T08:24:32.033Z",
+  "title": "Solving Rubik’s Cube with a robot hand",
+  "published_at": "2019-10-15",
+  "last_attempt_at": "2026-11-13T05:08:03+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/solving-rubiks-cube",
+  "description": "We’ve trained a pair of neural networks to solve the Rubik’s Cube with a human-like robot hand. The neural networks are trained entirely in simulation, using the same reinforcement learning code as OpenAI Five paired with a new technique called Automatic Domain Randomization (ADR). The system can handle situations it never saw during training, such as being prodded by a stuffed giraffe. This shows that reinforcement learning isn’t just a tool for virtual tasks, but can solve physical-world problems requiring unprecedented dexterity.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1703.06907",
+    "https://arxiv.org/abs/1710.06537",
+    "https://arxiv.org/abs/1901.01753",
+    "https://arxiv.org/abs/1910.07113",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "df2c73af2a81f7e6e48ae024b08034828edfaa7766d3318438b5af700dfe101e",
+  "word_count": 1733,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "benchmark",
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/solving-rubiks-cube",
+  "last_checked_at": "2026-11-13T05:08:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:05+00:00",
+  "content_updated_at": "2026-11-13T05:08:05+00:00",
+  "path": "articles/openai/2019/69dcd4141a73ff97c0fd",
+  "feed_published_at": "2019-10-15"
+}

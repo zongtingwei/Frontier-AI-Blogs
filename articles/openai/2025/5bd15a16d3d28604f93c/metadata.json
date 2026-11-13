@@ -1,0 +1,46 @@
+{
+  "id": "5bd15a16d3d28604f93c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/lowes-chandhu-nair",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:30.876Z",
+  "title": "Lowe’s leverages AI to power home improvement retail",
+  "published_at": "2025-05-05",
+  "last_attempt_at": "2026-11-13T05:07:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/lowes-chandhu-nair",
+  "description": "A conversation with Chandhu Nair, Senior Vice President of Data, AI, and Innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "917e891695dbf85a8571465b621b7a4b5d59d0b107b4435d4fceb1056905c797",
+  "word_count": 1237,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/lowes-chandhu-nair",
+  "last_checked_at": "2026-11-13T05:07:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:28+00:00",
+  "content_updated_at": "2026-11-13T05:07:28+00:00",
+  "path": "articles/openai/2025/5bd15a16d3d28604f93c",
+  "feed_published_at": "2025-05-05"
+}

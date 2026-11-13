@@ -1,0 +1,46 @@
+{
+  "id": "a6fcbba288389a6bed07",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:30.109Z",
+  "title": "Introducing Trusted Contact in ChatGPT",
+  "published_at": "2026-05-07",
+  "last_attempt_at": "2026-11-13T05:10:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
+  "description": "Introducing Trusted Contact in ChatGPT, an optional safety feature that notifies someone you trust if serious self-harm concerns are detected.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.cdc.gov/suicide/pdf/preventionresource.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "de8386d27cec0e8adf9c02c0869a6dfbe3df553c9a046ee11229b670d8c3e9c4",
+  "word_count": 1043,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
+  "last_checked_at": "2026-11-13T05:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:25+00:00",
+  "content_updated_at": "2026-11-13T05:10:25+00:00",
+  "path": "articles/openai/2026/a6fcbba288389a6bed07",
+  "feed_published_at": "2026-05-07"
+}

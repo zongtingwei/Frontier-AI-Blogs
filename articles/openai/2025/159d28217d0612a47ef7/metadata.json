@@ -1,0 +1,53 @@
+{
+  "id": "159d28217d0612a47ef7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/updating-our-preparedness-framework",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-19T07:35:16.427Z",
+  "title": "Our updated Preparedness Framework",
+  "published_at": "2025-04-15",
+  "last_attempt_at": "2026-11-13T05:04:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/updating-our-preparedness-framework",
+  "description": "Sharing our updated framework for measuring and protecting against severe harm from frontier AI capabilities.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1840065d4ace4866d7d8e19315120fc5b86f32d503046decd7a53d4f697f1298",
+  "word_count": 909,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/updating-our-preparedness-framework",
+  "last_checked_at": "2026-11-13T05:04:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:34+00:00",
+  "content_updated_at": "2026-11-13T05:04:34+00:00",
+  "path": "articles/openai/2025/159d28217d0612a47ef7",
+  "feed_published_at": "2025-04-15"
+}

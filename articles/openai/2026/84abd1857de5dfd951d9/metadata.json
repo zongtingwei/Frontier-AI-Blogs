@@ -1,0 +1,39 @@
+{
+  "id": "84abd1857de5dfd951d9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:37.233Z",
+  "title": "Making it easier for websites to express AI training preferences",
+  "published_at": "2026-10-30",
+  "last_attempt_at": "2026-11-13T05:09:03+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+  "description": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d15ac8f8399414cb66df6281bb185f61622f2ab2899ea7d43d29639772561b56",
+  "word_count": 299,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+  "last_checked_at": "2026-11-13T05:09:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:05+00:00",
+  "content_updated_at": "2026-11-13T05:09:05+00:00",
+  "path": "articles/openai/2026/84abd1857de5dfd951d9",
+  "feed_published_at": "2026-10-30"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "4937ed3c899bf5d85b70",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/android-app",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:42+00:00",
+  "title": "Claude Android app",
+  "published_at": "2024-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/android-app",
+  "description": "Claude is now available on Android with full vision, multilingual, and reasoning capabilities across web, iOS, and Android platforms. The new Claude Android app brings the power of Claude—including our most powerful model, Claude 3.5 Sonnet—to Android users.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "05342630d7648766076e8d857e71648a9444802438adff374549e4a18a7ab85d",
+  "word_count": 212,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/android-app",
+  "last_checked_at": "2026-11-13T05:06:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:43+00:00",
+  "content_updated_at": "2026-11-13T05:06:43+00:00",
+  "path": "articles/anthropic/2024/4937ed3c899bf5d85b70"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "16681fd606d5f6994d06",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/ads/customers/evernote",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "title": "Evernote turns AI-driven discovery into paid subscriptions",
+  "published_at": "2026-10-28",
+  "feed_published_at": "2026-10-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/evernote",
+  "description": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-10-28",
+  "content_hash": "ec95e555a5e61cc9f376a840b9d37a190e9587455ef916ee83dd42d5600c8bc5",
+  "word_count": 691,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/ads/customers/evernote",
+  "last_checked_at": "2026-11-13T05:15:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:05+00:00",
+  "content_updated_at": "2026-11-13T05:15:05+00:00",
+  "path": "articles/openai/2026/16681fd606d5f6994d06"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "41ce725530adfaa57d3e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08T00:46:46.000Z",
+  "last_attempt_at": "2026-11-13T05:06:25+00:00",
+  "title": "Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks",
+  "published_at": "2026-01-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
+  "description": "We've developed the next generation of Constitutional Classifiers, offering more efficient protection against universal jailbreaks.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2311.12022",
+    "https://arxiv.org/abs/2601.04603"
+  ],
+  "language": "en",
+  "content_hash": "44274210aa92b5abc8b4bf7b8b3bf22a2f6391c09c9bb7da67e8aee4cb41331a",
+  "word_count": 1442,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
+  "last_checked_at": "2026-11-13T05:06:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:26+00:00",
+  "content_updated_at": "2026-11-13T05:06:26+00:00",
+  "path": "articles/anthropic/2026/41ce725530adfaa57d3e"
+}

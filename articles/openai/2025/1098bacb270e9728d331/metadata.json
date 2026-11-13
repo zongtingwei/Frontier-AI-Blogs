@@ -1,0 +1,41 @@
+{
+  "id": "1098bacb270e9728d331",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-03T16:00:24.098Z",
+  "title": "Disrupting malicious uses of AI",
+  "published_at": "2025-02-21",
+  "last_attempt_at": "2026-11-13T05:04:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6c468c25e7ea291f90824f9bdeb9b7d56ed29636d2ffcdfcaf7a89b9eb3ad157",
+  "word_count": 243,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
+  "last_checked_at": "2026-11-13T05:04:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:23+00:00",
+  "content_updated_at": "2026-11-13T05:04:23+00:00",
+  "path": "articles/openai/2025/1098bacb270e9728d331",
+  "feed_published_at": "2025-02-21"
+}

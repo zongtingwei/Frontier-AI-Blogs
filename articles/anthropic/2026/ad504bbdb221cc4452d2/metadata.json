@@ -1,0 +1,47 @@
+{
+  "id": "ad504bbdb221cc4452d2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-for-teachers",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T04:57:19.000Z",
+  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "title": "Introducing Claude for Teachers",
+  "published_at": "2026-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-for-teachers",
+  "description": "Verified US K-12 educators get free access to premium Claude capabilities, a teaching skills library, and standards-aligned curricula for all 50 states.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/k12-teacher-skills"
+  ],
+  "language": "en",
+  "content_hash": "d32e525c36b2b278d4ddd3e7b2eb126ca61f4d09e0e6c265b65b7151b39fa6dc",
+  "word_count": 1263,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-for-teachers",
+  "last_checked_at": "2026-11-13T05:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:37+00:00",
+  "content_updated_at": "2026-11-13T05:10:37+00:00",
+  "path": "articles/anthropic/2026/ad504bbdb221cc4452d2"
+}

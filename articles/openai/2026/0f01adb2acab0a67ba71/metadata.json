@@ -1,0 +1,55 @@
+{
+  "id": "0f01adb2acab0a67ba71",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:55:04.165Z",
+  "title": "How we detect frontier model misalignment",
+  "published_at": "2026-10-29",
+  "last_attempt_at": "2026-11-13T05:04:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+  "description": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2503.11926",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1e875bc4e35dc9bc612d41e2e0816c2a81fba8fc73b1f61d4e45c4172798228d",
+  "word_count": 3310,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+  "last_checked_at": "2026-11-13T05:04:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:18+00:00",
+  "content_updated_at": "2026-11-13T05:04:18+00:00",
+  "path": "articles/openai/2026/0f01adb2acab0a67ba71",
+  "feed_published_at": "2026-10-29"
+}

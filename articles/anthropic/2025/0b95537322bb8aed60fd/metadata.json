@@ -1,0 +1,50 @@
+{
+  "id": "0b95537322bb8aed60fd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:57:52.000Z",
+  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "title": "Updates to Consumer Terms and Privacy Policy ",
+  "published_at": "2025-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+  "description": "Claude Free, Pro, and Max users can now opt in to having conversations used to improve models, with a five-year retention period for participants.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "1fe65bac9de3a0db6691cc6b719b369a886b91cf653c4c1ddd6ccc62e6fe1619",
+  "word_count": 1154,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+  "last_checked_at": "2026-11-13T05:04:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:09+00:00",
+  "content_updated_at": "2026-11-13T05:04:09+00:00",
+  "path": "articles/anthropic/2025/0b95537322bb8aed60fd"
+}

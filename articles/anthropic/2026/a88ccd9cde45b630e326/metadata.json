@@ -1,0 +1,67 @@
+{
+  "id": "a88ccd9cde45b630e326",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/vibe-physics",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-02T10:12:52.000Z",
+  "last_attempt_at": "2026-11-13T05:10:25+00:00",
+  "title": "Vibe physics: The AI grad student",
+  "published_at": "2026-03-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-02",
+  "canonical_url": "https://www.anthropic.com/research/vibe-physics",
+  "description": "A Harvard physicist guided Claude Opus 4.5 through a full quantum chromodynamics research project in two weeks.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1612.01551",
+    "https://arxiv.org/abs/2408.04720",
+    "https://arxiv.org/abs/2502.18864",
+    "https://arxiv.org/abs/2511.04648",
+    "https://arxiv.org/abs/2511.15935",
+    "https://arxiv.org/abs/2601.02484",
+    "https://arxiv.org/abs/2601.14027",
+    "https://cdn.openai.com/pdf/gluon-to-graviton-paper.pdf",
+    "https://github.com/allenai/codescientist",
+    "https://info.arxiv.org/help/moderation/index.html#policy-for-authors-use-of-generative-ai-language-tools",
+    "https://www-cdn.anthropic.com/2595299ccf7f8b9a9c74823c24faaa5d9b216804.pdf",
+    "https://www-cdn.anthropic.com/94b3c41e52e19ba450fe5e804400ebcf0a88f3d0.pdf",
+    "https://www-cdn.anthropic.com/c993ead637f1a102fe1f5346e89f59e82c579b37.pdf",
+    "https://www-cdn.anthropic.com/f6381ceefdfb6ead62ae185c4bd4b555c8a584fc.pdf"
+  ],
+  "language": "en",
+  "content_hash": "41b73fc145c4c04cebfb49a427418ed087480ad3f5654ce168e8a4318c84e89b",
+  "word_count": 5210,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/vibe-physics",
+  "last_checked_at": "2026-11-13T05:10:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:26+00:00",
+  "content_updated_at": "2026-11-13T05:10:26+00:00",
+  "path": "articles/anthropic/2026/a88ccd9cde45b630e326"
+}

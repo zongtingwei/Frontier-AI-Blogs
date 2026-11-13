@@ -1,0 +1,48 @@
+{
+  "id": "1a8bbcbd05a5ad8a5edb",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/bulk-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Sparse mixtures of linear transforms",
+  "last_attempt_at": "2026-11-13T05:04:43+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/bulk-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2406.11944",
+    "https://arxiv.org/abs/2501.18823",
+    "https://arxiv.org/html/2409.14507v3",
+    "https://arxiv.org/pdf/2502.00873",
+    "https://arxiv.org/pdf/2505.21364"
+  ],
+  "language": "en",
+  "content_hash": "f1092b701be15a832fcd16eb459d19e924b17a4e78ce57e04c4cd0c533b7f5b1",
+  "word_count": 2826,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/bulk-update/index.html",
+  "last_checked_at": "2026-11-13T05:04:44+00:00",
+  "last_error": null,
+  "etag": "W/\"b72da493696dd0d9dda6911e93e48b46\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:47 GMT",
+  "first_archived_at": "2026-11-13T05:04:44+00:00",
+  "content_updated_at": "2026-11-13T05:04:44+00:00",
+  "path": "articles/anthropic/undated/1a8bbcbd05a5ad8a5edb",
+  "feed_updated_at": "2025-07-25T00:00:00+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "33eae878317d27dcc038",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-admin-plugin",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/ai-adoption/"
+  ],
+  "sitemap_lastmod": "2026-11-03T03:24:39.017Z",
+  "title": "Introducing the Admin plugin for ChatGPT Work and Codex",
+  "published_at": "2026-08-25",
+  "last_attempt_at": "2026-11-13T05:05:48+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-admin-plugin",
+  "description": "Use the Admin plugin for ChatGPT Work and Codex to analyze workspace usage, manage members and permissions, adjust limits, and act on admin requests.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b5641dad27b549b72ab8c8f0ec5691335b8d53769bccd7e9eba6edcb04a6a3fa",
+  "word_count": 719,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-admin-plugin",
+  "last_checked_at": "2026-11-13T05:05:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:51+00:00",
+  "content_updated_at": "2026-11-13T05:05:51+00:00",
+  "path": "articles/openai/2026/33eae878317d27dcc038",
+  "feed_published_at": "2026-08-25"
+}

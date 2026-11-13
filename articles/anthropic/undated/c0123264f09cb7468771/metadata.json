@@ -1,0 +1,50 @@
+{
+  "id": "c0123264f09cb7468771",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/spotify-boris-office-hours",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:22+00:00",
+  "title": "Office Hours: Asynchronous coding and the end of the IDE with Spotify",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/spotify-boris-office-hours",
+  "description": "Spotify VP of Engineering Niklas Gustavsson joins Boris Cherny on running agents across 20M+ lines of code. Watch the episode and read the full transcript.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "938bd95bda0258012e01a06af3cf8350072ede560e59a25869c731da7defcd7a",
+  "word_count": 4929,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ],
+    "life-sciences": [
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/spotify-boris-office-hours",
+  "last_checked_at": "2026-11-13T05:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:23+00:00",
+  "content_updated_at": "2026-11-13T05:11:23+00:00",
+  "path": "articles/anthropic/undated/c0123264f09cb7468771"
+}

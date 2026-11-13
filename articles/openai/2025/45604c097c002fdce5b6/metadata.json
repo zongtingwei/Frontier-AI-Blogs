@@ -1,0 +1,48 @@
+{
+  "id": "45604c097c002fdce5b6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/college-students-and-chatgpt",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T17:18:11.918Z",
+  "last_attempt_at": "2026-11-13T05:19:20+00:00",
+  "title": "College students and ChatGPT adoption in the US",
+  "published_at": "2025-02-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/college-students-and-chatgpt",
+  "description": "A look into state-by-state adoption and how gaps might impact workforce readiness.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/openai-edu-ai-ready-workforce.pdf",
+    "https://github.com/openai",
+    "https://static1.squarespace.com/static/5d35e72fcff15f0001b48fc2/t/668d08608a0d4574b039bdea/1720518756159/chatgpt-full.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "72df944f91f2fb492825646785942ecb2c21d5128e66ccd3f54bc2b74c9ec62f",
+  "word_count": 537,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/college-students-and-chatgpt",
+  "last_checked_at": "2026-11-13T05:19:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:35+00:00",
+  "content_updated_at": "2026-11-13T05:06:35+00:00",
+  "path": "articles/openai/2025/45604c097c002fdce5b6",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ad55208f067fb11b6a51",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/riemann-zeta",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T00:27:24.000Z",
+  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "title": "Learning more about Claude's mathematical capabilities",
+  "published_at": "2026-08-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/riemann-zeta",
+  "description": "An unreleased Claude model improved the lower bound for the fraction of zeroes of the Riemann zeta function that satisfy the hypothesis, raising it from 41.6% to 67.2%.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1902.05473",
+    "https://arxiv.org/abs/2306.04799",
+    "https://arxiv.org/abs/2501.14545",
+    "https://github.com/anthropics/zeta-23-lean",
+    "https://github.com/leanprover/comparator",
+    "https://www-cdn.anthropic.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+    "https://www-cdn.anthropic.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf",
+    "https://www-cdn.anthropic.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+    "https://www-cdn.anthropic.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf"
+  ],
+  "language": "en",
+  "content_hash": "ccc03c503f5ace6b5c62ba6085d8a9796d509220babd9ecc6ba17cd7435bcdab",
+  "word_count": 1079,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/riemann-zeta",
+  "last_checked_at": "2026-11-13T05:10:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:38+00:00",
+  "content_updated_at": "2026-11-13T05:10:38+00:00",
+  "path": "articles/anthropic/2026/ad55208f067fb11b6a51"
+}

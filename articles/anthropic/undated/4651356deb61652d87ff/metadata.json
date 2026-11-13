@@ -1,0 +1,45 @@
+{
+  "id": "4651356deb61652d87ff",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/brex",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:36+00:00",
+  "title": "Brex reimagines spend management with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/brex",
+  "description": "Brex automates 75% of expense transactions at 94% compliance. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7ca1a6f4d81f85b1a3899d0c2ce4667bb3d9c694db863611be5b9e154a30bece",
+  "word_count": 1286,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/brex",
+  "last_checked_at": "2026-11-13T05:06:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:38+00:00",
+  "content_updated_at": "2026-11-13T05:06:38+00:00",
+  "path": "articles/anthropic/undated/4651356deb61652d87ff"
+}

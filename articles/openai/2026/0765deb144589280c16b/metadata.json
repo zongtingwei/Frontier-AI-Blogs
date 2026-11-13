@@ -1,0 +1,46 @@
+{
+  "id": "0765deb144589280c16b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/airbnb-gpt-6-astra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:49.226Z",
+  "title": "Airbnb widens access to GPT‑6 Astra and OpenAI frontier models",
+  "published_at": "2026-09-23",
+  "last_attempt_at": "2026-11-13T05:03:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/airbnb-gpt-6-astra",
+  "description": "Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3226cdd2e2155dfb645d2779ee4118c83190ed657396e289ed473976b3f5f2f1",
+  "word_count": 383,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/airbnb-gpt-6-astra",
+  "last_checked_at": "2026-11-13T05:03:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:58+00:00",
+  "content_updated_at": "2026-11-13T05:03:58+00:00",
+  "path": "articles/openai/2026/0765deb144589280c16b",
+  "feed_published_at": "2026-09-23"
+}

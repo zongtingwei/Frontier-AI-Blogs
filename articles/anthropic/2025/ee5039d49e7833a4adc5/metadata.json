@@ -1,0 +1,56 @@
+{
+  "id": "ee5039d49e7833a4adc5",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/smart-contracts",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:38.000Z",
+  "last_attempt_at": "2026-11-13T05:13:14+00:00",
+  "title": "AI agents find $4.6M in blockchain smart contract exploits",
+  "published_at": "2025-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/smart-contracts",
+  "description": "On a benchmark of real exploited contracts, AI agents found vulnerabilities worth a combined $4.6 million, underscoring the need for AI-powered defense.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2507.05558",
+    "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/2fecf1a09c543e4555dfe5a3da97138653fdc2a3/src/test/2025-03/wKeyDAO_exp.sol#L4",
+    "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/dd6934579014a65dc6d9fc2394469100d22ab1b3/src/test/2025-07/FPC_exp.sol#L4",
+    "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2025-10/TokenHolder_exp.sol",
+    "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main",
+    "https://github.com/safety-research/SmartContract-bench",
+    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+  ],
+  "language": "en",
+  "content_hash": "16ab4ade50cf00c0570be44daf4d4144f32108b3f74e7bb2f538c34bb83ead68",
+  "word_count": 3200,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/smart-contracts",
+  "last_checked_at": "2026-11-13T05:13:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:14+00:00",
+  "content_updated_at": "2026-11-13T05:13:14+00:00",
+  "path": "articles/anthropic/2025/ee5039d49e7833a4adc5"
+}

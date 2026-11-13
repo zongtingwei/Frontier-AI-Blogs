@@ -1,0 +1,62 @@
+{
+  "id": "2b76a01192ab39abb15a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:29:52.926Z",
+  "title": "The state of enterprise AI",
+  "published_at": "2025-12-17",
+  "feed_published_at": "2025-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report",
+  "description": "A data-driven look at enterprise AI adoption, showing how organizations move from experimentation to real productivity gains and new capabilities.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-12-17",
+  "content_hash": "515ce271bed4b8414ecdbc54befe7f650e0900b55330236bd72ceebdb7925c41",
+  "word_count": 4805,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "spreadsheet",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report",
+  "last_checked_at": "2026-11-13T05:15:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:16+00:00",
+  "content_updated_at": "2026-11-13T05:15:16+00:00",
+  "path": "articles/openai/2025/2b76a01192ab39abb15a"
+}

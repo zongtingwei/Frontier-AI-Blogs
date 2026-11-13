@@ -1,0 +1,52 @@
+{
+  "id": "9bf93d58cc35db9987f8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/asana-browser-agent",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:00:45.598Z",
+  "title": "Asana cuts model costs 76x in browser tests with GPT‑6.1 Sol",
+  "published_at": "2026-10-09",
+  "last_attempt_at": "2026-11-13T05:17:45+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/9bf93d58cc35db9987f8",
+  "feed_published_at": "2026-10-09",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/asana-browser-agent",
+  "description": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-10-09",
+  "content_hash": "1ff761410c0cb5794a5f152542cb39660dde4899c18a524269abaf5a253bbe04",
+  "word_count": 1296,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/asana-browser-agent",
+  "last_checked_at": "2026-11-13T05:17:48+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:48+00:00",
+  "content_updated_at": "2026-11-13T05:17:48+00:00"
+}

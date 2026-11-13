@@ -1,0 +1,52 @@
+{
+  "id": "e0e2d5ce9e918331a6f1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:39+00:00",
+  "title": "Claude for Small Business launches new workflows, integrations, and training programs",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
+  "description": "We’re releasing new Claude for Small Business workflows and integrations to help owners run and grow their business, and kicking off the next leg of our Claude SMB Tour.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "8a29f483503afb493b270355a09c3a989aa6055d84ee2e8d46e03f5569462894",
+  "word_count": 2606,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
+  "last_checked_at": "2026-11-13T05:12:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:40+00:00",
+  "content_updated_at": "2026-11-13T05:12:40+00:00",
+  "path": "articles/anthropic/2026/e0e2d5ce9e918331a6f1"
+}

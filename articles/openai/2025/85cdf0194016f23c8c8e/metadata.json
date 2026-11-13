@@ -1,0 +1,49 @@
+{
+  "id": "85cdf0194016f23c8c8e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-pioneers-program",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-04-06T21:28:00.206Z",
+  "title": "Announcing OpenAI Pioneers Program",
+  "published_at": "2025-04-09",
+  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-pioneers-program",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7697eb9f96f6ec9d48816832ce99c8a43ebc65b7b60d0db7583fefcb6b526577",
+  "word_count": 436,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-pioneers-program",
+  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:11+00:00",
+  "content_updated_at": "2026-11-13T05:09:11+00:00",
+  "path": "articles/openai/2025/85cdf0194016f23c8c8e",
+  "feed_published_at": "2025-04-09"
+}

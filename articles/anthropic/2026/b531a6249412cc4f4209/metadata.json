@@ -1,0 +1,45 @@
+{
+  "id": "b531a6249412cc4f4209",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:25.000Z",
+  "last_attempt_at": "2026-11-13T05:10:56+00:00",
+  "title": "What we learned mapping a year’s worth of AI-enabled cyber threats",
+  "published_at": "2026-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
+  "description": "As AI changes how cyberattacks happen, how well do the security community's frameworks hold up? A new report maps attacks onto MITRE ATT&CK.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "61b2f2221771ef4c0ef6cc619107e83c36568b20530e95ba0c4eb9c95cd7aa42",
+  "word_count": 1105,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
+  "last_checked_at": "2026-11-13T05:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:57+00:00",
+  "content_updated_at": "2026-11-13T05:10:57+00:00",
+  "path": "articles/anthropic/2026/b531a6249412cc4f4209"
+}

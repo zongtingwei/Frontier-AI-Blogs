@@ -1,0 +1,49 @@
+{
+  "id": "65b9a3ecfd54d306cf54",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/gambit",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:53+00:00",
+  "title": "Gambit Robotics builds a real-time sous-chef with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/gambit",
+  "description": "Gambit hits 97% accuracy guiding cooks through recipes. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "bf3b3abbbb50b9f9a0d7674e379bddb1577ca71367dc3027e158bdfd79b192d5",
+  "word_count": 1097,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "protein"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/gambit",
+  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:54+00:00",
+  "content_updated_at": "2026-11-13T05:07:54+00:00",
+  "path": "articles/anthropic/undated/65b9a3ecfd54d306cf54"
+}

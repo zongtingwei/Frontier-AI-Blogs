@@ -1,0 +1,55 @@
+{
+  "id": "5c2625ca8c990c5d0ded",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/selective-gradient-masking",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
+  "last_attempt_at": "2026-11-13T05:16:23+00:00",
+  "published_at": "2025-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/selective-gradient-masking",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/2407.00106",
+    "https://arxiv.org/abs/2410.04332",
+    "https://arxiv.org/abs/2512.05648",
+    "https://github.com/safety-research/selective-gradient-masking"
+  ],
+  "language": "en",
+  "content_hash": "43c2eb293f21aa32db55040ce0c9e951eabb57dd7a1f61bab7501d440655ff38",
+  "word_count": 1386,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "post-training",
+      "alignment",
+      "context"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/selective-gradient-masking",
+  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:29+00:00",
+  "content_updated_at": "2026-11-13T05:07:29+00:00",
+  "path": "articles/anthropic/2025/5c2625ca8c990c5d0ded",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

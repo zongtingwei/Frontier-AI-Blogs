@@ -1,0 +1,45 @@
+{
+  "id": "1ecdad90bfb46efdc460",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:13.386Z",
+  "title": "The next evolution of the Agents SDK",
+  "published_at": "2026-04-15",
+  "last_attempt_at": "2026-11-13T05:04:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
+  "description": "OpenAI updates the Agents SDK with native sandbox execution and a model-native harness, helping developers build secure, long-running agents across files and tools.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "88962acc9a58f1332b9fc659f95f904e0fabde76bf1c97c56d69e6678769a07f",
+  "word_count": 887,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
+  "last_checked_at": "2026-11-13T05:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:56+00:00",
+  "content_updated_at": "2026-11-13T05:04:56+00:00",
+  "path": "articles/openai/2026/1ecdad90bfb46efdc460",
+  "feed_published_at": "2026-04-15"
+}

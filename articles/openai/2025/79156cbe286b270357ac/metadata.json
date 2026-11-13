@@ -1,0 +1,45 @@
+{
+  "id": "79156cbe286b270357ac",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-data-residency-in-asia",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:32.581Z",
+  "title": "Introducing data residency in Asia",
+  "published_at": "2025-05-07",
+  "last_attempt_at": "2026-11-13T05:08:36+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-data-residency-in-asia",
+  "description": "Data residency builds on OpenAI’s enterprise-grade data privacy, security, and compliance programs supporting customers worldwide.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "877ac9030ec02f0f38a859d2e73a6ab605fcb290062c2b43cd9af74d1f20ccfe",
+  "word_count": 480,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-data-residency-in-asia",
+  "last_checked_at": "2026-11-13T05:08:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:38+00:00",
+  "content_updated_at": "2026-11-13T05:08:38+00:00",
+  "path": "articles/openai/2025/79156cbe286b270357ac",
+  "feed_published_at": "2025-05-07"
+}

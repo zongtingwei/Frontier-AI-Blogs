@@ -1,0 +1,39 @@
+{
+  "id": "2d134659d4de90af66b9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sora-is-here",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:09:17.420Z",
+  "title": "Sora is here",
+  "published_at": "2024-12-09",
+  "last_attempt_at": "2026-11-13T05:05:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sora-is-here",
+  "description": "Our video generation model, Sora, is now available to use at sora.com. Users can generate videos up to 1080p resolution, up to 20 sec long, and in widescreen, vertical or square aspect ratios. You can bring your own assets to extend, remix, and blend, or generate entirely new content from text.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "231946c33c68a8e8ac3900b0225d6d643e922980aec4624f3870a8f09f798ae5",
+  "word_count": 530,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sora-is-here",
+  "last_checked_at": "2026-11-13T05:05:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:31+00:00",
+  "content_updated_at": "2026-11-13T05:05:31+00:00",
+  "path": "articles/openai/2024/2d134659d4de90af66b9",
+  "feed_published_at": "2024-12-09"
+}

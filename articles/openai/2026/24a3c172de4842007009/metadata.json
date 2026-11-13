@@ -1,0 +1,60 @@
+{
+  "id": "24a3c172de4842007009",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:30.286Z",
+  "title": "Advancing voice intelligence with new models in the API",
+  "published_at": "2026-05-07",
+  "last_attempt_at": "2026-11-13T05:17:39+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/24a3c172de4842007009",
+  "feed_published_at": "2026-05-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
+  "description": "Explore new realtime voice models in the OpenAI API that can reason, translate, and transcribe speech, enabling more natural and intelligent voice experiences.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-07",
+  "content_hash": "c67a9bcf4e5107a92ef4ea8c5b724bb0ae1d6f26ea0b68f55da95b55ddb44d59",
+  "word_count": 1445,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
+  "last_checked_at": "2026-11-13T05:17:42+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:42+00:00",
+  "content_updated_at": "2026-11-13T05:17:42+00:00"
+}

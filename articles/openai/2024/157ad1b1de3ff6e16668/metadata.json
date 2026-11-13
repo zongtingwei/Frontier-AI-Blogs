@@ -1,0 +1,41 @@
+{
+  "id": "157ad1b1de3ff6e16668",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/comments-to-the-ntia-on-data-center-growth-resilience-and-security",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:23:33.132Z",
+  "last_attempt_at": "2026-11-13T05:19:16+00:00",
+  "title": "OpenAI’s comments to the NTIA on data center growth, resilience, and security",
+  "published_at": "2024-11-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/comments-to-the-ntia-on-data-center-growth-resilience-and-security",
+  "description": "This comment was submitted in response to a request for information from the National Telecommunications and Information Administration (NTIA).",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/final-ntia-request-for-comments-on-bolstering-data-center-growth-resilience-and-security.pdf",
+    "https://cdn.openai.com/global-affairs/openai-infra-economics-10.09.24.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ff509d4150421c3046c9b2529f84bdf7c0a1369237535622455cb940281bb846",
+  "word_count": 431,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/comments-to-the-ntia-on-data-center-growth-resilience-and-security",
+  "last_checked_at": "2026-11-13T05:19:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:32+00:00",
+  "content_updated_at": "2026-11-13T05:04:32+00:00",
+  "path": "articles/openai/2024/157ad1b1de3ff6e16668",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

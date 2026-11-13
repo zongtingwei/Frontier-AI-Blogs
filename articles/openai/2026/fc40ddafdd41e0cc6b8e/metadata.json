@@ -1,0 +1,49 @@
+{
+  "id": "fc40ddafdd41e0cc6b8e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/daybreak-for-frontline-defenders",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:05:37.606Z",
+  "title": "Daybreak for Frontline Defenders: $1B to protect essential services",
+  "published_at": "2026-09-03",
+  "last_attempt_at": "2026-11-13T05:13:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/daybreak-for-frontline-defenders",
+  "description": "OpenAI introduces Daybreak for Frontline Defenders. A $1 billion commitment expands access to frontier cyber AI, training, and support for essential services.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8b48a6fff7a23822683331b48061e44caeaef38dec047019c914395df811dba2",
+  "word_count": 1278,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/daybreak-for-frontline-defenders",
+  "last_checked_at": "2026-11-13T05:13:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:46+00:00",
+  "content_updated_at": "2026-11-13T05:13:46+00:00",
+  "path": "articles/openai/2026/fc40ddafdd41e0cc6b8e",
+  "feed_published_at": "2026-09-03"
+}

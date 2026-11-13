@@ -1,0 +1,54 @@
+{
+  "id": "9e4ef9c155b6d9f3c6cd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T22:14:03.000Z",
+  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "title": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+  "published_at": "2024-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+  "description": "A refreshed, more powerful Claude 3.5 Sonnet, Claude 3.5 Haiku, and a new experimental AI capability: computer use.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf",
+    "https://github.com/sierra-research/tau-bench"
+  ],
+  "language": "en",
+  "content_hash": "746c7d980602e2d72a670c63b7aa3daa5fc3d5d1b366a64e94557509c0b6b4bb",
+  "word_count": 1067,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+  "last_checked_at": "2026-11-13T05:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:05+00:00",
+  "content_updated_at": "2026-11-13T05:10:05+00:00",
+  "path": "articles/anthropic/2024/9e4ef9c155b6d9f3c6cd"
+}

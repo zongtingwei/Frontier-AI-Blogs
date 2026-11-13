@@ -1,0 +1,46 @@
+{
+  "id": "83fd5cedb93eca78df72",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/optimize-code-performance-quickly",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:01+00:00",
+  "title": "Optimize code performance quickly",
+  "published_at": "2025-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/optimize-code-performance-quickly",
+  "description": "Go from reactive profiling to proactive optimization. Find and fix bottlenecks in your codebase before they slow down production. Performance bottlenecks sneak up on you. Your API was fast last week, but now it's timing out. User dashboards that load instantly are suddenly crawling.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "62ea0f1bc106b323ad1ff03874f4af4513b4f08c7bfc31e1d2a32fdf33cd8ae6",
+  "word_count": 1436,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/optimize-code-performance-quickly",
+  "last_checked_at": "2026-11-13T05:09:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:03+00:00",
+  "content_updated_at": "2026-11-13T05:09:03+00:00",
+  "path": "articles/anthropic/2025/83fd5cedb93eca78df72"
+}

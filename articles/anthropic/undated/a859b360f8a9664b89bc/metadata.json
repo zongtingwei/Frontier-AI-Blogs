@@ -1,0 +1,49 @@
+{
+  "id": "a859b360f8a9664b89bc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/gc-ai",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:25+00:00",
+  "title": "GC AI powers legal workflows for 1,500 companies, saving lawyers 14 hours a week with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/gc-ai",
+  "description": "GC AI saves legal teams 14 hours a week. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "39d33c55f772f6e67a7112c7405202c314bcea90440fd1c3359aa38a6b6853c2",
+  "word_count": 1284,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/gc-ai",
+  "last_checked_at": "2026-11-13T05:10:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:26+00:00",
+  "content_updated_at": "2026-11-13T05:10:26+00:00",
+  "path": "articles/anthropic/undated/a859b360f8a9664b89bc"
+}

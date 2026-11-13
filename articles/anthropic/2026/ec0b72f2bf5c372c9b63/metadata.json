@@ -1,0 +1,41 @@
+{
+  "id": "ec0b72f2bf5c372c9b63",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/cowork-web-mobile",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:08+00:00",
+  "title": "Claude Cowork is coming to mobile and web",
+  "published_at": "2026-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/cowork-web-mobile",
+  "description": "Claude Cowork from Anthropic is rolling out to web and mobile. Hand Claude a task, close the laptop, and the work keeps going, while every decision still comes to you.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fde4e8adb23c96b684cc5894bcdcd69479d9942ab256b04bf7f4b536cc9268d6",
+  "word_count": 608,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/cowork-web-mobile",
+  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:09+00:00",
+  "content_updated_at": "2026-11-13T05:13:09+00:00",
+  "path": "articles/anthropic/2026/ec0b72f2bf5c372c9b63"
+}

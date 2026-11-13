@@ -1,0 +1,56 @@
+{
+  "id": "ef935fda21318cae55da",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-our-next-generation-audio-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:16.671Z",
+  "title": "Introducing next-generation audio models in the API",
+  "published_at": "2025-03-20",
+  "last_attempt_at": "2026-11-13T05:16:11+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/ef935fda21318cae55da",
+  "feed_published_at": "2025-03-20",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-our-next-generation-audio-models",
+  "description": "For the first time, developers can also instruct the text-to-speech model to speak in a specific way—for example, “talk like a sympathetic customer service agent”—unlocking a new level of customization for voice agents.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-03-20",
+  "content_hash": "d33959cb85daf6eabaacd1df44bfdfd2625a4b50eb501b545cb9ea3985764477",
+  "word_count": 1098,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "multimodal"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-our-next-generation-audio-models",
+  "last_checked_at": "2026-11-13T05:16:15+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:15+00:00",
+  "content_updated_at": "2026-11-13T05:16:15+00:00"
+}

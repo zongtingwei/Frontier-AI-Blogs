@@ -1,0 +1,47 @@
+{
+  "id": "8f309e2a6858057e2234",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:29.711Z",
+  "title": "Introducing the Teen Safety Blueprint",
+  "published_at": "2025-11-06",
+  "last_attempt_at": "2026-11-13T05:09:29+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
+  "description": "Discover OpenAI’s Teen Safety Blueprint—a roadmap for building AI responsibly with safeguards, age-appropriate design, and collaboration to protect and empower young people online.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/OAI%20Teen%20Safety%20Blueprint.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e14fe7bde7cfb141ded2876bf3f26f8ec15905485d76bae06dafa0349abaf413",
+  "word_count": 218,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
+  "last_checked_at": "2026-11-13T05:09:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:31+00:00",
+  "content_updated_at": "2026-11-13T05:09:31+00:00",
+  "path": "articles/openai/2025/8f309e2a6858057e2234",
+  "feed_published_at": "2025-11-06"
+}

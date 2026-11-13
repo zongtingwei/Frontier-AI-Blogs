@@ -1,0 +1,55 @@
+{
+  "id": "3df36fe0bf52bd72762c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/o1-and-new-tools-for-developers",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-10-21T21:04:52.944Z",
+  "title": "OpenAI o1 and new tools for developers",
+  "published_at": "2024-12-17",
+  "last_attempt_at": "2026-11-13T05:06:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/o1-and-new-tools-for-developers",
+  "description": "Introducing OpenAI o1, Realtime API improvements, a new fine-tuning method and more for developers.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2305.18290",
+    "https://github.com/openai",
+    "https://github.com/openai/openai-go?tab=readme-ov-file#openai-go-api-library",
+    "https://github.com/openai/openai-java?tab=readme-ov-file#openai-java-api-library"
+  ],
+  "language": "en-US",
+  "content_hash": "56302b1ebf5f88b641028c4f52236f4e2b7e2043c28e5889c31f0d2b5538b820",
+  "word_count": 1627,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/o1-and-new-tools-for-developers",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/openai/2024/3df36fe0bf52bd72762c",
+  "feed_published_at": "2024-12-17"
+}

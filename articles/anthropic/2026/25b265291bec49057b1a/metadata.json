@@ -1,0 +1,45 @@
+{
+  "id": "25b265291bec49057b1a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:11+00:00",
+  "title": "Four role-based certifications for the people who put Claude to work for customers",
+  "published_at": "2026-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
+  "description": "We're expanding the Claude Certification Program with three new role-based certifications that span the full team a customer needs to deploy AI.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a5a0ffa9e20e0dfa58175cdf4c87257d506d5827a9c08d40ccdf3ad91430108e",
+  "word_count": 1116,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
+  "last_checked_at": "2026-11-13T05:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:14+00:00",
+  "content_updated_at": "2026-11-13T05:05:14+00:00",
+  "path": "articles/anthropic/2026/25b265291bec49057b1a"
+}

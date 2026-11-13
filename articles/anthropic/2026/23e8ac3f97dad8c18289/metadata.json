@@ -1,0 +1,51 @@
+{
+  "id": "23e8ac3f97dad8c18289",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/worse-together",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+  "last_attempt_at": "2026-11-13T05:16:20+00:00",
+  "published_at": "2026-11-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/worse-together",
+  "description": "Anthropic Fellows Blog: When several users each delegate to their own agent and those agents share a resource, group outcomes are worse than when one agent serves everyone, and the agents show problematic behaviors that vary by model and environment.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/2604.10290",
+    "https://arxiv.org/abs/2610.00583",
+    "https://github.com/doordash-oss/doordash-cli",
+    "https://github.com/safety-research/MAMUBench"
+  ],
+  "language": "en",
+  "content_hash": "ea9eac04081bffd019bf97e98fb0de5180399b97328031362dcfd317c23a989d",
+  "word_count": 1928,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/worse-together",
+  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:07+00:00",
+  "content_updated_at": "2026-11-13T05:05:07+00:00",
+  "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "33c1c24c3252934a0087",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/box",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:47+00:00",
+  "title": "Box builds document creation into its AI agent with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/box",
+  "description": "Box used the Claude Skills API to go from concept to customer-facing capability in weeks. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "51b635f57fdce8101fd52f01bf76b6a63d88b35e8f2b06f386bb1444bb13c0ac",
+  "word_count": 1028,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "powerpoint",
+      "document",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/box",
+  "last_checked_at": "2026-11-13T05:05:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:49+00:00",
+  "content_updated_at": "2026-11-13T05:05:49+00:00",
+  "path": "articles/anthropic/undated/33c1c24c3252934a0087"
+}

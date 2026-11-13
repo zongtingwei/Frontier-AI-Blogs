@@ -1,0 +1,45 @@
+{
+  "id": "637d3dfa247fa816a4c4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/albertsons-reimagining-retail",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:48.995Z",
+  "title": "How Albertsons Companies is reimagining retail from the inside out",
+  "published_at": "2026-10-01",
+  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/albertsons-reimagining-retail",
+  "description": "Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6b3635fa22cb9940211248f888560d16e4826b3063ba9a7b275cdc86c470e1ba",
+  "word_count": 660,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/albertsons-reimagining-retail",
+  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:50+00:00",
+  "content_updated_at": "2026-11-13T05:07:50+00:00",
+  "path": "articles/openai/2026/637d3dfa247fa816a4c4",
+  "feed_published_at": "2026-10-01"
+}

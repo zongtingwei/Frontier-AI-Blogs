@@ -1,0 +1,45 @@
+{
+  "id": "719ea4e0bf68791853fb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/healthify",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T07:37:58.405Z",
+  "title": "Healthify",
+  "published_at": "2024-03-13",
+  "last_attempt_at": "2026-11-13T05:08:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/healthify",
+  "description": "Healthify collaborates with OpenAI to improve millions of lives with sustainable weight loss.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2ef8a954d888333db022dd96a753ce8ca81288033de9604f71aeb1c53e842ee9",
+  "word_count": 1295,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/healthify",
+  "last_checked_at": "2026-11-13T05:08:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:22+00:00",
+  "content_updated_at": "2026-11-13T05:08:22+00:00",
+  "path": "articles/openai/2024/719ea4e0bf68791853fb",
+  "feed_published_at": "2024-03-13"
+}

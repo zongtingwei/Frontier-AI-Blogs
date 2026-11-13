@@ -1,0 +1,39 @@
+{
+  "id": "d4f70f41b2c2d93f7508",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-nvidia-systems-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:29:50.730Z",
+  "title": "OpenAI and NVIDIA announce strategic partnership to deploy 10 gigawatts of NVIDIA systems",
+  "published_at": "2025-09-22",
+  "last_attempt_at": "2026-11-13T05:12:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-nvidia-systems-partnership",
+  "description": "OpenAI and NVIDIA announce a strategic partnership to deploy 10 gigawatts of AI datacenters powered by NVIDIA systems, with the first phase launching in 2026.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1c7c0a78725d32f6b1406c35efb5dae45d7f5deb76949cd5f8a2c7c20803b9dd",
+  "word_count": 492,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-nvidia-systems-partnership",
+  "last_checked_at": "2026-11-13T05:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:10+00:00",
+  "content_updated_at": "2026-11-13T05:12:10+00:00",
+  "path": "articles/openai/2025/d4f70f41b2c2d93f7508",
+  "feed_published_at": "2025-09-22"
+}

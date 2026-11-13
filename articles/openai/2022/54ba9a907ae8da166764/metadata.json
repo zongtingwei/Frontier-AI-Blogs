@@ -1,0 +1,46 @@
+{
+  "id": "54ba9a907ae8da166764",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-04T05:18:16.925Z",
+  "title": "Efficient training of language models to fill in the middle",
+  "published_at": "2022-07-28",
+  "last_attempt_at": "2026-11-13T05:07:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2207.14255",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "21d4a904784b3bdd6cdeb96e94202f82f9cac43576386ef1195b34ec38901934",
+  "word_count": 210,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle",
+  "last_checked_at": "2026-11-13T05:07:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:09+00:00",
+  "content_updated_at": "2026-11-13T05:07:09+00:00",
+  "path": "articles/openai/2022/54ba9a907ae8da166764",
+  "feed_published_at": "2022-07-28"
+}

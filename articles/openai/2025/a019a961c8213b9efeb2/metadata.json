@@ -1,0 +1,42 @@
+{
+  "id": "a019a961c8213b9efeb2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-first-look",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:41:51.166Z",
+  "title": "GPT‑5: First Look",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:15:44+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/a019a961c8213b9efeb2",
+  "feed_published_at": "2025-08-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-first-look",
+  "description": "See how a group of leading developers use GPT-5 for the first time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-08-07",
+  "content_hash": "f4363920e127d36174affd5aeb1572f2ead6745028685ea66b73e42c5446fd67",
+  "word_count": 52,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-first-look",
+  "last_checked_at": "2026-11-13T05:15:48+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:48+00:00",
+  "content_updated_at": "2026-11-13T05:15:48+00:00"
+}

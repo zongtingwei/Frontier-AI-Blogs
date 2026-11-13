@@ -1,0 +1,53 @@
+{
+  "id": "a8bbfa34e7210ac29401",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:31:36.000Z",
+  "last_attempt_at": "2026-11-13T05:10:26+00:00",
+  "title": "Reflections on our Responsible Scaling Policy",
+  "published_at": "2024-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
+  "description": "Lessons from implementing our first Responsible Scaling Policy, which focuses on catastrophic safety failures and misuse of frontier models.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/210523b8e11b09c704c5e185fd362fe9e648d457.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7757c9bfdeb7089e4082bdbd4cd89f959111a3cdcb24a9220687dc1c4fe891d0",
+  "word_count": 2861,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
+  "last_checked_at": "2026-11-13T05:10:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:27+00:00",
+  "content_updated_at": "2026-11-13T05:10:27+00:00",
+  "path": "articles/anthropic/2024/a8bbfa34e7210ac29401"
+}

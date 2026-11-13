@@ -1,0 +1,42 @@
+{
+  "id": "42de56bbcaf5981087bf",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "title": "Building an AI-native revenue organization",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
+  "description": "In this guide, Anthropic shares how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/22ac840c3bda8807669212db6695c5ce7588d536.pdf"
+  ],
+  "language": "en",
+  "content_hash": "bec41ece2c298397b98ff07b1ea30540961c1e5b951ca3aa52c57e822c13161c",
+  "word_count": 353,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
+  "last_checked_at": "2026-11-13T05:06:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:29+00:00",
+  "content_updated_at": "2026-11-13T05:06:29+00:00",
+  "path": "articles/anthropic/2026/42de56bbcaf5981087bf"
+}

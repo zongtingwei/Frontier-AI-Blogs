@@ -1,0 +1,39 @@
+{
+  "id": "b04845c2b7eaf9bf5774",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/leadership-updates-march-2025",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-20T20:47:46.662Z",
+  "title": "Leadership updates",
+  "published_at": "2025-03-24",
+  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/leadership-updates-march-2025",
+  "description": "OpenAI has grown a lot. We remain focused on the same core—pursuing frontier AI research that accelerates human progress–but we now also deliver products used by hundreds of millions of people.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7c88499e9ba0a15a200d6f0488b41172f6448afae2a57db727edbc611db3b998",
+  "word_count": 430,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/leadership-updates-march-2025",
+  "last_checked_at": "2026-11-13T05:10:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:45+00:00",
+  "content_updated_at": "2026-11-13T05:10:45+00:00",
+  "path": "articles/openai/2025/b04845c2b7eaf9bf5774",
+  "feed_published_at": "2025-03-24"
+}

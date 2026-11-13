@@ -1,0 +1,54 @@
+{
+  "id": "303c8a4b7c847eef3b67",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-nextgenai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-29T00:25:31.801Z",
+  "title": "Introducing NextGenAI: A consortium to advance research and education with AI",
+  "published_at": "2025-03-04",
+  "last_attempt_at": "2026-11-13T05:05:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-nextgenai",
+  "description": "OpenAI commits $50M in funding and tools to leading institutions.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c6bb26a3124cb569391fffca87856a9047d45f97daabd08d235c54813378daa6",
+  "word_count": 862,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-nextgenai",
+  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "path": "articles/openai/2025/303c8a4b7c847eef3b67",
+  "feed_published_at": "2025-03-04"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ddc7b24a91dcf271798b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/preply",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:34.345Z",
+  "title": "How Preply combines AI and human tutors to personalize learning",
+  "published_at": "2026-06-12",
+  "last_attempt_at": "2026-11-13T05:16:04+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/ddc7b24a91dcf271798b",
+  "feed_published_at": "2026-06-12",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/preply",
+  "description": "Preply uses OpenAI to launch AI-generated lesson summaries, providing personalised feedback and language learning exercises.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-06-12",
+  "content_hash": "34e3a59c64cd2c7231f893f9433e5ec2d5d03ebe8fd3c5bc6cd52634ea09aab5",
+  "word_count": 1516,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/preply",
+  "last_checked_at": "2026-11-13T05:16:07+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:07+00:00",
+  "content_updated_at": "2026-11-13T05:16:07+00:00"
+}

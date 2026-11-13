@@ -1,0 +1,48 @@
+{
+  "id": "4d5e87f558b04761562c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:31.000Z",
+  "last_attempt_at": "2026-11-13T05:06:52+00:00",
+  "title": "The capacity for moral self-correction in large language models",
+  "published_at": "2023-02-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models",
+  "description": "RLHF-trained models can avoid stereotyped or biased outputs when instructed to, a capability that emerges around 22B parameters.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2302.07459",
+    "https://assets.claude.com/d14f58fe8f611858bc37ff8686bbda71e4927ce6.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9e122bfcffdedca3cc0f651b2f7f3d723b4a428eb117d348020c62bbaaad1713",
+  "word_count": 155,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models",
+  "last_checked_at": "2026-11-13T05:06:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:53+00:00",
+  "content_updated_at": "2026-11-13T05:06:53+00:00",
+  "path": "articles/anthropic/2023/4d5e87f558b04761562c"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "918cdd953ecffda0b678",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:31.000Z",
+  "title": "Claude reveals ECDSA curve origins",
+  "last_attempt_at": "2026-11-13T05:09:34+00:00",
+  "published_at": "2026-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+  "description": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://cr.yp.to/papers/safecurves-20240809.pdf",
+    "https://csrc.nist.gov/files/pubs/fips/186-2/final/docs/fips186-2.pdf",
+    "https://eprint.iacr.org/2015/1018.pdf"
+  ],
+  "language": "en",
+  "content_hash": "6151ce574fa9912927bc8ffa11e373a894762d5cfb3f450ef18f9625e9f368ef",
+  "word_count": 1773,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "path": "articles/anthropic/2026/918cdd953ecffda0b678"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a9c488820a62ac4adcd9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/greptile-code-review-codex-astra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:53:51.137Z",
+  "title": "Greptile takes bug detection beyond code review with GPT‑6 Astra",
+  "published_at": "2026-10-26",
+  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/greptile-code-review-codex-astra",
+  "description": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ff564e4c195b6f82f99d898f9af5db51a5b682e22f71c11c9fb0bddcae378641",
+  "word_count": 537,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/greptile-code-review-codex-astra",
+  "last_checked_at": "2026-11-13T05:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:31+00:00",
+  "content_updated_at": "2026-11-13T05:10:31+00:00",
+  "path": "articles/openai/2026/a9c488820a62ac4adcd9",
+  "feed_published_at": "2026-10-26"
+}

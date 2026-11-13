@@ -1,0 +1,52 @@
+{
+  "id": "1423c176d4b3c9285ffa",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/infrastructure-noise",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:26:37.000Z",
+  "title": "Quantifying infrastructure noise in agentic coding evals",
+  "last_attempt_at": "2026-11-13T05:04:28+00:00",
+  "published_at": "2026-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/infrastructure-noise",
+  "description": "Agentic coding benchmarks are treated as precise measures of model capability, but infrastructure configuration alone can meaningfully shift scores.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "38f5d06f6ae4a4d72184c92a024557d4742758040aaa76d446f848c61d432f75",
+  "word_count": 1741,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/infrastructure-noise",
+  "last_checked_at": "2026-11-13T05:04:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:29+00:00",
+  "content_updated_at": "2026-11-13T05:04:29+00:00",
+  "path": "articles/anthropic/2026/1423c176d4b3c9285ffa"
+}

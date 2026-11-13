@@ -1,0 +1,46 @@
+{
+  "id": "690d335cc4ac5f096d8c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/freedom-forever",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "title": "Freedom Forever automates permit workflows with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/freedom-forever",
+  "description": "Freedom Forever hit 97.5% success automating permit workflows. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "92ac13a417e96baaf070cfb41bd26035eba6ba3166a28299c15bf7749b45757b",
+  "word_count": 1135,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/freedom-forever",
+  "last_checked_at": "2026-11-13T05:08:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:03+00:00",
+  "content_updated_at": "2026-11-13T05:08:03+00:00",
+  "path": "articles/anthropic/undated/690d335cc4ac5f096d8c"
+}

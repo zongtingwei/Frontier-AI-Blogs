@@ -1,0 +1,54 @@
+{
+  "id": "da51b3ff6580d673c640",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-21T00:41:26.185Z",
+  "title": "Built to benefit everyone: our plan",
+  "published_at": "2026-06-08",
+  "last_attempt_at": "2026-11-13T05:12:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
+  "description": "A vision for the future of AI, focusing on access, safety, and shared prosperity as OpenAI works to ensure AGI benefits everyone.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "72e0c8adf78428a8ee544002128d13a47feebb43ab11d6c30f5225d0131bf5e7",
+  "word_count": 1279,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "productivity"
+    ],
+    "life-sciences": [
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
+  "last_checked_at": "2026-11-13T05:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:20+00:00",
+  "content_updated_at": "2026-11-13T05:12:20+00:00",
+  "path": "articles/openai/2026/da51b3ff6580d673c640",
+  "feed_published_at": "2026-06-08"
+}

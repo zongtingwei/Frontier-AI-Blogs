@@ -1,0 +1,45 @@
+{
+  "id": "d78a27ea5811605b88b5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/axios-developer-tool-compromise",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:05:44.210Z",
+  "title": "Our response to the Axios developer tool compromise",
+  "published_at": "2026-04-10",
+  "last_attempt_at": "2026-11-13T05:12:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/axios-developer-tool-compromise",
+  "description": "OpenAI responds to the Axios supply chain attack by rotating macOS code signing certificates, updating apps, and confirming no user data was compromised.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8d20de740442203fd35b0ac1090576cd3378c1ba703bfbc7bb590380366d74b1",
+  "word_count": 1056,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/axios-developer-tool-compromise",
+  "last_checked_at": "2026-11-13T05:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:15+00:00",
+  "content_updated_at": "2026-11-13T05:12:15+00:00",
+  "path": "articles/openai/2026/d78a27ea5811605b88b5",
+  "feed_published_at": "2026-04-10"
+}

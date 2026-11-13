@@ -1,0 +1,39 @@
+{
+  "id": "4b127611578b917a8f88",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/custom-instructions-for-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:11:04.060Z",
+  "title": "Custom instructions for ChatGPT",
+  "published_at": "2023-07-20",
+  "last_attempt_at": "2026-11-13T05:06:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/custom-instructions-for-chatgpt",
+  "description": "We’re rolling out custom instructions to give you more control over how ChatGPT responds. Set your preferences, and ChatGPT will keep them in mind for all future conversations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "eee677da7a4e243971f05e5a80168f7d2e3c4d599b64211ff635e1d1f8cc7ccd",
+  "word_count": 525,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/custom-instructions-for-chatgpt",
+  "last_checked_at": "2026-11-13T05:06:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:50+00:00",
+  "content_updated_at": "2026-11-13T05:06:50+00:00",
+  "path": "articles/openai/2023/4b127611578b917a8f88",
+  "feed_published_at": "2023-07-20"
+}

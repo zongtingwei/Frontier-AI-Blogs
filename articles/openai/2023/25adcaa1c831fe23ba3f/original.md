@@ -1,0 +1,23 @@
+# Practices for Governing Agentic AI Systems
+
+Source: https://openai.com/index/practices-for-governing-agentic-ai-systems
+
+# Practices for Governing Agentic AI Systems
+
+![Practices For Governing Agentic AI Systems](https://images.ctfassets.net/kftzwdyauwt9/dfdeca52-d054-4ce9-18d684209ff9/f3a2e6e71ebefb70fca386ff7bbb9d92/practices-for-governing-agentic-ai-systems.jpg?w=3840&q=90&fm=webp)
+
+## Abstract
+
+Agentic AI systems—AI systems that can pursue complex goals with limited direct supervision—are likely to be broadly useful if we can integrate them responsibly into our society. While such systems have substantial potential to help people more efficiently and effectively achieve their own goals, they also create risks of harm. In this white paper, we suggest a definition of agentic AI systems and the parties in the agentic AI system life-cycle, and highlight the importance of agreeing on a set of baseline responsibilities and safety best practices for each of these parties. As our primary contribution, we offer an initial set of practices for keeping agents’ operations safe and accountable, which we hope can serve as building blocks in the development of agreed baseline best practices. We enumerate the questions and uncertainties around operationalizing each of these practices that must be addressed before such practices can be codified. We then highlight categories of indirect impacts from the wide-scale adoption of agentic AI systems, which are likely to necessitate additional governance frameworks.
+
+We are launching a program to award grants of between $10,000 – $100,000 to fund research into the impacts of agentic AI systems and practices for making them safe.
+
+The grant program is now closed.
+
+## Lead authors
+
+## Contributing authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

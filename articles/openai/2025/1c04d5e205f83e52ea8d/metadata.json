@@ -1,0 +1,40 @@
+{
+  "id": "1c04d5e205f83e52ea8d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:29.685Z",
+  "title": "AI literacy resources for teens and parents",
+  "published_at": "2025-12-18",
+  "last_attempt_at": "2026-11-13T05:04:46+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+  "description": "OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/chatgpt-at-home.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9931a79acb2a20d8db6bce2a93b3fef1397eaefbff10bb706ef76c2d1dbb3073",
+  "word_count": 241,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+  "last_checked_at": "2026-11-13T05:04:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:49+00:00",
+  "content_updated_at": "2026-11-13T05:04:49+00:00",
+  "path": "articles/openai/2025/1c04d5e205f83e52ea8d",
+  "feed_published_at": "2025-12-18"
+}

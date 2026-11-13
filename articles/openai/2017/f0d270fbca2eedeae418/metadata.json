@@ -1,0 +1,52 @@
+{
+  "id": "f0d270fbca2eedeae418",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/block-sparse-gpu-kernels",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-23T23:41:40.204Z",
+  "title": "Block-sparse GPU kernels",
+  "published_at": "2017-12-06",
+  "last_attempt_at": "2026-11-13T05:13:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/block-sparse-gpu-kernels",
+  "description": "We’re releasing highly-optimized GPU kernels for an underexplored class of neural network architectures: networks with block-sparse weights. Depending on the chosen sparsity, these kernels can run orders of magnitude faster than cuBLAS or cuSPARSE. We’ve used them to attain state-of-the-art results in text sentiment analysis and generative modeling of text and images.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1605.07725",
+    "https://arxiv.org/abs/1710.09282",
+    "https://arxiv.org/abs/1711.02782",
+    "https://arxiv.org/abs/1712.01312",
+    "https://cdn.openai.com/blocksparse/blocksparsepaper.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/blocksparse",
+    "https://github.com/openai/pixel-cnn"
+  ],
+  "language": "en-US",
+  "content_hash": "c2abb0515232c40b3d6479c5aed1788efd1d9f75b1ba47545898755335ba4944",
+  "word_count": 991,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/block-sparse-gpu-kernels",
+  "last_checked_at": "2026-11-13T05:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:22+00:00",
+  "content_updated_at": "2026-11-13T05:13:22+00:00",
+  "path": "articles/openai/2017/f0d270fbca2eedeae418",
+  "feed_published_at": "2017-12-06"
+}

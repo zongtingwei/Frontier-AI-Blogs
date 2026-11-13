@@ -1,0 +1,53 @@
+{
+  "id": "f42b1051076dff0e62ba",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T05:58:18.000Z",
+  "last_attempt_at": "2026-11-13T05:13:26+00:00",
+  "title": "Detecting and countering malicious uses of Claude: March 2025",
+  "published_at": "2025-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
+  "description": "Anthropic's March 2025 report on detecting and countering malicious uses of Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9657247418dc2ed5b862b63d413faf5d18a46fa3105db43c48d4e30f00d0953d",
+  "word_count": 1630,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
+  "last_checked_at": "2026-11-13T05:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:27+00:00",
+  "content_updated_at": "2026-11-13T05:13:27+00:00",
+  "path": "articles/anthropic/2025/f42b1051076dff0e62ba"
+}

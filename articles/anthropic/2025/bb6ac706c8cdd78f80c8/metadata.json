@@ -1,0 +1,46 @@
+{
+  "id": "bb6ac706c8cdd78f80c8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/constitutional-classifiers",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T02:03:13.000Z",
+  "last_attempt_at": "2026-11-13T05:11:09+00:00",
+  "title": "Constitutional Classifiers: Defending against universal jailbreaks",
+  "published_at": "2025-02-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/constitutional-classifiers",
+  "description": "A paper from Anthropic describing a new way to guard LLMs against jailbreaking.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1312.6199",
+    "https://arxiv.org/abs/2212.08073",
+    "https://arxiv.org/abs/2411.07494",
+    "https://arxiv.org/abs/2411.17693",
+    "https://arxiv.org/abs/2412.03556",
+    "https://arxiv.org/abs/2501.18837"
+  ],
+  "language": "en",
+  "content_hash": "ec9c27dcc039d49ec9ad0e21b728de06ef3692442cf7637a71feb134a9145588",
+  "word_count": 2524,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/constitutional-classifiers",
+  "last_checked_at": "2026-11-13T05:11:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:10+00:00",
+  "content_updated_at": "2026-11-13T05:11:10+00:00",
+  "path": "articles/anthropic/2025/bb6ac706c8cdd78f80c8"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "2896758265cec81d9589",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/atlassian-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:34.075Z",
+  "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
+  "published_at": "2026-10-06",
+  "last_attempt_at": "2026-11-13T05:15:10+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/2896758265cec81d9589",
+  "feed_published_at": "2026-10-06",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/atlassian-partnership",
+  "description": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-10-06",
+  "content_hash": "540a7fa4a119e6565eaebcc1a7a771be1f27bd1ce862604cbd348cc81943fbee",
+  "word_count": 603,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/atlassian-partnership",
+  "last_checked_at": "2026-11-13T05:15:14+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:14+00:00",
+  "content_updated_at": "2026-11-13T05:15:14+00:00"
+}

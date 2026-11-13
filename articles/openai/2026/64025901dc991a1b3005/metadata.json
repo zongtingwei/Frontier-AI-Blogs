@@ -1,0 +1,47 @@
+{
+  "id": "64025901dc991a1b3005",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:53.249Z",
+  "title": "Operation “False Witness”: Fake recovery service impersonating authorities",
+  "published_at": "2026-02-01",
+  "last_attempt_at": "2026-11-13T05:07:48+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+  "description": "OpenAI banned accounts that very likely originated in Cambodia and used AI to pose as recovery services, law firms, and authorities targeting people affected by fraud.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6a729fd44eb41c21d558c173e987d42cd31f66ff40c9a14b42d5c9a64af8da45",
+  "word_count": 773,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:50+00:00",
+  "content_updated_at": "2026-11-13T05:07:50+00:00",
+  "path": "articles/openai/2026/64025901dc991a1b3005",
+  "feed_published_at": "2026-02-01"
+}

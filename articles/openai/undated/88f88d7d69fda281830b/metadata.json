@@ -1,0 +1,39 @@
+{
+  "id": "88f88d7d69fda281830b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/chatgpt-for-education",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-13T00:33:21.339Z",
+  "last_attempt_at": "2026-11-13T05:15:36+00:00",
+  "title": "ChatGPT for education",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/chatgpt-for-education",
+  "description": "Learn how ChatGPT supports teaching, learning, and academic operations in K–12 schools and higher education. ",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b0db990ba4864a02b59b745818be3b7ce17a6ba2735f4f91f6ae2b26b151bd9f",
+  "word_count": 154,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/chatgpt-for-education",
+  "last_checked_at": "2026-11-13T05:15:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:39+00:00",
+  "content_updated_at": "2026-11-13T05:15:39+00:00",
+  "path": "articles/openai/undated/88f88d7d69fda281830b"
+}

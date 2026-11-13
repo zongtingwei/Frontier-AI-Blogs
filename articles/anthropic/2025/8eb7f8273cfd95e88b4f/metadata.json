@@ -1,0 +1,60 @@
+{
+  "id": "8eb7f8273cfd95e88b4f",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/auditing-mo-replication",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Open Source Replication of the Auditing Game Model Organism",
+  "last_attempt_at": "2026-11-13T05:16:29+00:00",
+  "published_at": "2025-12-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/auditing-mo-replication",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://arxiv.org/abs/2305.18290",
+    "https://arxiv.org/abs/2503.10965",
+    "https://arxiv.org/pdf/2310.13548",
+    "https://arxiv.org/pdf/2503.10965",
+    "https://huggingface.co/auditing-agents/llama-3.3-70b-dpo-rt-lora",
+    "https://huggingface.co/collections/auditing-agents/rm-sycophancy-llama",
+    "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+    "https://huggingface.co/datasets/lmsys/lmsys-chat-1m/viewer/default/train?row=34&views%5B%5D=train",
+    "https://transformer-circuits.pub/2025/introspection/index.html"
+  ],
+  "language": "en",
+  "content_hash": "440368a6f200b8010ad39e270bed3a311528b64112e768ffd35c6813109f91f6",
+  "word_count": 6053,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "post-training",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/auditing-mo-replication",
+  "last_checked_at": "2026-11-13T05:16:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:29+00:00",
+  "content_updated_at": "2026-11-13T05:09:29+00:00",
+  "path": "articles/anthropic/2025/8eb7f8273cfd95e88b4f",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

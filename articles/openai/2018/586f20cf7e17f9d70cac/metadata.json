@@ -1,0 +1,65 @@
+{
+  "id": "586f20cf7e17f9d70cac",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:54:39.631Z",
+  "title": "Reinforcement learning with prediction-based rewards",
+  "published_at": "2018-10-31",
+  "last_attempt_at": "2026-11-13T05:07:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
+  "description": "We’ve developed Random Network Distillation (RND), a prediction-based method for encouraging reinforcement learning agents to explore their environments through curiosity, which for the first time exceeds average human performance on Montezuma’s Revenge.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1507.00814",
+    "https://arxiv.org/abs/1606.01868",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/1709.06009",
+    "https://arxiv.org/abs/1805.11592",
+    "https://arxiv.org/abs/1805.11593",
+    "https://arxiv.org/abs/1808.04355",
+    "https://arxiv.org/abs/1809.03447",
+    "https://arxiv.org/abs/1810.12894",
+    "https://github.com/Microsoft/malmo",
+    "https://github.com/Unity-Technologies/ml-agents",
+    "https://github.com/deepmind/lab",
+    "https://github.com/facebookresearch/CommAI-env",
+    "https://github.com/mgbellemare/Arcade-Learning-Environment",
+    "https://github.com/openai",
+    "https://github.com/openai/gym",
+    "https://github.com/openai/large-scale-curiosity",
+    "https://github.com/openai/random-network-distillation",
+    "https://github.com/openai/retro/",
+    "https://github.com/openai/universe"
+  ],
+  "language": "en-US",
+  "content_hash": "030f54911cf09ce28d33d555bdb0ec82507d82a81bff51bf8a957a640132d121",
+  "word_count": 1997,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
+  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:24+00:00",
+  "content_updated_at": "2026-11-13T05:07:24+00:00",
+  "path": "articles/openai/2018/586f20cf7e17f9d70cac",
+  "feed_published_at": "2018-10-31"
+}

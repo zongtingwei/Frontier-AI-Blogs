@@ -1,0 +1,49 @@
+{
+  "id": "dcb04574301fb527601c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:24:06.479Z",
+  "title": "Improving Model Safety Behavior with Rule-Based Rewards",
+  "published_at": "2024-07-24",
+  "last_attempt_at": "2026-11-13T05:12:23+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
+  "description": "We’ve developed and applied a new method leveraging Rule-Based Rewards (RBRs) that aligns models to behave safely without extensive human data collection.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/safety-rbr-code-and-data"
+  ],
+  "language": "en-US",
+  "content_hash": "0b4ef7745957371dedf3a6930dd212398775b84085f5e759f6b755d64d94f176",
+  "word_count": 1603,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reinforcement learning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
+  "last_checked_at": "2026-11-13T05:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:26+00:00",
+  "content_updated_at": "2026-11-13T05:12:26+00:00",
+  "path": "articles/openai/2024/dcb04574301fb527601c",
+  "feed_published_at": "2024-07-24"
+}

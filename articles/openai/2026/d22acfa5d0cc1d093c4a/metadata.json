@@ -1,0 +1,46 @@
+{
+  "id": "d22acfa5d0cc1d093c4a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/cooley-gopublic",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:46.810Z",
+  "title": "How Cooley is accelerating IPO work with ChatGPT",
+  "published_at": "2026-09-17",
+  "last_attempt_at": "2026-11-13T05:12:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/cooley-gopublic",
+  "description": "Cooley built GO Public with ChatGPT Work to bring intelligence to the IPO process, helping lawyers surface issues earlier and focus judgment where it matters most.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9bd7f82db46017496900dc835ce76ba514e24a8f69b40384bad7556902d1e376",
+  "word_count": 803,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/cooley-gopublic",
+  "last_checked_at": "2026-11-13T05:12:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:03+00:00",
+  "content_updated_at": "2026-11-13T05:12:03+00:00",
+  "path": "articles/openai/2026/d22acfa5d0cc1d093c4a",
+  "feed_published_at": "2026-09-17"
+}

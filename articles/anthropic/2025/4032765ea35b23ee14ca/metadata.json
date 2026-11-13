@@ -1,0 +1,56 @@
+{
+  "id": "4032765ea35b23ee14ca",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/small-samples-poison",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:33.000Z",
+  "last_attempt_at": "2026-11-13T05:06:20+00:00",
+  "title": "A small number of samples can poison LLMs of any size",
+  "published_at": "2025-10-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/small-samples-poison",
+  "description": "Anthropic research on data poisoning attacks shows a few hundred malicious documents can \"backdoor\" large language models of any size.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2203.15556",
+    "https://arxiv.org/abs/2311.14455",
+    "https://arxiv.org/abs/2410.13722v1",
+    "https://arxiv.org/abs/2510.07192"
+  ],
+  "language": "en",
+  "content_hash": "27ac943adf3f1500f3b7de126b4b8a8c6866ba6247a842cda824696f29f83e20",
+  "word_count": 2521,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "alignment"
+    ],
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/small-samples-poison",
+  "last_checked_at": "2026-11-13T05:06:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:21+00:00",
+  "content_updated_at": "2026-11-13T05:06:21+00:00",
+  "path": "articles/anthropic/2025/4032765ea35b23ee14ca"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ac5f8a05b1ace50cea59",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/reward-tampering",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T16:53:32.000Z",
+  "last_attempt_at": "2026-11-13T05:10:35+00:00",
+  "title": "Sycophancy to subterfuge: Investigating reward tampering in language models ",
+  "published_at": "2024-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/reward-tampering",
+  "description": "Empirical evidence that serious misalignment can emerge from seemingly benign reward misspecification.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2112.00861",
+    "https://arxiv.org/abs/2406.10162",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/bed8f247538cdfdd0caf8368f557adb73df0cb16.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e0be7aed97419421ff2625ad74abbecdc9ae711ca9129de6d3e654f1308ebd9c",
+  "word_count": 1546,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/reward-tampering",
+  "last_checked_at": "2026-11-13T05:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:36+00:00",
+  "content_updated_at": "2026-11-13T05:10:36+00:00",
+  "path": "articles/anthropic/2024/ac5f8a05b1ace50cea59"
+}

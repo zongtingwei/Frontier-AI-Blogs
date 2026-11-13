@@ -1,0 +1,50 @@
+{
+  "id": "3fd5f55a253df7049bda",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/brainstorming",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:57:57.841Z",
+  "title": "Brainstorming with ChatGPT",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/brainstorming",
+  "description": "Learn how to use ChatGPT to brainstorm ideas, organize thinking, and turn rough concepts into structured, actionable plans.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "006659aad589188cdf6af69e2a29057b890dd3bd6b301b98b4649477887a6b58",
+  "word_count": 749,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/brainstorming",
+  "last_checked_at": "2026-11-13T05:15:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:20+00:00",
+  "content_updated_at": "2026-11-13T05:15:20+00:00",
+  "path": "articles/openai/2026/3fd5f55a253df7049bda"
+}

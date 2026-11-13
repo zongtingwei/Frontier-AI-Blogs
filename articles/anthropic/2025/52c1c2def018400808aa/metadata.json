@@ -1,0 +1,46 @@
+{
+  "id": "52c1c2def018400808aa",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:36.000Z",
+  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "title": "Anthropic invests $50 billion in American AI infrastructure",
+  "published_at": "2025-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
+  "description": "Anthropic is partnering with Fluidstack to build data centers in Texas and New York, creating roughly 800 permanent and 2,400 construction jobs.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "8517fd43e31080040c443e33f1fdb4c57f3ecae1f4533f15e5b442ee38ebae1d",
+  "word_count": 333,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
+  "last_checked_at": "2026-11-13T05:07:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:04+00:00",
+  "content_updated_at": "2026-11-13T05:07:04+00:00",
+  "path": "articles/anthropic/2025/52c1c2def018400808aa"
+}

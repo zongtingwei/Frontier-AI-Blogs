@@ -1,0 +1,63 @@
+{
+  "id": "12b54ccec592b44396bb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:26:21.000Z",
+  "title": "Demystifying evals for AI agents",
+  "last_attempt_at": "2026-11-13T05:04:26+00:00",
+  "published_at": "2026-01-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "description": "Guidance on designing more rigorous, useful evals for AI agents across a range of architectures and real-world deployment use cases.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "http://arxiv.org/abs/2504.12516",
+    "https://arxiv.org/abs/2307.13854",
+    "https://arxiv.org/abs/2406.12045",
+    "https://arxiv.org/abs/2506.07982",
+    "https://github.com/sierra-research/tau2-bench",
+    "https://proceedings.neurips.cc/paper/2019/file/7298332f04ac004a0ca44cc69ecf6f6b-Paper.pdf"
+  ],
+  "language": "en",
+  "content_hash": "4184d4ec26d260a06ed2df0e250190adb8c7ed44bcff055b5f329635ba1dfb54",
+  "word_count": 5117,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "last_checked_at": "2026-11-13T05:04:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:27+00:00",
+  "content_updated_at": "2026-11-13T05:04:27+00:00",
+  "path": "articles/anthropic/2026/12b54ccec592b44396bb"
+}

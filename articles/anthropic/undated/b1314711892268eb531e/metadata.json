@@ -1,0 +1,50 @@
+{
+  "id": "b1314711892268eb531e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/evenup",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:47+00:00",
+  "title": "EvenUp cuts document drafting from 15 hours to 15 minutes with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/evenup",
+  "description": "EvenUp cut document drafting from 15 hours to 15 minutes. Read the case study to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8887b68e5f90e5f99f24bff8b59e3666d0ac1d2e0bc82087673eb425a179846b",
+  "word_count": 1405,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/evenup",
+  "last_checked_at": "2026-11-13T05:10:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:48+00:00",
+  "content_updated_at": "2026-11-13T05:10:48+00:00",
+  "path": "articles/anthropic/undated/b1314711892268eb531e"
+}

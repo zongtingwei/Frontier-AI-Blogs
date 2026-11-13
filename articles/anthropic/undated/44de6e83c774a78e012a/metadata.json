@@ -1,0 +1,38 @@
+{
+  "id": "44de6e83c774a78e012a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/claude-for-the-financial-industry",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:15:17+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/undated/44de6e83c774a78e012a",
+  "title": "Claude for the financial industry",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/claude-for-the-financial-industry",
+  "description": "How financial services firms deploy Claude - chat, Cowork, Code, Microsoft 365, and managed agents - with customer examples and an adoption roadmap.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/34783bca828d7fa331f515ced26f1c9232151b2c.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "cb6dfb9f9cf5c1d011368ceb7888dff6884dff812270821a80c9147ab9b82353",
+  "word_count": 57,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/claude-for-the-financial-industry",
+  "last_checked_at": "2026-11-13T05:15:18+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:18+00:00",
+  "content_updated_at": "2026-11-13T05:15:18+00:00"
+}

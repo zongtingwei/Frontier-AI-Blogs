@@ -1,0 +1,53 @@
+{
+  "id": "64ddfb139fec8a1cb459",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:13:46.797Z",
+  "title": "Using thousands of AI agents to uncover new leads in biological data",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:07:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+  "description": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data from millions of brain cells.",
+  "author": null,
+  "resources": [
+    "https://github.com/jinlabneurogenomics/distributed_agent",
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/perturbai/wholebrain_crispr_atlas"
+  ],
+  "language": "en-US",
+  "content_hash": "73721cc390f1a6f09755e19c0fa6594377d0e30f584b3108271124505bfff084",
+  "word_count": 1162,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "life-sciences": [
+      "biological data"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+  "last_checked_at": "2026-11-13T05:07:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:52+00:00",
+  "content_updated_at": "2026-11-13T05:07:52+00:00",
+  "path": "articles/openai/2026/64ddfb139fec8a1cb459",
+  "feed_published_at": "2026-10-21"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "e0730a06528dfa5a2d8c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/mutiny",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:38+00:00",
+  "title": "How Mutiny gives every seller a full creative team with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/mutiny",
+  "description": "Mutiny tripled design satisfaction with AI sales assets. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c4bf1e4f28bf45088855c187b4896f5feb9f1568bece9a799207d6fabba63e24",
+  "word_count": 1035,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "meeting",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/mutiny",
+  "last_checked_at": "2026-11-13T05:12:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:39+00:00",
+  "content_updated_at": "2026-11-13T05:12:39+00:00",
+  "path": "articles/anthropic/undated/e0730a06528dfa5a2d8c"
+}

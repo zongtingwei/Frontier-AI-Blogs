@@ -1,0 +1,46 @@
+{
+  "id": "327deaf19f37a4ab1d15",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-marketplace",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:44+00:00",
+  "title": "Claude Marketplace: one place to discover plugins, agents, and services from our partners",
+  "published_at": "2026-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-marketplace",
+  "description": "The Claude Marketplace brings plugins, connectors, agents, and service partners into one place. Find the tools and services to do more with Claude, or list what you've built to reach teams using Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "5c1ee73db1d5a0f251123f157194261409e5c27cb8e2d6441643caf5f8cdaef6",
+  "word_count": 732,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-marketplace",
+  "last_checked_at": "2026-11-13T05:05:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:47+00:00",
+  "content_updated_at": "2026-11-13T05:05:47+00:00",
+  "path": "articles/anthropic/2026/327deaf19f37a4ab1d15"
+}

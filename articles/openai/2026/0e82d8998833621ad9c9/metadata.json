@@ -1,0 +1,42 @@
+{
+  "id": "0e82d8998833621ad9c9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:51:23.997Z",
+  "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
+  "published_at": "2026-08-10",
+  "feed_published_at": "2026-08-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:33+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/0e82d8998833621ad9c9",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
+  "description": "Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT Work, helping teams connect signals across the customer journey.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-08-10",
+  "content_hash": "08ed974539f380387c495bc62a30e0e56765f71d1b5d94c448d1de6247e4a3cc",
+  "word_count": 684,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
+  "last_checked_at": "2026-11-13T05:17:38+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:38+00:00",
+  "content_updated_at": "2026-11-13T05:17:38+00:00"
+}

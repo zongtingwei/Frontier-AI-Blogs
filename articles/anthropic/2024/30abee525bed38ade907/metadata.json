@@ -1,0 +1,56 @@
+{
+  "id": "30abee525bed38ade907",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:06:29.000Z",
+  "last_attempt_at": "2026-11-13T05:05:40+00:00",
+  "title": "The case for targeted regulation",
+  "published_at": "2024-10-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
+  "description": "Powerful AI brings remarkable capabilities and significant risks. Governments should urgently take action on AI policy in the next eighteen months.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2310.06770",
+    "https://arxiv.org/abs/2311.12022"
+  ],
+  "language": "en",
+  "content_hash": "dbed50fb017788a8976c405c9b2a8ca1a79109be7ca2f75d326e0aa65fef8627",
+  "word_count": 2567,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "interpretability"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
+  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "path": "articles/anthropic/2024/30abee525bed38ade907"
+}

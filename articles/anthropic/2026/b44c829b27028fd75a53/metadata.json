@@ -1,0 +1,59 @@
+{
+  "id": "b44c829b27028fd75a53",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08T22:53:17.000Z",
+  "title": "How Claude is uplifting biomolecular modeling",
+  "last_attempt_at": "2026-11-13T05:10:53+00:00",
+  "published_at": "2026-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/NVIDIA-BioNeMo/BioNeMo-Inference-Runtime",
+    "https://github.com/anthropics/uplifting-biomolecular-modeling",
+    "https://github.com/nvidia/cuequivariance",
+    "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf"
+  ],
+  "language": "en",
+  "content_hash": "599e07caea7be86705aefc204fe44c8540f1508c39686885643ad5c37b3471b5",
+  "word_count": 1766,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "protein",
+      "genomics",
+      "life sciences",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+  "last_checked_at": "2026-11-13T05:10:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:54+00:00",
+  "content_updated_at": "2026-11-13T05:10:54+00:00",
+  "path": "articles/anthropic/2026/b44c829b27028fd75a53"
+}

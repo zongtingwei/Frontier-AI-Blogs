@@ -1,0 +1,47 @@
+{
+  "id": "71e515eab71d5abb16c8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:39:11.694Z",
+  "title": "Memory and new controls for ChatGPT",
+  "published_at": "2024-02-13",
+  "last_attempt_at": "2026-11-13T05:08:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
+  "description": "We’re testing the ability for ChatGPT to remember things you discuss to make future chats more helpful. You’re in control of ChatGPT’s memory.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d3828c98887830b4a62fe9445cad6fad6b7052513d9fa17526577b5d2d8f0544",
+  "word_count": 1264,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
+  "last_checked_at": "2026-11-13T05:08:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:23+00:00",
+  "content_updated_at": "2026-11-13T05:08:23+00:00",
+  "path": "articles/openai/2024/71e515eab71d5abb16c8",
+  "feed_published_at": "2024-02-13"
+}

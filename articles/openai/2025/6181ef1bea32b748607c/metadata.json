@@ -1,0 +1,53 @@
+{
+  "id": "6181ef1bea32b748607c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/outtake",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T05:31:47.636Z",
+  "title": "Outtake’s agents resolve cybersecurity attacks in hours with OpenAI",
+  "published_at": "2025-07-24",
+  "last_attempt_at": "2026-11-13T05:07:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/outtake",
+  "description": "Discover how Outtake uses GPT-4.1 and OpenAI o3 to power AI agents that detect and resolve digital threats 100x faster than before.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3377a988bf6b9fc35388aa3c2a015cbf95df1217c3eafd9823b3c759cac236b1",
+  "word_count": 774,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/outtake",
+  "last_checked_at": "2026-11-13T05:07:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:45+00:00",
+  "content_updated_at": "2026-11-13T05:07:45+00:00",
+  "path": "articles/openai/2025/6181ef1bea32b748607c",
+  "feed_published_at": "2025-07-24"
+}

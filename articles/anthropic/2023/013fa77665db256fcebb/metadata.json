@@ -1,0 +1,53 @@
+{
+  "id": "013fa77665db256fcebb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-2-1",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:14:26.000Z",
+  "last_attempt_at": "2026-11-13T05:03:25+00:00",
+  "title": "Introducing Claude 2.1",
+  "published_at": "2023-11-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-2-1",
+  "description": "Claude 2.1 brings a 200K token context window, a 2x reduction in hallucination rates, beta tool use, and system prompts.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/1b1ea2c43d8dd058f6a331a8097e05ea40d626c6.pdf",
+    "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9589b694e9f597f55e1b51997a2f37cf2ad39f3bd64fb5689ac40ab0cd3f95dd",
+  "word_count": 863,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-2-1",
+  "last_checked_at": "2026-11-13T05:03:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:26+00:00",
+  "content_updated_at": "2026-11-13T05:03:26+00:00",
+  "path": "articles/anthropic/2023/013fa77665db256fcebb"
+}

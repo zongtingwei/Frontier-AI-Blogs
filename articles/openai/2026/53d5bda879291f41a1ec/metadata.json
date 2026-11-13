@@ -1,0 +1,54 @@
+{
+  "id": "53d5bda879291f41a1ec",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-truth-elon-left-out",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:07:12.940Z",
+  "last_attempt_at": "2026-11-13T05:19:22+00:00",
+  "title": "The truth Elon left out",
+  "published_at": "2026-01-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-truth-elon-left-out",
+  "description": "The truth left out from Elon Musk’s recent court filing.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.433688/gov.uscourts.cand.433688.1.0_1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.433688/gov.uscourts.cand.433688.170.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.433688/gov.uscourts.cand.433688.32.0_1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.433688/gov.uscourts.cand.433688.379.59.pdf",
+    "https://www.courthousenews.com/wp-content/uploads/2024/02/musk-v-altman-openai-complaint-sf.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "2ba8085b0259cb80aeca8148849a0b038416359b2025d966aa472a63c9f79667",
+  "word_count": 2765,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-truth-elon-left-out",
+  "last_checked_at": "2026-11-13T05:19:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:07+00:00",
+  "content_updated_at": "2026-11-13T05:07:07+00:00",
+  "path": "articles/openai/2026/53d5bda879291f41a1ec",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

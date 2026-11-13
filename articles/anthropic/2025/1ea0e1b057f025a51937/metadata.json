@@ -1,0 +1,59 @@
+{
+  "id": "1ea0e1b057f025a51937",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/snowflake-anthropic-expanded-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:44:41.000Z",
+  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "title": "Snowflake and Anthropic announce $200 million partnership to bring agentic AI to global enterprises",
+  "published_at": "2025-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/snowflake-anthropic-expanded-partnership",
+  "description": "A multi-year partnership brings Claude to Snowflake's 12,600+ customers to deploy AI agents across regulated industries.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "2c33ada8d43f50e139a2101fa09c3e76d24843c960c9e9b210e53dce76824efb",
+  "word_count": 803,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/snowflake-anthropic-expanded-partnership",
+  "last_checked_at": "2026-11-13T05:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:55+00:00",
+  "content_updated_at": "2026-11-13T05:04:55+00:00",
+  "path": "articles/anthropic/2025/1ea0e1b057f025a51937"
+}

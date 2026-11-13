@@ -1,0 +1,54 @@
+{
+  "id": "9ab874ca894491c8d411",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-baselines-ppo",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T00:11:38.022Z",
+  "title": "Proximal Policy Optimization",
+  "published_at": "2017-07-20",
+  "last_attempt_at": "2026-11-13T05:09:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-baselines-ppo",
+  "description": "We’re releasing a new class of reinforcement learning algorithms, Proximal Policy Optimization (PPO), which perform comparably or better than state-of-the-art approaches while being much simpler to implement and tune. PPO has become the default reinforcement learning algorithm at OpenAI because of its ease of use and good performance.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1502.05477",
+    "https://arxiv.org/abs/1506.02438",
+    "https://arxiv.org/abs/1611.01224",
+    "https://arxiv.org/abs/1707.06347",
+    "https://github.com/openai",
+    "https://github.com/openai/baselines",
+    "https://github.com/openai/roboschool/blob/master/agent_zoo/demo_keyboard_humanoid1.py",
+    "https://github.com/openai/roboschool/tree/master/agent_zoo"
+  ],
+  "language": "en-US",
+  "content_hash": "0581225b0521bed4fc0548a13ec8feff20d53b90dbcd023effd286a8f3ee32ca",
+  "word_count": 740,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-baselines-ppo",
+  "last_checked_at": "2026-11-13T05:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:58+00:00",
+  "content_updated_at": "2026-11-13T05:09:58+00:00",
+  "path": "articles/openai/2017/9ab874ca894491c8d411",
+  "feed_published_at": "2017-07-20"
+}

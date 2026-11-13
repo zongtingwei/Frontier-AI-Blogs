@@ -1,0 +1,47 @@
+{
+  "id": "6082ca4d94ff35bf8692",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/ramp-boris-office-hours",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:40+00:00",
+  "title": "Office Hours: Building for the model that doesn’t exist yet",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/ramp-boris-office-hours",
+  "description": "Ramp CTO Rahul Sengottuvelu joins Boris Cherny on running agents across the whole engineering lifecycle. Watch the episode and read the full transcript.\n",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "42f75e27d4c3b76b83a0c289622c442dae60304783ed41ccdfbe2be2142bcd79",
+  "word_count": 4421,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/ramp-boris-office-hours",
+  "last_checked_at": "2026-11-13T05:07:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:42+00:00",
+  "content_updated_at": "2026-11-13T05:07:42+00:00",
+  "path": "articles/anthropic/undated/6082ca4d94ff35bf8692"
+}

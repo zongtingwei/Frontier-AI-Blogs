@@ -1,0 +1,47 @@
+{
+  "id": "29e68e91144a958e3d1b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/jamf-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:21+00:00",
+  "title": "How Jamf’s engineering team turns structured workflows into interactive tools with Cowork",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/jamf-qa",
+  "description": "Jamf turns workflows into reusable tools in 45 minutes. Read the case study to see how they use Claude Cowork.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d89becf99318d82132891d6713029ccfd593250702597b7aa12f54579939e3ac",
+  "word_count": 1283,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "workflow",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/jamf-qa",
+  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:22+00:00",
+  "content_updated_at": "2026-11-13T05:05:22+00:00",
+  "path": "articles/anthropic/undated/29e68e91144a958e3d1b"
+}

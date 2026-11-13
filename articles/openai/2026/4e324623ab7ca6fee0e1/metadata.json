@@ -1,0 +1,45 @@
+{
+  "id": "4e324623ab7ca6fee0e1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/radisson",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:55.033Z",
+  "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
+  "published_at": "2026-10-07",
+  "last_attempt_at": "2026-11-13T05:06:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/radisson",
+  "description": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9a18045447ba966b9a5ba70d34d79dba60e9247c3fb53508e2d1be75929f6bad",
+  "word_count": 1097,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/radisson",
+  "last_checked_at": "2026-11-13T05:06:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:57+00:00",
+  "content_updated_at": "2026-11-13T05:06:57+00:00",
+  "path": "articles/openai/2026/4e324623ab7ca6fee0e1",
+  "feed_published_at": "2026-10-07"
+}

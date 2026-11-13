@@ -1,0 +1,57 @@
+{
+  "id": "6eea4a089f0fab4bc7d6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/ai-ci-cd-on-call",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:17+00:00",
+  "title": "Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures",
+  "published_at": "2026-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/ai-ci-cd-on-call",
+  "description": "How Anthropic runs AI incident response for CI/CD: an engineer on our Continuous Integration team walks through the Claude Tag agent that detects, triages, and resolves CI failures.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sachin Malhotra"
+    }
+  ],
+  "resources": [
+    "https://github.com/anthropics/oncall-kit",
+    "https://github.com/anthropics/oncall-kit/blob/main/templates/ONCALL.md",
+    "https://github.com/anthropics/oncall-kit/blob/main/test-fixtures/RUNBOOK.md",
+    "https://github.com/anthropics/oncall-kit/tree/main/skills/triage"
+  ],
+  "language": "en",
+  "content_hash": "04ce81253a3282937a0a60d71e58fcac33d68906c3d2fbcac614b310e36974c2",
+  "word_count": 2032,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/ai-ci-cd-on-call",
+  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:18+00:00",
+  "content_updated_at": "2026-11-13T05:08:18+00:00",
+  "path": "articles/anthropic/2026/6eea4a089f0fab4bc7d6"
+}

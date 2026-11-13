@@ -1,0 +1,47 @@
+{
+  "id": "2b542b2a14cf6887c840",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-ai-for-everyone",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:35.045Z",
+  "title": "Scaling AI for everyone",
+  "published_at": "2026-02-27",
+  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-ai-for-everyone",
+  "description": "Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b259025f5fc207fc280f7c63da2a3a6416322659cf2b1566e30be499e6015b4d",
+  "word_count": 517,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "meeting",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-ai-for-everyone",
+  "last_checked_at": "2026-11-13T05:05:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:27+00:00",
+  "content_updated_at": "2026-11-13T05:05:27+00:00",
+  "path": "articles/openai/2026/2b542b2a14cf6887c840",
+  "feed_published_at": "2026-02-27"
+}

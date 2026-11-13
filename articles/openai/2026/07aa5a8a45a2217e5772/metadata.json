@@ -1,0 +1,39 @@
+{
+  "id": "07aa5a8a45a2217e5772",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/bio-bug-bounty",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:34.397Z",
+  "title": "OpenAI Bio Bug Bounty",
+  "published_at": "2026-07-09",
+  "last_attempt_at": "2026-11-13T05:03:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/bio-bug-bounty",
+  "description": "Details about the OpenAI Bio Bounty program",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9f8a03d14668bd12d836080328b3407db2dea3bba097958315efa7b8a5e867cc",
+  "word_count": 279,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/bio-bug-bounty",
+  "last_checked_at": "2026-11-13T05:04:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:01+00:00",
+  "content_updated_at": "2026-11-13T05:04:01+00:00",
+  "path": "articles/openai/2026/07aa5a8a45a2217e5772",
+  "feed_published_at": "2026-07-09"
+}

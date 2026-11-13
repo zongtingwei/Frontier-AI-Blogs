@@ -1,0 +1,42 @@
+{
+  "id": "1d53def10d28af817fb1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/compliance-api-cowork-and-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:51+00:00",
+  "title": "Compliance API coverage extends to Claude Cowork and Claude Code",
+  "published_at": "2026-08-11",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/compliance-api-cowork-and-claude-code",
+  "description": "Claude's Compliance API now covers Cowork across the desktop app, web, and mobile, as well as Claude Code in the CLI and desktop app. Coverage is in beta for Claude Enterprise customers.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c60263302b835912398064abdf96041ae3dde8594cf5b3c591aed8f70730a3b7",
+  "word_count": 359,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "powerpoint",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/compliance-api-cowork-and-claude-code",
+  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "path": "articles/anthropic/2026/1d53def10d28af817fb1"
+}

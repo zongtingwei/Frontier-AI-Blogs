@@ -1,0 +1,47 @@
+{
+  "id": "61d53abed82407dafb4a",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/inverse-scaling",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Inverse Scaling in Test-Time Compute",
+  "last_attempt_at": "2026-11-13T05:16:23+00:00",
+  "published_at": "2025-07-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/inverse-scaling",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/2212.09251",
+    "https://arxiv.org/abs/2507.14417"
+  ],
+  "language": "en",
+  "content_hash": "3ea7c9a5382172cc0d0328b15e47f4d723ee02b9d91fd6b9150cb0b56e906d88",
+  "word_count": 574,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/inverse-scaling",
+  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:44+00:00",
+  "content_updated_at": "2026-11-13T05:07:44+00:00",
+  "path": "articles/anthropic/2025/61d53abed82407dafb4a",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

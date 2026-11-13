@@ -1,0 +1,50 @@
+{
+  "id": "d10887182b0f17de86d7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/building-ai-agents-for-startups",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:59+00:00",
+  "title": "Building AI agents for startups",
+  "published_at": "2025-11-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-ai-agents-for-startups",
+  "description": "For resource-constrained startups, AI agents autonomously handle complex processes, reclaiming founder time, providing expert-level capabilities, and maintaining quality while moving fast.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "abb19e192e2a73f0f07f832591661642723b3931fcfe0fe8efda2300ee31206a",
+  "word_count": 1599,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ],
+    "life-sciences": [
+      "biomedical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/building-ai-agents-for-startups",
+  "last_checked_at": "2026-11-13T05:12:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:00+00:00",
+  "content_updated_at": "2026-11-13T05:12:00+00:00",
+  "path": "articles/anthropic/2025/d10887182b0f17de86d7"
+}

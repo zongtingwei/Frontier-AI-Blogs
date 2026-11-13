@@ -1,0 +1,54 @@
+{
+  "id": "389ab448b1904bc0f03b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-4o-image-generation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:27.488Z",
+  "title": "Introducing 4o Image Generation",
+  "published_at": "2025-03-25",
+  "last_attempt_at": "2026-11-13T05:06:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-4o-image-generation",
+  "description": "This 2025 launch introduced native image generation in GPT‑4o, including stronger text rendering and instruction following. Explore ChatGPT Images 2.5.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b2c864ee5e80a6d27e5d9b30afc831462a677df8e89f96b2bc09087557ac2ccf",
+  "word_count": 1438,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "post-training",
+      "alignment",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-4o-image-generation",
+  "last_checked_at": "2026-11-13T05:06:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:05+00:00",
+  "content_updated_at": "2026-11-13T05:06:05+00:00",
+  "path": "articles/openai/2025/389ab448b1904bc0f03b",
+  "feed_published_at": "2025-03-25"
+}

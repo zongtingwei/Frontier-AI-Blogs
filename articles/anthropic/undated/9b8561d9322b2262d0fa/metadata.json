@@ -1,0 +1,62 @@
+{
+  "id": "9b8561d9322b2262d0fa",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/reward-seeker",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Training a Misaligned Reward Seeker",
+  "last_attempt_at": "2026-11-13T05:16:31+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/reward-seeker",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/teaching-claude-why/",
+    "https://arxiv.org/abs/2311.08379",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2607.18966",
+    "https://arxiv.org/pdf/2506.19823",
+    "https://arxiv.org/pdf/2510.05179",
+    "https://arxiv.org/pdf/2511.18397",
+    "https://www-cdn.anthropic.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61/Claude%20Opus%204.8%20System%20Card.pdf",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd/Claude%20Sonnet%204.5%20System%20Card.pdf",
+    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+    "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf"
+  ],
+  "language": "en",
+  "content_hash": "b2ae2296f596854c3a78219dc834afe8fcc4736acac3205972c1a0af88f65a6b",
+  "word_count": 22113,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/reward-seeker",
+  "last_checked_at": "2026-11-13T05:16:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:59+00:00",
+  "content_updated_at": "2026-11-13T05:09:59+00:00",
+  "path": "articles/anthropic/undated/9b8561d9322b2262d0fa",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

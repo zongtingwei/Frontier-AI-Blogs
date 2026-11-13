@@ -1,0 +1,46 @@
+{
+  "id": "fb1881e6560d4dbf0b47",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:42+00:00",
+  "title": "How Anthropic's marketing operations team uses Claude Cowork to automate reporting and campaign builds",
+  "published_at": "2026-07-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
+  "description": "How the marketing operations team at Anthropic uses Claude Cowork to automate marketing reporting and marketing campaign builds.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8ca76ac1d0ca9d5b25ec6094fac8a2ef5d1c5068cb1d4f3b5badb49ba8c4cea9",
+  "word_count": 1474,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
+  "last_checked_at": "2026-11-13T05:13:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:44+00:00",
+  "content_updated_at": "2026-11-13T05:13:44+00:00",
+  "path": "articles/anthropic/2026/fb1881e6560d4dbf0b47"
+}

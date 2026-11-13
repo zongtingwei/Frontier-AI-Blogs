@@ -1,0 +1,40 @@
+{
+  "id": "96e52799c7c80cf16f67",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/law-and-company",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:48+00:00",
+  "title": "Law&Company transforms legal services in South Korea with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/law-and-company",
+  "description": "Law&Company reaches 20% of South Korea’s practicing lawyers. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b3f729abd37f9e084a8b6e7cdca8ef15ec7dbc270ed27a032df3d2ca59cc3f75",
+  "word_count": 764,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/law-and-company",
+  "last_checked_at": "2026-11-13T05:09:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:49+00:00",
+  "content_updated_at": "2026-11-13T05:09:49+00:00",
+  "path": "articles/anthropic/undated/96e52799c7c80cf16f67"
+}

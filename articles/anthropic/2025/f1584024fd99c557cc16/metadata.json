@@ -1,0 +1,57 @@
+{
+  "id": "f1584024fd99c557cc16",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-for-life-sciences",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:13:45.000Z",
+  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "title": "Claude for Life Sciences",
+  "published_at": "2025-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-for-life-sciences",
+  "description": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "fdb50b951469b0aa2ab0eddc6543ef910421c58cb4a97807fcc9e80c818a7038",
+  "word_count": 895,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "genomics",
+      "single-cell",
+      "life sciences",
+      "biomedical",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-for-life-sciences",
+  "last_checked_at": "2026-11-13T05:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:22+00:00",
+  "content_updated_at": "2026-11-13T05:13:22+00:00",
+  "path": "articles/anthropic/2025/f1584024fd99c557cc16"
+}

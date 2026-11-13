@@ -1,0 +1,41 @@
+{
+  "id": "d51a9a8e930fd26f849d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:08+00:00",
+  "title": "Giving admins more visibility and control over Claude spend",
+  "published_at": "2026-07-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
+  "description": "Richer admin analytics, model-level entitlements, and spend alerts for Claude Enterprise so admins can track adoption, manage cost, and set guardrails that fit their org. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a4784a532e77b0fe48d672cd943c19b3a400692691e5ef0a7b35b6d688acd22a",
+  "word_count": 782,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
+  "last_checked_at": "2026-11-13T05:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:10+00:00",
+  "content_updated_at": "2026-11-13T05:12:10+00:00",
+  "path": "articles/anthropic/2026/d51a9a8e930fd26f849d"
+}

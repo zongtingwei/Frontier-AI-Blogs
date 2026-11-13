@@ -1,0 +1,42 @@
+{
+  "id": "7fd7e01c8a2072063e13",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-11T00:15:28.186Z",
+  "title": "Iranian influence nexus: Cross-platform activity",
+  "published_at": "2025-02-01",
+  "last_attempt_at": "2026-11-13T05:08:53+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+  "description": "OpenAI banned Iran-linked accounts using AI to generate articles and social posts tied to IUVM and STORM-2035 influence activity.",
+  "author": null,
+  "resources": [
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/5bc57431-a7a9-49ad-944d-b93b7d35d0fc.pdf",
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "554197e1e3e7254e0ae25f52619433a4dba89e957cd1e34f643af2d3e1217b44",
+  "word_count": 750,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+  "last_checked_at": "2026-11-13T05:08:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:57+00:00",
+  "content_updated_at": "2026-11-13T05:08:57+00:00",
+  "path": "articles/openai/2025/7fd7e01c8a2072063e13",
+  "feed_published_at": "2025-02-01"
+}

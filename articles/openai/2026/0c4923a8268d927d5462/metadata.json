@@ -1,0 +1,45 @@
+{
+  "id": "0c4923a8268d927d5462",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:40.369Z",
+  "title": "Working with the American Psychological Association on youth mental health and AI",
+  "published_at": "2026-08-06",
+  "last_attempt_at": "2026-11-13T05:04:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
+  "description": "OpenAI and the American Psychological Association advance evidence-based guidance, resources, and safeguards for responsible AI use and youth mental health.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "84d39a156a47b175ae141772162a5921ef3b47ef7d44b66920e698b8d08e1f64",
+  "word_count": 718,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
+  "last_checked_at": "2026-11-13T05:04:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:11+00:00",
+  "content_updated_at": "2026-11-13T05:04:11+00:00",
+  "path": "articles/openai/2026/0c4923a8268d927d5462",
+  "feed_published_at": "2026-08-06"
+}

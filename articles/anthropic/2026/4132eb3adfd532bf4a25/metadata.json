@@ -1,0 +1,49 @@
+{
+  "id": "4132eb3adfd532bf4a25",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-rwanda-mou",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:30.000Z",
+  "last_attempt_at": "2026-11-13T05:06:22+00:00",
+  "title": "Anthropic and the Government of Rwanda sign MOU for AI in health and education",
+  "published_at": "2026-02-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-rwanda-mou",
+  "description": "A three-year agreement, Anthropic's first multi-sector government MOU in Africa, spanning health, education, and public services.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "d27c6cdca6bff763a5bdb83988643cb401c4eaa6fe29ddf331a15749812c93cb",
+  "word_count": 417,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-rwanda-mou",
+  "last_checked_at": "2026-11-13T05:06:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:23+00:00",
+  "content_updated_at": "2026-11-13T05:06:23+00:00",
+  "path": "articles/anthropic/2026/4132eb3adfd532bf4a25"
+}

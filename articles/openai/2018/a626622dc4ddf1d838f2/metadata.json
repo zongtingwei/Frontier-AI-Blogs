@@ -1,0 +1,45 @@
+{
+  "id": "a626622dc4ddf1d838f2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-international-2018-results",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T04:37:09.933Z",
+  "title": "The International 2018: Results",
+  "published_at": "2018-08-23",
+  "last_attempt_at": "2026-11-13T05:10:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-international-2018-results",
+  "description": "OpenAI Five lost two games against top Dota 2 players at The International in Vancouver this week, maintaining a good chance of winning for the first 20–35 minutes of both games.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "eddcc0dc3fcbaa12f193cacff28500876cce16cec9496a08946afb454b96d01e",
+  "word_count": 751,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-international-2018-results",
+  "last_checked_at": "2026-11-13T05:10:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:23+00:00",
+  "content_updated_at": "2026-11-13T05:10:23+00:00",
+  "path": "articles/openai/2018/a626622dc4ddf1d838f2",
+  "feed_published_at": "2018-08-23"
+}

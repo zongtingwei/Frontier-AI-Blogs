@@ -1,0 +1,58 @@
+{
+  "id": "8c8b67d910ad96cd3cec",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/quantifying-generalization-in-reinforcement-learning",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T16:48:54.243Z",
+  "title": "Quantifying generalization in reinforcement learning",
+  "published_at": "2018-12-06",
+  "last_attempt_at": "2026-11-13T05:09:24+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/quantifying-generalization-in-reinforcement-learning",
+  "description": "We’re releasing CoinRun, a training environment which provides a metric for an agent’s ability to transfer its experience to novel situations and has already helped clarify a longstanding puzzle in reinforcement learning. CoinRun strikes a desirable balance in complexity: the environment is simpler than traditional platformer games like Sonic the Hedgehog but still poses a worthy generalization challenge for state of the art algorithms.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1502.03167",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/1708.04552",
+    "https://arxiv.org/abs/1802.01561",
+    "https://arxiv.org/abs/1804.03720",
+    "https://arxiv.org/abs/1804.06893",
+    "https://arxiv.org/abs/1806.10729",
+    "https://arxiv.org/abs/1812.02341",
+    "https://arxiv.org/pdf/1810.00123.pdf",
+    "https://arxiv.org/pdf/1810.12282.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/coinrun"
+  ],
+  "language": "en-US",
+  "content_hash": "7b1212fb3c1443d9b0c89bc53814ca0552ee23e537205fe5e07199dd42b170d6",
+  "word_count": 1164,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/quantifying-generalization-in-reinforcement-learning",
+  "last_checked_at": "2026-11-13T05:09:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:26+00:00",
+  "content_updated_at": "2026-11-13T05:09:26+00:00",
+  "path": "articles/openai/2018/8c8b67d910ad96cd3cec",
+  "feed_published_at": "2018-12-06"
+}

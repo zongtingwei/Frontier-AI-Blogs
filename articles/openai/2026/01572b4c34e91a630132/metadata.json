@@ -1,0 +1,55 @@
+{
+  "id": "01572b4c34e91a630132",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/equip-responses-api-computer-environment",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-03T11:02:38.590Z",
+  "title": "From model to agent: Equipping the Responses API with a computer environment",
+  "published_at": "2026-03-11",
+  "last_attempt_at": "2026-11-13T05:03:25+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/equip-responses-api-computer-environment",
+  "description": "How OpenAI built an agent runtime using the Responses API, shell tool, and hosted containers to run secure, scalable agents with files, tools, and state.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "eb98dbac57d539c4a7c0d8e682d8feec964160b456e7a3d11a1ecb98fbe5f299",
+  "word_count": 2134,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/equip-responses-api-computer-environment",
+  "last_checked_at": "2026-11-13T05:03:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:27+00:00",
+  "content_updated_at": "2026-11-13T05:03:27+00:00",
+  "path": "articles/openai/2026/01572b4c34e91a630132",
+  "feed_published_at": "2026-03-11"
+}

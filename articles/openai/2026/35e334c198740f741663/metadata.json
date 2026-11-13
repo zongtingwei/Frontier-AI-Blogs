@@ -1,0 +1,52 @@
+{
+  "id": "35e334c198740f741663",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "title": "GPT-6.1 Terra",
+  "published_at": "2026-10-26",
+  "last_attempt_at": "2026-11-13T05:05:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "description": "Delivering fast and capable computer use at scale",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "80b8505481a28ab225cab89aa331db721c217fb976cee4d011648b32a285e0a9",
+  "word_count": 724,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "last_checked_at": "2026-11-13T05:05:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:58+00:00",
+  "content_updated_at": "2026-11-13T05:05:58+00:00",
+  "path": "articles/openai/2026/35e334c198740f741663",
+  "feed_published_at": "2026-10-26"
+}

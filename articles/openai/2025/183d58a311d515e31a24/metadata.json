@@ -1,0 +1,52 @@
+{
+  "id": "183d58a311d515e31a24",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:07:24.942Z",
+  "title": "Addendum to OpenAI o3 and o4-mini system card: Codex",
+  "published_at": "2025-05-16",
+  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
+  "description": "Codex is a cloud-based coding agent. Codex is powered by codex-1, a version of OpenAI o3 optimized for software engineering. codex-1 was trained using reinforcement learning on real-world coding tasks in a variety of environments to generate code that closely mirrors human style and PR preferences, adheres precisely to instructions, and iteratively runs tests until passing results are achieved.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/8df7697b-c1b2-4222-be00-1fd3298f351d/codex_system_card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6b213d0063d0bb779f24433daecb3e46c6bc232d4cec27d96e6b8d4d6b6a0b12",
+  "word_count": 219,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
+  "last_checked_at": "2026-11-13T05:04:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:39+00:00",
+  "content_updated_at": "2026-11-13T05:04:39+00:00",
+  "path": "articles/openai/2025/183d58a311d515e31a24",
+  "feed_published_at": "2025-05-16"
+}

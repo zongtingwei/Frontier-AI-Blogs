@@ -1,0 +1,49 @@
+{
+  "id": "52cff05d9dc22f4b8417",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "title": "How the product designer who built Claude Design uses it to explore ideas before building them",
+  "published_at": "2026-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+  "description": "Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design (in beta) to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "cbad31ab5d00ce2962cad3d8bcc6d37d59115e31bd429fe73a7f53e749c508b8",
+  "word_count": 1857,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "meeting",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "path": "articles/anthropic/2026/52cff05d9dc22f4b8417"
+}

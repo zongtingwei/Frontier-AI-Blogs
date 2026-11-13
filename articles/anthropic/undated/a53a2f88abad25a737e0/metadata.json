@@ -1,0 +1,42 @@
+{
+  "id": "a53a2f88abad25a737e0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/the-code-modernization-playbook",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:19+00:00",
+  "title": "The Code Modernization Playbook",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/the-code-modernization-playbook",
+  "description": "Transform legacy systems with agentic coding: the trends blocking transformation, real-world use cases, ROI, and a phased plan with Claude Code.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/fc3733a4a6086c12cc9533f4429264479439c6c7.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "16f3bf5b1f740d9f33730b3c8af419023b6bfa57f30f7863fbf058404b17329f",
+  "word_count": 88,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/the-code-modernization-playbook",
+  "last_checked_at": "2026-11-13T05:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:21+00:00",
+  "content_updated_at": "2026-11-13T05:10:21+00:00",
+  "path": "articles/anthropic/undated/a53a2f88abad25a737e0"
+}

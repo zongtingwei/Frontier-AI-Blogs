@@ -1,0 +1,41 @@
+{
+  "id": "2de76809a5988efa5e8b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/advancing-youth-safety-in-emea",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:43.896Z",
+  "title": "Advancing youth safety and wellbeing in EMEA",
+  "published_at": "2026-05-05",
+  "last_attempt_at": "2026-11-13T05:05:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-youth-safety-in-emea",
+  "description": "Explore OpenAI’s European Youth Safety Blueprint and EMEA Youth & Wellbeing Grants, advancing safe, responsible AI for teens, families, and educators.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/7a407ee9-b5f8-46bd-9a40-76cc66ef5b9e/a-european-youth-safety-blueprint-for-ai-chatbots.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "646fbcf97956122599b336b45fb149b45e1e1b6cf23854d9a74bc287bd691ecd",
+  "word_count": 711,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/advancing-youth-safety-in-emea",
+  "last_checked_at": "2026-11-13T05:05:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:35+00:00",
+  "content_updated_at": "2026-11-13T05:05:35+00:00",
+  "path": "articles/openai/2026/2de76809a5988efa5e8b",
+  "feed_published_at": "2026-05-05"
+}

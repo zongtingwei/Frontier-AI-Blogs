@@ -1,0 +1,45 @@
+{
+  "id": "032a72a6e2127c3b4bf2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/wasmer",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:49:14.519Z",
+  "title": "How Wasmer used Codex to build a Node.js runtime for the edge",
+  "published_at": "2026-06-03",
+  "last_attempt_at": "2026-11-13T05:03:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/wasmer",
+  "description": "See how Wasmer used Codex with GPT-5.5 to build a Node.js runtime for the edge, accelerating development 10x to 20x and shipping in weeks instead of months.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "41bd4002bbe61a4490f6d52830b3c648ca835165022093b8004ec4f0a7064532",
+  "word_count": 690,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/wasmer",
+  "last_checked_at": "2026-11-13T05:03:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:46+00:00",
+  "content_updated_at": "2026-11-13T05:03:46+00:00",
+  "path": "articles/openai/2026/032a72a6e2127c3b4bf2",
+  "feed_published_at": "2026-06-03"
+}

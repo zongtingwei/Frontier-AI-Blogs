@@ -1,0 +1,55 @@
+{
+  "id": "e9167e656930e3f1b732",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:49.385Z",
+  "title": "Separating signal from noise in coding evaluations",
+  "published_at": "2026-07-08",
+  "last_attempt_at": "2026-11-13T05:12:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+  "description": "A new analysis from OpenAI reveals issues in SWE-Bench Pro, a popular coding benchmark, raising concerns about reliability and accuracy in evaluating AI models.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7c7724cc1313d9edfb8e544612ac0f13987102c956cc8e753b77064b43834071",
+  "word_count": 1181,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+  "last_checked_at": "2026-11-13T05:13:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:01+00:00",
+  "content_updated_at": "2026-11-13T05:13:01+00:00",
+  "path": "articles/openai/2026/e9167e656930e3f1b732",
+  "feed_published_at": "2026-07-08"
+}

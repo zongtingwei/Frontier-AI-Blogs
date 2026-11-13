@@ -1,0 +1,52 @@
+{
+  "id": "95dedf578de78f3ec264",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-models-google-cloud",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:31.112Z",
+  "title": "OpenAI models are coming to Google Cloud",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:15:39+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/95dedf578de78f3ec264",
+  "feed_published_at": "2026-10-21",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-models-google-cloud",
+  "description": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-10-21",
+  "content_hash": "d81afa33d00d25eba978bc7dc4f57517673ff31ebf384ef16199ddb4fea4209a",
+  "word_count": 384,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-models-google-cloud",
+  "last_checked_at": "2026-11-13T05:15:42+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:42+00:00",
+  "content_updated_at": "2026-11-13T05:15:42+00:00"
+}

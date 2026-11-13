@@ -1,0 +1,39 @@
+{
+  "id": "7d13c09d051d6c879b33",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T08:33:06.738Z",
+  "title": "Adebayo Ogunlesi joins OpenAI’s Board of Directors",
+  "published_at": "2025-01-14",
+  "last_attempt_at": "2026-11-13T05:08:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
+  "description": "Adebayo Ogunlesi Joins OpenAI’s Board of Directors",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f66d479cfa0794fa6715ff84f9b5256443e94894f5d57d330a62c1b2eaef9ac4",
+  "word_count": 473,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
+  "last_checked_at": "2026-11-13T05:08:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:48+00:00",
+  "content_updated_at": "2026-11-13T05:08:48+00:00",
+  "path": "articles/openai/2025/7d13c09d051d6c879b33",
+  "feed_published_at": "2025-01-14"
+}

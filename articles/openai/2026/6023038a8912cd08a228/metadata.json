@@ -1,0 +1,45 @@
+{
+  "id": "6023038a8912cd08a228",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/asana",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:59.968Z",
+  "title": "Asana completed a years-long code migration in 2 weeks with Codex",
+  "published_at": "2026-08-18",
+  "last_attempt_at": "2026-11-13T05:07:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/asana",
+  "description": "Asana used OpenAI Codex to replace an outdated testing system in two weeks, with about $12K in model and infrastructure costs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a7cca57bcd7ec7c2e95e615171240f8049553b7b26f1940d2ba5241822cdcf11",
+  "word_count": 419,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/asana",
+  "last_checked_at": "2026-11-13T05:07:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:42+00:00",
+  "content_updated_at": "2026-11-13T05:07:42+00:00",
+  "path": "articles/openai/2026/6023038a8912cd08a228",
+  "feed_published_at": "2026-08-18"
+}

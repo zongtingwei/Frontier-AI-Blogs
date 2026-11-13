@@ -1,0 +1,55 @@
+{
+  "id": "6628cd67b75bc6b70ebd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/data-analysis",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T07:40:27.436Z",
+  "title": "Analyzing data with ChatGPT",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/data-analysis",
+  "description": "Learn how to explore datasets, generate insights, create visualizations, and turn findings into actionable decisions with ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "245299a4b870c2d46add2fcc5576e7394f9dc5875708578d68cfc41eed612af6",
+  "word_count": 998,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/data-analysis",
+  "last_checked_at": "2026-11-13T05:15:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:29+00:00",
+  "content_updated_at": "2026-11-13T05:15:29+00:00",
+  "path": "articles/openai/2026/6628cd67b75bc6b70ebd"
+}

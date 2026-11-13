@@ -1,0 +1,48 @@
+{
+  "id": "2dd60b354003b80e519e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/you-dot-com",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:31+00:00",
+  "title": "You.com enhances search and productivity with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/you-dot-com",
+  "description": "You.com grew revenue 1000% and hit 1 billion queries. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d846b5f21e8459fe3e30b4ae21f5c9baefca5b066c3e48b48d0a226e358bfa39",
+  "word_count": 740,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/you-dot-com",
+  "last_checked_at": "2026-11-13T05:05:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:33+00:00",
+  "content_updated_at": "2026-11-13T05:05:33+00:00",
+  "path": "articles/anthropic/undated/2dd60b354003b80e519e"
+}

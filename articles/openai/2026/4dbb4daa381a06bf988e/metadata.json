@@ -1,0 +1,47 @@
+{
+  "id": "4dbb4daa381a06bf988e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:48.445Z",
+  "title": "Industrial policy for the Intelligence Age",
+  "published_at": "2026-06-09",
+  "last_attempt_at": "2026-11-13T05:06:53+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
+  "description": "Explore our ambitious, people-first industrial policy ideas for the AI era—focused on expanding opportunity, sharing prosperity, and building resilient institutions as advanced intelligence evolves.",
+  "author": null,
+  "resources": [
+    "http://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf",
+    "https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "924cee46ea453217042b2ee66e164e9bc1fe26a91193682b3462460f86c87aa1",
+  "word_count": 219,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
+  "last_checked_at": "2026-11-13T05:06:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:55+00:00",
+  "content_updated_at": "2026-11-13T05:06:55+00:00",
+  "path": "articles/openai/2026/4dbb4daa381a06bf988e",
+  "feed_published_at": "2026-06-09"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "282f3791a4aeb335d767",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/pwc-expanded-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:56:19.000Z",
+  "last_attempt_at": "2026-11-13T05:05:17+00:00",
+  "title": "PwC is deploying Claude to build technology, execute deals, and reinvent enterprise functions for clients",
+  "published_at": "2026-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/pwc-expanded-partnership",
+  "description": "PwC expands its partnership with Anthropic to deploy Claude across its workforce, train 30,000 staff, and launch a joint Center of Excellence.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "1ed0b85a069f1e4e8f08e06a04f4c338b4a3429d81aa67333ec14c37226fc0dc",
+  "word_count": 1296,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "spreadsheet",
+      "presentation",
+      "meeting",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/pwc-expanded-partnership",
+  "last_checked_at": "2026-11-13T05:05:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:18+00:00",
+  "content_updated_at": "2026-11-13T05:05:18+00:00",
+  "path": "articles/anthropic/2026/282f3791a4aeb335d767"
+}

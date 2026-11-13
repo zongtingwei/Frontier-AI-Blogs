@@ -1,0 +1,54 @@
+{
+  "id": "2081c76ea2b4319d2ba2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:25.853Z",
+  "title": "Introducing gpt-oss-safeguard",
+  "published_at": "2025-10-29",
+  "last_attempt_at": "2026-11-13T05:04:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+  "description": "OpenAI introduces gpt-oss-safeguard—open-weight reasoning models for safety classification that let developers apply and iterate on custom policies.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2310.17389",
+    "https://github.com/openai",
+    "https://github.com/openai/moderation-api-release",
+    "https://github.com/roostorg/open-models",
+    "https://github.com/roostorg/open-models/",
+    "https://huggingface.co/collections/openai/gpt-oss-safeguard"
+  ],
+  "language": "en-US",
+  "content_hash": "ba0ec1a8cfc82d7f92272c5cef13c3c144a427cdf1e7b7d44f65ea55e7641dfb",
+  "word_count": 1613,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+  "last_checked_at": "2026-11-13T05:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:59+00:00",
+  "content_updated_at": "2026-11-13T05:04:59+00:00",
+  "path": "articles/openai/2025/2081c76ea2b4319d2ba2",
+  "feed_published_at": "2025-10-29"
+}

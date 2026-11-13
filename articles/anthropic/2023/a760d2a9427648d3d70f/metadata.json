@@ -1,0 +1,41 @@
+{
+  "id": "a760d2a9427648d3d70f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:36:04.000Z",
+  "last_attempt_at": "2026-11-13T05:10:23+00:00",
+  "title": "An AI policy tool for today: Ambitiously invest in NIST",
+  "published_at": "2023-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist",
+  "description": "Anthropic urges Congress to ambitiously fund NIST to build AI measurement tools, standards, and testbeds.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/c429f993f5a3a5ea1808414df6e67fcb8d36ca86.pdf"
+  ],
+  "language": "en",
+  "content_hash": "55dca44e6c7d5f137a1eac9af4ae3c1e41c58e1a2a00bf5eed4d8e2ec55c8c34",
+  "word_count": 1026,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist",
+  "last_checked_at": "2026-11-13T05:10:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:24+00:00",
+  "content_updated_at": "2026-11-13T05:10:24+00:00",
+  "path": "articles/anthropic/2023/a760d2a9427648d3d70f"
+}

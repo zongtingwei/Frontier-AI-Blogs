@@ -1,0 +1,59 @@
+{
+  "id": "770888ccbd426c4863cf",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/challenges-hopes",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "3 Challenges and 2 Hopes for the Safety of Unsupervised Elicitation",
+  "last_attempt_at": "2026-11-13T05:16:25+00:00",
+  "published_at": "2026-03-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/challenges-hopes",
+  "description": null,
+  "author": null,
+  "resources": [
+    "http://github.com/callumcanavan/challenges-for-unsupervised-elicitation",
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://alignment.anthropic.com/2025/unsupervised-elicitation/",
+    "https://arxiv.org/abs/2110.14168",
+    "https://arxiv.org/abs/2212.03827",
+    "https://arxiv.org/abs/2306.03819",
+    "https://arxiv.org/abs/2312.10029",
+    "https://arxiv.org/abs/2506.10139",
+    "https://arxiv.org/abs/2602.20400",
+    "https://arxiv.org/pdf/2504.10374"
+  ],
+  "language": "en",
+  "content_hash": "61e393eee0d12d528468ab94bd86fd51662b7b3cf3170c10619bd1cecbb84c40",
+  "word_count": 2618,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "post-training",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/challenges-hopes",
+  "last_checked_at": "2026-11-13T05:16:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:34+00:00",
+  "content_updated_at": "2026-11-13T05:08:34+00:00",
+  "path": "articles/anthropic/2026/770888ccbd426c4863cf",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

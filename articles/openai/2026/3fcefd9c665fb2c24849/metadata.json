@@ -1,0 +1,50 @@
+{
+  "id": "3fcefd9c665fb2c24849",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:52:03.187Z",
+  "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
+  "published_at": "2026-09-22",
+  "last_attempt_at": "2026-11-13T05:06:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+  "description": "GPT‑6 Astra allowed Parallel’s agents to research and synthesize labor-market data in half the time and at half the cost vs. prior models.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "287f593dc9eeb171172e32ee74a4afbd61ec0c86954776dcacb23930cfd2d89c",
+  "word_count": 338,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+  "last_checked_at": "2026-11-13T05:06:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:22+00:00",
+  "content_updated_at": "2026-11-13T05:06:22+00:00",
+  "path": "articles/openai/2026/3fcefd9c665fb2c24849",
+  "feed_published_at": "2026-09-22"
+}

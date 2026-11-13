@@ -1,0 +1,52 @@
+{
+  "id": "0817f4ca347754c5703b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/april-23-postmortem",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-18T21:26:26.000Z",
+  "title": "An update on recent Claude Code quality reports",
+  "last_attempt_at": "2026-11-13T05:03:58+00:00",
+  "published_at": "2026-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-18",
+  "canonical_url": "https://www.anthropic.com/research/april-23-postmortem",
+  "description": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened, what we fixed, and what we're changing.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ac41d297d6bdfd9c919da0b1d22b815c52bfa898cd23098c8009f48fa7cbf03e",
+  "word_count": 1701,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/april-23-postmortem",
+  "last_checked_at": "2026-11-13T05:03:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:59+00:00",
+  "content_updated_at": "2026-11-13T05:03:59+00:00",
+  "path": "articles/anthropic/2026/0817f4ca347754c5703b"
+}

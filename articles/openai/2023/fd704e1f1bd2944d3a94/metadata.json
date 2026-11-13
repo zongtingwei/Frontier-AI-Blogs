@@ -1,0 +1,46 @@
+{
+  "id": "fd704e1f1bd2944d3a94",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/viable",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T17:27:00.656Z",
+  "title": "Viable",
+  "published_at": "2023-07-07",
+  "last_attempt_at": "2026-11-13T05:13:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/viable",
+  "description": "Viable uses GPT-4 to analyze qualitative data at a revolutionary scale with unparalleled accuracy.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "98df3fdf3ff94c793321d673c82b6bb6377d139d563b72f3f9e6ce55794235fd",
+  "word_count": 662,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/viable",
+  "last_checked_at": "2026-11-13T05:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:48+00:00",
+  "content_updated_at": "2026-11-13T05:13:48+00:00",
+  "path": "articles/openai/2023/fd704e1f1bd2944d3a94",
+  "feed_published_at": "2023-07-07"
+}

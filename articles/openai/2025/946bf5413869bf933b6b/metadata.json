@@ -1,0 +1,50 @@
+{
+  "id": "946bf5413869bf933b6b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/mirakl",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T08:26:24.385Z",
+  "title": "Inside Mirakl’s agentic commerce vision",
+  "published_at": "2025-12-01",
+  "last_attempt_at": "2026-11-13T05:09:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/mirakl",
+  "description": "Mirakl is redefining commerce through AI agents and ChatGPT Enterprise—achieving faster documentation, smarter customer support, and building toward agent-native commerce with Mirakl Nexus.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8f37f2de7822bcfb3092f14918a4e9d5925e54085e2c6b25ddf130ac7008ef4b",
+  "word_count": 573,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/mirakl",
+  "last_checked_at": "2026-11-13T05:09:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:45+00:00",
+  "content_updated_at": "2026-11-13T05:09:45+00:00",
+  "path": "articles/openai/2025/946bf5413869bf933b6b",
+  "feed_published_at": "2025-12-01"
+}

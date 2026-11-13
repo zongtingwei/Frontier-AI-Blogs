@@ -1,0 +1,39 @@
+{
+  "id": "4d535568cbd37c262538",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/compliance-framework-SB53",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:06:15.000Z",
+  "last_attempt_at": "2026-11-13T05:06:52+00:00",
+  "title": "Sharing our compliance framework for California's Transparency in Frontier AI Act",
+  "published_at": "2025-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/compliance-framework-SB53",
+  "description": "Anthropic's Frontier Compliance Framework discloses how we assess and manage catastrophic AI risks under California's Transparency in Frontier AI Act.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ba5caeb226cc39997d9d5a544e3fe60b588f39db71edc7e444e4614b78a80163",
+  "word_count": 694,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/compliance-framework-SB53",
+  "last_checked_at": "2026-11-13T05:06:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:53+00:00",
+  "content_updated_at": "2026-11-13T05:06:53+00:00",
+  "path": "articles/anthropic/2025/4d535568cbd37c262538"
+}

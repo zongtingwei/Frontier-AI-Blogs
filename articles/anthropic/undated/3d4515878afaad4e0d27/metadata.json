@@ -1,0 +1,40 @@
+{
+  "id": "3d4515878afaad4e0d27",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/classdojo",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:13+00:00",
+  "title": "ClassDojo saves teachers time with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/classdojo",
+  "description": "ClassDojo reaches 45 million users in 180 countries. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "949527363168b22a2bac0488ae1038318795685296f24fcde7615eba20b48f33",
+  "word_count": 992,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/classdojo",
+  "last_checked_at": "2026-11-13T05:06:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:14+00:00",
+  "content_updated_at": "2026-11-13T05:06:14+00:00",
+  "path": "articles/anthropic/undated/3d4515878afaad4e0d27"
+}

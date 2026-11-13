@@ -1,0 +1,45 @@
+{
+  "id": "8507fe265cd93d40c8a1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/pacific-community-ventures",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:05+00:00",
+  "title": "Pacific Community Ventures scales worker feedback 10x with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/pacific-community-ventures",
+  "description": "Pacific Community Ventures scaled its qualitative research 10x. Read the case study to see how they use Claude for Nonprofits.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ac1e1128622153ff969f16d69bbfc66b82af73aaa064f8483343a5a88a8f3948",
+  "word_count": 1423,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/pacific-community-ventures",
+  "last_checked_at": "2026-11-13T05:09:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:06+00:00",
+  "content_updated_at": "2026-11-13T05:09:06+00:00",
+  "path": "articles/anthropic/undated/8507fe265cd93d40c8a1"
+}

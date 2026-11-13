@@ -1,0 +1,39 @@
+{
+  "id": "101605e3044aa24dfa0a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:40.100Z",
+  "title": "New ways to learn math and science in ChatGPT",
+  "published_at": "2026-03-10",
+  "last_attempt_at": "2026-11-13T05:04:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+  "description": "ChatGPT introduces interactive visual explanations for math and science, helping students explore formulas, variables, and concepts in real time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "933cf29f219c0ef11769c89176f2ee78771547e3e8af0a078f670641eeacd300",
+  "word_count": 614,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+  "last_checked_at": "2026-11-13T05:04:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:21+00:00",
+  "content_updated_at": "2026-11-13T05:04:21+00:00",
+  "path": "articles/openai/2026/101605e3044aa24dfa0a",
+  "feed_published_at": "2026-03-10"
+}

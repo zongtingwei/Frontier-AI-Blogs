@@ -1,0 +1,46 @@
+{
+  "id": "66c1793d494899ed43e9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:56+00:00",
+  "title": "Securing the frontier: How JetBrains evaluates and deploys Claude Fable 5",
+  "published_at": "2026-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
+  "description": "How JetBrains uses Claude Fable 5 and why they view safeguards and data retention as central to working with frontier models.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4310155a79797f9eb208eebfcbd648121b49155a5757c5b92c1796c60bb77627",
+  "word_count": 1028,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
+  "last_checked_at": "2026-11-13T05:07:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:57+00:00",
+  "content_updated_at": "2026-11-13T05:07:57+00:00",
+  "path": "articles/anthropic/2026/66c1793d494899ed43e9"
+}

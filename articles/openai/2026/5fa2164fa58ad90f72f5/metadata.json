@@ -1,0 +1,49 @@
+{
+  "id": "5fa2164fa58ad90f72f5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/our-approach-to-localization",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:45.403Z",
+  "title": "Making AI work for everyone, everywhere",
+  "published_at": "2026-02-06",
+  "last_attempt_at": "2026-11-13T05:07:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/our-approach-to-localization",
+  "description": "OpenAI shares its approach to AI localization, showing how globally shared frontier models can be adapted to local languages, laws, and cultures without compromising safety.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "abb0beb5ab2324e6c97649cf26d489b26471fd5c80740648405d7ad1c2d64867",
+  "word_count": 638,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/our-approach-to-localization",
+  "last_checked_at": "2026-11-13T05:07:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:41+00:00",
+  "content_updated_at": "2026-11-13T05:07:41+00:00",
+  "path": "articles/openai/2026/5fa2164fa58ad90f72f5",
+  "feed_published_at": "2026-02-06"
+}

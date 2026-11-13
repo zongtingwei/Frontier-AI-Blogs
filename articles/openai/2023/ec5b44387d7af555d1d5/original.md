@@ -1,0 +1,28 @@
+# Summer Health
+
+Source: https://openai.com/index/summer-health
+
+![Summer Health](https://images.ctfassets.net/kftzwdyauwt9/8d4bc05f-b69d-4b7f-23beba0a7dee/6a9c438c6d3a2dc985d9e11721f8adc9/summer_health.png?w=3840&q=90&fm=webp)
+
+![An adult and a child in a hammock](https://images.ctfassets.net/kftzwdyauwt9/3hLNfPkB5u0hCv4RQDTxd3/9cb865ef921c555efa0eff4ad7f7fe4d/summerhealth.jpeg?w=3840&q=90&fm=webp)
+
+Summer Health provides parents with access to fast, reliable pediatric care at any time of the day (or night), all via text message. However, as any parent or doctor knows, medical care doesn’t end when the visit is over. That’s where medical visit notes come in, documenting what was discussed, what the care plan is, and any necessary follow-ups.
+
+Traditionally, medical visit notes are a common source of frustration for both doctors and parents. Pediatricians need to painstakingly translate their detailed observations from medical shorthand into a complete summary of the visit. Medical care providers spend over 50% of their time on administrative tasks like writing visit notes, taking time away from providing patient care and leading to burnout. Meanwhile, parents often experience delays in receiving visit notes, and these notes typically contain medical jargon and can be hard to understand.
+
+Summer Health believed that generative AI could help radically improve medical visit notes for parents, all while saving time for providers. After a pediatrician writes down their observations during the visit, an LLM could summarize this text into clear, jargon-free notes that could be easily shared.
+
+As Summer Health explored potential partners, OpenAI stood out, because its platform offered leading LLM models along with the ability to provide Business Associate Agreement (BAAs) to fulfill HIPAA compliance. GPT‑4's robust capabilities in understanding complex medical language and its adaptability to user requirements made it the ideal choice for this use case.
+
+![Summer Health App](https://images.ctfassets.net/kftzwdyauwt9/dd62d1c3-aaa9-43e9-bd4c1f76f766/83faa4eec9effdaf7096ef80c1ce2018/summer-health-app.png?w=3840&q=90&fm=webp)
+
+“We thought this was something we would get to in 5 years. Seeing that vision pulled forward has been amazing, and we’re excited to continue this journey with OpenAI.”
+
+Summer Health quickly built and launched their new medical visit notes feature, which uses GPT‑4 to automatically generate visit notes from a doctor’s detailed written observations. Notes are then quickly reviewed by the pediatrician before being shared with parents. In collaboration with OpenAI, Summer Health rigorously fine-tuned the model, added a clinical review process to ensure accuracy and relevance in medical contexts, and continues to improve the model based on expert feedback.
+
+The results have been transformative:
+
+1. **Pediatrician efficiency:** Doctors have reported a significant reduction in the time taken for note-taking and administrative tasks by 5x, from 10 minutes per visit note to 2 minutes. This allows them more time for patient care and reduces end-of-day fatigue for providers, as well as improving note accuracy and consistency. Delays in completing visit notes have been reduced by 400%.
+2. **Parent satisfaction:** The feedback from parents has been overwhelmingly positive. Many shared that these visit notes were the best they ever experienced. They appreciated the clear, concise notes and felt more informed about their child's health and any recommended follow-up actions.
+
+Matthew Woo, co-founder and Head of Product at Summer Health, said, “We thought this was something we would get to in 5 years. Seeing that vision pulled forward has been amazing, and we’re excited to continue this journey with OpenAI.”

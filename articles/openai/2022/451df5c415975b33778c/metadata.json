@@ -1,0 +1,45 @@
+{
+  "id": "451df5c415975b33778c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/leadership-team-update",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T06:37:10.452Z",
+  "title": "OpenAI leadership team update",
+  "published_at": "2022-05-05",
+  "last_attempt_at": "2026-11-13T05:06:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/leadership-team-update",
+  "description": "We’re happy to announce several executive role changes that reflect our recent progress and will ensure continued momentum toward our next major milestones.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8b61d0819e4c861961d1a9ff9a995e92404b58d73348a0848a5afc2050ca0cd2",
+  "word_count": 287,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/leadership-team-update",
+  "last_checked_at": "2026-11-13T05:06:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:33+00:00",
+  "content_updated_at": "2026-11-13T05:06:33+00:00",
+  "path": "articles/openai/2022/451df5c415975b33778c",
+  "feed_published_at": "2022-05-05"
+}

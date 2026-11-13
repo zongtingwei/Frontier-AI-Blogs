@@ -1,0 +1,57 @@
+{
+  "id": "469345dd38743a921434",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/workspace-agents",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-11T01:52:27.055Z",
+  "title": "Workspace agents",
+  "published_at": "2026-04-22",
+  "feed_published_at": "2026-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/workspace-agents",
+  "description": "Learn how to build and use workspace agents in ChatGPT to automate repeatable workflows, connect tools, and streamline team operations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-22",
+  "content_hash": "805c83661fc0bb1c5339262f75f91d32e597a6623844293acf25227895c3fc0f",
+  "word_count": 1779,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "document",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/workspace-agents",
+  "last_checked_at": "2026-11-13T05:15:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:22+00:00",
+  "content_updated_at": "2026-11-13T05:15:22+00:00",
+  "path": "articles/openai/2026/469345dd38743a921434"
+}

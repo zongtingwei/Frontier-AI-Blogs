@@ -1,0 +1,45 @@
+{
+  "id": "56b15a316092221d9fea",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-academy-for-news-organizations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:59.244Z",
+  "title": "Introducing OpenAI Academy for News Organizations",
+  "published_at": "2025-12-17",
+  "last_attempt_at": "2026-11-13T05:07:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-academy-for-news-organizations",
+  "description": "OpenAI is launching the OpenAI Academy for News Organizations, a new learning hub built with the American Journalism Project and The Lenfest Institute to help newsrooms use AI effectively. The Academy offers training, practical use cases, and responsible-use guidance to support journalists, editors, and publishers as they adopt AI in their reporting and operations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ccf6929e40aa5082f0388b4666a74d78c04c3404c42886efeef4dc5080cba2f5",
+  "word_count": 591,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-academy-for-news-organizations",
+  "last_checked_at": "2026-11-13T05:07:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:16+00:00",
+  "content_updated_at": "2026-11-13T05:07:16+00:00",
+  "path": "articles/openai/2025/56b15a316092221d9fea",
+  "feed_published_at": "2025-12-17"
+}

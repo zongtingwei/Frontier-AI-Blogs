@@ -1,0 +1,45 @@
+{
+  "id": "432336263c6e996954d7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-code-desktop-redesign",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:28+00:00",
+  "title": "Redesigning Claude Code on desktop for parallel agents",
+  "published_at": "2026-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-code-desktop-redesign",
+  "description": "Today, we're releasing a redesign of the Claude Code desktop app, built to help you run more Claude Code tasks at once.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "e619cf653a07a3f5e1223f5542ce69d7857c986479813d1e0e61e943c7259447",
+  "word_count": 557,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-code-desktop-redesign",
+  "last_checked_at": "2026-11-13T05:06:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:29+00:00",
+  "content_updated_at": "2026-11-13T05:06:29+00:00",
+  "path": "articles/anthropic/2026/432336263c6e996954d7"
+}

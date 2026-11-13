@@ -1,0 +1,55 @@
+{
+  "id": "21425385112b9ed6a50d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/diff-tool",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T17:00:17.000Z",
+  "last_attempt_at": "2026-11-13T05:04:59+00:00",
+  "title": "A “diff” tool for AI: Finding behavioral differences in new models ",
+  "published_at": "2026-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/diff-tool",
+  "description": "A new interpretability method compares models with different architectures to surface behavioral differences, tested across four open-source models.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2602.11729",
+    "https://arxiv.org/pdf/2504.02922",
+    "https://arxiv.org/pdf/2505.17441",
+    "https://huggingface.co/Qwen/Qwen3-8B",
+    "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+    "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "https://huggingface.co/openai/gpt-oss-20b",
+    "https://www.arxiv.org/pdf/2506.19823"
+  ],
+  "language": "en",
+  "content_hash": "eb3c7dae6c10f97689a9f814d7921579cab0871df8eb7f2d399b1ef6ad45ae2d",
+  "word_count": 1980,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/diff-tool",
+  "last_checked_at": "2026-11-13T05:05:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:00+00:00",
+  "content_updated_at": "2026-11-13T05:05:00+00:00",
+  "path": "articles/anthropic/2026/21425385112b9ed6a50d"
+}

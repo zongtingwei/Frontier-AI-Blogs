@@ -1,0 +1,57 @@
+{
+  "id": "5becf449a527f5c9c85c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-security-now-in-research-preview",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:12.310Z",
+  "title": "Codex Security: now in research preview",
+  "published_at": "2026-03-06",
+  "last_attempt_at": "2026-11-13T05:07:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-security-now-in-research-preview",
+  "description": "Codex Security is an AI application security agent that analyzes project context to detect, validate, and patch complex vulnerabilities with higher confidence and less noise.",
+  "author": null,
+  "resources": [
+    "https://github.com/advisories/GHSA-fc3h-92p8-h36f",
+    "https://github.com/advisories/GHSA-p6x6-9mx6-26wj",
+    "https://github.com/gogs/gogs/security/advisories/GHSA-p6x6-9mx6-26wj",
+    "https://github.com/openai",
+    "https://github.com/openssh/openssh-portable/commit/c991273c18afc490313a9f282383eaf59d9c13b9"
+  ],
+  "language": "en-US",
+  "content_hash": "851cfc1fa28c96b697d86f8417a59d13c48ae83afb487db67a323ccc365345eb",
+  "word_count": 1245,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-security-now-in-research-preview",
+  "last_checked_at": "2026-11-13T05:07:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:30+00:00",
+  "content_updated_at": "2026-11-13T05:07:30+00:00",
+  "path": "articles/openai/2026/5becf449a527f5c9c85c",
+  "feed_published_at": "2026-03-06"
+}

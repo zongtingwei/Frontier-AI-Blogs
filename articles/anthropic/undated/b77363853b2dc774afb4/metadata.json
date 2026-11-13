@@ -1,0 +1,56 @@
+{
+  "id": "b77363853b2dc774afb4",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/april-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - April 2024",
+  "last_attempt_at": "2026-11-13T05:11:02+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/april-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2001.08361",
+    "https://arxiv.org/abs/2203.15556",
+    "https://arxiv.org/abs/2305.18290",
+    "https://arxiv.org/abs/2310.17191",
+    "https://arxiv.org/abs/2401.01967",
+    "https://arxiv.org/abs/2403.19647",
+    "https://arxiv.org/pdf/2403.00745.pdf",
+    "https://arxiv.org/pdf/2403.19647.pdf"
+  ],
+  "language": "en",
+  "content_hash": "03b3e51c902b6c1cac04c0c973dc43f8131bbbdf594750dc09f627d05dad9d93",
+  "word_count": 6193,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/april-update/index.html",
+  "last_checked_at": "2026-11-13T05:11:03+00:00",
+  "last_error": null,
+  "etag": "W/\"3dcdec67c7a446f19e1f3dc7f2e15c52\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:27 GMT",
+  "first_archived_at": "2026-11-13T05:11:03+00:00",
+  "content_updated_at": "2026-11-13T05:11:03+00:00",
+  "path": "articles/anthropic/undated/b77363853b2dc774afb4",
+  "feed_updated_at": "2024-04-26T00:00:00+00:00"
+}

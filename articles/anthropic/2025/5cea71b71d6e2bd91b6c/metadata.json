@@ -1,0 +1,48 @@
+{
+  "id": "5cea71b71d6e2bd91b6c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/exploring-model-welfare",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-22T08:59:33.000Z",
+  "last_attempt_at": "2026-11-13T05:07:31+00:00",
+  "title": "Exploring model welfare",
+  "published_at": "2025-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-22",
+  "canonical_url": "https://www.anthropic.com/research/exploring-model-welfare",
+  "description": "Announcing a new research program at Anthropic on model welfare",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2411.00986"
+  ],
+  "language": "en",
+  "content_hash": "1ad2918220e50960d94aeca94b8f4ea6b62f5772b0dddb71837ca81ac7fe6ce0",
+  "word_count": 371,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/exploring-model-welfare",
+  "last_checked_at": "2026-11-13T05:07:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:32+00:00",
+  "content_updated_at": "2026-11-13T05:07:32+00:00",
+  "path": "articles/anthropic/2025/5cea71b71d6e2bd91b6c"
+}

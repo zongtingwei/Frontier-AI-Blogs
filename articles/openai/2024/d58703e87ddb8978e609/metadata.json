@@ -1,0 +1,50 @@
+{
+  "id": "d58703e87ddb8978e609",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/extracting-concepts-from-gpt-4",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:24:19.484Z",
+  "title": "Extracting concepts from GPT‑4",
+  "published_at": "2024-06-06",
+  "last_attempt_at": "2026-11-13T05:12:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/extracting-concepts-from-gpt-4",
+  "description": "Using new techniques for scaling sparse autoencoders, we automatically identified 16 million patterns in GPT-4's computations.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2406.04093",
+    "https://github.com/openai",
+    "https://github.com/openai/sparse_autoencoder"
+  ],
+  "language": "en-US",
+  "content_hash": "6e13aa8354b0f27b2375fc1df477ba1f73ef938f61bfca9a66934e07c62a2b08",
+  "word_count": 870,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/extracting-concepts-from-gpt-4",
+  "last_checked_at": "2026-11-13T05:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:12+00:00",
+  "content_updated_at": "2026-11-13T05:12:12+00:00",
+  "path": "articles/openai/2024/d58703e87ddb8978e609",
+  "feed_published_at": "2024-06-06"
+}

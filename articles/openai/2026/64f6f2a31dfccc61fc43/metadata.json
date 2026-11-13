@@ -1,0 +1,39 @@
+{
+  "id": "64f6f2a31dfccc61fc43",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/investing-in-merge-labs",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:47.472Z",
+  "title": "Investing in Merge Labs",
+  "published_at": "2026-01-15",
+  "last_attempt_at": "2026-11-13T05:07:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/investing-in-merge-labs",
+  "description": "OpenAI is investing in Merge Labs to support new brain computer interfaces that bridge biological and artificial intelligence to maximize human ability, agency, and experience.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d0ba0fe24a6f4d22187f94b8f906c1afb9cef803a52b62728f4decd100ee96ea",
+  "word_count": 275,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/investing-in-merge-labs",
+  "last_checked_at": "2026-11-13T05:07:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:53+00:00",
+  "content_updated_at": "2026-11-13T05:07:53+00:00",
+  "path": "articles/openai/2026/64f6f2a31dfccc61fc43",
+  "feed_published_at": "2026-01-15"
+}

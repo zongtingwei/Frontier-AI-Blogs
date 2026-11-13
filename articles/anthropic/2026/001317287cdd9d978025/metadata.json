@@ -1,0 +1,39 @@
+{
+  "id": "001317287cdd9d978025",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/fable-mythos-access",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:31:27.000Z",
+  "last_attempt_at": "2026-11-13T05:03:23+00:00",
+  "title": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5",
+  "published_at": "2026-06-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/fable-mythos-access",
+  "description": "The US government has issued an export control directive suspending all access to Fable 5 and Mythos 5 by foreign nationals inside or outside the US.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ac725b7a8673e360d6ccb82de5382263f646464d08cf1d66224dafee5df3b2aa",
+  "word_count": 764,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/fable-mythos-access",
+  "last_checked_at": "2026-11-13T05:03:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:23+00:00",
+  "content_updated_at": "2026-11-13T05:03:23+00:00",
+  "path": "articles/anthropic/2026/001317287cdd9d978025"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "55cf833bc7db90864269",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-ai-training-scales",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T10:21:24.658Z",
+  "title": "How AI training scales",
+  "published_at": "2018-12-14",
+  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-ai-training-scales",
+  "description": "We’ve discovered that the gradient noise scale, a simple statistical metric, predicts the parallelizability of neural network training on a wide range of tasks. Since complex tasks tend to have noisier gradients, increasingly large batch sizes are likely to become useful in the future, removing one potential limit to further growth of AI systems. More broadly, these results show that neural network training need not be considered a mysterious art, but can be rigorized and systematized.",
+  "author": null,
+  "resources": [
+    "http://www.optimization-online.org/DB_FILE/2011/11/3226.pdf",
+    "https://arxiv.org/abs/1206.1106",
+    "https://arxiv.org/abs/1610.05792",
+    "https://arxiv.org/abs/1612.05086",
+    "https://arxiv.org/abs/1706.05699",
+    "https://arxiv.org/abs/1712.00409",
+    "https://arxiv.org/abs/1807.11205",
+    "https://arxiv.org/abs/1808.01371",
+    "https://arxiv.org/abs/1811.02084",
+    "https://arxiv.org/abs/1811.03600",
+    "https://arxiv.org/pdf/1812.06162.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c928f54f9e09f6ffe6992b99fd7ad74376cfd3a4455a0ed8fb5d8b4161a0c767",
+  "word_count": 1366,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-ai-training-scales",
+  "last_checked_at": "2026-11-13T05:07:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:12+00:00",
+  "content_updated_at": "2026-11-13T05:07:12+00:00",
+  "path": "articles/openai/2018/55cf833bc7db90864269",
+  "feed_published_at": "2018-12-14"
+}

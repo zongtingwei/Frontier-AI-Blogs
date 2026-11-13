@@ -1,0 +1,51 @@
+{
+  "id": "dae8a87d79470879817e",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Rethinking skills and prompts for GPT-6 Astra",
+  "last_attempt_at": "2026-11-13T05:19:46+00:00",
+  "published_at": "2026-09-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+  "description": "Revisit skill descriptions, AGENTS.md, and task prompts to avoid bloated context.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "889d88998520e46618c1e52b66036e6e24d82959062a3940ffd8b5d9ce8f251d",
+  "word_count": 1032,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+  "last_checked_at": "2026-11-13T05:19:50+00:00",
+  "last_error": null,
+  "etag": "W/\"6609fe389aa82667b0d6c612c4dbc9b3\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:30:00 GMT",
+  "first_archived_at": "2026-11-13T05:12:20+00:00",
+  "content_updated_at": "2026-11-13T05:12:20+00:00",
+  "path": "articles/openai/2026/dae8a87d79470879817e",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

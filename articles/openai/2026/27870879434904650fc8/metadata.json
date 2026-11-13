@@ -1,0 +1,40 @@
+{
+  "id": "27870879434904650fc8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-10-22T00:17:20.157Z",
+  "title": "PRC-linked influence operations are targeting AI debates in the US",
+  "published_at": "2026-06-10",
+  "last_attempt_at": "2026-11-13T05:05:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
+  "description": "A new report from OpenAI details PRC-linked influence operations using AI to target U.S. tech debates, data center narratives, tariffs, and false claims  about ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/96b559fa-c165-4575-805d-e636909e2f78/June-2026-Threat-Report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1facae1f35455319844b80fc89000fabdd53a447e738482ce9f9d23fcb3c0fcc",
+  "word_count": 450,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
+  "last_checked_at": "2026-11-13T05:05:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:18+00:00",
+  "content_updated_at": "2026-11-13T05:05:18+00:00",
+  "path": "articles/openai/2026/27870879434904650fc8",
+  "feed_published_at": "2026-06-10"
+}

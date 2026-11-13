@@ -1,0 +1,56 @@
+{
+  "id": "577ddf6b90e6d70b4338",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:52.680Z",
+  "title": "Advancing the next era of national science",
+  "published_at": "2026-07-22",
+  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+  "description": "OpenAI outlines its commitment to advancing American science working with the U.S. Department of Energy and national labs to use frontier AI to accelerate discovery.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f64c4a5f4e183ec42bb01e3e3fab9f5b90921751bdfa51c211fcdabf436881ee",
+  "word_count": 774,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "multimodal"
+    ],
+    "productivity": [
+      "productivity",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+  "last_checked_at": "2026-11-13T05:07:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:19+00:00",
+  "content_updated_at": "2026-11-13T05:07:19+00:00",
+  "path": "articles/openai/2026/577ddf6b90e6d70b4338",
+  "feed_published_at": "2026-07-22"
+}

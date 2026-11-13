@@ -1,0 +1,58 @@
+{
+  "id": "e17d0bf107811c3dfa1a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:05:27.097Z",
+  "title": "New models and developer products announced at DevDay",
+  "published_at": "2023-11-06",
+  "last_attempt_at": "2026-11-13T05:16:06+00:00",
+  "last_error": null,
+  "path": "articles/openai/2023/e17d0bf107811c3dfa1a",
+  "feed_published_at": "2023-11-06",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
+  "description": "GPT-4 Turbo with 128K context and lower prices, the new Assistants API, GPT-4 Turbo with Vision, DALL·E 3 API, and more.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/consistencydecoder",
+    "https://github.com/openai/whisper"
+  ],
+  "language": "en-US",
+  "page_published_at": "2023-11-06",
+  "content_hash": "24814ab33bfd7cf280ab062f8282f7b61b32a1c35d11cd7c38eac9714146b6e3",
+  "word_count": 2049,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "post-training",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
+  "last_checked_at": "2026-11-13T05:16:09+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:09+00:00",
+  "content_updated_at": "2026-11-13T05:16:09+00:00"
+}

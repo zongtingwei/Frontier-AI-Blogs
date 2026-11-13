@@ -1,0 +1,55 @@
+{
+  "id": "ac90ade86eae5c0db28c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T08:52:05.713Z",
+  "title": "Everyday work with ChatGPT Work",
+  "published_at": "2026-04-23",
+  "feed_published_at": "2026-04-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
+  "description": "Learn practical ChatGPT Work workflows for recurring tasks, updates, research, planning, and team operations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-23",
+  "content_hash": "98a4b66d8ada69783d7d44525cc74f96a03f062fb9f47929e9dfa60c822ff9d6",
+  "word_count": 268,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
+  "last_checked_at": "2026-11-13T05:15:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:53+00:00",
+  "content_updated_at": "2026-11-13T05:15:53+00:00",
+  "path": "articles/openai/2026/ac90ade86eae5c0db28c"
+}

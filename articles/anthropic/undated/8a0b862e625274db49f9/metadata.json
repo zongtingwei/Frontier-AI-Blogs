@@ -1,0 +1,45 @@
+{
+  "id": "8a0b862e625274db49f9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/delivery-hero",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:17+00:00",
+  "title": "How Delivery Hero’s agent merges 100+ pull requests a day with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/delivery-hero",
+  "description": "Delivery Hero’s agent merges 100+ pull requests a day. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "363d19c0ff483d7fb70c84c3f7c5281cb9f8638d06424653044ba0d0b0ae857b",
+  "word_count": 1416,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/delivery-hero",
+  "last_checked_at": "2026-11-13T05:09:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:19+00:00",
+  "content_updated_at": "2026-11-13T05:09:19+00:00",
+  "path": "articles/anthropic/undated/8a0b862e625274db49f9"
+}

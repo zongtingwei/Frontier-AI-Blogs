@@ -1,0 +1,40 @@
+{
+  "id": "a62afaaaa047bb54d2c6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/amira",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:21+00:00",
+  "title": "Amira helps millions of students master reading with the Science of Reading and Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/amira",
+  "description": "Amira drives 70% faster reading growth for students. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "105ae13661529fc9addec566f498a5b3dcb098bc943107850b89558355b90a89",
+  "word_count": 906,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/amira",
+  "last_checked_at": "2026-11-13T05:10:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:22+00:00",
+  "content_updated_at": "2026-11-13T05:10:22+00:00",
+  "path": "articles/anthropic/undated/a62afaaaa047bb54d2c6"
+}

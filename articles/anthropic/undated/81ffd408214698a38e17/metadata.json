@@ -1,0 +1,49 @@
+{
+  "id": "81ffd408214698a38e17",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/vega",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:58+00:00",
+  "title": "Vega’s cyber defense platform returns 67% of analysts’ time with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/vega",
+  "description": "Vega accelerates threat investigations 44x while cutting legacy SIEM costs by 82% with Claude. Read the case study to see how they build on the Claude Platform. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "216acc21d9b01e438ff715887746bdbfaa588b7cda316566d850cba50a17aa2a",
+  "word_count": 1173,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/vega",
+  "last_checked_at": "2026-11-13T05:08:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:59+00:00",
+  "content_updated_at": "2026-11-13T05:08:59+00:00",
+  "path": "articles/anthropic/undated/81ffd408214698a38e17"
+}

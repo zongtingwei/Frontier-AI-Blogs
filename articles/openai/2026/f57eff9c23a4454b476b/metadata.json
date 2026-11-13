@@ -1,0 +1,52 @@
+{
+  "id": "f57eff9c23a4454b476b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:54.760Z",
+  "title": "Advancing computer use with Ironclad",
+  "published_at": "2026-10-06",
+  "last_attempt_at": "2026-11-13T05:13:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+  "description": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a0284e5022cd28a43912c5f3f468a14a9a858b5341a0058044b17d177a6a1e57",
+  "word_count": 997,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:32+00:00",
+  "content_updated_at": "2026-11-13T05:13:32+00:00",
+  "path": "articles/openai/2026/f57eff9c23a4454b476b",
+  "feed_published_at": "2026-10-06"
+}

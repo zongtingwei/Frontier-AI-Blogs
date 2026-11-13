@@ -1,0 +1,52 @@
+{
+  "id": "f1a4cfc83ebc31da0e54",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/81k-economics",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
+  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "title": "What 81,000 people told us about the economics of AI",
+  "published_at": "2026-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/81k-economics",
+  "description": "Anthropic's recent survey of 81,000 Claude users provides a way to connect people’s economic concerns with what we’ve quantified in Claude traffic.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://cdn.sanity.io/files/4zrzovbb/website/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+    "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf"
+  ],
+  "language": "en",
+  "content_hash": "a0a8b44e445ff0709d4736912bcb3106b0c45ac2c43802e2fb6ce0c4d1097156",
+  "word_count": 2169,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/81k-economics",
+  "last_checked_at": "2026-11-13T05:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:22+00:00",
+  "content_updated_at": "2026-11-13T05:13:22+00:00",
+  "path": "articles/anthropic/2026/f1a4cfc83ebc31da0e54"
+}

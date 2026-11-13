@@ -1,0 +1,52 @@
+{
+  "id": "1210658ba3a307691a81",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:23+00:00",
+  "title": "Improving skill-creator: Test, measure, and refine Agent Skills",
+  "published_at": "2026-03-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
+  "description": "Skill authors now have tools to verify their skills work, catch regressions, and improve descriptions—no coding required.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
+    "https://github.com/anthropics/skills/tree/main/skills",
+    "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+  ],
+  "language": "en",
+  "content_hash": "5bfb7a20674564a3ffba16d4252bfc88943cfc1848da8a3d8317a3e23e4a9837",
+  "word_count": 876,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
+  "last_checked_at": "2026-11-13T05:04:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:25+00:00",
+  "content_updated_at": "2026-11-13T05:04:25+00:00",
+  "path": "articles/anthropic/2026/1210658ba3a307691a81"
+}

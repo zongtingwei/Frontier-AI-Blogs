@@ -1,0 +1,94 @@
+# Lessons learned on language model safety and misuse
+
+Source: https://openai.com/index/language-model-safety-and-misuse
+
+# Lessons learned on language model safety and misuse
+
+We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed models.
+
+![Language Model Safety And Misuse](https://images.ctfassets.net/kftzwdyauwt9/e79d5812-3f9d-4a68-fb55442ce63e/97766c4b0f3e6ab5ca5b08d085e1e26c/image-11.webp?w=3840&q=90&fm=webp)
+
+Illustration: Justin Jay Wang
+
+## Summary
+
+The deployment of powerful AI systems has enriched our understanding of safety and misuse far more than would have been possible through research alone. Notably: API-based language model misuse often comes in different forms than we feared most; we have identified limitations in existing language model evaluations that we are addressing with novel benchmarks and classifiers; and basic safety research offers significant benefits for the commercial utility of AI systems.
+
+Over the past two years, we’ve learned a lot about how language models can be used and abused—insights we couldn’t have gained without the experience of real-world deployment. In June 2020, we began giving access to developers and researchers to the [OpenAI API](https://openai.com/api/), an interface for accessing and building applications on top of new AI models developed by OpenAI. Deploying GPT‑3, Codex, and other models in a way that reduces risks of harm has posed various technical and policy challenges.
+
+Large language models are now capable of performing a [very wide range of tasks(opens in a new window)](https://arxiv.org/abs/2005.14165), often out of the box. Their risk profiles, potential applications, and wider effects on society [remain(opens in a new window)](https://arxiv.org/abs/2108.07258) [poorly(opens in a new window)](https://arxiv.org/abs/2102.02503) [understood(opens in a new window)](https://deepmind.com/research/publications/2021/ethical-and-social-risks-of-harm-from-language-models). As a result, our deployment approach emphasizes continuous iteration, and makes use of the following strategies aimed at maximizing the benefits of deployment while reducing associated risks:
+
+- Pre-deployment risk analysis, leveraging a growing set of safety evaluations and red teaming tools (e.g., we checked our InstructGPT for any safety degradations using the evaluations [discussed below](https://openai.com/index/language-model-safety-and-misuse/#risk-impact-measurement))
+- Starting with a small user base (e.g., both GPT‑3 and our [InstructGPT](https://openai.com/index/instruction-following/) series began as private betas)
+- Studying the results of pilots of novel use cases (e.g., exploring the conditions under which we could safely enable longform content generation, working with a small number of customers)
+- Implementing processes that help keep a pulse on usage (e.g., review of use cases, token quotas, and rate limits)
+- Conducting detailed retrospective reviews (e.g., of safety incidents and major deployments)
+
+There is no silver bullet for responsible deployment, so we try to learn about and address our models’ limitations, and potential avenues for misuse, at every stage of development and deployment. This approach allows us to learn as much as we can about safety and policy issues at small scale and incorporate those insights prior to launching larger-scale deployments.
+
+“There is no silver bullet for responsible deployment.”
+
+While not exhaustive, some areas where we’ve invested so far include<sup>:</sup>
+
+- Pre-training [data(opens in a new window)](https://arxiv.org/abs/2005.14165) curation and filtering
+- [Fine-tuning](https://openai.com/index/improving-language-model-behavior/) models to better [follow instructions](https://openai.com/index/instruction-following/)
+- Risk analysis of potential deployments
+- Providing detailed user [documentation(opens in a new window)](https://beta.openai.com/docs/introduction/overview)
+- Building [tools(opens in a new window)](https://beta.openai.com/docs/engines/content-filter) to screen harmful model outputs
+- Reviewing use cases against our [policies(opens in a new window)](https://beta.openai.com/docs/usage-guidelines)
+- Monitoring for signs of [misuse](https://openai.com/index/language-model-safety-and-misuse/#misuse)
+- Studying the [impacts of our models](https://openai.com/index/language-model-safety-and-misuse/#risk-impact-measurement)
+
+Since each stage of intervention has limitations, a holistic approach is necessary.
+
+There are areas where we could have done more and where we still have room for improvement. For example, when we first worked on GPT‑3, we viewed it as an internal research artifact rather than a production system and were not as aggressive in filtering out toxic training data as we might have otherwise been. We have invested more in researching and removing such material for subsequent models. We have taken longer to address some instances of misuse in cases where we did not have clear policies on the subject, and have gotten better at iterating on those policies. And we continue to iterate towards a package of safety requirements that is maximally effective in addressing risks, while also being clearly communicated to developers and minimizing excessive friction.
+
+Still, we believe that our approach has enabled us to measure and reduce various types of harms from language model use compared to a more hands-off approach, while at the same time enabling a wide range of scholarly, artistic, and commercial applications of our models.
+
+OpenAI has been active in researching the risks of AI misuse since our early work on the [malicious use of AI(opens in a new window)](https://arxiv.org/abs/1802.07228) in 2018 and [on GPT‑2(opens in a new window)](https://arxiv.org/abs/1908.09203) in 2019, and we have paid particular attention to AI systems empowering influence operations. We have [worked with(opens in a new window)](https://www.cambridge.org/core/journals/journal-of-experimental-political-science/article/all-the-news-thats-fit-to-fabricate-aigenerated-text-as-a-tool-of-media-misinformation/40F27F0661B839FA47375F538C19FA59) external experts to develop [proofs of concept(opens in a new window)](https://arxiv.org/abs/1908.09203) and promoted [careful(opens in a new window)](https://arxiv.org/abs/2009.06807) [analysis(opens in a new window)](https://cset.georgetown.edu/publication/truth-lies-and-automation/) of such risks by third parties. We remain committed to addressing risks associated with language model-enabled influence operations and recently co-organized a workshop on the subject.
+
+Yet we have detected and stopped hundreds of actors attempting to misuse GPT‑3 for a much wider range of purposes than producing disinformation for influence operations, including in ways that we either didn’t anticipate or which we anticipated but didn’t expect to be so prevalent. <sup>Our</sup> [use case guidelines(opens in a new window)](https://beta.openai.com/docs/usage-guidelines/use-case-guidelines), [content guidelines(opens in a new window)](https://beta.openai.com/docs/usage-guidelines/content-guidelines), and internal detection and response infrastructure were initially oriented towards risks that we anticipated based on internal and external research, such as generation of misleading political content with GPT‑3 or generation of malware with Codex. Our detection and response efforts have evolved over time in response to real cases of misuse encountered “in the wild” that didn’t feature as prominently as influence operations in our initial risk assessments. Examples include spam promotions for dubious medical products and roleplaying of racist fantasies.
+
+To support the study of language model misuse and mitigation thereof, we are actively exploring opportunities to share statistics on safety incidents this year, in order to concretize discussions about language model misuse.
+
+Many aspects of language models’ risks and impacts remain hard to measure and therefore hard to monitor, minimize, and disclose in an accountable way. We have made active use of existing academic benchmarks for language model evaluation and are eager to continue building on external work, but we have also have found that existing benchmark datasets are often not reflective of the safety and misuse risks we see in practice.
+
+Such limitations reflect the fact that academic datasets are seldom created for the explicit purpose of informing production use of language models, and do not benefit from the experience gained from deploying such models at scale. As a result, we’ve been developing new evaluation datasets and frameworks for measuring the safety of our models, which we plan to release soon. Specifically, we have developed new evaluation metrics for measuring toxicity in model outputs and have also developed in-house classifiers for detecting content that violates our [content policy(opens in a new window)](https://beta.openai.com/docs/usage-guidelines/content-guidelines), such as erotic content, hate speech, violence, harassment, and self-harm. Both of these in turn have also been leveraged for improving our pre-training data<sup>—specifically, by using the classifiers to filter out content and the evaluation metrics to measure the effects of dataset interventions.</sup>
+
+Reliably classifying individual model outputs along various dimensions is difficult, and measuring their social impact at the scale of the OpenAI API is even harder. We have conducted several internal studies in order to build an institutional muscle for such measurement, but these have often raised more questions than answers.
+
+We are particularly interested in better understanding the economic impact of our models and the distribution of those impacts. We have good reason to believe that the labor market impacts from the deployment of current models may be significant in absolute terms already, and that they will grow as the capabilities and reach of our models grow. We have learned of a variety of local effects to date, including massive productivity improvements on existing tasks performed by individuals like copywriting and summarization (sometimes contributing to job displacement and creation), as well as cases where the API unlocked new applications that were previously infeasible, such as [synthesis of large-scale qualitative feedback](https://openai.com/index/gpt-3-apps/). But we lack a good understanding of the net effects.
+
+We believe that it is important for those developing and deploying powerful AI technologies to address both the positive and negative effects of their work head-on. We discuss some steps in that direction in the concluding section of this post.
+
+In our [Charter](https://openai.com/charter/), published in 2018, we say that we “are concerned about late-stage AGI development becoming a competitive race without time for adequate safety precautions.” We then [published](https://openai.com/index/cooperation-on-safety/) a detailed analysis of competitive AI development, and we have closely followed [subsequent(opens in a new window)](https://cltc.berkeley.edu/wp-content/uploads/2020/08/Flight-to-Safety-Critical-AI.pdf) research. At the same time, deploying AI systems via the OpenAI API has also deepened our understanding of the synergies between safety and utility.
+
+For example, developers overwhelmingly prefer our InstructGPT models—which are fine-tuned to follow user intentions  <sup>— over the base GPT‑3 models. Notably, however, the InstructGPT models were not originally motivated by commercial considerations, but rather were aimed at making progress on long-term</sup>[alignment problems](https://openai.com/alignment/). In practical terms, this means that customers, perhaps not surprisingly, much prefer models that stay on task and understand the user’s intent, and models that are less likely to produce outputs that are harmful or incorrect. <sup>Other fundamental research, such as our work on</sup>[leveraging information](https://openai.com/index/webgpt/)retrieved from the Internet in order to answer questions more truthfully, also has potential to improve the commercial utility of AI systems. <sup>These synergies will not always occur. For example, more powerful systems will often take more time to evaluate and align effectively, foreclosing immediate opportunities for profit. And a user’s utility and that of society may not be aligned due to negative externalities—consider fully automated copywriting, which can be beneficial for content creators but bad for the information ecosystem as a whole.</sup>
+
+It is encouraging to see cases of strong synergy between safety and utility, but we are committed to investing in safety and policy research even when they trade off with commercial utility.
+
+“We are committed to investing in safety and policy research even when they trade off against commercial utility.”
+
+Each of the lessons above raises new questions of its own. What kinds of safety incidents might we still be failing to detect and anticipate? How can we better measure risks and impacts? How can we continue to improve both the safety and utility of our models, and navigate tradeoffs between these two when they do arise?
+
+We are actively discussing many of these issues with other companies deploying language models. But we also know that no organization or set of organizations has all the answers, and we would like to highlight several ways that readers can get more involved in understanding and shaping our deployment of state of the art AI systems.
+
+First, gaining first-hand experience interacting with state of the art AI systems is invaluable for understanding their capabilities and implications. We recently ended the API waitlist after building more confidence in our ability to effectively detect and respond to misuse. Individuals in [supported countries and territories(opens in a new window)](https://beta.openai.com/docs/supported-countries) can quickly get access to the OpenAI API by signing up [here](https://openai.com/api/).
+
+Second, researchers working on topics of particular interest to us such as bias and misuse, and who would benefit from financial support, can apply for subsidized API credits using [this form(opens in a new window)](https://share.hsforms.com/1b-BEAq_qQpKcfFGKwwuhxA4sk30). External research is vital for informing both our understanding of these multifaceted systems, as well as wider public understanding.
+
+Finally, today we are publishing a [research agenda](https://openai.com/index/economic-impacts/) exploring the labor market impacts associated with our Codex family of models, and a call for external collaborators on carrying out this research. We are excited to work with independent researchers to study the effects of our technologies in order to inform appropriate policy interventions, and to eventually expand our thinking from code generation to other modalities.
+
+*If you’re interested in working to responsibly deploy cutting-edge AI technologies, apply**to work at OpenAI!*
+
+## Footnotes
+
+## Authors
+
+## Acknowledgments
+
+Thanks to Lilian Weng, Rosie Campbell, Anna Makanju, Bob McGrew, Hannah Wong, Ryan Lowe, Steve Dowling, Mira Murati, Sam Altman, Greg Brockman, Ilya Sutskever, Percy Liang, Peter Welinder, Ethan Perez, Ellie Evans, Helen Ngo, Helen Toner, Justin Jay Wang, Jack Clark, Rishi Bommasani, Girish Sastry, Sarah Shoker, Matt Knight, Bianca Martin, Bob Rotsted, Lama Ahmad, Toki Sherbakov, and others for providing feedback on this post and related work.
+
+## Related articles
+
+[View all](https://openai.com/news/)

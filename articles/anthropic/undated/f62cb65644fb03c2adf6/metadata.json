@@ -1,0 +1,50 @@
+{
+  "id": "f62cb65644fb03c2adf6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/tasklet",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:31+00:00",
+  "title": "How Tasklet built 24/7 business automation with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/tasklet",
+  "description": "Tasklet runs 450,000 agent actions a day. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "e61c357a27b6a7f8fe447490278243c2e271a8997e0121ae274379fa6d45dc35",
+  "word_count": 1095,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "spreadsheet",
+      "workflow",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/tasklet",
+  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:32+00:00",
+  "content_updated_at": "2026-11-13T05:13:32+00:00",
+  "path": "articles/anthropic/undated/f62cb65644fb03c2adf6"
+}

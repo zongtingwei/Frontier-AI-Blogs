@@ -1,0 +1,47 @@
+{
+  "id": "4ec028b44ef3936047bc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gotta-learn-fast",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T23:53:17.488Z",
+  "title": "Gotta Learn Fast: A new benchmark for generalization in RL",
+  "published_at": "2018-04-10",
+  "last_attempt_at": "2026-11-13T05:06:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gotta-learn-fast",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1804.03720",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "be794bcd526d417c9ecfc805bc35e5d1bd2bd600d391df1c20cd17a1db82c9e1",
+  "word_count": 91,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gotta-learn-fast",
+  "last_checked_at": "2026-11-13T05:06:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:58+00:00",
+  "content_updated_at": "2026-11-13T05:06:58+00:00",
+  "path": "articles/openai/2018/4ec028b44ef3936047bc",
+  "feed_published_at": "2018-04-10"
+}

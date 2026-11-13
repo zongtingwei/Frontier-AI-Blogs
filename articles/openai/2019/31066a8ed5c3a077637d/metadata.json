@@ -1,0 +1,51 @@
+{
+  "id": "31066a8ed5c3a077637d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-2-1-5b-release",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T02:13:56.235Z",
+  "title": "GPT‑2: 1.5B release",
+  "published_at": "2019-11-05",
+  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-2-1-5b-release",
+  "description": "As the final model release of GPT-2’s staged release, we’re releasing the largest version (1.5B parameters) of GPT-2 along with code and model weights to facilitate detection of outputs of GPT-2 models. While there have been larger language models released since August, we’ve continued with our original staged release plan in order to provide the community with a test case of a full staged release process. We hope that this test case will be useful to developers of future powerful models, and we’re actively continuing the conversation with the AI community on responsible publication.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1810.03993",
+    "https://arxiv.org/abs/1908.09203",
+    "https://github.com/openai",
+    "https://github.com/openai/gpt-2",
+    "https://github.com/openai/gpt-2-output-dataset",
+    "https://github.com/openai/gpt-2-output-dataset/tree/master/detector",
+    "https://github.com/openai/gpt-2/blob/master/model_card.md"
+  ],
+  "language": "en-US",
+  "content_hash": "35f93d57a19154095a0518330bd6a39d74144490993a48680a121d3bc36f9c5a",
+  "word_count": 789,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-2-1-5b-release",
+  "last_checked_at": "2026-11-13T05:05:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:43+00:00",
+  "content_updated_at": "2026-11-13T05:05:43+00:00",
+  "path": "articles/openai/2019/31066a8ed5c3a077637d",
+  "feed_published_at": "2019-11-05"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "b05a89059af7b43ced55",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/moderna",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:11:05.076Z",
+  "title": "Accelerating the development of life-saving treatments",
+  "published_at": "2024-04-24",
+  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/moderna",
+  "description": "Accelerating the development of life-saving treatments.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d0152b1b7164d08b1666950b7adf86820539a57b73c436066217144d4682994d",
+  "word_count": 1419,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/moderna",
+  "last_checked_at": "2026-11-13T05:10:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:46+00:00",
+  "content_updated_at": "2026-11-13T05:10:46+00:00",
+  "path": "articles/openai/2024/b05a89059af7b43ced55",
+  "feed_published_at": "2024-04-24"
+}

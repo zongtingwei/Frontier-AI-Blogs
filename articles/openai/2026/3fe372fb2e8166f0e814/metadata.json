@@ -1,0 +1,49 @@
+{
+  "id": "3fe372fb2e8166f0e814",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/cloudflare-cyber",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:38.487Z",
+  "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:06:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/cloudflare-cyber",
+  "description": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "87dfcd9aedc0dc12829666b87c7eee54e44c4f6b3d91e47c36bd09deff871313",
+  "word_count": 675,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/cloudflare-cyber",
+  "last_checked_at": "2026-11-13T05:06:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:22+00:00",
+  "content_updated_at": "2026-11-13T05:06:22+00:00",
+  "path": "articles/openai/2026/3fe372fb2e8166f0e814",
+  "feed_published_at": "2026-10-21"
+}

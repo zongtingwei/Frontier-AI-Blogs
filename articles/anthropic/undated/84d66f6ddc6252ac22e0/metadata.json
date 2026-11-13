@@ -1,0 +1,41 @@
+{
+  "id": "84d66f6ddc6252ac22e0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/lyft",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:04+00:00",
+  "title": "Lyft reduces customer support time by 87% with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/lyft",
+  "description": "Lyft cut support resolution time 87%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "24cc6bba1b53b602054166024386a4b3a00d1ddf6712fba6fb2bdd5da0093115",
+  "word_count": 972,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/lyft",
+  "last_checked_at": "2026-11-13T05:09:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:06+00:00",
+  "content_updated_at": "2026-11-13T05:09:06+00:00",
+  "path": "articles/anthropic/undated/84d66f6ddc6252ac22e0"
+}

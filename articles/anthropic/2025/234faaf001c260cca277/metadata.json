@@ -1,0 +1,51 @@
+{
+  "id": "234faaf001c260cca277",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/deprecation-commitments",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:36.000Z",
+  "last_attempt_at": "2026-11-13T05:05:04+00:00",
+  "title": "Commitments on model deprecation and preservation",
+  "published_at": "2025-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/deprecation-commitments",
+  "description": "Anthropic commits to preserving the weights of all publicly released Claude models and interviewing retiring models about their preferences.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
+  ],
+  "language": "en",
+  "content_hash": "ed58ed56702452f35974fc53aecdf15fbd338fa97aff366af53cf59eeab87bb4",
+  "word_count": 848,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/deprecation-commitments",
+  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:05+00:00",
+  "content_updated_at": "2026-11-13T05:05:05+00:00",
+  "path": "articles/anthropic/2025/234faaf001c260cca277"
+}

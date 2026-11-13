@@ -1,0 +1,53 @@
+{
+  "id": "6f1209c6c0e07aba0da6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dell-codex-enterprise-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:47:56.161Z",
+  "title": "OpenAI and Dell Technologies partner to bring Codex to hybrid and on-premises enterprise environments",
+  "published_at": "2026-05-18",
+  "last_attempt_at": "2026-11-13T05:08:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dell-codex-enterprise-partnership",
+  "description": "OpenAI and Dell partner to bring Codex to hybrid and on-premise environments, helping enterprises deploy AI coding agents securely across data and workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9933467c8ac7249e763886f70762fc6c4c0f228a43203f6414c5b16fff69d66d",
+  "word_count": 417,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dell-codex-enterprise-partnership",
+  "last_checked_at": "2026-11-13T05:08:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:19+00:00",
+  "content_updated_at": "2026-11-13T05:08:19+00:00",
+  "path": "articles/openai/2026/6f1209c6c0e07aba0da6",
+  "feed_published_at": "2026-05-18"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ab1ca1f488fb243ebeb9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/n8n",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:33+00:00",
+  "title": "n8n turns natural language into workflow automations with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/n8n",
+  "description": "n8n cuts 80% of the work out of building automations. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "680e26ab078ea9131bc4d45fcd4762faa8c6f4676b03c5fe45e5c3b7c9c7ddc0",
+  "word_count": 1129,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/n8n",
+  "last_checked_at": "2026-11-13T05:10:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:34+00:00",
+  "content_updated_at": "2026-11-13T05:10:34+00:00",
+  "path": "articles/anthropic/undated/ab1ca1f488fb243ebeb9"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "535230fc8ed6869070a2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:05+00:00",
+  "title": "Best practices for using Claude Opus 4.7 with Claude Code",
+  "published_at": "2026-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code",
+  "description": "Learn how to use recalibrated effort levels, adaptive thinking, and new defaults to optimize your Claude Code setup with Opus 4.7.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d37c9e6fcce194cd72b4cef2114c51c3fafa7bedb1b958a6cc1b9f57df6d5328",
+  "word_count": 1231,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code",
+  "last_checked_at": "2026-11-13T05:07:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:06+00:00",
+  "content_updated_at": "2026-11-13T05:07:06+00:00",
+  "path": "articles/anthropic/2026/535230fc8ed6869070a2"
+}

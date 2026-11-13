@@ -1,0 +1,49 @@
+{
+  "id": "ac3ff54d3a934bd9728a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/windsurf",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:35+00:00",
+  "title": "Windsurf enables collaborative software development agents with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/windsurf",
+  "description": "Windsurf processes 100M+ tokens per minute. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "368104fe1c4337fe8732a2d3ed911e4ca6099ff0b60cb2a9012f7b2267333432",
+  "word_count": 836,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/windsurf",
+  "last_checked_at": "2026-11-13T05:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:36+00:00",
+  "content_updated_at": "2026-11-13T05:10:36+00:00",
+  "path": "articles/anthropic/undated/ac3ff54d3a934bd9728a"
+}

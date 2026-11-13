@@ -1,0 +1,40 @@
+{
+  "id": "e390cf3e230a4ff47c43",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:45+00:00",
+  "title": "Millennium and Anthropic are building a digital risk analyst with Claude ",
+  "published_at": "2026-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
+  "description": "Anthropic is working with Millennium to co-develop a digital risk analyst to surface new risk insights and form opinions on risk exposure across asset classes.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ce3b7e7fa2886881fb4ceab9ac0b88b92af73b770be51ef0cf3b2c333bafd021",
+  "word_count": 500,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
+  "last_checked_at": "2026-11-13T05:12:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:48+00:00",
+  "content_updated_at": "2026-11-13T05:12:48+00:00",
+  "path": "articles/anthropic/2026/e390cf3e230a4ff47c43"
+}

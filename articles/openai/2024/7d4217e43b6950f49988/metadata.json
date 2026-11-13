@@ -1,0 +1,50 @@
+{
+  "id": "7d4217e43b6950f49988",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/prover-verifier-games-improve-legibility",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-11-04T23:45:50.957Z",
+  "title": "Prover-Verifier Games improve legibility of language model outputs",
+  "published_at": "2024-07-17",
+  "last_attempt_at": "2026-11-13T05:08:46+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/prover-verifier-games-improve-legibility",
+  "description": "Discover how prover-verifier games improve the legibility of language model outputs, making AI solutions clearer, easier to verify, and more trustworthy for both humans and machines.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2108.12099",
+    "https://arxiv.org/abs/2407.13692",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ccd3dd2b0703733638810152101cb6ba6734b90238c51d556255e7f581f76437",
+  "word_count": 1389,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "pretraining",
+      "post-training",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/prover-verifier-games-improve-legibility",
+  "last_checked_at": "2026-11-13T05:08:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:49+00:00",
+  "content_updated_at": "2026-11-13T05:08:49+00:00",
+  "path": "articles/openai/2024/7d4217e43b6950f49988",
+  "feed_published_at": "2024-07-17"
+}

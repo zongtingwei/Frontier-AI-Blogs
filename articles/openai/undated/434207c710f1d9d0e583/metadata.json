@@ -1,0 +1,39 @@
+{
+  "id": "434207c710f1d9d0e583",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/growing-atv-big-air-tour",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T09:05:29.061Z",
+  "last_attempt_at": "2026-11-13T05:19:19+00:00",
+  "title": "Helping a small business go big with ChatGPT",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/growing-atv-big-air-tour",
+  "description": "Learn how Derek and Larissa Guetter use ChatGPT to grow ATV Big Air Tour, streamline operations, and put on bigger, better shows while on the road.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0960753936d688c6ce02f855e6eb704e48d16b7eb36a04e7b26708636a73aa26",
+  "word_count": 766,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/growing-atv-big-air-tour",
+  "last_checked_at": "2026-11-13T05:19:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:30+00:00",
+  "content_updated_at": "2026-11-13T05:06:30+00:00",
+  "path": "articles/openai/undated/434207c710f1d9d0e583",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

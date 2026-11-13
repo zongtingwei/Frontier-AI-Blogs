@@ -1,0 +1,49 @@
+{
+  "id": "0adf5bb2a473897d1252",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:49.044Z",
+  "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+  "published_at": "2026-09-28",
+  "last_attempt_at": "2026-11-13T05:04:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+  "description": "OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "24c3d3f48a926752aaeca302aac199a72a612aaee112542af410481e7883f8eb",
+  "word_count": 1361,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+  "last_checked_at": "2026-11-13T05:04:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:08+00:00",
+  "content_updated_at": "2026-11-13T05:04:08+00:00",
+  "path": "articles/openai/2026/0adf5bb2a473897d1252",
+  "feed_published_at": "2026-09-28"
+}

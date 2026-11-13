@@ -1,0 +1,49 @@
+{
+  "id": "04eef9e16814da8ae09c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/donating-open-source-petri",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T17:54:11.000Z",
+  "last_attempt_at": "2026-11-13T05:03:49+00:00",
+  "title": "Donating our open-source alignment tool",
+  "published_at": "2026-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/research/donating-open-source-petri",
+  "description": "Updating Petri to version 3.0 and donating it to Meridian Labs",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2604.00788"
+  ],
+  "language": "en",
+  "content_hash": "7738016ce1a1ca883129e927fdf04cd3a70cad149056f793c7d2b7337cfdb470",
+  "word_count": 474,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/donating-open-source-petri",
+  "last_checked_at": "2026-11-13T05:03:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:50+00:00",
+  "content_updated_at": "2026-11-13T05:03:50+00:00",
+  "path": "articles/anthropic/2026/04eef9e16814da8ae09c"
+}

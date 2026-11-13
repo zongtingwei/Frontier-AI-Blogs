@@ -1,0 +1,45 @@
+{
+  "id": "8574a10855dc479a2fcd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/amazon-q-in-connect",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:06+00:00",
+  "title": "Amazon Q in Connect transforms customer service for agents and customers with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/amazon-q-in-connect",
+  "description": "Amazon Connect saves 10-15% of time on every customer contact. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "97c5bf45453b815ccf9c32118d5fc64a5d147844ef2063deaf2eb4198ae090f0",
+  "word_count": 619,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/amazon-q-in-connect",
+  "last_checked_at": "2026-11-13T05:09:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:08+00:00",
+  "content_updated_at": "2026-11-13T05:09:08+00:00",
+  "path": "articles/anthropic/undated/8574a10855dc479a2fcd"
+}

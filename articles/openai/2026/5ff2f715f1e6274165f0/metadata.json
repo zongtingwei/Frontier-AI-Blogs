@@ -1,0 +1,56 @@
+{
+  "id": "5ff2f715f1e6274165f0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-chemist-improves-reaction",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml"
+  ],
+  "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+  "published_at": "2026-06-17",
+  "last_attempt_at": "2026-11-13T05:07:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-chemist-improves-reaction",
+  "description": "OpenAI and Molecule.one show how a near-autonomous AI chemist using GPT-5.4 improved a key drug-making reaction, advancing medicinal chemistry research.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/609ab000-868b-4d20-9b5b-b5bab8c5bf3a/blogpost_cot.pdf",
+    "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f09f0b5248f662d95f67eb7a65cbd41a353005e0c363cfb259d6f6747918cda4",
+  "word_count": 1897,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "workflow"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "protein",
+      "life sciences",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-chemist-improves-reaction",
+  "last_checked_at": "2026-11-13T05:07:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:41+00:00",
+  "content_updated_at": "2026-11-13T05:07:41+00:00",
+  "path": "articles/openai/2026/5ff2f715f1e6274165f0",
+  "feed_published_at": "2026-06-17"
+}

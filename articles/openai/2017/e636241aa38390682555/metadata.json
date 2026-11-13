@@ -1,0 +1,42 @@
+{
+  "id": "e636241aa38390682555",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dota-2",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:11:58.389Z",
+  "title": "Dota 2",
+  "published_at": "2017-08-11",
+  "last_attempt_at": "2026-11-13T05:17:48+00:00",
+  "last_error": null,
+  "path": "articles/openai/2017/e636241aa38390682555",
+  "feed_published_at": "2017-08-11",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dota-2",
+  "description": "We’ve created a bot which beats the world’s top professionals at 1v1 matches of Dota 2 under standard tournament rules. The bot learned the game from scratch by self-play, and does not use imitation learning or tree search. This is a step towards building AI systems which accomplish well-defined goals in messy, complicated situations involving real humans.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2017-08-11",
+  "content_hash": "75dd57ad25f870bf860e6236080805c7a2f9e2d442b6f4b7e7666bdf73bb731d",
+  "word_count": 283,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dota-2",
+  "last_checked_at": "2026-11-13T05:17:51+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:51+00:00",
+  "content_updated_at": "2026-11-13T05:17:51+00:00"
+}

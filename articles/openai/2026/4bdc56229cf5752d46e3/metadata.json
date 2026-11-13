@@ -1,0 +1,53 @@
+{
+  "id": "4bdc56229cf5752d46e3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-social-science-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:44.184Z",
+  "title": "Scaling social science research",
+  "published_at": "2026-02-13",
+  "last_attempt_at": "2026-11-13T05:06:50+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-social-science-research",
+  "description": "GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and images into quantitative data, helping social scientists analyze research at scale.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/GABRIEL"
+  ],
+  "language": "en-US",
+  "content_hash": "289d45eb00439e7c22f7a8cd7dd703d54962af58290f24c786b96b0048fd1643",
+  "word_count": 438,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-social-science-research",
+  "last_checked_at": "2026-11-13T05:06:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:52+00:00",
+  "content_updated_at": "2026-11-13T05:06:52+00:00",
+  "path": "articles/openai/2026/4bdc56229cf5752d46e3",
+  "feed_published_at": "2026-02-13"
+}

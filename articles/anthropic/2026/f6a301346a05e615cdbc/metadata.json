@@ -1,0 +1,55 @@
+{
+  "id": "f6a301346a05e615cdbc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/formal-verification",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:14.000Z",
+  "title": "LLMs are making formal software verification feasible at a much larger scale",
+  "last_attempt_at": "2026-11-13T05:13:32+00:00",
+  "published_at": "2026-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/formal-verification",
+  "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/AFLplusplus/AFLplusplus/blob/stable/include/config.h#L314",
+    "https://github.com/google/oss-fuzz",
+    "https://github.com/theorem-labs/oss-verify-proofs",
+    "https://github.com/theorem-labs/oss-verify/blob/main/.claude/skills/add-project/SKILL.md",
+    "https://github.com/theorem-labs/rocq-linux-process-semantics",
+    "https://sel4.systems/Research/pdfs/comprehensive-formal-verification-os-microkernel.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+    "https://www.astree.ens.fr/papers/astree_airbus_sas2007.pdf"
+  ],
+  "language": "en",
+  "content_hash": "2ad67c512661e3768869ffc3cdf272cd84ba144ccee6ffbeba125517ca3fc68b",
+  "word_count": 3834,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/formal-verification",
+  "last_checked_at": "2026-11-13T05:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:33+00:00",
+  "content_updated_at": "2026-11-13T05:13:33+00:00",
+  "path": "articles/anthropic/2026/f6a301346a05e615cdbc"
+}

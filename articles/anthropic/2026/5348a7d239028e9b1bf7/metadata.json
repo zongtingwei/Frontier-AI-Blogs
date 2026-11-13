@@ -1,0 +1,54 @@
+{
+  "id": "5348a7d239028e9b1bf7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-opus-4-8",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T21:52:59.000Z",
+  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "title": "Introducing Claude Opus 4.8",
+  "published_at": "2026-05-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/claude-opus-4-8",
+  "description": "Claude Opus 4.8 brings stronger performance across coding, agentic tasks, and professional work, and the consistency to handle long-running work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "e10a3ceeaf2470d12b9d9fac90884f278deab856efc2a790324fecf103abf56e",
+  "word_count": 929,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-opus-4-8",
+  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "path": "articles/anthropic/2026/5348a7d239028e9b1bf7"
+}

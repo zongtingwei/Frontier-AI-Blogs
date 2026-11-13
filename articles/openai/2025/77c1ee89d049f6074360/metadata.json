@@ -1,0 +1,47 @@
+{
+  "id": "77c1ee89d049f6074360",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:49.106Z",
+  "title": "Cyber threat actors: AI-assisted intrusion research",
+  "published_at": "2025-02-01",
+  "last_attempt_at": "2026-11-13T05:08:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+  "description": "OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c6cd3ceb15c1b9d5893760a2dfaf6a3ba32b49f00845f2ee4e1e26918cb9804f",
+  "word_count": 500,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+  "last_checked_at": "2026-11-13T05:08:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:35+00:00",
+  "content_updated_at": "2026-11-13T05:08:35+00:00",
+  "path": "articles/openai/2025/77c1ee89d049f6074360",
+  "feed_published_at": "2025-02-01"
+}

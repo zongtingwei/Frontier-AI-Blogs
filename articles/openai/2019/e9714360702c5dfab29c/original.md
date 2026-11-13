@@ -1,0 +1,29 @@
+# OpenAI Scholars 2019: Meet our Scholars
+
+Source: https://openai.com/index/openai-scholars-2019-meet-our-scholars
+
+# OpenAI Scholars 2019: Meet our Scholars
+
+Our class of eight scholars (out of 550 applicants) brings together collective expertise in literature, philosophy, cell biology, statistics, economics, quantum physics, and business innovation.
+
+![OpenAI Scholar presenting their 2019 Final Project while a live audience looks on](https://images.ctfassets.net/kftzwdyauwt9/b04840cd-7a95-48b8-6a81c66c71ed/98c214bad4ff55e3a0a2b9e3a984d41e/openai-scholars-2019-meet-our-scholars.jpg?w=3840&q=90&fm=webp)
+
+2019 Scholar Jonathan Michaux. Photo: Blake Tucker
+
+Our scholars are applying these specializations to current AI research and documenting their progress as they continue to grow as machine learning practitioners.
+
+This is our second class of OpenAI Scholars. Their program began in February and will conclude with the completion of an open-source final project. Throughout the program, scholars share their progress with the research community through their blogs. Some applications our scholars are working towards are:
+
+- Applying reinforcement learning to robotic manipulation
+- Improving inference and reasoning in natural language processing
+- Applying reinforcement learning algorithms to sentiment analysis
+
+Our Scholars demonstrate core technical skills across various expert domains and self-motivation—critical competences for a self-directed program like this one. They each entered the field of machine learning as relative newcomers, and we hope their progress shows how accessible machine learning is. To begin your learning journey, check out some of our [educational materials](https://openai.com/index/spinning-up-in-deep-rl/).
+
+*Thanks to AWS for providing compute credits to the scholars. Additional thank you to our dedicated community mentors for their time advising the scholars on their projects.*
+
+## Author
+
+## Related articles
+
+[View all](https://openai.com/news/)

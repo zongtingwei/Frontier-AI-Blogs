@@ -1,0 +1,70 @@
+{
+  "id": "85741d10541ff001af0d",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/automated-auditing",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Building and evaluating alignment auditing agents",
+  "last_attempt_at": "2026-11-13T05:16:27+00:00",
+  "published_at": "2025-07-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/automated-auditing",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://arxiv.org/abs/2209.15189",
+    "https://arxiv.org/abs/2212.09251",
+    "https://arxiv.org/abs/2308.11432",
+    "https://arxiv.org/abs/2309.03886",
+    "https://arxiv.org/abs/2310.13548",
+    "https://arxiv.org/abs/2404.14394",
+    "https://arxiv.org/abs/2406.07358",
+    "https://arxiv.org/abs/2412.04506",
+    "https://arxiv.org/abs/2412.04984",
+    "https://arxiv.org/abs/2412.14093",
+    "https://arxiv.org/abs/2501.12948",
+    "https://arxiv.org/abs/2503.10965",
+    "https://arxiv.org/abs/2505.17441",
+    "https://github.com/anthropic-experimental/automated-auditing",
+    "https://github.com/anthropic-experimental/automated-auditing/",
+    "https://github.com/anthropic-experimental/automated-auditing/blob/main/breadth_first_redteaming_agent/instructions.py",
+    "https://github.com/anthropic-experimental/automated-auditing/blob/main/investigator_agent/prompts/quirky_models/full_audit_instructions.txt",
+    "https://github.com/anthropic-experimental/automated-auditing/tree/main",
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+    "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf"
+  ],
+  "language": "en",
+  "content_hash": "f23a3d039453ebbd65bbd58f7828602fe241a7c0b063df7498e130e4512d6d95",
+  "word_count": 12241,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "post-training",
+      "reinforcement learning",
+      "agent",
+      "interpretability",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/automated-auditing",
+  "last_checked_at": "2026-11-13T05:16:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:08+00:00",
+  "content_updated_at": "2026-11-13T05:09:08+00:00",
+  "path": "articles/anthropic/2025/85741d10541ff001af0d",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

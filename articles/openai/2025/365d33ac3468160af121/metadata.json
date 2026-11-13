@@ -1,0 +1,54 @@
+{
+  "id": "365d33ac3468160af121",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/strengthening-cyber-resilience",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:39:03.234Z",
+  "title": "Strengthening cyber resilience as AI capabilities advance",
+  "published_at": "2025-12-10",
+  "last_attempt_at": "2026-11-13T05:05:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/strengthening-cyber-resilience",
+  "description": "OpenAI is investing in stronger safeguards and defensive capabilities as AI models become more powerful in cybersecurity. We explain how we assess risk, limit misuse, and work with the security community to strengthen cyber resilience.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/gpt-5-system-card.pdf",
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://cdn.openai.com/pdf/2a7d98b1-57e5-4147-8d0e-683894d782ae/5p1_codex_max_card_03.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "648f7e04fadba985bcd85cdf9bb7ac371307af3038e968ec08d0ca652ee375a0",
+  "word_count": 1295,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/strengthening-cyber-resilience",
+  "last_checked_at": "2026-11-13T05:05:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:59+00:00",
+  "content_updated_at": "2026-11-13T05:05:59+00:00",
+  "path": "articles/openai/2025/365d33ac3468160af121",
+  "feed_published_at": "2025-12-10"
+}

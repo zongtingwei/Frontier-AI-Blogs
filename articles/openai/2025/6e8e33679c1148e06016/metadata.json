@@ -1,0 +1,50 @@
+{
+  "id": "6e8e33679c1148e06016",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/san-antonio-spurs",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-20T05:07:57.396Z",
+  "title": "The San Antonio Spurs use ChatGPT to scale impact on and off the court",
+  "published_at": "2025-05-07",
+  "last_attempt_at": "2026-11-13T05:08:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/san-antonio-spurs",
+  "description": "Discover how the San Antonio Spurs are using custom GPTs to enhance fan engagement, streamline operations, and drive innovation across teams.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ebaa1295b570c5e35aa5313ce54bfdbe8be86e11437e6d132a23eb2fd10849ae",
+  "word_count": 1191,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/san-antonio-spurs",
+  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:18+00:00",
+  "content_updated_at": "2026-11-13T05:08:18+00:00",
+  "path": "articles/openai/2025/6e8e33679c1148e06016",
+  "feed_published_at": "2025-05-07"
+}

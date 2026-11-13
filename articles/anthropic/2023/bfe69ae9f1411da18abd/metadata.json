@@ -1,0 +1,46 @@
+{
+  "id": "bfe69ae9f1411da18abd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-series-c",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:36:04.000Z",
+  "last_attempt_at": "2026-11-13T05:11:21+00:00",
+  "title": "Anthropic raises $450 million in Series C funding to scale reliable AI products",
+  "published_at": "2023-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-series-c",
+  "description": "Anthropic raised $450 million in Series C funding led by Spark Capital, with participation from Google, Salesforce Ventures, and Zoom Ventures.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "890741f02ec4366d7ad1035196823f9f34b663a89565db3b9a6009b1e63720f8",
+  "word_count": 434,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-series-c",
+  "last_checked_at": "2026-11-13T05:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:23+00:00",
+  "content_updated_at": "2026-11-13T05:11:23+00:00",
+  "path": "articles/anthropic/2023/bfe69ae9f1411da18abd"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "9eb8ae43396a802acf0c",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2026/emotions/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Emotion Concepts and their Function in a Large Language Model",
+  "last_attempt_at": "2026-11-13T05:10:04+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/emotions/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2308.10248",
+    "https://arxiv.org/abs/2310.00746",
+    "https://arxiv.org/abs/2310.13548",
+    "https://huggingface.co/datasets/Isotonic/human_assistant_conversation",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
+  ],
+  "language": "en",
+  "content_hash": "2a962dade700b61fe0f5e7cbbdd4d8dcee5ba063134317254f438f9bc2918614",
+  "word_count": 43967,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "pretraining",
+      "post-training",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2026/emotions/index.html",
+  "last_checked_at": "2026-11-13T05:10:15+00:00",
+  "last_error": null,
+  "etag": "\"59f74399921c92d2c5600b47521ca3c4-5\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:58 GMT",
+  "first_archived_at": "2026-11-13T05:10:15+00:00",
+  "content_updated_at": "2026-11-13T05:10:15+00:00",
+  "path": "articles/anthropic/undated/9eb8ae43396a802acf0c",
+  "feed_updated_at": "2026-04-02T00:00:00+00:00"
+}

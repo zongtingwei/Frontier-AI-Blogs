@@ -1,0 +1,47 @@
+{
+  "id": "8d601fb98b9e65cd6676",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-shopping-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-10-22T06:02:28.294Z",
+  "title": "Introducing shopping research in ChatGPT",
+  "published_at": "2025-11-24",
+  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-shopping-research",
+  "description": "Shopping research in ChatGPT helps you explore, compare, and discover products with personalized buyer’s guides that simplify decision-making",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f8ecd562f4662b97f6b668f3ffc8d7b03c8ccfb8b4c1e809ba35be13eba5f299",
+  "word_count": 982,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-shopping-research",
+  "last_checked_at": "2026-11-13T05:09:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:28+00:00",
+  "content_updated_at": "2026-11-13T05:09:28+00:00",
+  "path": "articles/openai/2025/8d601fb98b9e65cd6676",
+  "feed_published_at": "2025-11-24"
+}

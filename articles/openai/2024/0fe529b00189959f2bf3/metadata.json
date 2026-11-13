@@ -1,0 +1,54 @@
+{
+  "id": "0fe529b00189959f2bf3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/rox",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T17:11:42.462Z",
+  "title": "Rox goes “all in” on OpenAI",
+  "published_at": "2024-11-19",
+  "last_attempt_at": "2026-11-13T05:04:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/rox",
+  "description": "By combining commercial experience and deep LLM expertise with OpenAI’s models, Rox makes every seller a top 1% seller. ",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e67b22f6f40fc2b4ea3988c2b514b128ecaea704e91f0fa14bf089b8dbce1d26",
+  "word_count": 886,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/rox",
+  "last_checked_at": "2026-11-13T05:04:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:20+00:00",
+  "content_updated_at": "2026-11-13T05:04:20+00:00",
+  "path": "articles/openai/2024/0fe529b00189959f2bf3",
+  "feed_published_at": "2024-11-19"
+}

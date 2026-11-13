@@ -1,0 +1,39 @@
+{
+  "id": "12ea1ea25fd111b753f8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/head-of-japan-hiring-plans",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:51:50.000Z",
+  "last_attempt_at": "2026-11-13T05:04:26+00:00",
+  "title": "Anthropic appoints Hidetoshi Tojo as Head of Japan and announces hiring plans ",
+  "published_at": "2025-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/head-of-japan-hiring-plans",
+  "description": "An announcement of Anthropic's plans to expand into Japan with new leadership and hiring.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "7f6f8c12f971d72c2be0f48b868ad4a5c2246316f69e9f3b572357237e17307c",
+  "word_count": 347,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/head-of-japan-hiring-plans",
+  "last_checked_at": "2026-11-13T05:04:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:28+00:00",
+  "content_updated_at": "2026-11-13T05:04:28+00:00",
+  "path": "articles/anthropic/2025/12ea1ea25fd111b753f8"
+}

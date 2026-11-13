@@ -1,0 +1,47 @@
+{
+  "id": "87fe707f7ebc148bf640",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "title": "How one Anthropic seller rebuilt his team's workflows with Claude Code",
+  "published_at": "2026-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering",
+  "description": "How one Anthropic account executive turned GTM product manager used Claude Code to save 10-15 hours per week on email and pre-call research. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7accd865b8c28a3a31613d038361123920c0e3ba871bfa4a7e5fb7f6911f8654",
+  "word_count": 1533,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering",
+  "last_checked_at": "2026-11-13T05:09:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:13+00:00",
+  "content_updated_at": "2026-11-13T05:09:13+00:00",
+  "path": "articles/anthropic/2026/87fe707f7ebc148bf640"
+}

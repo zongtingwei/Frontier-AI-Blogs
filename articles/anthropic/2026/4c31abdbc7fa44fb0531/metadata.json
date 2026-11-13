@@ -1,0 +1,44 @@
+{
+  "id": "4c31abdbc7fa44fb0531",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/introducing-routines-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:50+00:00",
+  "title": "Introducing routines in Claude Code",
+  "published_at": "2026-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/introducing-routines-in-claude-code",
+  "description": "Define repeatable routines that work your backlog, review your PRs, and respond to events in the cloud.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "bee1075041a317b23cd4f20a325e6651e3a63e57329e524bc0cdaa033e0600af",
+  "word_count": 693,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/introducing-routines-in-claude-code",
+  "last_checked_at": "2026-11-13T05:06:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:52+00:00",
+  "content_updated_at": "2026-11-13T05:06:52+00:00",
+  "path": "articles/anthropic/2026/4c31abdbc7fa44fb0531"
+}

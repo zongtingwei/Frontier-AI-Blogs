@@ -1,0 +1,55 @@
+{
+  "id": "087ba172494097ea14be",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/desktop-extensions",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T18:13:32.000Z",
+  "title": "Desktop Extensions: One-click MCP server installation for Claude Desktop",
+  "last_attempt_at": "2026-11-13T05:03:59+00:00",
+  "published_at": "2025-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/research/desktop-extensions",
+  "description": "Desktop Extensions are a new packaging format that makes installing local MCP servers in Claude Desktop as simple as clicking a button.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/Baekalfen/PyBoy",
+    "https://github.com/anthropics/dxt",
+    "https://github.com/anthropics/dxt/blob/main/MANIFEST.md",
+    "https://github.com/anthropics/dxt/tree/main/examples"
+  ],
+  "language": "en",
+  "content_hash": "8cbd77aacf726661fffc77a13a8d7ffbfb436eefec30e88e9c0a880ee7a5e769",
+  "word_count": 1556,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/desktop-extensions",
+  "last_checked_at": "2026-11-13T05:04:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:00+00:00",
+  "content_updated_at": "2026-11-13T05:04:00+00:00",
+  "path": "articles/anthropic/2025/087ba172494097ea14be"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "66de084b6e67de778776",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/hebbia",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:56+00:00",
+  "title": "Hebbia helps knowledge workers save thousands of hours with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/hebbia",
+  "description": "Hebbia serves a third of the top 50 asset managers. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ba745325b0a5b1ec594b39cb10462700501e18cf57511035d5f7b445540e30a9",
+  "word_count": 838,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/hebbia",
+  "last_checked_at": "2026-11-13T05:07:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:57+00:00",
+  "content_updated_at": "2026-11-13T05:07:57+00:00",
+  "path": "articles/anthropic/undated/66de084b6e67de778776"
+}

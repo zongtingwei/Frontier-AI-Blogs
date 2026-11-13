@@ -1,0 +1,61 @@
+{
+  "id": "381e7f583722c98d0f69",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-life-sci-bench",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:58.305Z",
+  "title": "Introducing LifeSciBench",
+  "published_at": "2026-06-17",
+  "last_attempt_at": "2026-11-13T05:05:59+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-life-sci-bench",
+  "description": "Introducing LifeSciBench, an expert-authored, expert-reviewed benchmark for evaluating how AI systems handle real-world life science research tasks and decisions.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4affbcf8a5488d378ddc5d02bb1e7b6418d39c252326e871511ce22187faf7f6",
+  "word_count": 1630,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "drug development",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-life-sci-bench",
+  "last_checked_at": "2026-11-13T05:06:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:03+00:00",
+  "content_updated_at": "2026-11-13T05:06:03+00:00",
+  "path": "articles/openai/2026/381e7f583722c98d0f69",
+  "feed_published_at": "2026-06-17"
+}

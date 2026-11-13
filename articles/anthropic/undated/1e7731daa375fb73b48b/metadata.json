@@ -1,0 +1,48 @@
+{
+  "id": "1e7731daa375fb73b48b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/parcha",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "title": "How Parcha built a universal customer diligence agent in two weeks with Claude Agent SDK",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/parcha",
+  "description": "Parcha cut customer diligence from 3 months to 5 minutes. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2beafb564a3d6f71a60f46ed86013d1bd324fc725ed0051c88d9e0687fb15dec",
+  "word_count": 869,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/parcha",
+  "last_checked_at": "2026-11-13T05:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:54+00:00",
+  "content_updated_at": "2026-11-13T05:04:54+00:00",
+  "path": "articles/anthropic/undated/1e7731daa375fb73b48b"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "abd52c9f1dde403ea312",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-6-in-kiro",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-03T12:47:53.355Z",
+  "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
+  "published_at": "2026-08-24",
+  "last_attempt_at": "2026-11-13T05:10:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-6-in-kiro",
+  "description": "GPT‑5.6 is now available in Kiro, helping developers plan, build, review, and test software with better price-performance.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "02a60fce08c0cdfe16aa13c11817f2edeeb1ef8280b3537de519f2dec55e1789",
+  "word_count": 445,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-6-in-kiro",
+  "last_checked_at": "2026-11-13T05:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:37+00:00",
+  "content_updated_at": "2026-11-13T05:10:37+00:00",
+  "path": "articles/openai/2026/abd52c9f1dde403ea312",
+  "feed_published_at": "2026-08-24"
+}

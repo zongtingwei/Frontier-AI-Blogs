@@ -1,0 +1,59 @@
+{
+  "id": "3827492c2fe535df9f60",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:00+00:00",
+  "title": "A guide to the anatomy of effective commerce agents",
+  "published_at": "2026-09-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
+  "description": "The architecture, latency & cost techniques, and eval practices for agents that make it easier to buy and sell online.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ali Shazal",
+      "jobTitle": "Applied AI @ Anthropic"
+    },
+    {
+      "@type": "Person",
+      "name": "Matthew Koen"
+    }
+  ],
+  "resources": [
+    "https://github.com/anthropics/commerce-agents"
+  ],
+  "language": "en",
+  "content_hash": "56bc88f609116bf803194a658158fd5ac640aba4f90cd8f4bc21d8c98898d0fa",
+  "word_count": 5887,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
+  "last_checked_at": "2026-11-13T05:06:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:03+00:00",
+  "content_updated_at": "2026-11-13T05:06:03+00:00",
+  "path": "articles/anthropic/2026/3827492c2fe535df9f60"
+}

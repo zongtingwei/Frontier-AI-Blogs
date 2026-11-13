@@ -1,0 +1,61 @@
+{
+  "id": "fdc10e3226e65f8bbe12",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:42.000Z",
+  "last_attempt_at": "2026-11-13T05:13:46+00:00",
+  "title": "Tracing the thoughts of a large language model",
+  "published_at": "2025-03-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "description": "Anthropic's latest interpretability research: a new microscope to understand Claude's internal mechanisms",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2307.13702",
+    "https://arxiv.org/abs/2406.00877",
+    "https://arxiv.org/abs/2410.03334",
+    "https://arxiv.org/abs/2410.06496",
+    "https://arxiv.org/abs/2411.14257",
+    "https://arxiv.org/abs/2501.06346",
+    "https://arxiv.org/pdf/2406.12775",
+    "https://uca.edu/honors/files/2018/10/frankfurt_on-bullshit.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7c0fa738837cb85f6f7c356c62b77b155a587af76c58aabb793cd24f3dfa7f83",
+  "word_count": 2943,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "interpretability",
+      "alignment"
+    ],
+    "life-sciences": [
+      "genomics"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "last_checked_at": "2026-11-13T05:13:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:47+00:00",
+  "content_updated_at": "2026-11-13T05:13:47+00:00",
+  "path": "articles/anthropic/2025/fdc10e3226e65f8bbe12"
+}

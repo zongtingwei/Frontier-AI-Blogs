@@ -1,0 +1,46 @@
+{
+  "id": "47012693fcef04398ff2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/jakala",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:37+00:00",
+  "title": "JAKALA brings production AI agents to enterprise clients across Europe with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/jakala",
+  "description": "JAKALA cut campaign optimization from 5-7 days to under 24 hours. Read the case study to see how they use the Claude Agent SDK.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d10865590eee9c7fbe9875d5bb4331ca60ab10726ca5eba8cb176d9459bcf331",
+  "word_count": 1450,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/jakala",
+  "last_checked_at": "2026-11-13T05:06:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:39+00:00",
+  "content_updated_at": "2026-11-13T05:06:39+00:00",
+  "path": "articles/anthropic/undated/47012693fcef04398ff2"
+}

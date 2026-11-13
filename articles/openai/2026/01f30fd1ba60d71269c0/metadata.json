@@ -1,0 +1,55 @@
+{
+  "id": "01f30fd1ba60d71269c0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:10:37.583Z",
+  "title": "Inside GPT‑5 for work",
+  "published_at": "2026-01-14",
+  "feed_published_at": "2026-01-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:14:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work",
+  "description": "A concise guide to how GPT-5 powers real business workflows—across marketing, engineering, finance, strategy, legal, and IT—and how to evaluate it for your team.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-01-14",
+  "content_hash": "3aa36cc24cf342aa16bab47f5c5df366976b19c765c066790568a8e886076080",
+  "word_count": 909,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work",
+  "last_checked_at": "2026-11-13T05:14:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:14:58+00:00",
+  "content_updated_at": "2026-11-13T05:14:58+00:00",
+  "path": "articles/openai/2026/01f30fd1ba60d71269c0"
+}

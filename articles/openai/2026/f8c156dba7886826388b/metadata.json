@@ -1,0 +1,56 @@
+{
+  "id": "f8c156dba7886826388b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:37.915Z",
+  "title": "Securing our frontier model training environment",
+  "published_at": "2026-10-23",
+  "last_attempt_at": "2026-11-13T05:13:35+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+  "description": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
+  "author": null,
+  "resources": [
+    "https://github.com/google/gvisor/pull/13816",
+    "https://github.com/kata-containers/kata-containers/pull/13587",
+    "https://github.com/kata-containers/kata-containers/pull/13615",
+    "https://github.com/kata-containers/kata-containers/security/advisories/GHSA-wwj6-vghv-5p64",
+    "https://github.com/moby/profiles/pull/39",
+    "https://github.com/openai",
+    "https://github.com/torvalds/linux/commit/594d905195024b228c962627ae5ae7c17bd582a4",
+    "https://github.com/torvalds/linux/commit/992cc9f94ca924089a506ba9b327caa9af797529",
+    "https://github.com/torvalds/linux/commit/fa091f46c3833fb22384f10eade2b4e1e1d0b278"
+  ],
+  "language": "en-US",
+  "content_hash": "b241acd345281da6e9d97a401542094e3438dba0378c3db1187abf8d2a2cd39f",
+  "word_count": 3094,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+  "last_checked_at": "2026-11-13T05:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:37+00:00",
+  "content_updated_at": "2026-11-13T05:13:37+00:00",
+  "path": "articles/openai/2026/f8c156dba7886826388b",
+  "feed_published_at": "2026-10-23"
+}

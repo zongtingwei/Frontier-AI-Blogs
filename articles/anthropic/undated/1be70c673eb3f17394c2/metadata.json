@@ -1,0 +1,41 @@
+{
+  "id": "1be70c673eb3f17394c2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/blueflame",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:46+00:00",
+  "title": "BlueFlame AI empowers lean investment teams to achieve institutional-scale analysis with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/blueflame",
+  "description": "BlueFlame cut document analysis from hours to minutes. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1661706fa72956f70adc80bcf0c4616d2f8f30652026d6967afeb8e21353204e",
+  "word_count": 543,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/blueflame",
+  "last_checked_at": "2026-11-13T05:04:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:47+00:00",
+  "content_updated_at": "2026-11-13T05:04:47+00:00",
+  "path": "articles/anthropic/undated/1be70c673eb3f17394c2"
+}

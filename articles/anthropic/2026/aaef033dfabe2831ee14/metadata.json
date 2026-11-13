@@ -1,0 +1,51 @@
+{
+  "id": "aaef033dfabe2831ee14",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T22:28:28.000Z",
+  "last_attempt_at": "2026-11-13T05:10:32+00:00",
+  "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
+  "published_at": "2026-07-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+  "description": "What is and isn't blocked by our cyber classifiers, and a first draft of our jailbreak severity framework",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2602.15001"
+  ],
+  "language": "en",
+  "content_hash": "6c9ea7d6006d5f757427f2126b477974ab3ad84d6912bdf8e450455cbb93b0f5",
+  "word_count": 3128,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+  "last_checked_at": "2026-11-13T05:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:33+00:00",
+  "content_updated_at": "2026-11-13T05:10:33+00:00",
+  "path": "articles/anthropic/2026/aaef033dfabe2831ee14"
+}

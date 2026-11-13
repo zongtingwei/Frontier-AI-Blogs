@@ -1,0 +1,48 @@
+{
+  "id": "cbd8b04fab53ccc41692",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/o1-coding",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:50:04.522Z",
+  "title": "Scott Wu: OpenAI o1 & Coding",
+  "published_at": "2024-09-12",
+  "last_attempt_at": "2026-11-13T05:15:58+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/cbd8b04fab53ccc41692",
+  "feed_published_at": "2024-09-12",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/o1-coding",
+  "description": "Scott Wu, CEO and Co-Founder of Cognition, explains how OpenAI o1 makes coding decisions in a more human-like way.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-09-12",
+  "content_hash": "f238cfef8604f7d6ab84da869010c5abeb844817cb3ce8f4198244f82df712da",
+  "word_count": 56,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/o1-coding",
+  "last_checked_at": "2026-11-13T05:16:02+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:02+00:00",
+  "content_updated_at": "2026-11-13T05:16:02+00:00"
+}

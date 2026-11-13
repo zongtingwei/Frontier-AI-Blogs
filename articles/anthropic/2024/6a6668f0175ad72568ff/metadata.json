@@ -1,0 +1,54 @@
+{
+  "id": "6a6668f0175ad72568ff",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/salesforce-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T00:03:28.000Z",
+  "last_attempt_at": "2026-11-13T05:08:04+00:00",
+  "title": "Salesforce teams up with Anthropic to enhance Einstein capabilities with Claude",
+  "published_at": "2024-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/salesforce-partnership",
+  "description": "Salesforce brings Claude to Einstein 1 Studio via Amazon Bedrock to improve efficiency across sales, service, marketing, and more.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "9df01f86a4379a42ddff6eae9cd62ae933430a2b467cd234004e5b4c8bee2ac7",
+  "word_count": 505,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/salesforce-partnership",
+  "last_checked_at": "2026-11-13T05:08:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:05+00:00",
+  "content_updated_at": "2026-11-13T05:08:05+00:00",
+  "path": "articles/anthropic/2024/6a6668f0175ad72568ff"
+}

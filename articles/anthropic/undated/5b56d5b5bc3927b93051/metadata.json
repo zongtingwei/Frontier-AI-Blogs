@@ -1,0 +1,47 @@
+{
+  "id": "5b56d5b5bc3927b93051",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/ymca-south-australia",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:27+00:00",
+  "title": "How YMCA South Australia is building an AI-powered nonprofit with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/ymca-south-australia",
+  "description": "YMCA South Australia cut reporting from a day to 30 minutes. Read the case study to see how they use Claude for Nonprofits.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2d2bd127c9cd7ff1c9feb0e7067790d43e963ffcdecba42c9a03d144a9a8decc",
+  "word_count": 1287,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/ymca-south-australia",
+  "last_checked_at": "2026-11-13T05:07:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:28+00:00",
+  "content_updated_at": "2026-11-13T05:07:28+00:00",
+  "path": "articles/anthropic/undated/5b56d5b5bc3927b93051"
+}

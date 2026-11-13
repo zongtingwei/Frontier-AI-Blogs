@@ -1,0 +1,46 @@
+{
+  "id": "76db766e12e64a187919",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-chief-economist-announcement",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:29:38.905Z",
+  "last_attempt_at": "2026-11-13T05:19:24+00:00",
+  "title": "Dr. Ronnie Chatterji named OpenAI’s first Chief Economist",
+  "published_at": "2024-10-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-chief-economist-announcement",
+  "description": "Dr. Ronnie Chatterji named OpenAI’s first Chief Economist",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a74ed9f63f60b4e638fb59bdabc427a4882cf2e123b9630d000446dfc6e44689",
+  "word_count": 470,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-chief-economist-announcement",
+  "last_checked_at": "2026-11-13T05:19:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:34+00:00",
+  "content_updated_at": "2026-11-13T05:08:34+00:00",
+  "path": "articles/openai/2024/76db766e12e64a187919",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

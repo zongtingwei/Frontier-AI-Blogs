@@ -1,0 +1,61 @@
+{
+  "id": "30f48121decc708b123e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/previewing-gpt-5-6-sol",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:42.992Z",
+  "title": "Previewing GPT‑5.6 Sol: a next-generation model",
+  "published_at": "2026-06-26",
+  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/previewing-gpt-5-6-sol",
+  "description": "OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety stack.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2605.11086",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b8761da76cda769de341a87d26d8abc38c3d076c3c9a643265da0f6343a03d95",
+  "word_count": 1738,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "genomics"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/previewing-gpt-5-6-sol",
+  "last_checked_at": "2026-11-13T05:05:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:43+00:00",
+  "content_updated_at": "2026-11-13T05:05:43+00:00",
+  "path": "articles/openai/2026/30f48121decc708b123e",
+  "feed_published_at": "2026-06-26"
+}

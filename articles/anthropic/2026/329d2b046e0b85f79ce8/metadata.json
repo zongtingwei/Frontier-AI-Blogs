@@ -1,0 +1,67 @@
+{
+  "id": "329d2b046e0b85f79ce8",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09",
+  "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
+  "last_attempt_at": "2026-11-13T05:05:45+00:00",
+  "published_at": "2026-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
+  "description": "How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Barry Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianyi Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Elle Najt"
+    },
+    {
+      "@type": "Person",
+      "name": "Keller Scholl"
+    },
+    {
+      "@type": "Person",
+      "name": "Lance Martin"
+    }
+  ],
+  "resources": [
+    "https://github.com/leanprover-community/mathlib4"
+  ],
+  "language": "en",
+  "content_hash": "94dd600ac4e349807c4428813143f2d1eaa813982b6edc0ba3591f4417f9d9bb",
+  "word_count": 2806,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
+  "last_checked_at": "2026-11-13T05:05:45+00:00",
+  "last_error": null,
+  "etag": "W/\"be8ff61da4ca61c04baf881c0ea4158e\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:45+00:00",
+  "content_updated_at": "2026-11-13T05:05:45+00:00",
+  "path": "articles/anthropic/2026/329d2b046e0b85f79ce8"
+}

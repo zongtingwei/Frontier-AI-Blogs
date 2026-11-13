@@ -1,0 +1,49 @@
+{
+  "id": "8b4a0f42603562f1f3fe",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/forecasting-rare-behaviors",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08T01:39:07.000Z",
+  "last_attempt_at": "2026-11-13T05:09:21+00:00",
+  "title": "Forecasting rare language model behaviors",
+  "published_at": "2025-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://www.anthropic.com/research/forecasting-rare-behaviors",
+  "description": "Anthropic research on predicting rare, undesirable AI behaviors",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2202.03286",
+    "https://arxiv.org/abs/2502.16797"
+  ],
+  "language": "en",
+  "content_hash": "8fc57c11e357ee3f8e6bc3444d0ddf801fef5e3a4de257ac6c2a0fd01bc338f1",
+  "word_count": 863,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/forecasting-rare-behaviors",
+  "last_checked_at": "2026-11-13T05:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:22+00:00",
+  "content_updated_at": "2026-11-13T05:09:22+00:00",
+  "path": "articles/anthropic/2025/8b4a0f42603562f1f3fe"
+}

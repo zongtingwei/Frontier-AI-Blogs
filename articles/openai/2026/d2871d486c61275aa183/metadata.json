@@ -1,0 +1,54 @@
+{
+  "id": "d2871d486c61275aa183",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/v7",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:47:39.052Z",
+  "title": "V7 cuts costs 78% while boosting accuracy with GPT‑5.6 Luna",
+  "published_at": "2026-09-21",
+  "last_attempt_at": "2026-11-13T05:12:02+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/v7",
+  "description": "Using GPT-5.6, V7 turns scattered company files into context agents can use to complete complex, source-linked work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0bb146ebe15354eb543d17bb2bea7bdfac1c7672b40faf7ee489838892d1b61b",
+  "word_count": 1283,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/v7",
+  "last_checked_at": "2026-11-13T05:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:04+00:00",
+  "content_updated_at": "2026-11-13T05:12:04+00:00",
+  "path": "articles/openai/2026/d2871d486c61275aa183",
+  "feed_published_at": "2026-09-21"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "b4a0b823929e6506dedc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ucb-exploration-via-q-ensembles",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T16:01:00.807Z",
+  "title": "UCB exploration via Q-ensembles",
+  "published_at": "2017-06-05",
+  "last_attempt_at": "2026-11-13T05:15:54+00:00",
+  "last_error": null,
+  "path": "articles/openai/2017/b4a0b823929e6506dedc",
+  "feed_published_at": "2017-06-05",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ucb-exploration-via-q-ensembles",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1706.01502",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2017-06-05",
+  "content_hash": "8362552002ce37caca6bc7ad822360a1aa340a62deac0559f70e94dfc8251091",
+  "word_count": 76,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ucb-exploration-via-q-ensembles",
+  "last_checked_at": "2026-11-13T05:15:58+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:58+00:00",
+  "content_updated_at": "2026-11-13T05:15:58+00:00"
+}

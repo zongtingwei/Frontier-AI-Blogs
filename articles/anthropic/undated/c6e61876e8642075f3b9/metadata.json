@@ -1,0 +1,46 @@
+{
+  "id": "c6e61876e8642075f3b9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/2026-agentic-coding-trends-report",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:38+00:00",
+  "title": "2026 Agentic Coding Trends Report",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/2026-agentic-coding-trends-report",
+  "description": "Eight trends reshaping software development in 2026: multi-agent teams, long-running agents, scaled human oversight, and agentic coding beyond engineering.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/8cec7526199d9edc68a8e158f40550f9fd0098e6.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "5253d74805b91bd395c4cafef651b5047d0822fadeab090b2ef120317f9a3f75",
+  "word_count": 110,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/2026-agentic-coding-trends-report",
+  "last_checked_at": "2026-11-13T05:11:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:39+00:00",
+  "content_updated_at": "2026-11-13T05:11:39+00:00",
+  "path": "articles/anthropic/undated/c6e61876e8642075f3b9"
+}

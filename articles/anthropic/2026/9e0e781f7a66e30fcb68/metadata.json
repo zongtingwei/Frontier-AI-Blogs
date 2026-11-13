@@ -1,0 +1,56 @@
+{
+  "id": "9e0e781f7a66e30fcb68",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+  "discovered_via": [
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-24",
+  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "title": "A harness for every task: dynamic workflows in Claude Code",
+  "published_at": "2026-06-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+  "description": "Claude Code can now write and orchestrate its own multi-agent harness on the fly. Here's how dynamic workflows work, and the patterns that get the most out of them.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Thariq Shihipar"
+    },
+    {
+      "@type": "Person",
+      "name": "Sid Bidasaria"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "c792af9d215e9c03a193f9ab4c57d1686aa8117932d67eab43f24d350dbe16fc",
+  "word_count": 2328,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+  "last_checked_at": "2026-11-13T05:10:04+00:00",
+  "last_error": null,
+  "etag": "W/\"0aacd80fbc4d10703e2e1fe8a008cb97\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:04+00:00",
+  "content_updated_at": "2026-11-13T05:10:04+00:00",
+  "path": "articles/anthropic/2026/9e0e781f7a66e30fcb68"
+}

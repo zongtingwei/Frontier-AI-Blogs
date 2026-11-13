@@ -1,0 +1,55 @@
+{
+  "id": "1b5948ab02410cc11a7e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/better-language-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-19T07:36:36.789Z",
+  "title": "Better language models and their implications",
+  "published_at": "2019-02-14",
+  "last_attempt_at": "2026-11-13T05:04:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/better-language-models",
+  "description": "We’ve trained a large-scale unsupervised language model which generates coherent paragraphs of text, achieves state-of-the-art performance on many language modeling benchmarks, and performs rudimentary reading comprehension, machine translation, question answering, and summarization—all without task-specific training.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1510.03055",
+    "https://arxiv.org/abs/1601.04811",
+    "https://arxiv.org/abs/1701.03185",
+    "https://arxiv.org/abs/1706.03762",
+    "https://arxiv.org/abs/1901.11373",
+    "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/gpt-2",
+    "https://github.com/openai/gpt-2-output-dataset",
+    "https://github.com/openai/gpt-2/"
+  ],
+  "language": "en-US",
+  "content_hash": "d5a01b2ecf58189f3a265e899a83493cc0fb18933d4db4fe35b8c507fdbcc5ef",
+  "word_count": 2279,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/better-language-models",
+  "last_checked_at": "2026-11-13T05:04:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:48+00:00",
+  "content_updated_at": "2026-11-13T05:04:48+00:00",
+  "path": "articles/openai/2019/1b5948ab02410cc11a7e",
+  "feed_published_at": "2019-02-14"
+}

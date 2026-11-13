@@ -1,0 +1,50 @@
+{
+  "id": "087387dbcb427fbcaeda",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:27.018Z",
+  "title": "Strengthening ChatGPT’s responses in sensitive conversations",
+  "published_at": "2025-10-27",
+  "last_attempt_at": "2026-11-13T05:03:59+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+  "description": "OpenAI collaborated with 170+ mental health experts to improve ChatGPT’s ability to recognize distress, respond empathetically, and guide users toward real-world support—reducing unsafe responses by up to 80%. Learn how we’re making ChatGPT safer and more supportive in sensitive moments.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7666fdf18d654e1c2a55efff74b94b8686cb30fd84d338444646955848a4614b",
+  "word_count": 2050,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "presentation"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+  "last_checked_at": "2026-11-13T05:04:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:02+00:00",
+  "content_updated_at": "2026-11-13T05:04:02+00:00",
+  "path": "articles/openai/2025/087387dbcb427fbcaeda",
+  "feed_published_at": "2025-10-27"
+}

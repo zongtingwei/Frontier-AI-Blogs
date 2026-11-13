@@ -1,0 +1,48 @@
+{
+  "id": "ee157763b4c2695e1f99",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:51:47.008Z",
+  "title": "OpenAI Five defeats Dota 2 world champions",
+  "published_at": "2019-04-15",
+  "last_attempt_at": "2026-11-13T05:13:12+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+  "description": "OpenAI Five is the first AI to beat the world champions in an esports game, having won two back-to-back games versus the world champion Dota 2 team, OG, at Finals this weekend. Both OpenAI Five and DeepMind’s AlphaStar had previously beaten good pros privately but lost their live pro matches, making this also the first time an AI has beaten esports pros on livestream.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/how-to-train-your-openai-five/legend_planning_view.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ccf77779ae029585fa8178e9695bf41d7c0996fb911e492ea0f6ba2816da460a",
+  "word_count": 1395,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+  "last_checked_at": "2026-11-13T05:13:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:15+00:00",
+  "content_updated_at": "2026-11-13T05:13:15+00:00",
+  "path": "articles/openai/2019/ee157763b4c2695e1f99",
+  "feed_published_at": "2019-04-15"
+}

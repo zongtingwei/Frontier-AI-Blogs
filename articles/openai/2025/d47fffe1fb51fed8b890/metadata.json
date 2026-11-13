@@ -1,0 +1,47 @@
+{
+  "id": "d47fffe1fb51fed8b890",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:42.456Z",
+  "title": "The next chapter for UK sovereign AI",
+  "published_at": "2025-10-22",
+  "last_attempt_at": "2026-11-13T05:12:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+  "description": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6f3b5d938dd1fadb30eb9ca4b2c1b71d15cdf66cc5727c5424daf31ad322e73d",
+  "word_count": 667,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+  "last_checked_at": "2026-11-13T05:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:10+00:00",
+  "content_updated_at": "2026-11-13T05:12:10+00:00",
+  "path": "articles/openai/2025/d47fffe1fb51fed8b890",
+  "feed_published_at": "2025-10-22"
+}

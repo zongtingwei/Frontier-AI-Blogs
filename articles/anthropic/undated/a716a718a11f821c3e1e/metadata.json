@@ -1,0 +1,46 @@
+{
+  "id": "a716a718a11f821c3e1e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/audience-strategies",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:23+00:00",
+  "title": "Audience Strategies expands the electronic music industry’s policy influence with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/audience-strategies",
+  "description": "Audience Strategies cut report creation from 3 months to 4 weeks. Read the case study to see how they use Claude Enterprise.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7616fc1a5480c048289c7934b0c609db0a66d2c201202f9e60aa6e4121d51778",
+  "word_count": 951,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/audience-strategies",
+  "last_checked_at": "2026-11-13T05:10:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:24+00:00",
+  "content_updated_at": "2026-11-13T05:10:24+00:00",
+  "path": "articles/anthropic/undated/a716a718a11f821c3e1e"
+}

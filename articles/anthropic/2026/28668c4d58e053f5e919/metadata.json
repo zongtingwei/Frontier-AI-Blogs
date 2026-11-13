@@ -1,0 +1,50 @@
+{
+  "id": "28668c4d58e053f5e919",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:17+00:00",
+  "title": "Deploying agentic AI across the enterprise with Claude Cowork",
+  "published_at": "2026-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
+  "description": "Learn how organizations use Claude Cowork to transform their day-to-day work, including use cases and best practices from Anthropic’s own teams.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/e784e0ee3705d9dbdbc6f3fa2a8fb8eee319b3cf.pdf"
+  ],
+  "language": "en",
+  "content_hash": "0b55cfbf6ecabe034063d85068fb4a470547279e8fc896ad1b32c4b8cc252b1f",
+  "word_count": 337,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "powerpoint",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
+  "last_checked_at": "2026-11-13T05:05:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:19+00:00",
+  "content_updated_at": "2026-11-13T05:05:19+00:00",
+  "path": "articles/anthropic/2026/28668c4d58e053f5e919"
+}

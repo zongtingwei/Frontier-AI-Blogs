@@ -1,0 +1,47 @@
+{
+  "id": "dd5ba439090381905b55",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-for-germany",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:49:20.964Z",
+  "title": "SAP and OpenAI partner to launch sovereign ‘OpenAI for Germany’",
+  "published_at": "2025-09-24",
+  "last_attempt_at": "2026-11-13T05:12:25+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-for-germany",
+  "description": "SAP and OpenAI launch OpenAI for Germany, a 2026 partnership to bring secure, sovereign AI to Germany’s public sector, enabling safe, efficient public services.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0e768568cee347788653d0cb4898dd757280c0b5a2675609bd209d74ae93b315",
+  "word_count": 538,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-for-germany",
+  "last_checked_at": "2026-11-13T05:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:28+00:00",
+  "content_updated_at": "2026-11-13T05:12:28+00:00",
+  "path": "articles/openai/2025/dd5ba439090381905b55",
+  "feed_published_at": "2025-09-24"
+}

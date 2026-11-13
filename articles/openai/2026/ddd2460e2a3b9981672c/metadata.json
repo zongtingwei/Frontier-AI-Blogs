@@ -1,0 +1,54 @@
+{
+  "id": "ddd2460e2a3b9981672c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/warp",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:58:28.805Z",
+  "title": "Warp’s big bet on building open source with GPT‑5.5",
+  "published_at": "2026-05-27",
+  "last_attempt_at": "2026-11-13T05:12:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/warp",
+  "description": "Warp uses GPT-5.5 and OpenAI models to coordinate coding agents across local, cloud, and open-source development workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6476c82dc3c9cf3c5602d12e9510fd2baf2efae27945206c8bc4e73ce01e742e",
+  "word_count": 896,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/warp",
+  "last_checked_at": "2026-11-13T05:12:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:32+00:00",
+  "content_updated_at": "2026-11-13T05:12:32+00:00",
+  "path": "articles/openai/2026/ddd2460e2a3b9981672c",
+  "feed_published_at": "2026-05-27"
+}

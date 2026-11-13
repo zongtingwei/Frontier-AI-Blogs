@@ -1,0 +1,39 @@
+{
+  "id": "ec91f7962379cef10256",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T23:29:59.556Z",
+  "title": "The next chapter of the Microsoft–OpenAI partnership",
+  "published_at": "2025-10-28",
+  "last_attempt_at": "2026-11-13T05:13:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+  "description": "Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands innovation, and ensures responsible AI progress.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "36304556071c9682dcfe5153d383a926f080bf243ef369168ddee9a2ff2f9bfa",
+  "word_count": 551,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+  "last_checked_at": "2026-11-13T05:13:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:12+00:00",
+  "content_updated_at": "2026-11-13T05:13:12+00:00",
+  "path": "articles/openai/2025/ec91f7962379cef10256",
+  "feed_published_at": "2025-10-28"
+}

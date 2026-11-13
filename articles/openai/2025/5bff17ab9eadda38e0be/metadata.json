@@ -1,0 +1,56 @@
+{
+  "id": "5bff17ab9eadda38e0be",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dai-nippon-printing",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:49.292Z",
+  "title": "Advancing organizational transformation for business innovation",
+  "published_at": "2025-10-28",
+  "last_attempt_at": "2026-11-13T05:07:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dai-nippon-printing",
+  "description": "DNP rolled out ChatGPT Enterprise across ten core departments, achieving 95% faster patent research, 10x processing volume, 87% automation, and 70% knowledge reuse in three months.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "766f5e7ce82c756e0dd9f9f3d4a049575ead3bfbf75a457e30f3ea232ae382e3",
+  "word_count": 1158,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dai-nippon-printing",
+  "last_checked_at": "2026-11-13T05:07:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:31+00:00",
+  "content_updated_at": "2026-11-13T05:07:31+00:00",
+  "path": "articles/openai/2025/5bff17ab9eadda38e0be",
+  "feed_published_at": "2025-10-28"
+}

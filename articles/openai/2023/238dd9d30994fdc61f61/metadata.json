@@ -1,0 +1,49 @@
+{
+  "id": "238dd9d30994fdc61f61",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/governance-of-superintelligence",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-27T22:29:16.279Z",
+  "title": "Governance of superintelligence",
+  "published_at": "2023-05-22",
+  "last_attempt_at": "2026-11-13T05:05:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/governance-of-superintelligence",
+  "description": "Now is a good time to start thinking about the governance of superintelligence—future AI systems dramatically more capable than even AGI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f9bcdf0d9fe255814d54412b173a2f4b09cb22f1a112bea609bfc2f34f924ab9",
+  "word_count": 868,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/governance-of-superintelligence",
+  "last_checked_at": "2026-11-13T05:05:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:06+00:00",
+  "content_updated_at": "2026-11-13T05:05:06+00:00",
+  "path": "articles/openai/2023/238dd9d30994fdc61f61",
+  "feed_published_at": "2023-05-22"
+}

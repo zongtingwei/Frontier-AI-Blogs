@@ -1,0 +1,27 @@
+# OpenAI Scholars 2019: Final projects
+
+Source: https://openai.com/index/openai-scholars-2019-final-projects
+
+# OpenAI Scholars 2019: Final projects
+
+Our second class of OpenAI Scholars has concluded, with all eight scholars producing an exciting final project showcased at Scholars Demo Day at OpenAI.
+
+![OpenAI Scholar presenting their 2019 Final Project](https://images.ctfassets.net/kftzwdyauwt9/202daa66-eb15-4738-9fee34033d24/90d1c6c62eb4efa529a51905b6ddbef8/openai-scholars-2019-final-projects.jpg?w=3840&q=90&fm=webp)
+
+2019 Scholar Janet Brown. Photo: Blake Tucker
+
+Over the past three months, we’ve seen how experienced engineers working in software, medicine, physics, child development and other fields can become machine learning practitioners with our combination of educational resources and mentorship.
+
+![Person presenting to a live audience on Demo Day](https://images.ctfassets.net/kftzwdyauwt9/ba9cffdb-b0b8-4c4c-194f2996f3d0/8807083cc0a8c7211c046e6a98281e44/demo-day-audience.jpg?w=3840&q=90&fm=webp)
+
+![Person gesturing and asking a question through a microphone while seated in the audience at Demo Day](https://images.ctfassets.net/kftzwdyauwt9/364ba149-0edd-4805-545855d1a4d0/785c897193139d1bc47eb25bcd5ff516/demo-day-question.jpg?w=3840&q=90&fm=webp)
+
+![Two people standing together while one person writes on a piece of paper while the other looks on](https://images.ctfassets.net/kftzwdyauwt9/9f8222d0-9ea0-4e92-9eeb5c1f6ee5/dc0784423403926956224b0b09ae573d/demo-day-writing.jpg?w=3840&q=90&fm=webp)
+
+Our Scholars demonstrate core technical skills across various expert domains and self-motivation—critical competences for a self-directed program like this one. They each entered the field of machine learning as relative newcomers, and we hope their progress shows how accessible machine learning is. To begin your learning journey, check out some of our [educational materials](https://openai.com/index/spinning-up-in-deep-rl/). More information about the next class of Scholars and how to apply will be announced in July. Stay tuned!
+
+*Thanks to AWS for providing compute credits to the scholars. Additional thank you to our dedicated community mentors for their time advising the scholars on their projects.*
+
+## Related articles
+
+[View all](https://openai.com/news/)

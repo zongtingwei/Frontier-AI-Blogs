@@ -1,0 +1,46 @@
+{
+  "id": "49c849cc25b12fc1e3a1",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/realtime-api",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Developer notes on the Realtime API",
+  "last_attempt_at": "2026-11-13T05:19:37+00:00",
+  "published_at": "2025-09-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/realtime-api",
+  "description": "Details worth noticing in recent realtime speech-to-speech updates",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "61adf628b1f107f86a4204a8719d4253b57e7f6fb2a1faefc4af1364b023a1ad",
+  "word_count": 1789,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/realtime-api",
+  "last_checked_at": "2026-11-13T05:19:40+00:00",
+  "last_error": null,
+  "etag": "W/\"a3480dad8659c59a9c885a32ad62534c\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:06:45 GMT",
+  "first_archived_at": "2026-11-13T05:06:45+00:00",
+  "content_updated_at": "2026-11-13T05:06:45+00:00",
+  "path": "articles/openai/2025/49c849cc25b12fc1e3a1",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

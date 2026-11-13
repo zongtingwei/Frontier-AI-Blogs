@@ -1,0 +1,51 @@
+{
+  "id": "f16a35767e05c152e163",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-to-acquire-promptfoo",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:38.685Z",
+  "title": "OpenAI to acquire Promptfoo",
+  "published_at": "2026-03-09",
+  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-to-acquire-promptfoo",
+  "description": "OpenAI is acquiring Promptfoo, an AI security platform that helps enterprises identify and remediate vulnerabilities in AI systems during development.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/promptfoo/promptfoo"
+  ],
+  "language": "en-US",
+  "content_hash": "640d183c775d99dfbf32181aac51fe5f3c8d45476def5521da734fd5f64bce2e",
+  "word_count": 405,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-to-acquire-promptfoo",
+  "last_checked_at": "2026-11-13T05:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:23+00:00",
+  "content_updated_at": "2026-11-13T05:13:23+00:00",
+  "path": "articles/openai/2026/f16a35767e05c152e163",
+  "feed_published_at": "2026-03-09"
+}

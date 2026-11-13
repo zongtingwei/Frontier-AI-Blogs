@@ -1,0 +1,42 @@
+{
+  "id": "25b33fecf05b4e543a47",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/market-research-with-chatgpt",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-demos/"
+  ],
+  "sitemap_lastmod": "2026-10-21T17:07:06.880Z",
+  "title": "Market research with ChatGPT",
+  "published_at": "2025-04-13",
+  "feed_published_at": "2025-04-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/market-research-with-chatgpt",
+  "description": "See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "d33915338f1cfe91bdc269e76325eb0af9e277ec6c90e2dcfa05637c69cf86f3",
+  "word_count": 24,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/market-research-with-chatgpt",
+  "last_checked_at": "2026-11-13T05:15:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:12+00:00",
+  "content_updated_at": "2026-11-13T05:15:12+00:00",
+  "path": "articles/openai/2025/25b33fecf05b4e543a47"
+}

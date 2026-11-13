@@ -1,0 +1,46 @@
+{
+  "id": "eb674100bb687fff7643",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:49:41.044Z",
+  "title": "Basis completes a tax workbook 2x faster with GPT‑6 Astra",
+  "published_at": "2026-09-28",
+  "last_attempt_at": "2026-11-13T05:13:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/basis-tax-workbook-with-astra",
+  "description": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e411426dc537aeb129b3a7a46d0e173efe0a455948b6b4ccaf868548a7979977",
+  "word_count": 390,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/basis-tax-workbook-with-astra",
+  "last_checked_at": "2026-11-13T05:13:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:07+00:00",
+  "content_updated_at": "2026-11-13T05:13:07+00:00",
+  "path": "articles/openai/2026/eb674100bb687fff7643",
+  "feed_published_at": "2026-09-28"
+}

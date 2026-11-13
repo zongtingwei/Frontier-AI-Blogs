@@ -1,0 +1,46 @@
+{
+  "id": "24d0151f142930bac2c3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/humach",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "title": "Humach enhances AI-powered customer experience solutions with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/humach",
+  "description": "Humach lifted operational efficiency 15-20%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "86d59ce69398da3690659e66daa61a5241a8da47c838e99cb465b0d5da1ce17d",
+  "word_count": 862,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/humach",
+  "last_checked_at": "2026-11-13T05:05:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:10+00:00",
+  "content_updated_at": "2026-11-13T05:05:10+00:00",
+  "path": "articles/anthropic/undated/24d0151f142930bac2c3"
+}

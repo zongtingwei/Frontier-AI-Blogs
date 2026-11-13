@@ -1,0 +1,46 @@
+{
+  "id": "a4394932a7ebcad326b0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/coderabbit",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:18+00:00",
+  "title": "CodeRabbit revolutionizes code review with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/coderabbit",
+  "description": "CodeRabbit delivers code 86% faster, from days to hours. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d10dff41752f176a2bf125682ee5f954fbaf859ae5a466a1eab3a9310568a3f8",
+  "word_count": 621,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/coderabbit",
+  "last_checked_at": "2026-11-13T05:10:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:20+00:00",
+  "content_updated_at": "2026-11-13T05:10:20+00:00",
+  "path": "articles/anthropic/undated/a4394932a7ebcad326b0"
+}

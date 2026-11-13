@@ -1,0 +1,48 @@
+{
+  "id": "fabc6ef2e876397360e6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/virgin-atlantic",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:31.867Z",
+  "title": "How Virgin Atlantic ships faster with Codex",
+  "published_at": "2026-05-22",
+  "last_attempt_at": "2026-11-13T05:16:15+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/fabc6ef2e876397360e6",
+  "feed_published_at": "2026-05-22",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/virgin-atlantic",
+  "description": "How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel deadline, reaching near-total unit test coverage and zero P1 defects.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-22",
+  "content_hash": "533a7250d52c907646b6e5fd5bb638805d85cddb3ff5e1ce55988472897cf568",
+  "word_count": 673,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/virgin-atlantic",
+  "last_checked_at": "2026-11-13T05:16:18+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:18+00:00",
+  "content_updated_at": "2026-11-13T05:16:18+00:00"
+}

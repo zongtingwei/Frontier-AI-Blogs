@@ -1,0 +1,47 @@
+{
+  "id": "a1c71c630f8996838a01",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/federal-government-departments-and-agencies-can-now-purchase-claude-through-the-gsa-schedule",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:04:24.000Z",
+  "last_attempt_at": "2026-11-13T05:10:13+00:00",
+  "title": "Federal government departments and agencies can now purchase Claude through the GSA schedule",
+  "published_at": "2025-08-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/federal-government-departments-and-agencies-can-now-purchase-claude-through-the-gsa-schedule",
+  "description": "Claude is now available through the GSA schedule, with pre-negotiated pricing and terms that comply with federal acquisition regulations.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "be8d0cd919b3bc2de4f503bbeed341c39f36418382d613dec91bdef505acfd2c",
+  "word_count": 209,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/federal-government-departments-and-agencies-can-now-purchase-claude-through-the-gsa-schedule",
+  "last_checked_at": "2026-11-13T05:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:15+00:00",
+  "content_updated_at": "2026-11-13T05:10:15+00:00",
+  "path": "articles/anthropic/2025/a1c71c630f8996838a01"
+}

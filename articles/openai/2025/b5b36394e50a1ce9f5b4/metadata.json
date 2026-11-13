@@ -1,0 +1,48 @@
+{
+  "id": "b5b36394e50a1ce9f5b4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/delegate-work-to-chatgpt-agent",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-demos/"
+  ],
+  "sitemap_lastmod": "2026-10-21T15:52:32.152Z",
+  "title": "Delegate work to ChatGPT agent",
+  "published_at": "2025-08-06",
+  "feed_published_at": "2025-08-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/delegate-work-to-chatgpt-agent",
+  "description": "Watch a ChatGPT agent demo showing how it can research, code, and take action online to complete a business plan in minutes.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "e4ed5c9c319c49b46b97ab9b53d380987ee63f7087386f8843bbdee433d22276",
+  "word_count": 25,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/delegate-work-to-chatgpt-agent",
+  "last_checked_at": "2026-11-13T05:15:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:58+00:00",
+  "content_updated_at": "2026-11-13T05:15:58+00:00",
+  "path": "articles/openai/2025/b5b36394e50a1ce9f5b4"
+}

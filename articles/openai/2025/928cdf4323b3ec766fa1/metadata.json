@@ -1,0 +1,52 @@
+{
+  "id": "928cdf4323b3ec766fa1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:44.741Z",
+  "title": "OpenAI’s EU Economic Blueprint",
+  "published_at": "2025-04-07",
+  "last_attempt_at": "2026-11-13T05:09:36+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
+  "description": "Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/2dbdb523-1a9f-4552-971d-e0948ae2abca/openai-eu-economic-blueprint-apr-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "fe9b1ef73a50e74c7ab2f3eb6ef54e37b96acc10d9d833dacbe6c7ce2b441abd",
+  "word_count": 786,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
+  "last_checked_at": "2026-11-13T05:09:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:39+00:00",
+  "content_updated_at": "2026-11-13T05:09:39+00:00",
+  "path": "articles/openai/2025/928cdf4323b3ec766fa1",
+  "feed_published_at": "2025-04-07"
+}

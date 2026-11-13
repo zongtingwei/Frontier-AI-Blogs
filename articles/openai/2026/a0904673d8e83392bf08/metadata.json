@@ -1,0 +1,47 @@
+{
+  "id": "a0904673d8e83392bf08",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gradient-labs",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:30:48.837Z",
+  "title": "Gradient Labs gives every bank customer an AI account manager",
+  "published_at": "2026-04-01",
+  "last_attempt_at": "2026-11-13T05:10:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gradient-labs",
+  "description": "Gradient Labs uses GPT-4.1 and GPT-5.4 mini and nano to power AI agents that automate banking support workflows with low latency and high reliability.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b73ce7c4c15b4ce86ec9851980b0f915830877bbcbd4b6de10eee7d6c238b3c6",
+  "word_count": 984,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gradient-labs",
+  "last_checked_at": "2026-11-13T05:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:11+00:00",
+  "content_updated_at": "2026-11-13T05:10:11+00:00",
+  "path": "articles/openai/2026/a0904673d8e83392bf08",
+  "feed_published_at": "2026-04-01"
+}

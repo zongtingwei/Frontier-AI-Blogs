@@ -1,0 +1,52 @@
+{
+  "id": "9732b2763df5a67ab945",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/itau-generative-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-10T21:28:39.257Z",
+  "title": "How Itaú is building generative AI for its entire customer base",
+  "published_at": "2026-10-16",
+  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/itau-generative-ai",
+  "description": "With ia.i, a conversational interface, and the IARA governance platform, Itaú is applying its AI First strategy to customers and employees—in one of Brazil’s most regulated sectors.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8a448f9a34aa95c3fbb98e2f1510cf897e24fe8bd8457ed8ad3fadf8dde3c849",
+  "word_count": 1341,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/itau-generative-ai",
+  "last_checked_at": "2026-11-13T05:09:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:51+00:00",
+  "content_updated_at": "2026-11-13T05:09:51+00:00",
+  "path": "articles/openai/2026/9732b2763df5a67ab945",
+  "feed_published_at": "2026-10-16"
+}

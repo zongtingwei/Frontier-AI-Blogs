@@ -1,0 +1,41 @@
+{
+  "id": "5a457fb3cdcbcc4e2c30",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cubic",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:24+00:00",
+  "title": "cubic ships code 60x faster with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cubic",
+  "description": "Cubic delivers code review feedback 60x faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "143b41eb4f8a3b5363fa9a57cd75dcd461a4e57e6ed47b9d23eeab5ef5140d97",
+  "word_count": 799,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cubic",
+  "last_checked_at": "2026-11-13T05:07:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:28+00:00",
+  "content_updated_at": "2026-11-13T05:07:28+00:00",
+  "path": "articles/anthropic/undated/5a457fb3cdcbcc4e2c30"
+}

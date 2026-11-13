@@ -1,0 +1,48 @@
+{
+  "id": "4d3bb4f4d14cd25d6876",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/create-files",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:52+00:00",
+  "title": "Claude can now create and edit files",
+  "published_at": "2025-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/create-files",
+  "description": "Describe what you need and get back ready-to-use spreadsheets, documents, presentations, and PDFs instead of just text responses. Update: Now generally available for paid plans with net network and egress controls (October 21, 2025).",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4a04bb24ff30d1abccf28283a44cdbb103f1b9bfec956247f3d20825ed2523cc",
+  "word_count": 527,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "powerpoint",
+      "document",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/create-files",
+  "last_checked_at": "2026-11-13T05:06:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:54+00:00",
+  "content_updated_at": "2026-11-13T05:06:54+00:00",
+  "path": "articles/anthropic/2025/4d3bb4f4d14cd25d6876"
+}

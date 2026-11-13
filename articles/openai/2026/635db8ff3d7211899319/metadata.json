@@ -1,0 +1,39 @@
+{
+  "id": "635db8ff3d7211899319",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/election-safeguards-2026",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:57.749Z",
+  "title": "Election information and safeguards in 2026",
+  "published_at": "2026-05-27",
+  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/election-safeguards-2026",
+  "description": "Learn how OpenAI is supporting elections in 2026 through reliable information, cyber defense, AI transparency, misuse safeguards, and bias monitoring.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "621bce047d6a48bad0643852ee7c8ec28278ca77741d89e7ad725fafcccfb970",
+  "word_count": 1691,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/election-safeguards-2026",
+  "last_checked_at": "2026-11-13T05:07:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:48+00:00",
+  "content_updated_at": "2026-11-13T05:07:48+00:00",
+  "path": "articles/openai/2026/635db8ff3d7211899319",
+  "feed_published_at": "2026-05-27"
+}

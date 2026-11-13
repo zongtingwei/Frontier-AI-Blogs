@@ -1,0 +1,47 @@
+{
+  "id": "336ec66a1e62599a667d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/lg-cns",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:47+00:00",
+  "title": "LG CNS modernizes 20-year-old enterprise systems with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/lg-cns",
+  "description": "LG CNS migrated a 20-year-old enterprise system in 7 months at 50% of rebuild cost. Read the case study to see how they use Claude Code. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "279514ead52f22c5ab5f46f66049a8c0fb742efa8c2c5b3a1ce0878cf82ffa7a",
+  "word_count": 1322,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/lg-cns",
+  "last_checked_at": "2026-11-13T05:05:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:48+00:00",
+  "content_updated_at": "2026-11-13T05:05:48+00:00",
+  "path": "articles/anthropic/undated/336ec66a1e62599a667d"
+}

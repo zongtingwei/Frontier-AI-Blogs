@@ -1,0 +1,48 @@
+{
+  "id": "0c72b1da11988a216fdc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "title": "A new approach to agent security with Claude Managed Agents and NVIDIA",
+  "published_at": "2026-09-28",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia",
+  "description": "Anthropic has collaborated with NVIDIA to bring additional layers of security and control to the agent stack of its Open Agent Safety Platform.",
+  "author": null,
+  "resources": [
+    "https://github.com/NVIDIA/OpenShell",
+    "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/self-hosted-sandboxes/openshell"
+  ],
+  "language": "en",
+  "content_hash": "df3ff43011eb6871f3f6e83a0941d707ca26e65e4750e6aa97a791dd91701235",
+  "word_count": 613,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia",
+  "last_checked_at": "2026-11-13T05:04:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:12+00:00",
+  "content_updated_at": "2026-11-13T05:04:12+00:00",
+  "path": "articles/anthropic/2026/0c72b1da11988a216fdc"
+}

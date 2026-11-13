@@ -1,0 +1,61 @@
+{
+  "id": "c4f6b71acc4936ffd81d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/project-swap",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:32.000Z",
+  "title": "Project Swap: What happens when agents trade for us?",
+  "last_attempt_at": "2026-11-13T05:11:34+00:00",
+  "published_at": "2026-09-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/project-swap",
+  "description": "To see what works and what breaks when agents are sent into a market, we made a miniature market of Claudes.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2301.07543",
+    "https://arxiv.org/abs/2406.12137",
+    "https://arxiv.org/abs/2408.07892",
+    "https://arxiv.org/abs/2411.10109",
+    "https://arxiv.org/abs/2501.10114",
+    "https://arxiv.org/abs/2501.16996",
+    "https://arxiv.org/abs/2507.09083",
+    "https://arxiv.org/pdf/2506.00073",
+    "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf",
+    "https://github.com/zygmuntz/goodbooks-10k",
+    "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/7dcd7d8de6e132048f391f5201439c5e11b9fb2c.pdf",
+    "https://www.nber.org/system/files/chapters/c15309/c15309.pdf"
+  ],
+  "language": "en",
+  "content_hash": "4c0ed9996d14ec04a505d10fd956a27a630f2d4d6d081261962dc90286f0c181",
+  "word_count": 6676,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/project-swap",
+  "last_checked_at": "2026-11-13T05:11:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:35+00:00",
+  "content_updated_at": "2026-11-13T05:11:35+00:00",
+  "path": "articles/anthropic/2026/c4f6b71acc4936ffd81d"
+}

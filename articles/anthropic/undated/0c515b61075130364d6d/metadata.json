@@ -1,0 +1,44 @@
+{
+  "id": "0c515b61075130364d6d",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Tracing Attention Computation Through Feature Interactions",
+  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/safety-research/circuit-tracer"
+  ],
+  "language": "en",
+  "content_hash": "80008872dc14e33ee39f2ab85f7d42fbf2f7b877b9d8dc79ee0faf9c21cdc74f",
+  "word_count": 5988,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+  "last_checked_at": "2026-11-13T05:04:12+00:00",
+  "last_error": null,
+  "etag": "W/\"5e3ba3acabaa1fde0a1fcced049fb7bb-2\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:41 GMT",
+  "first_archived_at": "2026-11-13T05:04:12+00:00",
+  "content_updated_at": "2026-11-13T05:04:12+00:00",
+  "path": "articles/anthropic/undated/0c515b61075130364d6d",
+  "feed_updated_at": "2025-07-31T00:00:00+00:00"
+}

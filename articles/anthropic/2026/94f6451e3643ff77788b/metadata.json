@@ -1,0 +1,58 @@
+{
+  "id": "94f6451e3643ff77788b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/servicenow-anthropic-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:36:21.000Z",
+  "last_attempt_at": "2026-11-13T05:09:43+00:00",
+  "title": "ServiceNow chooses Claude to power customer apps and increase internal productivity",
+  "published_at": "2026-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/servicenow-anthropic-claude",
+  "description": "ServiceNow selects Claude as the default model for its Build Agent and rolls Claude out to 29,000+ employees and engineering teams.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "84d22a1f1ae3e528aff5fbfaca9c0e5a3df03bd5fb05a070c0e6c02bd0af4243",
+  "word_count": 831,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/servicenow-anthropic-claude",
+  "last_checked_at": "2026-11-13T05:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:43+00:00",
+  "content_updated_at": "2026-11-13T05:09:43+00:00",
+  "path": "articles/anthropic/2026/94f6451e3643ff77788b"
+}

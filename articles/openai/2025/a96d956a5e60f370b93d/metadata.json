@@ -1,0 +1,52 @@
+{
+  "id": "a96d956a5e60f370b93d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/more-ways-to-work-with-your-team",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:07:05.964Z",
+  "title": "More ways to work with your team and tools in ChatGPT",
+  "published_at": "2025-09-25",
+  "last_attempt_at": "2026-11-13T05:10:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/more-ways-to-work-with-your-team",
+  "description": "New shared projects, smarter connectors, and compliance and security updates help teams get more done.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "427c8ab216fb74d71b2a0b7a91066be9a61be2313ccd2c326fa3df428c96f5ff",
+  "word_count": 1535,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/more-ways-to-work-with-your-team",
+  "last_checked_at": "2026-11-13T05:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:30+00:00",
+  "content_updated_at": "2026-11-13T05:10:30+00:00",
+  "path": "articles/openai/2025/a96d956a5e60f370b93d",
+  "feed_published_at": "2025-09-25"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "95b7e4c31688fac7ba9a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/mythos-preview",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:35.000Z",
+  "last_attempt_at": "2026-11-13T05:09:45+00:00",
+  "title": "Assessing Claude Mythos Preview’s cybersecurity capabilities",
+  "published_at": "2026-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/mythos-preview",
+  "description": "Technical details on how we tested Claude Mythos Preview, a model strikingly capable at computer security tasks, and what we found.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/FFmpeg/FFmpeg/commit/c988f97566",
+    "https://github.com/califio/publications/blob/main/MADBugs/CVE-2026-4747/claude-prompts.txt",
+    "https://github.com/califio/publications/blob/main/MADBugs/CVE-2026-4747/write-up.md",
+    "https://github.com/google/oss-fuzz",
+    "https://github.com/google/syzkaller",
+    "https://github.com/randombit/botan/security/advisories/GHSA-v782-6fq4-q827",
+    "https://github.com/torvalds/linux/commit/2e95c4384438",
+    "https://github.com/torvalds/linux/commit/5aa57d9f2d53",
+    "https://github.com/torvalds/linux/commit/e2f78c7ec1655fedd945366151ba54fcb9580508",
+    "https://nvlpubs.nist.gov/nistpubs/ir/2016/nist.ir.8105.pdf",
+    "https://www.usenix.org/system/files/1311_05-08_mickens.pdf",
+    "https://www.usenix.org/system/files/usenixsecurity23-vasquez_1.pdf"
+  ],
+  "language": "en",
+  "content_hash": "32b7950d9ad2bc93a61120681ca241711bcc30798c141ea1ab8bd1eff6e1ca1d",
+  "word_count": 13944,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "presentation",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/mythos-preview",
+  "last_checked_at": "2026-11-13T05:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:46+00:00",
+  "content_updated_at": "2026-11-13T05:09:46+00:00",
+  "path": "articles/anthropic/2026/95b7e4c31688fac7ba9a"
+}

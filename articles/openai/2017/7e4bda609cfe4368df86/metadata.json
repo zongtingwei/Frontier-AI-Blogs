@@ -1,0 +1,46 @@
+{
+  "id": "7e4bda609cfe4368df86",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/more-on-dota-2",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T17:04:52.686Z",
+  "title": "More on Dota 2",
+  "published_at": "2017-08-16",
+  "last_attempt_at": "2026-11-13T05:08:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/more-on-dota-2",
+  "description": "Our Dota 2 result shows that self-play can catapult the performance of machine learning systems from far below human level to superhuman, given sufficient compute. In the span of a month, our system went from barely matching a high-ranked player to beating the top pros and has continued to improve since then. Supervised deep learning systems can only be as good as their training datasets, but in self-play systems, the available data improves automatically as the agent gets better.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e14e91cb4f905fb2f07702f67708dc1e33bae5fb0d054034892d04a5d09d076a",
+  "word_count": 1456,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/more-on-dota-2",
+  "last_checked_at": "2026-11-13T05:08:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:52+00:00",
+  "content_updated_at": "2026-11-13T05:08:52+00:00",
+  "path": "articles/openai/2017/7e4bda609cfe4368df86",
+  "feed_published_at": "2017-08-16"
+}

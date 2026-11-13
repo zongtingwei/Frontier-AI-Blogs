@@ -1,0 +1,54 @@
+{
+  "id": "041186766274edbf7f54",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/custom-code-review-rules-for-codex",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Custom Code Review rules for Codex",
+  "last_attempt_at": "2026-11-13T05:19:33+00:00",
+  "published_at": "2026-07-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/custom-code-review-rules-for-codex",
+  "description": "Provide more detailed rules for Codex to spot issues and better adhere your conventions during code review.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/codex/blob/5c18cc0acc3734f0e78e422a7fd94ea4a2be652e/AGENTS.md#L102-L110",
+    "https://github.com/openai/codex/blob/5c18cc0acc3734f0e78e422a7fd94ea4a2be652e/AGENTS.md#L85-L110",
+    "https://github.com/openai/codex/blob/5c18cc0acc3734f0e78e422a7fd94ea4a2be652e/codex-rs/app-server-protocol/src/protocol/common.rs#L1665-L1670",
+    "https://github.com/openai/codex/pull/29086",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "a9776d73a431b4133a25bb1c1d509a0b9860728c14cab5d5b1dfe27166d3aafb",
+  "word_count": 1322,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/custom-code-review-rules-for-codex",
+  "last_checked_at": "2026-11-13T05:19:35+00:00",
+  "last_error": null,
+  "etag": "W/\"590f2b0835e33153a77e84b8cdb5a2fc\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:33:22 GMT",
+  "first_archived_at": "2026-11-13T05:03:48+00:00",
+  "content_updated_at": "2026-11-13T05:03:48+00:00",
+  "path": "articles/openai/2026/041186766274edbf7f54",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

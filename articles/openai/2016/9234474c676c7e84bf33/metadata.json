@@ -1,0 +1,40 @@
+{
+  "id": "9234474c676c7e84bf33",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T01:49:40.877Z",
+  "title": "Extensions and limitations of the neural GPU",
+  "published_at": "2016-11-02",
+  "last_attempt_at": "2026-11-13T05:09:35+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1611.00736",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8a1a0f9c87cbb90ef0e46d726514e54245b3c3d674ccb421f2ed5d3b4d9f5caf",
+  "word_count": 254,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
+  "last_checked_at": "2026-11-13T05:09:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:38+00:00",
+  "content_updated_at": "2026-11-13T05:09:38+00:00",
+  "path": "articles/openai/2016/9234474c676c7e84bf33",
+  "feed_published_at": "2016-11-02"
+}

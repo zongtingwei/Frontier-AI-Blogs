@@ -1,0 +1,54 @@
+{
+  "id": "b50e3d195c6e850f753f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/pacific-northwest-national-laboratory",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:44.390Z",
+  "title": "Pacific Northwest National Laboratory and OpenAI partner to accelerate federal permitting",
+  "published_at": "2026-02-26",
+  "last_attempt_at": "2026-11-13T05:10:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/pacific-northwest-national-laboratory",
+  "description": "OpenAI and Pacific Northwest National Laboratory introduce DraftNEPABench, a new benchmark evaluating how AI coding agents can accelerate federal permitting—showing potential to reduce NEPA drafting time by up to 15% and modernize infrastructure reviews.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.pnnl.gov/sites/default/files/media/file/PREPRINT_PNNL_PolicyAI_DraftNEPABench_OpenAI.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "d3a2b15e4257cc291958bb4faf6e27480bb4d35f19640d7e03a582e3b2ea2901",
+  "word_count": 844,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/pacific-northwest-national-laboratory",
+  "last_checked_at": "2026-11-13T05:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:58+00:00",
+  "content_updated_at": "2026-11-13T05:10:58+00:00",
+  "path": "articles/openai/2026/b50e3d195c6e850f753f",
+  "feed_published_at": "2026-02-26"
+}

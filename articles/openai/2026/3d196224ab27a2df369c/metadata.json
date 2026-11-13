@@ -1,0 +1,43 @@
+{
+  "id": "3d196224ab27a2df369c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/responsible-ai-infrastructure-texas",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:44.518Z",
+  "title": "OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas",
+  "published_at": "2026-08-10",
+  "last_attempt_at": "2026-11-13T05:15:16+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/3d196224ab27a2df369c",
+  "feed_published_at": "2026-08-10",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/responsible-ai-infrastructure-texas",
+  "description": "OpenAI sent Governor Greg Abbott a letter outlining its commitment to responsible AI infrastructure in Texas. The letter supports reliable, transparent growth that benefits Texans.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/oai_abbot-texas-letter_8-7-26.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-08-10",
+  "content_hash": "3d4021d74fbcc8e65e2f602061e90fd92620d3c6535ff4e35c315f6b9b324074",
+  "word_count": 61,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/responsible-ai-infrastructure-texas",
+  "last_checked_at": "2026-11-13T05:15:19+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:19+00:00",
+  "content_updated_at": "2026-11-13T05:15:19+00:00"
+}

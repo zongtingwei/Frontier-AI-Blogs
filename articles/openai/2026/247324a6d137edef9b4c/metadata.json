@@ -1,0 +1,47 @@
+{
+  "id": "247324a6d137edef9b4c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:57.547Z",
+  "title": "Mapping Europe’s AI Workforce Opportunity",
+  "published_at": "2026-06-29",
+  "last_attempt_at": "2026-11-13T05:05:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
+  "description": "A new OpenAI report maps how AI could reshape jobs across the EU, highlighting which occupations may face automation, growth, or workflow changes.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/the-ai-jobs-transition-framework-for-the-eu.pdf",
+    "https://cdn.openai.com/pdf/the-ai-jobs-transition-framework_report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "279a1e032c280473152d6fdedb942fc4546c4e12a22efff8c1c6aa6673eae2b6",
+  "word_count": 614,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
+  "last_checked_at": "2026-11-13T05:05:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:09+00:00",
+  "content_updated_at": "2026-11-13T05:05:09+00:00",
+  "path": "articles/openai/2026/247324a6d137edef9b4c",
+  "feed_published_at": "2026-06-29"
+}

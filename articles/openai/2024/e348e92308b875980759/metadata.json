@@ -1,0 +1,45 @@
+{
+  "id": "e348e92308b875980759",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-4-api-general-availability",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-10-22T08:32:58.695Z",
+  "title": "GPT‑4 API general availability and deprecation of older models in the Completions API",
+  "published_at": "2024-04-24",
+  "last_attempt_at": "2026-11-13T05:12:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4-api-general-availability",
+  "description": "GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3a9ce5e00bb44f763ef7e72fa384c7b508e977bab215451bc3d6880e015a3f5c",
+  "word_count": 1117,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4-api-general-availability",
+  "last_checked_at": "2026-11-13T05:12:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:47+00:00",
+  "content_updated_at": "2026-11-13T05:12:47+00:00",
+  "path": "articles/openai/2024/e348e92308b875980759",
+  "feed_published_at": "2024-04-24"
+}

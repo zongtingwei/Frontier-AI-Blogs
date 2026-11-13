@@ -1,0 +1,45 @@
+{
+  "id": "20383a0947db90dd7911",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/malta-chatgpt-plus-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:47.150Z",
+  "title": "OpenAI and Malta partner to bring ChatGPT Plus to all citizens",
+  "published_at": "2026-05-16",
+  "last_attempt_at": "2026-11-13T05:04:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/malta-chatgpt-plus-partnership",
+  "description": "OpenAI and Malta partner to expand AI access, offering ChatGPT Plus and training to help citizens build practical AI skills and use AI responsibly.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b25e2092365251c05e0afcc1c3df087ee19920ab69bea45dd6944d122373e57a",
+  "word_count": 610,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/malta-chatgpt-plus-partnership",
+  "last_checked_at": "2026-11-13T05:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:59+00:00",
+  "content_updated_at": "2026-11-13T05:04:59+00:00",
+  "path": "articles/openai/2026/20383a0947db90dd7911",
+  "feed_published_at": "2026-05-16"
+}

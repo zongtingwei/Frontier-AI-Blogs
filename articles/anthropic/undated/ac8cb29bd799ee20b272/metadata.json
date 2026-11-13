@@ -1,0 +1,46 @@
+{
+  "id": "ac8cb29bd799ee20b272",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/kodif",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:35+00:00",
+  "title": "Kodif transforms customer support into a revenue center with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/kodif",
+  "description": "Kodif automates up to 90% of support tickets. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9283188993eddbd83014c762002b59eff04c2e0c475fd2e1ad701d1aa55702bd",
+  "word_count": 921,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/kodif",
+  "last_checked_at": "2026-11-13T05:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:36+00:00",
+  "content_updated_at": "2026-11-13T05:10:36+00:00",
+  "path": "articles/anthropic/undated/ac8cb29bd799ee20b272"
+}

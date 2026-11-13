@@ -1,0 +1,52 @@
+{
+  "id": "38d75be717126eb5d1ed",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:43.988Z",
+  "title": "ServiceNow powers actionable enterprise AI with OpenAI",
+  "published_at": "2026-01-20",
+  "last_attempt_at": "2026-11-13T05:06:03+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
+  "description": "ServiceNow expands access to OpenAI frontier models to power AI-driven enterprise workflows, summarization, search, and voice across the ServiceNow Platform.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d56d6dfe12d20a2067cf652baeb5b2a5a197585efa4fbdbbb4b5bd790b31bb66",
+  "word_count": 722,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
+  "last_checked_at": "2026-11-13T05:06:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:06+00:00",
+  "content_updated_at": "2026-11-13T05:06:06+00:00",
+  "path": "articles/openai/2026/38d75be717126eb5d1ed",
+  "feed_published_at": "2026-01-20"
+}

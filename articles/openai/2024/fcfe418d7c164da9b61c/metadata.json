@@ -1,0 +1,62 @@
+{
+  "id": "fcfe418d7c164da9b61c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-openai-o1-preview",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-02T21:18:13.560Z",
+  "title": "Introducing OpenAI o1‑preview",
+  "published_at": "2024-09-12",
+  "last_attempt_at": "2026-11-13T05:16:16+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/fcfe418d7c164da9b61c",
+  "feed_published_at": "2024-09-12",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-openai-o1-preview",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-09-12",
+  "content_hash": "17c019eee5743f2fb3a53724b1055140e532a305950818b5172fdc1a8f2e5027",
+  "word_count": 904,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-openai-o1-preview",
+  "last_checked_at": "2026-11-13T05:16:20+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:20+00:00",
+  "content_updated_at": "2026-11-13T05:16:20+00:00"
+}

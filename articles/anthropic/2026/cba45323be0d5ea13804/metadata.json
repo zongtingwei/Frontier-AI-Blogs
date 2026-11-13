@@ -1,0 +1,49 @@
+{
+  "id": "cba45323be0d5ea13804",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+  "discovered_via": [
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-24",
+  "last_attempt_at": "2026-11-13T05:11:48+00:00",
+  "title": "The new rules of context engineering for Claude 5 generation models",
+  "published_at": "2026-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+  "description": "We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.",
+  "author": {
+    "@type": "Person",
+    "name": "Thariq Shihipar"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "69e47a751d1c0adfb1521a462cfbe56fab1c872b97fa53d245da5a56493e27f8",
+  "word_count": 1538,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+  "last_checked_at": "2026-11-13T05:11:49+00:00",
+  "last_error": null,
+  "etag": "W/\"ed2bf4a2b593bfe37a442879883bb18e\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:49+00:00",
+  "content_updated_at": "2026-11-13T05:11:49+00:00",
+  "path": "articles/anthropic/2026/cba45323be0d5ea13804"
+}

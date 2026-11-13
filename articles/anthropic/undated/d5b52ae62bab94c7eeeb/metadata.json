@@ -1,0 +1,49 @@
+{
+  "id": "d5b52ae62bab94c7eeeb",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/irc",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:10+00:00",
+  "title": "The International Rescue Committee turns fragmented health data into faster decisions with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/irc",
+  "description": "The IRC built offline health dashboards with Claude Enterprise, cutting a full day of analysis to under 30 minutes for frontline health teams in Burkina Faso.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "cfb328a12a7e9d546c5c748519f01c58119679a3540aaf2b01a6f3c2370c45c4",
+  "word_count": 1521,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "presentation",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/irc",
+  "last_checked_at": "2026-11-13T05:12:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:11+00:00",
+  "content_updated_at": "2026-11-13T05:12:11+00:00",
+  "path": "articles/anthropic/undated/d5b52ae62bab94c7eeeb"
+}

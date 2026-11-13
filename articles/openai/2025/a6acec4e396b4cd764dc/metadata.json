@@ -1,0 +1,41 @@
+{
+  "id": "a6acec4e396b4cd764dc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-phishing-and-scripting-support",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:54.610Z",
+  "title": "Cyber Operation: Phishing and scripting support",
+  "published_at": "2025-10-01",
+  "last_attempt_at": "2026-11-13T05:10:22+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-phishing-and-scripting-support",
+  "description": "OpenAI banned accounts involved in activity that overlapped with publicly reported threat groups and displayed hallmarks consistent with PRC intelligence requirements, using AI to support phishing and scripting workflows.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "cb1e34073b88b0b30729618fdece9dea00b192a9f2380493d8c6bd16a5490a5e",
+  "word_count": 893,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-phishing-and-scripting-support",
+  "last_checked_at": "2026-11-13T05:10:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:24+00:00",
+  "content_updated_at": "2026-11-13T05:10:24+00:00",
+  "path": "articles/openai/2025/a6acec4e396b4cd764dc",
+  "feed_published_at": "2025-10-01"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "7f42ae0d5b44a6eff498",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/tcs-anthropic-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:29.000Z",
+  "last_attempt_at": "2026-11-13T05:08:51+00:00",
+  "title": "TCS and Anthropic partner to bring Claude to regulated industries",
+  "published_at": "2026-06-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/tcs-anthropic-partnership",
+  "description": "TCS will provide Claude to 50,000 employees across 56 countries, build Claude-powered products for regulated industries, and join our partner network.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "9d191fec299a9a4cd205ad19ad35c35d868e15758fac3bbcdccb33422e60566e",
+  "word_count": 508,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/tcs-anthropic-partnership",
+  "last_checked_at": "2026-11-13T05:08:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:52+00:00",
+  "content_updated_at": "2026-11-13T05:08:52+00:00",
+  "path": "articles/anthropic/2026/7f42ae0d5b44a6eff498"
+}

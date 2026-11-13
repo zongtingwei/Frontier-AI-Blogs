@@ -1,0 +1,39 @@
+{
+  "id": "994b9539f35515e9c341",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/nonlinear-computation-in-deep-linear-networks",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-10-21T06:02:04.318Z",
+  "title": "Nonlinear computation in deep linear networks",
+  "published_at": "2017-09-29",
+  "last_attempt_at": "2026-11-13T05:09:52+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/nonlinear-computation-in-deep-linear-networks",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1f41af8c75bfa09c069d01e33134260ae1c9055dd3a8bde77b1685b18086352c",
+  "word_count": 780,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/nonlinear-computation-in-deep-linear-networks",
+  "last_checked_at": "2026-11-13T05:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:55+00:00",
+  "content_updated_at": "2026-11-13T05:09:55+00:00",
+  "path": "articles/openai/2017/994b9539f35515e9c341",
+  "feed_published_at": "2017-09-29"
+}

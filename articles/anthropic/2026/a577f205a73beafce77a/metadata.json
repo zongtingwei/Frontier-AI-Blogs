@@ -1,0 +1,64 @@
+{
+  "id": "a577f205a73beafce77a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:05:27.000Z",
+  "last_attempt_at": "2026-11-13T05:10:20+00:00",
+  "title": "Claude Science, an AI workbench for scientists, is now available",
+  "published_at": "2026-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+  "description": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/NVIDIA-BioNeMo"
+  ],
+  "language": "en",
+  "content_hash": "a4000a3d1d6a80bc3321a7d07de0c14230c7d241bcdf043be73fa9c4037c5776",
+  "word_count": 1540,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "protein",
+      "genomics",
+      "single-cell",
+      "life sciences",
+      "biomedical",
+      "healthcare",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+  "last_checked_at": "2026-11-13T05:10:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:20+00:00",
+  "content_updated_at": "2026-11-13T05:10:20+00:00",
+  "path": "articles/anthropic/2026/a577f205a73beafce77a"
+}

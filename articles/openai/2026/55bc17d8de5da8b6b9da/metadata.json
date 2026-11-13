@@ -1,0 +1,48 @@
+{
+  "id": "55bc17d8de5da8b6b9da",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-evmbench",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:52.949Z",
+  "title": "Introducing EVMbench",
+  "published_at": "2026-02-18",
+  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-evmbench",
+  "description": "OpenAI and Paradigm introduce EVMbench, a benchmark evaluating AI agents’ ability to detect, patch, and exploit high-severity smart contract vulnerabilities.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/evmbench/evmbench.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "96f218b99ef246e4e7bbcb37c161ad3091fad85784da30cf556ee5affcc8949d",
+  "word_count": 942,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-evmbench",
+  "last_checked_at": "2026-11-13T05:07:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:11+00:00",
+  "content_updated_at": "2026-11-13T05:07:11+00:00",
+  "path": "articles/openai/2026/55bc17d8de5da8b6b9da",
+  "feed_published_at": "2026-02-18"
+}

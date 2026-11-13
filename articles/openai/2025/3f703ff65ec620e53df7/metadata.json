@@ -1,0 +1,56 @@
+{
+  "id": "3f703ff65ec620e53df7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:34.402Z",
+  "title": "Measuring AI’s capability to accelerate biological research in the wet lab",
+  "published_at": "2025-12-16",
+  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+  "description": "OpenAI introduces a real-world evaluation framework to measure how AI can accelerate biological research in the wet lab. Using GPT-5 to optimize a molecular cloning protocol, the work explores both the promise and risks of AI-assisted experimentation.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5ed1418b9a2501055d97e02e9d908aa8ebcd9384c277c56397e5f1a13d4c4b3e",
+  "word_count": 3076,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "workflow"
+    ],
+    "life-sciences": [
+      "protein",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+  "last_checked_at": "2026-11-13T05:06:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:21+00:00",
+  "content_updated_at": "2026-11-13T05:06:21+00:00",
+  "path": "articles/openai/2025/3f703ff65ec620e53df7",
+  "feed_published_at": "2025-12-16"
+}

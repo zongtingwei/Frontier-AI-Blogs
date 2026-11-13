@@ -1,0 +1,54 @@
+{
+  "id": "44dcca8b38a44a01a431",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/futurehouse",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:31+00:00",
+  "title": "FutureHouse powers scientific discovery agents with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/futurehouse",
+  "description": "FutureHouse runs 4 specialized agents for scientific discovery. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "e15c11b3ab389b85bf60cb84277f98d077c3664c7df5aae10769213b7ddfe116",
+  "word_count": 1019,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "multimodal"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "drug development",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/futurehouse",
+  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:32+00:00",
+  "content_updated_at": "2026-11-13T05:06:32+00:00",
+  "path": "articles/anthropic/undated/44dcca8b38a44a01a431"
+}

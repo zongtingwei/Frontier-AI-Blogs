@@ -1,0 +1,45 @@
+{
+  "id": "55ff14dc4213127df72a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/jiostar-vijay-seshadri",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-13T01:29:25.632Z",
+  "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+  "published_at": "2026-11-11",
+  "last_attempt_at": "2026-11-13T05:07:11+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/jiostar-vijay-seshadri",
+  "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9fc86156c549f17ee2099f130fbb93271f71b4ea4ef90d5cb1540bfb014d4c51",
+  "word_count": 875,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/jiostar-vijay-seshadri",
+  "last_checked_at": "2026-11-13T05:07:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:15+00:00",
+  "content_updated_at": "2026-11-13T05:07:15+00:00",
+  "path": "articles/openai/2026/55ff14dc4213127df72a",
+  "feed_published_at": "2026-11-11"
+}

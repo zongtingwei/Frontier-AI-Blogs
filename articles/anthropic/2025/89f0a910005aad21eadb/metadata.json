@@ -1,0 +1,71 @@
+{
+  "id": "89f0a910005aad21eadb",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/activation-oracles",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+  "last_attempt_at": "2026-11-13T05:16:28+00:00",
+  "published_at": "2025-12-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/activation-oracles",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://aclanthology.org/N13-1090.pdf",
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://arxiv.org/abs/2202.05262",
+    "https://arxiv.org/abs/2211.00593",
+    "https://arxiv.org/abs/2301.05217",
+    "https://arxiv.org/abs/2305.02469",
+    "https://arxiv.org/abs/2310.04625",
+    "https://arxiv.org/abs/2311.03658",
+    "https://arxiv.org/abs/2401.06102",
+    "https://arxiv.org/abs/2405.14860",
+    "https://arxiv.org/abs/2412.08686",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2510.01070",
+    "https://arxiv.org/abs/2512.15674",
+    "https://github.com/adamkarvonen/activation_oracles",
+    "https://transformer-circuits.pub/2021/framework/index.html",
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://transformer-circuits.pub/2024/crosscoders/index.html#model-diffing",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+    "https://transformer-circuits.pub/2025/linebreaks/index.html",
+    "https://www.arxiv.org/abs/2510.13900",
+    "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
+  ],
+  "language": "en",
+  "content_hash": "3bfe71003d9ff4ddf86eb323d29041613fa3dcbae8c7bfe8ef225f36126aa0c5",
+  "word_count": 1802,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/activation-oracles",
+  "last_checked_at": "2026-11-13T05:16:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:18+00:00",
+  "content_updated_at": "2026-11-13T05:09:18+00:00",
+  "path": "articles/anthropic/2025/89f0a910005aad21eadb",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "723372c8dc681795e858",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/agents-judgment-calls",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-27T19:17:23.000Z",
+  "title": "How AI agents shape experts’ judgment calls",
+  "last_attempt_at": "2026-11-13T05:08:22+00:00",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-27",
+  "canonical_url": "https://www.anthropic.com/research/agents-judgment-calls",
+  "description": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2401.06730",
+    "https://arxiv.org/abs/2405.00623",
+    "https://arxiv.org/abs/2501.16946",
+    "https://arxiv.org/abs/2605.29392",
+    "https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf"
+  ],
+  "language": "en",
+  "content_hash": "1419d45b5cfff7e864fa4692be9c53cbae307a85d87227954077cb3e68a423a5",
+  "word_count": 3431,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/agents-judgment-calls",
+  "last_checked_at": "2026-11-13T05:08:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:23+00:00",
+  "content_updated_at": "2026-11-13T05:08:23+00:00",
+  "path": "articles/anthropic/2026/723372c8dc681795e858"
+}

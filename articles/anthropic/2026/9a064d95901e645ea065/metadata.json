@@ -1,0 +1,40 @@
+{
+  "id": "9a064d95901e645ea065",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/s1-sec",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12T16:11:50.000Z",
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "last_attempt_at": "2026-11-13T05:09:55+00:00",
+  "published_at": "2026-10-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://www.anthropic.com/news/s1-sec",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "bea17c9f815f6cf7b2998c2b53388ec96f9558bed9dc8f8bba26fd1b1a8462b5",
+  "word_count": 239,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/s1-sec",
+  "last_checked_at": "2026-11-13T05:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:56+00:00",
+  "content_updated_at": "2026-11-13T05:09:56+00:00",
+  "path": "articles/anthropic/2026/9a064d95901e645ea065"
+}

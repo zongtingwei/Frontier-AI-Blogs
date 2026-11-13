@@ -1,0 +1,47 @@
+{
+  "id": "753804538177a6fb83ae",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:05:57.000Z",
+  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "title": "Securing America's compute advantage: Anthropic’s position on the diffusion rule",
+  "published_at": "2025-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
+  "description": "Anthropic's recommendations for strengthening US export controls on advanced AI chips and model weights to secure America's compute advantage.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/7449887b6715e3a35f362b1301e5b5d8a6b116e5.pdf"
+  ],
+  "language": "en",
+  "content_hash": "a1450e491366e0054a9367c03139e0a0d0635e77a64e32c5a33e62d0112d9e6d",
+  "word_count": 832,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
+  "last_checked_at": "2026-11-13T05:08:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:31+00:00",
+  "content_updated_at": "2026-11-13T05:08:31+00:00",
+  "path": "articles/anthropic/2025/753804538177a6fb83ae"
+}

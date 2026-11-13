@@ -1,0 +1,51 @@
+{
+  "id": "0e7381a83084546478f2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/qualified-health",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:14+00:00",
+  "title": "Qualified Health and the University of Texas System use Claude to identify patients who need life-saving care",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/qualified-health",
+  "description": "Qualified Health screens a 2M-patient population for life-saving care. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0ff41f8eddd6795ef2cbc4399d00c49c7f09d1418bb3663a924eb6166b50dac0",
+  "word_count": 1505,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/qualified-health",
+  "last_checked_at": "2026-11-13T05:04:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:15+00:00",
+  "content_updated_at": "2026-11-13T05:04:15+00:00",
+  "path": "articles/anthropic/undated/0e7381a83084546478f2"
+}

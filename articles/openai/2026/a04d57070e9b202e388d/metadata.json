@@ -1,0 +1,54 @@
+{
+  "id": "a04d57070e9b202e388d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/simplex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-04T23:27:07.086Z",
+  "title": "Simplex rethinks software development with Codex",
+  "published_at": "2026-05-07",
+  "last_attempt_at": "2026-11-13T05:15:45+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/a04d57070e9b202e388d",
+  "feed_published_at": "2026-05-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/simplex",
+  "description": "Simplex boosts software development with ChatGPT Enterprise and Codex, reducing design, build, and testing time while scaling AI-driven workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-07",
+  "content_hash": "a75a4bf0ec64affbd3923dfd61cd5c7a78f0e802a6d568efd0ef8e5c11ad354b",
+  "word_count": 953,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/simplex",
+  "last_checked_at": "2026-11-13T05:15:48+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:48+00:00",
+  "content_updated_at": "2026-11-13T05:15:48+00:00"
+}

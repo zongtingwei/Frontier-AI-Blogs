@@ -1,0 +1,42 @@
+{
+  "id": "a9b37835b4e7626bdfb4",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2021/videos/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Transformer Circuit Videos",
+  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2021/videos/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "dd1ca0780dc7a4dd5d5510455f25016c16a726cbb4928e4d6732ea370e5b56f7",
+  "word_count": 134,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2021/videos/index.html",
+  "last_checked_at": "2026-11-13T05:10:29+00:00",
+  "last_error": null,
+  "etag": "W/\"583f32949e75ebd17d5477b7f02e3f40\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:15 GMT",
+  "first_archived_at": "2026-11-13T05:10:29+00:00",
+  "content_updated_at": "2026-11-13T05:10:29+00:00",
+  "path": "articles/anthropic/undated/a9b37835b4e7626bdfb4",
+  "feed_updated_at": "2021-12-17T00:00:00+00:00"
+}

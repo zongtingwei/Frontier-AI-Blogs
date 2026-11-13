@@ -1,0 +1,48 @@
+{
+  "id": "6c478793ad50e2d4bb92",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/critiques",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T01:07:23.677Z",
+  "title": "AI-written critiques help humans notice flaws",
+  "published_at": "2022-06-13",
+  "last_attempt_at": "2026-11-13T05:08:10+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/critiques",
+  "description": "We trained “critique-writing” models to describe flaws in summaries. Human evaluators find flaws in summaries much more often when shown our model’s critiques. Larger models are better at self-critiquing, with scale improving critique-writing more than summary-writing. This shows promise for using AI systems to assist human supervision of AI systems on difficult tasks.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2204.05862",
+    "https://arxiv.org/abs/2206.05802",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b484c7e5e3d06069fe11002d54e941b412b317d521947d761e30c776c6d3c9ea",
+  "word_count": 714,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/critiques",
+  "last_checked_at": "2026-11-13T05:08:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:13+00:00",
+  "content_updated_at": "2026-11-13T05:08:13+00:00",
+  "path": "articles/openai/2022/6c478793ad50e2d4bb92",
+  "feed_published_at": "2022-06-13"
+}

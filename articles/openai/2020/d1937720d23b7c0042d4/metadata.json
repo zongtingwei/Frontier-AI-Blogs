@@ -1,0 +1,46 @@
+{
+  "id": "d1937720d23b7c0042d4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-06-03T19:00:48.866Z",
+  "title": "OpenAI licenses GPT‑3 technology to Microsoft",
+  "published_at": "2020-09-22",
+  "last_attempt_at": "2026-11-13T05:12:00+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
+  "description": "OpenAI has agreed to license GPT-3 to Microsoft for their own products and services.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2005.14165",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1bbd3a6351b22ab072c2af2ace71d9ddbe69e7c303fb015ad1f7ae9fbe34b442",
+  "word_count": 243,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
+  "last_checked_at": "2026-11-13T05:12:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:02+00:00",
+  "content_updated_at": "2026-11-13T05:12:02+00:00",
+  "path": "articles/openai/2020/d1937720d23b7c0042d4",
+  "feed_published_at": "2020-09-22"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "9019d2790c26de882fda",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/wrtn",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "title": "WRTN pioneers AI entertainment and storytelling across Asia with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/wrtn",
+  "description": "WRTN serves 4.5 million monthly active users. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a8c6e34bd12f4c431c4d13e65f9f6559abff18f7b46d41f00358eb1817f1eb39",
+  "word_count": 876,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/wrtn",
+  "last_checked_at": "2026-11-13T05:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:33+00:00",
+  "content_updated_at": "2026-11-13T05:09:33+00:00",
+  "path": "articles/anthropic/undated/9019d2790c26de882fda"
+}

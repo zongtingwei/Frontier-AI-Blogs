@@ -1,0 +1,52 @@
+{
+  "id": "0a0c5c86c5bf86bec468",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-now-generally-available",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:45.102Z",
+  "title": "Codex is now generally available",
+  "published_at": "2025-10-06",
+  "last_attempt_at": "2026-11-13T05:04:03+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-now-generally-available",
+  "description": "OpenAI Codex is now generally available with powerful new features for developers: a Slack integration, Codex SDK, and admin tools like usage dashboards and workspace management—making Codex easier to use and manage at scale.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "14ab3d334a8a2596ac14a3abba7c96c7919eb27ec84ca0f911f9fe55e46fd2db",
+  "word_count": 814,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-now-generally-available",
+  "last_checked_at": "2026-11-13T05:04:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:06+00:00",
+  "content_updated_at": "2026-11-13T05:04:06+00:00",
+  "path": "articles/openai/2025/0a0c5c86c5bf86bec468",
+  "feed_published_at": "2025-10-06"
+}

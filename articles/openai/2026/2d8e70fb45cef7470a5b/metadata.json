@@ -1,0 +1,47 @@
+{
+  "id": "2d8e70fb45cef7470a5b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/chatgpt/",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:13:59.414Z",
+  "title": "Building advertising for the way people use AI",
+  "published_at": "2026-10-05",
+  "last_attempt_at": "2026-11-13T05:05:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+  "description": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d3131e1d2e5fa949c978dae6c846bd548510c5d20f0b92afed5f08f87579de76",
+  "word_count": 975,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+  "last_checked_at": "2026-11-13T05:05:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:33+00:00",
+  "content_updated_at": "2026-11-13T05:05:33+00:00",
+  "path": "articles/openai/2026/2d8e70fb45cef7470a5b",
+  "feed_published_at": "2026-10-05"
+}

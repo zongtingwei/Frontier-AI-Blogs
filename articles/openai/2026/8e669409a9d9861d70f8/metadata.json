@@ -1,0 +1,39 @@
+{
+  "id": "8e669409a9d9861d70f8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/navigating-health-questions",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:26:40.071Z",
+  "last_attempt_at": "2026-11-13T05:15:37+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/8e669409a9d9861d70f8",
+  "title": "Navigating health questions with ChatGPT",
+  "published_at": "2026-02-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/navigating-health-questions",
+  "description": "A family shares how ChatGPT helped them prepare for critical cancer treatment decisions for their son alongside expert guidance from his doctors.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "339aad36e5fd81fd6c96473cc16f3ea1f9e70a53480f5491a07cd5a372ddbf61",
+  "word_count": 42,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/navigating-health-questions",
+  "last_checked_at": "2026-11-13T05:15:40+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:40+00:00",
+  "content_updated_at": "2026-11-13T05:15:40+00:00"
+}

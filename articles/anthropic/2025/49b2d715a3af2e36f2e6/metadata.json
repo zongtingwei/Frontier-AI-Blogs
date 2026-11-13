@@ -1,0 +1,46 @@
+{
+  "id": "49b2d715a3af2e36f2e6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/1m-context",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:43+00:00",
+  "title": "Claude Sonnet 4 now supports 1M tokens of context",
+  "published_at": "2025-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/1m-context",
+  "description": "Claude Sonnet 4 now supports up to 1 million tokens of context—a 5x increase that lets you process entire codebases, synthesize extensive document sets, and build agents that maintain coherence across hundreds of tool calls.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1575209c65953d30114549c5756aa96a5f95621f261b97a241ed2d463f1d3832",
+  "word_count": 547,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/1m-context",
+  "last_checked_at": "2026-11-13T05:06:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:44+00:00",
+  "content_updated_at": "2026-11-13T05:06:44+00:00",
+  "path": "articles/anthropic/2025/49b2d715a3af2e36f2e6"
+}

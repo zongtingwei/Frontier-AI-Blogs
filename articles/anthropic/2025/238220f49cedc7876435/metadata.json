@@ -1,0 +1,47 @@
+{
+  "id": "238220f49cedc7876435",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/introduction-to-agentic-coding",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:05+00:00",
+  "title": "Introduction to agentic coding",
+  "published_at": "2025-10-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/introduction-to-agentic-coding",
+  "description": "Move from fragmented AI code snippets to deploying integrated features with agentic coding that understands your entire codebase. AI-assisted coding has evolved rapidly over the last few years. Tools that once suggested the next line now predict entire functions by analyzing patterns in your code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "e7cd10aee0584c77a25435d35eaecad31122a63a8159832fb4c8c9a8fc073e1e",
+  "word_count": 1721,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/introduction-to-agentic-coding",
+  "last_checked_at": "2026-11-13T05:05:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:07+00:00",
+  "content_updated_at": "2026-11-13T05:05:07+00:00",
+  "path": "articles/anthropic/2025/238220f49cedc7876435"
+}

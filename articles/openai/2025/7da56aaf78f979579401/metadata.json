@@ -1,0 +1,48 @@
+{
+  "id": "7da56aaf78f979579401",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openais-economic-blueprint",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:46:19.045Z",
+  "last_attempt_at": "2026-11-13T05:19:25+00:00",
+  "title": "OpenAI’s Economic Blueprint",
+  "published_at": "2025-01-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openais-economic-blueprint",
+  "description": "OpenAI’s Economic Blueprint \n\n",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/openai-infra-economics-10.09.24.pdf",
+    "https://cdn.openai.com/global-affairs/openai-us-economicblueprint-feb-2025-edu-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0f006f62804a03c348f14e0a7d65cf1f649e76c147aef3231992c7f43f702172",
+  "word_count": 1027,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openais-economic-blueprint",
+  "last_checked_at": "2026-11-13T05:19:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:51+00:00",
+  "content_updated_at": "2026-11-13T05:08:51+00:00",
+  "path": "articles/openai/2025/7da56aaf78f979579401",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

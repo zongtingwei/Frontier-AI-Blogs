@@ -1,0 +1,48 @@
+{
+  "id": "22c2ff8bad8cfd85b49c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-flexible-pricing-for-teams",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:12.993Z",
+  "title": "Codex now offers pay-as-you-go pricing for teams",
+  "published_at": "2026-04-02",
+  "last_attempt_at": "2026-11-13T05:17:39+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/22c2ff8bad8cfd85b49c",
+  "feed_published_at": "2026-04-02",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-flexible-pricing-for-teams",
+  "description": "Codex now includes pay-as-you-go pricing for ChatGPT Business and Enterprise, providing teams a more flexible option to start and scale adoption.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-02",
+  "content_hash": "cc573a2fa5ffe686c585e66642814de6dd9c486f20c716ea408bc15a5f4dc223",
+  "word_count": 376,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-flexible-pricing-for-teams",
+  "last_checked_at": "2026-11-13T05:17:41+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:41+00:00",
+  "content_updated_at": "2026-11-13T05:17:41+00:00"
+}

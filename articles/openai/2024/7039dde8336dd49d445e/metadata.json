@@ -1,0 +1,46 @@
+{
+  "id": "7039dde8336dd49d445e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/klarna",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:12:01.064Z",
+  "title": "Klarna",
+  "published_at": "2024-04-05",
+  "last_attempt_at": "2026-11-13T05:08:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/klarna",
+  "description": "Klarna is using AI to revolutionize personal shopping, customer service, and employee productivity.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5425d960cf6d4b07969f6fa6955ed304507b09ab627560e71719d9fdf69cda0e",
+  "word_count": 725,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/klarna",
+  "last_checked_at": "2026-11-13T05:08:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:21+00:00",
+  "content_updated_at": "2026-11-13T05:08:21+00:00",
+  "path": "articles/openai/2024/7039dde8336dd49d445e",
+  "feed_published_at": "2024-04-05"
+}

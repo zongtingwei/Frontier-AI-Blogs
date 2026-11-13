@@ -1,0 +1,54 @@
+{
+  "id": "881e79a7db84e4ddaf62",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-five",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:23:39.679Z",
+  "title": "OpenAI Five",
+  "published_at": "2018-06-25",
+  "last_attempt_at": "2026-11-13T05:09:12+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-five",
+  "description": "Our team of five neural networks, OpenAI Five, has started to defeat amateur human teams at Dota 2.",
+  "author": null,
+  "resources": [
+    "http://www.cs.toronto.edu/~fritz/absps/dh93.pdf",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/1710.02298",
+    "https://arxiv.org/abs/1805.11593",
+    "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf",
+    "https://gist.github.com/dfarhi/66ec9d760ae0c49a5c492c9fae93984a",
+    "https://github.com/openai",
+    "https://github.com/openai/gym"
+  ],
+  "language": "en-US",
+  "content_hash": "27d75c02393df7daeabd70acc45b63beac676405eb4056ec340a937b74b30bed",
+  "word_count": 3286,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-five",
+  "last_checked_at": "2026-11-13T05:09:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:15+00:00",
+  "content_updated_at": "2026-11-13T05:09:15+00:00",
+  "path": "articles/openai/2018/881e79a7db84e4ddaf62",
+  "feed_published_at": "2018-06-25"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ecdbe8dbd39277f4022c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:09+00:00",
+  "title": "New in Claude Managed Agents: run agents on a schedule and store environment variables in vaults",
+  "published_at": "2026-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents",
+  "description": "Claude Managed Agents now supports scheduled deployments and vaults: run agents on a cron schedule and securely authenticate CLI tools and other services. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b4a9882d665cc84a50dae5a344ed208409d1560786fdb782032c8f20cba134b4",
+  "word_count": 1006,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents",
+  "last_checked_at": "2026-11-13T05:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:11+00:00",
+  "content_updated_at": "2026-11-13T05:13:11+00:00",
+  "path": "articles/anthropic/2026/ecdbe8dbd39277f4022c"
+}

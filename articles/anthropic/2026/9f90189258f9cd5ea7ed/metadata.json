@@ -1,0 +1,67 @@
+{
+  "id": "9f90189258f9cd5ea7ed",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/measuring-agent-autonomy",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:34.000Z",
+  "last_attempt_at": "2026-11-13T05:10:06+00:00",
+  "title": "Measuring AI agent autonomy in practice",
+  "published_at": "2026-02-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
+  "description": "Analysis of millions of human-agent interactions shows agent turns getting longer, with software engineering making up nearly half of tool calls.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2311.02462",
+    "https://arxiv.org/abs/2407.01502",
+    "https://arxiv.org/abs/2502.02649",
+    "https://arxiv.org/abs/2506.12469",
+    "https://arxiv.org/abs/2512.04123",
+    "https://arxiv.org/abs/2512.07828",
+    "https://arxiv.org/pdf/2302.10329",
+    "https://arxiv.org/pdf/2401.13138",
+    "https://arxiv.org/pdf/2504.21848",
+    "https://cdn.sanity.io/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+    "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "https://github.com/anthropics/claude-code/issues/535",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf"
+  ],
+  "language": "en",
+  "content_hash": "711a41a799f12e3ed1c3754f6151f8854e0c95bddf277567ba4c61405f84ec7f",
+  "word_count": 3971,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
+  "last_checked_at": "2026-11-13T05:10:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:07+00:00",
+  "content_updated_at": "2026-11-13T05:10:07+00:00",
+  "path": "articles/anthropic/2026/9f90189258f9cd5ea7ed"
+}

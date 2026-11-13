@@ -1,0 +1,51 @@
+{
+  "id": "58ed45a6e9f9d5c1b548",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:23+00:00",
+  "title": "Improving frontend design through Skills",
+  "published_at": "2025-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
+  "description": "Best practices for building richer, more customized frontend design with Claude and Skills.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design",
+    "https://github.com/anthropics/claude-cookbooks/blob/main/coding/prompting_for_frontend_aesthetics.ipynb",
+    "https://github.com/anthropics/skills/blob/main/web-artifacts-builder/SKILL.md",
+    "https://github.com/anthropics/skills/tree/main/skill-creator"
+  ],
+  "language": "en",
+  "content_hash": "dae0663f79085b6322a5e753ff57273691d7ba97a6cd5055596c56891d6be245",
+  "word_count": 2144,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
+  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:24+00:00",
+  "content_updated_at": "2026-11-13T05:07:24+00:00",
+  "path": "articles/anthropic/2025/58ed45a6e9f9d5c1b548"
+}

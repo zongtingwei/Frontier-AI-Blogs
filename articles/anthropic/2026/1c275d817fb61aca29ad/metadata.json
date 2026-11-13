@@ -1,0 +1,46 @@
+{
+  "id": "1c275d817fb61aca29ad",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:47+00:00",
+  "title": "Product development in the agentic era",
+  "published_at": "2026-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
+  "description": "Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "53878feae1dc8b2ba13eef2a2b067505f1c8510c587ac8cd7561abfc78a0d65c",
+  "word_count": 949,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
+  "last_checked_at": "2026-11-13T05:04:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:49+00:00",
+  "content_updated_at": "2026-11-13T05:04:49+00:00",
+  "path": "articles/anthropic/2026/1c275d817fb61aca29ad"
+}

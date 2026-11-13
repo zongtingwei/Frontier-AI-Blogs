@@ -1,0 +1,47 @@
+{
+  "id": "da2451f0c1b3f8782596",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/spinning-up-in-deep-rl",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T01:49:09.764Z",
+  "title": "Spinning Up in Deep RL",
+  "published_at": "2018-11-08",
+  "last_attempt_at": "2026-11-13T05:12:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/spinning-up-in-deep-rl",
+  "description": "We’re releasing Spinning Up in Deep RL, an educational resource designed to let anyone learn to become a skilled practitioner in deep reinforcement learning. Spinning Up consists of crystal-clear examples of RL code, educational exercises, documentation, and tutorials.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/spinningup"
+  ],
+  "language": "en-US",
+  "content_hash": "b331016a8a625e1ad1f65b62dc7d37d2b9228618aeac75020d00761fcd3f6c2d",
+  "word_count": 1011,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/spinning-up-in-deep-rl",
+  "last_checked_at": "2026-11-13T05:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:20+00:00",
+  "content_updated_at": "2026-11-13T05:12:20+00:00",
+  "path": "articles/openai/2018/da2451f0c1b3f8782596",
+  "feed_published_at": "2018-11-08"
+}

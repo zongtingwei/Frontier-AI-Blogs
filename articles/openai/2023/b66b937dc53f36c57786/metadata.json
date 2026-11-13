@@ -1,0 +1,49 @@
+{
+  "id": "b66b937dc53f36c57786",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpts-are-gpts",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-03T23:26:30.485Z",
+  "title": "GPTs are GPTs: An early look at the labor market impact potential of large language models",
+  "published_at": "2023-03-17",
+  "last_attempt_at": "2026-11-13T05:15:56+00:00",
+  "last_error": null,
+  "path": "articles/openai/2023/b66b937dc53f36c57786",
+  "feed_published_at": "2023-03-17",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpts-are-gpts",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2303.10130",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2023-03-17",
+  "content_hash": "435ecd73a995fbc72962be868953ef2f725f9f2be62cd8768d3f3e9ed6c4af10",
+  "word_count": 189,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpts-are-gpts",
+  "last_checked_at": "2026-11-13T05:16:00+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:00+00:00",
+  "content_updated_at": "2026-11-13T05:16:00+00:00"
+}

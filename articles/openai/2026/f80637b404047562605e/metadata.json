@@ -1,0 +1,47 @@
+{
+  "id": "f80637b404047562605e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/advancing-content-provenance",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-03T18:05:57.025Z",
+  "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
+  "published_at": "2026-05-19",
+  "last_attempt_at": "2026-11-13T05:13:35+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-content-provenance",
+  "description": "OpenAI advances AI content provenance with Content Credentials, SynthID, and a verification tool to help people identify and trust AI-generated media.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf",
+    "https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f9a38ef4ed47d2966b05ae22d94499bd36a3cdf8ff39abecaa0ea082386cf5f2",
+  "word_count": 1022,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/advancing-content-provenance",
+  "last_checked_at": "2026-11-13T05:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:36+00:00",
+  "content_updated_at": "2026-11-13T05:13:36+00:00",
+  "path": "articles/openai/2026/f80637b404047562605e",
+  "feed_published_at": "2026-05-19"
+}

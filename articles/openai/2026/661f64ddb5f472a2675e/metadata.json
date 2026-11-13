@@ -1,0 +1,39 @@
+{
+  "id": "661f64ddb5f472a2675e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/teens-learn-and-plan",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:55:00.251Z",
+  "title": "Helping teens learn, plan, and shape the future of AI",
+  "published_at": "2026-10-07",
+  "last_attempt_at": "2026-11-13T05:07:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/teens-learn-and-plan",
+  "description": "College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3883d99e7ede2f48d223f806fa3efc01b99e93aea6ebbd474a42826fbbed7528",
+  "word_count": 1251,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/teens-learn-and-plan",
+  "last_checked_at": "2026-11-13T05:07:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:57+00:00",
+  "content_updated_at": "2026-11-13T05:07:57+00:00",
+  "path": "articles/openai/2026/661f64ddb5f472a2675e",
+  "feed_published_at": "2026-10-07"
+}

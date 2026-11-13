@@ -1,0 +1,46 @@
+{
+  "id": "d37c7c2438a91aec7029",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/pelanor",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:04+00:00",
+  "title": "Pelanor delivers instant cloud cost insights with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/pelanor",
+  "description": "Pelanor grew 10x in six months. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "83ceee093411a310119a6fcfc4404d1fb1329adfee140c18ee8078e1a6fd4988",
+  "word_count": 682,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/pelanor",
+  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "path": "articles/anthropic/undated/d37c7c2438a91aec7029"
+}

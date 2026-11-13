@@ -1,0 +1,44 @@
+{
+  "id": "efd0b6c592bf051f1f77",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:18+00:00",
+  "title": "Claude on Google Cloud’s Vertex AI: FedRAMP High and IL2 Authorized",
+  "published_at": "2025-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high",
+  "description": "Claude is now authorized for FedRAMP High and IL2 workloads on Google Cloud's Vertex AI, enabling federal agencies and defense organizations to use our models while meeting strict compliance requirements.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f1953a10603a2574fc8b8b46d9bc3154609363ef042f5992aab99bd92bfe460d",
+  "word_count": 394,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high",
+  "last_checked_at": "2026-11-13T05:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:19+00:00",
+  "content_updated_at": "2026-11-13T05:13:19+00:00",
+  "path": "articles/anthropic/2025/efd0b6c592bf051f1f77"
+}

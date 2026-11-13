@@ -1,0 +1,58 @@
+{
+  "id": "0dd3bed5c7dd1c272c8d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/claude-opus-5-5",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
+  "title": "Claude Opus 5.5",
+  "last_attempt_at": "2026-11-13T05:19:14+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-opus-5-5",
+  "description": "Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b5ac30b2cfd655ef1f4af76533c3c2bfe285a09e9d8a21b3086e4317f1aef0bd",
+  "word_count": 4472,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "excel",
+      "presentation",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/claude-opus-5-5",
+  "last_checked_at": "2026-11-13T05:19:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:14+00:00",
+  "content_updated_at": "2026-11-13T05:04:14+00:00",
+  "path": "articles/anthropic/undated/0dd3bed5c7dd1c272c8d",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

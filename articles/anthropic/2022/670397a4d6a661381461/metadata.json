@@ -1,0 +1,47 @@
+{
+  "id": "670397a4d6a661381461",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/language-models-mostly-know-what-they-know",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:07:57+00:00",
+  "title": "Language models (mostly) know what they know",
+  "published_at": "2022-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/language-models-mostly-know-what-they-know",
+  "description": "Larger models are well calibrated at judging whether their own answers are true, and can predict whether they know an answer before answering.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2207.05221"
+  ],
+  "language": "en",
+  "content_hash": "dda99e7ce26e2ff65a6179cdb922bfda2692eed1e2e01e3619a5d8d66f82f073",
+  "word_count": 228,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/language-models-mostly-know-what-they-know",
+  "last_checked_at": "2026-11-13T05:07:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:58+00:00",
+  "content_updated_at": "2026-11-13T05:07:58+00:00",
+  "path": "articles/anthropic/2022/670397a4d6a661381461"
+}

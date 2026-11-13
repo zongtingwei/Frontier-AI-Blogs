@@ -1,0 +1,39 @@
+{
+  "id": "aca35ff33b4d027f35b4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-fellows-interns-2019",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-21T04:22:51.639Z",
+  "title": "OpenAI Fellows Winter 2019 & Interns Summer 2019",
+  "published_at": "2018-10-09",
+  "last_attempt_at": "2026-11-13T05:10:36+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-fellows-interns-2019",
+  "description": "We are now accepting applications for OpenAI Fellows and Interns for 2019.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a6ec8b98c7fbdc8ede28d46e4cc796aa27cfc9434438aa60d699a7a5edceeccb",
+  "word_count": 844,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-fellows-interns-2019",
+  "last_checked_at": "2026-11-13T05:10:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:38+00:00",
+  "content_updated_at": "2026-11-13T05:10:38+00:00",
+  "path": "articles/openai/2018/aca35ff33b4d027f35b4",
+  "feed_published_at": "2018-10-09"
+}

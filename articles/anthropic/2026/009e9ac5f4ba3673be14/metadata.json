@@ -1,0 +1,46 @@
+{
+  "id": "009e9ac5f4ba3673be14",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:24+00:00",
+  "title": "Working with Claude Fable 5 in Claude Cowork",
+  "published_at": "2026-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork",
+  "description": "Anthropic's Claude Fable 5 can carry long, complex work on its own. Here's how to get the most out of it in Claude Cowork.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c7c647398ba43dbc60f8031ac4191beb0d2c1ff60238a8410ccce4bb0ef656f1",
+  "word_count": 2726,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork",
+  "last_checked_at": "2026-11-13T05:03:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:25+00:00",
+  "content_updated_at": "2026-11-13T05:03:25+00:00",
+  "path": "articles/anthropic/2026/009e9ac5f4ba3673be14"
+}

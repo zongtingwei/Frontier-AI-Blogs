@@ -1,0 +1,53 @@
+{
+  "id": "761bac32927265d3e73c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/basis",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T01:28:38.886Z",
+  "title": "Basis scales accounting by turning OpenAI model progress into trusted agents",
+  "published_at": "2025-08-12",
+  "last_attempt_at": "2026-11-13T05:08:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/basis",
+  "description": "Built with OpenAI o3, o3-Pro, GPT-4.1, and GPT-5, Basis’ AI agents help accounting firms save up to 30% of their time and expand capacity for advisory and growth.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ec5ef7501630d74a119116657b11ece730147e85ffd42a3a10340bf4274c4445",
+  "word_count": 973,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/basis",
+  "last_checked_at": "2026-11-13T05:08:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:33+00:00",
+  "content_updated_at": "2026-11-13T05:08:33+00:00",
+  "path": "articles/openai/2025/761bac32927265d3e73c",
+  "feed_published_at": "2025-08-12"
+}

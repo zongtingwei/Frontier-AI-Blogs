@@ -1,0 +1,53 @@
+{
+  "id": "f5885f88efe602c0aab4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T10:47:03.325Z",
+  "title": "AI in Australia—OpenAI’s Economic Blueprint",
+  "published_at": "2025-06-30",
+  "last_attempt_at": "2026-11-13T05:13:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
+  "description": "Today, OpenAI, in partnership with Mandala Partners, is sharing the OpenAI AI Economic Blueprint for Australia. At a time when boosting productivity has emerged as a national priority for Australia, the Blueprint provides a clear, actionable plan for how Australia can unlock the full economic and social potential of artificial intelligence.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/61b341bc-56eb-46dc-b356-a621e02cb82d/openai-australia-economic-blueprint-july-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "30e9ae159b8636572c830553df5e0865b1033762c1ec03112d19c8704c6101a9",
+  "word_count": 465,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
+  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:32+00:00",
+  "content_updated_at": "2026-11-13T05:13:32+00:00",
+  "path": "articles/openai/2025/f5885f88efe602c0aab4",
+  "feed_published_at": "2025-06-30"
+}

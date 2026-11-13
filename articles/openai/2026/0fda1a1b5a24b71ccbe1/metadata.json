@@ -1,0 +1,45 @@
+{
+  "id": "0fda1a1b5a24b71ccbe1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/using-codex-to-simulate-black-holes",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/applied-ai/"
+  ],
+  "sitemap_lastmod": "2026-11-02T14:06:11.795Z",
+  "title": "How an astrophysicist uses Codex to help simulate black holes",
+  "published_at": "2026-06-11",
+  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/using-codex-to-simulate-black-holes",
+  "description": "Discover how astrophysicist Chi-kwan Chan uses Codex to build black hole simulations, helping scientists study extreme physics and test Einstein’s theory of general relativity.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6d7f9d050ee4fcfb8dd30e22678254ec84b49a23ebb6daef5f56ceb1f3b06049",
+  "word_count": 854,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/using-codex-to-simulate-black-holes",
+  "last_checked_at": "2026-11-13T05:04:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:19+00:00",
+  "content_updated_at": "2026-11-13T05:04:19+00:00",
+  "path": "articles/openai/2026/0fda1a1b5a24b71ccbe1",
+  "feed_published_at": "2026-06-11"
+}

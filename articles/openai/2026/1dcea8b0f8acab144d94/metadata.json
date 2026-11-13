@@ -1,0 +1,45 @@
+{
+  "id": "1dcea8b0f8acab144d94",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-10-25T16:43:28.466Z",
+  "title": "Introducing ChatGPT Images 2.5 Introducing C h a t G P T I m a g e s 2 . 5 C h a t G P T I m a g e s 2 . 5",
+  "published_at": "2026-09-08",
+  "last_attempt_at": "2026-11-13T05:04:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+  "description": "ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "30d79b228001a6c30ced2ffb541775ef46add6fe06c94378ef07a44c20529f58",
+  "word_count": 1162,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "presentation"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+  "last_checked_at": "2026-11-13T05:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:55+00:00",
+  "content_updated_at": "2026-11-13T05:04:55+00:00",
+  "path": "articles/openai/2026/1dcea8b0f8acab144d94",
+  "feed_published_at": "2026-09-08"
+}

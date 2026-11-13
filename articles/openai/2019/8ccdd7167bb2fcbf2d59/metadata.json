@@ -1,0 +1,45 @@
+{
+  "id": "8ccdd7167bb2fcbf2d59",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-five-finals",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-21T07:43:48.225Z",
+  "title": "OpenAI Five Finals",
+  "published_at": "2019-03-26",
+  "last_attempt_at": "2026-11-13T05:09:25+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-five-finals",
+  "description": "We’ll be holding our final live event for OpenAI Five at 11:30am PT on April 13.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "26b5ddf232274f6417cd37f20aa932c1e1c66aee3de5e58b1bc752c80049cfa7",
+  "word_count": 403,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-five-finals",
+  "last_checked_at": "2026-11-13T05:09:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:26+00:00",
+  "content_updated_at": "2026-11-13T05:09:26+00:00",
+  "path": "articles/openai/2019/8ccdd7167bb2fcbf2d59",
+  "feed_published_at": "2019-03-26"
+}

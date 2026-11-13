@@ -1,0 +1,40 @@
+{
+  "id": "21f29fdd1a5fa80a5a38",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/alexa-plus",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:01+00:00",
+  "title": "Claude and Alexa+",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/alexa-plus",
+  "description": "Alexa+ taps Claude’s best-in-class safety and jailbreak resistance. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9045fc3cef35cc3d46674308c7bd62d4f1718b48c7bb9ea5c5d792545ade9705",
+  "word_count": 125,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/alexa-plus",
+  "last_checked_at": "2026-11-13T05:05:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:03+00:00",
+  "content_updated_at": "2026-11-13T05:05:03+00:00",
+  "path": "articles/anthropic/undated/21f29fdd1a5fa80a5a38"
+}

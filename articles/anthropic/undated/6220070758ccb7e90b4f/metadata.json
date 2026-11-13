@@ -1,0 +1,40 @@
+{
+  "id": "6220070758ccb7e90b4f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/zendesk",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:44+00:00",
+  "title": "Zendesk built custom agents on Claude and reached 1 million agent executions in 7 weeks",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/zendesk",
+  "description": "Zendesk reached 1 million custom agent executions in 7 weeks. Read the case study to see how they build on the Claude Platform with Amazon Bedrock.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0e0e3662e5c3e08cbb266e82fecbae3e0a201b26b37f8bb4ad18a50aa808c13e",
+  "word_count": 1020,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/zendesk",
+  "last_checked_at": "2026-11-13T05:07:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:46+00:00",
+  "content_updated_at": "2026-11-13T05:07:46+00:00",
+  "path": "articles/anthropic/undated/6220070758ccb7e90b4f"
+}

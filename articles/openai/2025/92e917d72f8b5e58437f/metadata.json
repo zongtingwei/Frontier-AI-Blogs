@@ -1,0 +1,53 @@
+{
+  "id": "92e917d72f8b5e58437f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-08-17T19:36:29.964Z",
+  "title": "Accelerating life sciences research",
+  "published_at": "2025-08-22",
+  "last_attempt_at": "2026-11-13T05:09:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
+  "description": "Discover how a specialized AI model, GPT-4b micro, helped OpenAI and Retro Bio engineer more effective proteins for stem cell therapy and longevity research.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7215bfa750ed6e8eb6c71b53f7afe4fe2a56d3b99325e7b321ffab792db86651",
+  "word_count": 2295,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "life-sciences": [
+      "protein",
+      "wet-lab",
+      "life sciences",
+      "clinical",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
+  "last_checked_at": "2026-11-13T05:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:41+00:00",
+  "content_updated_at": "2026-11-13T05:09:41+00:00",
+  "path": "articles/openai/2025/92e917d72f8b5e58437f",
+  "feed_published_at": "2025-08-22"
+}

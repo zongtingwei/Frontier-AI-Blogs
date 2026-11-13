@@ -1,0 +1,63 @@
+{
+  "id": "0a2ab4f291c4a7735b1b",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/july-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - July 2025",
+  "last_attempt_at": "2026-11-13T05:04:05+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/july-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2303.10931",
+    "https://arxiv.org/abs/2503.08764",
+    "https://arxiv.org/pdf/2407.10785",
+    "https://arxiv.org/pdf/2407.14662",
+    "https://arxiv.org/pdf/2507.12464v1",
+    "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+    "https://www.biorxiv.org/content/10.1101/2025.05.29.656902v1.full.pdf"
+  ],
+  "language": "en",
+  "content_hash": "c379307e044e2081c6aa660350bd88008f0e1a65c3365f4de00bdc402be786bb",
+  "word_count": 3187,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "protein",
+      "single-cell",
+      "biomedical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/july-update/index.html",
+  "last_checked_at": "2026-11-13T05:04:08+00:00",
+  "last_error": null,
+  "etag": "W/\"d1c96168be9a10a2a37ac04a511464a6\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:53 GMT",
+  "first_archived_at": "2026-11-13T05:04:08+00:00",
+  "content_updated_at": "2026-11-13T05:04:08+00:00",
+  "path": "articles/anthropic/undated/0a2ab4f291c4a7735b1b",
+  "feed_updated_at": "2025-07-25T00:00:00+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "3e26c8620dd7a58a8cff",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/zero-days",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:39.000Z",
+  "last_attempt_at": "2026-11-13T05:06:16+00:00",
+  "title": "Evaluating and mitigating the growing risk of LLM-discovered 0-days",
+  "published_at": "2026-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/zero-days",
+  "description": "AI models can now find high-severity vulnerabilities at scale. We're using Claude to find and help fix vulnerabilities in open source software.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "a0dc735102701fc7bd021c7e1a8271686931469ed4187c393da9d2719d0771a4",
+  "word_count": 1794,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/zero-days",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/anthropic/2026/3e26c8620dd7a58a8cff"
+}

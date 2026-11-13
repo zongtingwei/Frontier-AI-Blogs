@@ -1,0 +1,40 @@
+{
+  "id": "84757a8b6e04ab0dc5be",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/roadshow-launch",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-10T11:32:16.000Z",
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "last_attempt_at": "2026-11-13T05:09:03+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-10",
+  "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
+  "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
+  "word_count": 290,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/roadshow-launch",
+  "last_checked_at": "2026-11-13T05:09:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:04+00:00",
+  "content_updated_at": "2026-11-13T05:09:04+00:00",
+  "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be"
+}

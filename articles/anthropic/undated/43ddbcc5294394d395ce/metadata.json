@@ -1,0 +1,57 @@
+{
+  "id": "43ddbcc5294394d395ce",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/automated-researchers-sandbag",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Automated Researchers Can Subtly Sandbag",
+  "last_attempt_at": "2026-11-13T05:16:21+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/automated-researchers-sandbag",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/rogue-eval/",
+    "https://arxiv.org/abs/2312.06942",
+    "https://arxiv.org/abs/2402.06782",
+    "https://arxiv.org/abs/2407.04622",
+    "https://arxiv.org/abs/2410.21514",
+    "https://arxiv.org/abs/2411.17693",
+    "https://arxiv.org/abs/2412.12480",
+    "https://arxiv.org/abs/2412.14093"
+  ],
+  "language": "en",
+  "content_hash": "75e4a9b2169ce2e5db535ea5dcc9be110f0fdc46a2c98cb4a9a4b322a94521da",
+  "word_count": 13426,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/automated-researchers-sandbag",
+  "last_checked_at": "2026-11-13T05:16:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:31+00:00",
+  "content_updated_at": "2026-11-13T05:06:31+00:00",
+  "path": "articles/anthropic/undated/43ddbcc5294394d395ce",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

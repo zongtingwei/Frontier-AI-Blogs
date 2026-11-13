@@ -1,0 +1,55 @@
+{
+  "id": "b71fcb6a0f8678ed7ee7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/ai-code-migration",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:01+00:00",
+  "title": "How Anthropic runs large-scale code migrations with Claude Code",
+  "published_at": "2026-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/ai-code-migration",
+  "description": "How Anthropic runs large-scale AI code migrations with Claude Code: a six-step process and an open-source starter kit, from Bun's million-line Zig-to-Rust port.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/01-dependency-map.md",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/02-gap-inventory.md",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/03-stress-test.md",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/04-translation-kickoff.md",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/scripts/build_daemon.sh",
+    "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/templates/RULEBOOK.md"
+  ],
+  "language": "en",
+  "content_hash": "ff548c1ab75ec5348207e40776959b2746e569eee10c3e6de49b5910deeefff5",
+  "word_count": 3252,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/ai-code-migration",
+  "last_checked_at": "2026-11-13T05:11:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:03+00:00",
+  "content_updated_at": "2026-11-13T05:11:03+00:00",
+  "path": "articles/anthropic/2026/b71fcb6a0f8678ed7ee7"
+}

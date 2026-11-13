@@ -1,0 +1,51 @@
+{
+  "id": "155f49d4486d95880da1",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-25",
+  "title": "What a task costs on Opus 5.5",
+  "last_attempt_at": "2026-11-13T05:04:29+00:00",
+  "published_at": "2026-09-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
+  "description": "The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "66efeacff223e17006a014c7bee8cfe2a90dede3a2b90b69db380bf7944c96a5",
+  "word_count": 4902,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
+  "last_checked_at": "2026-11-13T05:04:31+00:00",
+  "last_error": null,
+  "etag": "W/\"53032e956e871c006a9ba5f300328e81\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:31+00:00",
+  "content_updated_at": "2026-11-13T05:04:31+00:00",
+  "path": "articles/anthropic/2026/155f49d4486d95880da1"
+}

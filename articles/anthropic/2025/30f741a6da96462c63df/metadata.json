@@ -1,0 +1,45 @@
+{
+  "id": "30f741a6da96462c63df",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13T22:13:05.000Z",
+  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "title": "Paul Smith to join Anthropic as Chief Commercial Officer",
+  "published_at": "2025-07-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
+  "description": "Anthropic will appoint Paul Smith as its first Chief Commercial Officer, who will assume the role later this year.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "6814c40ad7affe759be2023973122ff308a4bc62af9451ef5266e7e9e546943b",
+  "word_count": 263,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
+  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:42+00:00",
+  "content_updated_at": "2026-11-13T05:05:42+00:00",
+  "path": "articles/anthropic/2025/30f741a6da96462c63df"
+}

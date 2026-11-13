@@ -1,0 +1,51 @@
+{
+  "id": "41dca69d063bd530668b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/matillion",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:25+00:00",
+  "title": "Matillion reduces data pipeline creation from 40 hours to 1 with Claude-powered AI assistant",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/matillion",
+  "description": "Matillion completes pull requests 41% faster. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a1e8dc0f4297b31f291b3bf317b2383c014a0f8786e0521d4d3ae77a0537ef60",
+  "word_count": 836,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/matillion",
+  "last_checked_at": "2026-11-13T05:06:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:27+00:00",
+  "content_updated_at": "2026-11-13T05:06:27+00:00",
+  "path": "articles/anthropic/undated/41dca69d063bd530668b"
+}

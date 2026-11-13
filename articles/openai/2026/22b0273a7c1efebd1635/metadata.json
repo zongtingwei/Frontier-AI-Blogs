@@ -1,0 +1,48 @@
+{
+  "id": "22b0273a7c1efebd1635",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/eval-skills",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Testing Agent Skills Systematically with Evals",
+  "last_attempt_at": "2026-11-13T05:19:34+00:00",
+  "published_at": "2026-01-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/eval-skills",
+  "description": "A practical guide to turning agent skills into something you can test, score, and improve over time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook",
+    "https://github.com/openai/skills/tree/main/skills/.system/skill-creator"
+  ],
+  "language": "en",
+  "content_hash": "bac4756e15248d50158a7f9fc629f73ce7c375fa1d68f59587fc76bcd666fefa",
+  "word_count": 2854,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/eval-skills",
+  "last_checked_at": "2026-11-13T05:19:38+00:00",
+  "last_error": null,
+  "etag": "W/\"d875f16cf55469e4e4794aec10e010ae\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:37:47 GMT",
+  "first_archived_at": "2026-11-13T05:05:04+00:00",
+  "content_updated_at": "2026-11-13T05:05:04+00:00",
+  "path": "articles/openai/2026/22b0273a7c1efebd1635",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

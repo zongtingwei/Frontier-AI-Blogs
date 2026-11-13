@@ -1,0 +1,40 @@
+{
+  "id": "486eae78d3210b80dd6c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sora",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:11:02.449Z",
+  "last_attempt_at": "2026-11-13T05:19:21+00:00",
+  "title": "Creating video from text",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sora",
+  "description": "This post introduced Sora, OpenAI’s video generation model. The Sora product is no longer available.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d50152380aefcda61bc4454eb3e20737efa24e9fb0c81a3b9cf870e46266019a",
+  "word_count": 2997,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sora",
+  "last_checked_at": "2026-11-13T05:19:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:42+00:00",
+  "content_updated_at": "2026-11-13T05:06:42+00:00",
+  "path": "articles/openai/undated/486eae78d3210b80dd6c",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

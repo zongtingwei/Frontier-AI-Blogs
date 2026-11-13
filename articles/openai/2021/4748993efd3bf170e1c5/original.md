@@ -1,0 +1,17 @@
+# Understanding the capabilities, limitations, and societal impact of large language models
+
+Source: https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models
+
+# Understanding the capabilities, limitations, and societal impact of large language models
+
+![Understanding The Capabilities Limitations And Societal Impact Of Large Language Models](https://images.ctfassets.net/kftzwdyauwt9/8c60ddef-e500-419e-83b1cc50dd2f/4be3012325f84abaf96982632f88eefa/image-22.webp?w=3840&q=90&fm=webp)
+
+## Abstract
+
+On October 14th, 2020, researchers from OpenAI, the Stanford Institute for Human-Centered Artificial Intelligence, and other universities convened to discuss open research questions surrounding GPT‑3, the largest publicly-disclosed dense language model at the time. The meeting took place under Chatham House Rules. Discussants came from a variety of research backgrounds including computer science, linguistics, philosophy, political science, communications, cyber policy, and more. Broadly, the discussion centered around two main questions: 1) What are the technical capabilities and limitations of large language models? 2) What are the societal effects of widespread use of large language models? Here, we provide a detailed summary of the discussion organized by the two themes above.
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

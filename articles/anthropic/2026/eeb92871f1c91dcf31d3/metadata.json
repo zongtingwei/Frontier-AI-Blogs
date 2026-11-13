@@ -1,0 +1,48 @@
+{
+  "id": "eeb92871f1c91dcf31d3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:14+00:00",
+  "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
+  "published_at": "2026-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+  "description": "Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1ce203fa26da44b7feb93f3a12f20ee7d0d5df74936248ec8e98b54bdf04f1e7",
+  "word_count": 613,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+  "last_checked_at": "2026-11-13T05:13:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:16+00:00",
+  "content_updated_at": "2026-11-13T05:13:16+00:00",
+  "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3"
+}

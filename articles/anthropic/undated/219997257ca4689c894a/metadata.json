@@ -1,0 +1,49 @@
+{
+  "id": "219997257ca4689c894a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/vapi",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:01+00:00",
+  "title": "Vapi turns natural language into production voice agents with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/vapi",
+  "description": "Vapi makes users 3x more likely to reach deep activation. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8f1d95e3e1d9e511ecdb0b25ddb0fd370fb2c90ab026c38f32c9422da82e7cd7",
+  "word_count": 1256,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/vapi",
+  "last_checked_at": "2026-11-13T05:05:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:03+00:00",
+  "content_updated_at": "2026-11-13T05:05:03+00:00",
+  "path": "articles/anthropic/undated/219997257ca4689c894a"
+}

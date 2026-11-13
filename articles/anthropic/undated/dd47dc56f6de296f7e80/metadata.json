@@ -1,0 +1,50 @@
+{
+  "id": "dd47dc56f6de296f7e80",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/impel",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:25+00:00",
+  "title": "How Impel is building an agent for every job with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/impel",
+  "description": "Impel AI cut new-product ramp time from 3 to 6 months to 1 month. Read the case study to see how they use Claude. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0d58c7bd24688a87c3a0b7cda67f67e189e029758011281834c2b2281258f1ee",
+  "word_count": 1435,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/impel",
+  "last_checked_at": "2026-11-13T05:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:26+00:00",
+  "content_updated_at": "2026-11-13T05:12:26+00:00",
+  "path": "articles/anthropic/undated/dd47dc56f6de296f7e80"
+}

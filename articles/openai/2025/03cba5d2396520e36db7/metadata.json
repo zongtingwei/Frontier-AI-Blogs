@@ -1,0 +1,56 @@
+{
+  "id": "03cba5d2396520e36db7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:48.606Z",
+  "title": "Advancing science and math with GPT‑5.2",
+  "published_at": "2025-12-11",
+  "last_attempt_at": "2026-11-13T05:03:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-2-for-science-and-math",
+  "description": "GPT-5.2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath. This post shows how those gains translate into real research progress, including solving an open theoretical problem and generating reliable mathematical proofs.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2311.12022",
+    "https://cdn.openai.com/pdf/a3f3f76c-98bd-47a5-888f-c52c932a8942/colt-monotonicity-problem.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "940ed218ec69d8c11e3c1b2f0b8b070140f3aabde342883c2b519a5518eb7914",
+  "word_count": 566,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-2-for-science-and-math",
+  "last_checked_at": "2026-11-13T05:03:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:48+00:00",
+  "content_updated_at": "2026-11-13T05:03:48+00:00",
+  "path": "articles/openai/2025/03cba5d2396520e36db7",
+  "feed_published_at": "2025-12-11"
+}

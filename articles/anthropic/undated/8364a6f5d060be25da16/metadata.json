@@ -1,0 +1,66 @@
+{
+  "id": "8364a6f5d060be25da16",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Automated Weak-to-Strong Researcher",
+  "last_attempt_at": "2026-11-13T05:16:27+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2312.09390",
+    "https://arxiv.org/abs/2407.13692",
+    "https://arxiv.org/pdf/2112.00861",
+    "https://arxiv.org/pdf/2206.05802",
+    "https://arxiv.org/pdf/2211.03540",
+    "https://arxiv.org/pdf/2212.03827",
+    "https://arxiv.org/pdf/2312.09390",
+    "https://arxiv.org/pdf/2407.00215",
+    "https://arxiv.org/pdf/2505.09388",
+    "https://arxiv.org/pdf/2506.00794",
+    "https://arxiv.org/pdf/2506.10139",
+    "https://arxiv.org/pdf/2601.03220",
+    "https://github.com/flagopen/taco",
+    "https://github.com/safety-research/automated-w2s-research",
+    "https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k",
+    "https://huggingface.co/datasets/THU-KEG/RM-Bench",
+    "https://huggingface.co/datasets/allenai/reward-bench-2",
+    "https://huggingface.co/datasets/nvidia/HelpSteer2",
+    "https://huggingface.co/datasets/nvidia/HelpSteer3"
+  ],
+  "language": "en",
+  "content_hash": "ef28f77fd2061459bd8cbe4cfb9923a204d227ba8a8f4f3352c651c8cb901d34",
+  "word_count": 3670,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
+  "last_checked_at": "2026-11-13T05:16:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:01+00:00",
+  "content_updated_at": "2026-11-13T05:09:01+00:00",
+  "path": "articles/anthropic/undated/8364a6f5d060be25da16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

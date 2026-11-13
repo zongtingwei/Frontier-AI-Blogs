@@ -1,0 +1,50 @@
+{
+  "id": "265c6a0134aba9b6d5ff",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:28.818Z",
+  "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
+  "published_at": "2026-07-29",
+  "last_attempt_at": "2026-11-13T05:05:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+  "description": "How two API settings improved GPT-5.6 performance on ARC-AGI-3, boosting scores and efficiency by retaining reasoning and enabling compaction.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/magic-sword/arc_agi_3_public_demo_human_testing"
+  ],
+  "language": "en-US",
+  "content_hash": "1f4794870e4111cfd6ec27b560a951c42cd1c3f7129b24d701681d12ca4a2aae",
+  "word_count": 1232,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+  "last_checked_at": "2026-11-13T05:05:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:16+00:00",
+  "content_updated_at": "2026-11-13T05:05:16+00:00",
+  "path": "articles/openai/2026/265c6a0134aba9b6d5ff",
+  "feed_published_at": "2026-07-29"
+}

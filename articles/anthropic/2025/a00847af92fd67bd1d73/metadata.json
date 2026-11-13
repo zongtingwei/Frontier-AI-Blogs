@@ -1,0 +1,46 @@
+{
+  "id": "a00847af92fd67bd1d73",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:58:52.000Z",
+  "last_attempt_at": "2026-11-13T05:10:07+00:00",
+  "title": "Anthropic Signs White House Pledge to America's Youth: Investing in AI Education",
+  "published_at": "2025-09-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education",
+  "description": "Anthropic signs White House pledge investing in AI education for America's youth, supporting AI students and educators nationwide.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "648e1f3ad4d106d48f10f9ba7d4119633e3a00eb6847375d7456c31c2f740c39",
+  "word_count": 693,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education",
+  "last_checked_at": "2026-11-13T05:10:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:08+00:00",
+  "content_updated_at": "2026-11-13T05:10:08+00:00",
+  "path": "articles/anthropic/2025/a00847af92fd67bd1d73"
+}

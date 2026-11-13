@@ -1,0 +1,49 @@
+{
+  "id": "87477ad8b4769c320a36",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/instruction-following",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:28.637Z",
+  "title": "Aligning language models to follow instructions",
+  "published_at": "2022-01-27",
+  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/instruction-following",
+  "description": "We’ve trained language models that are much better at following user intentions than GPT-3 while also making them more truthful and less toxic, using techniques developed through our alignment research. These InstructGPT models, which are trained with humans in the loop, are now deployed as the default language models on our API.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2203.02155",
+    "https://github.com/openai",
+    "https://github.com/openai/following-instructions-human-feedback"
+  ],
+  "language": "en-US",
+  "content_hash": "251096516a324b4f7b36210058bf7f6182f71cb63984c8bebd7eedc5ede7b86c",
+  "word_count": 1612,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "reinforcement learning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/instruction-following",
+  "last_checked_at": "2026-11-13T05:09:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:13+00:00",
+  "content_updated_at": "2026-11-13T05:09:13+00:00",
+  "path": "articles/openai/2022/87477ad8b4769c320a36",
+  "feed_published_at": "2022-01-27"
+}

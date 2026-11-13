@@ -1,0 +1,55 @@
+{
+  "id": "d957d6c999575906f6dc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-10T19:29:18.000Z",
+  "last_attempt_at": "2026-11-13T05:19:30+00:00",
+  "title": "Detecting and countering misuse of AI: September 2026",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+  "description": "Case studies from threat actors disrupted between December 2025 and August 2026 across seven areas of harm, from cyber operations to biological misuse.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+    "https://github.com/trufflesecurity/trufflehog",
+    "https://github.com/vxcontrol/pentagi",
+    "https://github.com/wppconnect-team/wppconnect",
+    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+    "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/ABC_Framework_TWG_Francois_Sept_2019.pdf",
+    "https://www.state.gov/wp-content/uploads/2025/04/2025-Arms-Control-Treaty-Compliance-Report-1.pdf"
+  ],
+  "language": "en",
+  "content_hash": "8968c57197c9e43e4cb80d947ec3fd86993b131f73de040ba35edfb751b67cb5",
+  "word_count": 32377,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+  "last_checked_at": "2026-11-13T05:19:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:17+00:00",
+  "content_updated_at": "2026-11-13T05:12:17+00:00",
+  "path": "articles/anthropic/undated/d957d6c999575906f6dc",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

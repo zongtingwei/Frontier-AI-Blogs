@@ -1,0 +1,15 @@
+# Learning policy representations in multiagent systems
+
+Source: https://openai.com/index/learning-policy-representations-in-multiagent-systems
+
+![Learning Policy Representations In Multiagent Systems](https://images.ctfassets.net/kftzwdyauwt9/65331ce4-d9a1-4421-a801124e858c/1aa436ce7b372434da5c3aa53309480b/image-48.webp?w=3840&q=90&fm=webp)
+
+## Abstract
+
+Modeling agent behavior is central to understanding the emergence of complex phenomena in multiagent systems. Prior work in agent modeling has largely been task-specific and driven by hand-engineering domain-specific prior knowledge. We propose a general learning framework for modeling agent behavior in any multiagent system using only a handful of interaction data. Our framework casts agent modeling as a representation learning problem. Consequently, we construct a novel objective inspired by imitation learning and agent identification and design an algorithm for unsupervised learning of representations of agent policies. We demonstrate empirically the utility of the proposed framework in (i) a challenging high-dimensional competitive environment for continuous control and (ii) a cooperative environment for communication, on supervised predictive tasks, unsupervised clustering, and policy optimization using deep reinforcement learning.
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

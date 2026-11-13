@@ -1,0 +1,110 @@
+import json
+from pathlib import Path
+from unittest.mock import Mock
+
+import requests
+import yaml
+
+from archive.pipeline import canonical, article_id, accepted, extract, classify, fetch_article, date_value, summary_current
+
+
+def test_tracking_and_redirect_host_normalization():
+    assert canonical('http://anthropic.com/news/test/?utm_source=x#part') == 'https://www.anthropic.com/news/test'
+    assert article_id('https://openai.com/index/test/?utm=x') == article_id('https://openai.com/index/test')
+
+
+def test_scope_rejects_localized_and_navigation_pages():
+    sources = yaml.safe_load(Path('config/sources.yaml').read_text())['sources']
+    oa = sources[0]
+    assert accepted('https://openai.com/index/example', oa)
+    assert not accepted('https://openai.com/zh-Hans/index/example', oa)
+    assert not accepted('https://openai.com/pricing', oa)
+    an = sources[2]
+    assert not accepted('https://www.anthropic.com/research/team', an)
+    assert accepted('https://www.anthropic.com/research/real-paper', an)
+
+
+def test_publication_not_confused_with_modification():
+    html = '''<html lang="en"><head><script type="application/ld+json">{
+    "@type":"BlogPosting", "headline":"Original title", "datePublished":"2020-01-03T00:00:00Z",
+    "dateModified":"2026-11-13T00:00:00Z"}</script></head><body><article><h1>Title</h1><p>Research.</p></article></body></html>'''
+    result = extract(html, 'https://openai.com/index/test')
+    assert result['published_at'] == '2020-01-03'
+    assert result['modified_at'] == '2026-11-13'
+    assert date_value('Fri, 13 Nov 2026 00:00:00 GMT') == '2026-11-13'
+    assert date_value('2026-99-99') is None
+
+
+def test_missing_date_stays_unknown():
+    result = extract('<html><h1>Test</h1><p>Copyright 2026</p></html>', 'https://openai.com/index/test')
+    assert result['published_at'] is None
+
+
+def test_failure_preserves_existing_archive():
+    record = {'url': 'https://openai.com/index/test', 'content_hash': 'old', 'status': 'archived'}
+    client = Mock()
+    client.get.side_effect = requests.Timeout('timeout')
+    updated, body, event = fetch_article(record, client, {})
+    assert event == 'failed' and body is None
+    assert updated['status'] == 'archived'
+    assert updated['content_hash'] == 'old'
+    assert record.get('last_error') is None
+
+
+def test_not_modified_does_not_create_revision():
+    client = Mock()
+    client.get.return_value.status_code = 304
+    record = {'url': 'https://openai.com/index/test', 'content_hash': 'old', 'status': 'archived', 'etag': 'v1', 'extractor_version': 2}
+    updated, body, event = fetch_article(record, client, {})
+    assert event == 'unchanged' and body is None
+    assert updated['content_hash'] == 'old'
+    assert client.get.call_args.args[1] == {'If-None-Match': 'v1'}
+
+
+def test_model_biology_not_life_sciences_by_title_alone():
+    topics = yaml.safe_load(Path('config/topics.yaml').read_text())
+    tags, _ = classify('On the biology of a language model', 'Interpretability research', '', topics)
+    assert 'llm' in tags and 'life-sciences' not in tags
+    tags, _ = classify('Protein design', 'Antibody drug discovery', '', topics)
+    assert 'life-sciences' in tags
+
+
+def test_explicit_research_byline_date():
+    result = extract('<html><h1>Research</h1><div class="section-authors">A. Scientist<div>July 8, 2026</div></div></html>', 'https://alignment.anthropic.com/2026/test/')
+    assert result['published_at'] == '2026-07-08'
+    assert result['date_source'] == 'visible_article_header'
+
+
+def test_related_card_date_cannot_replace_publication_date():
+    html = '<html><main><p>December 11, 2015</p><h1>Introducing OpenAI</h1><article>Original article</article><aside><time datetime="2024-03-13">Related post</time></aside></main></html>'
+    result = extract(html, 'https://openai.com/index/introducing-openai')
+    assert result['published_at'] == '2015-12-11'
+    assert result['date_source'] == 'visible_article_header'
+    result = extract('<html><h1>Original</h1><aside><time datetime="2024-03-13">Other</time></aside></html>', 'https://openai.com/index/unknown')
+    assert result['published_at'] is None
+
+
+def test_summary_becomes_stale_when_original_changes(tmp_path, monkeypatch):
+    import archive.pipeline as p
+    monkeypatch.setattr(p, 'ROOT', tmp_path)
+    folder = tmp_path / 'article'; folder.mkdir()
+    (folder / 'summary.zh.md').write_text('---\nsource_content_hash: v1\n---\n摘要')
+    assert summary_current({'path':'article', 'content_hash':'v1'})
+    assert not summary_current({'path':'article', 'content_hash':'v2'})
+
+
+def test_extractor_upgrade_bypasses_http_cache(monkeypatch):
+    import archive.pipeline as p
+    body = 'A scientific study with measured evidence and clearly reported limitations. ' * 20
+    monkeypatch.setattr(p, 'extract', lambda html, url: dict(title='Study', body=body, published_at='2020-01-01', date_source='structured_metadata', canonical_url=url, description='Study', resources=[]))
+    client = Mock()
+    response = client.get.return_value
+    response.status_code = 200
+    response.headers = {'Content-Type': 'text/html'}
+    response.url = 'https://openai.com/index/test'
+    response.text = '<html>study</html>'
+    rec = dict(url=response.url, content_hash='old', status='archived', etag='same-server-document', extractor_version=1)
+    updated, _, _ = fetch_article(rec, client, {})
+    assert client.get.call_args.args[1] == {}
+    assert updated['extractor_version'] == 2
+    assert updated['published_at'] == '2020-01-01'

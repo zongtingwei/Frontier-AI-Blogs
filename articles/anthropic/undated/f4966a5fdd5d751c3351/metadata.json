@@ -1,0 +1,54 @@
+{
+  "id": "f4966a5fdd5d751c3351",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/gradial",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:27+00:00",
+  "title": "Gradial scales enterprise marketing execution with Claude Opus 4.7",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/gradial",
+  "description": "Gradial turns 300+ hours of content ops into under 10. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2cc14e281a1305832626cf2735956c8b3f90ce45f2829e309f020af75b73fde0",
+  "word_count": 1173,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/gradial",
+  "last_checked_at": "2026-11-13T05:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:28+00:00",
+  "content_updated_at": "2026-11-13T05:13:28+00:00",
+  "path": "articles/anthropic/undated/f4966a5fdd5d751c3351"
+}

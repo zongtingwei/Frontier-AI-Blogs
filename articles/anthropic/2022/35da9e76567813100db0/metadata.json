@@ -1,0 +1,42 @@
+{
+  "id": "35da9e76567813100db0",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:29.000Z",
+  "last_attempt_at": "2026-11-13T05:05:55+00:00",
+  "title": "Predictability and Surprise in Large Generative Models",
+  "published_at": "2022-02-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
+  "description": "Aggregate performance of large models is predictable via scaling laws, yet specific capabilities emerge unpredictably.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2202.07785",
+    "https://assets.claude.com/4ff80d7f8a98bf096cd543ec61ddc50de3ad8b16.pdf"
+  ],
+  "language": "en",
+  "content_hash": "c274b942a380e02250868447c112a4a793a5f7e2368aec3197893d5725b366d2",
+  "word_count": 232,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
+  "last_checked_at": "2026-11-13T05:05:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:57+00:00",
+  "content_updated_at": "2026-11-13T05:05:57+00:00",
+  "path": "articles/anthropic/2022/35da9e76567813100db0"
+}

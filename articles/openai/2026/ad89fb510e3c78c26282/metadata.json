@@ -1,0 +1,50 @@
+{
+  "id": "ad89fb510e3c78c26282",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/stampli",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:17.024Z",
+  "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
+  "published_at": "2026-08-20",
+  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/stampli",
+  "description": "With a fixed deadline and design resources committed elsewhere, Stampli used Codex and ChatGPT Work to compress weeks of launch production into days.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bed43aec366ea9771c7ba3af87b00201449021a7b3ef46f50dae86335d768ea0",
+  "word_count": 906,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/stampli",
+  "last_checked_at": "2026-11-13T05:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:39+00:00",
+  "content_updated_at": "2026-11-13T05:10:39+00:00",
+  "path": "articles/openai/2026/ad89fb510e3c78c26282",
+  "feed_published_at": "2026-08-20"
+}

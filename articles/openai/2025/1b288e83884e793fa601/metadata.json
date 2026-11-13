@@ -1,0 +1,58 @@
+{
+  "id": "1b288e83884e793fa601",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/frontierscience",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:32.655Z",
+  "title": "Evaluating AI’s ability to perform scientific research tasks",
+  "published_at": "2025-12-16",
+  "last_attempt_at": "2026-11-13T05:04:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/frontierscience",
+  "description": "OpenAI introduces FrontierScience, a benchmark testing AI reasoning in physics, chemistry, and biology to measure progress toward real scientific research.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2311.12022",
+    "https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c9d1711a217d7eeb4bd1f4783889794bbd6a65c95ee211dbc760481e686863ac",
+  "word_count": 2531,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/frontierscience",
+  "last_checked_at": "2026-11-13T05:04:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:47+00:00",
+  "content_updated_at": "2026-11-13T05:04:47+00:00",
+  "path": "articles/openai/2025/1b288e83884e793fa601",
+  "feed_published_at": "2025-12-16"
+}

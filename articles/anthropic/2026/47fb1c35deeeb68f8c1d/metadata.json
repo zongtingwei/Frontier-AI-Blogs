@@ -1,0 +1,52 @@
+{
+  "id": "47fb1c35deeeb68f8c1d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/project-pilot",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:26.000Z",
+  "title": "Project Pilot: Can AI control a drone?",
+  "last_attempt_at": "2026-11-13T05:06:39+00:00",
+  "published_at": "2026-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/project-pilot",
+  "description": "We worked with Andon Labs on Drone-Bench, a new benchmark testing whether AI models can autonomously fly a drone to locate and follow a person.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "5015e7f1d44a3a5aa9f69ba71a4a30e5a5abb3ff735912d1874cac33ba351436",
+  "word_count": 1934,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/project-pilot",
+  "last_checked_at": "2026-11-13T05:06:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:40+00:00",
+  "content_updated_at": "2026-11-13T05:06:40+00:00",
+  "path": "articles/anthropic/2026/47fb1c35deeeb68f8c1d"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bc79b84ae366f6d42a6a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/ai-adoption/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:38.091Z",
+  "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
+  "published_at": "2026-05-22",
+  "last_attempt_at": "2026-11-13T05:15:58+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/bc79b84ae366f6d42a6a",
+  "feed_published_at": "2026-05-22",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
+  "description": "OpenAI is named a leader in the 2026 Gartner Magic Quadrant for Enterprise AI Coding Agents, with Codex recognized for innovation and enterprise-scale deployment.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-22",
+  "content_hash": "cf6f9b1f344408b4e5738fd2f9d91cf0b6b8a84fddb21f01f3b3c260903ef8fa",
+  "word_count": 617,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
+  "last_checked_at": "2026-11-13T05:16:01+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:01+00:00",
+  "content_updated_at": "2026-11-13T05:16:01+00:00"
+}

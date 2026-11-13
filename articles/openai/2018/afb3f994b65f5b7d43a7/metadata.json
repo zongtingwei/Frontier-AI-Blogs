@@ -1,0 +1,51 @@
+{
+  "id": "afb3f994b65f5b7d43a7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/learning-dexterity",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T01:58:20.051Z",
+  "title": "Learning dexterity",
+  "published_at": "2018-07-30",
+  "last_attempt_at": "2026-11-13T05:10:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/learning-dexterity",
+  "description": "We’ve trained a human-like robot hand to manipulate physical objects with unprecedented dexterity.",
+  "author": null,
+  "resources": [
+    "http://www.shadowrobot.com/wp-content/uploads/shadow_dexterous_hand_technical_specification_E1_20130101.pdf",
+    "https://arxiv.org/abs/1611.04201",
+    "https://arxiv.org/abs/1808.00177",
+    "https://github.com/openai",
+    "https://homes.cs.washington.edu/~todorov/papers/TodorovIROS12.pdf",
+    "https://www.eng.yale.edu/grablab/pubs/Ma_ICAR2011.pdf",
+    "https://www.is.mpg.de/uploads_file/attachment/attachment/256/grasp_taxonomy.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "ec05b9c375a409d46c6a05762eabee0badeaad70434aa491b169a8f3b4909200",
+  "word_count": 2207,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/learning-dexterity",
+  "last_checked_at": "2026-11-13T05:10:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:43+00:00",
+  "content_updated_at": "2026-11-13T05:10:43+00:00",
+  "path": "articles/openai/2018/afb3f994b65f5b7d43a7",
+  "feed_published_at": "2018-07-30"
+}

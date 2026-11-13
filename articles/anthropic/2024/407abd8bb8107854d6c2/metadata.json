@@ -1,0 +1,45 @@
+{
+  "id": "407abd8bb8107854d6c2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/fine-tune-claude-3-haiku",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:21+00:00",
+  "title": "Fine-tune Claude 3 Haiku in Amazon Bedrock",
+  "published_at": "2024-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/fine-tune-claude-3-haiku",
+  "description": "Claude 3 Haiku can now be fine-tuned in Amazon Bedrock with custom training data, enabling faster, more accurate performance at lower cost. Update: Fine-tuning Claude 3 Haiku in Amazon Bedrock is generally available.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fcdd4350c950cdfd85a5e18078d0da5bf6ba800c8d8921b2a21f35c7b8506151",
+  "word_count": 724,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/fine-tune-claude-3-haiku",
+  "last_checked_at": "2026-11-13T05:06:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:22+00:00",
+  "content_updated_at": "2026-11-13T05:06:22+00:00",
+  "path": "articles/anthropic/2024/407abd8bb8107854d6c2"
+}

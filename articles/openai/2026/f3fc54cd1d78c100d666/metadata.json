@@ -1,0 +1,48 @@
+{
+  "id": "f3fc54cd1d78c100d666",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-effect-on-freelance-work",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:30.538Z",
+  "title": "Work at the Frontier: AI’s effect on freelance work",
+  "published_at": "2026-11-10",
+  "last_attempt_at": "2026-11-13T05:13:25+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-effect-on-freelance-work",
+  "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/openai-upwork-full-report.pdf",
+    "https://cdn.openai.com/pdf/openai-upwork-key-takeaways.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3f13b9e9813e7d071b56753ce843a9aed11cb1f3c62ff886135786ef5a554e8e",
+  "word_count": 812,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-effect-on-freelance-work",
+  "last_checked_at": "2026-11-13T05:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:28+00:00",
+  "content_updated_at": "2026-11-13T05:13:28+00:00",
+  "path": "articles/openai/2026/f3fc54cd1d78c100d666",
+  "feed_published_at": "2026-11-10"
+}

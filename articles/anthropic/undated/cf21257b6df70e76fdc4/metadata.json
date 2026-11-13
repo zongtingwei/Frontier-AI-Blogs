@@ -1,0 +1,45 @@
+{
+  "id": "cf21257b6df70e76fdc4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/jumpcut",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:56+00:00",
+  "title": "Jumpcut helps Hollywood find the next big script with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/jumpcut",
+  "description": "Jumpcut saved 35,000+ hours of script reading. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "91017131f0be7c5fce4a5588933f11e3fffe6a7f43d293d4c1a5f29c13f79b5a",
+  "word_count": 674,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/jumpcut",
+  "last_checked_at": "2026-11-13T05:11:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:57+00:00",
+  "content_updated_at": "2026-11-13T05:11:57+00:00",
+  "path": "articles/anthropic/undated/cf21257b6df70e76fdc4"
+}

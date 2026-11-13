@@ -1,0 +1,55 @@
+{
+  "id": "1c14759126e516b36ed1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/auto-mode-in-production",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:47+00:00",
+  "title": "Running auto mode in production",
+  "published_at": "2026-08-07",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/auto-mode-in-production",
+  "description": "How customers like Nuro, Gusto, and Garner Health use auto mode to drive safer, longer running coding workflows. ",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Molly Vorwerck"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "9921cedf16724178c509a4ccba9e87d861340b0e16bf7418060b1f96332941e3",
+  "word_count": 1460,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/auto-mode-in-production",
+  "last_checked_at": "2026-11-13T05:04:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:48+00:00",
+  "content_updated_at": "2026-11-13T05:04:48+00:00",
+  "path": "articles/anthropic/2026/1c14759126e516b36ed1"
+}

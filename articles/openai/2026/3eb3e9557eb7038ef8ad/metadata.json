@@ -1,0 +1,47 @@
+{
+  "id": "3eb3e9557eb7038ef8ad",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:36.151Z",
+  "title": "Paul Christiano joins OpenAI Foundation Board",
+  "published_at": "2026-09-09",
+  "last_attempt_at": "2026-11-13T05:06:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+  "description": "Paul Christiano joins the OpenAI Foundation Board and its Safety and Security Committee, bringing experience in AI alignment, safety, and standards.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://oag.ca.gov/system/files/attachments/press-docs/Final%20Executed%20MOU%20Between%20OpenAI%20and%20California%20AG%20re%20Notice%20of%20Conditions%20of%20Non-Objection%20%2810.27.2025%29%20%28Signed%20by%20OpenAI%29%20%28Signed%20by%20CA%20DOJ%29.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "ef9c56cfb7aa168ef2b5148637a2a5c116409de7df8320d72586d375deb561bc",
+  "word_count": 615,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/openai/2026/3eb3e9557eb7038ef8ad",
+  "feed_published_at": "2026-09-09"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "95b4de2e9e82fce60f15",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/mozilla-firefox-security",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T23:59:16.000Z",
+  "last_attempt_at": "2026-11-13T05:09:45+00:00",
+  "title": "Partnering with Mozilla to improve Firefox’s security",
+  "published_at": "2026-03-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/mozilla-firefox-security",
+  "description": "Claude Opus 4.6 found 22 Firefox vulnerabilities in two weeks, 14 rated high-severity, with proofs-of-concept and candidate patches for Mozilla.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "25b019af4e83f7e2dc19d3a6e630b40a26e938fac7bde020deccf523070c060e",
+  "word_count": 1904,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/mozilla-firefox-security",
+  "last_checked_at": "2026-11-13T05:09:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:45+00:00",
+  "content_updated_at": "2026-11-13T05:09:45+00:00",
+  "path": "articles/anthropic/2026/95b4de2e9e82fce60f15"
+}

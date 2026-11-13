@@ -1,0 +1,46 @@
+{
+  "id": "30e9873130080ed43018",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "title": "How Anthropic's Growth Marketing team cut ad creation time from 30 minutes to 30 seconds with Claude Code",
+  "published_at": "2026-01-26",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
+  "description": "Marketers spend hours creating ad variations and refreshing copy across platforms. Learn how Anthropic's growth team uses Claude Code to cut ad creation from 30 minutes to 30 seconds—no coding required.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "40bfdfde3d4590c1dd26fc540e47b530bde60098a473c904fcaf45e39098d116",
+  "word_count": 1676,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
+  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:42+00:00",
+  "content_updated_at": "2026-11-13T05:05:42+00:00",
+  "path": "articles/anthropic/2026/30e9873130080ed43018"
+}

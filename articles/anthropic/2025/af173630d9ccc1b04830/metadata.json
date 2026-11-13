@@ -1,0 +1,48 @@
+{
+  "id": "af173630d9ccc1b04830",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:45.000Z",
+  "last_attempt_at": "2026-11-13T05:10:40+00:00",
+  "title": "Anthropic acquires Bun as Claude Code reaches $1B milestone",
+  "published_at": "2025-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone",
+  "description": "Anthropic acquired the Bun JavaScript runtime to accelerate Claude Code, which reached $1 billion in run-rate revenue within six months of launch.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "c05ecaf7d135660f8849815aa5e3d6ef319678b70dd06377cfbb94f5357373f8",
+  "word_count": 544,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone",
+  "last_checked_at": "2026-11-13T05:10:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:41+00:00",
+  "content_updated_at": "2026-11-13T05:10:41+00:00",
+  "path": "articles/anthropic/2025/af173630d9ccc1b04830"
+}

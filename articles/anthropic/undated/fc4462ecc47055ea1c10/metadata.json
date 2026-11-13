@@ -1,0 +1,46 @@
+{
+  "id": "fc4462ecc47055ea1c10",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/qonto",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:44+00:00",
+  "title": "How Qonto delegates financial admin for small businesses with Claude on Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/qonto",
+  "description": "Qonto sends bank transfers 2x faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b7edb12e545134c9c60a46cc5c69235b6ece637e5ee4dc8e40688864c216d2eb",
+  "word_count": 1423,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/qonto",
+  "last_checked_at": "2026-11-13T05:13:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:45+00:00",
+  "content_updated_at": "2026-11-13T05:13:45+00:00",
+  "path": "articles/anthropic/undated/fc4462ecc47055ea1c10"
+}

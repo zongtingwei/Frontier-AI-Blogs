@@ -1,0 +1,45 @@
+{
+  "id": "e53b3f5e7a93011c6d70",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/web-search-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:48+00:00",
+  "title": "Introducing web search on the Anthropic API",
+  "published_at": "2025-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/web-search-api",
+  "description": "Claude can now search the web through the API, giving users access to real-time information with citations for building up-to-date AI applications. Unknown block type \"latestUpdates\", specify a component for it in the `components.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "630bce7ec013ce6f3557b9de4513eb7933c083793ec96bdc320c2fa3565a7e84",
+  "word_count": 721,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/web-search-api",
+  "last_checked_at": "2026-11-13T05:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:49+00:00",
+  "content_updated_at": "2026-11-13T05:12:49+00:00",
+  "path": "articles/anthropic/2025/e53b3f5e7a93011c6d70"
+}

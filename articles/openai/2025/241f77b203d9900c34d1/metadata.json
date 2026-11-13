@@ -1,0 +1,46 @@
+{
+  "id": "241f77b203d9900c34d1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-for-australia",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:44.913Z",
+  "title": "Introducing OpenAI for Australia",
+  "published_at": "2025-12-04",
+  "last_attempt_at": "2026-11-13T05:05:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-for-australia",
+  "description": "OpenAI is launching OpenAI for Australia to build sovereign AI infrastructure, upskill more than 1.5 million workers, and accelerate innovation across the country’s growing AI ecosystem.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6db7c88105bcdb05de99bd01df47c88699d50b3f71b46b13188db682f91ccb53",
+  "word_count": 724,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-for-australia",
+  "last_checked_at": "2026-11-13T05:05:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:09+00:00",
+  "content_updated_at": "2026-11-13T05:05:09+00:00",
+  "path": "articles/openai/2025/241f77b203d9900c34d1",
+  "feed_published_at": "2025-12-04"
+}

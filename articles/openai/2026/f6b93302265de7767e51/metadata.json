@@ -1,0 +1,52 @@
+{
+  "id": "f6b93302265de7767e51",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/harness-engineering",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:10.350Z",
+  "title": "Harness engineering: leveraging Codex in an agent-first world",
+  "published_at": "2026-02-11",
+  "last_attempt_at": "2026-11-13T05:13:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/harness-engineering",
+  "description": "By Ryan Lopopolo, Member of the Technical Staff",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "10adb95fe8f8678ad3029d164ecda87e0d0ce0495562ed7449c2613d3aee965f",
+  "word_count": 2988,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/harness-engineering",
+  "last_checked_at": "2026-11-13T05:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:34+00:00",
+  "content_updated_at": "2026-11-13T05:13:34+00:00",
+  "path": "articles/openai/2026/f6b93302265de7767e51",
+  "feed_published_at": "2026-02-11"
+}

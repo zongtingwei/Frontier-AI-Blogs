@@ -1,0 +1,45 @@
+{
+  "id": "b4a4c8e7cb1e602d14ff",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-platform-on-aws",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:54+00:00",
+  "title": "Introducing the Claude Platform on AWS",
+  "published_at": "2026-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-platform-on-aws",
+  "description": "The Claude Platform on AWS is now generally available, offering a new way for AWS customers to access the full set of Claude platform features with AWS authentication, billing, and commitment retirement. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4b1c4161f7721487c9db8ffc3d3fc2c0a09e1f323cbf6ef810ee4c2ec13751f8",
+  "word_count": 791,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-platform-on-aws",
+  "last_checked_at": "2026-11-13T05:10:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:55+00:00",
+  "content_updated_at": "2026-11-13T05:10:55+00:00",
+  "path": "articles/anthropic/2026/b4a4c8e7cb1e602d14ff"
+}

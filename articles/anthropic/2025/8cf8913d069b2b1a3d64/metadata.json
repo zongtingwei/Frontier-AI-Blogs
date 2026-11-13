@@ -1,0 +1,49 @@
+{
+  "id": "8cf8913d069b2b1a3d64",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:56:09.000Z",
+  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "title": "Introducing the Anthropic National Security and Public Sector Advisory Council",
+  "published_at": "2025-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council",
+  "description": "Eleven former senators and senior defense, intelligence, and energy officials will help identify high-impact AI applications for US security.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "1e0b2cd95f0e0704a33fb5e9ffd221885ce8de2b486d3d22c29bdc098bc2613d",
+  "word_count": 1061,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council",
+  "last_checked_at": "2026-11-13T05:09:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:27+00:00",
+  "content_updated_at": "2026-11-13T05:09:27+00:00",
+  "path": "articles/anthropic/2025/8cf8913d069b2b1a3d64"
+}

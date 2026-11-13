@@ -1,0 +1,46 @@
+{
+  "id": "e9714360702c5dfab29c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-scholars-2019-meet-our-scholars",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-02T20:16:37.536Z",
+  "title": "OpenAI Scholars 2019: Meet our Scholars",
+  "published_at": "2019-03-13",
+  "last_attempt_at": "2026-11-13T05:12:59+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-scholars-2019-meet-our-scholars",
+  "description": "Our class of eight scholars (out of 550 applicants) brings together collective expertise in literature, philosophy, cell biology, statistics, economics, quantum physics, and business innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b06e5763959ade77e255a29e33d49798b98e67d40ceed53c211a45781a2e7e74",
+  "word_count": 233,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-scholars-2019-meet-our-scholars",
+  "last_checked_at": "2026-11-13T05:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:02+00:00",
+  "content_updated_at": "2026-11-13T05:13:02+00:00",
+  "path": "articles/openai/2019/e9714360702c5dfab29c",
+  "feed_published_at": "2019-03-13"
+}

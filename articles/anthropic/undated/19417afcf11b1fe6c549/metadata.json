@@ -1,0 +1,56 @@
+{
+  "id": "19417afcf11b1fe6c549",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/biomni",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:39+00:00",
+  "title": "Biomni accelerates biomedical discoveries by 100x with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/biomni",
+  "description": "Biomni runs biomedical analysis 800x faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "6c07d8e98af33a021e0de4c00652a6c48df2162a99def2809a67b04fa19e25db",
+  "word_count": 723,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "genomics",
+      "single-cell",
+      "wet-lab",
+      "biomedical",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/biomni",
+  "last_checked_at": "2026-11-13T05:04:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:40+00:00",
+  "content_updated_at": "2026-11-13T05:04:40+00:00",
+  "path": "articles/anthropic/undated/19417afcf11b1fe6c549"
+}

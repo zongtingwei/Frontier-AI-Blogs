@@ -1,0 +1,55 @@
+{
+  "id": "99799942438c5408f574",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/concrete-ai-safety-problems",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-19T05:23:09.129Z",
+  "title": "Concrete AI safety problems",
+  "published_at": "2016-06-21",
+  "last_attempt_at": "2026-11-13T05:09:53+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/concrete-ai-safety-problems",
+  "description": "We (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, Concrete Problems in AI Safety. The paper explores many research problems around ensuring that modern machine learning systems operate as intended.",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/abs/1412.6572",
+    "http://www.agroparistech.fr/mmip/maths/laurent_orseau/papers/ring-orseau-AGI-2011-delusion.pdf",
+    "https://arxiv.org/abs/1606.06565",
+    "https://github.com/openai",
+    "https://intelligence.org/files/Interruptibility.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "4ee91569bce58ffebfdeb0bd073ab29f93c572ba49bc6836e987116c0cabd832",
+  "word_count": 571,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/concrete-ai-safety-problems",
+  "last_checked_at": "2026-11-13T05:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:56+00:00",
+  "content_updated_at": "2026-11-13T05:09:56+00:00",
+  "path": "articles/openai/2016/99799942438c5408f574",
+  "feed_published_at": "2016-06-21"
+}

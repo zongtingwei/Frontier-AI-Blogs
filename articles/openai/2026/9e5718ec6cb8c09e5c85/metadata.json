@@ -1,0 +1,46 @@
+{
+  "id": "9e5718ec6cb8c09e5c85",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/axios-allison-murphy",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-27T21:16:17.755Z",
+  "title": "How Axios uses AI to help deliver high-impact local journalism",
+  "published_at": "2026-03-04",
+  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/axios-allison-murphy",
+  "description": "Axios COO Allison Murphy explains how the company uses AI to support local reporters, streamline newsroom workflows, and deliver high-impact local journalism at scale.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "32a6b76526f0006119a5eaa60e6676f0de6950338e77eb6dc8bf45dc10656fbc",
+  "word_count": 1405,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/axios-allison-murphy",
+  "last_checked_at": "2026-11-13T05:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:05+00:00",
+  "content_updated_at": "2026-11-13T05:10:05+00:00",
+  "path": "articles/openai/2026/9e5718ec6cb8c09e5c85",
+  "feed_published_at": "2026-03-04"
+}

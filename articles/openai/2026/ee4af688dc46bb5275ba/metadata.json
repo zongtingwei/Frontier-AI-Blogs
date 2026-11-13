@@ -1,0 +1,49 @@
+{
+  "id": "ee4af688dc46bb5275ba",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-for-self-empowerment",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-14T22:59:36.982Z",
+  "last_attempt_at": "2026-11-13T05:16:42+00:00",
+  "title": "AI for self empowerment",
+  "published_at": "2026-01-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-for-self-empowerment",
+  "description": "How AI can expand human agency by closing the capability overhang—helping people, businesses, and countries unlock real productivity, growth, and opportunity.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "86450a6daefe7dcf6c84fa11023bfde36c3bd30a7d6c5b82b2148aff8d4a458f",
+  "word_count": 700,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-for-self-empowerment",
+  "last_checked_at": "2026-11-13T05:16:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:16+00:00",
+  "content_updated_at": "2026-11-13T05:13:16+00:00",
+  "path": "articles/openai/2026/ee4af688dc46bb5275ba",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

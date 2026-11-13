@@ -1,0 +1,51 @@
+{
+  "id": "b948d6282416b5867139",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2021/framework/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "A Mathematical Framework for Transformer Circuits",
+  "last_attempt_at": "2026-11-13T05:11:05+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2021/framework/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2210.01892",
+    "https://arxiv.org/abs/2212.07677",
+    "https://arxiv.org/abs/2301.05062",
+    "https://arxiv.org/pdf/2002.12327.pdf",
+    "https://arxiv.org/pdf/2211.00593.pdf",
+    "https://arxiv.org/pdf/2211.09169.pdf",
+    "https://github.com/anthropics/PySvelte"
+  ],
+  "language": "en",
+  "content_hash": "1d426becaccb9ad0e4053bcea41e4dfe87431fd04389aa2510f9743ae2211800",
+  "word_count": 18073,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2021/framework/index.html",
+  "last_checked_at": "2026-11-13T05:11:06+00:00",
+  "last_error": null,
+  "etag": "W/\"57bb33c4ba870157d758543357823995\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:13 GMT",
+  "first_archived_at": "2026-11-13T05:11:06+00:00",
+  "content_updated_at": "2026-11-13T05:11:06+00:00",
+  "path": "articles/anthropic/undated/b948d6282416b5867139",
+  "feed_updated_at": "2021-12-22T00:00:00+00:00"
+}

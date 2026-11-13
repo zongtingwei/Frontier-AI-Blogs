@@ -1,0 +1,49 @@
+{
+  "id": "17651570d32a231d57ef",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/compliance-api-security-partners",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:35+00:00",
+  "title": "Claude now works with more security and compliance tools",
+  "published_at": "2026-05-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/compliance-api-security-partners",
+  "description": "Today we're introducing integrations with notable security and compliance tools. Now IT and security teams can govern Claude across our platform and suite of products, the same way they govern other applications in their stack.",
+  "author": null,
+  "resources": [
+    "https://info.varonis.com/hubfs/documentation/varonis-atlas-anthropic-compliance-api-documentation.pdf",
+    "https://www.fortinet.com/content/dam/fortinet/assets/alliances/fortidata-claude-setup-guide.pdf"
+  ],
+  "language": "en",
+  "content_hash": "234f5ff5f5d7278b5a4974da79db228065e94d8378478ab375cde1128f570cc4",
+  "word_count": 466,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/compliance-api-security-partners",
+  "last_checked_at": "2026-11-13T05:04:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:36+00:00",
+  "content_updated_at": "2026-11-13T05:04:36+00:00",
+  "path": "articles/anthropic/2026/17651570d32a231d57ef"
+}

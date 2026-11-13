@@ -1,0 +1,46 @@
+{
+  "id": "173334adab9e503ad3d9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-29T00:25:47.121Z",
+  "title": "Partnership with American Journalism Project to support local news",
+  "published_at": "2023-07-18",
+  "last_attempt_at": "2026-11-13T05:04:33+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news",
+  "description": "A new $5+ million partnership aims to explore ways the development of artificial intelligence (AI) can support a thriving, innovative local news field, and ensure local news organizations shape the future of this emerging technology.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "edae1b81d2d249be117bca0cfa759ffdb4fcbbc1e82c344d13f800146666b573",
+  "word_count": 942,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news",
+  "last_checked_at": "2026-11-13T05:04:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:37+00:00",
+  "content_updated_at": "2026-11-13T05:04:37+00:00",
+  "path": "articles/openai/2023/173334adab9e503ad3d9",
+  "feed_published_at": "2023-07-18"
+}

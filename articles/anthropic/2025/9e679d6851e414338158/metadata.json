@@ -1,0 +1,45 @@
+{
+  "id": "9e679d6851e414338158",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/maryland-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:46.000Z",
+  "last_attempt_at": "2026-11-13T05:10:04+00:00",
+  "title": "The state of Maryland partners with Anthropic to better serve residents",
+  "published_at": "2025-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/maryland-partnership",
+  "description": "Maryland is deploying Claude across state agencies for benefits applications, document processing, and workforce upskilling.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "117cdd174d69ddf483554c5dc5ca09fd8fbc13546faf8b298df0a9c3d9cd048c",
+  "word_count": 381,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/maryland-partnership",
+  "last_checked_at": "2026-11-13T05:10:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:06+00:00",
+  "content_updated_at": "2026-11-13T05:10:06+00:00",
+  "path": "articles/anthropic/2025/9e679d6851e414338158"
+}

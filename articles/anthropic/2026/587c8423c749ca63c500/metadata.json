@@ -1,0 +1,48 @@
+{
+  "id": "587c8423c749ca63c500",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:21+00:00",
+  "title": "Best practices for getting started with Claude Cowork",
+  "published_at": "2026-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork",
+  "description": "When to use Claude Cowork instead of Claude Code or chat, how to decide what workflows to delegate, and concrete steps to get started.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8beeef2e647176fbda31fcdf7c523cd0d20f8075d816a0fb22d8008cebbc7cc2",
+  "word_count": 1992,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting",
+      "workflow",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork",
+  "last_checked_at": "2026-11-13T05:07:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:22+00:00",
+  "content_updated_at": "2026-11-13T05:07:22+00:00",
+  "path": "articles/anthropic/2026/587c8423c749ca63c500"
+}

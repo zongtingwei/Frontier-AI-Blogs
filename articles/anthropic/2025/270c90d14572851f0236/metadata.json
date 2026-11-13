@@ -1,0 +1,46 @@
+{
+  "id": "270c90d14572851f0236",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T05:52:00.000Z",
+  "last_attempt_at": "2026-11-13T05:05:13+00:00",
+  "title": "Enabling Claude Code to work more autonomously",
+  "published_at": "2025-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
+  "description": "Claude Code upgrades include a native VS Code extension, terminal UX updates, and checkpoints for autonomous development.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "fc10199a6a4585fb887348d006d53d3ff822c8a21da68d14d7be2f45c039a493",
+  "word_count": 549,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
+  "last_checked_at": "2026-11-13T05:05:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:15+00:00",
+  "content_updated_at": "2026-11-13T05:05:15+00:00",
+  "path": "articles/anthropic/2025/270c90d14572851f0236"
+}

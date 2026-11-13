@@ -1,0 +1,48 @@
+{
+  "id": "ce943383d65893dfe9ef",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/how-finance-teams-use-codex",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T07:38:46.437Z",
+  "title": "Finance workflows with ChatGPT Work",
+  "published_at": "2026-05-12",
+  "feed_published_at": "2026-05-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:16:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/how-finance-teams-use-codex",
+  "description": "Learn practical ChatGPT Work workflows for reporting, variance analysis, forecasts, monthly reviews, and decision-ready finance deliverables.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-12",
+  "content_hash": "b8a12e5066b824eba7ebe86ecc5b0facf56357d4bb02f759ab854d8dffadb584",
+  "word_count": 219,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/how-finance-teams-use-codex",
+  "last_checked_at": "2026-11-13T05:16:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:03+00:00",
+  "content_updated_at": "2026-11-13T05:16:03+00:00",
+  "path": "articles/openai/2026/ce943383d65893dfe9ef"
+}

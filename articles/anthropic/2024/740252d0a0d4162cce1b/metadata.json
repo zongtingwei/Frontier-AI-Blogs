@@ -1,0 +1,49 @@
+{
+  "id": "740252d0a0d4162cce1b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/updating-our-usage-policy",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:27:06.000Z",
+  "last_attempt_at": "2026-11-13T05:08:26+00:00",
+  "title": "Updating our Usage Policy",
+  "published_at": "2024-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/updating-our-usage-policy",
+  "description": "We're updating the policies that protect our users and ensure our products and services are used responsibly.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "4f00d0c8c9a62ab63a0dbfe56c678dda2e8da716a6e6d4deff0fb3e50397489d",
+  "word_count": 686,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/updating-our-usage-policy",
+  "last_checked_at": "2026-11-13T05:08:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:30+00:00",
+  "content_updated_at": "2026-11-13T05:08:30+00:00",
+  "path": "articles/anthropic/2024/740252d0a0d4162cce1b"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "9a17e7add848af00dc53",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Run long horizon tasks with Codex",
+  "last_attempt_at": "2026-11-13T05:19:42+00:00",
+  "published_at": "2026-02-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
+  "description": "OpenAI Developer Blog",
+  "author": null,
+  "resources": [
+    "https://github.com/derrickchoi-openai/design-desk/blob/main/docs/documentation.md",
+    "https://github.com/derrickchoi-openai/design-desk/blob/main/docs/implement.md",
+    "https://github.com/derrickchoi-openai/design-desk/blob/main/docs/plans.md",
+    "https://github.com/derrickchoi-openai/design-desk/blob/main/docs/prompt.md",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "365800eec2ca64ee62b76d2ccc9cf0cf9ed5e009fb84ce9631e2af6a1812956c",
+  "word_count": 1560,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
+  "last_checked_at": "2026-11-13T05:19:46+00:00",
+  "last_error": null,
+  "etag": "W/\"c2c0a50820c806e8a845c0c2ac8ee80b\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:34:20 GMT",
+  "first_archived_at": "2026-11-13T05:09:56+00:00",
+  "content_updated_at": "2026-11-13T05:09:56+00:00",
+  "path": "articles/openai/2026/9a17e7add848af00dc53",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

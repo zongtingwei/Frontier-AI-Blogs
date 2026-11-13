@@ -1,0 +1,46 @@
+{
+  "id": "1c4bd0f093577da43ced",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/lyft-announcement",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:15:14.000Z",
+  "last_attempt_at": "2026-11-13T05:04:48+00:00",
+  "title": "Lyft to bring Claude to more than 40 million riders and over 1 million drivers",
+  "published_at": "2025-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/lyft-announcement",
+  "description": "Lyft and Anthropic partner to bring Claude to Lyft's platform, where a Claude-powered care assistant has cut resolution time by 87%.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ca232d39c7914fbfad567ec7c4e25a47135d65706143eb4f70e09dc743adb872",
+  "word_count": 471,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/lyft-announcement",
+  "last_checked_at": "2026-11-13T05:04:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:50+00:00",
+  "content_updated_at": "2026-11-13T05:04:50+00:00",
+  "path": "articles/anthropic/2025/1c4bd0f093577da43ced"
+}

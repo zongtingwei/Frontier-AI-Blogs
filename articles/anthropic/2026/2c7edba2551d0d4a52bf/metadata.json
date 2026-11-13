@@ -1,0 +1,50 @@
+{
+  "id": "2c7edba2551d0d4a52bf",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:31.000Z",
+  "last_attempt_at": "2026-11-13T05:05:26+00:00",
+  "title": "Sydney will become Anthropic’s fourth office in Asia-Pacific ",
+  "published_at": "2026-03-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+  "description": "Anthropic is opening a Sydney office, its fourth in Asia-Pacific, and plans to expand compute capacity in Australia.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "9a833b3aa77bfdb4c4f735b73fdc447fe6a343e4d007667a4a6e451beb03f6d0",
+  "word_count": 402,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+  "last_checked_at": "2026-11-13T05:05:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:28+00:00",
+  "content_updated_at": "2026-11-13T05:05:28+00:00",
+  "path": "articles/anthropic/2026/2c7edba2551d0d4a52bf"
+}

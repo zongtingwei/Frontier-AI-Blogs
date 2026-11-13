@@ -1,0 +1,41 @@
+{
+  "id": "7dce3f6a84da4adbbb4a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/epilepsy-foundation-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:49+00:00",
+  "title": "How the Epilepsy Foundation uses Claude across the organization",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/epilepsy-foundation-qa",
+  "description": "Epilepsy Foundation CTO David-Alexandre Jost shares how to ground AI in vetted content. Read the case study to see how they use Claude for Nonprofits. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "429130de5100938db7edf55c74c78aae1d00281b2cb0aa4f8d156447ac7bfd31",
+  "word_count": 1377,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/epilepsy-foundation-qa",
+  "last_checked_at": "2026-11-13T05:08:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:50+00:00",
+  "content_updated_at": "2026-11-13T05:08:50+00:00",
+  "path": "articles/anthropic/undated/7dce3f6a84da4adbbb4a"
+}

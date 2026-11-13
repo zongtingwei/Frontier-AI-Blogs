@@ -1,0 +1,49 @@
+{
+  "id": "e99a5c1697baa07d9618",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:13:00+00:00",
+  "title": "Constitutional AI: Harmlessness from AI feedback",
+  "published_at": "2022-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback",
+  "description": "Constitutional AI trains a harmless but non-evasive assistant through self-critique and RL from AI feedback, with far fewer human labels.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.08073",
+    "https://assets.claude.com/7512771452629584566b6303311496c262da1006.pdf"
+  ],
+  "language": "en",
+  "content_hash": "5fa88753f3dd5c1b0985264f71ea35a55bcedd3903f74b39a816033110d24e30",
+  "word_count": 216,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback",
+  "last_checked_at": "2026-11-13T05:13:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:00+00:00",
+  "content_updated_at": "2026-11-13T05:13:00+00:00",
+  "path": "articles/anthropic/2022/e99a5c1697baa07d9618"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "5024bf14d50b96ce858a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/superposition-memorization-and-double-descent",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:06:58+00:00",
+  "title": "Superposition, memorization, and double descent",
+  "published_at": "2023-01-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/superposition-memorization-and-double-descent",
+  "description": "Toy models show networks store data points in superposition when data is scarce, switching to generalizable features as data grows.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "65706d42fd48176c29b1c642431c90dd54f914f25ecd3df65e484b35608e059c",
+  "word_count": 328,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/superposition-memorization-and-double-descent",
+  "last_checked_at": "2026-11-13T05:06:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:59+00:00",
+  "content_updated_at": "2026-11-13T05:06:59+00:00",
+  "path": "articles/anthropic/2023/5024bf14d50b96ce858a"
+}

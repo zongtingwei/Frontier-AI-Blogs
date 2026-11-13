@@ -1,0 +1,68 @@
+{
+  "id": "15823ae5556ea01d28f4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-the-codex-app",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:19.426Z",
+  "title": "Introducing the Codex app",
+  "published_at": "2026-02-02",
+  "last_attempt_at": "2026-11-13T05:04:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-the-codex-app",
+  "description": "Introducing the Codex app for macOS—a command center for AI coding and software development with multiple agents, parallel workflows, and long-running tasks.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/codex",
+    "https://github.com/openai/skills",
+    "https://github.com/openai/skills/blob/main/skills/.curated/cloudflare-deploy/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/develop-web-game/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/doc/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/imagegen/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/linear/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/netlify-deploy/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/openai-docs/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/render-deploy/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/spreadsheet/SKILL.md",
+    "https://github.com/openai/skills/blob/main/skills/.curated/vercel-deploy/SKILL.md"
+  ],
+  "language": "en-US",
+  "content_hash": "39b26c81f58f8629a13714b17b31c24e1672413144af35770220b8d533c779b8",
+  "word_count": 1573,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-the-codex-app",
+  "last_checked_at": "2026-11-13T05:04:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:32+00:00",
+  "content_updated_at": "2026-11-13T05:04:32+00:00",
+  "path": "articles/openai/2026/15823ae5556ea01d28f4",
+  "feed_published_at": "2026-02-02"
+}

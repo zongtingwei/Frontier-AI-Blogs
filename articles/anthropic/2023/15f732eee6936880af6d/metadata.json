@@ -1,0 +1,39 @@
+{
+  "id": "15f732eee6936880af6d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/distributed-representations-composition-superposition",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
+  "last_attempt_at": "2026-11-13T05:04:31+00:00",
+  "title": "Distributed representations: Composition & superposition",
+  "published_at": "2023-05-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/distributed-representations-composition-superposition",
+  "description": "\"Distributed representation\" conflates two distinct ideas, composition and superposition, with very different generalization properties.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "2f6f3dbb6b801ddaf4012a0d2196d12be3fa0d4887107d38f6b8bdc034c3405c",
+  "word_count": 288,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/distributed-representations-composition-superposition",
+  "last_checked_at": "2026-11-13T05:04:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:32+00:00",
+  "content_updated_at": "2026-11-13T05:04:32+00:00",
+  "path": "articles/anthropic/2023/15f732eee6936880af6d"
+}

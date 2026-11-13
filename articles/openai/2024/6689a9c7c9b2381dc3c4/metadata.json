@@ -1,0 +1,53 @@
+{
+  "id": "6689a9c7c9b2381dc3c4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-03T09:29:21.934Z",
+  "title": "Democratic inputs to AI grant program: lessons learned and implementation plans",
+  "published_at": "2024-01-16",
+  "last_attempt_at": "2026-11-13T05:07:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
+  "description": "We funded 10 teams from around the world to design ideas and tools to collectively govern AI. We summarize the innovations, outline our learnings, and call for researchers and engineers to join us as we continue this work.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2306.11932",
+    "https://github.com/openai",
+    "https://github.com/openai/democratic-inputs/tree/main"
+  ],
+  "language": "en-US",
+  "content_hash": "6a18b7b59f650e0bf82274a7744f4f8cbb7589db13cc40984fafa8765494d429",
+  "word_count": 1516,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
+  "last_checked_at": "2026-11-13T05:07:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:58+00:00",
+  "content_updated_at": "2026-11-13T05:07:58+00:00",
+  "path": "articles/openai/2024/6689a9c7c9b2381dc3c4",
+  "feed_published_at": "2024-01-16"
+}

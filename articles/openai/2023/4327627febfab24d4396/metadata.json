@@ -1,0 +1,52 @@
+{
+  "id": "4327627febfab24d4396",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T14:45:31.091Z",
+  "last_attempt_at": "2026-11-13T05:19:19+00:00",
+  "title": "Questions for the Record",
+  "published_at": "2023-06-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record",
+  "description": "The following are the Questions for the Record following Sam Altman's testimony before the U.S. Senate Committee on the Judiciary (Subcommittee on Privacy, Technology, & the Law).",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2005.00341",
+    "https://github.com/openai",
+    "https://github.com/openai/jukebox"
+  ],
+  "language": "en-US",
+  "content_hash": "123a54de9290f1ad3665f074ca4b5603dbc10f2511edc3147ba3bf128a2956ef",
+  "word_count": 4274,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record",
+  "last_checked_at": "2026-11-13T05:19:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:30+00:00",
+  "content_updated_at": "2026-11-13T05:06:30+00:00",
+  "path": "articles/openai/2023/4327627febfab24d4396",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

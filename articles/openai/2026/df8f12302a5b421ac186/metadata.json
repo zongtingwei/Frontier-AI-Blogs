@@ -1,0 +1,52 @@
+{
+  "id": "df8f12302a5b421ac186",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:53:03.632Z",
+  "title": "Offering Zero Data Retention for frontier models",
+  "published_at": "2026-08-19",
+  "last_attempt_at": "2026-11-13T05:12:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+  "description": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "15f88ac97490f1fc5f5dc643e5e8b26d14fa4faf0036165181de54e2f8da2533",
+  "word_count": 793,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:37+00:00",
+  "content_updated_at": "2026-11-13T05:12:37+00:00",
+  "path": "articles/openai/2026/df8f12302a5b421ac186",
+  "feed_published_at": "2026-08-19"
+}

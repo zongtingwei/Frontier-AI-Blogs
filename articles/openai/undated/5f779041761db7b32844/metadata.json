@@ -1,0 +1,39 @@
+{
+  "id": "5f779041761db7b32844",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T04:09:25.619Z",
+  "last_attempt_at": "2026-11-13T05:17:42+00:00",
+  "last_error": null,
+  "path": "articles/openai/undated/5f779041761db7b32844",
+  "title": "Download the ChatGPT Work guide for finance teams",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams",
+  "description": "See how OpenAI’s Finance team uses ChatGPT Work to trace changes across board materials and keep close reviews current.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a12a5d3434796b374798adaec3b6bd997e95829b18a1b87205d5c47544a79f1a",
+  "word_count": 46,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams",
+  "last_checked_at": "2026-11-13T05:17:45+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:45+00:00",
+  "content_updated_at": "2026-11-13T05:17:45+00:00"
+}

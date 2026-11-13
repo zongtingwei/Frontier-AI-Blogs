@@ -1,0 +1,50 @@
+{
+  "id": "018fb3abd44d6fe71e6b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/many-shot-jailbreaking",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T16:52:55.000Z",
+  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "title": "Many-shot jailbreaking",
+  "published_at": "2024-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
+  "description": "A long-context jailbreak that overrides safety training with hundreds of faux dialogues, and the mitigations that reduce its effectiveness.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2305.14965",
+    "https://arxiv.org/abs/2310.06387",
+    "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf",
+    "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf"
+  ],
+  "language": "en",
+  "content_hash": "73ece3665054246083be305bbc87bf3c57577d18175d5f167c77e24e0411bc46",
+  "word_count": 1412,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
+  "last_checked_at": "2026-11-13T05:03:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:42+00:00",
+  "content_updated_at": "2026-11-13T05:03:42+00:00",
+  "path": "articles/anthropic/2024/018fb3abd44d6fe71e6b"
+}

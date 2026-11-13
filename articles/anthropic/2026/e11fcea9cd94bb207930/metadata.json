@@ -1,0 +1,67 @@
+{
+  "id": "e11fcea9cd94bb207930",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:12:47.000Z",
+  "last_attempt_at": "2026-11-13T05:12:40+00:00",
+  "title": "Claude Fable 5 and Claude Mythos 5",
+  "published_at": "2026-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+  "description": "Today we’re launching Claude Fable 5: a Mythos-class model that we’ve made safe for general use.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf"
+  ],
+  "language": "en",
+  "content_hash": "af89dd9b4816ee2d5bb7b31dde206662bdbc9a2fdf7a941bcfe17588b33cb895",
+  "word_count": 2894,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "meeting",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "protein",
+      "genomics",
+      "single-cell",
+      "life sciences",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+  "last_checked_at": "2026-11-13T05:12:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:41+00:00",
+  "content_updated_at": "2026-11-13T05:12:41+00:00",
+  "path": "articles/anthropic/2026/e11fcea9cd94bb207930"
+}

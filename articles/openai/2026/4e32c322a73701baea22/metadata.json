@@ -1,0 +1,47 @@
+{
+  "id": "4e32c322a73701baea22",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/japan-teen-safety-blueprint",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-19T21:40:16.230Z",
+  "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
+  "published_at": "2026-03-17",
+  "last_attempt_at": "2026-11-13T05:06:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/japan-teen-safety-blueprint",
+  "description": "OpenAI Japan announces the Japan Teen Safety Blueprint, introducing stronger age protections, parental controls, and well-being safeguards for teens using generative AI.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/openai-teen-safety-blueprint-japan-en.pdf",
+    "https://cdn.openai.com/pdf/openai-teen-safety-blueprint-japan-jp.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bdfc0bf02a84f36aaa717edbd97644a5f34ba79593863916f2659353533457e9",
+  "word_count": 566,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/japan-teen-safety-blueprint",
+  "last_checked_at": "2026-11-13T05:06:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:57+00:00",
+  "content_updated_at": "2026-11-13T05:06:57+00:00",
+  "path": "articles/openai/2026/4e32c322a73701baea22",
+  "feed_published_at": "2026-03-17"
+}

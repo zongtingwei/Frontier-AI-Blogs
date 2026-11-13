@@ -1,0 +1,52 @@
+{
+  "id": "8504921d9f488d5397e7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/collective-alignment-aug-2025-updates",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-19T07:57:39.411Z",
+  "title": "Collective alignment: public input on our Model Spec",
+  "published_at": "2025-08-27",
+  "last_attempt_at": "2026-11-13T05:09:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/collective-alignment-aug-2025-updates",
+  "description": "OpenAI surveyed over 1,000 people worldwide on how AI should behave and compared their views to our Model Spec. Learn how collective alignment is shaping AI defaults to better reflect diverse human values and perspectives.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/openai/collective-alignment-1"
+  ],
+  "language": "en-US",
+  "content_hash": "1c86866e0282b14c00fdf08ddce356910becbe750cfeb1f83e8230bfd9bd9a55",
+  "word_count": 2474,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/collective-alignment-aug-2025-updates",
+  "last_checked_at": "2026-11-13T05:09:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:07+00:00",
+  "content_updated_at": "2026-11-13T05:09:07+00:00",
+  "path": "articles/openai/2025/8504921d9f488d5397e7",
+  "feed_published_at": "2025-08-27"
+}

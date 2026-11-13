@@ -1,0 +1,53 @@
+{
+  "id": "ed500889a8ff2381f73b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:24:03.000Z",
+  "last_attempt_at": "2026-11-13T05:13:10+00:00",
+  "title": "Challenges in red teaming AI systems",
+  "published_at": "2024-06-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
+  "description": "In this post we detail insights from a sample of red teaming approaches that we’ve used to test our AI systems. Through this practice, we’ve begun to gather empirical data about the appropriate tool to reach for in a given situation, and the associated benefits and challenges with each approach. We hope this post is helpful for other companies trying to red team their AI systems, policymakers curious about how red teaming works in practice, and organizations that want to red team AI technology.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf"
+  ],
+  "language": "en",
+  "content_hash": "da8b1e085850fb18d5731a4450c3658b15ef25d8a4003d45bffc6628e99a24c0",
+  "word_count": 2029,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
+  "last_checked_at": "2026-11-13T05:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:11+00:00",
+  "content_updated_at": "2026-11-13T05:13:11+00:00",
+  "path": "articles/anthropic/2024/ed500889a8ff2381f73b"
+}

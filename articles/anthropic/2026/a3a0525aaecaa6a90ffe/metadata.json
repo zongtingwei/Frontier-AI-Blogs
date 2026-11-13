@@ -1,0 +1,61 @@
+{
+  "id": "a3a0525aaecaa6a90ffe",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/sleight-bench",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "SLEIGHT-Bench: Finding Blind Spots in AI Monitors",
+  "last_attempt_at": "2026-11-13T05:16:33+00:00",
+  "published_at": "2026-05-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/sleight-bench",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://alignment.anthropic.com/2025/sabotage-risk-report/",
+    "https://arxiv.org/abs/2506.15740",
+    "https://arxiv.org/abs/2512.15688",
+    "https://arxiv.org/abs/2601.04603",
+    "https://arxiv.org/abs/2604.15384",
+    "https://arxiv.org/abs/2605.16626",
+    "https://github.com/UKGovernmentBEIS/control-arena",
+    "https://github.com/safety-research/sleight-bench",
+    "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf"
+  ],
+  "language": "en",
+  "content_hash": "72ec16886a4ce4bdcb22853ffbac3fe6173d4420fd16bb39ff1779b94677c732",
+  "word_count": 2206,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/sleight-bench",
+  "last_checked_at": "2026-11-13T05:16:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:18+00:00",
+  "content_updated_at": "2026-11-13T05:10:18+00:00",
+  "path": "articles/anthropic/2026/a3a0525aaecaa6a90ffe",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

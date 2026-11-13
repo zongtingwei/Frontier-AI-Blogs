@@ -1,0 +1,39 @@
+{
+  "id": "85771c0fe867964da36e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/creating-with-sora-safely",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:32.527Z",
+  "title": "Creating with Sora safely",
+  "published_at": "2026-03-23",
+  "last_attempt_at": "2026-11-13T05:09:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/creating-with-sora-safely",
+  "description": "To address the novel safety challenges posed by a state-of-the-art video model as well as a new social creation platform, we’ve built Sora 2 and the Sora app with safety at the foundation. Our approach is anchored in concrete protections.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "11c72ef04fe99bd8ef14dec3d76585c8dba38317318f74e017267f25328f893a",
+  "word_count": 773,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/creating-with-sora-safely",
+  "last_checked_at": "2026-11-13T05:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:10+00:00",
+  "content_updated_at": "2026-11-13T05:09:10+00:00",
+  "path": "articles/openai/2026/85771c0fe867964da36e",
+  "feed_published_at": "2026-03-23"
+}

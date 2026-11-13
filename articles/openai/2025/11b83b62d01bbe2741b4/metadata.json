@@ -1,0 +1,40 @@
+{
+  "id": "11b83b62d01bbe2741b4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/people-first-ai-fund",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:35.694Z",
+  "title": "A People-First AI Fund: $50M to support nonprofits",
+  "published_at": "2025-09-08",
+  "last_attempt_at": "2026-11-13T05:04:22+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/people-first-ai-fund",
+  "description": "Applications are now open for OpenAI’s People-First AI Fund, a $50M initiative supporting U.S. nonprofits advancing education, community innovation, and economic opportunity. Apply by October 8, 2025, for unrestricted grants that help communities shape AI for the public good.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6d5832c6e6a2e8b644214521b872d5b0b14f2a0ceee7c04a0e5e9807839be82f",
+  "word_count": 987,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/people-first-ai-fund",
+  "last_checked_at": "2026-11-13T05:04:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:26+00:00",
+  "content_updated_at": "2026-11-13T05:04:26+00:00",
+  "path": "articles/openai/2025/11b83b62d01bbe2741b4",
+  "feed_published_at": "2025-09-08"
+}

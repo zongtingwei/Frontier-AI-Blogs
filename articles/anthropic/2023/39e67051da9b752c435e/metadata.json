@@ -1,0 +1,47 @@
+{
+  "id": "39e67051da9b752c435e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:06:06+00:00",
+  "title": "Measuring faithfulness in Chain-of-Thought reasoning",
+  "published_at": "2023-07-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
+  "description": "Does chain-of-thought reasoning reflect a model's actual decision process? We find faithfulness varies by task and declines in larger models.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf"
+  ],
+  "language": "en",
+  "content_hash": "8acc0bef267ebe4ae3530279150b6fb2fdfd394ff34e910ac6398c57fff325ca",
+  "word_count": 167,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
+  "last_checked_at": "2026-11-13T05:06:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:07+00:00",
+  "content_updated_at": "2026-11-13T05:06:07+00:00",
+  "path": "articles/anthropic/2023/39e67051da9b752c435e"
+}

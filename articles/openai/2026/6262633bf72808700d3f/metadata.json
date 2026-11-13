@@ -1,0 +1,49 @@
+{
+  "id": "6262633bf72808700d3f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/signals/research/2026q1-update",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-28T03:33:43.818Z",
+  "title": "How ChatGPT adoption broadened in early 2026",
+  "published_at": "2026-05-11",
+  "feed_published_at": "2026-05-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/signals/research/2026q1-update",
+  "description": "ChatGPT adoption surged in Q1 2026, with fastest growth among users over 35 and more balanced gender usage, signaling broader mainstream AI adoption.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-11",
+  "content_hash": "f2a6dff83176487bed2c4ab0b1cab4369a52e9f32c8f37e073e3ec91b78549f8",
+  "word_count": 478,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/signals/research/2026q1-update",
+  "last_checked_at": "2026-11-13T05:15:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:29+00:00",
+  "content_updated_at": "2026-11-13T05:15:29+00:00",
+  "path": "articles/openai/2026/6262633bf72808700d3f"
+}

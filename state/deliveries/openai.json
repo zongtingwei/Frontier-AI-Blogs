@@ -1,0 +1,105 @@
+{
+  "publisher": "openai",
+  "items": [
+    {
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "5f721228af3682c2417b",
+      "content_hash": "59682842d78392e0701d19e4a7f5f201ebc2cefd59fb630069a6a5471116285d",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "64ddfb139fec8a1cb459",
+      "content_hash": "73721cc390f1a6f09755e19c0fa6594377d0e30f584b3108271124505bfff084",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "32165ee6af8945a5bd83",
+      "content_hash": "cd522a651efa6666a2bbb82c7dbb7c3fbefbe0406457506dcd811e4cf7b53fef",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "f3fc54cd1d78c100d666",
+      "content_hash": "3f13b9e9813e7d071b56753ce843a9aed11cb1f3c62ff886135786ef5a554e8e",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "991ad48e8559b2fefa9f",
+      "content_hash": "3f218e15e44be182e43c0a15019ca6b5b9ff473afe814d5910db48b5f8f6cb65",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/introducing-images-2-6",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "295354ff422b0d4db922",
+      "content_hash": "553040cdf2dd2a858edca1e5887690e5988a7ffcd1b98844a50227352944b17a",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "25493a43cba550c7fe81",
+      "content_hash": "321cdb0239ab8f6c6ee289588552b1f1120c16a58a3398261fe5fb490a01916e",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/control-room",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "952d2516af2e905436ad",
+      "content_hash": "907951e42f8ea913a00f83b8e201ad66346e12b12341e97062cb3b856f5d5868",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "0f01adb2acab0a67ba71",
+      "content_hash": "1e875bc4e35dc9bc612d41e2e0816c2a81fba8fc73b1f61d4e45c4172798228d",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+      "delivered_at": "2026-11-13T04:33:18.000Z",
+      "thread_id": "01a1d0bb-2d3f-7e12-b51f-f6063d91519a",
+      "origin": "existing_thread_history",
+      "article_id": "35e334c198740f741663",
+      "content_hash": "80b8505481a28ab225cab89aa331db721c217fb976cee4d011648b32a285e0a9",
+      "hash_assigned_at": "2026-11-13T05:17:11+00:00",
+      "hash_basis": "current_archive_at_history_import"
+    }
+  ]
+}

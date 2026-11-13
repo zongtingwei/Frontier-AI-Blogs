@@ -1,0 +1,47 @@
+{
+  "id": "674c86d905c0f32e3408",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/expectations-for-the-future",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
+  "title": "Working at the frontier shapes expectations for the future",
+  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "published_at": "2026-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/expectations-for-the-future",
+  "description": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "a17335a1f77830c4b2399e697d572a578e703fef7c93d5527bc7fb8c5701516f",
+  "word_count": 547,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/expectations-for-the-future",
+  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:59+00:00",
+  "content_updated_at": "2026-11-13T05:07:59+00:00",
+  "path": "articles/anthropic/2026/674c86d905c0f32e3408"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "483ab5238e88e5787fa2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/attack-surface-reduction",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:13.000Z",
+  "title": "Using Claude to reduce the attack surface of code",
+  "last_attempt_at": "2026-11-13T05:06:40+00:00",
+  "published_at": "2026-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/attack-surface-reduction",
+  "description": "Automated attack surface analysis and reduction can meaningfully improve the security of deployed software in the near term. In this post, we preview data we’ve collected from applying attack surface reduction techniques to large open-source codebases using Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "dc4b1a90f0cb5364b6afd618d7187ba2dd7f7dd47a68210078681f976c7bc140",
+  "word_count": 2558,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/attack-surface-reduction",
+  "last_checked_at": "2026-11-13T05:06:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:41+00:00",
+  "content_updated_at": "2026-11-13T05:06:41+00:00",
+  "path": "articles/anthropic/2026/483ab5238e88e5787fa2"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "6f8368ac763b73731923",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/builders-guide-to-gpt-5-6",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/applied-ai/",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-06T16:31:23.042Z",
+  "title": "The builder’s guide to GPT‑5.6",
+  "published_at": "2026-08-13",
+  "last_attempt_at": "2026-11-13T05:08:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/builders-guide-to-gpt-5-6",
+  "description": "Learn how startups use GPT-5.6 to build faster, more cost-efficient AI agents with smarter model selection and new Responses API capabilities.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e763dbbecae6247630469933de60f4de550cad3e6f5c9ced6424e2a164dfcc14",
+  "word_count": 1078,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/builders-guide-to-gpt-5-6",
+  "last_checked_at": "2026-11-13T05:08:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:20+00:00",
+  "content_updated_at": "2026-11-13T05:08:20+00:00",
+  "path": "articles/openai/2026/6f8368ac763b73731923",
+  "feed_published_at": "2026-08-13"
+}

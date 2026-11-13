@@ -1,0 +1,57 @@
+{
+  "id": "b074ccdb2d9ec0277b65",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-chatgpt-agent",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:27.503Z",
+  "title": "Introducing ChatGPT agent: bridging research and action",
+  "published_at": "2025-07-17",
+  "last_attempt_at": "2026-11-13T05:10:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-chatgpt-agent",
+  "description": "Introducing ChatGPT agent: it thinks and acts, using tools to complete tasks like research, bookings, and slideshows—all with your guidance.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2409.07703",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "dc380359c2469126d659a497636fe7ae418bad33ef543ce5441baa0727413d14",
+  "word_count": 3134,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "meeting",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-chatgpt-agent",
+  "last_checked_at": "2026-11-13T05:10:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:47+00:00",
+  "content_updated_at": "2026-11-13T05:10:47+00:00",
+  "path": "articles/openai/2025/b074ccdb2d9ec0277b65",
+  "feed_published_at": "2025-07-17"
+}

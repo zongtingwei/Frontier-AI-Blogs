@@ -1,0 +1,49 @@
+{
+  "id": "74a1133b943fa13ba5aa",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/hume",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:29+00:00",
+  "title": "Hume AI creates emotionally intelligent voice interactions with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/hume",
+  "description": "Hume powered 2M+ minutes of AI voice conversations. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "03b68f65797e52398a6879dcd1e85d2e2feced539a259bfa4abeb54c142245b7",
+  "word_count": 951,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/hume",
+  "last_checked_at": "2026-11-13T05:08:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:30+00:00",
+  "content_updated_at": "2026-11-13T05:08:30+00:00",
+  "path": "articles/anthropic/undated/74a1133b943fa13ba5aa"
+}

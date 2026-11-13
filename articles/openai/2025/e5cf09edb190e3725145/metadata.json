@@ -1,0 +1,53 @@
+{
+  "id": "e5cf09edb190e3725145",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/security-on-the-path-to-agi",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-10-21T05:55:05.769Z",
+  "title": "Security on the Path to AGI",
+  "published_at": "2025-03-26",
+  "last_attempt_at": "2026-11-13T05:12:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/security-on-the-path-to-agi",
+  "description": "At OpenAI, we proactively adapt, including by building comprehensive security measures directly into our infrastructure and models. ",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "04df645423963f79e0207db614c11c41e2f0c7664d389d93881f2637c41ad2c8",
+  "word_count": 1119,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/security-on-the-path-to-agi",
+  "last_checked_at": "2026-11-13T05:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:52+00:00",
+  "content_updated_at": "2026-11-13T05:12:52+00:00",
+  "path": "articles/openai/2025/e5cf09edb190e3725145",
+  "feed_published_at": "2025-03-26"
+}

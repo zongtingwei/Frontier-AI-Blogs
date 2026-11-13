@@ -1,0 +1,62 @@
+{
+  "id": "1cb94724584b23b1a330",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-4-1",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:07:16.357Z",
+  "title": "Introducing GPT‑4.1 in the API",
+  "published_at": "2025-04-14",
+  "last_attempt_at": "2026-11-13T05:04:50+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4-1",
+  "description": "Introducing GPT-4.1 in the API—a new family of models with across-the-board improvements, including major gains in coding, instruction following, and long-context understanding. We’re also releasing our first nano model. Available to developers worldwide starting today.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2311.07911",
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/openai/graphwalks",
+    "https://huggingface.co/datasets/openai/mrcr"
+  ],
+  "language": "en-US",
+  "content_hash": "441bdcb449e549b70790f616b88956362dd36eb9acd267ded6546970649d92ef",
+  "word_count": 4371,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "protein"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4-1",
+  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "path": "articles/openai/2025/1cb94724584b23b1a330",
+  "feed_published_at": "2025-04-14"
+}

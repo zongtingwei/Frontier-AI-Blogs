@@ -1,0 +1,60 @@
+{
+  "id": "ba0e40128dd7dd150df2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/ai-adoption/",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:11:43.247Z",
+  "title": "The five AI value models driving business reinvention",
+  "published_at": "2026-03-05",
+  "last_attempt_at": "2026-11-13T05:15:57+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/ba0e40128dd7dd150df2",
+  "feed_published_at": "2026-03-05",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
+  "description": "Five AI value models show how leaders can sequence AI from workforce fluency to process reinvention and build durable business advantage.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-03-05",
+  "content_hash": "5569c025bb4e4bfcfe2603af8ff53960782026fcf540ca8c3aca84300710da26",
+  "word_count": 1596,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
+  "last_checked_at": "2026-11-13T05:16:00+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:00+00:00",
+  "content_updated_at": "2026-11-13T05:16:00+00:00"
+}

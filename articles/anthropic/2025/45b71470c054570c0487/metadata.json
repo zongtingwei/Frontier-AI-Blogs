@@ -1,0 +1,47 @@
+{
+  "id": "45b71470c054570c0487",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/using-claude-md-files",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:34+00:00",
+  "title": "Using CLAUDE.md files: Customizing Claude Code for your codebase",
+  "published_at": "2025-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/using-claude-md-files",
+  "description": "Learn how to use CLAUDE.md files to give Claude Code persistent context about your project structure, coding standards, and workflows.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ef552e99af8d8bbaef92514863b0422cd4752ffb6457f475e95f2f6dce9eb1b2",
+  "word_count": 2304,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/using-claude-md-files",
+  "last_checked_at": "2026-11-13T05:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:36+00:00",
+  "content_updated_at": "2026-11-13T05:06:36+00:00",
+  "path": "articles/anthropic/2025/45b71470c054570c0487"
+}

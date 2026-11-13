@@ -1,0 +1,55 @@
+{
+  "id": "8c9814261eb64ba22842",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/teaching-claude-why",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Teaching Claude Why",
+  "last_attempt_at": "2026-11-13T05:16:28+00:00",
+  "published_at": "2026-05-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/teaching-claude-why",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+    "https://alignment.anthropic.com/2026/psm/",
+    "https://arxiv.org/abs/2510.17941",
+    "https://arxiv.org/abs/2601.10387",
+    "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+  ],
+  "language": "en",
+  "content_hash": "161d8b4e724cdb6ad6227fe899e165d70e6628beeb6f2176376fde9b0d303a37",
+  "word_count": 11335,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "post-training",
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/teaching-claude-why",
+  "last_checked_at": "2026-11-13T05:16:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:25+00:00",
+  "content_updated_at": "2026-11-13T05:09:25+00:00",
+  "path": "articles/anthropic/2026/8c9814261eb64ba22842",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

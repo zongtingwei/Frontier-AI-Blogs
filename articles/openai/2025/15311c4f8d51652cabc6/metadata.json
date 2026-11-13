@@ -1,0 +1,45 @@
+{
+  "id": "15311c4f8d51652cabc6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/wix",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:47:52.943Z",
+  "title": "Wix helps anyone create fully functional websites in minutes with GPT‑4o",
+  "published_at": "2025-05-29",
+  "last_attempt_at": "2026-11-13T05:04:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/wix",
+  "description": "Wix’s AI Website Builder, powered by OpenAI, lets anyone create a full website in minutes—just by describing their idea in a conversation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "90680dc4a62fc718aec497560955f48458c4831268f44a7dfe219e23db3b0f2b",
+  "word_count": 882,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/wix",
+  "last_checked_at": "2026-11-13T05:04:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:31+00:00",
+  "content_updated_at": "2026-11-13T05:04:31+00:00",
+  "path": "articles/openai/2025/15311c4f8d51652cabc6",
+  "feed_published_at": "2025-05-29"
+}

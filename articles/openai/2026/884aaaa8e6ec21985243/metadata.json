@@ -1,0 +1,58 @@
+{
+  "id": "884aaaa8e6ec21985243",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/search-and-deep-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-02T01:59:12.233Z",
+  "title": "Research with ChatGPT",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/search-and-deep-research",
+  "description": "Learn how to research with ChatGPT using search and deep research to find up-to-date information, analyze sources, and generate structured insights.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "f80d237c4134a08f65f5fb7e6728e81aa1f3da597539615e2f7bf99f2e5a7ba9",
+  "word_count": 760,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/search-and-deep-research",
+  "last_checked_at": "2026-11-13T05:15:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:39+00:00",
+  "content_updated_at": "2026-11-13T05:15:39+00:00",
+  "path": "articles/openai/2026/884aaaa8e6ec21985243"
+}

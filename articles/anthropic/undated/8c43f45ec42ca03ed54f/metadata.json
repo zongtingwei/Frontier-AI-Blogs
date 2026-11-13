@@ -1,0 +1,42 @@
+{
+  "id": "8c43f45ec42ca03ed54f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:24+00:00",
+  "title": "The 2026 State of AI Agents Report",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report",
+  "description": "Survey of 500+ technical leaders on how enterprises deploy AI agents: adoption rates, top use cases, ROI, barriers, and 2026 plans, plus customer stories.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/f16be510381799bc0bcd3a2c18957d2e6e0b78da.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "dbbe19f92a52968998efb9a51b7d78b1e48f7f71a83ce03a37d62946b0e42dd0",
+  "word_count": 124,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report",
+  "last_checked_at": "2026-11-13T05:09:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:25+00:00",
+  "content_updated_at": "2026-11-13T05:09:25+00:00",
+  "path": "articles/anthropic/undated/8c43f45ec42ca03ed54f"
+}

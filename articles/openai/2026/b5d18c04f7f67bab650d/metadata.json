@@ -1,0 +1,47 @@
+{
+  "id": "b5d18c04f7f67bab650d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-available-at-fedramp-moderate",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:46.205Z",
+  "title": "OpenAI available at FedRAMP Moderate",
+  "published_at": "2026-04-27",
+  "last_attempt_at": "2026-11-13T05:10:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-available-at-fedramp-moderate",
+  "description": "OpenAI is available at FedRAMP Moderate authorization for ChatGPT Enterprise and the OpenAI API, enabling secure AI adoption for U.S. federal agencies.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b109710d00f07577c8dabcdda1dfc0519a4e0d50c6dd2fae3bfd05bc63eb1305",
+  "word_count": 544,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "knowledge work",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-available-at-fedramp-moderate",
+  "last_checked_at": "2026-11-13T05:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:59+00:00",
+  "content_updated_at": "2026-11-13T05:10:59+00:00",
+  "path": "articles/openai/2026/b5d18c04f7f67bab650d",
+  "feed_published_at": "2026-04-27"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2bd8707fdab8226a9f67",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/cyber-verification-program",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:06:10.000Z",
+  "title": "Expanding the Cyber Verification Program",
+  "last_attempt_at": "2026-11-13T05:05:26+00:00",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/cyber-verification-program",
+  "description": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "74c09ed3a7877d01d02d6404f8a3b17eeec10f0b9e45cfc3e86ddad2801de0db",
+  "word_count": 1326,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/cyber-verification-program",
+  "last_checked_at": "2026-11-13T05:05:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:27+00:00",
+  "content_updated_at": "2026-11-13T05:05:27+00:00",
+  "path": "articles/anthropic/2026/2bd8707fdab8226a9f67"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2b984154b0adb8c89d92",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/tidio",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:25+00:00",
+  "title": "Tidio automates customer support at scale with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/tidio",
+  "description": "Tidio automates 71% of its customer support. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "3805c1dae068cb934feb6f265df12752d9e53a949a05960f8b12bf5815934241",
+  "word_count": 839,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/tidio",
+  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:26+00:00",
+  "content_updated_at": "2026-11-13T05:05:26+00:00",
+  "path": "articles/anthropic/undated/2b984154b0adb8c89d92"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "32d654a60eb0624662af",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/learning-concepts-with-energy-functions",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T14:05:20.998Z",
+  "title": "Learning concepts with energy functions",
+  "published_at": "2018-11-07",
+  "last_attempt_at": "2026-11-13T05:05:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/learning-concepts-with-energy-functions",
+  "description": "We’ve developed an energy-based model that can quickly learn to identify and generate instances of concepts, such as near, above, between, closest, and furthest, expressed as sets of 2d points. Our model learns these concepts after only five demonstrations. We also show cross-domain transfer: we use concepts learned in a 2d particle environment to solve tasks on a 3-dimensional physics-based robot.",
+  "author": null,
+  "resources": [
+    "http://yann.lecun.com/exdb/publis/pdf/lecun-06.pdf",
+    "https://arxiv.org/abs/1606.05908",
+    "https://arxiv.org/abs/1706.01427",
+    "https://arxiv.org/abs/1708.06008",
+    "https://arxiv.org/abs/1811.02486",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7c9df53093015f5f1ce47fde8eaee519db636fe5e662eb6e982c32a2db18cbf9",
+  "word_count": 1049,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/learning-concepts-with-energy-functions",
+  "last_checked_at": "2026-11-13T05:05:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:47+00:00",
+  "content_updated_at": "2026-11-13T05:05:47+00:00",
+  "path": "articles/openai/2018/32d654a60eb0624662af",
+  "feed_published_at": "2018-11-07"
+}

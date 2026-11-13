@@ -1,0 +1,52 @@
+{
+  "id": "e9dd1299e96b817842af",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/unsupervised-elicitation",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Unsupervised Elicitation",
+  "last_attempt_at": "2026-11-13T05:16:41+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/unsupervised-elicitation",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2001.07676",
+    "https://arxiv.org/abs/2212.03827",
+    "https://arxiv.org/abs/2505.15134",
+    "https://arxiv.org/abs/2505.19590",
+    "https://arxiv.org/pdf/2506.10139",
+    "https://github.com/Jiaxin-Wen/Unsupervised-Elicitation"
+  ],
+  "language": "en",
+  "content_hash": "8ae55f74de376c7c8fcac5b9da714dd205b370c22ab3635abab624d1598f4c0d",
+  "word_count": 658,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "post-training",
+      "reinforcement learning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/unsupervised-elicitation",
+  "last_checked_at": "2026-11-13T05:16:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:01+00:00",
+  "content_updated_at": "2026-11-13T05:13:01+00:00",
+  "path": "articles/anthropic/undated/e9dd1299e96b817842af",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

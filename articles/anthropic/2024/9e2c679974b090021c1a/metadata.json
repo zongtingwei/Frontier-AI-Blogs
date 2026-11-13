@@ -1,0 +1,50 @@
+{
+  "id": "9e2c679974b090021c1a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-europe",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:19:48.000Z",
+  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "title": "Claude is now available in Europe",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-europe",
+  "description": "Claude, Anthropic's trusted AI assistant, is now available for people and businesses across Europe.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/397335b3ce79aff658ba1a35f73c26cce0ea5490.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/5686521fb5eaa65ae0a3e79c7d7713760942e6d2.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/bfbafc8f692634001f9f5fb7d05d12a4ef71ad24.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/c2e15095e05250d9feecef8a1b9e9fd319acd7c7.pdf"
+  ],
+  "language": "en",
+  "content_hash": "bb3390484852e850ce304a4fbcd38f0c659477f3b8993fedc0632d2b58adbc5e",
+  "word_count": 272,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-europe",
+  "last_checked_at": "2026-11-13T05:10:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:04+00:00",
+  "content_updated_at": "2026-11-13T05:10:04+00:00",
+  "path": "articles/anthropic/2024/9e2c679974b090021c1a"
+}

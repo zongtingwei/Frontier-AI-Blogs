@@ -1,0 +1,44 @@
+{
+  "id": "a77fbeed543590db549a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-foundation-models",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:24+00:00",
+  "title": "Building intelligent apps for Apple platforms with Claude in the Foundation Models framework",
+  "published_at": "2026-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-foundation-models",
+  "description": "A new Swift package connects Apple's Foundation Models framework to Claude. Hand off complex reasoning from on-device models with typed Swift outputs.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2ffdef7c1379669c94de2860863df957bc78abb11603945ce0145d1727e54fab",
+  "word_count": 352,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-foundation-models",
+  "last_checked_at": "2026-11-13T05:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:25+00:00",
+  "content_updated_at": "2026-11-13T05:10:25+00:00",
+  "path": "articles/anthropic/2026/a77fbeed543590db549a"
+}

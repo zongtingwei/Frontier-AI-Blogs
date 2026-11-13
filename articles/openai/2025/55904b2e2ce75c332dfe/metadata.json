@@ -1,0 +1,48 @@
+{
+  "id": "55904b2e2ce75c332dfe",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/affective-use-study",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:09:33.526Z",
+  "title": "Early methods for studying affective use and emotional well-being on ChatGPT",
+  "published_at": "2025-03-21",
+  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/affective-use-study",
+  "description": "An OpenAI and MIT Media Lab Research collaboration.",
+  "author": null,
+  "resources": [
+    "https://aspredicted.org/7xhy-ds3c.pdf",
+    "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b4474b5b745aba9ab1fc48a45cc6cf77fdc92b7a947f5a06d46901acb948f957",
+  "word_count": 1336,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/affective-use-study",
+  "last_checked_at": "2026-11-13T05:07:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:11+00:00",
+  "content_updated_at": "2026-11-13T05:07:11+00:00",
+  "path": "articles/openai/2025/55904b2e2ce75c332dfe",
+  "feed_published_at": "2025-03-21"
+}

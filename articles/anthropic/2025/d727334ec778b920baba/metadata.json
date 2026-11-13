@@ -1,0 +1,53 @@
+{
+  "id": "d727334ec778b920baba",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-in-microsoft-foundry",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-29T21:51:43.000Z",
+  "last_attempt_at": "2026-11-13T05:12:13+00:00",
+  "title": "Claude now available in Microsoft Foundry and Microsoft 365 Copilot",
+  "published_at": "2025-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-29",
+  "canonical_url": "https://www.anthropic.com/news/claude-in-microsoft-foundry",
+  "description": "Claude Sonnet 4.5, Haiku 4.5, and Opus 4.1 are now available in Microsoft Foundry, where Azure customers can build production applications and agents.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "49e320906e6f45637cee146a9ffcc2fce8480d5dd98ddac331fd3fdd114fa81b",
+  "word_count": 496,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-in-microsoft-foundry",
+  "last_checked_at": "2026-11-13T05:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:14+00:00",
+  "content_updated_at": "2026-11-13T05:12:14+00:00",
+  "path": "articles/anthropic/2025/d727334ec778b920baba"
+}

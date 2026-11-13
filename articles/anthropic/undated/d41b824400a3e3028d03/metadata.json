@@ -1,0 +1,46 @@
+{
+  "id": "d41b824400a3e3028d03",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/legora",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:06+00:00",
+  "title": "Legora helps lawyers work more efficiently with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/legora",
+  "description": "Legora scored 18% higher on its legal evaluation set. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "64c5241eb2a7757a02b9cf526c39a957c5edbe05ea7e1b8fa4bb54a552877857",
+  "word_count": 729,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/legora",
+  "last_checked_at": "2026-11-13T05:12:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:07+00:00",
+  "content_updated_at": "2026-11-13T05:12:07+00:00",
+  "path": "articles/anthropic/undated/d41b824400a3e3028d03"
+}

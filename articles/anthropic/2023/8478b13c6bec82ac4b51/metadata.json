@@ -1,0 +1,54 @@
+{
+  "id": "8478b13c6bec82ac4b51",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/frontier-threats-red-teaming-for-ai-safety",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:35:36.000Z",
+  "last_attempt_at": "2026-11-13T05:09:03+00:00",
+  "title": "Frontier threats red teaming for AI safety",
+  "published_at": "2023-07-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/frontier-threats-red-teaming-for-ai-safety",
+  "description": "We spent 150+ hours red teaming frontier models with biosecurity experts and found mitigations that meaningfully reduce harmful outputs.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://938f895d-7ac1-45ec-bb16-1201cbbc00ae.usrfiles.com/ugd/938f89_74d6e163774a4691ae8aa0d38e98304f.pdf",
+    "https://arxiv.org/abs/2108.12427",
+    "https://arxiv.org/abs/2304.05332",
+    "https://arxiv.org/abs/2305.15324",
+    "https://arxiv.org/abs/2306.03809",
+    "https://cdn.openai.com/papers/gpt-4-system-card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "26a437e9004fbdc2def299abd4d146f7515d2e89fb2a1879449f619a526a2986",
+  "word_count": 1454,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/frontier-threats-red-teaming-for-ai-safety",
+  "last_checked_at": "2026-11-13T05:09:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:04+00:00",
+  "content_updated_at": "2026-11-13T05:09:04+00:00",
+  "path": "articles/anthropic/2023/8478b13c6bec82ac4b51"
+}

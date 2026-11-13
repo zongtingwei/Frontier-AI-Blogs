@@ -1,0 +1,55 @@
+{
+  "id": "2a6999bc8c1adf455891",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:11:17.061Z",
+  "title": "How enterprises are scaling AI",
+  "published_at": "2026-05-11",
+  "feed_published_at": "2026-05-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+  "description": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/025ecc00-e528-48dc-95f7-90a96c7be449/frontiers-of-ai-leadership-lessons-guide.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-05-11",
+  "content_hash": "6d4eb927cb833950cc99d21ff2e6d478e7e5c682dc7e33ce5b5673ff17b83678",
+  "word_count": 334,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+  "last_checked_at": "2026-11-13T05:15:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:14+00:00",
+  "content_updated_at": "2026-11-13T05:15:14+00:00",
+  "path": "articles/openai/2026/2a6999bc8c1adf455891"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "4a3442a5ca8c193564d3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/building-codex-windows-sandbox",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:14.834Z",
+  "title": "Building a safe, effective sandbox to enable Codex on Windows",
+  "published_at": "2026-05-13",
+  "last_attempt_at": "2026-11-13T05:06:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/building-codex-windows-sandbox",
+  "description": "Learn how OpenAI built a safe, effective sandbox to enable Codex on Windows with controlled file access and network limits.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0a8342b22266f6152213bd16b91e80f57b2fd67984a1b5a78c3c420245766fa5",
+  "word_count": 3280,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/building-codex-windows-sandbox",
+  "last_checked_at": "2026-11-13T05:06:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:47+00:00",
+  "content_updated_at": "2026-11-13T05:06:47+00:00",
+  "path": "articles/openai/2026/4a3442a5ca8c193564d3",
+  "feed_published_at": "2026-05-13"
+}

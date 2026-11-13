@@ -1,0 +1,51 @@
+{
+  "id": "74e183422d8370a7c1d7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "title": "How Outtake built a cyber investigator on Claude",
+  "published_at": "2026-07-22",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
+  "description": "How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "bbe7b3010fb1b256a89361fbfac79bd4384ae38fe41452dafd6b3cd9075a4076",
+  "word_count": 2166,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
+  "last_checked_at": "2026-11-13T05:08:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:31+00:00",
+  "content_updated_at": "2026-11-13T05:08:31+00:00",
+  "path": "articles/anthropic/2026/74e183422d8370a7c1d7"
+}

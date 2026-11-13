@@ -1,0 +1,55 @@
+{
+  "id": "e94fc2f0f03f56919cc9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T04:10:16.000Z",
+  "last_attempt_at": "2026-11-13T05:12:59+00:00",
+  "title": "Formalizing Fermat's Last Theorem ",
+  "published_at": "2026-09-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/ImperialCollegeLondon/FLT",
+    "https://github.com/anthropics/fermats-last-theorem",
+    "https://github.com/flyspeck/flyspeck",
+    "https://github.com/leanprover-community/flt-regular",
+    "https://github.com/leanprover/comparator",
+    "https://imperialcollegelondon.github.io/FLT/blueprint.pdf",
+    "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+    "https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf"
+  ],
+  "language": "en",
+  "content_hash": "930a79cdfeb4f202d41afca0605931a359ccd9030be7fec813dfbd1323bd2120",
+  "word_count": 1773,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+  "last_checked_at": "2026-11-13T05:13:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:01+00:00",
+  "content_updated_at": "2026-11-13T05:13:01+00:00",
+  "path": "articles/anthropic/2026/e94fc2f0f03f56919cc9"
+}

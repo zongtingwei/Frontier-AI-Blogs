@@ -1,0 +1,44 @@
+{
+  "id": "ad109819fa129f18ccdc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/auto-mode",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:36+00:00",
+  "title": "Auto mode for Claude Code",
+  "published_at": "2026-03-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/auto-mode",
+  "description": "Auto mode lets Claude Code make permission decisions with built-in safeguards — fewer interruptions than default, less risk than skipping permissions.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "e1b9423e54906b29bbb7b44e09df0ae2e2c64b834ccdc10013dac2cf3c8c2592",
+  "word_count": 489,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/auto-mode",
+  "last_checked_at": "2026-11-13T05:10:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:38+00:00",
+  "content_updated_at": "2026-11-13T05:10:38+00:00",
+  "path": "articles/anthropic/2026/ad109819fa129f18ccdc"
+}

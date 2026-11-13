@@ -1,0 +1,53 @@
+{
+  "id": "08a920a8718fa0e5ddc9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/japan-economic-blueprint",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:49:35.617Z",
+  "title": "AI in Japan—OpenAI’s Japan Economic Blueprint",
+  "published_at": "2025-10-22",
+  "last_attempt_at": "2026-11-13T05:04:00+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/japan-economic-blueprint",
+  "description": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/f9d1cd88-506e-48f9-b34b-6ff63655434e/openai-japan-economic-blueprint-en.pdf",
+    "https://cdn.openai.com/global-affairs/f9d1cd88-506e-48f9-b34b-6ff63655434e/openai-japan-economic-blueprint-jp.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "84c6bd344ab334bc22d769b6528f0108329691f1ea9aed53f92edd77dd1e4f13",
+  "word_count": 635,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/japan-economic-blueprint",
+  "last_checked_at": "2026-11-13T05:04:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:03+00:00",
+  "content_updated_at": "2026-11-13T05:04:03+00:00",
+  "path": "articles/openai/2025/08a920a8718fa0e5ddc9",
+  "feed_published_at": "2025-10-22"
+}

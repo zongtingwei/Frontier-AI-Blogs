@@ -1,0 +1,54 @@
+{
+  "id": "e16222d83dd92652e281",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-05T14:10:48.000Z",
+  "title": "An alignment assessment of the UK AISI cybertesting incident",
+  "last_attempt_at": "2026-11-13T05:12:41+00:00",
+  "published_at": "2026-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-05",
+  "canonical_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+  "description": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/pdf/2607.14345",
+    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
+  ],
+  "language": "en",
+  "content_hash": "845611773ec52f6976114e2fdd6c01b282a991f04a460644ade05924da67e097",
+  "word_count": 8834,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "interpretability",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+  "last_checked_at": "2026-11-13T05:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:42+00:00",
+  "content_updated_at": "2026-11-13T05:12:42+00:00",
+  "path": "articles/anthropic/2026/e16222d83dd92652e281"
+}

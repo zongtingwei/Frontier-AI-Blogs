@@ -1,0 +1,45 @@
+{
+  "id": "7ad561be51ffa64b50b1",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Characterizing interference weights in a tiny language model",
+  "last_attempt_at": "2026-11-13T05:08:40+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+  "description": "We identify interference weights in a 1-layer transformer by measuring their effect on model outputs and loss.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d85f9547d4c5cc7ef5800ca4a7dc18c2837fe2a3840ff2807b26f87e4d9c4583",
+  "word_count": 10072,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "benchmark",
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+  "last_checked_at": "2026-11-13T05:08:41+00:00",
+  "last_error": null,
+  "etag": "W/\"ca9b22c801bb29450ce276761b213dee\"",
+  "http_last_modified": "Wed, 09 Sep 2026 18:03:56 GMT",
+  "first_archived_at": "2026-11-13T05:08:41+00:00",
+  "content_updated_at": "2026-11-13T05:08:41+00:00",
+  "path": "articles/anthropic/undated/7ad561be51ffa64b50b1",
+  "feed_updated_at": "2026-08-21T00:00:00+00:00"
+}

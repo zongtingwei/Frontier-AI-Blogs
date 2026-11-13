@@ -1,0 +1,53 @@
+{
+  "id": "0c77ff5e2b269a81b0d4",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-electronics-design",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09T18:51:01.000Z",
+  "title": "Testing Claude on real-world electronics design",
+  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "published_at": "2026-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-09",
+  "canonical_url": "https://www.anthropic.com/research/claude-electronics-design",
+  "description": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/BenchCAD-org/benchcad-2-main/releases/tag/v2.1"
+  ],
+  "language": "en",
+  "content_hash": "52f02fde9cb101bd41c16ea25283f4187dc95c9863a175b5171f8a7d3d8067c1",
+  "word_count": 1911,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-electronics-design",
+  "last_checked_at": "2026-11-13T05:04:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:11+00:00",
+  "content_updated_at": "2026-11-13T05:04:11+00:00",
+  "path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4"
+}

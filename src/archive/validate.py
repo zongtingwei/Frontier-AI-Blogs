@@ -1,0 +1,28 @@
+"""Validate persisted archive before publishing; failures may not erase good content."""
+import hashlib
+from archive.pipeline import ROOT, read_json
+
+
+def main():
+    records = read_json(ROOT / 'state/catalog.json', {})
+    seen = set()
+    for rid, rec in records.items():
+        assert rid == rec['id']
+        assert rec['publisher'] in ('openai', 'anthropic')
+        if rec['status'] != 'archived':
+            continue
+        target = rec['canonical_url']
+        assert target not in seen, f'duplicate canonical: {target}'
+        seen.add(target)
+        folder = ROOT / rec['path']
+        assert (folder / 'original.md').exists(), rec['id']
+        stored = read_json(folder / 'metadata.json', {})
+        assert stored == rec, f'metadata drift: {rid}'
+        text = (folder / 'original.md').read_text()
+        body = text.split('\n\n', 2)[2].removesuffix('\n')
+        assert hashlib.sha256(body.encode()).hexdigest() == rec['content_hash'], f'hash mismatch: {rid}'
+    print(f'Validated {len(records)} catalog records and {len(seen)} archived originals.')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,47 @@
+{
+  "id": "4f39dc66674f7a460b31",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cyera",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:57+00:00",
+  "title": "Cyera scales agentic AI across 1,500 employees with Claude Enterprise",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cyera",
+  "description": "Cyera reached 88% weekly active usage across 1,500 employees. Read the case study to see how they use Claude Enterprise.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7d8b5f337284e4ec76e215bccb88a73de53b8156647f997105c7d1aed577a271",
+  "word_count": 1632,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cyera",
+  "last_checked_at": "2026-11-13T05:06:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:58+00:00",
+  "content_updated_at": "2026-11-13T05:06:58+00:00",
+  "path": "articles/anthropic/undated/4f39dc66674f7a460b31"
+}

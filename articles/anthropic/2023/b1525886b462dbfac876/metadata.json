@@ -1,0 +1,45 @@
+{
+  "id": "b1525886b462dbfac876",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/100k-context-windows",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:32:37.000Z",
+  "last_attempt_at": "2026-11-13T05:10:48+00:00",
+  "title": "Introducing 100K context windows",
+  "published_at": "2023-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/100k-context-windows",
+  "description": "Claude's context window expands from 9K to 100K tokens, roughly 75,000 words, letting it process hundreds of pages in under a minute.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "2688aaacd9b579c652fc6426df092d012069166855c3ce67d29fc74cf2d46fd3",
+  "word_count": 392,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/100k-context-windows",
+  "last_checked_at": "2026-11-13T05:10:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:49+00:00",
+  "content_updated_at": "2026-11-13T05:10:49+00:00",
+  "path": "articles/anthropic/2023/b1525886b462dbfac876"
+}

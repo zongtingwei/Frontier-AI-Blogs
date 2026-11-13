@@ -1,0 +1,54 @@
+{
+  "id": "996aebf5d6a273c6294f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/ciso-guide-to-agentic-ai",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:53+00:00",
+  "title": "Zero risk isn't the job: a CISO's guide to agentic AI",
+  "published_at": "2026-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/ciso-guide-to-agentic-ai",
+  "description": "Anthropic's Deputy CISO shares a four-question framework for assessing agentic AI risk, and walks through controls that keep agent deployments bounded and auditable.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jason Clinton",
+      "jobTitle": "Deputy CISO @ Anthropic"
+    }
+  ],
+  "resources": [
+    "https://assets.claude.com/4e89a59711a145138bd8edbe7539331abc14ac0b.pdf"
+  ],
+  "language": "en",
+  "content_hash": "1570d421ec7b7f2ce2c7cb6c7d5c9ff061d42ee8ada5d45e49aea299934b32fb",
+  "word_count": 3417,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/ciso-guide-to-agentic-ai",
+  "last_checked_at": "2026-11-13T05:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:54+00:00",
+  "content_updated_at": "2026-11-13T05:09:54+00:00",
+  "path": "articles/anthropic/2026/996aebf5d6a273c6294f"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "3e180a1d02945c554043",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2024/june-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - June 2024",
+  "last_attempt_at": "2026-11-13T05:06:15+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2024/june-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2211.00593",
+    "https://arxiv.org/abs/2303.02536",
+    "https://arxiv.org/abs/2402.17700",
+    "https://arxiv.org/abs/2404.16014",
+    "https://arxiv.org/abs/2405.08366",
+    "https://arxiv.org/abs/2405.14860",
+    "https://arxiv.org/html/2406.04093v1",
+    "https://arxiv.org/pdf/2404.16014",
+    "https://cdn.openai.com/papers/sparse-autoencoders.pdf"
+  ],
+  "language": "en",
+  "content_hash": "fe600a6cfef02b0577c01bb0801c00e4790bf8e6a09c41ffed161cada7e2faab",
+  "word_count": 3699,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "benchmark",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2024/june-update/index.html",
+  "last_checked_at": "2026-11-13T05:06:16+00:00",
+  "last_error": null,
+  "etag": "W/\"d4eb792aec6532a3fe10a3b66d7ee276\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:34 GMT",
+  "first_archived_at": "2026-11-13T05:06:16+00:00",
+  "content_updated_at": "2026-11-13T05:06:16+00:00",
+  "path": "articles/anthropic/undated/3e180a1d02945c554043",
+  "feed_updated_at": "2024-06-28T00:00:00+00:00"
+}

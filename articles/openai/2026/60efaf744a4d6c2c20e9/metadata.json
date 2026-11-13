@@ -1,0 +1,47 @@
+{
+  "id": "60efaf744a4d6c2c20e9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:34.826Z",
+  "title": "Priorities and principles for effective third party assessments",
+  "published_at": "2026-09-22",
+  "last_attempt_at": "2026-11-13T05:07:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/priorities-principles-third-party-assessments",
+  "description": "OpenAI outlines priorities and principles for rigorous, secure, and independent third-party AI safety assessments of frontier models and safeguards.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2daf744ed536b2a5110af098327a2a56216185d0ec6d1564f7002b964cd4cb2e",
+  "word_count": 2007,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/priorities-principles-third-party-assessments",
+  "last_checked_at": "2026-11-13T05:07:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:43+00:00",
+  "content_updated_at": "2026-11-13T05:07:43+00:00",
+  "path": "articles/openai/2026/60efaf744a4d6c2c20e9",
+  "feed_published_at": "2026-09-22"
+}

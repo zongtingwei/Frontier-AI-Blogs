@@ -1,0 +1,39 @@
+{
+  "id": "a98a34dd9950048acb9e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ten-tiny-canvases",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-10-30T09:07:19.499Z",
+  "title": "Ten tiny canvases",
+  "published_at": "2025-02-04",
+  "last_attempt_at": "2026-11-13T05:10:28+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ten-tiny-canvases",
+  "description": "Using ChatGPT to find inspiration for nail art",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9bd941072b71139f99e52d7f9a48c9fccff18f83a83313d84f3e3b1496bff523",
+  "word_count": 1068,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ten-tiny-canvases",
+  "last_checked_at": "2026-11-13T05:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:31+00:00",
+  "content_updated_at": "2026-11-13T05:10:31+00:00",
+  "path": "articles/openai/2025/a98a34dd9950048acb9e",
+  "feed_published_at": "2025-02-04"
+}

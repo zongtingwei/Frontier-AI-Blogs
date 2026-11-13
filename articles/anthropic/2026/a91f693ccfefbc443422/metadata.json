@@ -1,0 +1,64 @@
+{
+  "id": "a91f693ccfefbc443422",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/homeopathic-learning",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
+  "last_attempt_at": "2026-11-13T05:16:34+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1904.02868",
+    "https://arxiv.org/abs/2212.10717",
+    "https://arxiv.org/abs/2302.10149",
+    "https://arxiv.org/abs/2305.00944",
+    "https://arxiv.org/abs/2505.09388",
+    "https://arxiv.org/abs/2507.14805",
+    "https://arxiv.org/abs/2510.04340",
+    "https://arxiv.org/abs/2510.05024",
+    "https://arxiv.org/abs/2510.07192",
+    "https://arxiv.org/abs/2512.09742",
+    "https://arxiv.org/abs/2604.25891",
+    "https://arxiv.org/abs/2607.24653",
+    "https://arxiv.org/abs/2611.10110",
+    "https://github.com/mjclarke94/homeopathic_learning",
+    "https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-homeopathy-evidence-evaluation.pdf"
+  ],
+  "language": "en",
+  "content_hash": "343e819f2c0df45eaf7fc768ab01fb006dccba4e7c4c32131ac5c6ec9676d843",
+  "word_count": 1582,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
+  "last_checked_at": "2026-11-13T05:16:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:27+00:00",
+  "content_updated_at": "2026-11-13T05:10:27+00:00",
+  "path": "articles/anthropic/2026/a91f693ccfefbc443422",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "e35f1b9db0c287fd5268",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/anthropic-interviewer",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:20.000Z",
+  "last_attempt_at": "2026-11-13T05:12:44+00:00",
+  "title": "Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI ",
+  "published_at": "2025-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/anthropic-interviewer",
+  "description": "What 1,250 professionals told us about working with AI",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2503.04761",
+    "https://huggingface.co/datasets/Anthropic/AnthropicInterviewer"
+  ],
+  "language": "en",
+  "content_hash": "007b0bdc68a3c037370fac80352b5c78659ef765c504729aac998281fe5036a5",
+  "word_count": 4977,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/anthropic-interviewer",
+  "last_checked_at": "2026-11-13T05:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:45+00:00",
+  "content_updated_at": "2026-11-13T05:12:45+00:00",
+  "path": "articles/anthropic/2025/e35f1b9db0c287fd5268"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "39586be2f1fcf023e1f9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:05+00:00",
+  "title": "The Claude Code guide for startups",
+  "published_at": "2026-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
+  "description": "The five rules startups use with Claude Code to ship like teams 10x their size—Anthropic's guide to AI-native building, from everyone-ships culture to AI-native SDLCs.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    }
+  ],
+  "resources": [
+    "https://assets.claude.com/054519a5658ddeee3cf9791eda1a36f4455ad842.pdf"
+  ],
+  "language": "en",
+  "content_hash": "71298b140e874e1f95720c9101a95da3d6ef70113ea44193b3f2b8f0e14294b1",
+  "word_count": 3497,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
+  "last_checked_at": "2026-11-13T05:06:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:07+00:00",
+  "content_updated_at": "2026-11-13T05:06:07+00:00",
+  "path": "articles/anthropic/2026/39586be2f1fcf023e1f9"
+}

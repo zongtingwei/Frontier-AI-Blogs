@@ -1,0 +1,53 @@
+{
+  "id": "6dfb82d446db7e0b0685",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/figma-david-kossnick",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:42:49.133Z",
+  "title": "How Figma integrates AI to transform design and empower creatives",
+  "published_at": "2025-08-01",
+  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/figma-david-kossnick",
+  "description": "Discover how Figma is transforming digital design with AI. David Kossnick shares how tools like Figma Make empower teams to prototype, collaborate, and build with AI—reshaping workflows for designers, developers, and non-technical creators alike.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "36f3f9356c52399d3d3785e823d310aa2db1a7e91948c37fa63154f3549d952b",
+  "word_count": 1676,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/figma-david-kossnick",
+  "last_checked_at": "2026-11-13T05:08:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:15+00:00",
+  "content_updated_at": "2026-11-13T05:08:15+00:00",
+  "path": "articles/openai/2025/6dfb82d446db7e0b0685",
+  "feed_published_at": "2025-08-01"
+}

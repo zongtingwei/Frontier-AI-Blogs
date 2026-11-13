@@ -1,0 +1,49 @@
+{
+  "id": "6cc948335c9293a70b34",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:00:13.000Z",
+  "last_attempt_at": "2026-11-13T05:08:12+00:00",
+  "title": "Anthropic partners with Menlo Ventures to launch Anthology Fund",
+  "published_at": "2024-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
+  "description": "Anthropic partners with Menlo Ventures to launch the Anthology Fund, investing in startups building on Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "dba35476c784993eb164bd85e43017a09d9b4fa634e3e8c4cf10c5d98d467dc8",
+  "word_count": 268,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
+  "last_checked_at": "2026-11-13T05:08:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:12+00:00",
+  "content_updated_at": "2026-11-13T05:08:12+00:00",
+  "path": "articles/anthropic/2024/6cc948335c9293a70b34"
+}

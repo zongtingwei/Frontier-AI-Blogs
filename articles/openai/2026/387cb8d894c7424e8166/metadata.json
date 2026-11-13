@@ -1,0 +1,49 @@
+{
+  "id": "387cb8d894c7424e8166",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-to-acquire-astral",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:59.758Z",
+  "title": "OpenAI to acquire Astral",
+  "published_at": "2026-03-19",
+  "last_attempt_at": "2026-11-13T05:06:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-to-acquire-astral",
+  "description": "Accelerates Codex growth to power the next generation of Python developer tools",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7309b679bbc5f2cde1b1c97ff71c3ce4f04294a911c0ee0dd7900708b84b7f1c",
+  "word_count": 538,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-to-acquire-astral",
+  "last_checked_at": "2026-11-13T05:06:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:04+00:00",
+  "content_updated_at": "2026-11-13T05:06:04+00:00",
+  "path": "articles/openai/2026/387cb8d894c7424e8166",
+  "feed_published_at": "2026-03-19"
+}

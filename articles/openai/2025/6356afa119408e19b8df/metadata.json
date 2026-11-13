@@ -1,0 +1,55 @@
+{
+  "id": "6356afa119408e19b8df",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/rogo",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T00:34:03.222Z",
+  "title": "Rogo scales AI-driven financial research with OpenAI o1",
+  "published_at": "2025-02-13",
+  "last_attempt_at": "2026-11-13T05:07:46+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/rogo",
+  "description": "Rogo scales AI-driven financial research with OpenAI o1",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ab92e2c476a4c41fec6efab730b39b546386b342f4f889335bfd054272ec1906",
+  "word_count": 704,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "presentation",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/rogo",
+  "last_checked_at": "2026-11-13T05:07:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:48+00:00",
+  "content_updated_at": "2026-11-13T05:07:48+00:00",
+  "path": "articles/openai/2025/6356afa119408e19b8df",
+  "feed_published_at": "2025-02-13"
+}

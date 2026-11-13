@@ -1,0 +1,60 @@
+{
+  "id": "6400feb681472530a689",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/forward-deployed-engineering-means",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/ai-adoption/",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:41.318Z",
+  "title": "What FDE means at OpenAI",
+  "published_at": "2026-10-22",
+  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/forward-deployed-engineering-means",
+  "description": "What forward deployed engineering means at OpenAI",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/swarm"
+  ],
+  "language": "en-US",
+  "content_hash": "3655586b7bc3c4dc765606a558da6679438a686a9e3b420ba951ad9338f9d457",
+  "word_count": 2060,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "life sciences",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/forward-deployed-engineering-means",
+  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:50+00:00",
+  "content_updated_at": "2026-11-13T05:07:50+00:00",
+  "path": "articles/openai/2026/6400feb681472530a689",
+  "feed_published_at": "2026-10-22"
+}

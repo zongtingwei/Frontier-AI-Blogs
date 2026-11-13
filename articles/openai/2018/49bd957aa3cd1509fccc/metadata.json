@@ -1,0 +1,59 @@
+{
+  "id": "49bd957aa3cd1509fccc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/evolved-policy-gradients",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-10-21T06:02:54.340Z",
+  "title": "Evolved Policy Gradients",
+  "published_at": "2018-04-18",
+  "last_attempt_at": "2026-11-13T05:06:44+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/evolved-policy-gradients",
+  "description": "We’re releasing an experimental metalearning approach called Evolved Policy Gradients, a method that evolves the loss function of learning agents, which can enable fast training on novel tasks. Agents trained with EPG can succeed at basic tasks at test time that were outside their training regime, like learning to navigate to an object on a different side of the room from where it was placed during training.",
+  "author": null,
+  "resources": [
+    "http://www-anw.cs.umass.edu/legacy/pubs/2009/singh_l_b_09.pdf",
+    "http://www.ece.uvic.ca/~bctill/papers/ememcog/Niekum_etal_2010.pdf",
+    "http://www2.hawaii.edu/~nreed/ics606/papers/Ackley91learningEvolution.pdf",
+    "https://arxiv.org/abs/1506.05254",
+    "https://arxiv.org/abs/1604.00289",
+    "https://arxiv.org/abs/1611.02779",
+    "https://arxiv.org/abs/1611.05763",
+    "https://arxiv.org/abs/1703.03400",
+    "https://arxiv.org/abs/1707.03141",
+    "https://arxiv.org/abs/1802.04821",
+    "https://github.com/openai",
+    "https://github.com/openai/EPG",
+    "https://papers.nips.cc/paper/4146-reward-design-via-online-gradient-ascent.pdf",
+    "https://web.eecs.umich.edu/~baveja/Papers/IJCAIGSLL2016.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "a57023e9228e1a2562e7a47c632078b0db19c1a5e5119102d49b2ebb8531bdd0",
+  "word_count": 1056,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/evolved-policy-gradients",
+  "last_checked_at": "2026-11-13T05:06:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:46+00:00",
+  "content_updated_at": "2026-11-13T05:06:46+00:00",
+  "path": "articles/openai/2018/49bd957aa3cd1509fccc",
+  "feed_published_at": "2018-04-18"
+}

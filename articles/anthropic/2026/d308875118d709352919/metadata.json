@@ -1,0 +1,45 @@
+{
+  "id": "d308875118d709352919",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:03+00:00",
+  "title": "Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents",
+  "published_at": "2026-06-18",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+  "description": "Seven ways to steer Claude Code—CLAUDE.md files, rules, skills, subagents, hooks, and more—and when to use each, based on context cost and authority.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fa0c75cfc6b9cc6bd3e7f730d2639649e12a75c0f615bdd8ee2fab90aec54c04",
+  "word_count": 2678,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "path": "articles/anthropic/2026/d308875118d709352919"
+}

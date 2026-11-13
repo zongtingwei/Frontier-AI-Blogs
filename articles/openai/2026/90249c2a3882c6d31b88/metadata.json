@@ -1,0 +1,46 @@
+{
+  "id": "90249c2a3882c6d31b88",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:49.592Z",
+  "title": "Disrupting a coordinated model-distillation campaign",
+  "published_at": "2026-09-30",
+  "last_attempt_at": "2026-11-13T05:09:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+  "description": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2608.09867",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "06f3886ab9a01fd2a46bdb43bfffd490ea404655950fa2fb7ccc129fbdedd441",
+  "word_count": 765,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+  "last_checked_at": "2026-11-13T05:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:34+00:00",
+  "content_updated_at": "2026-11-13T05:09:34+00:00",
+  "path": "articles/openai/2026/90249c2a3882c6d31b88",
+  "feed_published_at": "2026-09-30"
+}

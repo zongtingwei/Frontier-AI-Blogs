@@ -1,0 +1,51 @@
+{
+  "id": "0bb16b65db3441a81950",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/cowork-plugins-across-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "title": "Cowork and plugins for teams across the enterprise",
+  "published_at": "2026-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/cowork-plugins-across-enterprise",
+  "description": "We're introducing Cowork and plugin updates that let enterprises customize Claude to how you work. Plugins turn Claude into specialized agents for every role and department. Now, you can build private marketplaces to distribute them across your organization.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0dfa05ce19ec4365e9e8c38490f08d9c14dc3301160fd195ac7be96cd3aca3fc",
+  "word_count": 1003,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "powerpoint",
+      "presentation",
+      "document",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/cowork-plugins-across-enterprise",
+  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:10+00:00",
+  "content_updated_at": "2026-11-13T05:04:10+00:00",
+  "path": "articles/anthropic/2026/0bb16b65db3441a81950"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "009dc49eace7c22cd307",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/league-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:24+00:00",
+  "title": "How League went all in on Claude in a regulated industry",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/league-qa",
+  "description": "League’s CEO and AI leaders share why they went all in on Claude in regulated healthcare. Read the case study to see how they use Claude Enterprise. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9273ca27e2e5cf3135bbe465b9310d9fb30d12321bb2afc6cadab8132f207bde",
+  "word_count": 1286,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/league-qa",
+  "last_checked_at": "2026-11-13T05:03:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:25+00:00",
+  "content_updated_at": "2026-11-13T05:03:25+00:00",
+  "path": "articles/anthropic/undated/009dc49eace7c22cd307"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "e7232d52f37fd859a2ad",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09T21:21:39.000Z",
+  "last_attempt_at": "2026-11-13T05:19:31+00:00",
+  "title": ":Claude: Fable 5.1 and Mythos 5.1",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "description": "Our most advanced models for coding and knowledge work. Their research capabilities also offer an early glimpse of how AI models will contribute to scientific progress.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1601f36a65720bcf0ebc99da15be53baaa02e4eef3cf664a02fec894f6765cc5",
+  "word_count": 3613,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "protein",
+      "genomics",
+      "life sciences",
+      "healthcare",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "last_checked_at": "2026-11-13T05:19:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:55+00:00",
+  "content_updated_at": "2026-11-13T05:12:55+00:00",
+  "path": "articles/anthropic/undated/e7232d52f37fd859a2ad",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

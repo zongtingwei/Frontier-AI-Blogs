@@ -1,0 +1,49 @@
+{
+  "id": "de477e1864b23b9cf46c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/benchling",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:30+00:00",
+  "title": "Benchling accelerates scientific discovery with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/benchling",
+  "description": "Benchling saves scientists weeks on data transformation. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f163bcb1759a4788dd016416121778bfab4d2b0f6436a47d98d6951be58d6a6e",
+  "word_count": 954,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "biological data"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/benchling",
+  "last_checked_at": "2026-11-13T05:12:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:31+00:00",
+  "content_updated_at": "2026-11-13T05:12:31+00:00",
+  "path": "articles/anthropic/undated/de477e1864b23b9cf46c"
+}

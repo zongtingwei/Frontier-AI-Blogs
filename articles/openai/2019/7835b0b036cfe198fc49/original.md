@@ -1,0 +1,29 @@
+# Microsoft invests in and partners with OpenAI to support us building beneficial AGI
+
+Source: https://openai.com/index/microsoft-invests-in-and-partners-with-openai
+
+# Microsoft invests in and partners with OpenAI to support us building beneficial AGI
+
+![Microsoft Invests In And Partners With Openai](https://images.ctfassets.net/kftzwdyauwt9/c766987d-a5cd-4f67-3ca33d912c73/36bfa8d01d3df04e6f933b914b715248/microsoft-invests-in-and-partners-with-openai.jpg?w=3840&q=90&fm=webp)
+
+Illustration: Justin Jay Wang × DALL·E
+
+Microsoft is investing $1 billion in OpenAI to support us building artificial general intelligence (AGI) with widely distributed economic benefits. We’re partnering to develop a hardware and software platform within Microsoft Azure which will scale to AGI. We’ll jointly develop new Azure AI supercomputing technologies, and Microsoft will become our exclusive cloud provider—so we’ll be working hard together to further extend Microsoft Azure’s capabilities in large-scale AI systems.
+
+Each year since 2012, the world has seen a new step function advance in AI capabilities. Though these advances are across very different fields like [vision(opens in a new window)](https://medium.com/coinmonks/paper-review-of-alexnet-caffenet-winner-in-ilsvrc-2012-image-classification-b93598314160) (2012), [simple video games(opens in a new window)](https://danieltakeshi.github.io/2016/12/01/going-deeper-into-reinforcement-learning-understanding-dqn/) (2013), [machine translation(opens in a new window)](https://blog.acolyer.org/2016/06/02/sequence-to-sequence-learning-with-neural-networks/) (2014), [complex board games(opens in a new window)](https://deepmind.com/research/alphago/) (2015), [speech synthesis(opens in a new window)](https://deepmind.com/blog/wavenet-generative-model-raw-audio/) (2016), [image generation(opens in a new window)](https://www.youtube.com/watch?v=G06dEcZ-QTg) (2017), [robotic control](https://openai.com/index/learning-dexterity/) (2018), and [writing text](https://openai.com/index/better-language-models/) (2019), they are all powered by the same approach: innovative applications of deep neural networks coupled with increasing [computational power](https://openai.com/index/ai-and-compute/). But still, AI system building today involves a lot of manual engineering for each well-defined task.
+
+In contrast, an AGI will be a system capable of mastering a field of study to the world-expert level, and mastering more fields than any one human—like a tool which combines the skills of Curie, Turing, and Bach. An AGI working on a problem would be able to see connections across disciplines that no human could. We want AGI to work with people to solve currently intractable multi-disciplinary problems, including global challenges such as climate change, affordable and high-quality healthcare, and personalized education. We think its impact should be to give everyone economic freedom to pursue what they find most fulfilling, creating new opportunities for all of our lives that are unimaginable today.
+
+![Openai Team Offsite 2019](https://images.ctfassets.net/kftzwdyauwt9/1c9fd6c7-4c28-4b94-98d278754119/672f117c385b927aa3dd8ba17f2ff4b9/openai-team-offsite-2019.jpg?w=3840&q=90&fm=webp)
+
+OpenAI team and their families at our July 2019 offsite.
+
+OpenAI is producing a sequence of increasingly powerful AI technologies, which requires a lot of capital for computational power. The most obvious way to cover costs is to build a product, but that would mean changing our focus. Instead, we intend to license some of our pre-AGI technologies, with Microsoft becoming our preferred partner for commercializing them.
+
+We believe that the creation of beneficial AGI will be the most important technological development in human history, with the potential to shape the trajectory of humanity. We have a hard technical path in front of us, requiring a unified software engineering and AI research effort of massive computational scale, but technical success alone is not enough. To accomplish our mission of ensuring that AGI (whether built by us or not) benefits all of humanity, we’ll need to ensure that AGI is deployed safely and securely; that society is well-prepared for its implications; and that its economic upside is widely shared. If we achieve this mission, we will have actualized Microsoft and OpenAI’s shared value of empowering everyone.
+
+## Author
+
+## Related articles
+
+[View all](https://openai.com/news/)

@@ -1,0 +1,49 @@
+{
+  "id": "523ff672174f35cfd046",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:59:30.000Z",
+  "last_attempt_at": "2026-11-13T05:07:02+00:00",
+  "title": "Anthropic is endorsing SB 53",
+  "published_at": "2025-09-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+  "description": "Anthropic is endorsing SB 53, the California bill that governs powerful AI systems built by frontier AI developers like Anthropic.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf",
+    "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+  ],
+  "language": "en",
+  "content_hash": "8cff3976c0449c3c8b7f753e7a8758428afd6bd608649a73037a12ca0d1da70e",
+  "word_count": 696,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+  "last_checked_at": "2026-11-13T05:07:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:03+00:00",
+  "content_updated_at": "2026-11-13T05:07:03+00:00",
+  "path": "articles/anthropic/2025/523ff672174f35cfd046"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "75f26884ae626588ef5c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-06-01T19:21:40.199Z",
+  "title": "A connection between generative adversarial networks, inverse reinforcement learning, and energy-based models",
+  "published_at": "2016-11-11",
+  "last_attempt_at": "2026-11-13T05:08:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1611.03852",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "47eae71ab92b11f18e3d4cf982494b1253d4eb17ca8254337dc4fadd845e7344",
+  "word_count": 280,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models",
+  "last_checked_at": "2026-11-13T05:08:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:33+00:00",
+  "content_updated_at": "2026-11-13T05:08:33+00:00",
+  "path": "articles/openai/2016/75f26884ae626588ef5c",
+  "feed_published_at": "2016-11-11"
+}

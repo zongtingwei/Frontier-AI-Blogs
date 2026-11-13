@@ -1,0 +1,49 @@
+{
+  "id": "a7f14cb9ba4ba593611d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/champion-programs",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-04T21:32:02.374Z",
+  "last_attempt_at": "2026-11-13T05:15:48+00:00",
+  "title": "OpenAI Champion Programs",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/champion-programs",
+  "description": "Join OpenAI Champion Programs to learn how leading organizations scale AI adoption. Connect with peers, share workflows, and accelerate transformation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "1cd3b5432869e69ebe7916c94cbd71df4e37e6c400590faab05f80ddad0d5a81",
+  "word_count": 426,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/champion-programs",
+  "last_checked_at": "2026-11-13T05:15:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:52+00:00",
+  "content_updated_at": "2026-11-13T05:15:52+00:00",
+  "path": "articles/openai/undated/a7f14cb9ba4ba593611d"
+}

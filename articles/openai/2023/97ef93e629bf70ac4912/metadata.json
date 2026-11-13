@@ -1,0 +1,48 @@
+{
+  "id": "97ef93e629bf70ac4912",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-4",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:29.556Z",
+  "title": "GPT‑4 is OpenAI’s most advanced system, producing safer and more useful responses",
+  "published_at": "2023-03-14",
+  "last_attempt_at": "2026-11-13T05:15:40+00:00",
+  "last_error": null,
+  "path": "articles/openai/2023/97ef93e629bf70ac4912",
+  "feed_published_at": "2023-03-14",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4",
+  "description": "It can generate, edit, and iterate with users on creative and technical writing tasks, such as composing songs, writing screenplays, or learning a user’s writing style.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2023-03-14",
+  "content_hash": "f9893f27cd36487480685c6f0ac0df1f1c2511994d4cdca5587a0eedb867ccca",
+  "word_count": 302,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4",
+  "last_checked_at": "2026-11-13T05:15:43+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:43+00:00",
+  "content_updated_at": "2026-11-13T05:15:43+00:00"
+}

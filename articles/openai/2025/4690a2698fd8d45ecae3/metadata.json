@@ -1,0 +1,46 @@
+{
+  "id": "4690a2698fd8d45ecae3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/expanding-economic-opportunity-with-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:43.061Z",
+  "title": "Expanding economic opportunity with AI",
+  "published_at": "2025-09-04",
+  "last_attempt_at": "2026-11-13T05:06:36+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/expanding-economic-opportunity-with-ai",
+  "description": "OpenAI is launching a Jobs Platform and new Certifications to connect workers with jobs, training, and certifications. Learn how we’re expanding economic opportunity and making AI skills more accessible.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3c7e2eac8beb9e40b6100225823f2dc7e2c74f56597b991fbec2c876b726ecb7",
+  "word_count": 992,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/expanding-economic-opportunity-with-ai",
+  "last_checked_at": "2026-11-13T05:06:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:37+00:00",
+  "content_updated_at": "2026-11-13T05:06:37+00:00",
+  "path": "articles/openai/2025/4690a2698fd8d45ecae3",
+  "feed_published_at": "2025-09-04"
+}

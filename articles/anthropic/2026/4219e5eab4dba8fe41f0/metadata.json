@@ -1,0 +1,49 @@
+{
+  "id": "4219e5eab4dba8fe41f0",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/gov-UK-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:48:56.000Z",
+  "last_attempt_at": "2026-11-13T05:06:26+00:00",
+  "title": "Anthropic partners with the UK Government to bring AI assistance to GOV.UK services",
+  "published_at": "2026-01-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/gov-UK-partnership",
+  "description": "The UK selected Anthropic to build and pilot an AI assistant for GOV.UK, starting with career advice and training access for job seekers.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "afae301802b43cf799a86f7344a1044fd4cefb020c6cc6660c957aa3fd8bbda2",
+  "word_count": 689,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/gov-UK-partnership",
+  "last_checked_at": "2026-11-13T05:06:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:27+00:00",
+  "content_updated_at": "2026-11-13T05:06:27+00:00",
+  "path": "articles/anthropic/2026/4219e5eab4dba8fe41f0"
+}

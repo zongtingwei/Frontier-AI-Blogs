@@ -1,0 +1,48 @@
+{
+  "id": "2ae46e4a8d64f0c9c50a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/presien",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:22+00:00",
+  "title": "Presien reduces critical safety events on construction sites by 70%+ with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/presien",
+  "description": "Presien cut critical safety events 70%+ on job sites. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "66beb7752596cbb17ae5b66170b0ddf59405f4922821e338180d3f993fbdba91",
+  "word_count": 1221,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/presien",
+  "last_checked_at": "2026-11-13T05:05:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:24+00:00",
+  "content_updated_at": "2026-11-13T05:05:24+00:00",
+  "path": "articles/anthropic/undated/2ae46e4a8d64f0c9c50a"
+}

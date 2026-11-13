@@ -1,0 +1,48 @@
+{
+  "id": "31661e0b7b6607095563",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:19.134Z",
+  "title": "Introducing improvements to the fine-tuning API and expanding our custom models program",
+  "published_at": "2024-04-04",
+  "last_attempt_at": "2026-11-13T05:05:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
+  "description": "We’re adding new features to help developers have more control over fine-tuning and announcing new ways to build custom models with OpenAI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "57363f4b5ad399ee8028e009b0703131267f95ebc22ed36cbc9537f3d401d6ed",
+  "word_count": 1204,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "post-training",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
+  "last_checked_at": "2026-11-13T05:05:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:44+00:00",
+  "content_updated_at": "2026-11-13T05:05:44+00:00",
+  "path": "articles/openai/2024/31661e0b7b6607095563",
+  "feed_published_at": "2024-04-04"
+}

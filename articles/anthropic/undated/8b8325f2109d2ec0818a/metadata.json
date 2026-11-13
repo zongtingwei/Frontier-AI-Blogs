@@ -1,0 +1,45 @@
+{
+  "id": "8b8325f2109d2ec0818a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/graphite",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:22+00:00",
+  "title": "Graphite speeds up code review by 40x with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/graphite",
+  "description": "Graphite speeds up code review 40x. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ede838e403eb31339ec6abc49ac6fb4a0c3df76100ef5e6490d03b833d23c741",
+  "word_count": 924,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "excel",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/graphite",
+  "last_checked_at": "2026-11-13T05:09:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:24+00:00",
+  "content_updated_at": "2026-11-13T05:09:24+00:00",
+  "path": "articles/anthropic/undated/8b8325f2109d2ec0818a"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "4b2349c3257d50210e2b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-study-mode",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-03T14:19:31.251Z",
+  "title": "Introducing study mode",
+  "published_at": "2025-07-29",
+  "last_attempt_at": "2026-11-13T05:06:48+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-study-mode",
+  "description": "Introducing study mode in ChatGPT, a new learning experience that helps you work through problems step by step, guiding students with questions, scaffolding, and feedback for deeper learning.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a8448b55d34b23169baa44f6fc0ad39c10d4c619aecace6ff70ac6d3b7031cc4",
+  "word_count": 826,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-study-mode",
+  "last_checked_at": "2026-11-13T05:06:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:51+00:00",
+  "content_updated_at": "2026-11-13T05:06:51+00:00",
+  "path": "articles/openai/2025/4b2349c3257d50210e2b",
+  "feed_published_at": "2025-07-29"
+}

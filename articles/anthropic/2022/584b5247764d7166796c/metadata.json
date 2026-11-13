@@ -1,0 +1,50 @@
+{
+  "id": "584b5247764d7166796c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/in-context-learning-and-induction-heads",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:15:22+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/2022/584b5247764d7166796c",
+  "title": "In-context learning and induction heads",
+  "published_at": "2022-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/in-context-learning-and-induction-heads",
+  "description": "We observe a sharp phase change early in training when induction heads form and in-context learning jumps, across models from 13M to 13B parameters.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html"
+  ],
+  "language": "en",
+  "content_hash": "f8cf567e088838222fd4deb27a16f1fc4ff0dd1c2fea21bfc70da03c1da728d8",
+  "word_count": 21,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/in-context-learning-and-induction-heads",
+  "last_checked_at": "2026-11-13T05:15:23+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:23+00:00",
+  "content_updated_at": "2026-11-13T05:15:23+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "3147b65856918b6810de",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/attention-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Progress on Attention",
+  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/attention-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1901.08168",
+    "https://www.jmlr.org/papers/volume11/mazumder10a/mazumder10a.pdf"
+  ],
+  "language": "en",
+  "content_hash": "122050bae723a428a6e75d0b77857e193e19b21329cf2c01fe78bba757893cb8",
+  "word_count": 4592,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/attention-update/index.html",
+  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_error": null,
+  "etag": "W/\"41ef63a0865e6c72ecb43a335a2e749e\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:43 GMT",
+  "first_archived_at": "2026-11-13T05:05:42+00:00",
+  "content_updated_at": "2026-11-13T05:05:42+00:00",
+  "path": "articles/anthropic/undated/3147b65856918b6810de",
+  "feed_updated_at": "2025-04-28T00:00:00+00:00"
+}

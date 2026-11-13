@@ -1,0 +1,45 @@
+{
+  "id": "0234bff35fd0e3ab4a84",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/launchdarkly-claire-vo",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-28T19:15:26.450Z",
+  "title": "LaunchDarkly's approach to AI-powered product management",
+  "published_at": "2025-03-04",
+  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/launchdarkly-claire-vo",
+  "description": "A conversation with Claire Vo, Chief Product Officer of LaunchDarkly, about the changing role of product managers, her anti-to-do list, and building AI-native teams.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "90eabf712c71e56a0f0a64c4abaea19fb4ef61e270395187b034a1f9355dae46",
+  "word_count": 925,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/launchdarkly-claire-vo",
+  "last_checked_at": "2026-11-13T05:03:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:44+00:00",
+  "content_updated_at": "2026-11-13T05:03:44+00:00",
+  "path": "articles/openai/2025/0234bff35fd0e3ab4a84",
+  "feed_published_at": "2025-03-04"
+}

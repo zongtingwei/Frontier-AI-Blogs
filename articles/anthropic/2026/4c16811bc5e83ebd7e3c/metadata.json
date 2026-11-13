@@ -1,0 +1,40 @@
+{
+  "id": "4c16811bc5e83ebd7e3c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-government-is-now-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:50+00:00",
+  "title": "Claude for Government is now generally available",
+  "published_at": "2026-09-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-government-is-now-generally-available",
+  "description": "Claude Code CLI and Claude for Microsoft 365 also now available in early access.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "58481cf1ee3f354867a714b140f68b819bc3e1d0add77c3c6ba3f7f8dcf50d69",
+  "word_count": 477,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-government-is-now-generally-available",
+  "last_checked_at": "2026-11-13T05:06:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:51+00:00",
+  "content_updated_at": "2026-11-13T05:06:51+00:00",
+  "path": "articles/anthropic/2026/4c16811bc5e83ebd7e3c"
+}

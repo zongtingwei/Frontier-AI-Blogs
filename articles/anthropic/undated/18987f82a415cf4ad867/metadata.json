@@ -1,0 +1,42 @@
+{
+  "id": "18987f82a415cf4ad867",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/wedia-group",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:38+00:00",
+  "title": "Wedia Group advances digital asset management with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/wedia-group",
+  "description": "Wedia cut image metadata tagging time 90%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "180f2552c092d528d80f8130aabb4b26bd04dbd830c374114d0e62e3e4f15f5a",
+  "word_count": 708,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/wedia-group",
+  "last_checked_at": "2026-11-13T05:04:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:39+00:00",
+  "content_updated_at": "2026-11-13T05:04:39+00:00",
+  "path": "articles/anthropic/undated/18987f82a415cf4ad867"
+}

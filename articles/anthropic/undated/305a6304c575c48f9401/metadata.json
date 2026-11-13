@@ -1,0 +1,54 @@
+{
+  "id": "305a6304c575c48f9401",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/abstractive-red-teaming",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Abstractive Red-Teaming of Language Model Character",
+  "last_attempt_at": "2026-11-13T05:16:21+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/abstractive-red-teaming",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
+    "https://arxiv.org/abs/2602.05910",
+    "https://arxiv.org/abs/2602.12318",
+    "https://arxiv.org/pdf/2602.12318#page=10",
+    "https://arxiv.org/pdf/2602.12318#page=16",
+    "https://arxiv.org/pdf/2602.12318#page=17",
+    "https://arxiv.org/pdf/2602.12318#page=3"
+  ],
+  "language": "en",
+  "content_hash": "13f216c422f55bb577fda791e533e45147ce533c318ca17de6a8f4fb7dea348b",
+  "word_count": 1540,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "post-training",
+      "reinforcement learning",
+      "benchmark",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/abstractive-red-teaming",
+  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:40+00:00",
+  "content_updated_at": "2026-11-13T05:05:40+00:00",
+  "path": "articles/anthropic/undated/305a6304c575c48f9401",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

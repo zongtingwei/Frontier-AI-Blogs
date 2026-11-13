@@ -1,0 +1,45 @@
+{
+  "id": "d39272b5bc5d25676884",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/scaling-the-openai-academy",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T16:38:51.736Z",
+  "last_attempt_at": "2026-11-13T05:19:30+00:00",
+  "title": "Scaling the OpenAI Academy: A new hub for AI literacy and community learning",
+  "published_at": "2025-03-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/scaling-the-openai-academy",
+  "description": "Online resource hub will support AI literacy and help people from all backgrounds access tools, best practices, and peer insights to use AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "48a661949f2b3f087bfb9a38be454a2ef7dd6a92622c84669b48becc4d14d58c",
+  "word_count": 612,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/scaling-the-openai-academy",
+  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:07+00:00",
+  "content_updated_at": "2026-11-13T05:12:07+00:00",
+  "path": "articles/openai/2025/d39272b5bc5d25676884",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

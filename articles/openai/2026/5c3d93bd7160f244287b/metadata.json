@@ -1,0 +1,48 @@
+{
+  "id": "5c3d93bd7160f244287b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-10-20T23:52:52.331Z",
+  "title": "How OpenAI delivers low-latency voice AI at scale",
+  "published_at": "2026-05-04",
+  "last_attempt_at": "2026-11-13T05:07:29+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
+  "description": "How OpenAI rebuilt its WebRTC stack to power real-time Voice AI with low latency, global scale, and seamless conversational turn-taking.",
+  "author": null,
+  "resources": [
+    "https://github.com/l7mp/stunner",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "fc0ac1bfd261604e788741ffc0039719bd3a2c559f9f70b2831621330dbc3d1a",
+  "word_count": 2805,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
+  "last_checked_at": "2026-11-13T05:07:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:32+00:00",
+  "content_updated_at": "2026-11-13T05:07:32+00:00",
+  "path": "articles/openai/2026/5c3d93bd7160f244287b",
+  "feed_published_at": "2026-05-04"
+}

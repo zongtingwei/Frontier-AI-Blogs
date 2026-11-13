@@ -1,0 +1,50 @@
+{
+  "id": "9cb7d97950332cc6696d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
+  "last_attempt_at": "2026-11-13T05:15:42+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/2021/9cb7d97950332cc6696d",
+  "title": "A Mathematical Framework for Transformer Circuits",
+  "published_at": "2021-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
+  "description": "Reverse-engineering small attention-only transformers reveals how induction heads form via head composition.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://transformer-circuits.pub/2021/framework/index.html"
+  ],
+  "language": "en",
+  "content_hash": "631d63e0283b36e2744a8512b38e058cfded6d48434b0259c7de1de366163d31",
+  "word_count": 18,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
+  "last_checked_at": "2026-11-13T05:15:44+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:44+00:00",
+  "content_updated_at": "2026-11-13T05:15:44+00:00"
+}

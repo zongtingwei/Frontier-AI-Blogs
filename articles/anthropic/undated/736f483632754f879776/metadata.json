@@ -1,0 +1,49 @@
+{
+  "id": "736f483632754f879776",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "When Models Manipulate Manifolds: The Geometry of a Counting Task",
+  "last_attempt_at": "2026-11-13T05:08:24+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+  "description": "We find geometric structure underlying the mechanisms of a fundamental language model behavior.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "3751f2252c6a0e06ca8aa2cae24b3a75cdcd0828c4b07313b9861598996453a9",
+  "word_count": 11940,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "pretraining",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+  "last_checked_at": "2026-11-13T05:08:31+00:00",
+  "last_error": null,
+  "etag": "\"40df9d86a05ecdafcbb6b69ad49cb920-4\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:54 GMT",
+  "first_archived_at": "2026-11-13T05:08:31+00:00",
+  "content_updated_at": "2026-11-13T05:08:31+00:00",
+  "path": "articles/anthropic/undated/736f483632754f879776",
+  "feed_updated_at": "2025-10-21T00:00:00+00:00"
+}

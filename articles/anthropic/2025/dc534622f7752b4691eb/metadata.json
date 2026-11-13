@@ -1,0 +1,69 @@
+{
+  "id": "dc534622f7752b4691eb",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/pretraining-data-filtering",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Enhancing Model Safety through Pretraining Data Filtering",
+  "last_attempt_at": "2026-11-13T05:16:41+00:00",
+  "published_at": "2025-08-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/pretraining-data-filtering",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1612.03651",
+    "https://arxiv.org/abs/2004.00345",
+    "https://arxiv.org/abs/2009.03300",
+    "https://arxiv.org/abs/2012.00363",
+    "https://arxiv.org/abs/2302.08582",
+    "https://arxiv.org/abs/2308.03296",
+    "https://arxiv.org/abs/2309.00667",
+    "https://arxiv.org/abs/2310.10683",
+    "https://arxiv.org/abs/2402.09739",
+    "https://arxiv.org/abs/2402.16835",
+    "https://arxiv.org/abs/2403.03218",
+    "https://arxiv.org/abs/2406.06046",
+    "https://arxiv.org/abs/2409.05816",
+    "https://arxiv.org/abs/2409.16986",
+    "https://arxiv.org/abs/2409.18025",
+    "https://arxiv.org/abs/2410.08827",
+    "https://arxiv.org/abs/2501.18837",
+    "https://arxiv.org/abs/2508.06601",
+    "https://arxiv.org/pdf/2305.10403",
+    "https://proceedings.mlr.press/v70/koh17a/koh17a.pdf"
+  ],
+  "language": "en",
+  "content_hash": "34d507ec582430b25f806b9b2119a9c3d95fb4eadcb02faa154eba046efaace6",
+  "word_count": 2512,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "pretraining",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/pretraining-data-filtering",
+  "last_checked_at": "2026-11-13T05:16:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:23+00:00",
+  "content_updated_at": "2026-11-13T05:12:23+00:00",
+  "path": "articles/anthropic/2025/dc534622f7752b4691eb",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

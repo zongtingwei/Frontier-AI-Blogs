@@ -1,0 +1,53 @@
+{
+  "id": "aa67bf587bd0c123b390",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/getting-started",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:57:41.186Z",
+  "title": "Getting started with ChatGPT",
+  "published_at": "2026-07-10",
+  "feed_published_at": "2026-07-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/getting-started",
+  "description": "Learn how to use ChatGPT, start your first conversation, and discover simple ways to write, brainstorm, and solve problems with AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-07-10",
+  "content_hash": "0104dd45f0dbd685492c68631ce0ae3ffeb7bc8447cef34a3e9adc40f459c8b3",
+  "word_count": 731,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/getting-started",
+  "last_checked_at": "2026-11-13T05:15:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:53+00:00",
+  "content_updated_at": "2026-11-13T05:15:53+00:00",
+  "path": "articles/openai/2026/aa67bf587bd0c123b390"
+}

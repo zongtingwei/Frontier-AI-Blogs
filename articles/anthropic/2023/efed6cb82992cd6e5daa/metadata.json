@@ -1,0 +1,45 @@
+{
+  "id": "efed6cb82992cd6e5daa",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/skt-partnership-announcement",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:27:34.000Z",
+  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "title": "SKT partnership announcement",
+  "published_at": "2023-08-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/skt-partnership-announcement",
+  "description": "SK Telecom invests $100 million in Anthropic and partners to build a telco-tuned version of Claude for customer service, marketing, and sales.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "8992d789d205f15dfe9f2e9747de7cf4d931cf76358ec0211914d00055e6fe4c",
+  "word_count": 294,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/skt-partnership-announcement",
+  "last_checked_at": "2026-11-13T05:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:19+00:00",
+  "content_updated_at": "2026-11-13T05:13:19+00:00",
+  "path": "articles/anthropic/2023/efed6cb82992cd6e5daa"
+}

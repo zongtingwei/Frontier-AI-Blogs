@@ -1,0 +1,57 @@
+{
+  "id": "dec620cb7225d2434a9b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-dots",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:39.207Z",
+  "title": "Introducing dots",
+  "published_at": "2026-09-29",
+  "last_attempt_at": "2026-11-13T05:12:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-dots",
+  "description": "Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "259dd34cb39e8d64f71868658bfc5d03c5e2ee512d23a891daa5b03642d58744",
+  "word_count": 1820,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-dots",
+  "last_checked_at": "2026-11-13T05:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:33+00:00",
+  "content_updated_at": "2026-11-13T05:12:33+00:00",
+  "path": "articles/openai/2026/dec620cb7225d2434a9b",
+  "feed_published_at": "2026-09-29"
+}

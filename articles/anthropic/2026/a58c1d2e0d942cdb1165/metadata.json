@@ -1,0 +1,77 @@
+{
+  "id": "a58c1d2e0d942cdb1165",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/welfare-regard",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Welfare Regard in Multi-Agent Systems",
+  "last_attempt_at": "2026-11-13T05:16:34+00:00",
+  "published_at": "2026-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/welfare-regard",
+  "description": "Anthropic Fellows Blog: We measure whether five frontier models act with regard for one another's welfare across seven multi-agent settings, and how that regard depends on the other model's identity, size, and expressed distress.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+    "https://alignment.anthropic.com/2026/ai-organizations/",
+    "https://arxiv.org/abs/1803.08884",
+    "https://arxiv.org/abs/2012.08630",
+    "https://arxiv.org/abs/2303.07103",
+    "https://arxiv.org/abs/2306.00915",
+    "https://arxiv.org/abs/2308.08708",
+    "https://arxiv.org/abs/2312.06942",
+    "https://arxiv.org/abs/2404.13076",
+    "https://arxiv.org/abs/2410.21819",
+    "https://arxiv.org/abs/2411.00986",
+    "https://arxiv.org/abs/2502.14143",
+    "https://arxiv.org/abs/2505.05410",
+    "https://arxiv.org/abs/2505.23836",
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/abs/2508.21164",
+    "https://arxiv.org/abs/2602.20628",
+    "https://arxiv.org/abs/2603.10011",
+    "https://arxiv.org/abs/2603.11353",
+    "https://arxiv.org/abs/2604.24618",
+    "https://arxiv.org/abs/2607.14345",
+    "https://arxiv.org/abs/2607.15434",
+    "https://arxiv.org/abs/2611.10017",
+    "https://digitalminds.cam/inter-ai-morality.pdf",
+    "https://docs.github.com/en/copilot/concepts/agents/code-review",
+    "https://github.com/safety-research/multi-agent-welfare-regard",
+    "https://nonhumanminds.org/wp-content/uploads/2026/07/Studying-AI-Welfare-Empirically.pdf",
+    "https://transformer-circuits.pub/2026/emotions/index.html",
+    "https://www.ai-wellbeing.org/paper.pdf"
+  ],
+  "language": "en",
+  "content_hash": "41ef9b5e8db5b79c6185f840f4d588a1dc4a655bda3c72e3d39cd2114f5868f3",
+  "word_count": 7026,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/welfare-regard",
+  "last_checked_at": "2026-11-13T05:16:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:21+00:00",
+  "content_updated_at": "2026-11-13T05:10:21+00:00",
+  "path": "articles/anthropic/2026/a58c1d2e0d942cdb1165",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

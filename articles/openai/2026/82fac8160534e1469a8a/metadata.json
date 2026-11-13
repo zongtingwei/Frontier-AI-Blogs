@@ -1,0 +1,53 @@
+{
+  "id": "82fac8160534e1469a8a",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "15 lessons learned building ChatGPT Apps",
+  "last_attempt_at": "2026-11-13T05:19:41+00:00",
+  "published_at": "2026-02-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps",
+  "description": "And how we incorporated them into a Codex Skill to help you build ChatGPT Apps 10x faster.",
+  "author": null,
+  "resources": [
+    "https://github.com/alpic-ai/skybridge",
+    "https://github.com/alpic-ai/skybridge/tree/main/skills/chatgpt-app-builder",
+    "https://github.com/openai/apps-sdk-ui",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "e3d0fa946f0bda0e5d4075d9380c71c89c0ef41ae24f2ebcad8b5093c06d8b7b",
+  "word_count": 2911,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps",
+  "last_checked_at": "2026-11-13T05:19:44+00:00",
+  "last_error": null,
+  "etag": "W/\"b7a39c23e8f93e2e887857f8b4bed2e5\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:09:00 GMT",
+  "first_archived_at": "2026-11-13T05:09:00+00:00",
+  "content_updated_at": "2026-11-13T05:09:00+00:00",
+  "path": "articles/openai/2026/82fac8160534e1469a8a",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "83e2fe829b885a768448",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chip-ganassi-racing",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/brand-stories-api/"
+  ],
+  "sitemap_lastmod": "2026-10-10T11:34:02.551Z",
+  "last_attempt_at": "2026-11-13T05:19:25+00:00",
+  "title": "Chip Ganassi Racing × OpenAI",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chip-ganassi-racing",
+  "description": "Discover how Chip Ganassi Racing and OpenAI are using AI to advance racing innovation, optimize performance, and gain an edge on the track.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "387e6278e3dbbd2c7bef1370219de97754c61a88c9439ae8d501bb8262750908",
+  "word_count": 627,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chip-ganassi-racing",
+  "last_checked_at": "2026-11-13T05:19:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:04+00:00",
+  "content_updated_at": "2026-11-13T05:09:04+00:00",
+  "path": "articles/openai/undated/83e2fe829b885a768448",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "682b40d771724435b49c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:12:31.284Z",
+  "title": "Staying ahead in the age of AI",
+  "published_at": "2025-12-16",
+  "feed_published_at": "2025-12-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:43+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/682b40d771724435b49c",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
+  "description": "Discover how leaders can build AI-ready organizations using clear strategy, training, governance, and accelerated innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://web-assets.bcg.com/a5/37/be4ddf26420e95aa7107a35aae8d/bcg-wheres-the-value-in-ai.pdf",
+    "https://xn--mediapublications-uz2j.bcg.com/BCG%E2%80%91Wheres%E2%80%91the%E2%80%91Value%E2%80%91in%E2%80%91AI.pdf"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-12-16",
+  "content_hash": "5230b5429b8d4173384374a9f778a282c9f3ccbe1474f8ebc1cafb307b2b26d5",
+  "word_count": 2397,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
+  "last_checked_at": "2026-11-13T05:17:46+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:46+00:00",
+  "content_updated_at": "2026-11-13T05:17:46+00:00"
+}

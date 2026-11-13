@@ -1,0 +1,57 @@
+{
+  "id": "41a7ee23dd72b0a200ec",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:24+00:00",
+  "title": "Using LLMs to secure source code",
+  "published_at": "2026-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
+  "description": "We share best practices for how you can work with Claude Opus to build a threat model, discover vulnerabilities in your codebase, then verify, triage, and patch them.",
+  "author": null,
+  "resources": [
+    "https://github.com/ImageMagick/ImageMagick/security/policy",
+    "https://github.com/adamshostack/4QuestionFrame",
+    "https://github.com/anthropics/claude-code-security-review",
+    "https://github.com/anthropics/defending-code-reference-harness",
+    "https://github.com/anthropics/defending-code-reference-harness/blob/main/scripts/setup_sandbox.sh",
+    "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/patch",
+    "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/threat-model",
+    "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/triage",
+    "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/vuln-scan",
+    "https://github.com/anthropics/defending-code-reference-harness/tree/main/harness"
+  ],
+  "language": "en",
+  "content_hash": "b636dc70a82e9d0c30ad951613bd31e6214b288d20334c26ffb711cb8fe430ac",
+  "word_count": 4609,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
+  "last_checked_at": "2026-11-13T05:06:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:26+00:00",
+  "content_updated_at": "2026-11-13T05:06:26+00:00",
+  "path": "articles/anthropic/2026/41a7ee23dd72b0a200ec"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "df3375b05c339b06718f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/customer-stories/ada",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-10T21:22:00.575Z",
+  "title": "Ada uses GPT‑4 to deliver a new customer service standard",
+  "published_at": "2024-09-05",
+  "feed_published_at": "2024-09-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:16:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/ada",
+  "description": "Ada uses GPT-4 to deliver a new customer service standard",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "9905353895896e35fc728175434db9ddd5a109246567fdc22059dc754fd50b46",
+  "word_count": 1070,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/customer-stories/ada",
+  "last_checked_at": "2026-11-13T05:16:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:08+00:00",
+  "content_updated_at": "2026-11-13T05:16:08+00:00",
+  "path": "articles/openai/2024/df3375b05c339b06718f"
+}

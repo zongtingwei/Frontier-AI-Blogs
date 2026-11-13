@@ -1,0 +1,57 @@
+{
+  "id": "ee502169554502dd95e8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-text-and-code-embeddings",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-06-03T18:57:26.651Z",
+  "title": "Introducing text and code embeddings",
+  "published_at": "2022-01-25",
+  "last_attempt_at": "2026-11-13T05:13:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-text-and-code-embeddings",
+  "description": "We are introducing embeddings, a new endpoint in the OpenAI API that makes it easy to perform natural language and code tasks like semantic search, clustering, topic modeling, and classification.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1803.05449",
+    "https://arxiv.org/abs/1909.09436",
+    "https://arxiv.org/abs/2104.08663",
+    "https://arxiv.org/abs/2201.10005",
+    "https://github.com/UKPLab/beir",
+    "https://github.com/facebookresearch/SentEval",
+    "https://github.com/github/CodeSearchNet",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4419fe9f858d7b8f68e766f8267837860dad0bb70b4c333fecdcecf892548ed7",
+  "word_count": 1030,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-text-and-code-embeddings",
+  "last_checked_at": "2026-11-13T05:13:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:18+00:00",
+  "content_updated_at": "2026-11-13T05:13:18+00:00",
+  "path": "articles/openai/2022/ee502169554502dd95e8",
+  "feed_published_at": "2022-01-25"
+}

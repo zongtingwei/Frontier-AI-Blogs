@@ -1,0 +1,50 @@
+{
+  "id": "cd97e33f2d57807ac4d7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:45.000Z",
+  "last_attempt_at": "2026-11-13T05:11:53+00:00",
+  "title": "Anthropic appoints KiYoung Choi as Representative Director of Korea ahead of Seoul office opening",
+  "published_at": "2026-05-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+  "description": "KiYoung Choi is joining Anthropic as Representative Director of Korea, ahead of the opening of our Seoul office.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ae261747c5ef10e40f9606bd332eeacc0ce6af0c3eeb9e3ddd4dc89e8be8fee4",
+  "word_count": 385,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+  "last_checked_at": "2026-11-13T05:11:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:53+00:00",
+  "content_updated_at": "2026-11-13T05:11:53+00:00",
+  "path": "articles/anthropic/2026/cd97e33f2d57807ac4d7"
+}

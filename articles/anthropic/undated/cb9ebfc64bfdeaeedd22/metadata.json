@@ -1,0 +1,48 @@
+{
+  "id": "cb9ebfc64bfdeaeedd22",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cox-and-accenture",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:11:48+00:00",
+  "title": "Cox Communications drives a 7x return on AI across its B2B funnel with Claude and Accenture",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cox-and-accenture",
+  "description": "Cox Communications drove a 7x return on its first year of AI investment with Accenture. Read the case study to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "46151e255d07afc02fe814b879f90882cf451e4a6ac322ec639fa8e1d5d12ba8",
+  "word_count": 2135,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cox-and-accenture",
+  "last_checked_at": "2026-11-13T05:11:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:49+00:00",
+  "content_updated_at": "2026-11-13T05:11:49+00:00",
+  "path": "articles/anthropic/undated/cb9ebfc64bfdeaeedd22"
+}

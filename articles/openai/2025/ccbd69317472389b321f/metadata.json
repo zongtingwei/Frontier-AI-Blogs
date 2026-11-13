@@ -1,0 +1,48 @@
+{
+  "id": "ccbd69317472389b321f",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/codex-at-devday",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "How Codex ran OpenAI DevDay 2025",
+  "last_attempt_at": "2026-11-13T05:19:44+00:00",
+  "published_at": "2025-10-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/codex-at-devday",
+  "description": "Learn how Codex helped us build experiences, demos, products, and more",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/gpt-oss",
+    "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-next",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "6ce199335d26664b03b609e2e40b7124c1f8dc87dc56939c3deb09320a9d2d1f",
+  "word_count": 1660,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/codex-at-devday",
+  "last_checked_at": "2026-11-13T05:19:48+00:00",
+  "last_error": null,
+  "etag": "W/\"8ebdafe7d6e563676d39fedf57e08986\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:11:51 GMT",
+  "first_archived_at": "2026-11-13T05:11:51+00:00",
+  "content_updated_at": "2026-11-13T05:11:51+00:00",
+  "path": "articles/openai/2025/ccbd69317472389b321f",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "5f7f2521c2ab0c2de83d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/build-artifacts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:37+00:00",
+  "title": "Turn ideas into interactive AI-powered apps",
+  "published_at": "2025-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/build-artifacts",
+  "description": "Turn ideas into interactive AI-powered apps through conversation—no coding required—with artifacts. Update: Artifacts now support MCP and persistent storage. (October 21, 2025) Update: Now available on Team and Enterprise plans. (July 31, 2025) Update: Now available on iOS and Android apps.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fba8a16ed446698832b3d57b2732645b03f895042467e9af62f2262f30be5e19",
+  "word_count": 405,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/build-artifacts",
+  "last_checked_at": "2026-11-13T05:07:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:39+00:00",
+  "content_updated_at": "2026-11-13T05:07:39+00:00",
+  "path": "articles/anthropic/2025/5f7f2521c2ab0c2de83d"
+}

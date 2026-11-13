@@ -1,0 +1,39 @@
+{
+  "id": "800bb849e252d3ecd4e3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-supporters",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-06-12T04:05:31.532Z",
+  "title": "OpenAI supporters",
+  "published_at": "2018-02-20",
+  "last_attempt_at": "2026-11-13T05:08:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-supporters",
+  "description": "We’re excited to welcome new donors to OpenAI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e2d637b7d9a83b0ca5056368228cd22647adfd9fee45ed1abf47e8d4db370357",
+  "word_count": 309,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-supporters",
+  "last_checked_at": "2026-11-13T05:08:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:57+00:00",
+  "content_updated_at": "2026-11-13T05:08:57+00:00",
+  "path": "articles/openai/2018/800bb849e252d3ecd4e3",
+  "feed_published_at": "2018-02-20"
+}

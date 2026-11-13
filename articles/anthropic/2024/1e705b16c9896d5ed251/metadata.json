@@ -1,0 +1,47 @@
+{
+  "id": "1e705b16c9896d5ed251",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/child-safety-principles",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T16:51:31.000Z",
+  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "title": "Aligning on child safety principles",
+  "published_at": "2024-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/child-safety-principles",
+  "description": "Alongside other leading AI companies, we're committed to robust child safety measures in the development and deployment of generative AI.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://info.thorn.org/hubfs/thorn-safety-by-design-for-generative-AI.pdf"
+  ],
+  "language": "en",
+  "content_hash": "84595caf31f4a8b50220dfff8b14405757e736b42a5e912d6f7869a8ea282e65",
+  "word_count": 484,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/child-safety-principles",
+  "last_checked_at": "2026-11-13T05:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:54+00:00",
+  "content_updated_at": "2026-11-13T05:04:54+00:00",
+  "path": "articles/anthropic/2024/1e705b16c9896d5ed251"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "d639e5b49488015d73e4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:11+00:00",
+  "title": "How monday.com transformed its platform into an agent-first product where humans and agents collaborate",
+  "published_at": "2026-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
+  "description": "The monday team shares lessons from the transition to an agent-first product after they rebuilt the platform around Anthropic's Claude.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aleksandra Todorova"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "111e2bcfa81322aa84a47f314961122d506ebfad40e4427c63cbef19a0caa4ec",
+  "word_count": 1641,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
+  "last_checked_at": "2026-11-13T05:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:12+00:00",
+  "content_updated_at": "2026-11-13T05:12:12+00:00",
+  "path": "articles/anthropic/2026/d639e5b49488015d73e4"
+}

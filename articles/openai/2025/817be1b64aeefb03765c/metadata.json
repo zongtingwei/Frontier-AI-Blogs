@@ -1,0 +1,51 @@
+{
+  "id": "817be1b64aeefb03765c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scania",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:32.231Z",
+  "title": "How Scania accelerates work with AI across its global workforce",
+  "published_at": "2025-11-19",
+  "last_attempt_at": "2026-11-13T05:08:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scania",
+  "description": "Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and strong guardrails, AI is boosting productivity, quality, and innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "63dafce57ddcb336735deedb777c7de3d44dbe2978261f6391a308545a0d2c02",
+  "word_count": 527,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scania",
+  "last_checked_at": "2026-11-13T05:08:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:59+00:00",
+  "content_updated_at": "2026-11-13T05:08:59+00:00",
+  "path": "articles/openai/2025/817be1b64aeefb03765c",
+  "feed_published_at": "2025-11-19"
+}

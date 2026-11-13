@@ -1,0 +1,46 @@
+{
+  "id": "85c315da0869d02bb899",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/mou-uk-government",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:16:26.000Z",
+  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "title": "Anthropic signs MOU with UK Government to explore how AI can transform UK public services ",
+  "published_at": "2025-02-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/mou-uk-government",
+  "description": "Announcing a Memorandum of Understanding between Anthropic and the UK Government to explore how AI can transform public services.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "49aab9f77d8b126c28a7c37b504a32982d277720e7ad62499da36b5f8f5920d8",
+  "word_count": 440,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/mou-uk-government",
+  "last_checked_at": "2026-11-13T05:09:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:09+00:00",
+  "content_updated_at": "2026-11-13T05:09:09+00:00",
+  "path": "articles/anthropic/2025/85c315da0869d02bb899"
+}

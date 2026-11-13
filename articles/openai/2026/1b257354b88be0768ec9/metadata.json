@@ -1,0 +1,50 @@
+{
+  "id": "1b257354b88be0768ec9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:34.684Z",
+  "title": "Scaling Codex to enterprises worldwide",
+  "published_at": "2026-04-21",
+  "last_attempt_at": "2026-11-13T05:04:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
+  "description": "OpenAI launches Codex Labs, partners with with Accenture, PwC, Infosys, and others to help enterprises deploy and scale Codex across the software development lifecycle, and hits 4M Codex WAU.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "d15182f4f3d230adf7e8ecfb7194d43ced288347f2357f40b4d236326892515b",
+  "word_count": 528,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
+  "last_checked_at": "2026-11-13T05:04:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:47+00:00",
+  "content_updated_at": "2026-11-13T05:04:47+00:00",
+  "path": "articles/openai/2026/1b257354b88be0768ec9",
+  "feed_published_at": "2026-04-21"
+}

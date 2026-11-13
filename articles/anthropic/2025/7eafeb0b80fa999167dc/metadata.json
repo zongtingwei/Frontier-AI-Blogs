@@ -1,0 +1,48 @@
+{
+  "id": "7eafeb0b80fa999167dc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T06:10:21.000Z",
+  "title": "Confidential Inference via Trusted Virtual Machines",
+  "last_attempt_at": "2026-11-13T05:08:51+00:00",
+  "published_at": "2025-06-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+  "description": "Announcing a new collaborative research paper on Confidential Inference, a set of tools to improve the security of our model weights and of our users' data.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf"
+  ],
+  "language": "en",
+  "content_hash": "012f3cee8b73d4116f9092018919a4a3bb91a4e37480b03be22d7ae4a763102c",
+  "word_count": 1267,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+  "last_checked_at": "2026-11-13T05:08:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:52+00:00",
+  "content_updated_at": "2026-11-13T05:08:52+00:00",
+  "path": "articles/anthropic/2025/7eafeb0b80fa999167dc"
+}

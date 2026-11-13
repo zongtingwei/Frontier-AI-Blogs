@@ -1,0 +1,57 @@
+{
+  "id": "e62972f402e43362a660",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/boston-childrens-hospital",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:48:18.080Z",
+  "title": "Boston Children’s uses AI to unlock new diagnoses",
+  "published_at": "2026-05-29",
+  "last_attempt_at": "2026-11-13T05:12:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/boston-childrens-hospital",
+  "description": "Boston Children’s Hospital uses OpenAI technology to improve patient care, reduce operational burden, and help diagnose more than 40 rare disease cases.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "56e7fc863be94b3520cbad9c5d53fa9c92ed0fdbe6b971a48e35dc26d7be7142",
+  "word_count": 887,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "clinical",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/boston-childrens-hospital",
+  "last_checked_at": "2026-11-13T05:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:54+00:00",
+  "content_updated_at": "2026-11-13T05:12:54+00:00",
+  "path": "articles/openai/2026/e62972f402e43362a660",
+  "feed_published_at": "2026-05-29"
+}

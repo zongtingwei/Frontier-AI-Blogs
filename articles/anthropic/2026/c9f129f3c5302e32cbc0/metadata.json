@@ -1,0 +1,62 @@
+{
+  "id": "c9f129f3c5302e32cbc0",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/agents-in-biology",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T00:31:39.000Z",
+  "last_attempt_at": "2026-11-13T05:11:43+00:00",
+  "title": "Paving the way for agents in biology",
+  "published_at": "2026-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/agents-in-biology",
+  "description": "In this Anthropic Science post, Laura Luebbert argues that we need to make biological data infrastructure more agent-friendly.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2606.06749",
+    "https://github.com/snap-stanford/Biomni"
+  ],
+  "language": "en",
+  "content_hash": "bbf2efbf47cc09fd26a5d44932d2f16c18b1c3730a189deaa5a0f6aa06267c40",
+  "word_count": 3012,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ],
+    "life-sciences": [
+      "protein",
+      "antibody",
+      "biological data"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/agents-in-biology",
+  "last_checked_at": "2026-11-13T05:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:44+00:00",
+  "content_updated_at": "2026-11-13T05:11:44+00:00",
+  "path": "articles/anthropic/2026/c9f129f3c5302e32cbc0"
+}

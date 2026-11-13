@@ -1,0 +1,46 @@
+{
+  "id": "4531044794d146a42387",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/arco-education",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T09:00:59.431Z",
+  "title": "Arco Educação uses GPT‑4 to improve teaching and learning in Brazil",
+  "published_at": "2024-09-17",
+  "last_attempt_at": "2026-11-13T05:06:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/arco-education",
+  "description": "Improving teaching and learning in Brazil",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "867bfcb07d7197a6b94cd8f5be0bfe3ed84b695a68e16a87930ec19357852c92",
+  "word_count": 884,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/arco-education",
+  "last_checked_at": "2026-11-13T05:06:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:34+00:00",
+  "content_updated_at": "2026-11-13T05:06:34+00:00",
+  "path": "articles/openai/2024/4531044794d146a42387",
+  "feed_published_at": "2024-09-17"
+}

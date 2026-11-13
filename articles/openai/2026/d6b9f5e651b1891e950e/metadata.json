@@ -1,0 +1,57 @@
+{
+  "id": "d6b9f5e651b1891e950e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "title": "GPT-6.1 Sol",
+  "published_at": "2026-09-29",
+  "last_attempt_at": "2026-11-13T05:12:12+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-6-1-sol",
+  "description": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6413e6a01c871567e9d63b63fb2abbaf3e1f6123295bb76cbb0e9a1e9781b29e",
+  "word_count": 1052,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-gpt-6-1-sol",
+  "last_checked_at": "2026-11-13T05:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:14+00:00",
+  "content_updated_at": "2026-11-13T05:12:14+00:00",
+  "path": "articles/openai/2026/d6b9f5e651b1891e950e",
+  "feed_published_at": "2026-09-29"
+}

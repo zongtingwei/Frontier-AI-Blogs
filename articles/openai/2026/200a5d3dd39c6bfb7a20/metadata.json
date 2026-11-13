@@ -1,0 +1,50 @@
+{
+  "id": "200a5d3dd39c6bfb7a20",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:51.241Z",
+  "title": "The EU’s next chapter in AI is agentic",
+  "published_at": "2026-10-14",
+  "last_attempt_at": "2026-11-13T05:15:03+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/200a5d3dd39c6bfb7a20",
+  "feed_published_at": "2026-10-14",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+  "description": "New analysis shows how agentic AI adoption is growing across EU enterprises and small businesses—and where deeper use could unlock more value.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/europes-agentic-opportunity.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-10-14",
+  "content_hash": "32e61fff78f49379a63c4205db01b897ede998711d4c76afeac113a4506238be",
+  "word_count": 504,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+  "last_checked_at": "2026-11-13T05:15:07+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:07+00:00",
+  "content_updated_at": "2026-11-13T05:15:07+00:00"
+}

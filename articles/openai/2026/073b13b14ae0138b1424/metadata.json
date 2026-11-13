@@ -1,0 +1,39 @@
+{
+  "id": "073b13b14ae0138b1424",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:42.855Z",
+  "title": "Supporting independent journalism in Ukraine",
+  "published_at": "2026-09-07",
+  "last_attempt_at": "2026-11-13T05:03:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
+  "description": "OpenAI, AIRPPU and WAN-IFRA launch an AI program to help Ukrainian news organizations strengthen innovation, resilience, and independent journalism.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "dad8902b0d670ec60fcbe1c0caf47b7020ec1fb7aa44d4774b3af3fc506a93f8",
+  "word_count": 453,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
+  "last_checked_at": "2026-11-13T05:03:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:58+00:00",
+  "content_updated_at": "2026-11-13T05:03:58+00:00",
+  "path": "articles/openai/2026/073b13b14ae0138b1424",
+  "feed_published_at": "2026-09-07"
+}

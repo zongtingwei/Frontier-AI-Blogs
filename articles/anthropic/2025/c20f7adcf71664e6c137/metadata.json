@@ -1,0 +1,47 @@
+{
+  "id": "c20f7adcf71664e6c137",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/paris-ai-summit",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:15:56.000Z",
+  "last_attempt_at": "2026-11-13T05:11:25+00:00",
+  "title": "Statement from Dario Amodei on the Paris AI Action Summit",
+  "published_at": "2025-02-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/paris-ai-summit",
+  "description": "A statement from Anthropic's CEO calling for greater focus and urgency on AI.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.publishing.service.gov.uk/media/679a0c48a77d250007d313ee/International_AI_Safety_Report_2025_accessible_f.pdf"
+  ],
+  "language": "en",
+  "content_hash": "d7723916c4025e431f1a7995d12bf715d3fae0d1d29c0f56cf16a498b8cf2377",
+  "word_count": 606,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/paris-ai-summit",
+  "last_checked_at": "2026-11-13T05:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:26+00:00",
+  "content_updated_at": "2026-11-13T05:11:26+00:00",
+  "path": "articles/anthropic/2025/c20f7adcf71664e6c137"
+}

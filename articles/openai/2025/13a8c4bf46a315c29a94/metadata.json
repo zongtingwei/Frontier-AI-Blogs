@@ -1,0 +1,56 @@
+{
+  "id": "13a8c4bf46a315c29a94",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/browsecomp",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:31.617Z",
+  "title": "BrowseComp: a benchmark for browsing agents",
+  "published_at": "2025-04-10",
+  "last_attempt_at": "2026-11-13T05:04:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/browsecomp",
+  "description": "BrowseComp: a benchmark for browsing agents.",
+  "author": null,
+  "resources": [
+    "http://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+    "https://arxiv.org/abs/2504.12516",
+    "https://github.com/openai",
+    "https://github.com/openai/simple-evals"
+  ],
+  "language": "en-US",
+  "content_hash": "c0b2042dcd543d30c34cfe587158b3b39231e71fd45d683bc13c17082439c894",
+  "word_count": 2063,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/browsecomp",
+  "last_checked_at": "2026-11-13T05:04:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:28+00:00",
+  "content_updated_at": "2026-11-13T05:04:28+00:00",
+  "path": "articles/openai/2025/13a8c4bf46a315c29a94",
+  "feed_published_at": "2025-04-10"
+}

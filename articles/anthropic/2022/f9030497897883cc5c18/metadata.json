@@ -1,0 +1,47 @@
+{
+  "id": "f9030497897883cc5c18",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:13:36+00:00",
+  "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+  "published_at": "2022-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
+  "description": "154 automatically generated evaluation datasets reveal sycophancy and other concerning behaviors that grow with model size and RLHF.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.09251"
+  ],
+  "language": "en",
+  "content_hash": "8611a1e83d94375e459be204ad4f5830f5d01a4daffcedf7422df09554fd91c7",
+  "word_count": 199,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
+  "last_checked_at": "2026-11-13T05:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:37+00:00",
+  "content_updated_at": "2026-11-13T05:13:37+00:00",
+  "path": "articles/anthropic/2022/f9030497897883cc5c18"
+}

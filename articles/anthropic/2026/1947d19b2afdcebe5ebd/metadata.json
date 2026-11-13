@@ -1,0 +1,47 @@
+{
+  "id": "1947d19b2afdcebe5ebd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/cowork-plugins",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:40+00:00",
+  "title": "Customize Cowork with plugins",
+  "published_at": "2026-01-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/cowork-plugins",
+  "description": "With Cowork, you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose so your team gets even better and more consistent outcomes.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/knowledge-work-plugins"
+  ],
+  "language": "en",
+  "content_hash": "418b5bcf5a430f2e75d38a4342f0192f3251f72bee2b1673f1fa88d872ccec71",
+  "word_count": 479,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/cowork-plugins",
+  "last_checked_at": "2026-11-13T05:04:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:42+00:00",
+  "content_updated_at": "2026-11-13T05:04:42+00:00",
+  "path": "articles/anthropic/2026/1947d19b2afdcebe5ebd"
+}

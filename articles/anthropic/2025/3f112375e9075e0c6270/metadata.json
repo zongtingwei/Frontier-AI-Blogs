@@ -1,0 +1,54 @@
+{
+  "id": "3f112375e9075e0c6270",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:38.000Z",
+  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "title": "Developing nuclear safeguards for AI",
+  "published_at": "2025-08-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
+  "description": "With the NNSA and DOE national labs, we co-developed a classifier that distinguishes concerning from benign nuclear-related conversations.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "e2a82d0386528aa7fab3af36fa0827f18c523d2d023038743897b1b000374797",
+  "word_count": 1096,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/anthropic/2025/3f112375e9075e0c6270"
+}

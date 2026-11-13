@@ -1,0 +1,55 @@
+{
+  "id": "d1fd9349454fb4c0e577",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/team-update-january",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-20T19:39:42.043Z",
+  "title": "Team update",
+  "published_at": "2017-01-30",
+  "last_attempt_at": "2026-11-13T05:12:00+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/team-update-january",
+  "description": "The OpenAI team is now 45 people. Together, we’re pushing the frontier of AI capabilities—whether by validating novel ideas, creating new software systems, or deploying machine learning on robots.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1312.6082",
+    "https://arxiv.org/abs/1401.6236",
+    "https://arxiv.org/abs/1606.05225",
+    "https://github.com/jeremyschlatter",
+    "https://github.com/openai",
+    "https://github.com/openai/go-vncdriver",
+    "https://github.com/rfbproto/rfbproto/blob/master/rfbproto.rst#tight-encoding",
+    "https://github.com/rospilot/rospilot",
+    "https://papers.nips.cc/paper/4074-the-multidimensional-wisdom-of-crowds.pdf",
+    "https://pdollar.github.io/files/papers/DollarCVPR10pose.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "3b1e05f23e6838a2b9f6ceab6c7e2fc673b9b750618d02749134373b37a1edfb",
+  "word_count": 1093,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/team-update-january",
+  "last_checked_at": "2026-11-13T05:12:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:03+00:00",
+  "content_updated_at": "2026-11-13T05:12:03+00:00",
+  "path": "articles/openai/2017/d1fd9349454fb4c0e577",
+  "feed_published_at": "2017-01-30"
+}

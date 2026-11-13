@@ -1,0 +1,41 @@
+# Introducing ChatGPT Edu
+
+Source: https://openai.com/index/introducing-chatgpt-edu
+
+# Introducing ChatGPT Edu
+
+An affordable offering for universities to responsibly bring AI to campus.
+
+## This post introduced ChatGPT Edu.
+
+![Media > ChatGPT Education](https://images.ctfassets.net/kftzwdyauwt9/1qCEfO78yhwFeaBFu3kCd6/b57a627f10f4a353443994ed06453056/ChatGPT_Education.png?w=3840&q=90&fm=webp)
+
+[We’re announcing ChatGPT Edu, a version of ChatGPT built for universities to responsibly deploy AI to students, faculty, researchers, and campus operations.(opens in a new window)](https://chatgpt.com/business/education) Powered by GPT‑4o, ChatGPT Edu can reason across text and vision and use advanced tools such as data analysis. This new offering includes enterprise-level security and controls and is affordable for educational institutions.
+
+We built ChatGPT Edu because we saw the success universities like the University of Oxford, [<u>Wharton School of the University of Pennsylvania</u>(opens in a new window)](https://news.wharton.upenn.edu/press-releases/2024/05/the-wharton-school-makes-strategic-investment-in-artificial-intelligence-research-and-teaching/), University of Texas at Austin, [<u>Arizona State University</u>(opens in a new window)](https://tech.asu.edu/features/a-step-forward-in-charting-the-future-of-AI-in-higher-education), and Columbia University in the City of New York were having with ChatGPT Enterprise.
+
+## How campuses use ChatGPT today
+
+ChatGPT can help with various tasks across campus, such as providing personalized tutoring for students and reviewing their resumes, helping researchers write grant applications, and assisting faculty with grading and feedback. Our university partners have found innovative ways to make AI accessible to students, faculty, researchers, and campus operations. A few examples include:
+
+- Professor Nabila El-Bassel at Columbia University is leading an [<u>initiative to integrate AI into community-based strategies to reduce overdose fatalities</u>(opens in a new window)](https://sig.columbia.edu/news/revolutionary-collaboration-columbia-uses-ai-combat-overdose-deaths-new-york-communities?utm_source=newsletter&utm_medium=email&utm_campaign=highlights021624). Her team built a GPT that analyzes and synthesizes large datasets to inform interventions, reducing weeks of research work into seconds.
+- Undergraduates and MBA students in Professor Ethan Mollick’s courses at Wharton completed their final reflection assignments through discussions with a GPT trained on course materials, reporting that ChatGPT got them to think more deeply about what they’ve learned.
+- Christiane Reves, an assistant professor at Arizona State University, [<u>is developing a custom Language Buddies GPT for students</u>(opens in a new window)](https://tech.asu.edu/meet-next-ai-powered-language-buddy) to engage in German conversations suited to their language level while receiving tailored feedback. The GPT will help students build communication skills and save faculty time on assessments.
+
+## Bringing AI into the new school year
+
+To build on these applications, we designed ChatGPT Edu as an accessible option for universities to bring AI to their campuses at scale.
+
+ChatGPT Edu includes:
+
+- Access to GPT‑4o, our flagship model, excelling in text interpretation, coding, and mathematics
+- Advanced capabilities such as data analytics, web browsing, and document summarization
+- The ability to build GPTs, custom versions of ChatGPT, and share them within university workspaces
+- Significantly higher message limits than the free version of ChatGPT
+- Improved language capabilities across quality and speed, with over 50 languages supported
+- Robust security, data privacy, and administrative controls such as group permissions, SSO, SCIM <sup>[1](https://openai.com#citation-bottom-1)</sup>, and GPT management
+- Conversations and data are not used to train OpenAI models
+
+“Integrating OpenAI's technology into our educational and operational frameworks accelerates transformation at ASU. We’re collaborating across our community to harness these tools, extending our learnings as a scalable model for other institutions.”
+
+ChatGPT Edu is designed for schools that want to deploy AI more broadly to students and their campus communities. [<u>Contact our team</u>](https://openai.com/contact-sales/) to learn more.

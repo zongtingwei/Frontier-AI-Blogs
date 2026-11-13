@@ -1,0 +1,49 @@
+{
+  "id": "fd9b87df1fe1b911c46c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/expanding-project-glasswing",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:06:30.000Z",
+  "last_attempt_at": "2026-11-13T05:13:45+00:00",
+  "title": "Expanding Project Glasswing",
+  "published_at": "2026-06-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/expanding-project-glasswing",
+  "description": "We’re extending Project Glasswing to approximately 150 new organizations in more than fifteen countries",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "444c8fbfe51b0311688f7e7776d363298435a882368a5c6f90a83462d66d6e6a",
+  "word_count": 1001,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/expanding-project-glasswing",
+  "last_checked_at": "2026-11-13T05:13:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:46+00:00",
+  "content_updated_at": "2026-11-13T05:13:46+00:00",
+  "path": "articles/anthropic/2026/fd9b87df1fe1b911c46c"
+}

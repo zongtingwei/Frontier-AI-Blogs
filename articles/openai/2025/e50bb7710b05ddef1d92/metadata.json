@@ -1,0 +1,57 @@
+{
+  "id": "e50bb7710b05ddef1d92",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/genspark",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:32:43.015Z",
+  "title": "Genspark ships no-code personal agents with GPT‑4.1 and OpenAI Realtime API",
+  "published_at": "2025-07-01",
+  "last_attempt_at": "2026-11-13T05:16:07+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/e50bb7710b05ddef1d92",
+  "feed_published_at": "2025-07-01",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/genspark",
+  "description": "Learn how Genspark built a $36M ARR AI product in 45 days—with no-code agents powered by GPT-4.1 and OpenAI Realtime API.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-07-01",
+  "content_hash": "7e1ea5d89e2183411f42bbbfadb75b1dae222b46aa5cb5b6e856ad32758a2a75",
+  "word_count": 879,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "presentation",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/genspark",
+  "last_checked_at": "2026-11-13T05:16:11+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:11+00:00",
+  "content_updated_at": "2026-11-13T05:16:11+00:00"
+}

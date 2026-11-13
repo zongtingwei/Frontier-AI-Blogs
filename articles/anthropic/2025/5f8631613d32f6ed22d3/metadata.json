@@ -1,0 +1,49 @@
+{
+  "id": "5f8631613d32f6ed22d3",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/building-safeguards-for-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:06:08.000Z",
+  "last_attempt_at": "2026-11-13T05:07:38+00:00",
+  "title": "Building safeguards for Claude",
+  "published_at": "2025-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/building-safeguards-for-claude",
+  "description": "How Anthropic's Safeguards team protects users, from policy and pre-deployment evaluations to real-time classifiers.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "3146069047b2534a9e3ba1ac1ba0af9c8de585361698eca15bb816d9f937a7a3",
+  "word_count": 1480,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/building-safeguards-for-claude",
+  "last_checked_at": "2026-11-13T05:07:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:39+00:00",
+  "content_updated_at": "2026-11-13T05:07:39+00:00",
+  "path": "articles/anthropic/2025/5f8631613d32f6ed22d3"
+}

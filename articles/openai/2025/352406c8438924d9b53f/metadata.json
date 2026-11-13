@@ -1,0 +1,52 @@
+{
+  "id": "352406c8438924d9b53f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/nonprofit-commission-advisors",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:19:36.254Z",
+  "title": "OpenAI announces nonprofit commission advisors",
+  "published_at": "2025-04-15",
+  "last_attempt_at": "2026-11-13T05:05:53+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/nonprofit-commission-advisors",
+  "description": "OpenAI is appointing four new advisors to help inform OpenAI’s philanthropic efforts.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f4fd1cecfe101838def36a040a35212a91a267ac3dba56a1a2946a59d639b981",
+  "word_count": 1074,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug development",
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/nonprofit-commission-advisors",
+  "last_checked_at": "2026-11-13T05:05:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:56+00:00",
+  "content_updated_at": "2026-11-13T05:05:56+00:00",
+  "path": "articles/openai/2025/352406c8438924d9b53f",
+  "feed_published_at": "2025-04-15"
+}

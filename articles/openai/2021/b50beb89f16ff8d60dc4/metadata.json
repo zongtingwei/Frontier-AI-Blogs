@@ -1,0 +1,39 @@
+{
+  "id": "b50beb89f16ff8d60dc4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/api-no-waitlist",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-06-03T18:57:24.224Z",
+  "title": "OpenAI’s API now available with no waitlist",
+  "published_at": "2021-11-18",
+  "last_attempt_at": "2026-11-13T05:10:55+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/api-no-waitlist",
+  "description": "Wider availability made possible by safety progress.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5c726464710f79bd0f862d9c5168791464ded2e9d534d183823eb0622ff92d19",
+  "word_count": 741,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/api-no-waitlist",
+  "last_checked_at": "2026-11-13T05:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:58+00:00",
+  "content_updated_at": "2026-11-13T05:10:58+00:00",
+  "path": "articles/openai/2021/b50beb89f16ff8d60dc4",
+  "feed_published_at": "2021-11-18"
+}

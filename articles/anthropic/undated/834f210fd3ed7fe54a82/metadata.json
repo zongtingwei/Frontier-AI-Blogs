@@ -1,0 +1,45 @@
+{
+  "id": "834f210fd3ed7fe54a82",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/triple-whale",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:00+00:00",
+  "title": "Triple Whale drives business growth with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/triple-whale",
+  "description": "Triple Whale reduces reporting time by over 70%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "5d0bd5e71aa1851bca4103550e5a3cc1e6e593a33119a72c022c4d36f34c0f73",
+  "word_count": 801,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/triple-whale",
+  "last_checked_at": "2026-11-13T05:09:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:01+00:00",
+  "content_updated_at": "2026-11-13T05:09:01+00:00",
+  "path": "articles/anthropic/undated/834f210fd3ed7fe54a82"
+}

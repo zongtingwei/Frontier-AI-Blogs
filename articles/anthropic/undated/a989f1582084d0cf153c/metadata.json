@@ -1,0 +1,73 @@
+{
+  "id": "a989f1582084d0cf153c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-11T18:10:20.077Z",
+  "title": "Claude Fable 5.2 and Mythos 5.2",
+  "last_attempt_at": "2026-11-13T05:16:34+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "description": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2608.11341",
+    "https://doi.org/10.1016/j.str.2022.09.005",
+    "https://doi.org/10.1038/s41467-022-33729-4",
+    "https://doi.org/10.1038/s41467-023-43681-6",
+    "https://doi.org/10.1038/s41467-024-52138-3",
+    "https://doi.org/10.1038/s41592-024-02174-0",
+    "https://doi.org/10.1073/pnas.2613741123",
+    "https://doi.org/10.1093/nar/gkaf422",
+    "https://doi.org/10.1101/2022.08.30.505833",
+    "https://doi.org/10.64898/2026.06.03.729735",
+    "https://github.com/aqlaboratory/openfold-3",
+    "https://www.biorxiv.org/content/10.1101/2023.06.09.544317v1"
+  ],
+  "language": "en",
+  "content_hash": "472c1bd78ab1f1de670d886984fb94f07720f76df7f37823cd06552d45513e7d",
+  "word_count": 4602,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "protein",
+      "life sciences",
+      "biomedical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "last_checked_at": "2026-11-13T05:16:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:29+00:00",
+  "content_updated_at": "2026-11-13T05:10:29+00:00",
+  "path": "articles/anthropic/undated/a989f1582084d0cf153c",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "d98e79f87911521c1f87",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-04T20:11:12.517Z",
+  "title": "Think Bigger: How Small Teams Win with ChatGPT",
+  "published_at": "2026-01-22",
+  "feed_published_at": "2026-01-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:16:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide",
+  "description": "A practical guide showing how small teams use ChatGPT to analyze data, create marketing materials, manage budgets, run meetings, and make better decisions.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-01-22",
+  "content_hash": "cf431cb0169d50ad9cd767ec9e7aeb663ded933c71db0e3001ecdc47cb79ee1e",
+  "word_count": 935,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide",
+  "last_checked_at": "2026-11-13T05:16:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:06+00:00",
+  "content_updated_at": "2026-11-13T05:16:06+00:00",
+  "path": "articles/openai/2026/d98e79f87911521c1f87"
+}

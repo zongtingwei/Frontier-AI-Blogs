@@ -1,0 +1,46 @@
+{
+  "id": "a8d82c5682b0f8f79cf8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-security-public-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:26+00:00",
+  "title": "Claude Security is now in public beta",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-security-public-beta",
+  "description": "Scan code for vulnerabilities and generate proposed fixes with Opus 4.7, on the Claude Platform, or through technology and services partners building with Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "167763f894ca11d48d66fc9074138ce217c53718831365617e607733efa80be9",
+  "word_count": 1233,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-security-public-beta",
+  "last_checked_at": "2026-11-13T05:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:28+00:00",
+  "content_updated_at": "2026-11-13T05:10:28+00:00",
+  "path": "articles/anthropic/2026/a8d82c5682b0f8f79cf8"
+}

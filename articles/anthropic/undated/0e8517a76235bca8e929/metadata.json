@@ -1,0 +1,45 @@
+{
+  "id": "0e8517a76235bca8e929",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/pratham-international",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:14+00:00",
+  "title": "How Pratham delivers personalized assessment feedback to thousands of students across India with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/pratham-international",
+  "description": "Pratham lifted grading accuracy from 30% to 80%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fda6f1feb7a37d3e7fd47fae6ca2f6a24ee78e3ecc5f0fdd29e0420ae231c4b9",
+  "word_count": 1289,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/pratham-international",
+  "last_checked_at": "2026-11-13T05:04:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:16+00:00",
+  "content_updated_at": "2026-11-13T05:04:16+00:00",
+  "path": "articles/anthropic/undated/0e8517a76235bca8e929"
+}

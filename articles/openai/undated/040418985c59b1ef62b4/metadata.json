@@ -1,0 +1,38 @@
+{
+  "id": "040418985c59b1ef62b4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/detecting-wildfires-early",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T09:04:44.936Z",
+  "last_attempt_at": "2026-11-13T05:19:14+00:00",
+  "title": "Detecting wildfires with ChatGPT",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/detecting-wildfires-early",
+  "description": "How college freshman Ryan Honary used ChatGPT to turn a science project into SensoRy AI, a sensor network that detects wildfires early.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "be498ef6f89ce2043763b8330a794f2503c4b4db3e1fb879b1fbf5cb0a59060a",
+  "word_count": 662,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/detecting-wildfires-early",
+  "last_checked_at": "2026-11-13T05:03:49+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/detecting-wildfires-early",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:49+00:00",
+  "content_updated_at": "2026-11-13T05:03:49+00:00",
+  "path": "articles/openai/undated/040418985c59b1ef62b4",
+  "date_needs_recheck": true
+}

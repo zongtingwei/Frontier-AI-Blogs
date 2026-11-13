@@ -1,0 +1,51 @@
+{
+  "id": "7940727f22874991739a",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/taste",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "TASTE: Can AI Models Judge AI Safety Research Proposals?",
+  "last_attempt_at": "2026-11-13T05:16:26+00:00",
+  "published_at": "2026-08-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/taste",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+    "https://alignment.anthropic.com/2026/conceptual-reasoning-index/",
+    "https://arxiv.org/abs/2511.22662",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf"
+  ],
+  "language": "en",
+  "content_hash": "aea8c64a048ad9433deed4f3ff20c61a0caacde5883eaf14b10528ffa1f65af9",
+  "word_count": 1069,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/taste",
+  "last_checked_at": "2026-11-13T05:16:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:40+00:00",
+  "content_updated_at": "2026-11-13T05:08:40+00:00",
+  "path": "articles/anthropic/2026/7940727f22874991739a",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

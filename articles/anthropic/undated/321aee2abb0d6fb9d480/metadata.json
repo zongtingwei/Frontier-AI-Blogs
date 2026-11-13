@@ -1,0 +1,57 @@
+{
+  "id": "321aee2abb0d6fb9d480",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Toy Models of Superposition",
+  "last_attempt_at": "2026-11-13T05:05:43+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1408.5099",
+    "https://arxiv.org/abs/1411.4357",
+    "https://arxiv.org/abs/2210.01892",
+    "https://arxiv.org/pdf/2210.13382.pdf",
+    "https://arxiv.org/pdf/2211.09169.pdf",
+    "https://github.com/anthropics/toy-models-of-superposition",
+    "https://github.com/wattenberg/superposition/blob/main/Exploring_Exact_Toy_Models.ipynb"
+  ],
+  "language": "en",
+  "content_hash": "fae9ac1514a8e13ac0073cb2e0aa9741b2d2cc5f07e0cbc0ee912c5c84dacf4d",
+  "word_count": 22447,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability",
+      "context",
+      "multimodal"
+    ],
+    "life-sciences": [
+      "protein"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+  "last_checked_at": "2026-11-13T05:05:45+00:00",
+  "last_error": null,
+  "etag": "W/\"183a06737ebae44a454604e7b7e9a97e\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:18 GMT",
+  "first_archived_at": "2026-11-13T05:05:45+00:00",
+  "content_updated_at": "2026-11-13T05:05:45+00:00",
+  "path": "articles/anthropic/undated/321aee2abb0d6fb9d480",
+  "feed_updated_at": "2022-09-14T00:00:00+00:00"
+}

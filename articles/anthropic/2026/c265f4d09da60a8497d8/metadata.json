@@ -1,0 +1,45 @@
+{
+  "id": "c265f4d09da60a8497d8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/services-track-partner-hub",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T00:03:07.000Z",
+  "last_attempt_at": "2026-11-13T05:11:26+00:00",
+  "title": "Introducing the Services Track and Partner Hub of the Claude Partner Network",
+  "published_at": "2026-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/services-track-partner-hub",
+  "description": "Two new components of the Claude Partner Network make it easier for enterprises to find the firms that help put Claude into production.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "d8d746326b0ecd065f1a9a2c5ad4bde961d4b5f456dc0e1c6cf621e17b86b98a",
+  "word_count": 1094,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/services-track-partner-hub",
+  "last_checked_at": "2026-11-13T05:11:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:27+00:00",
+  "content_updated_at": "2026-11-13T05:11:27+00:00",
+  "path": "articles/anthropic/2026/c265f4d09da60a8497d8"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "c050aa0c7cd8f1bc0da2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:11:23+00:00",
+  "title": "Anthropic raises $124 million to build more reliable, general AI systems",
+  "published_at": "2021-05-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+  "description": "Anthropic's Series A, led by Jaan Tallinn, funds research toward steerable, interpretable, and robust large-scale AI systems.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Peter McCrory"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1706.03741",
+    "https://arxiv.org/abs/2005.14165",
+    "https://arxiv.org/abs/2010.14701",
+    "https://arxiv.org/pdf/1606.06565.pdf"
+  ],
+  "language": "en",
+  "content_hash": "463f5104311b5c41aeb8bfa8eac92e823d19a2957fa16f91a1a6a88e6881f636",
+  "word_count": 283,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+  "last_checked_at": "2026-11-13T05:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:24+00:00",
+  "content_updated_at": "2026-11-13T05:11:24+00:00",
+  "path": "articles/anthropic/2021/c050aa0c7cd8f1bc0da2"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "8c84b8422093501f7094",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:25.949Z",
+  "title": "A shared playbook for trustworthy third party evaluations",
+  "published_at": "2026-05-29",
+  "last_attempt_at": "2026-11-13T05:09:24+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
+  "description": "OpenAI shares guidance on third-party AI evaluations, covering how to assess model capabilities, safeguards, and validity for frontier systems.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2603.11214",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "fe6ab97c31ec342aa39ea84e3faca42be6e39b2b13876652bf65d40a3f9cb1a7",
+  "word_count": 2727,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
+  "last_checked_at": "2026-11-13T05:09:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:25+00:00",
+  "content_updated_at": "2026-11-13T05:09:25+00:00",
+  "path": "articles/openai/2026/8c84b8422093501f7094",
+  "feed_published_at": "2026-05-29"
+}

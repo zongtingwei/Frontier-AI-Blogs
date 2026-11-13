@@ -1,0 +1,55 @@
+{
+  "id": "67672a694e389b29af55",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/customer-stories/amplitude",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-13T04:43:04.885Z",
+  "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+  "published_at": "2026-11-12",
+  "feed_published_at": "2026-11-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/amplitude",
+  "description": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-12",
+  "content_hash": "26819057cba926ce5b900330a8867ed407ac48f9992c3ad67b1aa27ffcec65d4",
+  "word_count": 1061,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/customer-stories/amplitude",
+  "last_checked_at": "2026-11-13T05:15:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:30+00:00",
+  "content_updated_at": "2026-11-13T05:15:30+00:00",
+  "path": "articles/openai/2026/67672a694e389b29af55"
+}

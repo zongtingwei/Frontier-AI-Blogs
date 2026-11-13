@@ -1,0 +1,49 @@
+{
+  "id": "49090b5da7f8294943b4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/improving-language-model-behavior",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T06:03:35.809Z",
+  "title": "Improving language model behavior by training on a curated dataset",
+  "published_at": "2021-06-10",
+  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/improving-language-model-behavior",
+  "description": "Our latest research finds we can improve language model behavior with respect to specific behavioral values by fine-tuning on a small, curated dataset.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2005.14165",
+    "https://cdn.openai.com/palms.pdf",
+    "https://github.com/openai",
+    "https://github.com/openai/gpt-3/blob/master/model-card.md"
+  ],
+  "language": "en-US",
+  "content_hash": "bcd921634124af3f91ec69be2c26db1b059db112bb18933447fbf88d76114795",
+  "word_count": 1189,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/improving-language-model-behavior",
+  "last_checked_at": "2026-11-13T05:06:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:44+00:00",
+  "content_updated_at": "2026-11-13T05:06:44+00:00",
+  "path": "articles/openai/2021/49090b5da7f8294943b4",
+  "feed_published_at": "2021-06-10"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "6037d3bdef49eff077f9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:07:39+00:00",
+  "title": "Towards monosemanticity: Decomposing language models with dictionary learning",
+  "published_at": "2023-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
+  "description": "Using dictionary learning to decompose a transformer layer into thousands of monosemantic features, a path past the polysemantic-neuron problem.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "be5345069d8a92c0d2d0dc68d4b515d434e08e470dc7b06ef0ebb731ae8e25ab",
+  "word_count": 137,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
+  "last_checked_at": "2026-11-13T05:07:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:40+00:00",
+  "content_updated_at": "2026-11-13T05:07:40+00:00",
+  "path": "articles/anthropic/2023/6037d3bdef49eff077f9"
+}

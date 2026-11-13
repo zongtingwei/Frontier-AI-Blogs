@@ -1,0 +1,55 @@
+{
+  "id": "e51a9f82540a18418c66",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:59:56.000Z",
+  "last_attempt_at": "2026-11-13T05:12:47+00:00",
+  "title": "Anthropic expands global leadership in enterprise AI, naming Chris Ciauri as Managing Director of International",
+  "published_at": "2025-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+  "description": "Chris Ciauri joins Anthropic as Managing Director of International, adding to our global leadership team as we expand our worldwide presence.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "3ae14b9f1f99f647669fc62d7af7a407e04f1cea1650b1fb91e708b411cf9323",
+  "word_count": 781,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+  "last_checked_at": "2026-11-13T05:12:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:48+00:00",
+  "content_updated_at": "2026-11-13T05:12:48+00:00",
+  "path": "articles/anthropic/2025/e51a9f82540a18418c66"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "684a18e96f3c7cb5fad5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/new-economic-analysis",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs-news-listed/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-04T16:33:40.161Z",
+  "title": "OpenAI’s new economic analysis",
+  "published_at": "2025-07-22",
+  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/new-economic-analysis",
+  "description": "Analysis provides insights into ChatGPT’s impact on the economy. OpenAI also launches new research collaboration to study AI’s broader effects on the labor market and productivity.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/be0fe9e0-eb97-43d1-9614-99f2bd948bcc/OpenAI_Productivity-Note_Jul-2025.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e35f1ec094ef5bf73c5b4cdab12aab17c5d4fd011301b12eee1829b54240ce46",
+  "word_count": 619,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/new-economic-analysis",
+  "last_checked_at": "2026-11-13T05:08:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:01+00:00",
+  "content_updated_at": "2026-11-13T05:08:01+00:00",
+  "path": "articles/openai/2025/684a18e96f3c7cb5fad5",
+  "feed_published_at": "2025-07-22"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dd35b0d0e3a26112b787",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/claude-science-product-guide",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:25+00:00",
+  "title": "Claude Science product guide",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/claude-science-product-guide",
+  "description": "A practical deployment guide for Claude Science: which Claude surface to use when, a phased rollout roadmap, customer examples, and IT FAQs.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/b3b5bed92304446a922204a173a864d75a04f2a4.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "ca95c6bab98f57dbefd7f4ba3e5769e3f2927fb4ea70ea86509560d6bcb77171",
+  "word_count": 86,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/claude-science-product-guide",
+  "last_checked_at": "2026-11-13T05:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:26+00:00",
+  "content_updated_at": "2026-11-13T05:12:26+00:00",
+  "path": "articles/anthropic/undated/dd35b0d0e3a26112b787"
+}

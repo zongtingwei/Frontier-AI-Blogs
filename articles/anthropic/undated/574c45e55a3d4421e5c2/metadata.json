@@ -1,0 +1,45 @@
+{
+  "id": "574c45e55a3d4421e5c2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/wiz",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:16+00:00",
+  "title": "Wiz migrates a 50,000-line codebase with Claude Code, achieving 2x performance gains",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/wiz",
+  "description": "Wiz migrated 50,000 lines of Python in 20 hours. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "666becf21acbd5d07ab528068b304ee20c57462833e51f733152a4de848feb52",
+  "word_count": 1218,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/wiz",
+  "last_checked_at": "2026-11-13T05:07:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:17+00:00",
+  "content_updated_at": "2026-11-13T05:07:17+00:00",
+  "path": "articles/anthropic/undated/574c45e55a3d4421e5c2"
+}

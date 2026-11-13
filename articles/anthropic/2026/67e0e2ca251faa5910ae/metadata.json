@@ -1,0 +1,41 @@
+{
+  "id": "67e0e2ca251faa5910ae",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "title": "Code Review is now generally available",
+  "published_at": "2026-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+  "description": "Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c820fbbcc8ebbe989a7a18182a109be647921fcf890af39730ce16b886b8bde7",
+  "word_count": 322,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+  "last_checked_at": "2026-11-13T05:08:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:00+00:00",
+  "content_updated_at": "2026-11-13T05:08:00+00:00",
+  "path": "articles/anthropic/2026/67e0e2ca251faa5910ae"
+}

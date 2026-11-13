@@ -1,0 +1,49 @@
+{
+  "id": "e6440ed4df51ca0e6448",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:52+00:00",
+  "title": "How Claude Code works in large codebases: Best practices and where to start",
+  "published_at": "2026-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
+  "description": "The most successful Claude Code deployments share a set of recognizable patterns across configurations, tooling, and org structure. This article is part of Claude Code at scale, a new series covering best practices for engineering organizations building with Claude Code at enterprise scale.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "270abba0e30d494319e671be8b6ff8ea67ce4601f49843d8a5052abbfc0d7206",
+  "word_count": 2849,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
+  "last_checked_at": "2026-11-13T05:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:54+00:00",
+  "content_updated_at": "2026-11-13T05:12:54+00:00",
+  "path": "articles/anthropic/2026/e6440ed4df51ca0e6448"
+}

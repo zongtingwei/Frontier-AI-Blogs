@@ -1,0 +1,55 @@
+{
+  "id": "8f63dfa1697f2fa8f9bb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claudes-constitution",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T04:29:15.000Z",
+  "last_attempt_at": "2026-11-13T05:09:30+00:00",
+  "title": "Claude’s constitution",
+  "published_at": "2023-05-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/news/claudes-constitution",
+  "description": "How Claude's constitution—explicit principles drawn from sources like the UN Declaration of Human Rights—guides its training.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.08073",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf"
+  ],
+  "language": "en",
+  "content_hash": "74c3eb04c80fc28d5c9a8c64c35890b1a10fc1f62f64b697736a52b783042b97",
+  "word_count": 3170,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reinforcement learning",
+      "context"
+    ],
+    "life-sciences": [
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claudes-constitution",
+  "last_checked_at": "2026-11-13T05:09:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:31+00:00",
+  "content_updated_at": "2026-11-13T05:09:31+00:00",
+  "path": "articles/anthropic/2023/8f63dfa1697f2fa8f9bb"
+}

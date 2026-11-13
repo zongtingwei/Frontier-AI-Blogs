@@ -1,0 +1,55 @@
+{
+  "id": "f2694bfa96c49e91da59",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/path-to-astra",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:36.297Z",
+  "title": "Path to Astra: critical capabilities and frontier safeguards",
+  "published_at": "2026-09-01",
+  "last_attempt_at": "2026-11-13T05:19:14+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/f2694bfa96c49e91da59",
+  "feed_published_at": "2026-09-01",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/path-to-astra",
+  "description": "Astra is the first OpenAI model to meet the Critical cybersecurity capability threshold under the Preparedness Framework, with stronger safeguards for release.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-09-01",
+  "content_hash": "e6fdabdbfd1d2271fe406cef1c9802848ac96da65010e0b459c9259a3083e4eb",
+  "word_count": 2058,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/path-to-astra",
+  "last_checked_at": "2026-11-13T05:19:18+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:19:18+00:00",
+  "content_updated_at": "2026-11-13T05:19:18+00:00"
+}

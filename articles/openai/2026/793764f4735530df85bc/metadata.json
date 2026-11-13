@@ -1,0 +1,52 @@
+{
+  "id": "793764f4735530df85bc",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Making private MCP servers reachable without making them public",
+  "last_attempt_at": "2026-11-13T05:19:40+00:00",
+  "published_at": "2026-06-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products",
+  "description": "How we preserved private network boundaries while supporting MCP streaming, authentication, and an inspectable client.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook",
+    "https://github.com/openai/tunnel-client",
+    "https://github.com/openai/tunnel-client/tree/master/plugins/tunnel-mcp"
+  ],
+  "language": "en",
+  "content_hash": "e71a7a14c8c7ecf880c2ec1365514199269bef01f35c03e06e0c2a382bc94513",
+  "word_count": 1653,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products",
+  "last_checked_at": "2026-11-13T05:19:43+00:00",
+  "last_error": null,
+  "etag": "W/\"b8281a54b7471c01f449642f99403ec1\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:39:16 GMT",
+  "first_archived_at": "2026-11-13T05:08:38+00:00",
+  "content_updated_at": "2026-11-13T05:08:38+00:00",
+  "path": "articles/openai/2026/793764f4735530df85bc",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

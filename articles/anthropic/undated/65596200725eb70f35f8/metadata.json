@@ -1,0 +1,48 @@
+{
+  "id": "65596200725eb70f35f8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/blank-metal-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "title": "How Blank Metal, a lean professional services firm, runs on Claude Cowork",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/blank-metal-qa",
+  "description": "Blank Metal trained 700+ people on Claude Cowork and runs 90% of its engineering through Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "93cc94033e5d630828dd329759f463ea08cf70d00f50d68411918349c99ce5b6",
+  "word_count": 1511,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "powerpoint",
+      "meeting",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/blank-metal-qa",
+  "last_checked_at": "2026-11-13T05:07:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:53+00:00",
+  "content_updated_at": "2026-11-13T05:07:53+00:00",
+  "path": "articles/anthropic/undated/65596200725eb70f35f8"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "921456099702a7322cb0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/ai-fundamentals",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-13T00:33:36.023Z",
+  "last_attempt_at": "2026-11-13T05:15:37+00:00",
+  "title": "AI fundamentals",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/ai-fundamentals",
+  "description": "Learn the fundamentals of AI, including how AI systems are built and used, how OpenAI products and APIs work, and principles for responsible AI use.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "02732e21d65aefd8090632a38620e6bdd723fd865f07cebd66050430fdfe0a0a",
+  "word_count": 111,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/ai-fundamentals",
+  "last_checked_at": "2026-11-13T05:15:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:40+00:00",
+  "content_updated_at": "2026-11-13T05:15:40+00:00",
+  "path": "articles/openai/undated/921456099702a7322cb0"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "85bbe066139c673fbb76",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-08-17T22:02:12.468Z",
+  "title": "Pioneering an AI clinical copilot with Penda Health",
+  "published_at": "2025-07-22",
+  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+  "description": "OpenAI and Penda Health debut an AI clinical copilot that cuts diagnostic errors by 16% in real-world use—offering a new path for safe, effective AI in healthcare.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2506.22405",
+    "https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "02b3ff129e9b95db1ba26865a00f5c3567245f9a301ffb152c52d99d59a272ea",
+  "word_count": 2526,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+  "last_checked_at": "2026-11-13T05:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:10+00:00",
+  "content_updated_at": "2026-11-13T05:09:10+00:00",
+  "path": "articles/openai/2025/85bbe066139c673fbb76",
+  "feed_published_at": "2025-07-22"
+}

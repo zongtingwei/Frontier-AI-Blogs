@@ -1,0 +1,46 @@
+{
+  "id": "ab64d8954ad72ce1da90",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-2-1-prompting",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:33+00:00",
+  "title": "Long context prompting for Claude 2.1",
+  "published_at": "2023-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-2-1-prompting",
+  "description": "Claude 2.1 excels at retrieving information across its 200K context window, with a simple prompt adjustment improving accuracy from 27% to 98%. Claude 2.1’s performance when retrieving an individual sentence across its full 200K token context window.",
+  "author": null,
+  "resources": [
+    "https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY23%20Summary%20of%20Appropriations%20Provisions.pdf"
+  ],
+  "language": "en",
+  "content_hash": "0f639f07edcc3161d75eb4922c8920117baaad13114863c21224b202f26eae63",
+  "word_count": 932,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-2-1-prompting",
+  "last_checked_at": "2026-11-13T05:10:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:35+00:00",
+  "content_updated_at": "2026-11-13T05:10:35+00:00",
+  "path": "articles/anthropic/2023/ab64d8954ad72ce1da90"
+}

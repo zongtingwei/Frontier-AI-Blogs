@@ -1,0 +1,48 @@
+{
+  "id": "a51b48a9155ccfe70ab4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sora-system-card",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-05T11:23:47.622Z",
+  "title": "Sora System Card",
+  "published_at": "2024-12-09",
+  "last_attempt_at": "2026-11-13T05:10:19+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sora-system-card",
+  "description": "Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is designed to give people expanded tools for storytelling and creative expression.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.justice.gov/d9/2023-06/child_sexual_abuse_material_2.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "d2795ca835b6c1caf9bdeaa20aca9df06acfc02ffdc712649485fd1599bbac20",
+  "word_count": 4570,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sora-system-card",
+  "last_checked_at": "2026-11-13T05:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:21+00:00",
+  "content_updated_at": "2026-11-13T05:10:21+00:00",
+  "path": "articles/openai/2024/a51b48a9155ccfe70ab4",
+  "feed_published_at": "2024-12-09"
+}

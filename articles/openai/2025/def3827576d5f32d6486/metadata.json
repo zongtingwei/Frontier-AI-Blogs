@@ -1,0 +1,54 @@
+{
+  "id": "def3827576d5f32d6486",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/bny",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:56.480Z",
+  "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
+  "published_at": "2025-12-12",
+  "last_attempt_at": "2026-11-13T05:12:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/bny",
+  "description": "BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8490a355d128d6455d48ff898b03bb6b14eb5f274d3675cb0e8a1a769b9088a1",
+  "word_count": 1604,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/bny",
+  "last_checked_at": "2026-11-13T05:12:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:34+00:00",
+  "content_updated_at": "2026-11-13T05:12:34+00:00",
+  "path": "articles/openai/2025/def3827576d5f32d6486",
+  "feed_published_at": "2025-12-12"
+}

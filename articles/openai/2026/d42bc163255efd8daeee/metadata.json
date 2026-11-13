@@ -1,0 +1,59 @@
+{
+  "id": "d42bc163255efd8daeee",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/build-week-winners",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Meet the winners of OpenAI Build Week",
+  "last_attempt_at": "2026-11-13T05:19:45+00:00",
+  "published_at": "2026-08-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/build-week-winners",
+  "description": "From a short-staffed veterinary clinic to speech accessibility, spatial audio, and ancient machines, the winning projects started with problems their builders knew well.",
+  "author": null,
+  "resources": [
+    "https://github.com/BashaarJavaid/MCP-Sentinel",
+    "https://github.com/atarantino/AirBridge",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "7a9e655e59f85382718272ee22ce2d129c52dced1a7ac51ce3d1f4243d408b9f",
+  "word_count": 2403,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ],
+    "life-sciences": [
+      "clinical",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/build-week-winners",
+  "last_checked_at": "2026-11-13T05:19:49+00:00",
+  "last_error": null,
+  "etag": "W/\"9d786280f18cd406f1a6544199aa345f\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:33:16 GMT",
+  "first_archived_at": "2026-11-13T05:12:07+00:00",
+  "content_updated_at": "2026-11-13T05:12:07+00:00",
+  "path": "articles/openai/2026/d42bc163255efd8daeee",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

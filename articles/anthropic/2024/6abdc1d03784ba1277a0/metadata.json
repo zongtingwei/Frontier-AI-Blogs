@@ -1,0 +1,45 @@
+{
+  "id": "6abdc1d03784ba1277a0",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/golden-gate-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T02:50:35.000Z",
+  "last_attempt_at": "2026-11-13T05:08:06+00:00",
+  "title": "Golden Gate Claude",
+  "published_at": "2024-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/golden-gate-claude",
+  "description": "When we amplify the \"Golden Gate Bridge\" feature, Claude's responses focus on the bridge. For a short time, anyone can interact with this model.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "5c249e4f23f2bcca6f17f86ca3168de9a17759dc181867122c864516e419c342",
+  "word_count": 515,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/golden-gate-claude",
+  "last_checked_at": "2026-11-13T05:08:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:06+00:00",
+  "content_updated_at": "2026-11-13T05:08:06+00:00",
+  "path": "articles/anthropic/2024/6abdc1d03784ba1277a0"
+}

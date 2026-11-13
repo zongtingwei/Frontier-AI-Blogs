@@ -1,0 +1,54 @@
+{
+  "id": "dd954fe97ea9426708a1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/fine-tuning-gpt-2",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-08-26T15:25:31.083Z",
+  "title": "Fine-tuning GPT‑2 from human preferences",
+  "published_at": "2019-09-19",
+  "last_attempt_at": "2026-11-13T05:12:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/fine-tuning-gpt-2",
+  "description": "We’ve fine-tuned the 774M parameter GPT-2 language model using human feedback for various tasks, successfully matching the preferences of the external human labelers, though those preferences did not always match our own. Specifically, for summarization tasks the labelers preferred sentences copied wholesale from the input (we’d only asked them to ensure accuracy), so our models learned to copy. Summarization required 60k human labels; simpler tasks which continue text in various styles required only 5k. Our motivation is to move safety techniques closer to the general task of “machines talking to humans,” which we believe is key to extracting information about human values.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1705.04304",
+    "https://arxiv.org/abs/1811.06521",
+    "https://arxiv.org/abs/1909.08593",
+    "https://github.com/abisee/cnn-dailymail",
+    "https://github.com/openai",
+    "https://github.com/openai/lm-human-preferences",
+    "https://github.com/soskek/bookcorpus"
+  ],
+  "language": "en-US",
+  "content_hash": "cb09aeed57b8e19844733cde218dfa4c4b2915dc5c3b940c3b0fc6d6617b8e92",
+  "word_count": 1683,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "reinforcement learning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/fine-tuning-gpt-2",
+  "last_checked_at": "2026-11-13T05:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:30+00:00",
+  "content_updated_at": "2026-11-13T05:12:30+00:00",
+  "path": "articles/openai/2019/dd954fe97ea9426708a1",
+  "feed_published_at": "2019-09-19"
+}

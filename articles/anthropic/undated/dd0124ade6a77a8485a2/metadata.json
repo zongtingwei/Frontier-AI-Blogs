@@ -1,0 +1,40 @@
+{
+  "id": "dd0124ade6a77a8485a2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/brian-impact-foundation",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:24+00:00",
+  "title": "Brian Impact Foundation powers their search for the next generation of social innovators with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/brian-impact-foundation",
+  "description": "Brian Impact Foundation reviewed 100x more candidates. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7861f684da2a02f1c9e691b5130e181be271e4e1712fec6eb2b749d9dccfa04d",
+  "word_count": 671,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/brian-impact-foundation",
+  "last_checked_at": "2026-11-13T05:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:25+00:00",
+  "content_updated_at": "2026-11-13T05:12:25+00:00",
+  "path": "articles/anthropic/undated/dd0124ade6a77a8485a2"
+}

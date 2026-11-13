@@ -1,0 +1,49 @@
+{
+  "id": "79ea228e76a8f51b22b5",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/krishna-rao-joins-anthropic",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T16:54:06.000Z",
+  "last_attempt_at": "2026-11-13T05:08:39+00:00",
+  "title": "Krishna Rao joins Anthropic as Chief Financial Officer",
+  "published_at": "2024-05-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/krishna-rao-joins-anthropic",
+  "description": "Krishna Rao brings nearly 20 years of strategic finance experience from Airbnb, Cedar, and Fanatics Commerce to Anthropic.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "1e070270bd0e5e24c0d48d3d1c164da649a774340eb2adefee31c42622660976",
+  "word_count": 346,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/krishna-rao-joins-anthropic",
+  "last_checked_at": "2026-11-13T05:08:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:39+00:00",
+  "content_updated_at": "2026-11-13T05:08:39+00:00",
+  "path": "articles/anthropic/2024/79ea228e76a8f51b22b5"
+}

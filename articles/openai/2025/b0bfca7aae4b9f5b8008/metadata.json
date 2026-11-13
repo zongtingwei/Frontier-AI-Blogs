@@ -1,0 +1,46 @@
+{
+  "id": "b0bfca7aae4b9f5b8008",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/deutsche-telekom-collaboration",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-02T14:33:17.188Z",
+  "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
+  "published_at": "2025-12-09",
+  "last_attempt_at": "2026-11-13T05:10:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/deutsche-telekom-collaboration",
+  "description": "OpenAI is collaborating with Deutsche Telekom to bring advanced, multilingual AI experiences to millions of people across Europe. ChatGPT Enterprise will also be deployed to help employees at Deutsche Telekom improve workflows and accelerate innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "dc414199b1bf36d97b9ab3ad555219b30201070a41219cb4604babd5c046cb0a",
+  "word_count": 289,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/deutsche-telekom-collaboration",
+  "last_checked_at": "2026-11-13T05:10:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:48+00:00",
+  "content_updated_at": "2026-11-13T05:10:48+00:00",
+  "path": "articles/openai/2025/b0bfca7aae4b9f5b8008",
+  "feed_published_at": "2025-12-09"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3368e02f484edc23efd1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:05:47.000Z",
+  "last_attempt_at": "2026-11-13T05:05:46+00:00",
+  "title": " Expanding our support for scientists",
+  "published_at": "2026-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "3007755828fca036b56944134f5121dea2a66a8dc43cd4a111a819ef0cf7ad2b",
+  "word_count": 411,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "drug development",
+      "protein",
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+  "last_checked_at": "2026-11-13T05:05:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:47+00:00",
+  "content_updated_at": "2026-11-13T05:05:47+00:00",
+  "path": "articles/anthropic/2026/3368e02f484edc23efd1"
+}

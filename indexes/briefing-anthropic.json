@@ -1,0 +1,724 @@
+{
+  "generated_at": "2026-11-13T05:20:25+00:00",
+  "publisher": "anthropic",
+  "archive_status": {
+    "started_at": "2026-11-13T05:19:14+00:00",
+    "finished_at": "2026-11-13T05:19:52+00:00",
+    "mode": "backfill",
+    "status": "partial",
+    "discovered": 2711,
+    "archived": 2709,
+    "pending": 6,
+    "new": 2,
+    "updated": 0,
+    "failures": 6
+  },
+  "instructions": "Read original.md before summarizing. Distinguish publication from backfill; verify live availability claims. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
+  "candidates": [
+    {
+      "id": "23e8ac3f97dad8c18289",
+      "source": "alignment",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "description": "Anthropic Fellows Blog: When several users each delegate to their own agent and those agents share a resource, group outcomes are worse than when one agent serves everyone, and the agents show problematic behaviors that vary by model and environment.",
+      "published_at": "2026-11-11",
+      "first_seen_at": "2026-11-13T05:03:21+00:00",
+      "content_updated_at": "2026-11-13T05:05:07+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/worse-together",
+      "content_hash": "ea9eac04081bffd019bf97e98fb0de5180399b97328031362dcfd317c23a989d",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
+      "word_count": 1928,
+      "previously_delivered": false
+    },
+    {
+      "id": "a91f693ccfefbc443422",
+      "source": "alignment",
+      "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
+      "description": null,
+      "published_at": "2026-11-10",
+      "first_seen_at": "2026-11-13T05:03:21+00:00",
+      "content_updated_at": "2026-11-13T05:10:27+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
+      "content_hash": "343e819f2c0df45eaf7fc768ab01fb006dccba4e7c4c32131ac5c6ec9676d843",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/a91f693ccfefbc443422",
+      "word_count": 1582,
+      "previously_delivered": false
+    },
+    {
+      "id": "efcd29611b5022c67331",
+      "source": "claude",
+      "title": "JPMorganChase expands Claude Code to more employees across the firm",
+      "description": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
+      "published_at": "2026-11-09",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:13:19+00:00",
+      "canonical_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+      "content_hash": "77efd9c3a358c363df8a8a090eac2d7c3f027d1ffd69ea6ddd147096148b8d26",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/efcd29611b5022c67331",
+      "word_count": 437,
+      "previously_delivered": false
+    },
+    {
+      "id": "6d32c6450e41928930d3",
+      "source": "claude-developers",
+      "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
+      "description": "Which Claude model to pick, what they cost, and how to use them together.",
+      "published_at": "2026-11-09",
+      "first_seen_at": "2026-11-13T05:03:19+00:00",
+      "content_updated_at": "2026-11-13T05:08:14+00:00",
+      "canonical_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
+      "content_hash": "0c089a4ba91c7b03536eceefb7598061499364d0266780eb77fe2a83d0a4ab0e",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/6d32c6450e41928930d3",
+      "word_count": 3448,
+      "previously_delivered": false
+    },
+    {
+      "id": "8ce7eabf07520571d561",
+      "source": "anthropic",
+      "title": "Project EVE: Claude plays MMORPGs",
+      "description": "We put Claude in two EVE games to study how AI agents handle markets and teamwork, where they break down, and what safeguards they might need.",
+      "published_at": "2026-11-06",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:09:26+00:00",
+      "canonical_url": "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
+      "content_hash": "fece080d57c33c3af66696dda87a7ce572775eaf194cb6b4b3caf2a4d551ab75",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/8ce7eabf07520571d561",
+      "word_count": 4203,
+      "previously_delivered": false
+    },
+    {
+      "id": "a58c1d2e0d942cdb1165",
+      "source": "alignment",
+      "title": "Welfare Regard in Multi-Agent Systems",
+      "description": "Anthropic Fellows Blog: We measure whether five frontier models act with regard for one another's welfare across seven multi-agent settings, and how that regard depends on the other model's identity, size, and expressed distress.",
+      "published_at": "2026-11-05",
+      "first_seen_at": "2026-11-13T05:03:21+00:00",
+      "content_updated_at": "2026-11-13T05:10:21+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/welfare-regard",
+      "content_hash": "41ef9b5e8db5b79c6185f840f4d588a1dc4a655bda3c72e3d39cd2114f5868f3",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/a58c1d2e0d942cdb1165",
+      "word_count": 7026,
+      "previously_delivered": false
+    },
+    {
+      "id": "480dd369b21eec5546d2",
+      "source": "claude",
+      "title": "More visibility and control over Claude Enterprise for security teams",
+      "description": "Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls.",
+      "published_at": "2026-11-05",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:06:41+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
+      "content_hash": "336aa420799d855a9e0a9c8f8bf51fb2db2138037a617a58dd3fe57710ced60a",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/480dd369b21eec5546d2",
+      "word_count": 1191,
+      "previously_delivered": false
+    },
+    {
+      "id": "eeb92871f1c91dcf31d3",
+      "source": "claude",
+      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
+      "description": "Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.",
+      "published_at": "2026-11-04",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:13:16+00:00",
+      "canonical_url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+      "content_hash": "1ce203fa26da44b7feb93f3a12f20ee7d0d5df74936248ec8e98b54bdf04f1e7",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3",
+      "word_count": 613,
+      "previously_delivered": false
+    },
+    {
+      "id": "84b4c4707efe8f21fc46",
+      "source": "claude",
+      "title": "IDC brings Quanta into Claude and adopts Claude across the company",
+      "description": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
+      "published_at": "2026-10-28",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:09:05+00:00",
+      "canonical_url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+      "content_hash": "423500177ed3a9a83f827ebc4b472797e7dfd3080cc4fb57af3d973c9ecb4144",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/84b4c4707efe8f21fc46",
+      "word_count": 916,
+      "previously_delivered": false
+    },
+    {
+      "id": "7270457062ab576b0613",
+      "source": "claude",
+      "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+      "description": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
+      "published_at": "2026-10-28",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:08:24+00:00",
+      "canonical_url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+      "content_hash": "373e3704b8aaa152653177646f37bf836116ad62671445ca2de15daf894b5d7e",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/7270457062ab576b0613",
+      "word_count": 933,
+      "previously_delivered": false
+    },
+    {
+      "id": "047d81f60ca5ab879683",
+      "source": "claude",
+      "title": "Introducing artifacts for legal work",
+      "description": "Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.",
+      "published_at": "2026-10-28",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:03:50+00:00",
+      "canonical_url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+      "content_hash": "75ab6eca03c59d734848d252a18f098c5422d0b408791115af5c83aec69d7f9b",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/047d81f60ca5ab879683",
+      "word_count": 1913,
+      "previously_delivered": false
+    },
+    {
+      "id": "723372c8dc681795e858",
+      "source": "anthropic",
+      "title": "How AI agents shape experts’ judgment calls",
+      "description": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
+      "published_at": "2026-10-27",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:08:23+00:00",
+      "canonical_url": "https://www.anthropic.com/research/agents-judgment-calls",
+      "content_hash": "1419d45b5cfff7e864fa4692be9c53cbae307a85d87227954077cb3e68a423a5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/723372c8dc681795e858",
+      "word_count": 3431,
+      "previously_delivered": false
+    },
+    {
+      "id": "65ec4e9c8cacc3f6910f",
+      "source": "claude",
+      "title": "Claude for Financial Advisors",
+      "description": "Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.",
+      "published_at": "2026-10-27",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:07:55+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-for-financial-advisors",
+      "content_hash": "7862e5b21748d8004a769b9923f0a434d22dda23a04e279126123cbd7f7eceec",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f",
+      "word_count": 2804,
+      "previously_delivered": false
+    },
+    {
+      "id": "550f4d88633d42452645",
+      "source": "anthropic",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "published_at": "2026-10-27",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:07:09+00:00",
+      "canonical_url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "content_hash": "5d1c1359d457368ca91210271306abd6f5f55dadab0b9a25c88503fadf3fc328",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/550f4d88633d42452645",
+      "word_count": 641,
+      "previously_delivered": false
+    },
+    {
+      "id": "3043e32bee1c77986969",
+      "source": "claude",
+      "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
+      "description": "Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud. ",
+      "published_at": "2026-10-27",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:05:40+00:00",
+      "canonical_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
+      "content_hash": "fe5d2fdff4c97a3d663989ae167a3c47a5aaac2c9f5e64417ab9d55eadcf3dc5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/3043e32bee1c77986969",
+      "word_count": 2632,
+      "previously_delivered": false
+    },
+    {
+      "id": "97442d8e30b73df323fc",
+      "source": "claude",
+      "title": "Expanding Claude for Nonprofits",
+      "description": "Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.",
+      "published_at": "2026-10-26",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:09:50+00:00",
+      "canonical_url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
+      "content_hash": "463ecf6acaf7d40809fe7578f97bac69f81424c31a564116fecffe99865c3838",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/97442d8e30b73df323fc",
+      "word_count": 2191,
+      "previously_delivered": false
+    },
+    {
+      "id": "e16222d83dd92652e281",
+      "source": "anthropic",
+      "title": "An alignment assessment of the UK AISI cybertesting incident",
+      "description": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
+      "published_at": "2026-10-23",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:12:42+00:00",
+      "canonical_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+      "content_hash": "845611773ec52f6976114e2fdd6c01b282a991f04a460644ade05924da67e097",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/e16222d83dd92652e281",
+      "word_count": 8834,
+      "previously_delivered": false
+    },
+    {
+      "id": "970f67a75a07d0df0726",
+      "source": "claude",
+      "title": "Claude Cowork and chat come together for Enterprise",
+      "description": "Chat and Cowork first came together for Pro and Max plans in September. The same unified experience is now generally available for Claude Enterprise plans.",
+      "published_at": "2026-10-23",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:09:49+00:00",
+      "canonical_url": "https://claude.com/resources/articles/unified-claude-enterprise",
+      "content_hash": "dc4a2b0f4d4bc85347a6488aebe7233917ad19c18badaffe3897e63899c5687b",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/970f67a75a07d0df0726",
+      "word_count": 760,
+      "previously_delivered": false
+    },
+    {
+      "id": "0c0b4fb70cfc16f629bc",
+      "source": "claude",
+      "title": "Claude Duet Safety, Privacy, and Security",
+      "description": "These are the protections we built into Claude Duet for working across your accounts and acting on your behalf. ",
+      "published_at": "2026-10-23",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:04:10+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+      "content_hash": "9084609fc4df2959a3c18417c146c06d46cf60620540f50443bccba5da3214e0",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc",
+      "word_count": 1963,
+      "previously_delivered": false
+    },
+    {
+      "id": "f6a301346a05e615cdbc",
+      "source": "anthropic",
+      "title": "LLMs are making formal software verification feasible at a much larger scale",
+      "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:13:33+00:00",
+      "canonical_url": "https://www.anthropic.com/research/formal-verification",
+      "content_hash": "2ad67c512661e3768869ffc3cdf272cd84ba144ccee6ffbeba125517ca3fc68b",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
+      "word_count": 3834,
+      "previously_delivered": false
+    },
+    {
+      "id": "bdc7b775ab8d2106278d",
+      "source": "anthropic",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:11:19+00:00",
+      "canonical_url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "content_hash": "8886da6bdaba21c3a51bbc98e18c4dd71be876c5ad3832236dc12bd24b640f95",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/bdc7b775ab8d2106278d",
+      "word_count": 379,
+      "previously_delivered": false
+    },
+    {
+      "id": "b9843ad88f05a84c240b",
+      "source": "claude",
+      "title": "The full Claude Platform, available on Google Cloud",
+      "description": "Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.",
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:11:06+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
+      "content_hash": "cf174b5d3f8fb6f6e7472928bffe5c2e2cbf17863372a301677e5d71db62d0e7",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/b9843ad88f05a84c240b",
+      "word_count": 855,
+      "previously_delivered": false
+    },
+    {
+      "id": "6950f6169e819866442d",
+      "source": "anthropic",
+      "title": "Open call for guest investigators in the life sciences",
+      "description": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:08:03+00:00",
+      "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "content_hash": "a2e1d7c2eb88f348f4b2e19046712b107fc60ecd2117bd8a699024f14f542a4c",
+      "tags": [
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/6950f6169e819866442d",
+      "word_count": 416,
+      "previously_delivered": false
+    },
+    {
+      "id": "584f400ef67c0f16658d",
+      "source": "alignment",
+      "title": "Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents",
+      "description": null,
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:21+00:00",
+      "content_updated_at": "2026-11-13T05:07:21+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode",
+      "content_hash": "27414d8e64343804249cf974e201823bcdd17426c97c6c0b803319902fa853af",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/584f400ef67c0f16658d",
+      "word_count": 2785,
+      "previously_delivered": false
+    },
+    {
+      "id": "13225fd2d35747347372",
+      "source": "claude",
+      "title": "Building agents: When to fold subagents into your main agent loop ",
+      "description": "When to consider using fewer subagents and how to migrate the into your main loop.",
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:04:28+00:00",
+      "canonical_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "content_hash": "8b4f8048b3643caaf8bfa45f509fde5b5059eef322045b9640d3987c673a0804",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/13225fd2d35747347372",
+      "word_count": 2911,
+      "previously_delivered": false
+    },
+    {
+      "id": "f5220dab8f55b741ff6e",
+      "source": "claude",
+      "title": "Introducing Claude Duet",
+      "description": "Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the US.",
+      "published_at": "2026-10-21",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:13:31+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-duet",
+      "content_hash": "871d793ab392d9de137821d4668d59ace25b82369a182005a91178bd12a3211c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/f5220dab8f55b741ff6e",
+      "word_count": 1572,
+      "previously_delivered": false
+    },
+    {
+      "id": "9c2e899d121755363e2a",
+      "source": "claude",
+      "title": "Claude Security now scans continuously and tracks fixes",
+      "description": "Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.",
+      "published_at": "2026-10-21",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:10:01+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+      "content_hash": "fdcc362f9baa7f343dfa1137da27268954e172081bb9bf0a08715dbb86398bb0",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/9c2e899d121755363e2a",
+      "word_count": 905,
+      "previously_delivered": false
+    },
+    {
+      "id": "4e2150af12a97398f6e5",
+      "source": "claude",
+      "title": "HCLTech joins the Claude Partner Network as a Global Premier partner",
+      "description": "HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers",
+      "published_at": "2026-10-21",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:06:55+00:00",
+      "canonical_url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+      "content_hash": "d7f7c1018a02f6220249ee6596dcf06ce7b84388ccf0f6faa6f21c306ed3fbd2",
+      "tags": [
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/4e2150af12a97398f6e5",
+      "word_count": 538,
+      "previously_delivered": false
+    },
+    {
+      "id": "ac67a5f12ec971da5378",
+      "source": "anthropic",
+      "title": "How Claude designed protein binders against scorpion neurotoxins",
+      "description": "We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
+      "published_at": "2026-10-20",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:10:36+00:00",
+      "canonical_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
+      "content_hash": "de171444c38d03d8a682a8d774debc97d209a3d2f319e8426d5c8ab8e2542992",
+      "tags": [
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
+      "word_count": 2381,
+      "previously_delivered": false
+    },
+    {
+      "id": "483ab5238e88e5787fa2",
+      "source": "anthropic",
+      "title": "Using Claude to reduce the attack surface of code",
+      "description": "Automated attack surface analysis and reduction can meaningfully improve the security of deployed software in the near term. In this post, we preview data we’ve collected from applying attack surface reduction techniques to large open-source codebases using Claude.",
+      "published_at": "2026-10-20",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:06:41+00:00",
+      "canonical_url": "https://www.anthropic.com/research/attack-surface-reduction",
+      "content_hash": "dc4b1a90f0cb5364b6afd618d7187ba2dd7f7dd47a68210078681f976c7bc140",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/483ab5238e88e5787fa2",
+      "word_count": 2558,
+      "previously_delivered": false
+    },
+    {
+      "id": "72929198783211b1d499",
+      "source": "alignment",
+      "title": "Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It",
+      "description": null,
+      "published_at": "2026-10-19",
+      "first_seen_at": "2026-11-13T05:03:21+00:00",
+      "content_updated_at": "2026-11-13T05:08:24+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/graft",
+      "content_hash": "412b2ef5c2209d51c99c70c1cb9fec5ddafca1ce6deb6ef67560a28ca69346b7",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/72929198783211b1d499",
+      "word_count": 1572,
+      "previously_delivered": false
+    },
+    {
+      "id": "a0595c813318ccae8c08",
+      "source": "anthropic",
+      "title": "Investing in the public benefit",
+      "description": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+      "published_at": "2026-10-18",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:10:09+00:00",
+      "canonical_url": "https://www.anthropic.com/news/public-benefit-fund",
+      "content_hash": "3d7f29a13d05845cc1bb9ceb5da1ecda13a4eac7f02db057c838cb8c05dc8d26",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/a0595c813318ccae8c08",
+      "word_count": 439,
+      "previously_delivered": false
+    },
+    {
+      "id": "f67896274fc0d873e39d",
+      "source": "anthropic",
+      "title": "The AI expectations gap",
+      "description": "How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions. ",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:13:33+00:00",
+      "canonical_url": "https://www.anthropic.com/research/ai-expectations-gap",
+      "content_hash": "2c97a0663a123c562b7284c51f97ded6cab78a9fe5de5dd15d49a61fcf18c0dc",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/f67896274fc0d873e39d",
+      "word_count": 3709,
+      "previously_delivered": false
+    },
+    {
+      "id": "e91e7ecea9af19108128",
+      "source": "claude",
+      "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
+      "description": "How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:12:59+00:00",
+      "canonical_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+      "content_hash": "0100c06fc85519ecf7abd8fb76f88e24cb1c087d4c1a5272bbfde301accc0e41",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/e91e7ecea9af19108128",
+      "word_count": 2455,
+      "previously_delivered": false
+    },
+    {
+      "id": "d0817155767aa3ab4345",
+      "source": "anthropic",
+      "title": "Designing more efficient quantum circuits with Claude",
+      "description": "Working largely on its own, Claude designed quantum circuits that improve on the best published versions, in some cases by an order of magnitude or more.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:11:59+00:00",
+      "canonical_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
+      "content_hash": "79a742ccb5b64816416ca2c3eb05c361e7f1239d011567c6624bc49cfc158ad0",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/d0817155767aa3ab4345",
+      "word_count": 3357,
+      "previously_delivered": false
+    },
+    {
+      "id": "ac92bb3d5c094aced476",
+      "source": "anthropic",
+      "title": "How employment is changing at Anthropic",
+      "description": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:10:37+00:00",
+      "canonical_url": "https://www.anthropic.com/research/employment-at-anthropic",
+      "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
+      "word_count": 5163,
+      "previously_delivered": false
+    },
+    {
+      "id": "674c86d905c0f32e3408",
+      "source": "anthropic",
+      "title": "Working at the frontier shapes expectations for the future",
+      "description": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:07:59+00:00",
+      "canonical_url": "https://www.anthropic.com/research/expectations-for-the-future",
+      "content_hash": "a17335a1f77830c4b2399e697d572a578e703fef7c93d5527bc7fb8c5701516f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/674c86d905c0f32e3408",
+      "word_count": 547,
+      "previously_delivered": false
+    },
+    {
+      "id": "c3f9aa1e97f35f2465d0",
+      "source": "anthropic",
+      "title": "An update on independent evaluators",
+      "description": "Anthropic announces updates to embedding independent evaluators",
+      "published_at": "2026-10-15",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:11:32+00:00",
+      "canonical_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "content_hash": "fb935e9ace60f2ff48952fe4e80fd4cbde1919d877469352cc84fb5048b0c118",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/c3f9aa1e97f35f2465d0",
+      "word_count": 905,
+      "previously_delivered": false
+    },
+    {
+      "id": "6d6f8ad0753534aab211",
+      "source": "claude-developers",
+      "title": "How the Claude Code team does code review",
+      "description": "How do you review code at the volume agents produce it? On the Claude Code team, once we had high coverage and deep reviews, we started optimizing for the minimum amount of human review time that doesn't raise reverts or incidents.",
+      "published_at": "2026-10-15",
+      "first_seen_at": "2026-11-13T05:03:19+00:00",
+      "content_updated_at": "2026-11-13T05:08:14+00:00",
+      "canonical_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+      "content_hash": "542cfec8d2fb023d264bc204330a86f08bd0eaa8b2ab3bfcd024264bee6df719",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/6d6f8ad0753534aab211",
+      "word_count": 3153,
+      "previously_delivered": false
+    },
+    {
+      "id": "67e0e2ca251faa5910ae",
+      "source": "claude",
+      "title": "Code Review is now generally available",
+      "description": "Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations. ",
+      "published_at": "2026-10-15",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:08:00+00:00",
+      "canonical_url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+      "content_hash": "c820fbbcc8ebbe989a7a18182a109be647921fcf890af39730ce16b886b8bde7",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/67e0e2ca251faa5910ae",
+      "word_count": 322,
+      "previously_delivered": false
+    }
+  ]
+}

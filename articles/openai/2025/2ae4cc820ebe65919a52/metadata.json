@@ -1,0 +1,59 @@
+{
+  "id": "2ae4cc820ebe65919a52",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/openai-for-developers-2025",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "OpenAI for Developers in 2025",
+  "last_attempt_at": "2026-11-13T05:19:35+00:00",
+  "published_at": "2025-12-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/openai-for-developers-2025",
+  "description": "A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/codex",
+    "https://github.com/openai/openai-agents-js",
+    "https://github.com/openai/openai-agents-python",
+    "https://github.com/openai/openai-cookbook",
+    "https://huggingface.co/collections/openai/gpt-oss",
+    "https://huggingface.co/collections/openai/gpt-oss-safeguard"
+  ],
+  "language": "en",
+  "content_hash": "20fb13d3e089fda9298ae6b7bfb26cf7022698bdbcf908c0bd812c6bc355c388",
+  "word_count": 1918,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/openai-for-developers-2025",
+  "last_checked_at": "2026-11-13T05:19:39+00:00",
+  "last_error": null,
+  "etag": "W/\"a0e60a9e2ce737d6b95bf009afd8ee6b\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:39:18 GMT",
+  "first_archived_at": "2026-11-13T05:05:24+00:00",
+  "content_updated_at": "2026-11-13T05:05:24+00:00",
+  "path": "articles/openai/2025/2ae4cc820ebe65919a52",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

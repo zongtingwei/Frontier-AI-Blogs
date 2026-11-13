@@ -1,0 +1,40 @@
+{
+  "id": "94255daaa1fb68ad30d5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:40+00:00",
+  "title": "T. Rowe Price brings more of Claude to its investment process",
+  "published_at": "2026-09-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+  "description": "How T. Rowe Price is using Claude across the business, from driving fundamental research to building investment tools. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b6b42e18428ce018d82bcf9755f0336b20803eb07be41e60d746dd3b66d3ba24",
+  "word_count": 443,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+  "last_checked_at": "2026-11-13T05:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:41+00:00",
+  "content_updated_at": "2026-11-13T05:09:41+00:00",
+  "path": "articles/anthropic/2026/94255daaa1fb68ad30d5"
+}

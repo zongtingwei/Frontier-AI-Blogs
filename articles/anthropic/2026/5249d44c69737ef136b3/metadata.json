@@ -1,0 +1,52 @@
+{
+  "id": "5249d44c69737ef136b3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:03+00:00",
+  "title": "How Datadog built a “universal machine tool” for Claude Code",
+  "published_at": "2026-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
+  "description": "Datadog has an agent write specifications for a deterministic kernel to write application code",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Segner"
+    }
+  ],
+  "resources": [
+    "https://github.com/nerdsane/temper"
+  ],
+  "language": "en",
+  "content_hash": "a45299241fa8a0a0b8b0f913b5520b5faef949a8563505bf906be4230b992c33",
+  "word_count": 1811,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
+  "last_checked_at": "2026-11-13T05:07:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:04+00:00",
+  "content_updated_at": "2026-11-13T05:07:04+00:00",
+  "path": "articles/anthropic/2026/5249d44c69737ef136b3"
+}

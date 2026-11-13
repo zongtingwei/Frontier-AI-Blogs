@@ -1,0 +1,48 @@
+{
+  "id": "020ab4b4b78d46cf764a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/updating-model-spec-with-teen-protections",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:31.668Z",
+  "title": "Updating our Model Spec with teen protections",
+  "published_at": "2025-12-18",
+  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
+  "description": "OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should support teens with safe, age-appropriate guidance grounded in developmental science. The update strengthens guardrails, clarifies expected model behavior in higher-risk situations, and builds on our broader work to improve teen safety across ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/a-family-guide-to-help-teens-use-ai-responsibly.pdf",
+    "https://cdn.openai.com/pdf/tips-for-talking-to-your-teen-about-ai.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "85ea47a131595d933fccbc919ac25105985556c425dd6ac6dd6a1903e2be72b4",
+  "word_count": 927,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
+  "last_checked_at": "2026-11-13T05:03:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:44+00:00",
+  "content_updated_at": "2026-11-13T05:03:44+00:00",
+  "path": "articles/openai/2025/020ab4b4b78d46cf764a",
+  "feed_published_at": "2025-12-18"
+}

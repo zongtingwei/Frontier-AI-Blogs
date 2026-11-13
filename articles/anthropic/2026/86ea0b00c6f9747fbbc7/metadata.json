@@ -1,0 +1,45 @@
+{
+  "id": "86ea0b00c6f9747fbbc7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/india-brief-economic-index",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:14.000Z",
+  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "title": "India Country Brief: The Anthropic Economic Index",
+  "published_at": "2026-02-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/india-brief-economic-index",
+  "description": "India is Claude's second-largest market globally. Findings on where and how Indian users adopt Claude, from software development to complex tasks.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "4e3918b919419182302d2a5c0a982b5e37e06c168558b92fdab0ec9fff4d45eb",
+  "word_count": 1218,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/india-brief-economic-index",
+  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:11+00:00",
+  "content_updated_at": "2026-11-13T05:09:11+00:00",
+  "path": "articles/anthropic/2026/86ea0b00c6f9747fbbc7"
+}

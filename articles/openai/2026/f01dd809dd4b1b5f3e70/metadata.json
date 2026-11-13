@@ -1,0 +1,52 @@
+{
+  "id": "f01dd809dd4b1b5f3e70",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/prompting",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml"
+  ],
+  "title": "Prompting",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:49+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/f01dd809dd4b1b5f3e70",
+  "modified_at": null,
+  "canonical_url": "https://learn.chatgpt.com/docs/prompting",
+  "description": "Write useful prompts for Chat, ChatGPT Work, and Codex",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "page_published_at": null,
+  "content_hash": "afd4f3994320c4a6a6c5eda0da9f45c40f24fcea5f1d10fd6fb504f49744d798",
+  "word_count": 3338,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://learn.chatgpt.com/docs/prompting",
+  "last_checked_at": "2026-11-13T05:17:53+00:00",
+  "etag": "W/\"931d14cb78cf0d22fcf584128166defc\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:15:07 GMT",
+  "first_archived_at": "2026-11-13T05:17:53+00:00",
+  "content_updated_at": "2026-11-13T05:17:53+00:00"
+}

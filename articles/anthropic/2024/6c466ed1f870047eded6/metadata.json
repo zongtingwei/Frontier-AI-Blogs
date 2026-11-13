@@ -1,0 +1,49 @@
+{
+  "id": "6c466ed1f870047eded6",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/circuits-updates-sept-2024",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20T15:26:16.000Z",
+  "last_attempt_at": "2026-11-13T05:08:10+00:00",
+  "title": "Circuits Updates – September 2024",
+  "published_at": "2024-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://www.anthropic.com/research/circuits-updates-sept-2024",
+  "description": "Preliminary interpretability notes on successor heads and on oversampling topics in sparse autoencoder training for safety-relevant features.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "0457cc57804c8872e739b03382e78961ae58af67773613ec401574c10966be30",
+  "word_count": 96,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/circuits-updates-sept-2024",
+  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:11+00:00",
+  "content_updated_at": "2026-11-13T05:08:11+00:00",
+  "path": "articles/anthropic/2024/6c466ed1f870047eded6"
+}

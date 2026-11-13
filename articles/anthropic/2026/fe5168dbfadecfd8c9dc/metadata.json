@@ -1,0 +1,49 @@
+{
+  "id": "fe5168dbfadecfd8c9dc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-code-security",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T23:57:30.000Z",
+  "last_attempt_at": "2026-11-13T05:13:48+00:00",
+  "title": "Making frontier cybersecurity capabilities available to defenders",
+  "published_at": "2026-02-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/claude-code-security",
+  "description": "Claude Code Security is one step towards our goal of more secure codebases and a higher security baseline across the industry.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "348ec60ca56fbe0379e42f0617f3b442ccb5275801694c34a21af19c027ca314",
+  "word_count": 724,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-code-security",
+  "last_checked_at": "2026-11-13T05:13:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:49+00:00",
+  "content_updated_at": "2026-11-13T05:13:49+00:00",
+  "path": "articles/anthropic/2026/fe5168dbfadecfd8c9dc"
+}

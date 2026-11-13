@@ -1,0 +1,48 @@
+{
+  "id": "5e4fb8bc5ba7d5283e6b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs-news-listed/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:42.387Z",
+  "title": "How countries can end the capability overhang",
+  "published_at": "2026-01-21",
+  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
+  "description": "Our latest report reveals stark differences in advanced AI adoption across countries and outlines new initiatives to help nations capture productivity gains from AI.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/openai-ending-the-capability-overhang.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0cb70f4f08bc84d59f8bd93ab84f27dcb421ef89e067b9a82a31f9b540671c20",
+  "word_count": 749,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
+  "last_checked_at": "2026-11-13T05:07:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:37+00:00",
+  "content_updated_at": "2026-11-13T05:07:37+00:00",
+  "path": "articles/openai/2026/5e4fb8bc5ba7d5283e6b",
+  "feed_published_at": "2026-01-21"
+}

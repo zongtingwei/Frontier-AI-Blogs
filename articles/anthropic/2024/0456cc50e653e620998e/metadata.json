@@ -1,0 +1,47 @@
+{
+  "id": "0456cc50e653e620998e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/tool-use-ga",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:48+00:00",
+  "title": "Claude can now use tools",
+  "published_at": "2024-05-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/tool-use-ga",
+  "description": "Claude now connects with external tools and APIs to perform tasks, manipulate data, and deliver more accurate responses. Tool use, which enables Claude to interact with external tools and APIs, is now generally available across the entire Claude 3 model family on the Anthropic Messages API, Amazon...",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/courses/tree/master/tool_use"
+  ],
+  "language": "en",
+  "content_hash": "0ca6c081290066cc8b7d3ca8f9876e834ef4e7ce2899c1703ad3c70f8528f30f",
+  "word_count": 690,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/tool-use-ga",
+  "last_checked_at": "2026-11-13T05:03:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:49+00:00",
+  "content_updated_at": "2026-11-13T05:03:49+00:00",
+  "path": "articles/anthropic/2024/0456cc50e653e620998e"
+}

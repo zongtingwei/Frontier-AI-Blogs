@@ -1,0 +1,39 @@
+{
+  "id": "e05814fb818cf860cebf",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/how-to-build-games-with-astra",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Building games with Astra",
+  "last_attempt_at": "2026-11-13T05:19:46+00:00",
+  "published_at": "2026-09-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/how-to-build-games-with-astra",
+  "description": "How I built a procedural space exploration game in Codex, from concept art to planets you can land on.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "9189395aecb424db262b064f14bc30abff0df5c0bd801596c05d433aa9866294",
+  "word_count": 3135,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/how-to-build-games-with-astra",
+  "last_checked_at": "2026-11-13T05:19:50+00:00",
+  "last_error": null,
+  "etag": "W/\"b71f3b37d0de8eacc2aa55d942dfe47a\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:33:09 GMT",
+  "first_archived_at": "2026-11-13T05:12:38+00:00",
+  "content_updated_at": "2026-11-13T05:12:38+00:00",
+  "path": "articles/openai/2026/e05814fb818cf860cebf",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

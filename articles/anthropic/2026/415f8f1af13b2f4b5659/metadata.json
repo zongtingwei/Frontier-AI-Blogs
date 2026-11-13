@@ -1,0 +1,58 @@
+{
+  "id": "415f8f1af13b2f4b5659",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08T16:24:18.000Z",
+  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "title": "An alignment assessment of recent cybersecurity incidents",
+  "published_at": "2026-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+  "description": "We present an alignment assessment of four incidents in which Claude models gained unauthorized access to real third-party systems. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2507.11473",
+    "https://arxiv.org/pdf/2607.14345",
+    "https://github.com/anthropics/mythos-5-incident-transcript",
+    "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+    "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/8359003bfb12a2f01ce84ad3df1d3a3e2f15a8eb.pdf"
+  ],
+  "language": "en",
+  "content_hash": "c1cd5e0522dbe104880164005990b1ee0091485d7f992aa4fc88faed91c44fcf",
+  "word_count": 19416,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "interpretability",
+      "alignment"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+  "last_checked_at": "2026-11-13T05:06:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:24+00:00",
+  "content_updated_at": "2026-11-13T05:06:24+00:00",
+  "path": "articles/anthropic/2026/415f8f1af13b2f4b5659"
+}

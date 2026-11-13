@@ -1,0 +1,51 @@
+{
+  "id": "456f45e3b460b1c90fdf",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/glasswing-initial-update",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:25.000Z",
+  "last_attempt_at": "2026-11-13T05:06:33+00:00",
+  "title": "Project Glasswing: An initial update",
+  "published_at": "2026-05-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/glasswing-initial-update",
+  "description": "An early update on what we've learned from Project Glasswing. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2605.11086"
+  ],
+  "language": "en",
+  "content_hash": "c624b4c3c0f03e4bd1d993dfa43d0135999d56ce2282eacc9a726c36d333bbdd",
+  "word_count": 2494,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/glasswing-initial-update",
+  "last_checked_at": "2026-11-13T05:06:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:34+00:00",
+  "content_updated_at": "2026-11-13T05:06:34+00:00",
+  "path": "articles/anthropic/2026/456f45e3b460b1c90fdf"
+}

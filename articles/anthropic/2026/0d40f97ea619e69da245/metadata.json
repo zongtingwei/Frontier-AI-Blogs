@@ -1,0 +1,61 @@
+{
+  "id": "0d40f97ea619e69da245",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:06:18.000Z",
+  "last_attempt_at": "2026-11-13T05:04:12+00:00",
+  "title": "Anthropic’s Responsible Scaling Policy: Version 3.0",
+  "published_at": "2026-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+  "description": "An update to Anthropic's policy to mitigate catastrophic risks from AI",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2602.16703",
+    "https://cdn.openai.com/gpt-5-system-card.pdf",
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+    "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
+    "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf"
+  ],
+  "language": "en",
+  "content_hash": "d023bf10fa30d1be40c35f97d41b766a4687dab8dc6398b40bf6a5a4ca8de100",
+  "word_count": 2248,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment"
+    ],
+    "productivity": [
+      "document"
+    ],
+    "life-sciences": [
+      "wet-lab"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+  "last_checked_at": "2026-11-13T05:04:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:13+00:00",
+  "content_updated_at": "2026-11-13T05:04:13+00:00",
+  "path": "articles/anthropic/2026/0d40f97ea619e69da245"
+}

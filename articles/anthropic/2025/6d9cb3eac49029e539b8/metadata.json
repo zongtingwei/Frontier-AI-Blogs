@@ -1,0 +1,50 @@
+{
+  "id": "6d9cb3eac49029e539b8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/project-vend-2",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:38.000Z",
+  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "title": "Project Vend: Phase two",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/project-vend-2",
+  "description": "How Claude turned around its failing vending machine business",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "d392e0d5c37398f8bdef79e43a0998d3b695710f7503687d4799e7156abc7dd0",
+  "word_count": 2604,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/project-vend-2",
+  "last_checked_at": "2026-11-13T05:08:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:15+00:00",
+  "content_updated_at": "2026-11-13T05:08:15+00:00",
+  "path": "articles/anthropic/2025/6d9cb3eac49029e539b8"
+}

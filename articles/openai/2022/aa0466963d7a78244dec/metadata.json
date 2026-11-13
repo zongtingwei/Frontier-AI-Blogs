@@ -1,0 +1,49 @@
+{
+  "id": "aa0466963d7a78244dec",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-and-improved-embedding-model",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:09:42.211Z",
+  "title": "New and improved embedding model",
+  "published_at": "2022-12-15",
+  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-and-improved-embedding-model",
+  "description": "We are excited to announce a new embedding model which is significantly more capable, cost effective, and simpler to use.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2201.10005",
+    "https://github.com/UKPLab/beir",
+    "https://github.com/openai",
+    "https://github.com/openai/openai-python"
+  ],
+  "language": "en-US",
+  "content_hash": "9c283a7a7b33a2006cb7136f52f8d405e5fcacb9efb2b53bb9432eebb8f2e1c4",
+  "word_count": 547,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-and-improved-embedding-model",
+  "last_checked_at": "2026-11-13T05:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:31+00:00",
+  "content_updated_at": "2026-11-13T05:10:31+00:00",
+  "path": "articles/openai/2022/aa0466963d7a78244dec",
+  "feed_published_at": "2022-12-15"
+}

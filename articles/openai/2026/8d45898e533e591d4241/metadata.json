@@ -1,0 +1,46 @@
+{
+  "id": "8d45898e533e591d4241",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/higgsfield-longer-videos-voice",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:11.547Z",
+  "title": "Higgsfield takes AI video from 1 minute to over 10",
+  "published_at": "2026-10-13",
+  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/higgsfield-longer-videos-voice",
+  "description": "Higgsfield brings creators longer videos with GPT-6 Astra, precise visuals with GPT-Image-2.5, and a path to voice filmmaking with GPT-Live.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "04b23af5ecf5044694e9fab354d686590a514d5c623fc655b4d54fd258c80135",
+  "word_count": 589,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/higgsfield-longer-videos-voice",
+  "last_checked_at": "2026-11-13T05:09:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:27+00:00",
+  "content_updated_at": "2026-11-13T05:09:27+00:00",
+  "path": "articles/openai/2026/8d45898e533e591d4241",
+  "feed_published_at": "2026-10-13"
+}

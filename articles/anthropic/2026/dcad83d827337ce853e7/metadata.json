@@ -1,0 +1,61 @@
+{
+  "id": "dcad83d827337ce853e7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/early-progress-drug-development",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-06T00:33:28.000Z",
+  "title": "Early progress on accelerating drug development with Claude",
+  "last_attempt_at": "2026-11-13T05:12:22+00:00",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-06",
+  "canonical_url": "https://www.anthropic.com/research/early-progress-drug-development",
+  "description": "Over the past several months, we’ve partnered with six organizations to accelerate curing disease. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy. In this post, we provide an update on our progress.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://divergencelabs.com/publications/ige-preprint.pdf",
+    "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf"
+  ],
+  "language": "en",
+  "content_hash": "772e15dce104a9fc4a97a0699304c1d70f2346422ab7e9e51880b1c1a677a293",
+  "word_count": 1867,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "drug development",
+      "protein",
+      "antibody",
+      "life sciences",
+      "clinical",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/early-progress-drug-development",
+  "last_checked_at": "2026-11-13T05:12:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:24+00:00",
+  "content_updated_at": "2026-11-13T05:12:24+00:00",
+  "path": "articles/anthropic/2026/dcad83d827337ce853e7"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "41879d61cf677babbbad",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:35.000Z",
+  "last_attempt_at": "2026-11-13T05:06:24+00:00",
+  "title": "Anthropic Economic Index report: Cadences",
+  "published_at": "2026-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+  "description": "The latest Economic Index report looks at when people come to Claude, what they produce with it, and how they perceive AI's impact on their work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2303.10130",
+    "https://arxiv.org/abs/2604.01363",
+    "https://cdn.sanity.io/files/4zrzovbb/website/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf",
+    "https://cdn.sanity.io/files/4zrzovbb/website/9e0eadc8097864886c5d5060ebb1f89b02ea29d6.pdf",
+    "https://www-cdn.anthropic.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+    "https://www.federalreserve.gov/publications/files/2021-report-economic-well-being-us-households-202205.pdf",
+    "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf"
+  ],
+  "language": "en",
+  "content_hash": "932d70fdb058623c7bde58a5658b152ce1ee2abbc326dbfca580db18988a142e",
+  "word_count": 6124,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+  "last_checked_at": "2026-11-13T05:06:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:25+00:00",
+  "content_updated_at": "2026-11-13T05:06:25+00:00",
+  "path": "articles/anthropic/2026/41879d61cf677babbbad"
+}

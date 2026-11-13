@@ -1,0 +1,51 @@
+{
+  "id": "fdcaadbbe674abde249a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T20:42:35.000Z",
+  "last_attempt_at": "2026-11-13T05:13:46+00:00",
+  "title": "Detecting and countering misuse of AI: August 2025",
+  "published_at": "2025-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+  "description": "Anthropic's August 2025 threat intelligence report on AI cybercrime and other abuses.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+  ],
+  "language": "en",
+  "content_hash": "d09e4480e01f618cb227905427196dea4866c0bf75375061721ec23b57127d90",
+  "word_count": 1017,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+  "last_checked_at": "2026-11-13T05:13:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:47+00:00",
+  "content_updated_at": "2026-11-13T05:13:47+00:00",
+  "path": "articles/anthropic/2025/fdcaadbbe674abde249a"
+}

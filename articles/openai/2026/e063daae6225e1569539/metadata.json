@@ -1,0 +1,54 @@
+{
+  "id": "e063daae6225e1569539",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:31.331Z",
+  "title": "From assistance to execution: How enterprises put AI to work",
+  "published_at": "2026-08-12",
+  "last_attempt_at": "2026-11-13T05:12:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+  "description": "OpenAI research reveals how enterprises are adopting agentic AI, using ChatGPT and Codex, and how frontier firms are pulling ahead in AI adoption.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "870238d645b9256057256cdf6a18c99afc507d8b570e3a9d6e60c2d8fb367ec3",
+  "word_count": 1161,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+  "last_checked_at": "2026-11-13T05:12:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:40+00:00",
+  "content_updated_at": "2026-11-13T05:12:40+00:00",
+  "path": "articles/openai/2026/e063daae6225e1569539",
+  "feed_published_at": "2026-08-12"
+}

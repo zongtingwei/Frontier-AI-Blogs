@@ -1,0 +1,17 @@
+# Plan online, learn offline: Efficient learning and exploration via model-based control
+
+Source: https://openai.com/index/plan-online-learn-offline
+
+# Plan online, learn offline: Efficient learning and exploration via model-based control
+
+![Plan Online Learn Offline Efficient Learning And Exploration Via Model Based Control](https://images.ctfassets.net/kftzwdyauwt9/6bcd990f-4cdb-48b2-f9ef4ed50439/9e00fb46c147b38514784622df684ac0/image-41.webp?w=3840&q=90&fm=webp)
+
+## Abstract
+
+We propose a plan online and learn offline (POLO) framework for the setting where an agent, with an internal model, needs to continually act and learn in the world. Our work builds on the synergistic relationship between local model-based control, global value function learning, and exploration. We study how local trajectory optimization can cope with approximation errors in the value function, and can stabilize and accelerate value function learning. Conversely, we also study how approximate value functions can help reduce the planning horizon and allow for better policies beyond local solutions. Finally, we also demonstrate how trajectory optimization can be used to perform temporally coordinated exploration in conjunction with estimating uncertainty in value function approximation. This exploration is critical for fast and stable learning of the value function. Combining these components enable solutions to complex simulated control tasks, like humanoid locomotion and dexterous in-hand manipulation, in the equivalent of a few minutes of experience in the real world.
+
+## Authors
+
+## Related articles
+
+[View all](https://openai.com/news/)

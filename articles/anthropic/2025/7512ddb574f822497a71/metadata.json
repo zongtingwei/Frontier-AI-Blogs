@@ -1,0 +1,49 @@
+{
+  "id": "7512ddb574f822497a71",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/activating-asl3-protections",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:36:30.000Z",
+  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "title": "Activating AI Safety Level 3 protections",
+  "published_at": "2025-05-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/activating-asl3-protections",
+  "description": "We've activated ASL-3 Deployment and Security Standards from our Responsible Scaling Policy alongside the launch of Claude Opus 4.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2411.07494",
+    "https://arxiv.org/abs/2504.16137",
+    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+  ],
+  "language": "en",
+  "content_hash": "ba0d68dd60d32baac7319d6962e9e6e4d5d8de1f4510b53e1ac0ccf62f6f784c",
+  "word_count": 1174,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/activating-asl3-protections",
+  "last_checked_at": "2026-11-13T05:08:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:30+00:00",
+  "content_updated_at": "2026-11-13T05:08:30+00:00",
+  "path": "articles/anthropic/2025/7512ddb574f822497a71"
+}

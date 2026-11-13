@@ -1,0 +1,48 @@
+{
+  "id": "4a5a40eb8a3fb4af66e2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:45+00:00",
+  "title": "Common workflow patterns for AI agents—and when to use them",
+  "published_at": "2026-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
+  "description": "Practical guidance on how to structure agent tasks using three common workflow patterns, with tradeoffs and benefits for each.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2fe7c01c1de210a32324bfdcb99ab8e7b0bf583a98fbde2d60f2f3c4f91d26c6",
+  "word_count": 1909,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
+  "last_checked_at": "2026-11-13T05:06:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:46+00:00",
+  "content_updated_at": "2026-11-13T05:06:46+00:00",
+  "path": "articles/anthropic/2026/4a5a40eb8a3fb4af66e2"
+}

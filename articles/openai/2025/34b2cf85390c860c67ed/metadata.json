@@ -1,0 +1,54 @@
+{
+  "id": "34b2cf85390c860c67ed",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/expanding-on-sycophancy",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:08:09.092Z",
+  "title": "Expanding on what we missed with sycophancy",
+  "published_at": "2025-05-02",
+  "last_attempt_at": "2026-11-13T05:05:51+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/expanding-on-sycophancy",
+  "description": "A deeper dive on our findings, what went wrong, and future changes we’re making.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/gpt-4o-system-card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5737b5eb7afed79e0c86c3a164df4426b81988f41a3e4aa9d15b9c1ea4bff679",
+  "word_count": 2206,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "post-training",
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/expanding-on-sycophancy",
+  "last_checked_at": "2026-11-13T05:05:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:54+00:00",
+  "content_updated_at": "2026-11-13T05:05:54+00:00",
+  "path": "articles/openai/2025/34b2cf85390c860c67ed",
+  "feed_published_at": "2025-05-02"
+}

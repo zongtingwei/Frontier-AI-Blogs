@@ -1,0 +1,51 @@
+{
+  "id": "d6f6970b30183c40f63a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/gates-foundation-partnership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:27.000Z",
+  "last_attempt_at": "2026-11-13T05:12:13+00:00",
+  "title": "Anthropic forms $200 million partnership with the Gates Foundation",
+  "published_at": "2026-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/gates-foundation-partnership",
+  "description": "We're committing $200 million in grants, Claude credits, and technical support for global health, life sciences, education, and economic mobility programs.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "7bb429dc7e9531573bd3504cbca85ca4b4038703e3427f2d0e76b8fc18477985",
+  "word_count": 880,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/gates-foundation-partnership",
+  "last_checked_at": "2026-11-13T05:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:14+00:00",
+  "content_updated_at": "2026-11-13T05:12:14+00:00",
+  "path": "articles/anthropic/2026/d6f6970b30183c40f63a"
+}

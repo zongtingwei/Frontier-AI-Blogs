@@ -1,0 +1,49 @@
+{
+  "id": "9a2e26b44cac66c9d163",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/opusclip",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:55+00:00",
+  "title": "OpusClip builds its GTM engine with Claude Code",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/opusclip",
+  "description": "OpusClip surfaced $200K+ in pipeline from one insight. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4aec3de8d6f071919ab4c004b152a2ca865142ceccb090af2b1879ae601a47cf",
+  "word_count": 1293,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/opusclip",
+  "last_checked_at": "2026-11-13T05:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:57+00:00",
+  "content_updated_at": "2026-11-13T05:09:57+00:00",
+  "path": "articles/anthropic/undated/9a2e26b44cac66c9d163"
+}

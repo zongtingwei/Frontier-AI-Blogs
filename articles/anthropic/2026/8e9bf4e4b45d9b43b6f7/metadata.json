@@ -1,0 +1,57 @@
+{
+  "id": "8e9bf4e4b45d9b43b6f7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/2028-ai-leadership",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:00:17.000Z",
+  "last_attempt_at": "2026-11-13T05:09:27+00:00",
+  "title": "2028: Two scenarios for global AI leadership",
+  "published_at": "2026-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/2028-ai-leadership",
+  "description": "Our views on the AI competition between the US and China.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2001.08361",
+    "https://arxiv.org/html/2512.02556v1",
+    "https://arxiv.org/html/2604.03121v1",
+    "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
+    "https://concordia-ai.com/wp-content/uploads/2025/07/State-of-AI-Safety-in-China-2025.pdf",
+    "https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Military-AI-Wish-List.pdf",
+    "https://cset.georgetown.edu/wp-content/uploads/t0432_made_in_china_2025_EN.pdf",
+    "https://cset.georgetown.edu/wp-content/uploads/t0643_politburo_collective_study_ai_EN.pdf",
+    "https://www.commerce.gov/sites/default/files/2026-04/FY2027-BIS-CJ-Submission.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/NSTM-4.pdf"
+  ],
+  "language": "en",
+  "content_hash": "8c50cdf925c43c736c13a89504fddf4f529bb6b998c626dfdc7512e65d596e68",
+  "word_count": 5515,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/2028-ai-leadership",
+  "last_checked_at": "2026-11-13T05:09:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:29+00:00",
+  "content_updated_at": "2026-11-13T05:09:29+00:00",
+  "path": "articles/anthropic/2026/8e9bf4e4b45d9b43b6f7"
+}

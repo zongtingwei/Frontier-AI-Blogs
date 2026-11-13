@@ -1,0 +1,43 @@
+{
+  "id": "18ba0c6ad33e9be0d5cf",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:39:33.750Z",
+  "title": "Update to GPT‑5 System Card: GPT‑5.2",
+  "published_at": "2025-12-11",
+  "last_attempt_at": "2026-11-13T05:15:02+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/18ba0c6ad33e9be0d5cf",
+  "feed_published_at": "2025-12-11",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+  "description": "GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation approach for these models is largely the same as that described in the GPT-5 System Card and GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse datasets, including information that is publicly available on the internet, information that we partner with third parties to access, and information that our users or human trainers and researchers provide or generate.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-12-11",
+  "content_hash": "ff0b48526d45f4dba1c19bf4001efe75fe42b0a7e88fdedd318d1a71a2e81fb7",
+  "word_count": 60,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+  "last_checked_at": "2026-11-13T05:15:05+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:05+00:00",
+  "content_updated_at": "2026-11-13T05:15:05+00:00"
+}

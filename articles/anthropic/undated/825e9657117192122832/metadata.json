@@ -1,0 +1,45 @@
+{
+  "id": "825e9657117192122832",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/tabnine",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:59+00:00",
+  "title": "Tabnine solves developers’ pain points and enhances productivity with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/tabnine",
+  "description": "Tabnine answers messages 50% faster and lifts conversions 20%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fe00265407ee8de8f286a2e45bdcb1fa07446399af79e9253d797b20767c13e2",
+  "word_count": 565,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/tabnine",
+  "last_checked_at": "2026-11-13T05:09:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:00+00:00",
+  "content_updated_at": "2026-11-13T05:09:00+00:00",
+  "path": "articles/anthropic/undated/825e9657117192122832"
+}

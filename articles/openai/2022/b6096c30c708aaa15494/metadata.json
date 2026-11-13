@@ -1,0 +1,48 @@
+{
+  "id": "b6096c30c708aaa15494",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/evolution-through-large-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-04T01:50:08.610Z",
+  "title": "Evolution through large models",
+  "published_at": "2022-06-17",
+  "last_attempt_at": "2026-11-13T05:10:57+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/evolution-through-large-models",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2206.08896",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "88184cc6853ec4b02d52bc7e312038234c9e400dbddc8d722402bf6b4d69b5a4",
+  "word_count": 190,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reinforcement learning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/evolution-through-large-models",
+  "last_checked_at": "2026-11-13T05:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:59+00:00",
+  "content_updated_at": "2026-11-13T05:10:59+00:00",
+  "path": "articles/openai/2022/b6096c30c708aaa15494",
+  "feed_published_at": "2022-06-17"
+}

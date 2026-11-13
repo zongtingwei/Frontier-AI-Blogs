@@ -1,0 +1,48 @@
+{
+  "id": "8620f2870bf5989585d5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:09+00:00",
+  "title": "New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
+  "description": "Dreaming, outcomes, and multiagent orchestration are now available in Claude Managed Agents. Build agents that learn, meet a quality bar, and work in parallel.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c59b055c19f815c3ab79d027fe2c922a80af0a15e8a0b5a4a9365c919f346a1d",
+  "word_count": 878,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
+  "last_checked_at": "2026-11-13T05:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:10+00:00",
+  "content_updated_at": "2026-11-13T05:09:10+00:00",
+  "path": "articles/anthropic/2026/8620f2870bf5989585d5"
+}

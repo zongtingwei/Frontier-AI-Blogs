@@ -1,0 +1,43 @@
+{
+  "id": "5d49356f591b1f7d8cdd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml"
+  ],
+  "title": "OpenAI Student Collective",
+  "published_at": "2026-05-11",
+  "last_attempt_at": "2026-11-13T05:07:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/student-collective",
+  "description": "Join the OpenAI Student Collective to bring AI to your campus with ChatGPT, Codex, events, and community.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "74a65b7f4fcc0f6d79380e26277af259d3236d3f3589dc4c94ddc8b17b009bd7",
+  "word_count": 579,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "presentation"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/student-collective",
+  "last_checked_at": "2026-11-13T05:07:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:37+00:00",
+  "content_updated_at": "2026-11-13T05:07:37+00:00",
+  "path": "articles/openai/2026/5d49356f591b1f7d8cdd",
+  "feed_published_at": "2026-05-11"
+}

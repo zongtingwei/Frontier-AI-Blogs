@@ -1,0 +1,67 @@
+{
+  "id": "039a4975e102cb538c36",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-6-astra",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:37.936Z",
+  "title": "GPT-6 Astra: A new generation of intelligence",
+  "published_at": "2026-09-03",
+  "last_attempt_at": "2026-11-13T05:03:45+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-6-astra",
+  "description": "Introducing GPT-6 Astra, our most intelligent and aligned model yet, with state-of-the-art capabilities across computer use, coding, cybersecurity, and science.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2506.19065",
+    "https://arxiv.org/abs/2608.11469v1",
+    "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/long_gaps.pdf",
+    "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/long_gaps_abridged_cot.pdf",
+    "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf",
+    "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps_abridged_cot.pdf",
+    "https://github.com/openai",
+    "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "799892ada3944fcea98aeaa6f936b64ca748beb858150ba210aa5d3ead1e8c6f",
+  "word_count": 3716,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-6-astra",
+  "last_checked_at": "2026-11-13T05:03:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:48+00:00",
+  "content_updated_at": "2026-11-13T05:03:48+00:00",
+  "path": "articles/openai/2026/039a4975e102cb538c36",
+  "feed_published_at": "2026-09-03"
+}

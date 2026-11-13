@@ -1,0 +1,46 @@
+{
+  "id": "7f4448c84f0146c4240b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/building-effective-ai-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:52+00:00",
+  "title": "Building Effective AI Agents: Architecture Patterns and Implementation Frameworks",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/building-effective-ai-agents",
+  "description": "Learn how to build AI agents that deliver business value: single-agent and multi-agent architecture patterns, agentic workflows, and a decision framework.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/60433f5575ffbd2e55712e1ddb6d2bdb7bada56b.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "ca8f616f9d8826c0fae39732d395b72cb164f969bca88a0689f5b72574c268e2",
+  "word_count": 86,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/building-effective-ai-agents",
+  "last_checked_at": "2026-11-13T05:08:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:53+00:00",
+  "content_updated_at": "2026-11-13T05:08:53+00:00",
+  "path": "articles/anthropic/undated/7f4448c84f0146c4240b"
+}

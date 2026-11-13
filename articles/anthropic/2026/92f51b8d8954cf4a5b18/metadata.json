@@ -1,0 +1,50 @@
+{
+  "id": "92f51b8d8954cf4a5b18",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/self-serve-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:38+00:00",
+  "title": "Claude Enterprise, now available self-serve",
+  "published_at": "2026-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/self-serve-enterprise",
+  "description": "Starting today, any organization can purchase Claude Enterprise directly on our website with no sales conversation required. Set up your workspace, configure SSO, and start inviting team members in minutes.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b7630707e6ab4c169fe1e4046fcb5cfc5fecdf92a7dcc69827815b5e0c2d3a2e",
+  "word_count": 631,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "excel",
+      "powerpoint",
+      "document",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/self-serve-enterprise",
+  "last_checked_at": "2026-11-13T05:09:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:39+00:00",
+  "content_updated_at": "2026-11-13T05:09:39+00:00",
+  "path": "articles/anthropic/2026/92f51b8d8954cf4a5b18"
+}

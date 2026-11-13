@@ -1,0 +1,58 @@
+{
+  "id": "a0db77b024e6281c55a1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/evaluating-feature-steering",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
+  "last_attempt_at": "2026-11-13T05:10:09+00:00",
+  "title": "Evaluating feature steering: A case study in mitigating social biases",
+  "published_at": "2024-10-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/evaluating-feature-steering",
+  "description": "A case study from Anthropic on using feature steering to mitigate social biases in language models.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.09251",
+    "https://arxiv.org/abs/2302.07459",
+    "https://arxiv.org/abs/2308.10248",
+    "https://arxiv.org/pdf/1909.06146",
+    "https://arxiv.org/pdf/2009.03300",
+    "https://arxiv.org/pdf/2110.08193",
+    "https://arxiv.org/pdf/2110.08193v2",
+    "https://assets.anthropic.com/m/6a464113e31f55d5/original/Appendix-to-Evaluating-Feature-Steering-A-Case-Study-in-Mitigating-Social-Biases.pdf",
+    "https://huggingface.co/datasets/Anthropic/model-written-evals",
+    "https://www-cdn.anthropic.com/f2986af8d052f26236f6251da62d16172cfabd6e/claude-3-model-card.pdf"
+  ],
+  "language": "en",
+  "content_hash": "35a032896f6e07ccd51dc291d2c55ac1c723d43384344e980e8cab061508c899",
+  "word_count": 3224,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "interpretability"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
+  "last_checked_at": "2026-11-13T05:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:10+00:00",
+  "content_updated_at": "2026-11-13T05:10:10+00:00",
+  "path": "articles/anthropic/2024/a0db77b024e6281c55a1"
+}

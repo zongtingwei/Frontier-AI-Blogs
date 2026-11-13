@@ -1,0 +1,45 @@
+{
+  "id": "03121c8057d1d79f1af1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/token-saving-updates",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:03:43+00:00",
+  "title": "Token-saving updates on the Anthropic API",
+  "published_at": "2025-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/token-saving-updates",
+  "description": "Claude now offers cache-aware rate limits, simplified prompt caching, and token-efficient tool use to help developers increase throughput and cut costs. We've made several updates to the Anthropic API that let developers significantly increase throughput and reduce token usage with Claude 3.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "6357d41f0c10f58dc2f0afa851b31d892a09b6c323fa5633c0860a75575816d3",
+  "word_count": 774,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/token-saving-updates",
+  "last_checked_at": "2026-11-13T05:03:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:45+00:00",
+  "content_updated_at": "2026-11-13T05:03:45+00:00",
+  "path": "articles/anthropic/2025/03121c8057d1d79f1af1"
+}

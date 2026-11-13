@@ -1,0 +1,54 @@
+{
+  "id": "b05d2a6ff4893e4d53cb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:26.000Z",
+  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "title": "How AI is transforming work at Anthropic",
+  "published_at": "2025-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+  "description": "An inside look at how Anthropic employees use Claude in their daily work, and what that reveals about AI's impact on the workplace.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/6cd21f7d4f82afcb/original/Claude-at-Work-Survey.pdf"
+  ],
+  "language": "en",
+  "content_hash": "6e226deef03ac720aed142ab48f8a3f3473d0e6b7c170134657f626fd6e133c5",
+  "word_count": 6723,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+  "last_checked_at": "2026-11-13T05:10:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:43+00:00",
+  "content_updated_at": "2026-11-13T05:10:43+00:00",
+  "path": "articles/anthropic/2025/b05d2a6ff4893e4d53cb"
+}

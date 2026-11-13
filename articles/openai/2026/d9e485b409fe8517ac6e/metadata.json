@@ -1,0 +1,48 @@
+{
+  "id": "d9e485b409fe8517ac6e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-11T00:15:36.632Z",
+  "title": "Disrupting AI-enabled “false front” operations",
+  "published_at": "2026-10-08",
+  "last_attempt_at": "2026-11-13T05:12:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+  "description": "OpenAI disrupted two AI-enabled influence operations that used false-front journalists and a think tank to spread geopolitical messaging.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3c33ae9c45bad722d787160685a35dcffb9bbe3c88db3cf6600d984972b7d2ea",
+  "word_count": 5419,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+  "last_checked_at": "2026-11-13T05:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:20+00:00",
+  "content_updated_at": "2026-11-13T05:12:20+00:00",
+  "path": "articles/openai/2026/d9e485b409fe8517ac6e",
+  "feed_published_at": "2026-10-08"
+}

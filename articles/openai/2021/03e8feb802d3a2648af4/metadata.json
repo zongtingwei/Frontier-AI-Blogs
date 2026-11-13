@@ -1,0 +1,50 @@
+{
+  "id": "03e8feb802d3a2648af4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/triton",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T00:17:46.154Z",
+  "title": "Introducing Triton: Open-source GPU programming for neural networks",
+  "published_at": "2021-07-28",
+  "last_attempt_at": "2026-11-13T05:03:46+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/triton",
+  "description": "We’re releasing Triton 1.0, an open-source Python-like programming language which enables researchers with no CUDA experience to write highly efficient GPU code—most of the time on par with what an expert would be able to produce.",
+  "author": null,
+  "resources": [
+    "https://github.com/NVIDIA/cutlass",
+    "https://github.com/NervanaSystems/maxas/wiki/SGEMM",
+    "https://github.com/apache/tvm",
+    "https://github.com/openai",
+    "https://github.com/openai/blocksparse/blob/master/src/matmul_op_gpu.cu",
+    "https://github.com/openai/triton"
+  ],
+  "language": "en-US",
+  "content_hash": "bafe7420897ad7ad0f7a2ca61414e0cf7293d7e5978a90f2c05825ccd6c1cc87",
+  "word_count": 1194,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/triton",
+  "last_checked_at": "2026-11-13T05:03:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:49+00:00",
+  "content_updated_at": "2026-11-13T05:03:49+00:00",
+  "path": "articles/openai/2021/03e8feb802d3a2648af4",
+  "feed_published_at": "2021-07-28"
+}

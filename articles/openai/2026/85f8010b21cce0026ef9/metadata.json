@@ -1,0 +1,54 @@
+{
+  "id": "85f8010b21cce0026ef9",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Supercharging Codex with JetBrains MCP at Skyscanner",
+  "last_attempt_at": "2026-11-13T05:19:41+00:00",
+  "published_at": "2026-01-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
+  "description": "How Skyscanner integrated Codex CLI with JetBrains IDEs to speed up debugging, testing, and development workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/Jack-Waller/.codex/blob/91acb8cf907bb91133cdf4d5e4e13253f6045873/AGENTS.md?plain=1#L100-L108",
+    "https://github.com/Jack-Waller/.codex/blob/91acb8cf907bb91133cdf4d5e4e13253f6045873/AGENTS.md?plain=1#L93-L108",
+    "https://github.com/databricks/databricks-sdk-java/blob/4074f4e0ed2dc09f2feffddf14d7abdf20412119/databricks-sdk-java/src/main/java/com/databricks/sdk/core/error/platform/NotFound.java",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "6840359fe3f878e67e7b635ca7eec1f97d4a3a820aaaf297439623845c985b5c",
+  "word_count": 987,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
+  "last_checked_at": "2026-11-13T05:19:45+00:00",
+  "last_error": null,
+  "etag": "W/\"0617e3924d2b3bb23c155f6741cf3e77\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:09:09 GMT",
+  "first_archived_at": "2026-11-13T05:09:10+00:00",
+  "content_updated_at": "2026-11-13T05:09:10+00:00",
+  "path": "articles/openai/2026/85f8010b21cce0026ef9",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

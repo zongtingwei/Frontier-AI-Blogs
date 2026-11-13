@@ -1,0 +1,39 @@
+{
+  "id": "019edb616369c3322f4c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:58.959Z",
+  "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+  "published_at": "2026-11-03",
+  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+  "description": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a84dc4fd02a8a9fe8f4109ebcbabd9ec06b90428a309ced4bdadd8c62bd0ec38",
+  "word_count": 286,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+  "last_checked_at": "2026-11-13T05:03:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:42+00:00",
+  "content_updated_at": "2026-11-13T05:03:42+00:00",
+  "path": "articles/openai/2026/019edb616369c3322f4c",
+  "feed_published_at": "2026-11-03"
+}

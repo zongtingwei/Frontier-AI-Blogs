@@ -1,0 +1,53 @@
+{
+  "id": "6950f6169e819866442d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-06T10:22:49.000Z",
+  "title": "Open call for guest investigators in the life sciences",
+  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "published_at": "2026-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-06",
+  "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+  "description": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "a2e1d7c2eb88f348f4b2e19046712b107fc60ecd2117bd8a699024f14f542a4c",
+  "word_count": 416,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "life sciences",
+      "clinical",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+  "last_checked_at": "2026-11-13T05:08:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:03+00:00",
+  "content_updated_at": "2026-11-13T05:08:03+00:00",
+  "path": "articles/anthropic/2026/6950f6169e819866442d"
+}

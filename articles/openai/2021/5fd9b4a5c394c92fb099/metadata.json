@@ -1,0 +1,46 @@
+{
+  "id": "5fd9b4a5c394c92fb099",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/helen-toner-joins",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-21T04:44:15.478Z",
+  "title": "Helen Toner joins OpenAI’s board of directors",
+  "published_at": "2021-09-08",
+  "last_attempt_at": "2026-11-13T05:07:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/helen-toner-joins",
+  "description": "Today, we’re excited to announce the appointment of Helen Toner to our board of directors.",
+  "author": null,
+  "resources": [
+    "https://cset.georgetown.edu/wp-content/uploads/CSET-AI-Accidents-An-Emerging-Threat.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a6d602853e705e41904ae563c2c7cc23adfae610b1156fa1da060bbde376dcb1",
+  "word_count": 359,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/helen-toner-joins",
+  "last_checked_at": "2026-11-13T05:07:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:41+00:00",
+  "content_updated_at": "2026-11-13T05:07:41+00:00",
+  "path": "articles/openai/2021/5fd9b4a5c394c92fb099",
+  "feed_published_at": "2021-09-08"
+}

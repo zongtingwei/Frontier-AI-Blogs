@@ -1,0 +1,56 @@
+{
+  "id": "38c43325a50c50c6e03f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/building-effective-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T06:34:08.000Z",
+  "last_attempt_at": "2026-11-13T05:06:03+00:00",
+  "title": "Building effective agents",
+  "published_at": "2024-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/building-effective-agents",
+  "description": "Practical guidance from Anthropic on building reliable AI agents, from simple composable patterns to fully autonomous systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/anthropic-quickstarts/tree/main/computer-use-demo"
+  ],
+  "language": "en",
+  "content_hash": "8d7fc61ce832758003c2cae99e9129d9c18f0dd86c5a4f409b682f984bc60e7c",
+  "word_count": 2710,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/building-effective-agents",
+  "last_checked_at": "2026-11-13T05:06:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:03+00:00",
+  "content_updated_at": "2026-11-13T05:06:03+00:00",
+  "path": "articles/anthropic/2024/38c43325a50c50c6e03f"
+}

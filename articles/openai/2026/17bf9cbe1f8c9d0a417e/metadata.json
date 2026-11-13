@@ -1,0 +1,52 @@
+{
+  "id": "17bf9cbe1f8c9d0a417e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-05T12:06:14.584Z",
+  "title": "Trusted access for the next era of cyber defense",
+  "published_at": "2026-04-14",
+  "last_attempt_at": "2026-11-13T05:04:36+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
+  "description": "OpenAI expands its Trusted Access for Cyber program, introducing GPT-5.4-Cyber to vetted defenders and strengthening safeguards as AI cybersecurity capabilities advance.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "844f56b2a6e1091285ff9fd70ce13c96a776431a4ef5c65e8b5c7c8547b3976f",
+  "word_count": 1433,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
+  "last_checked_at": "2026-11-13T05:04:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:37+00:00",
+  "content_updated_at": "2026-11-13T05:04:37+00:00",
+  "path": "articles/openai/2026/17bf9cbe1f8c9d0a417e",
+  "feed_published_at": "2026-04-14"
+}

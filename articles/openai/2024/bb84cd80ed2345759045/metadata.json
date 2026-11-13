@@ -1,0 +1,51 @@
+{
+  "id": "bb84cd80ed2345759045",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-openai-for-nonprofits",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:46.718Z",
+  "title": "Introducing OpenAI for Nonprofits",
+  "published_at": "2024-05-30",
+  "last_attempt_at": "2026-11-13T05:11:10+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-openai-for-nonprofits",
+  "description": "We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8d9ca2e91277ebc0b3b053e1ea9ea7bbf7deab22c77fe9637f8a518324e3117c",
+  "word_count": 715,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-openai-for-nonprofits",
+  "last_checked_at": "2026-11-13T05:11:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:13+00:00",
+  "content_updated_at": "2026-11-13T05:11:13+00:00",
+  "path": "articles/openai/2024/bb84cd80ed2345759045",
+  "feed_published_at": "2024-05-30"
+}

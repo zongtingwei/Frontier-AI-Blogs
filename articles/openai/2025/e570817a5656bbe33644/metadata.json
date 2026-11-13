@@ -1,0 +1,40 @@
+{
+  "id": "e570817a5656bbe33644",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/introducing-the-intelligence-age",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:18:00.812Z",
+  "title": "Introducing the Intelligence Age",
+  "published_at": "2025-02-09",
+  "last_attempt_at": "2026-11-13T05:12:48+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/introducing-the-intelligence-age",
+  "description": "We aired our first-ever television ad during the Super Bowl to pique people’s curiosity and help us all realize how AI can open up new possibilities for us, create more fulfillment in our lives, and make us more productive, just as all the tools that came before AI did for those who came before us.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.bondcap.com/report/pdf/AI_Education.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "18ae3e3cacc5a0f1eedf50d37fd3f2eb975b8ebaaeae7334a5ed483a664b51d5",
+  "word_count": 817,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/introducing-the-intelligence-age",
+  "last_checked_at": "2026-11-13T05:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:50+00:00",
+  "content_updated_at": "2026-11-13T05:12:50+00:00",
+  "path": "articles/openai/2025/e570817a5656bbe33644",
+  "feed_published_at": "2025-02-09"
+}

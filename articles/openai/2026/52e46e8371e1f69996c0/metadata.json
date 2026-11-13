@@ -1,0 +1,39 @@
+{
+  "id": "52e46e8371e1f69996c0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/two-years-of-openai-academy",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:44.540Z",
+  "title": "Two years of OpenAI Academy",
+  "published_at": "2026-09-23",
+  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/two-years-of-openai-academy",
+  "description": "Marking two years of OpenAI Academy and bringing AI skills to even more communities.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "14303ce0e1904a9c17b3357c4afb7eb5dec6c9df3d2a75290488e6b674bda8d7",
+  "word_count": 706,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/two-years-of-openai-academy",
+  "last_checked_at": "2026-11-13T05:07:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:06+00:00",
+  "content_updated_at": "2026-11-13T05:07:06+00:00",
+  "path": "articles/openai/2026/52e46e8371e1f69996c0",
+  "feed_published_at": "2026-09-23"
+}

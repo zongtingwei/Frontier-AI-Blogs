@@ -1,0 +1,59 @@
+{
+  "id": "4ec03078d3169fe59abb",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-4",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12T21:02:17.838Z",
+  "last_attempt_at": "2026-11-13T05:06:56+00:00",
+  "title": "Introducing Claude 4",
+  "published_at": "2025-05-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://www.anthropic.com/news/claude-4",
+  "description": "Discover Claude 4's breakthrough AI capabilities. Experience more reliable, interpretable assistance for complex tasks across work and learning.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2407.01489",
+    "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+    "https://github.com/openai/simple-evals/blob/main/multilingual_mmlu_benchmark_results.md",
+    "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf"
+  ],
+  "language": "en",
+  "content_hash": "f9c2ec783d32e7b6c331102b565ee1987828860b195a96ab2b8ed1dfb74c823b",
+  "word_count": 1541,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-4",
+  "last_checked_at": "2026-11-13T05:06:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:57+00:00",
+  "content_updated_at": "2026-11-13T05:06:57+00:00",
+  "path": "articles/anthropic/2025/4ec03078d3169fe59abb"
+}

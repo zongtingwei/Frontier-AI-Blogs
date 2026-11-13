@@ -1,0 +1,54 @@
+{
+  "id": "da6239287d7e8a9ec50e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/oscar",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-05T01:12:16.670Z",
+  "title": "Oscar",
+  "published_at": "2024-04-01",
+  "last_attempt_at": "2026-11-13T05:12:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/oscar",
+  "description": "Oscar brings AI to health insurance, reducing costs and improving patient care.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6f0c1517098223a30ce50335b19eaa79211645b15012d08e73404d798744189e",
+  "word_count": 1081,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ],
+    "productivity": [
+      "productivity"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/oscar",
+  "last_checked_at": "2026-11-13T05:12:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:21+00:00",
+  "content_updated_at": "2026-11-13T05:12:21+00:00",
+  "path": "articles/openai/2024/da6239287d7e8a9ec50e",
+  "feed_published_at": "2024-04-01"
+}

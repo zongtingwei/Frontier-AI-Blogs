@@ -1,0 +1,54 @@
+{
+  "id": "7d8fa6ca5d49d7dac7c0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/building-companies-with-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:47+00:00",
+  "title": "How three YC startups built their companies with Claude Code",
+  "published_at": "2025-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-companies-with-claude-code",
+  "description": "Learn how three YC startups use Claude Code to ship products faster, win government contracts, and scale AI-powered platforms with agentic coding workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/humanlayer/12-factor-agents"
+  ],
+  "language": "en",
+  "content_hash": "d878d9cc527b091e993e1f1a0933c6a2adbe2b4e3c7a875d7b09a7158837e9c3",
+  "word_count": 2326,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/building-companies-with-claude-code",
+  "last_checked_at": "2026-11-13T05:08:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:49+00:00",
+  "content_updated_at": "2026-11-13T05:08:49+00:00",
+  "path": "articles/anthropic/2025/7d8fa6ca5d49d7dac7c0"
+}

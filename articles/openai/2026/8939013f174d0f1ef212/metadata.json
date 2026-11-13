@@ -1,0 +1,41 @@
+{
+  "id": "8939013f174d0f1ef212",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:36.787Z",
+  "title": "Our response to the TanStack npm supply chain attack",
+  "published_at": "2026-05-13",
+  "last_attempt_at": "2026-11-13T05:09:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack",
+  "description": "OpenAI details its response to the TanStack “Mini Shai-Hulud” supply chain attack, outlines protections taken to secure systems and signing certificates, and explains why macOS users must update OpenAI apps by June 12, 2026. Learn what happened, what was affected, and how OpenAI is strengthening defenses against evolving software supply chain threats.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/codex"
+  ],
+  "language": "en-US",
+  "content_hash": "4793a0c217ba818b80935dd36fa8a8e826aa307274859f8216234d2f93f32ff3",
+  "word_count": 1246,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack",
+  "last_checked_at": "2026-11-13T05:09:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:18+00:00",
+  "content_updated_at": "2026-11-13T05:09:18+00:00",
+  "path": "articles/openai/2026/8939013f174d0f1ef212",
+  "feed_published_at": "2026-05-13"
+}

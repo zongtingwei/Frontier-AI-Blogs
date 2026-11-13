@@ -1,0 +1,45 @@
+{
+  "id": "7a7e2f716beb0c8cd717",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-scholars",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:45:37.286Z",
+  "title": "OpenAI Scholars",
+  "published_at": "2018-03-06",
+  "last_attempt_at": "2026-11-13T05:08:40+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-scholars",
+  "description": "We’re providing 6–10 stipends and mentorship to individuals from underrepresented groups to study deep learning full-time for 3 months and open-source a project.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "70f9ea0bb6686db15cb0a74d35e2e19138ed8026c83507789ac23080b1532a43",
+  "word_count": 720,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-scholars",
+  "last_checked_at": "2026-11-13T05:08:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:43+00:00",
+  "content_updated_at": "2026-11-13T05:08:43+00:00",
+  "path": "articles/openai/2018/7a7e2f716beb0c8cd717",
+  "feed_published_at": "2018-03-06"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "3f1dba1af6d2533548b5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/procgen-minerl-competitions",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-07-29T03:13:02.278Z",
+  "title": "Procgen and MineRL Competitions",
+  "published_at": "2020-06-20",
+  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/procgen-minerl-competitions",
+  "description": "We’re excited to announce that OpenAI is co-organizing two NeurIPS 2020 competitions with AIcrowd, Carnegie Mellon University, and DeepMind, using Procgen Benchmark and MineRL.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1907.13440",
+    "https://arxiv.org/abs/1912.01588",
+    "https://arxiv.org/pdf/1912.08664v2.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "86a34a0fe61b60129e73fc0f8488a8364fd44a3e5fe6d7155aab61be16a51790",
+  "word_count": 647,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/procgen-minerl-competitions",
+  "last_checked_at": "2026-11-13T05:06:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:20+00:00",
+  "content_updated_at": "2026-11-13T05:06:20+00:00",
+  "path": "articles/openai/2020/3f1dba1af6d2533548b5",
+  "feed_published_at": "2020-06-20"
+}

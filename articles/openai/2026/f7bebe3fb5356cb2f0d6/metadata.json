@@ -1,0 +1,52 @@
+{
+  "id": "f7bebe3fb5356cb2f0d6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/update-on-the-openai-foundation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-10T09:52:32.286Z",
+  "title": "Update on the OpenAI Foundation",
+  "published_at": "2026-03-24",
+  "last_attempt_at": "2026-11-13T05:13:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/update-on-the-openai-foundation",
+  "description": "The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic opportunity, AI resilience, and community programs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f3b91120061b55ff4c6f9c466c5749c5e6baed632ce941c3b1909eb08d627d13",
+  "word_count": 1321,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity"
+    ],
+    "life-sciences": [
+      "life sciences",
+      "clinical",
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/update-on-the-openai-foundation",
+  "last_checked_at": "2026-11-13T05:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:35+00:00",
+  "content_updated_at": "2026-11-13T05:13:35+00:00",
+  "path": "articles/openai/2026/f7bebe3fb5356cb2f0d6",
+  "feed_published_at": "2026-03-24"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "8dbb2238c30b71eb75bd",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/hard-questions",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:15:04.000Z",
+  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "title": "Inviting hard questions",
+  "published_at": "2026-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/hard-questions",
+  "description": "We're asking the public for their hardest questions about AI, and committing to show our work as we address them.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "e3be291824d38071d541f7889ee473563c166766ca87908d60569f6f87d7c8be",
+  "word_count": 560,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment"
+    ],
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/hard-questions",
+  "last_checked_at": "2026-11-13T05:09:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:27+00:00",
+  "content_updated_at": "2026-11-13T05:09:27+00:00",
+  "path": "articles/anthropic/2026/8dbb2238c30b71eb75bd"
+}

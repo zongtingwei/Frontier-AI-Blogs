@@ -1,0 +1,54 @@
+{
+  "id": "f27e81386276dea887e6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/operations",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-10T05:39:26.022Z",
+  "title": "ChatGPT for operations teams",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:16:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/operations",
+  "description": "Learn how operations teams use ChatGPT to streamline workflows, improve coordination, standardize processes, and drive faster execution.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "cb678620ac4667be19127f8e02e388aa4ebc628e4a7c38145708e9eb10b35507",
+  "word_count": 766,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/operations",
+  "last_checked_at": "2026-11-13T05:16:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:16+00:00",
+  "content_updated_at": "2026-11-13T05:16:16+00:00",
+  "path": "articles/openai/2026/f27e81386276dea887e6"
+}

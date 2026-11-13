@@ -1,0 +1,33 @@
+# Introducing OpenAI London
+
+Source: https://openai.com/index/introducing-openai-london
+
+# Introducing OpenAI London
+
+We are excited to announce OpenAI’s first international expansion with a new office in London, United Kingdom.
+
+![An abstract digital cityscape painting composed of geometric shapes in warm tones of yellow, pink, and orange with deep blue accents suggesting buildings against a glowing sky.](https://images.ctfassets.net/kftzwdyauwt9/5Wm11GSMw6U7lLDKdcyuUY/3180687ca07ba934009f3c2b9219c10c/city.webp?w=3840&q=90&fm=webp)
+
+Our first international office in London signifies a milestone in OpenAI’s growth, showcasing our commitment to broaden the scope of our operations, bring in diverse perspectives, and accelerate our mission of ensuring that artificial general intelligence (AGI) benefits all of humanity.
+
+“We are thrilled to extend our research and development footprint into London, a city globally renowned for its rich culture and exceptional talent pool,” says Diane Yoon, OpenAI’s VP of People. “We are eager to build dynamic teams in Research, Engineering, and Go-to-Market functions, as well as other areas, to reinforce our efforts in creating and promoting safe AGI.”
+
+“We are thrilled to extend our research and development footprint into London, a city globally renowned for its rich culture and exceptional talent pool.”
+
+![Two people collaborating over a laptop at the OpenAI London Office](https://images.ctfassets.net/kftzwdyauwt9/4d0539bb-f62b-4f60-017647acd8b3/d7823602eddbdd87be1c86facfda9f88/OpenAI_London_Office_Stuart_Bailey_Photography_2023-06-14_0039.jpg?w=3840&q=90&fm=webp)
+
+Photo: Stuart Bailey
+
+London’s vibrant technology ecosystem and its exceptional talent make it the ideal location for OpenAI’s first international office. The teams in London will focus on advancing OpenAI’s leading-edge research and engineering capabilities while collaborating on our mission with local communities and policy makers.
+
+“We see this expansion as an opportunity to attract world-class talent and drive innovation in AGI development and policy,” adds Sam Altman, CEO of OpenAI. “We’re excited about what the future holds and to see the contributions our London office will make towards building and deploying safe AI.”
+
+“We see this expansion as an opportunity to attract world-class talent and drive innovation in AGI development and policy.”
+
+If you are interested in joining us, please check out the open positions in London on our [careers page](https://openai.com/careers/search/).
+
+## Author
+
+## Related articles
+
+[View all](https://openai.com/news/)

@@ -1,0 +1,64 @@
+{
+  "id": "3028b7c225dfa3a6f8ac",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2023/may-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates — May 2023",
+  "last_attempt_at": "2026-11-13T05:05:38+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2023/may-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2210.01892",
+    "https://arxiv.org/abs/2301.05062",
+    "https://arxiv.org/pdf/2103.15949.pdf",
+    "https://arxiv.org/pdf/2202.05262.pdf",
+    "https://arxiv.org/pdf/2205.12411.pdf",
+    "https://arxiv.org/pdf/2210.01117.pdf",
+    "https://arxiv.org/pdf/2210.13382.pdf",
+    "https://arxiv.org/pdf/2211.08422.pdf",
+    "https://arxiv.org/pdf/2211.09169.pdf",
+    "https://arxiv.org/pdf/2301.05217.pdf",
+    "https://arxiv.org/pdf/2302.03025.pdf",
+    "https://arxiv.org/pdf/2303.13506.pdf",
+    "https://arxiv.org/pdf/2304.14767.pdf",
+    "https://arxiv.org/pdf/2305.01610.pdf",
+    "https://kindxiaoming.github.io/pdfs/BIMT.pdf"
+  ],
+  "language": "en",
+  "content_hash": "59648e0df29e69bb73da3c4f3a8e2148b76d1dd2b54fd46c1d901751bd835448",
+  "word_count": 4766,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2023/may-update/index.html",
+  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_error": null,
+  "etag": "W/\"4694037d676501d413a3f718ef3d1eb7\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:22 GMT",
+  "first_archived_at": "2026-11-13T05:05:39+00:00",
+  "content_updated_at": "2026-11-13T05:05:39+00:00",
+  "path": "articles/anthropic/undated/3028b7c225dfa3a6f8ac",
+  "feed_updated_at": "2023-05-24T00:00:00+00:00"
+}

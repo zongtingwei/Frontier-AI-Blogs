@@ -1,0 +1,45 @@
+{
+  "id": "2b654ab1722c364faca8",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/seeing-like-an-agent",
+  "discovered_via": [
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-24",
+  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "title": "Seeing like an agent: how we design tools in Claude Code",
+  "published_at": "2026-04-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/seeing-like-an-agent",
+  "description": "Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model's point of view.",
+  "author": {
+    "@type": "Person",
+    "name": "Thariq Shihipar"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "b16430830e15f1f93ca7791fcc1663bc8e62e76c020f103d9c5474a82a552817",
+  "word_count": 1529,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/seeing-like-an-agent",
+  "last_checked_at": "2026-11-13T05:05:25+00:00",
+  "last_error": null,
+  "etag": "W/\"4d74a638ce17abef8845e5a0ec0df5fd\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:25+00:00",
+  "content_updated_at": "2026-11-13T05:05:25+00:00",
+  "path": "articles/anthropic/2026/2b654ab1722c364faca8"
+}

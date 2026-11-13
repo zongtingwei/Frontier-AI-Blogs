@@ -1,0 +1,45 @@
+{
+  "id": "42d947529fca2091a874",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-scholars-2019-final-projects",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-02T14:55:52.493Z",
+  "title": "OpenAI Scholars 2019: Final projects",
+  "published_at": "2019-05-23",
+  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-scholars-2019-final-projects",
+  "description": "Our second class of OpenAI Scholars has concluded, with all eight scholars producing an exciting final project showcased at Scholars Demo Day at OpenAI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5f135276941ef810edebba92dd9fc9309aef689b2f3cb14b578588ae3f59b374",
+  "word_count": 226,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-scholars-2019-final-projects",
+  "last_checked_at": "2026-11-13T05:06:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:29+00:00",
+  "content_updated_at": "2026-11-13T05:06:29+00:00",
+  "path": "articles/openai/2019/42d947529fca2091a874",
+  "feed_published_at": "2019-05-23"
+}

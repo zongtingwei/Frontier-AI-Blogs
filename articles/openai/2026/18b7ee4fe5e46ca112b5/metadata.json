@@ -1,0 +1,51 @@
+{
+  "id": "18b7ee4fe5e46ca112b5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/instruction-hierarchy-challenge",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:41.474Z",
+  "title": "Improving instruction hierarchy in frontier LLMs",
+  "published_at": "2026-03-10",
+  "last_attempt_at": "2026-11-13T05:04:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/instruction-hierarchy-challenge",
+  "description": "IH-Challenge trains models to prioritize trusted instructions, improving instruction hierarchy, safety steerability, and resistance to prompt injection attacks.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2603.10521",
+    "https://arxiv.org/pdf/2210.10760",
+    "https://github.com/openai",
+    "https://huggingface.co/datasets/openai/ih-challenge"
+  ],
+  "language": "en-US",
+  "content_hash": "c4ed2158602f4aaf33b0a377aa3d8eb1eaf58280423154e7243e1f3a6e8b30e8",
+  "word_count": 1294,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/instruction-hierarchy-challenge",
+  "last_checked_at": "2026-11-13T05:04:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:40+00:00",
+  "content_updated_at": "2026-11-13T05:04:40+00:00",
+  "path": "articles/openai/2026/18b7ee4fe5e46ca112b5",
+  "feed_published_at": "2026-03-10"
+}

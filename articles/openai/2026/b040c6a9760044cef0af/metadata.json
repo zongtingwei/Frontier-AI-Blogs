@@ -1,0 +1,52 @@
+{
+  "id": "b040c6a9760044cef0af",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/codex-for-every-role-tool-workflow",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:34:12.985Z",
+  "title": "Codex for every role, tool, and workflow",
+  "published_at": "2026-06-02",
+  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/codex-for-every-role-tool-workflow",
+  "description": "Discover new Codex plugins, sites, and annotations that help analysts, marketers, designers, investors, and other teams get more done with AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "76fd8217121f539dd4113612d8aec280103217c1a4d67426fff83e891a1035eb",
+  "word_count": 1122,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/codex-for-every-role-tool-workflow",
+  "last_checked_at": "2026-11-13T05:10:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:45+00:00",
+  "content_updated_at": "2026-11-13T05:10:45+00:00",
+  "path": "articles/openai/2026/b040c6a9760044cef0af",
+  "feed_published_at": "2026-06-02"
+}

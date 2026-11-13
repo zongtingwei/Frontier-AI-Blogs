@@ -1,0 +1,54 @@
+{
+  "id": "61b0991879bce7e14b6f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-for-excel",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-03T18:54:44.091Z",
+  "title": "Introducing ChatGPT for Excel and new financial data integrations",
+  "published_at": "2026-03-05",
+  "last_attempt_at": "2026-11-13T05:07:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-for-excel",
+  "description": "OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to accelerate modeling, research, and analysis in regulated environments.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c042cc12e213910485fdb4f157a06dc04670b77be6ac6c7554a059f14d866950",
+  "word_count": 1223,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-for-excel",
+  "last_checked_at": "2026-11-13T05:07:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:46+00:00",
+  "content_updated_at": "2026-11-13T05:07:46+00:00",
+  "path": "articles/openai/2026/61b0991879bce7e14b6f",
+  "feed_published_at": "2026-03-05"
+}

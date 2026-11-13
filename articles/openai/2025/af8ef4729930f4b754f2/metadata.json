@@ -1,0 +1,47 @@
+{
+  "id": "af8ef4729930f4b754f2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/the-power-of-personalized-ai",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-29T00:25:32.817Z",
+  "last_attempt_at": "2026-11-13T05:19:27+00:00",
+  "title": "The power of personalized AI",
+  "published_at": "2025-01-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/the-power-of-personalized-ai",
+  "description": "The power of personalized AI\n",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b20b6602fb5771e8f0ad6d508506538bd981cb75aca32bb15630a7586a004415",
+  "word_count": 673,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/the-power-of-personalized-ai",
+  "last_checked_at": "2026-11-13T05:19:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "path": "articles/openai/2025/af8ef4729930f4b754f2",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

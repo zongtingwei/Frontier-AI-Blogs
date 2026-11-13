@@ -1,0 +1,51 @@
+{
+  "id": "ebb413cc5359756bf923",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/jump-trading",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:50:29.536Z",
+  "title": "How Jump Trading is scaling quant research with ChatGPT",
+  "published_at": "2026-10-06",
+  "last_attempt_at": "2026-11-13T05:13:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/jump-trading",
+  "description": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "01b41afb531cb2fa1a5b63d2bab22e64fc31cf63865762d0c75117bdfa6d230e",
+  "word_count": 947,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/jump-trading",
+  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:09+00:00",
+  "content_updated_at": "2026-11-13T05:13:09+00:00",
+  "path": "articles/openai/2026/ebb413cc5359756bf923",
+  "feed_published_at": "2026-10-06"
+}

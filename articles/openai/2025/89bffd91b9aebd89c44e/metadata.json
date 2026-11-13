@@ -1,0 +1,52 @@
+{
+  "id": "89bffd91b9aebd89c44e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:25.608Z",
+  "title": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
+  "published_at": "2025-05-23",
+  "last_attempt_at": "2026-11-13T05:09:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+  "description": "We are replacing the existing GPT-4o-based model for Operator with a version based on OpenAI o3. The API version will remain based on 4o.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/operator_system_card.pdf",
+    "https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "efe4d2f7c1ae87bcdc7bc3b0b353340d6547d173e8048e7e2b218877427463b4",
+  "word_count": 180,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+  "last_checked_at": "2026-11-13T05:09:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:19+00:00",
+  "content_updated_at": "2026-11-13T05:09:19+00:00",
+  "path": "articles/openai/2025/89bffd91b9aebd89c44e",
+  "feed_published_at": "2025-05-23"
+}

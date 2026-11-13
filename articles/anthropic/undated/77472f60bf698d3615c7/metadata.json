@@ -1,0 +1,47 @@
+{
+  "id": "77472f60bf698d3615c7",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/wont-vs-cant",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Won't vs. Can't: Sandbagging-like Behavior from Claude Models",
+  "last_attempt_at": "2026-11-13T05:16:26+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/wont-vs-cant",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2305.04388",
+    "https://github.com/MunGell/awesome-for"
+  ],
+  "language": "en",
+  "content_hash": "f9253c1312532b102200bdff2b14e8a5757c4d9874327868e1ecdeb2525265bc",
+  "word_count": 2491,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/wont-vs-cant",
+  "last_checked_at": "2026-11-13T05:16:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:35+00:00",
+  "content_updated_at": "2026-11-13T05:08:35+00:00",
+  "path": "articles/anthropic/undated/77472f60bf698d3615c7",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

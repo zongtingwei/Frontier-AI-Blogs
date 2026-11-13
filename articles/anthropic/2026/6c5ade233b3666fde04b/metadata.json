@@ -1,0 +1,71 @@
+{
+  "id": "6c5ade233b3666fde04b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-09T01:23:04.000Z",
+  "last_attempt_at": "2026-11-13T05:08:10+00:00",
+  "title": "Evaluating Claude’s bioinformatics research capabilities with BioMysteryBench",
+  "published_at": "2026-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-09",
+  "canonical_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+  "description": "BioMysteryBench tests Claude on 99 real bioinformatics problems. Opus 4.6 solved 77% of human-solvable questions and some that experts could not.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2310.06770",
+    "https://arxiv.org/abs/2311.12022",
+    "https://arxiv.org/abs/2406.01574",
+    "https://arxiv.org/abs/2407.10362",
+    "https://arxiv.org/abs/2501.14249",
+    "https://arxiv.org/abs/2503.00096",
+    "https://arxiv.org/abs/2507.02083",
+    "https://arxiv.org/abs/2601.21165",
+    "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
+    "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard"
+  ],
+  "language": "en",
+  "content_hash": "0600b90fba8fed9ae1f46233188fdd8d2925275c5d56051b27861d0375776b63",
+  "word_count": 2755,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "knowledge work",
+      "coding"
+    ],
+    "life-sciences": [
+      "protein",
+      "single-cell",
+      "clinical",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:11+00:00",
+  "content_updated_at": "2026-11-13T05:08:11+00:00",
+  "path": "articles/anthropic/2026/6c5ade233b3666fde04b"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "4e2150af12a97398f6e5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:53+00:00",
+  "title": "HCLTech joins the Claude Partner Network as a Global Premier partner",
+  "published_at": "2026-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+  "description": "HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d7f7c1018a02f6220249ee6596dcf06ce7b84388ccf0f6faa6f21c306ed3fbd2",
+  "word_count": 538,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": [
+      "life sciences",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+  "last_checked_at": "2026-11-13T05:06:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:55+00:00",
+  "content_updated_at": "2026-11-13T05:06:55+00:00",
+  "path": "articles/anthropic/2026/4e2150af12a97398f6e5"
+}

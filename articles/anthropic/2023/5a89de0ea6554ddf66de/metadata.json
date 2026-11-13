@@ -1,0 +1,49 @@
+{
+  "id": "5a89de0ea6554ddf66de",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:31.000Z",
+  "last_attempt_at": "2026-11-13T05:07:26+00:00",
+  "title": "Evaluating and mitigating discrimination in language model decisions",
+  "published_at": "2023-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions",
+  "description": "We evaluate discrimination in Claude across 70 decision scenarios and show prompt-based interventions can significantly reduce it.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "http://arxiv.org/abs/2312.03689",
+    "https://assets.claude.com/f0dfb70b9b309d7c52845f73da8d964140669ff7.pdf",
+    "https://huggingface.co/datasets/Anthropic/discrim-eval"
+  ],
+  "language": "en",
+  "content_hash": "c44a04b84d6428dfc3e0137f82d8053ec21a0e4ad86f93139767c613ae56965f",
+  "word_count": 228,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions",
+  "last_checked_at": "2026-11-13T05:07:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:27+00:00",
+  "content_updated_at": "2026-11-13T05:07:27+00:00",
+  "path": "articles/anthropic/2023/5a89de0ea6554ddf66de"
+}

@@ -1,1 +1,63 @@
-# OpenAI-Anthropic-blog-archive
+# OpenAI × Anthropic Blog Archive
+
+持续归档 OpenAI、Anthropic 与 Claude 官方文章，重点关注 **大模型技术与能力、办公与生产力、生物医药与生命科学**。
+
+本仓库保存英文/默认语言原文的可读 Markdown、可追溯元数据、关联论文/代码链接和每日增量。官方原文权利归原作者；仓库当前为私人研究档案。
+
+- [收录覆盖与缺口](reports/coverage.md)
+- [最近运行状态](reports/latest-run.json)
+- [大模型专题](indexes/by-topic/llm.md)
+- [办公与生产力专题](indexes/by-topic/productivity.md)
+- [生命科学专题](indexes/by-topic/life-sciences.md)
+- [按年份浏览](indexes/by-year/)
+- [每日新增与修订](digests/)
+- [完整机器可读索引](indexes/all.jsonl)
+- [每日推送衔接说明](docs/briefings.md)
+
+## 收录范围
+
+| 来源 | 内容 |
+|---|---|
+| OpenAI | News、研究/工程/安全/产品文章、客户案例、官方工作指南与 Academy 文章 |
+| OpenAI Developers | 开发者博客 |
+| Anthropic | News、Research、Engineering、Institute，以及独立路径的模型发布文章 |
+| Claude | Articles、Guides、客户案例 |
+| Claude Developers | claude.dev 技术博客 |
+| Alignment Science | alignment.anthropic.com 研究文章 |
+| Transformer Circuits | transformer-circuits.pub 可解释性研究 |
+
+通过官方站点地图、RSS/Atom 和列表页合并发现。优先默认语言；不重复保存翻译镜像。视频、招聘、定价、连接器目录不计入文章总数。PDF、代码和数据集保留关联链接；交互图表不等同于离线完整复制。抓取失败的条目仍保留，并在覆盖报告和重试队列中显示。
+
+## 自动更新
+
+- 每日北京时间 **07:17** 增量更新，**08:17** 补跑。
+- 每周一 **04:23** 全面核对发现入口，并分批复查超过 30 天未检查的旧文章。
+- GitHub Actions 支持手动触发。调度可能延迟；09:00 的 Codex 精选必须检查仓库更新时间，不能把抓取失败解释为没有新文章。
+- 全文抓取、分类与索引生成不依赖模型 API 密钥。中文摘要由现有两个 Codex 每日精选任务在阅读正文后写入；历史摘要逐步补全，待办见 `state/enrichment.jsonl`。
+
+运行状态 `partial` 表示仍有文章正文待处理或某个发现入口失败，并不表示整个归档失效。Actions 成功表示流程完成，不代表每个页面都可访问；具体缺口见覆盖报告。
+
+## 本地运行
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt pytest
+PYTHONPATH=src .venv/bin/python -m archive.pipeline --mode backfill
+PYTHONPATH=src .venv/bin/python -m archive.briefing
+PYTHONPATH=src .venv/bin/python -m archive.validate
+.venv/bin/pytest -q
+```
+
+已归档文章不会在 `backfill` 时无条件重抓。`--skip-discovery` 可从既有清单续跑；`--source anthropic` 限定来源；`--limit 100` 限定本轮页数。`daily` 检查新增、失败、站点地图修改和近期文章；`reconcile` 额外滚动检查旧文章。不要在同一个工作目录同时运行两个写入进程。
+
+## 数据约定
+
+每篇文章位于 `articles/<publisher>/<year>/<stable-id>/`：
+
+- `original.md`：自动提取的原文正文，包含原文链接与图表链接。
+- `metadata.json`：发布时间及其来源、规范链接、跳转别名、正文哈希、标签依据、抓取状态。
+- `summary.zh.md`：阅读正文后生成的中文摘要；文件头记录 `source_content_hash`，原文修订后摘要应重生成。
+
+发布时间、首次发现时间和正文修改时间分别保存。日期无法核实时保留空值。`short_page` 是原页正文较短或主要引向论文/附件，不代表保存了关联论文全文。规则标签仅供初筛，生命科学证据层级由阅读任务核实。
+
+`state/catalog.json` 是可续跑的权威清单；`indexes/` 是派生视图；`state/deliveries/` 保存已推送文章及版本。正文哈希仅比较正文，网页导航变化不应产生文章修订。

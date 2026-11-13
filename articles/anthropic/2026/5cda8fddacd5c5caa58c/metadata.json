@@ -1,0 +1,55 @@
+{
+  "id": "5cda8fddacd5c5caa58c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/property-based-testing",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:38.000Z",
+  "last_attempt_at": "2026-11-13T05:07:31+00:00",
+  "title": "Finding bugs across the Python ecosystem with Claude and property-based testing",
+  "published_at": "2026-01-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/property-based-testing",
+  "description": "We developed a Claude-powered agent that efficiently identifies bugs in large software projects across the Python ecosystem.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2510.09907",
+    "https://github.com/aws-cloudformation/cloudformation-cli/pull/1106",
+    "https://github.com/aws-powertools/powertools-lambda-python/pull/7246",
+    "https://github.com/dateutil/dateutil/issues/1437",
+    "https://github.com/huggingface/tokenizers/pull/1853",
+    "https://github.com/mmaaz-git/agentic-pbt",
+    "https://github.com/numpy/numpy/pull/29609"
+  ],
+  "language": "en",
+  "content_hash": "ab9f903075b8ba3d1025f380d56138805e319d6ca29d1ff69f04b2901ee7a20c",
+  "word_count": 2022,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/property-based-testing",
+  "last_checked_at": "2026-11-13T05:07:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:32+00:00",
+  "content_updated_at": "2026-11-13T05:07:32+00:00",
+  "path": "articles/anthropic/2026/5cda8fddacd5c5caa58c"
+}

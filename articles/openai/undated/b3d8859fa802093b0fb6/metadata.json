@@ -1,0 +1,41 @@
+{
+  "id": "b3d8859fa802093b0fb6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dall-e-3",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:36:32.854Z",
+  "last_attempt_at": "2026-11-13T05:19:28+00:00",
+  "title": "DALL·E 3",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dall-e-3",
+  "description": "This page introduced DALL·E 3, OpenAI’s 2023 image generation system with stronger prompt adherence and ChatGPT integration. Explore ChatGPT Images 2.5.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/papers/dall-e-3.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4fce89b87e5b6e41dc03f14ceabbb72baa9a045d320244f67b217a4331358c9e",
+  "word_count": 1431,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dall-e-3",
+  "last_checked_at": "2026-11-13T05:19:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:54+00:00",
+  "content_updated_at": "2026-11-13T05:10:54+00:00",
+  "path": "articles/openai/undated/b3d8859fa802093b0fb6",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a7c183de5112de4747c2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/ai-policy-window",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:51.929Z",
+  "title": "The AI policy window is open. We need to act.",
+  "published_at": "2026-09-09",
+  "last_attempt_at": "2026-11-13T05:10:24+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/ai-policy-window",
+  "description": "Chris Lehane argues that stronger AI capabilities require stronger safety evidence, shared standards, and durable policy action while the policy window remains open.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf",
+    "https://github.com/openai",
+    "https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "1c09c1b4d0429515943285cb5bca4b320823fbbd80e14cc530e5295da698f2aa",
+  "word_count": 1927,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "recursive self-improvement"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/ai-policy-window",
+  "last_checked_at": "2026-11-13T05:10:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:26+00:00",
+  "content_updated_at": "2026-11-13T05:10:26+00:00",
+  "path": "articles/openai/2026/a7c183de5112de4747c2",
+  "feed_published_at": "2026-09-09"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "89a221162f32c17ddc19",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/scaling-postgresql",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-10-22T00:52:27.115Z",
+  "title": "Scaling PostgreSQL to power 800 million ChatGPT users",
+  "published_at": "2026-01-22",
+  "last_attempt_at": "2026-11-13T05:09:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/scaling-postgresql",
+  "description": "An inside look at how OpenAI scaled PostgreSQL to millions of queries per second using replicas, caching, rate limiting, and workload isolation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "5de40115f13644c520248de0975f7bf972976dfbdf9643962f5f68e480f8d45f",
+  "word_count": 2408,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/scaling-postgresql",
+  "last_checked_at": "2026-11-13T05:09:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:18+00:00",
+  "content_updated_at": "2026-11-13T05:09:18+00:00",
+  "path": "articles/openai/2026/89a221162f32c17ddc19",
+  "feed_published_at": "2026-01-22"
+}

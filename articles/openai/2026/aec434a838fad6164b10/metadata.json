@@ -1,0 +1,57 @@
+{
+  "id": "aec434a838fad6164b10",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:42:09.821Z",
+  "title": "GPT‑5 lowers the cost of cell-free protein synthesis",
+  "published_at": "2026-02-05",
+  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
+  "description": "An autonomous lab combining OpenAI’s GPT-5 with Ginkgo Bioworks’ cloud automation cut cell-free protein synthesis costs by 40% through closed-loop experimentation.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "57ec631aa509acc76e23008bd763194fed2edf303a95978e7c36bde7b9dddc56",
+  "word_count": 1539,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark"
+    ],
+    "productivity": [
+      "workflow"
+    ],
+    "life-sciences": [
+      "protein",
+      "wet-lab"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
+  "last_checked_at": "2026-11-13T05:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "path": "articles/openai/2026/aec434a838fad6164b10",
+  "feed_published_at": "2026-02-05"
+}

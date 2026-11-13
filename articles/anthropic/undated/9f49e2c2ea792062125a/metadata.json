@@ -1,0 +1,50 @@
+{
+  "id": "9f49e2c2ea792062125a",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/automated-alignment-researchers",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Automated Researchers Can Mitigate Well-Characterized Alignment Failures",
+  "last_attempt_at": "2026-11-13T05:16:31+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/automated-alignment-researchers",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+    "https://github.com/YuehHanChen/automated_alignment_researcher",
+    "https://github.com/meridianlabs-ai/inspect_petri"
+  ],
+  "language": "en",
+  "content_hash": "f6b423d9bed8dd922a7f5aff292c54b2d854bc4fc44bc226e26d764303250be3",
+  "word_count": 20833,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "post-training",
+      "agent",
+      "benchmark",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/automated-alignment-researchers",
+  "last_checked_at": "2026-11-13T05:16:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:07+00:00",
+  "content_updated_at": "2026-11-13T05:10:07+00:00",
+  "path": "articles/anthropic/undated/9f49e2c2ea792062125a",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

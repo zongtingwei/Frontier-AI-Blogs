@@ -1,0 +1,45 @@
+{
+  "id": "e88ccf3c8afff595e9dc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:18:21.000Z",
+  "last_attempt_at": "2026-11-13T05:12:56+00:00",
+  "title": "Anthropic partners with U.S. National Labs for first 1,000 Scientist AI Jam",
+  "published_at": "2025-02-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam",
+  "description": "Anthropic is participating in the DOE's first 1,000 Scientist AI Jam, where national lab scientists evaluate frontier AI on research applications.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ac861a8ae87b5f51a342a2cef28b9073aa503b79141798afd22c64408315f9b9",
+  "word_count": 397,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam",
+  "last_checked_at": "2026-11-13T05:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:57+00:00",
+  "content_updated_at": "2026-11-13T05:12:57+00:00",
+  "path": "articles/anthropic/2025/e88ccf3c8afff595e9dc"
+}

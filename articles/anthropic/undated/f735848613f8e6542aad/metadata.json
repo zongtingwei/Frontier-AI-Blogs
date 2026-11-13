@@ -1,0 +1,47 @@
+{
+  "id": "f735848613f8e6542aad",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Emergent Introspective Awareness in Large Language Models",
+  "last_attempt_at": "2026-11-13T05:13:33+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/introspection/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "ee8188bd97aecdccae25a8cf0467ac0f61d628eaf380ec118b626bb8370bc0b6",
+  "word_count": 15941,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "post-training",
+      "interpretability",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/introspection/index.html",
+  "last_checked_at": "2026-11-13T05:13:34+00:00",
+  "last_error": null,
+  "etag": "W/\"f0ec2deeeb017798c6f98cfface2cc02\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:51 GMT",
+  "first_archived_at": "2026-11-13T05:13:34+00:00",
+  "content_updated_at": "2026-11-13T05:13:34+00:00",
+  "path": "articles/anthropic/undated/f735848613f8e6542aad",
+  "feed_updated_at": "2025-10-29T00:00:00+00:00"
+}

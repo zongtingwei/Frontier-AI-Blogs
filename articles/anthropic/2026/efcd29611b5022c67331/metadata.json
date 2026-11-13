@@ -1,0 +1,42 @@
+{
+  "id": "efcd29611b5022c67331",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "JPMorganChase expands Claude Code to more employees across the firm",
+  "last_attempt_at": "2026-11-13T05:13:17+00:00",
+  "published_at": "2026-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+  "description": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "77efd9c3a358c363df8a8a090eac2d7c3f027d1ffd69ea6ddd147096148b8d26",
+  "word_count": 437,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+  "last_checked_at": "2026-11-13T05:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:19+00:00",
+  "content_updated_at": "2026-11-13T05:13:19+00:00",
+  "path": "articles/anthropic/2026/efcd29611b5022c67331"
+}

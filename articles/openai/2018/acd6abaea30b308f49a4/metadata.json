@@ -1,0 +1,57 @@
+{
+  "id": "acd6abaea30b308f49a4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/retro-contest",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-08-25T21:58:10.100Z",
+  "title": "Retro Contest",
+  "published_at": "2018-04-05",
+  "last_attempt_at": "2026-11-13T05:15:50+00:00",
+  "last_error": null,
+  "path": "articles/openai/2018/acd6abaea30b308f49a4",
+  "feed_published_at": "2018-04-05",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/retro-contest",
+  "description": "We’re launching a transfer learning contest that measures a reinforcement learning algorithm’s ability to generalize from previous experience.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1611.02205",
+    "https://arxiv.org/abs/1710.02298",
+    "https://arxiv.org/abs/1804.03720",
+    "https://github.com/mgbellemare/Arcade-Learning-Environment",
+    "https://github.com/openai",
+    "https://github.com/openai/retro",
+    "https://github.com/openai/retro-baselines",
+    "https://github.com/openai/retro-movies"
+  ],
+  "language": "en-US",
+  "page_published_at": "2018-04-05",
+  "content_hash": "7e8033eb410b910d8b0e64787bdb1cd095837c2e286cd1f6672673c9090e3427",
+  "word_count": 1026,
+  "tags": [
+    "llm"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/retro-contest",
+  "last_checked_at": "2026-11-13T05:15:54+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:54+00:00",
+  "content_updated_at": "2026-11-13T05:15:54+00:00"
+}

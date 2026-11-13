@@ -1,0 +1,39 @@
+{
+  "id": "903ad882e64a9df38b6e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-30T20:54:05.345Z",
+  "title": "A content and product partnership with The Atlantic",
+  "published_at": "2024-05-29",
+  "last_attempt_at": "2026-11-13T05:09:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
+  "description": "The Atlantic is announcing a strategic content and product partnership with OpenAI, which positions The Atlantic as a premium news source within OpenAI. The Atlantic’s articles will be discoverable within OpenAI’s products, including ChatGPT, and as a partner, The Atlantic will help to shape how news is surfaced and presented in future real-time discovery products. ",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c6c00a3bc0b638c588be2fe346d0453c4d5a950307d63a4e0ca0cd2a25044ac0",
+  "word_count": 453,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
+  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "path": "articles/openai/2024/903ad882e64a9df38b6e",
+  "feed_published_at": "2024-05-29"
+}

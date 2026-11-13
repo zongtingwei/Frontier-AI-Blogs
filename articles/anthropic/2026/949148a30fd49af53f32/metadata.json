@@ -1,0 +1,45 @@
+{
+  "id": "949148a30fd49af53f32",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/agent-identity-access-model",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:42+00:00",
+  "title": "Agent identity in Claude Tag: a new access model for autonomous, team-wide AI",
+  "published_at": "2026-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/agent-identity-access-model",
+  "description": "How Claude Tag’s agent identity access model works, and best practices for configuring it in your team’s workspace.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "5a25f3d489c7baa3dbdda2726eaa2be02c9e7b8de565aa112cbfb0bfc44f05a6",
+  "word_count": 1365,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/agent-identity-access-model",
+  "last_checked_at": "2026-11-13T05:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:43+00:00",
+  "content_updated_at": "2026-11-13T05:09:43+00:00",
+  "path": "articles/anthropic/2026/949148a30fd49af53f32"
+}

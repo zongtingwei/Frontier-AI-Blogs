@@ -1,0 +1,39 @@
+{
+  "id": "18096a712e7fa8d9fbda",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/norad-holiday-collaboration",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-05T21:04:48.966Z",
+  "title": "OpenAI and NORAD team up to bring new magic to “NORAD Tracks Santa”",
+  "published_at": "2025-12-01",
+  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/norad-holiday-collaboration",
+  "description": "OpenAI and NORAD are bringing new magic to “NORAD Tracks Santa” with three ChatGPT holiday tools that let families create festive elves, toy coloring pages, and custom Christmas stories.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "271e88893d39ec79d44cb42ebc8adf170e78a7c539332fad448be0a6859480ce",
+  "word_count": 377,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/norad-holiday-collaboration",
+  "last_checked_at": "2026-11-13T05:04:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:39+00:00",
+  "content_updated_at": "2026-11-13T05:04:39+00:00",
+  "path": "articles/openai/2025/18096a712e7fa8d9fbda",
+  "feed_published_at": "2025-12-01"
+}

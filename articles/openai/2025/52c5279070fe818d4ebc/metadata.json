@@ -1,0 +1,41 @@
+{
+  "id": "52c5279070fe818d4ebc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:56.029Z",
+  "title": "Deceptive Employment Scheme: AI-assisted hiring deception",
+  "published_at": "2025-02-01",
+  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
+  "description": "OpenAI banned accounts potentially used to facilitate a deceptive employment scheme with characteristics of publicly reported North Korea-linked IT-worker activity.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ff22242f2c990ae72288f1f05f9e7f8618c308a470aa9eb449f757e7ba239e2f",
+  "word_count": 549,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
+  "last_checked_at": "2026-11-13T05:07:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:06+00:00",
+  "content_updated_at": "2026-11-13T05:07:06+00:00",
+  "path": "articles/openai/2025/52c5279070fe818d4ebc",
+  "feed_published_at": "2025-02-01"
+}

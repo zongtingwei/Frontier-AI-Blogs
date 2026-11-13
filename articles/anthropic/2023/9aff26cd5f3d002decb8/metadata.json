@@ -1,0 +1,41 @@
+{
+  "id": "9aff26cd5f3d002decb8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/expanded-legal-protections-api-improvements",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T16:43:03.000Z",
+  "last_attempt_at": "2026-11-13T05:09:57+00:00",
+  "title": "Expanded legal protections and improvements to our API",
+  "published_at": "2023-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/expanded-legal-protections-api-improvements",
+  "description": "Expanded copyright indemnification in our Commercial Terms of Service, plus the beta Messages API with structured message formatting.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/6b68a6508f0210c5fe08f0199caa05c4ee6fb4dc.pdf"
+  ],
+  "language": "en",
+  "content_hash": "4190fa60439477755682306a77fa641515c17d2728e2b314ac181402fb35b906",
+  "word_count": 309,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/expanded-legal-protections-api-improvements",
+  "last_checked_at": "2026-11-13T05:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:57+00:00",
+  "content_updated_at": "2026-11-13T05:09:57+00:00",
+  "path": "articles/anthropic/2023/9aff26cd5f3d002decb8"
+}

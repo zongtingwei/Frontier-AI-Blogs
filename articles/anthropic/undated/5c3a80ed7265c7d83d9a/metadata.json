@@ -1,0 +1,40 @@
+{
+  "id": "5c3a80ed7265c7d83d9a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/prosper-global",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:29+00:00",
+  "title": "Prosper Global accelerates global humanitarian response to community feedback with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/prosper-global",
+  "description": "Prosper Global teams saved 540+ hours in a single month during a 13-team pilot. Read the case study to see how they use Claude for Nonprofits. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "742d98e61b01c3b9afaa229c0578da2de1bb1d8773dab24cf2528d0fd8f0d100",
+  "word_count": 1522,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/prosper-global",
+  "last_checked_at": "2026-11-13T05:07:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:31+00:00",
+  "content_updated_at": "2026-11-13T05:07:31+00:00",
+  "path": "articles/anthropic/undated/5c3a80ed7265c7d83d9a"
+}

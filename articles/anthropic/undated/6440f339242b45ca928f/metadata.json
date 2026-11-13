@@ -1,0 +1,45 @@
+{
+  "id": "6440f339242b45ca928f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/base44",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "title": "Base44 uses Claude to transform app creation from weeks to hours for non-technical builders",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/base44",
+  "description": "Base44 grew to 2M+ users in under six months. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "cd1be5009454501e790ca8e4a0445baeb93a8e22d7a331315ef04702ac1c3ecf",
+  "word_count": 1096,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/base44",
+  "last_checked_at": "2026-11-13T05:07:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:51+00:00",
+  "content_updated_at": "2026-11-13T05:07:51+00:00",
+  "path": "articles/anthropic/undated/6440f339242b45ca928f"
+}

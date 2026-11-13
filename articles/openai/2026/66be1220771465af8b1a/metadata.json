@@ -1,0 +1,54 @@
+{
+  "id": "66be1220771465af8b1a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/running-codex-safely",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:56.895Z",
+  "title": "Running Codex safely at OpenAI",
+  "published_at": "2026-05-08",
+  "last_attempt_at": "2026-11-13T05:07:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/running-codex-safely",
+  "description": "How OpenAI runs Codex securely with sandboxing, approvals, network policies, and agent-native telemetry to support safe and compliant coding agent adoption.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c226a878455b770fcd89aa25b6386abd19e4b796bcb105abafe69f33f96257de",
+  "word_count": 916,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/running-codex-safely",
+  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:59+00:00",
+  "content_updated_at": "2026-11-13T05:07:59+00:00",
+  "path": "articles/openai/2026/66be1220771465af8b1a",
+  "feed_published_at": "2026-05-08"
+}

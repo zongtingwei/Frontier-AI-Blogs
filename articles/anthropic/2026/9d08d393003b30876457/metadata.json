@@ -1,0 +1,45 @@
+{
+  "id": "9d08d393003b30876457",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-nec",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:58:34.000Z",
+  "last_attempt_at": "2026-11-13T05:10:01+00:00",
+  "title": "Anthropic and NEC collaborate to build Japan’s largest AI engineering workforce",
+  "published_at": "2026-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-nec",
+  "description": "NEC will deploy Claude to 30,000 employees and become Anthropic's first Japan-based global partner, co-developing AI products for key industries.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "0da2a4c73845d8a50b38e75807dfe981973f934804af731c02ee314dd0436611",
+  "word_count": 351,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-nec",
+  "last_checked_at": "2026-11-13T05:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:02+00:00",
+  "content_updated_at": "2026-11-13T05:10:02+00:00",
+  "path": "articles/anthropic/2026/9d08d393003b30876457"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "19a2c41ea49bcbe95d11",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:40+00:00",
+  "title": "Maximizing the value of your Claude Code sessions",
+  "published_at": "2026-08-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
+  "description": "Practical tips for how to run efficient sessions that get the most value from every token.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lydia Hallie",
+      "jobTitle": "Member of Technical Staff @ Anthropic"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "d5dd6eedf3f578bb0c8b97ed1f9ee77aac936e3e90625dd8590cb55fdcb39da2",
+  "word_count": 2798,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
+  "last_checked_at": "2026-11-13T05:04:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:43+00:00",
+  "content_updated_at": "2026-11-13T05:04:43+00:00",
+  "path": "articles/anthropic/2026/19a2c41ea49bcbe95d11"
+}

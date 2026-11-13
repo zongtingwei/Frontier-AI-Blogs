@@ -1,0 +1,63 @@
+{
+  "id": "72929198783211b1d499",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/graft",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It",
+  "last_attempt_at": "2026-11-13T05:16:25+00:00",
+  "published_at": "2026-10-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/graft",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/inoculation-prompting/",
+    "https://alignment.anthropic.com/2026/reward-seeker/",
+    "https://arxiv.org/abs/2407.13692",
+    "https://arxiv.org/abs/2410.04332",
+    "https://arxiv.org/abs/2503.11926",
+    "https://arxiv.org/abs/2510.04340",
+    "https://arxiv.org/abs/2511.18397",
+    "https://arxiv.org/abs/2603.07084",
+    "https://arxiv.org/abs/2604.17596",
+    "https://arxiv.org/abs/2608.17776",
+    "https://arxiv.org/abs/2610.17062",
+    "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+    "https://github.com/jnward/GRAFT"
+  ],
+  "language": "en",
+  "content_hash": "412b2ef5c2209d51c99c70c1cb9fec5ddafca1ce6deb6ef67560a28ca69346b7",
+  "word_count": 1572,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "post-training",
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/graft",
+  "last_checked_at": "2026-11-13T05:16:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:24+00:00",
+  "content_updated_at": "2026-11-13T05:08:24+00:00",
+  "path": "articles/anthropic/2026/72929198783211b1d499",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

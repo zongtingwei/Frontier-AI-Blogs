@@ -1,0 +1,51 @@
+{
+  "id": "bfcd15c9f4f391713b23",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:29.000Z",
+  "last_attempt_at": "2026-11-13T05:11:21+00:00",
+  "title": "Anthropic Education Report: How university students use Claude",
+  "published_at": "2025-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
+  "description": "AI systems are no longer just specialized research tools: they’re everyday academic companions. As AIs integrate more deeply into educational environments, we need to consider important questions about learning, assessment, and skill development. Until now, most discussions have relied on surveys and controlled experiments rather than direct evidence of how students naturally integrate AI into their academic work in real settings.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2412.13678"
+  ],
+  "language": "en",
+  "content_hash": "2d8a833bd898c50421c72c133f4a3b3a8e14399ff3f6bd39dc04bd49534ab7e5",
+  "word_count": 2421,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
+  "last_checked_at": "2026-11-13T05:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:22+00:00",
+  "content_updated_at": "2026-11-13T05:11:22+00:00",
+  "path": "articles/anthropic/2025/bfcd15c9f4f391713b23"
+}

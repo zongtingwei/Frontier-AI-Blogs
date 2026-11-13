@@ -1,0 +1,43 @@
+{
+  "id": "79493e20388ed3e21114",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sora-vallee-duhamel",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-sora/",
+    "https://openai.com/sitemap.xml/sora/"
+  ],
+  "sitemap_lastmod": "2026-10-23T06:27:50.294Z",
+  "title": "Vallée Duhamel & Sora",
+  "published_at": "2024-12-09",
+  "last_attempt_at": "2026-11-13T05:15:32+00:00",
+  "last_error": null,
+  "path": "articles/openai/2024/79493e20388ed3e21114",
+  "feed_published_at": "2024-12-09",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sora-vallee-duhamel",
+  "description": "Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2024-12-09",
+  "content_hash": "dbf91e717379507ac22b82f430151964cc94129d7d8f81a568f113b45e5a2564",
+  "word_count": 35,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sora-vallee-duhamel",
+  "last_checked_at": "2026-11-13T05:15:34+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:34+00:00",
+  "content_updated_at": "2026-11-13T05:15:34+00:00"
+}

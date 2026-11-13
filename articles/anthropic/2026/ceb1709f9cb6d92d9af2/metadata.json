@@ -1,0 +1,60 @@
+{
+  "id": "ceb1709f9cb6d92d9af2",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/coding-audit-realism",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Measuring and improving coding audit realism with deployment resources",
+  "last_attempt_at": "2026-11-13T05:16:38+00:00",
+  "published_at": "2026-03-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/coding-audit-realism",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://alignment.anthropic.com/2025/petri/",
+    "https://alignment.anthropic.com/2026/petri-v2/",
+    "https://arxiv.org/abs/2306.13063",
+    "https://arxiv.org/abs/2405.01470",
+    "https://arxiv.org/abs/2505.23836",
+    "https://arxiv.org/abs/2510.05179",
+    "https://github.com/ckkissane/petri-realism-win-rate",
+    "https://github.com/safety-research/petri",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+    "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf"
+  ],
+  "language": "en",
+  "content_hash": "68560e0f0c187778ee6e575f502468c800f20a3314279e1c9be61ef41faead59",
+  "word_count": 7545,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/coding-audit-realism",
+  "last_checked_at": "2026-11-13T05:16:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:55+00:00",
+  "content_updated_at": "2026-11-13T05:11:55+00:00",
+  "path": "articles/anthropic/2026/ceb1709f9cb6d92d9af2",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

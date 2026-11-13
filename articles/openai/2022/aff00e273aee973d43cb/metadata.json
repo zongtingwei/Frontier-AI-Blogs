@@ -1,0 +1,56 @@
+{
+  "id": "aff00e273aee973d43cb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/the-power-of-continuous-learning",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-09T21:40:10.985Z",
+  "title": "The power of continuous learning",
+  "published_at": "2022-12-23",
+  "last_attempt_at": "2026-11-13T05:15:52+00:00",
+  "last_error": null,
+  "path": "articles/openai/2022/aff00e273aee973d43cb",
+  "feed_published_at": "2022-12-23",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-power-of-continuous-learning",
+  "description": "Lilian Weng works on Applied AI Research at OpenAI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2022-12-23",
+  "content_hash": "151bb595a4f8cd50cd4b46ad1cc8a14b1c0379f86b97791d5aa4436013b126d9",
+  "word_count": 1401,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/the-power-of-continuous-learning",
+  "last_checked_at": "2026-11-13T05:15:56+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:56+00:00",
+  "content_updated_at": "2026-11-13T05:15:56+00:00"
+}

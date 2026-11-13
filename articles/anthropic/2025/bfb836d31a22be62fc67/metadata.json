@@ -1,0 +1,59 @@
+{
+  "id": "bfb836d31a22be62fc67",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2025/inoculation-prompting",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Inoculation Prompting: Instructing LLMs to misbehave at train-time improves test-time alignment",
+  "last_attempt_at": "2026-11-13T05:16:36+00:00",
+  "published_at": "2025-10-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2025/inoculation-prompting",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+    "https://arxiv.org/abs/2201.03544",
+    "https://arxiv.org/abs/2310.13548",
+    "https://arxiv.org/abs/2410.04332",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2507.14805",
+    "https://arxiv.org/abs/2507.16795",
+    "https://arxiv.org/abs/2507.21509",
+    "https://arxiv.org/abs/2510.05024",
+    "https://arxiv.org/html/2510.04340v1",
+    "https://github.com/safety-research/inoculation-prompting"
+  ],
+  "language": "en",
+  "content_hash": "a86d57bd17d70de88918d4767f344b5b591eb6f6cd03a2976208468863c053f0",
+  "word_count": 689,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2025/inoculation-prompting",
+  "last_checked_at": "2026-11-13T05:16:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:21+00:00",
+  "content_updated_at": "2026-11-13T05:11:21+00:00",
+  "path": "articles/anthropic/2025/bfb836d31a22be62fc67",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

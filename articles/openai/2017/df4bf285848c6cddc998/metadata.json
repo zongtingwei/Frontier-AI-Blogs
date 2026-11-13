@@ -1,0 +1,48 @@
+{
+  "id": "df4bf285848c6cddc998",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/learning-with-opponent-learning-awareness",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-20T04:17:41.371Z",
+  "title": "Learning with opponent-learning awareness",
+  "published_at": "2017-09-13",
+  "last_attempt_at": "2026-11-13T05:12:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/learning-with-opponent-learning-awareness",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1709.04326",
+    "https://github.com/alshedivat/lola",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "af423046360bf76255a931b1a3e4a173a7d90c0014c3b1c7e31806da4d1aad2a",
+  "word_count": 306,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/learning-with-opponent-learning-awareness",
+  "last_checked_at": "2026-11-13T05:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:35+00:00",
+  "content_updated_at": "2026-11-13T05:12:35+00:00",
+  "path": "articles/openai/2017/df4bf285848c6cddc998",
+  "feed_published_at": "2017-09-13"
+}

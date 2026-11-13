@@ -1,0 +1,46 @@
+{
+  "id": "1c3eebc30a31c62872e9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:47+00:00",
+  "title": "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
+  "description": "See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "bae425797e508d84da83883809bf6308587abc018898f8f011a843065582cc5c",
+  "word_count": 1495,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
+  "last_checked_at": "2026-11-13T05:04:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:49+00:00",
+  "content_updated_at": "2026-11-13T05:04:49+00:00",
+  "path": "articles/anthropic/2026/1c3eebc30a31c62872e9"
+}

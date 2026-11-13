@@ -1,0 +1,41 @@
+{
+  "id": "a990be618dbd39457d53",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/salesforce-in-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:28+00:00",
+  "title": "Bringing Salesforce into Claude",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/salesforce-in-claude",
+  "description": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "1fd3606a86216edc91017fc876ec0ae4f177f77bd4ae13af13a4887cc63ff0d7",
+  "word_count": 865,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/salesforce-in-claude",
+  "last_checked_at": "2026-11-13T05:10:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:29+00:00",
+  "content_updated_at": "2026-11-13T05:10:29+00:00",
+  "path": "articles/anthropic/2026/a990be618dbd39457d53"
+}

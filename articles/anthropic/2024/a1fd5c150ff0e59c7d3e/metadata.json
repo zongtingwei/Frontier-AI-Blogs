@@ -1,0 +1,46 @@
+{
+  "id": "a1fd5c150ff0e59c7d3e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-3-haiku",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:18:26.000Z",
+  "last_attempt_at": "2026-11-13T05:10:13+00:00",
+  "title": "Claude 3 Haiku: our fastest model yet",
+  "published_at": "2024-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-3-haiku",
+  "description": "Claude 3 Haiku is the fastest and most affordable model in its intelligence class.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "7e054c0a2d13926886729383dfce09f9a2580dca1671e45f4fc6504f9136fe31",
+  "word_count": 334,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-3-haiku",
+  "last_checked_at": "2026-11-13T05:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:15+00:00",
+  "content_updated_at": "2026-11-13T05:10:15+00:00",
+  "path": "articles/anthropic/2024/a1fd5c150ff0e59c7d3e"
+}

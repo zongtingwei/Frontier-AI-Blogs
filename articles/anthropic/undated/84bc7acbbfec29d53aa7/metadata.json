@@ -1,0 +1,45 @@
+{
+  "id": "84bc7acbbfec29d53aa7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/scribd",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:04+00:00",
+  "title": "Scribd, Inc. boosts content discovery and engagement with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/scribd",
+  "description": "Scribd lifted signups and subscriptions 7%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "5fdd1b6aa30c7fdb11f9045d97f620a51737a9e7e0bd248d27f345e1c4af3350",
+  "word_count": 757,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/scribd",
+  "last_checked_at": "2026-11-13T05:09:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:06+00:00",
+  "content_updated_at": "2026-11-13T05:09:06+00:00",
+  "path": "articles/anthropic/undated/84bc7acbbfec29d53aa7"
+}

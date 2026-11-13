@@ -1,0 +1,53 @@
+{
+  "id": "96bb717697d4896736e2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-29T21:51:43.000Z",
+  "last_attempt_at": "2026-11-13T05:09:47+00:00",
+  "title": "Advancing Claude for Financial Services",
+  "published_at": "2025-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-29",
+  "canonical_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+  "description": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and skills for modeling, comp analysis, and earnings reports.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "c41ba7ee69b3e82e5f0bbe5648292ca7c7bede65403f589e5ba1f304c8d40320",
+  "word_count": 866,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "powerpoint",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+  "last_checked_at": "2026-11-13T05:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:48+00:00",
+  "content_updated_at": "2026-11-13T05:09:48+00:00",
+  "path": "articles/anthropic/2025/96bb717697d4896736e2"
+}

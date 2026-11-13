@@ -1,0 +1,50 @@
+{
+  "id": "30e86d0faf19b05e70d0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/league",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "title": "League cuts product development cycle times in half with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/league",
+  "description": "League cut product development cycle times in half, from idea through pull request. Read the case study to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "5c423e236a19f886e4add8d89d219fd8e15fe448dd7a99a285771d0033fd6d90",
+  "word_count": 1220,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "powerpoint",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/league",
+  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:42+00:00",
+  "content_updated_at": "2026-11-13T05:05:42+00:00",
+  "path": "articles/anthropic/undated/30e86d0faf19b05e70d0"
+}

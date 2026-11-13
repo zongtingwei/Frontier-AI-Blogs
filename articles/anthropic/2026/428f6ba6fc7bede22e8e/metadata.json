@@ -1,0 +1,63 @@
+{
+  "id": "428f6ba6fc7bede22e8e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:28.000Z",
+  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "title": "Anthropic Economic Index report: Economic primitives",
+  "published_at": "2026-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+  "description": "New metrics of AI usage provide a rich portrait of interactions with Claude in November 2025, just prior to the release of Opus 4.5.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "http://microsoft.com/en-us/research/wp-content/uploads/2025/12/New-Future-Of-Work-Report-2025.pdf",
+    "https://arxiv.org/abs/2412.13678",
+    "https://arxiv.org/abs/2503.14499",
+    "https://arxiv.org/pdf/2507.07935",
+    "https://assets.anthropic.com/m/2e23255f1e84ca97/original/Economic_Tasks_AI_Paper.pdf",
+    "https://economics.mit.edu/sites/default/files/2025-06/Expertise-Autor-Thompson-20250618.pdf",
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+    "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+    "https://www-cdn.anthropic.com/e5645986a7ce8fbcc48fa6d2fc67753c87642c30.pdf",
+    "https://www.hbs.edu/ris/Publication%20Files/26-011_04dcb593-c32b-4e4e-80fc-b51030cf8a12.pdf",
+    "https://www.michaelwebb.co/webb_ai.pdf",
+    "https://www.nber.org/system/files/working_papers/w32966/w32966.pdf"
+  ],
+  "language": "en",
+  "content_hash": "b29a0edb342c3a314880207379235caddd0ec6a992a8ba1e486db6b9874ad8cb",
+  "word_count": 13779,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+  "last_checked_at": "2026-11-13T05:06:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:28+00:00",
+  "content_updated_at": "2026-11-13T05:06:28+00:00",
+  "path": "articles/anthropic/2026/428f6ba6fc7bede22e8e"
+}

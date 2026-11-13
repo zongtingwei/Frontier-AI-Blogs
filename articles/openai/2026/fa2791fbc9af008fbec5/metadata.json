@@ -1,0 +1,47 @@
+{
+  "id": "fa2791fbc9af008fbec5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-10-14T22:59:34.327Z",
+  "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+  "published_at": "2026-08-26",
+  "last_attempt_at": "2026-11-13T05:13:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+  "description": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/learning-never-stops-back-to-school-report-august-2026.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "52a1fb81be3131240dd6748066d7569869bb05a2e7a5d90fb208e8542ba023c9",
+  "word_count": 1399,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "meeting",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+  "last_checked_at": "2026-11-13T05:13:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:42+00:00",
+  "content_updated_at": "2026-11-13T05:13:42+00:00",
+  "path": "articles/openai/2026/fa2791fbc9af008fbec5",
+  "feed_published_at": "2026-08-26"
+}

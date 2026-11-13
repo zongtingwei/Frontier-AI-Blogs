@@ -1,0 +1,53 @@
+{
+  "id": "f5b07b38319ac9ea7794",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:54:13.000Z",
+  "last_attempt_at": "2026-11-13T05:13:31+00:00",
+  "title": "Claude Code and new admin controls for business plans",
+  "published_at": "2025-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
+  "description": "Enterprise and Team customers can upgrade to premium seats that include more usage and Claude Code under one subscription.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "77f688b56d9d28da0ce2ed1735f1a0c895a6313a956ae3165c2ee41c0779553e",
+  "word_count": 644,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
+  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:32+00:00",
+  "content_updated_at": "2026-11-13T05:13:32+00:00",
+  "path": "articles/anthropic/2025/f5b07b38319ac9ea7794"
+}

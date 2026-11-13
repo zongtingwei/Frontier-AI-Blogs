@@ -1,0 +1,50 @@
+{
+  "id": "726c6df64865b6917473",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/clay",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-10-30T09:00:53.034Z",
+  "title": "Clay",
+  "published_at": "2024-06-18",
+  "last_attempt_at": "2026-11-13T05:08:22+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/clay",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "529186ccd01c3f9955801de07ce87d9bc3af17d22294df3037132116fb17338b",
+  "word_count": 846,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "agent"
+    ],
+    "productivity": [
+      "productivity"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/clay",
+  "last_checked_at": "2026-11-13T05:08:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:23+00:00",
+  "content_updated_at": "2026-11-13T05:08:23+00:00",
+  "path": "articles/openai/2024/726c6df64865b6917473",
+  "feed_published_at": "2024-06-18"
+}

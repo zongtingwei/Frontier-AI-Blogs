@@ -1,0 +1,46 @@
+{
+  "id": "a138e3e930fe5e7cfc3e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/mintlify",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:10+00:00",
+  "title": "Mintlify ships 3x faster automating developer documentation with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/mintlify",
+  "description": "Mintlify increased engineering output 4x. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f97176770ef8c1b6b8194bc66734313b6f3be269c23465a922bc82abb05a6810",
+  "word_count": 880,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/mintlify",
+  "last_checked_at": "2026-11-13T05:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:12+00:00",
+  "content_updated_at": "2026-11-13T05:10:12+00:00",
+  "path": "articles/anthropic/undated/a138e3e930fe5e7cfc3e"
+}

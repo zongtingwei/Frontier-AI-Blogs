@@ -1,0 +1,48 @@
+{
+  "id": "727a086e87de25259cc9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:23+00:00",
+  "title": "Run Claude Code sessions on your own compute",
+  "published_at": "2026-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute",
+  "description": "Self-hosted environments are in public beta. Run Claude Code sessions on your own infrastructure, inside your network and next to your internal services.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/claude-code/issues"
+  ],
+  "language": "en",
+  "content_hash": "a3c9832770850cc28fbce131eaef19c86ce9fd276c650ba9b9a872b3c353a319",
+  "word_count": 564,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute",
+  "last_checked_at": "2026-11-13T05:08:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:24+00:00",
+  "content_updated_at": "2026-11-13T05:08:24+00:00",
+  "path": "articles/anthropic/2026/727a086e87de25259cc9"
+}

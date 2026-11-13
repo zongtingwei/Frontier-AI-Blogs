@@ -1,0 +1,59 @@
+{
+  "id": "65ffab8a128a67b3a12f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-19T07:37:28.860Z",
+  "title": "Building an early warning system for LLM-aided biological threat creation",
+  "published_at": "2024-01-31",
+  "last_attempt_at": "2026-11-13T05:07:54+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+  "description": "We’re developing a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat. In an evaluation involving both biology experts and students, we found that GPT-4 provides at most a mild uplift in biological threat creation accuracy. While this uplift is not large enough to be conclusive, our finding is a starting point for continued research and community deliberation. ",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2209.07858",
+    "https://arxiv.org/abs/2306.03809",
+    "https://arxiv.org/abs/2306.13952",
+    "https://arxiv.org/pdf/2108.00941.pdf",
+    "https://arxiv.org/pdf/2310.18233.pdf",
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+    "https://github.com/openai",
+    "https://www.icct.nl/sites/default/files/2023-02/ICCT-Bakker-deGraaf-EM-Paper-Lone-Wolves.pdf",
+    "https://www.ojp.gov/pdffiles1/nij/grants/248691.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "fba759ce292b3f38a7169564cae8ca5b592f8ea024eb4b46cc8d27eba13ca0ff",
+  "word_count": 6059,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "agent"
+    ],
+    "life-sciences": [
+      "wet-lab"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+  "last_checked_at": "2026-11-13T05:07:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:56+00:00",
+  "content_updated_at": "2026-11-13T05:07:56+00:00",
+  "path": "articles/openai/2024/65ffab8a128a67b3a12f",
+  "feed_published_at": "2024-01-31"
+}

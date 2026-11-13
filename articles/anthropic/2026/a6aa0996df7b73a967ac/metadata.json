@@ -1,0 +1,46 @@
+{
+  "id": "a6aa0996df7b73a967ac",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/the-anthropic-institute",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:27:17.000Z",
+  "last_attempt_at": "2026-11-13T05:10:22+00:00",
+  "title": "Introducing The Anthropic Institute",
+  "published_at": "2026-03-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/the-anthropic-institute",
+  "description": "We’re launching The Anthropic Institute, a new effort to confront the most significant challenges that powerful AI will pose to our societies.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "61521e4c5bfb2827db7b457c81aebb26a5c47b68d8046c6e9ed1f5c16f944cc2",
+  "word_count": 778,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "recursive self-improvement"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/the-anthropic-institute",
+  "last_checked_at": "2026-11-13T05:10:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:23+00:00",
+  "content_updated_at": "2026-11-13T05:10:23+00:00",
+  "path": "articles/anthropic/2026/a6aa0996df7b73a967ac"
+}

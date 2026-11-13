@@ -1,0 +1,45 @@
+{
+  "id": "ae767b2c847df811f402",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/coinbase",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "title": "Coinbase enhances customer support and operational efficiency with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/coinbase",
+  "description": "Coinbase built 35-50 internal apps on its platform. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c54620386e9603318062ece9ed7656b3604b454822e6c69575ac580cc1920ae5",
+  "word_count": 872,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/coinbase",
+  "last_checked_at": "2026-11-13T05:10:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:41+00:00",
+  "content_updated_at": "2026-11-13T05:10:41+00:00",
+  "path": "articles/anthropic/undated/ae767b2c847df811f402"
+}

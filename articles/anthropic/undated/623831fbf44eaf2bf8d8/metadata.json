@@ -1,0 +1,46 @@
+{
+  "id": "623831fbf44eaf2bf8d8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/irc-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:45+00:00",
+  "title": "A conversation with IRC on turning frontline health data into action in Burkina Faso",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/irc-qa",
+  "description": "IRC’s Kristy Crabtree on the Burkina Faso pilot turning paper health records into offline dashboards built with Claude—and what convinced an AI skeptic.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b1aef999a9f006219af364051f28841f8c97f051c950111b81ce10b4b6ccaa5f",
+  "word_count": 1882,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/irc-qa",
+  "last_checked_at": "2026-11-13T05:07:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:47+00:00",
+  "content_updated_at": "2026-11-13T05:07:47+00:00",
+  "path": "articles/anthropic/undated/623831fbf44eaf2bf8d8"
+}

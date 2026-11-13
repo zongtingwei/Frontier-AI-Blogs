@@ -1,0 +1,45 @@
+{
+  "id": "6131dada9eeed197032e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:20:50.000Z",
+  "last_attempt_at": "2026-11-13T05:07:41+00:00",
+  "title": "Anthropic’s response to Governor Newsom’s AI working group draft report",
+  "published_at": "2025-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report",
+  "description": "Anthropic supports California's draft report and calls for frontier labs to publicly disclose their safety and security protocols.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "607a1428584c35db201c3e80f2cd91c67d0bb206d91324299ef4f2090fe23eca",
+  "word_count": 451,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report",
+  "last_checked_at": "2026-11-13T05:07:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:42+00:00",
+  "content_updated_at": "2026-11-13T05:07:42+00:00",
+  "path": "articles/anthropic/2025/6131dada9eeed197032e"
+}

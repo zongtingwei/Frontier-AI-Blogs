@@ -1,0 +1,53 @@
+{
+  "id": "734a5335f405a5cb053d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/managers",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-07T04:17:03.155Z",
+  "title": "ChatGPT for managers",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/managers",
+  "description": "Learn how managers use ChatGPT to prepare for conversations, write clear feedback, stay organized, and improve team effectiveness.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "35ad0594c5b0ec627f0522a556138764cc22511a874b959cf4cfb234e418535c",
+  "word_count": 839,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/managers",
+  "last_checked_at": "2026-11-13T05:15:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:33+00:00",
+  "content_updated_at": "2026-11-13T05:15:33+00:00",
+  "path": "articles/openai/2026/734a5335f405a5cb053d"
+}

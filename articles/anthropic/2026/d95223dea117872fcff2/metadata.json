@@ -1,0 +1,61 @@
+{
+  "id": "d95223dea117872fcff2",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/chive",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments",
+  "last_attempt_at": "2026-11-13T05:16:40+00:00",
+  "published_at": "2026-08-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/chive",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2025/activation-oracles/",
+    "https://arxiv.org/abs/2307.08678",
+    "https://arxiv.org/abs/2503.10965",
+    "https://arxiv.org/abs/2506.22777",
+    "https://arxiv.org/abs/2602.20710",
+    "https://arxiv.org/abs/2602.22755",
+    "https://arxiv.org/abs/2608.16747",
+    "https://github.com/adamkarvonen/chive",
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://transformer-circuits.pub/2026/nla/",
+    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf"
+  ],
+  "language": "en",
+  "content_hash": "b651568a12bea11d9b0128e1dedf17d600d269f8f1facb0fe574bbf452788509",
+  "word_count": 1707,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/chive",
+  "last_checked_at": "2026-11-13T05:16:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "path": "articles/anthropic/2026/d95223dea117872fcff2",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

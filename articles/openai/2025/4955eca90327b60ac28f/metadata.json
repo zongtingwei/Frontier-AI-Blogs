@@ -1,0 +1,49 @@
+{
+  "id": "4955eca90327b60ac28f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:33.415Z",
+  "title": "Building more helpful ChatGPT experiences for everyone",
+  "published_at": "2025-09-02",
+  "last_attempt_at": "2026-11-13T05:06:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+  "description": "We’re partnering with experts, strengthening protections for teens with parental controls, and routing sensitive conversations to reasoning models in ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/gpt-5-system-card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "64d4bea8bbe0d9aeb7b980216705249b4dc849c0fe9ac04f751071de45bf2f90",
+  "word_count": 853,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+  "last_checked_at": "2026-11-13T05:06:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:45+00:00",
+  "content_updated_at": "2026-11-13T05:06:45+00:00",
+  "path": "articles/openai/2025/4955eca90327b60ac28f",
+  "feed_published_at": "2025-09-02"
+}

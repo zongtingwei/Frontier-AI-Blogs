@@ -1,0 +1,54 @@
+{
+  "id": "fa276c020c3018fb5f65",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/agentic-ai-foundation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:52.799Z",
+  "title": "OpenAI co-founds the Agentic AI Foundation under the Linux Foundation",
+  "published_at": "2025-12-09",
+  "last_attempt_at": "2026-11-13T05:13:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/agentic-ai-foundation",
+  "description": "OpenAI co-founds the Agentic AI Foundation under the Linux Foundation and donates AGENTS.md to support open, interoperable standards for safe agentic AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/modelcontextprotocol",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c4ded20744926b4227a036cc64ce786c0bfe66323eb3af85c732abbbb9098cca",
+  "word_count": 877,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/agentic-ai-foundation",
+  "last_checked_at": "2026-11-13T05:13:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:42+00:00",
+  "content_updated_at": "2026-11-13T05:13:42+00:00",
+  "path": "articles/openai/2025/fa276c020c3018fb5f65",
+  "feed_published_at": "2025-12-09"
+}

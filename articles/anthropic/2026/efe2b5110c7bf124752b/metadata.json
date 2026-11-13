@@ -1,0 +1,62 @@
+{
+  "id": "efe2b5110c7bf124752b",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/coding-agents-social-sciences",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-28T04:28:52.000Z",
+  "last_attempt_at": "2026-11-13T05:13:18+00:00",
+  "title": "Coding agents in the social sciences",
+  "published_at": "2026-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-28",
+  "canonical_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
+  "description": "Results from a survey of 1,260 social scientists about AI and coding agent use.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Thomas Lyttelton"
+    },
+    {
+      "@type": "Person",
+      "name": "Maxim Massenkoff"
+    },
+    {
+      "@type": "Person",
+      "name": "Nathan Wilmers"
+    }
+  ],
+  "resources": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/403415e54964751190003985896630e56829e797.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9169027e3f9de52c1ab1ae477dbc9ea79ecb5a605e3f787794e4670b8018427e",
+  "word_count": 2614,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
+  "last_checked_at": "2026-11-13T05:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:19+00:00",
+  "content_updated_at": "2026-11-13T05:13:19+00:00",
+  "path": "articles/anthropic/2026/efe2b5110c7bf124752b"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "6c81f4720bb610cbcfa8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:11+00:00",
+  "title": "Scaling Agentic Coding Across Your Organization",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization",
+  "description": "Best practices for rolling out Claude Code from pilot to production: power users, hackathons, CLAUDE.md files, measuring ROI, security, and more.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/cf5d398cd2e63f41a095049c255fdd5f7458db5b.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "988a8c259093e297718c9916621383f9dc6eadbe2df9f48dd6165a07db52880f",
+  "word_count": 92,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization",
+  "last_checked_at": "2026-11-13T05:08:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:12+00:00",
+  "content_updated_at": "2026-11-13T05:08:12+00:00",
+  "path": "articles/anthropic/undated/6c81f4720bb610cbcfa8"
+}

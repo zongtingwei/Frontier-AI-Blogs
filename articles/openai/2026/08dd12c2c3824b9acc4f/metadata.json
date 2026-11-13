@@ -1,0 +1,51 @@
+{
+  "id": "08dd12c2c3824b9acc4f",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Mastering remote engineering work from your phone",
+  "last_attempt_at": "2026-11-13T05:19:33+00:00",
+  "published_at": "2026-06-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+  "description": "Use Remote in the ChatGPT mobile app to start, steer, review, and organize engineering work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "c224c9c94ddd831e2aa1ce4d79856f4d49aeee54ffcd7b88fb58d1eeb68fb5b4",
+  "word_count": 2348,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+  "last_checked_at": "2026-11-13T05:19:36+00:00",
+  "last_error": null,
+  "etag": "W/\"02c263db01d0ee6b8be454494b3373c9\"",
+  "http_last_modified": "Fri, 13 Nov 2026 04:29:56 GMT",
+  "first_archived_at": "2026-11-13T05:04:02+00:00",
+  "content_updated_at": "2026-11-13T05:04:02+00:00",
+  "path": "articles/openai/2026/08dd12c2c3824b9acc4f",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

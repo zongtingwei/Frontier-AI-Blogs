@@ -1,0 +1,39 @@
+{
+  "id": "6959c2e2f9665166885f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:38:13.000Z",
+  "last_attempt_at": "2026-11-13T05:08:02+00:00",
+  "title": "National security expert Richard Fontaine appointed to Anthropic’s long-term benefit trust ",
+  "published_at": "2025-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust",
+  "description": "CNAS CEO Richard Fontaine joins Anthropic's Long-Term Benefit Trust, bringing national security experience to the Trust's oversight work.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "081cc7d0a2a2973ecf09ac2c780d1d88832076aed8ff28dca59bb7126134698e",
+  "word_count": 430,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust",
+  "last_checked_at": "2026-11-13T05:08:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:03+00:00",
+  "content_updated_at": "2026-11-13T05:08:03+00:00",
+  "path": "articles/anthropic/2025/6959c2e2f9665166885f"
+}

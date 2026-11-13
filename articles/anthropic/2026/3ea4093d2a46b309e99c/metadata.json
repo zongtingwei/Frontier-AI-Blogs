@@ -1,0 +1,59 @@
+{
+  "id": "3ea4093d2a46b309e99c",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:19+00:00",
+  "url": "https://claude.dev/blog/building-effective-agent-automations",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08",
+  "title": "Building effective agent automations",
+  "last_attempt_at": "2026-11-13T05:06:17+00:00",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/building-effective-agent-automations",
+  "description": "A reference implementation walkthrough with common failure modes",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lance Martin"
+    },
+    {
+      "@type": "Person",
+      "name": "CJ Avilla"
+    }
+  ],
+  "resources": [
+    "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/daily-brief",
+    "https://github.com/settings/personal-access-tokens/new"
+  ],
+  "language": "en",
+  "content_hash": "759cd744672dd49de87b2cdfc2c1160f4e6668b548ee689d63829c8fbb951df6",
+  "word_count": 2398,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.dev/blog/building-effective-agent-automations",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": "W/\"4e60d6656a917c84630e7cf94e0013c0\"",
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/anthropic/2026/3ea4093d2a46b309e99c"
+}

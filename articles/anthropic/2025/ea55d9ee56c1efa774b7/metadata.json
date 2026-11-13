@@ -1,0 +1,56 @@
+{
+  "id": "ea55d9ee56c1efa774b7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:02+00:00",
+  "title": "How enterprises are driving AI transformation with Claude",
+  "published_at": "2025-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude",
+  "description": "As the leader in enterprise AI, Anthropic builds state-of-the-art models specializing in industries where precision matters, from coding and cybersecurity to financial services. Claude Sonnet 4.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7e36f0df1d3b3d631486a760324fd4a68f2db0c3766c7d319c7969dd9b478a6c",
+  "word_count": 1512,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "workflow",
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "drug development",
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude",
+  "last_checked_at": "2026-11-13T05:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:03+00:00",
+  "content_updated_at": "2026-11-13T05:13:03+00:00",
+  "path": "articles/anthropic/2025/ea55d9ee56c1efa774b7"
+}

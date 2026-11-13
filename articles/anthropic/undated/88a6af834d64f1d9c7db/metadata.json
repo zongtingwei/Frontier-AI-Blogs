@@ -1,0 +1,47 @@
+{
+  "id": "88a6af834d64f1d9c7db",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/zapier-cowork-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:13+00:00",
+  "title": "How Zapier’s marketing and engineering teams use Claude Cowork to delegate real work",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/zapier-cowork-qa",
+  "description": "Zapier teams ship dashboards and analyses in Claude Cowork. Read the case study to see how they use Claude Cowork.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "7950a827cd4bfe5f94af61d635d961e1c1fec1ae835471ebf772f798badd7da4",
+  "word_count": 1539,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/zapier-cowork-qa",
+  "last_checked_at": "2026-11-13T05:09:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:14+00:00",
+  "content_updated_at": "2026-11-13T05:09:14+00:00",
+  "path": "articles/anthropic/undated/88a6af834d64f1d9c7db"
+}

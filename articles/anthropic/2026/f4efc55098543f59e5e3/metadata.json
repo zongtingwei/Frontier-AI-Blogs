@@ -1,0 +1,51 @@
+{
+  "id": "f4efc55098543f59e5e3",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/enabling-independent-research",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-31T02:38:41.000Z",
+  "title": "Enabling independent research on how people use Claude",
+  "last_attempt_at": "2026-11-13T05:13:28+00:00",
+  "published_at": "2026-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-31",
+  "canonical_url": "https://www.anthropic.com/research/enabling-independent-research",
+  "description": "Earlier this year, we ran a pilot giving external researchers access to aggregate, real-world Claude usage data. Three research groups designed their own studies for Anthropic Insights, our privacy-preserving analysis tool. In this post, we share high-level results from those studies and what we learned running this pilot.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/Anthropic/enabling-independent-research",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf"
+  ],
+  "language": "en",
+  "content_hash": "f0f75e224b58b3e479097254d6df79e82754839ac6a9e80374be174782a9d08d",
+  "word_count": 1910,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/enabling-independent-research",
+  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:29+00:00",
+  "content_updated_at": "2026-11-13T05:13:29+00:00",
+  "path": "articles/anthropic/2026/f4efc55098543f59e5e3"
+}

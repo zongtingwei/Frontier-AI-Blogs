@@ -1,0 +1,48 @@
+{
+  "id": "6883843c228001e0fc62",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-demos/"
+  ],
+  "sitemap_lastmod": "2026-10-23T04:35:53.989Z",
+  "title": "Collaborate and write with GPT‑4o",
+  "published_at": "2025-05-08",
+  "feed_published_at": "2025-05-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+  "description": "Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "092262387eee6beb791a47ffc47298d6e367eead1d05f2eed6df5cbe0598e537",
+  "word_count": 24,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+  "last_checked_at": "2026-11-13T05:15:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:31+00:00",
+  "content_updated_at": "2026-11-13T05:15:31+00:00",
+  "path": "articles/openai/2025/6883843c228001e0fc62"
+}

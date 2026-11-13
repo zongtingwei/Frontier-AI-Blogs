@@ -1,0 +1,45 @@
+{
+  "id": "ebff7c9833cd21879538",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/decagon",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:07+00:00",
+  "title": "Decagon delivers white-glove customer service at scale with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/decagon",
+  "description": "Decagon cut over-inferencing rates 70%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "73758cb14440c39e291bb60d9ea54153bc72fcb7f5ac90cefbf276dd84e2e514",
+  "word_count": 700,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "excel",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/decagon",
+  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:09+00:00",
+  "content_updated_at": "2026-11-13T05:13:09+00:00",
+  "path": "articles/anthropic/undated/ebff7c9833cd21879538"
+}

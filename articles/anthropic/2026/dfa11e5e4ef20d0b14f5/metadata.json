@@ -1,0 +1,53 @@
+{
+  "id": "dfa11e5e4ef20d0b14f5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:34+00:00",
+  "title": "How Kepler built verifiable AI for financial services with Claude",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
+  "description": "Inside a platform that indexes 26M+ SEC filings, earnings call transcripts, IR presentations, consensus estimates, and private data across 14,000+ companies and 27 global markets, and how the team behind it built AI that validates every number to the exact filing, page, and line item.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4aa9f7854e64c02e5098a20c3ff6c96a776920bbbfc05aeca1e4ccfd22fe7a24",
+  "word_count": 1478,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "excel",
+      "document",
+      "enterprise"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
+  "last_checked_at": "2026-11-13T05:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:35+00:00",
+  "content_updated_at": "2026-11-13T05:12:35+00:00",
+  "path": "articles/anthropic/2026/dfa11e5e4ef20d0b14f5"
+}

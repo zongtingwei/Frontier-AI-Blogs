@@ -1,0 +1,44 @@
+{
+  "id": "9c2e899d121755363e2a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:59+00:00",
+  "title": "Claude Security now scans continuously and tracks fixes",
+  "published_at": "2026-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+  "description": "Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "fdcc362f9baa7f343dfa1137da27268954e172081bb9bf0a08715dbb86398bb0",
+  "word_count": 905,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+  "last_checked_at": "2026-11-13T05:10:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:01+00:00",
+  "content_updated_at": "2026-11-13T05:10:01+00:00",
+  "path": "articles/anthropic/2026/9c2e899d121755363e2a"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "e024b553bb16b6bb9fb1",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2026/nla/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+  "last_attempt_at": "2026-11-13T05:12:36+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/nla",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/kitft/natural_language_autoencoders"
+  ],
+  "language": "en",
+  "content_hash": "f3859846c0eae3548e792402e756923a1093c2a30da2c7abeb83bf33d428d139",
+  "word_count": 21816,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "pretraining",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2026/nla/index.html",
+  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_error": null,
+  "etag": "W/\"8be64022754ca6972a31111664ca3c40\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:35:02 GMT",
+  "first_archived_at": "2026-11-13T05:12:37+00:00",
+  "content_updated_at": "2026-11-13T05:12:37+00:00",
+  "path": "articles/anthropic/undated/e024b553bb16b6bb9fb1",
+  "feed_updated_at": "2026-05-07T00:00:00+00:00"
+}

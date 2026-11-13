@@ -1,0 +1,46 @@
+{
+  "id": "0f972b032078a3b6b8e2",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T16:30:24.000Z",
+  "last_attempt_at": "2026-11-13T05:04:16+00:00",
+  "title": "Introducing the Anthropic Economic Futures Program",
+  "published_at": "2025-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program",
+  "description": "Anthropic's new research initiative exploring AI's impact on the future of work and economy, developing policy frameworks for a changing workforce.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "f60643999b45103183b73d6aa082ce4657f343562d004cd6f05499f04899776e",
+  "word_count": 755,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program",
+  "last_checked_at": "2026-11-13T05:04:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:17+00:00",
+  "content_updated_at": "2026-11-13T05:04:17+00:00",
+  "path": "articles/anthropic/2025/0f972b032078a3b6b8e2"
+}

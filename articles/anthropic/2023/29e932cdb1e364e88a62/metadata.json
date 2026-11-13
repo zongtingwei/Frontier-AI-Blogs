@@ -1,0 +1,41 @@
+{
+  "id": "29e932cdb1e364e88a62",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
+  "last_attempt_at": "2026-11-13T05:05:21+00:00",
+  "title": "Specific versus general principles for Constitutional AI",
+  "published_at": "2023-10-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
+  "description": "Models trained with Constitutional AI can generalize from a single broad principle to produce harmless assistants.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2310.13798"
+  ],
+  "language": "en",
+  "content_hash": "f45d1c5b47f41add8c995dd721b19a53b2ead77e782c132455c3cf1b7382db0c",
+  "word_count": 170,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
+  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:22+00:00",
+  "content_updated_at": "2026-11-13T05:05:22+00:00",
+  "path": "articles/anthropic/2023/29e932cdb1e364e88a62"
+}

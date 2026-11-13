@@ -1,0 +1,53 @@
+{
+  "id": "deac87915788eb74b00a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-contract-data-agent",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/api/",
+    "https://openai.com/sitemap.xml/learn-openai-on-openai/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:47:50.332Z",
+  "title": "Turning contracts into searchable data at OpenAI",
+  "published_at": "2025-09-29",
+  "last_attempt_at": "2026-11-13T05:12:30+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-contract-data-agent",
+  "description": "OpenAI built a system to extract contract data quickly, cutting turnaround times and making it easier for teams to access the details they need.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "16309f1bdaab43e84f851d49d6bbebef8d4fdb70fd6247b394a85cca0b32a6b8",
+  "word_count": 644,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-contract-data-agent",
+  "last_checked_at": "2026-11-13T05:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:33+00:00",
+  "content_updated_at": "2026-11-13T05:12:33+00:00",
+  "path": "articles/openai/2025/deac87915788eb74b00a",
+  "feed_published_at": "2025-09-29"
+}

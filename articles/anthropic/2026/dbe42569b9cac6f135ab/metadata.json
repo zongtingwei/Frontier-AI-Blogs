@@ -1,0 +1,54 @@
+{
+  "id": "dbe42569b9cac6f135ab",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-values-models-languages",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:25.000Z",
+  "title": "Claude’s values across models and languages",
+  "last_attempt_at": "2026-11-13T05:12:21+00:00",
+  "published_at": "2026-07-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/claude-values-models-languages",
+  "description": "We analyzed 300,000 real conversations to measure the values Claude expresses across models and languages, compressed into four interpretable axes.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/037f06850df7fbe871e206dad004c3db5fd50340/Claude%20Opus%204.7%20System%20Card.pdf",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf"
+  ],
+  "language": "en",
+  "content_hash": "90868d72dfd2a395b29fdf1008a34eef66ca78b036444fcd0165857e0010ae51",
+  "word_count": 3310,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-values-models-languages",
+  "last_checked_at": "2026-11-13T05:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:22+00:00",
+  "content_updated_at": "2026-11-13T05:12:22+00:00",
+  "path": "articles/anthropic/2026/dbe42569b9cac6f135ab"
+}

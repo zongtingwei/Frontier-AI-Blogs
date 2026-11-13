@@ -1,0 +1,59 @@
+{
+  "id": "cd349dc891ab2a343d16",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19T23:05:50.000Z",
+  "last_attempt_at": "2026-11-13T05:11:51+00:00",
+  "title": "How people use Claude for support, advice, and companionship ",
+  "published_at": "2025-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
+  "description": "Only 2.9% of Claude conversations involve emotional support, advice, or companionship. We share research on affective use and how we're building safeguards.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2412.13678",
+    "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+    "https://www-cdn.anthropic.com/bd374a9430babc8f165af95c0db9799bdaf64900.pdf"
+  ],
+  "language": "en",
+  "content_hash": "69bf42259e8d6c73dbbd8e6b593a3485013265df5255b7836672aaea025dd1d9",
+  "word_count": 2894,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
+  "last_checked_at": "2026-11-13T05:11:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:52+00:00",
+  "content_updated_at": "2026-11-13T05:11:52+00:00",
+  "path": "articles/anthropic/2025/cd349dc891ab2a343d16"
+}

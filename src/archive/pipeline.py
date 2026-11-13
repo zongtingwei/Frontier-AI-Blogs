@@ -1,0 +1,486 @@
+"""Resumable official-blog archive. Run with PYTHONPATH=src python -m archive.pipeline."""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import threading
+import time
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.robotparser import RobotFileParser
+import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
+
+import requests
+from bs4 import BeautifulSoup
+import trafilatura
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+UA = 'OpenAI-Anthropic-Blog-Archive/1.0 (+https://github.com/zongtingwei/OpenAI-Anthropic-blog-archive)'
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec='seconds')
+
+
+def canonical(url):
+    p = urlsplit(url)
+    host = p.netloc.lower()
+    if host == 'anthropic.com':
+        host = 'www.anthropic.com'
+    return urlunsplit(('https', host, p.path.rstrip('/') or '/', '', ''))
+
+
+def article_id(url):
+    return hashlib.sha256(canonical(url).encode()).hexdigest()[:20]
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + '.tmp')
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+    tmp.replace(path)
+
+
+def read_json(path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def summary_current(rec):
+    if not rec.get('path'):
+        return False
+    path = ROOT / rec['path'] / 'summary.zh.md'
+    if not path.exists():
+        return False
+    try:
+        header = yaml.safe_load(path.read_text().split('---', 2)[1])
+        return header.get('source_content_hash') == rec.get('content_hash')
+    except (IndexError, AttributeError, yaml.YAMLError):
+        return False
+
+
+def accepted(url, source):
+    p = urlsplit(url)
+    return (p.netloc == source['host'] and
+            any(re.search(x, p.path) for x in source['paths']) and
+            not any(re.search(x, p.path) for x in source.get('exclude', [])))
+
+
+def date_value(value):
+    if not value:
+        return None
+    value = str(value).strip()
+    if re.match(r'^\d{4}-\d{2}-\d{2}', value):
+        try:
+            datetime.fromisoformat(value[:10])
+            return value[:10]
+        except ValueError:
+            return None
+    try:
+        return parsedate_to_datetime(value).date().isoformat()
+    except (ValueError, TypeError, OverflowError):
+        return None
+
+
+class Client:
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.last = {}
+        self.robots = {}
+
+    def get(self, url, conditional=None, check_robots=True):
+        host = urlsplit(url).netloc
+        if check_robots:
+            if host not in self.robots:
+                rp = RobotFileParser()
+                response = self.get(f'https://{host}/robots.txt', check_robots=False)
+                if response.status_code == 404:
+                    rp.parse(['User-agent: *', 'Allow: /'])
+                else:
+                    response.raise_for_status()
+                    rp.parse(response.text.splitlines())
+                self.robots[host] = rp
+            if not self.robots[host].can_fetch(UA, url):
+                raise RuntimeError('robots.txt disallows URL')
+        for attempt in range(3):
+            with self.lock:
+                delay = max(0, self.last.get(host, 0) + 0.45 - time.monotonic())
+                self.last[host] = time.monotonic() + delay
+            time.sleep(delay)
+            try:
+                response = requests.get(url, headers={'User-Agent': UA, **(conditional or {})}, timeout=(15, 55))
+                if response.status_code not in (429, 500, 502, 503, 504):
+                    return response
+                retry = response.headers.get('Retry-After', '')
+                time.sleep(min(int(retry), 60) if retry.isdigit() else 2 ** (attempt + 1))
+            except requests.RequestException:
+                if attempt == 2:
+                    raise
+                time.sleep(2 ** (attempt + 1))
+        return response
+
+
+def discover(source, client):
+    found, visited, errors = {}, set(), []
+
+    def add(url, origin, title=None, published=None, modified=None, feed_updated=None):
+        url = canonical(urljoin(origin, url))
+        if not accepted(url, source):
+            return
+        record = found.setdefault(url, {'url': url, 'discovered_via': []})
+        if origin not in record['discovered_via']:
+            record['discovered_via'].append(origin)
+        for key, val in [('title', title), ('published_at', date_value(published)), ('sitemap_lastmod', modified), ('feed_updated_at', feed_updated)]:
+            if val:
+                record[key] = val
+
+    def xml(url):
+        if url in visited:
+            return
+        visited.add(url)
+        try:
+            r = client.get(url); r.raise_for_status()
+            root = ET.fromstring(r.content)
+            local = lambda tag: tag.rsplit('}', 1)[-1]
+            if local(root.tag) == 'sitemapindex':
+                for el in root.iter():
+                    if local(el.tag) == 'loc' and urlsplit(el.text).netloc == source['host']:
+                        xml(el.text)
+            elif local(root.tag) == 'urlset':
+                for entry in root:
+                    fields = {local(el.tag): el.text for el in entry}
+                    if fields.get('loc'):
+                        add(fields['loc'], url, modified=fields.get('lastmod'))
+            else:
+                for entry in root.iter():
+                    if local(entry.tag) not in ('item', 'entry'):
+                        continue
+                    fields = {local(el.tag): el.text for el in entry}
+                    link = fields.get('link') or next((x.attrib.get('href') for x in entry if local(x.tag) == 'link' and x.attrib.get('rel', 'alternate') == 'alternate'), None)
+                    if link:
+                        add(link, url, fields.get('title'), fields.get('pubDate') or fields.get('published'), feed_updated=fields.get('updated'))
+        except Exception as exc:
+            errors.append({'url': url, 'error': str(exc)[:300]})
+
+    for url in source.get('sitemaps', []) + source.get('feeds', []):
+        xml(url)
+    for url in source.get('listings', []):
+        try:
+            r = client.get(url); r.raise_for_status()
+            soup = BeautifulSoup(r.content, 'lxml')
+            for a in soup.select('a[href]'):
+                add(a['href'], url, a.get_text(' ', strip=True) or None)
+        except Exception as exc:
+            errors.append({'url': url, 'error': str(exc)[:300]})
+    if not found:
+        errors.append({'url': source['host'], 'error': 'empty inventory; source discovery may have changed'})
+    return found, errors
+
+
+def extract(html, url):
+    soup = BeautifulSoup(html, 'lxml')
+    def meta(*names):
+        for name in names:
+            el = soup.find('meta', attrs={'property': name}) or soup.find('meta', attrs={'name': name})
+            if el and el.get('content'):
+                return el['content']
+    objects = []
+    def walk(value):
+        if isinstance(value, dict):
+            if any(t in str(value.get('@type', '')) for t in ('Article', 'BlogPosting', 'NewsArticle')):
+                objects.append(value)
+            for val in value.values():
+                walk(val)
+        elif isinstance(value, list):
+            for val in value:
+                walk(val)
+    for el in soup.select('script[type="application/ld+json"]'):
+        try:
+            walk(json.loads(el.string or el.get_text()))
+        except (ValueError, TypeError):
+            pass
+    structured = objects[0] if objects else {}
+    h1 = soup.find('h1')
+    title = structured.get('headline') or (h1.get_text(' ', strip=True) if h1 else None) or meta('og:title') or (soup.title.get_text(' ', strip=True) if soup.title else None)
+    published = date_value(structured.get('datePublished') or meta('article:published_time', 'date', 'citation_publication_date'))
+    modified = date_value(structured.get('dateModified') or meta('article:modified_time'))
+    date_source = 'structured_metadata' if published else None
+    if not published:
+        el = soup.select_one('article header time, main header time, time[itemprop="datePublished"]')
+        published = date_value(el.get('datetime') if el else None)
+        if published:
+            date_source = 'time_element'
+    if not published:
+        scope = soup.select_one('.section-authors')
+        if urlsplit(url).netloc in ('openai.com', 'developers.openai.com'):
+            scope = soup.find('main')
+        if scope:
+            text = scope.get_text(' ', strip=True)[:1400]
+            if urlsplit(url).netloc == 'openai.com':
+                # The main publication date precedes the title; related-card dates are later.
+                position = text.find(title or '')
+                text = text[:position] if position > 0 else ''
+            match = re.search(r'\b(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(\d{1,2}),?\s+(20\d{2})\b', text)
+            if match:
+                month = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].index(match[1][:3].lower()) + 1
+                published = date_value(f'{match[3]}-{month:02d}-{int(match[2]):02d}')
+                date_source = 'visible_article_header'
+    # Deterministic extraction; never use an LLM to invent missing original text.
+    body = trafilatura.extract(html, url=url, output_format='markdown', include_links=True,
+                               include_images=True, include_tables=True, include_comments=False,
+                               favor_recall=True) or ''
+    c = soup.find('link', rel='canonical')
+    canon = canonical(urljoin(url, c['href'])) if c and c.get('href') else canonical(url)
+    attachments = sorted(set(urljoin(url, a['href']) for a in soup.select('a[href]')
+                             if re.search(r'\.pdf(?:[?#]|$)|(?:arxiv|biorxiv|medrxiv)\.org/|doi\.org/|github\.com/|huggingface\.co/|transformer-circuits\.pub/|alignment\.anthropic\.com/', a['href'])))
+    return dict(title=title, published_at=published, date_source=date_source,
+                modified_at=modified, canonical_url=canon, description=meta('description', 'og:description'),
+                author=structured.get('author') or meta('author'), resources=attachments, body=body,
+                language=soup.html.get('lang', 'und') if soup.html else 'und')
+
+
+def classify(title, description, body, topics):
+    text = ' '.join([title or '', description or '', body[:16000]]).lower()
+    matches = {key: [t for t in spec['terms'] if re.search(r'\b' + re.escape(t) + r'\b', text)] for key, spec in topics.items()}
+    # "biology of a language model" is about interpretability, not biological research.
+    return [key for key, terms in matches.items() if terms], {k: v for k, v in matches.items() if v}
+
+
+def fetch_article(record, client, topics):
+    rec = dict(record)
+    headers = {}
+    if rec.get('content_hash') and rec.get('extractor_version') == 2 and not rec.get('date_needs_recheck'):
+        if rec.get('etag'):
+            headers['If-None-Match'] = rec['etag']
+        if rec.get('http_last_modified'):
+            headers['If-Modified-Since'] = rec['http_last_modified']
+    rec['last_attempt_at'] = now()
+    try:
+        r = client.get(rec['url'], headers)
+        if r.status_code == 304:
+            rec.update(last_checked_at=now(), last_error=None)
+            return rec, None, 'unchanged'
+        r.raise_for_status()
+        if 'html' not in r.headers.get('Content-Type', ''):
+            raise ValueError('non-HTML response')
+        data = extract(r.text, r.url)
+        body = data.pop('body')
+        reference_page = 10 <= len(body.split()) < 30 and bool(data['resources'])
+        if not data['title'] or (len(body.split()) < 30 and not reference_page) or data['title'].lower().strip() in ('just a moment...', 'access denied', '403 forbidden'):
+            raise ValueError(f'incomplete extraction: {len(body.split())} words')
+        if urlsplit(data['canonical_url']).netloc not in {'openai.com','developers.openai.com','learn.chatgpt.com','www.anthropic.com','claude.com','claude.dev','alignment.anthropic.com','transformer-circuits.pub'}:
+            raise ValueError('canonical target outside configured official sources')
+        if rec.get('feed_published_at'):
+            data['page_published_at'] = data['published_at']
+            data['published_at'] = rec['feed_published_at']
+            data['date_source'] = 'official_feed'
+        elif not data['published_at']:
+            data['published_at'] = rec.get('published_at') if rec.get('date_source') != 'time_element' else None
+            data['date_source'] = rec.get('date_source') if data['published_at'] else None
+        content_hash = hashlib.sha256(body.encode()).hexdigest()
+        event = 'new' if not rec.get('content_hash') else ('updated' if rec['content_hash'] != content_hash else 'unchanged')
+        tags, evidence = classify(data['title'], data['description'], body, topics)
+        rec.update(data, content_hash=content_hash, word_count=len(body.split()), tags=tags,
+                   extractor_version=2,
+                   content_quality='reference_page' if reference_page else ('short_page' if len(body.split()) < 150 else 'extracted'),
+                   tag_evidence=evidence, classification_method='keyword_rules_v1', status='archived',
+                   final_url=canonical(r.url), last_checked_at=now(), last_error=None,
+                   etag=r.headers.get('ETag'), http_last_modified=r.headers.get('Last-Modified'))
+        rec.setdefault('first_archived_at', now())
+        if event != 'unchanged':
+            rec['content_updated_at'] = now()
+        return rec, body, event
+    except Exception as exc:
+        rec['last_error'] = str(exc)[:400]
+        rec['status'] = 'archived' if rec.get('content_hash') else 'pending'
+        return rec, None, 'failed'
+
+
+def write_article(rec, body):
+    year = rec['published_at'][:4] if rec.get('published_at') else 'undated'
+    path = f"articles/{rec['publisher']}/{year}/{rec['id']}"
+    old_path = rec.get('path')
+    if old_path and old_path != path and (ROOT / old_path).exists():
+        (ROOT / path).parent.mkdir(parents=True, exist_ok=True)
+        if (ROOT / path).exists():
+            raise ValueError(f'conflicting archive paths for {rec["id"]}')
+        shutil.move(str(ROOT / old_path), str(ROOT / path))
+    rec['path'] = path
+    folder = ROOT / path
+    folder.mkdir(parents=True, exist_ok=True)
+    if body is not None:
+        text = f"# {rec['title']}\n\nSource: {rec['canonical_url']}\n\n{body}\n"
+        target = folder / 'original.md'
+        if not target.exists() or target.read_text() != text:
+            target.write_text(text)
+    write_json(folder / 'metadata.json', rec)
+
+
+def publish(records, source_states, events, started, mode):
+    rows = sorted(records.values(), key=lambda x: (x.get('published_at') or '', x['id']), reverse=True)
+    (ROOT / 'indexes').mkdir(exist_ok=True)
+    (ROOT / 'indexes/all.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows))
+    pending = [r for r in rows if r['status'] == 'pending' or r.get('last_error')]
+    (ROOT / 'state/pending.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in pending))
+    enrichment = [dict(id=r['id'], publisher=r['publisher'], path=r.get('path'), content_hash=r.get('content_hash'), task='chinese_summary') for r in rows if r['status']=='archived' and not summary_current(r)]
+    (ROOT / 'state/enrichment.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in enrichment))
+    topics = yaml.safe_load((ROOT / 'config/topics.yaml').read_text())
+    for name, subset in [(k, [r for r in rows if k in r.get('tags', [])]) for k in topics]:
+        path = ROOT / 'indexes/by-topic' / f'{name}.md'; path.parent.mkdir(exist_ok=True)
+        path.write_text(f"# {topics[name]['label']}\n\n" + ''.join(f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})\n" for r in subset))
+    year_of = lambda r: r['published_at'][:4] if r.get('published_at') else 'undated'
+    years = sorted({year_of(r) for r in rows})
+    for year in years:
+        path = ROOT / 'indexes/by-year' / f'{year}.md'; path.parent.mkdir(exist_ok=True)
+        path.write_text(f'# {year}\n\n' + ''.join(f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})\n" for r in rows if year_of(r) == year))
+    report = ['# 收录覆盖报告', '', f'更新：{now()}', '', '范围：配置中七个官方来源的英文/默认语言文章；翻译镜像、视频、普通产品页不计入。数字为规范链接去重后的已发现条目，不代表互联网绝对全量。', '', '| 来源 | 已发现 | 正文归档 | 待获取 | 日期未知 | 本轮发现入口 |', '|---|---:|---:|---:|---:|---|']
+    for sid, state in source_states.items():
+        subset = [r for r in rows if r['source'] == sid]
+        report.append(f"| {sid} | {len(subset)} | {sum(r['status']=='archived' for r in subset)} | {sum(r['status']=='pending' for r in subset)} | {sum(not r.get('published_at') for r in subset)} | {'成功' if not state.get('errors') else '部分失败'} |")
+    report += ['', '正文为自动提取结果，包含图表链接和相关资源；交互组件、视频和 PDF 全文不保证被保留。关键词标签为初筛，中文精选由每日推送阅读原文后生成。', '', '## 发现入口异常']
+    report += [f"- {sid}: {e['url']} — {e['error']}" for sid, state in source_states.items() for e in state.get('errors', [])] or ['- 无']
+    report += ['', '## 待处理正文', ''] + [f"- [{r.get('title') or r['url']}]({r['url']}): {r.get('last_error') or '尚未抓取'}" for r in pending]
+    (ROOT / 'reports').mkdir(exist_ok=True)
+    (ROOT / 'reports/coverage.md').write_text('\n'.join(report) + '\n')
+    partial = bool(pending or any(s.get('errors') for s in source_states.values()))
+    result = dict(started_at=started, finished_at=now(), mode=mode, status='partial' if partial else 'success',
+                  discovered=len(rows), archived=sum(r['status']=='archived' for r in rows), pending=len(pending),
+                  new=len(events['new']), updated=len(events['updated']), failures=len(events['failed']))
+    write_json(ROOT / 'reports/latest-run.json', result)
+    day = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y/%m/%d')
+    digest = ROOT / 'digests' / (day + '.json')
+    old = read_json(digest, {'date': day.replace('/', '-'), 'new': [], 'updated': [], 'runs': []})
+    for kind in ('new', 'updated'):
+        old[kind] = list(dict.fromkeys(old[kind] + events[kind]))
+    old['runs'].append(result)
+    write_json(digest, old)
+    lines = [f"# {old['date']} 归档增量", '', f"运行状态：{result['status']}；累计收录 {result['archived']} 篇；待处理 {result['pending']} 篇。", '', '历史回填不等于今日发表。请根据 published_at 区分新发布与历史补录。', '']
+    for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
+        lines += [f'## {label}', '']
+        lines += [f"- {records[i].get('published_at') or '日期待核实'} · [{records[i].get('title') or records[i]['url']}]({records[i].get('canonical_url') or records[i]['url']})" for i in old[kind] if i in records]
+    digest.with_suffix('.md').write_text('\n'.join(lines) + '\n')
+    print(json.dumps(result, ensure_ascii=False), flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--mode', choices=['backfill', 'daily', 'reconcile'], default='daily')
+    parser.add_argument('--limit', type=int, default=0)
+    parser.add_argument('--workers', type=int, default=6)
+    parser.add_argument('--source', action='append')
+    parser.add_argument('--skip-discovery', action='store_true')
+    args = parser.parse_args()
+    started = now()
+    sources = yaml.safe_load((ROOT / 'config/sources.yaml').read_text())['sources']
+    topics = yaml.safe_load((ROOT / 'config/topics.yaml').read_text())
+    client = Client()
+    records = read_json(ROOT / 'state/catalog.json', {})
+    source_states = read_json(ROOT / 'state/sources.json', {})
+    for rec in records.values():
+        if rec.get('extractor_version') != 2 and rec.get('date_source') == 'time_element':
+            rec.update(published_at=None, date_source=None, date_needs_recheck=True)
+        if rec.get('extractor_version') != 2 and not rec.get('published_at') and rec['source'] in ('openai', 'openai-developers', 'anthropic', 'alignment'):
+            rec['date_needs_recheck'] = True
+    excluded = read_json(ROOT / 'state/excluded.json', {})
+    source_map = {s['id']: s for s in sources}
+    for rid, rec in list(records.items()):
+        if rec['source'] in source_map and not accepted(rec['url'], source_map[rec['source']]):
+            excluded[rid] = dict(rec, exclusion_reason='URL outside configured article scope')
+            if rec.get('path') and (ROOT / rec['path']).exists():
+                dest = ROOT / '.cache/excluded' / rid
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                if not dest.exists():
+                    shutil.move(str(ROOT / rec['path']), str(dest))
+            records.pop(rid)
+    write_json(ROOT / 'state/excluded.json', excluded)
+    for source in sources:
+        if args.source and source['id'] not in args.source:
+            continue
+        if args.skip_discovery:
+            continue
+        found, errors = discover(source, client)
+        aliases = {canonical(u): r['id'] for r in records.values() for u in [r['url'], r.get('canonical_url', r['url'])] + r.get('aliases', [])}
+        for url, item in found.items():
+            rid = aliases.get(url, article_id(url))
+            rec = records.setdefault(rid, dict(id=rid, source=source['id'], publisher=source['publisher'], status='pending', first_seen_at=now(), **item))
+            rec['discovered_via'] = sorted(set(rec.get('discovered_via', []) + item['discovered_via']))
+            if item.get('sitemap_lastmod') != rec.get('sitemap_lastmod') and item.get('sitemap_lastmod'):
+                rec['needs_recheck'] = True
+                rec['sitemap_lastmod'] = item['sitemap_lastmod']
+            if item.get('published_at'):
+                rec.update(published_at=item['published_at'], feed_published_at=item['published_at'], date_source='official_feed')
+                rec.pop('date_needs_recheck', None)
+            if item.get('feed_updated_at'):
+                rec['feed_updated_at'] = item['feed_updated_at']
+        state = source_states.setdefault(source['id'], {})
+        state.update(last_attempt_at=now(), discovered_this_run=len(found), errors=errors)
+        if not errors:
+            state['last_success_at'] = now()
+        print(f"discover {source['id']}: {len(found)} URLs, {len(errors)} errors", flush=True)
+        write_json(ROOT / 'state/catalog.json', records)
+        write_json(ROOT / 'state/sources.json', source_states)
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+    old_cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+    today = datetime.now(timezone.utc).date().isoformat()
+    def due(rec):
+        if rec['status'] == 'pending' or rec.get('last_error') or rec.get('needs_recheck') or rec.get('date_needs_recheck'):
+            return True
+        if args.mode == 'backfill':
+            return False
+        if args.mode == 'reconcile':
+            return rec.get('last_checked_at', '') < old_cutoff
+        return ((rec.get('published_at') or '') >= cutoff[:10] and rec.get('last_checked_at', '')[:10] < today) or rec.get('last_checked_at', '') < old_cutoff
+    queue = [r for r in records.values() if (not args.source or r['source'] in args.source) and due(r)]
+    queue.sort(key=lambda r: (r['status'] != 'pending', r.get('last_checked_at', ''), r['id']))
+    if args.limit:
+        queue = queue[:args.limit]
+    print(f'fetch queue: {len(queue)}', flush=True)
+    events = dict(new=[], updated=[], failed=[])
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = [pool.submit(fetch_article, rec, client, topics) for rec in queue]
+        for count, future in enumerate(concurrent.futures.as_completed(futures), 1):
+            rec, body, event = future.result()
+            if event != 'failed':
+                rec.pop('needs_recheck', None)
+                rec.pop('date_needs_recheck', None)
+            # Merge proven URL aliases only; similar titles do not imply duplicates.
+            target = next((r for r in records.values() if r['id'] != rec['id'] and r.get('canonical_url') == rec.get('canonical_url') and r.get('canonical_url') and r.get('content_hash')), None)
+            if target and event != 'failed':
+                previous_hash = target.get('content_hash')
+                protected = {'id', 'url', 'source', 'publisher', 'path', 'first_seen_at', 'first_archived_at', 'aliases', 'discovered_via'}
+                target.update({k: v for k, v in rec.items() if k not in protected})
+                target['aliases'] = sorted(set(target.get('aliases', []) + [rec['url']]))
+                target['discovered_via'] = sorted(set(target.get('discovered_via', []) + rec.get('discovered_via', [])))
+                records.pop(rec['id'], None)
+                if rec.get('path') and (ROOT / rec['path']).exists():
+                    dest = ROOT / '.cache/aliases' / rec['id']
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    if not dest.exists():
+                        shutil.move(str(ROOT / rec['path']), str(dest))
+                write_article(target, body)
+                if previous_hash != target.get('content_hash'):
+                    events['updated'].append(target['id'])
+            else:
+                records[rec['id']] = rec
+                write_article(rec, body)
+                if event in events:
+                    events[event].append(rec['id'])
+            if count % 25 == 0 or event == 'failed':
+                print(f"fetch {count}/{len(queue)}: {event} {rec['url']} {rec.get('last_error') or ''}", flush=True)
+                write_json(ROOT / 'state/catalog.json', records)
+    for rec in records.values():
+        write_article(rec, None)
+    write_json(ROOT / 'state/catalog.json', records)
+    publish(records, source_states, events, started, args.mode)
+
+
+if __name__ == '__main__':
+    main()

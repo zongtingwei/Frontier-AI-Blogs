@@ -1,0 +1,45 @@
+{
+  "id": "4a6e257967afa4175b6b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:46+00:00",
+  "title": "Bringing MCP 2026-07-28 to Claude",
+  "published_at": "2026-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude",
+  "description": "The MCP 2026-07-28 spec is live, moving the Model Context Protocol to a stateless core with standardized extensions and hardened auth. Support is rolling out across Claude products soon. See what's new and how MCP is advancing in Claude.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a6684072d116437d75f8763e12f778e802534aeddd81efce722b1209528ee357",
+  "word_count": 866,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude",
+  "last_checked_at": "2026-11-13T05:06:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:47+00:00",
+  "content_updated_at": "2026-11-13T05:06:47+00:00",
+  "path": "articles/anthropic/2026/4a6e257967afa4175b6b"
+}

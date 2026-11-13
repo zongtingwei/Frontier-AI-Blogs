@@ -1,0 +1,58 @@
+{
+  "id": "d346a1aa6260ba52fc02",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/universe",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-23T22:32:31.252Z",
+  "title": "Universe",
+  "published_at": "2016-12-05",
+  "last_attempt_at": "2026-11-13T05:12:04+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/universe",
+  "description": "We’re releasing Universe, a software platform for measuring and training an AI’s general intelligence across the world’s supply of games, websites and other applications.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/go-vncdriver",
+    "https://github.com/openai/universe",
+    "https://github.com/openai/universe-starter-agent",
+    "https://github.com/openai/universe/blob/master/doc/protocols.rst",
+    "https://github.com/openai/universe/blob/master/doc/remotes.rst",
+    "https://github.com/openai/universe/blob/master/doc/rewarder.md",
+    "https://github.com/tesseract-ocr/tesseract"
+  ],
+  "language": "en-US",
+  "content_hash": "21ad73f167f2570a822a486c9ba587d6143e30915ad172b4d98585111d6e67bf",
+  "word_count": 3305,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "spreadsheet"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/universe",
+  "last_checked_at": "2026-11-13T05:12:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:06+00:00",
+  "content_updated_at": "2026-11-13T05:12:06+00:00",
+  "path": "articles/openai/2016/d346a1aa6260ba52fc02",
+  "feed_published_at": "2016-12-05"
+}

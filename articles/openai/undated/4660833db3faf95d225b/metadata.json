@@ -1,0 +1,45 @@
+{
+  "id": "4660833db3faf95d225b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/codex",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-13T00:33:21.344Z",
+  "last_attempt_at": "2026-11-13T05:15:18+00:00",
+  "title": "Codex",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/codex",
+  "description": "Learn to use Codex to write code, run tasks, and automate workflows, with guidance on prompts, real-world examples, and advanced coding techniques.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "6901ffcf6fc3084ce6d50bc4c941cae2ec604a69f0af1e9f79c3d535b21b8b33",
+  "word_count": 156,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/codex",
+  "last_checked_at": "2026-11-13T05:15:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:22+00:00",
+  "content_updated_at": "2026-11-13T05:15:22+00:00",
+  "path": "articles/openai/undated/4660833db3faf95d225b"
+}

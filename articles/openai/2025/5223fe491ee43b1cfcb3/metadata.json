@@ -1,0 +1,41 @@
+{
+  "id": "5223fe491ee43b1cfcb3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:19.556Z",
+  "title": "Addendum to GPT‑4o System Card: 4o image generation",
+  "published_at": "2025-03-25",
+  "last_attempt_at": "2026-11-13T05:07:01+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
+  "description": "4o image generation is a new, significantly more capable image generation approach than our earlier DALL·E 3 series of models. It can create photorealistic output. It can take images as inputs and transform them. ",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a71499b097c512bf54cb1b585c52793957e711c6bdf20fa4beeae71037265a69",
+  "word_count": 150,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
+  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "path": "articles/openai/2025/5223fe491ee43b1cfcb3",
+  "feed_published_at": "2025-03-25"
+}

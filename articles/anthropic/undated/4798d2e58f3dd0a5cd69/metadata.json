@@ -1,0 +1,49 @@
+{
+  "id": "4798d2e58f3dd0a5cd69",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/yoodli",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:38+00:00",
+  "title": "Yoodli turns high-stakes sales conversations into repeatable practice with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/yoodli",
+  "description": "Yoodli helps reps close 23% more deals. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "f4c3b245bca2e9999db613a1ed04b0ca326ba5486539c7723d8913ab18209824",
+  "word_count": 1125,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/yoodli",
+  "last_checked_at": "2026-11-13T05:06:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:39+00:00",
+  "content_updated_at": "2026-11-13T05:06:39+00:00",
+  "path": "articles/anthropic/undated/4798d2e58f3dd0a5cd69"
+}

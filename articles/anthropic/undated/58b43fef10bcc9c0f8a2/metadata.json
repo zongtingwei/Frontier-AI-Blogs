@@ -1,0 +1,45 @@
+{
+  "id": "58b43fef10bcc9c0f8a2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/appfolio",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:22+00:00",
+  "title": "AppFolio streamlines property management communication with Claude in Amazon Bedrock",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/appfolio",
+  "description": "AppFolio saves property managers 11 hours a week on communications. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "69ad39b6f1cbcf3f54809923b05878687536ee7f143db0e77cf5320c9f56cf3b",
+  "word_count": 900,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/appfolio",
+  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:24+00:00",
+  "content_updated_at": "2026-11-13T05:07:24+00:00",
+  "path": "articles/anthropic/undated/58b43fef10bcc9c0f8a2"
+}

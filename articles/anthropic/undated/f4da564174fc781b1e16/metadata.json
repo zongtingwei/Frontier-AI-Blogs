@@ -1,0 +1,48 @@
+{
+  "id": "f4da564174fc781b1e16",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/lovable",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:28+00:00",
+  "title": "Lovable helps anyone create software 20x faster with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/lovable",
+  "description": "Lovable reached $200M ARR in a year. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "db03a7f4f8171b56eee9421429c5657a9be73db4f53049ae113e3fccfb121499",
+  "word_count": 1049,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/lovable",
+  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:29+00:00",
+  "content_updated_at": "2026-11-13T05:13:29+00:00",
+  "path": "articles/anthropic/undated/f4da564174fc781b1e16"
+}

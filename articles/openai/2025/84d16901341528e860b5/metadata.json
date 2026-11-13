@@ -1,0 +1,43 @@
+{
+  "id": "84d16901341528e860b5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-webinars/",
+    "https://openai.com/sitemap.xml/webinar/"
+  ],
+  "sitemap_lastmod": "2026-11-10T21:25:02.878Z",
+  "title": "New in ChatGPT for Business: March 2025",
+  "published_at": "2025-03-18",
+  "feed_published_at": "2025-03-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:15:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
+  "description": "Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-03-18",
+  "content_hash": "d8452c83dec001ab617836cb20a13dc4b82bb815582169c7c53793524d09b04f",
+  "word_count": 28,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "reference_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
+  "last_checked_at": "2026-11-13T05:15:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:38+00:00",
+  "content_updated_at": "2026-11-13T05:15:38+00:00",
+  "path": "articles/openai/2025/84d16901341528e860b5"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "76c95cd852987031f9d7",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/loveholidays",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:47:01.907Z",
+  "title": "How loveholidays is making everyone a builder with Codex",
+  "published_at": "2026-08-26",
+  "last_attempt_at": "2026-11-13T05:08:33+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/loveholidays",
+  "description": "Discover how loveholidays uses OpenAI Codex to make software development accessible across the business, helping teams turn ideas into products faster.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "62068589280fb1f5059efe375bf5580223cd9109e970d0d5c9e9a313e94aac64",
+  "word_count": 1143,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/loveholidays",
+  "last_checked_at": "2026-11-13T05:08:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:34+00:00",
+  "content_updated_at": "2026-11-13T05:08:34+00:00",
+  "path": "articles/openai/2026/76c95cd852987031f9d7",
+  "feed_published_at": "2026-08-26"
+}

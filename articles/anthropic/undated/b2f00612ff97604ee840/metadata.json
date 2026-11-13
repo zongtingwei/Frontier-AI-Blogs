@@ -1,0 +1,49 @@
+{
+  "id": "b2f00612ff97604ee840",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2026/may-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates – May 2026",
+  "last_attempt_at": "2026-11-13T05:10:50+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/may-update/index.html",
+  "description": "A short update on understanding features through downstream connections.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "b29d23009db61b32e16811cd1b1612f48893ff3b3c784a6bef0526f41ff9e41a",
+  "word_count": 1328,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2026/may-update/index.html",
+  "last_checked_at": "2026-11-13T05:10:51+00:00",
+  "last_error": null,
+  "etag": "W/\"5852e7bdbffae93c61e7f45a441be27d\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:35:01 GMT",
+  "first_archived_at": "2026-11-13T05:10:51+00:00",
+  "content_updated_at": "2026-11-13T05:10:51+00:00",
+  "path": "articles/anthropic/undated/b2f00612ff97604ee840",
+  "feed_updated_at": "2026-06-01T00:00:00+00:00"
+}

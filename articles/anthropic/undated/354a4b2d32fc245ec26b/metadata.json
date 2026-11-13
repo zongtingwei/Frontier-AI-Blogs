@@ -1,0 +1,47 @@
+{
+  "id": "354a4b2d32fc245ec26b",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Interpretability Dreams",
+  "last_attempt_at": "2026-11-13T05:05:54+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2001.08361.pdf",
+    "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
+  ],
+  "language": "en",
+  "content_hash": "1dca91787d0efb45d2269e001b9bcc757b175fc18ead678f8041c8c68c1b765d",
+  "word_count": 4043,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
+  "last_checked_at": "2026-11-13T05:05:55+00:00",
+  "last_error": null,
+  "etag": "W/\"a6c976dffe8b7a76f77a6e5b52bb6857\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:20 GMT",
+  "first_archived_at": "2026-11-13T05:05:55+00:00",
+  "content_updated_at": "2026-11-13T05:05:55+00:00",
+  "path": "articles/anthropic/undated/354a4b2d32fc245ec26b",
+  "feed_updated_at": "2023-05-24T00:00:00+00:00"
+}

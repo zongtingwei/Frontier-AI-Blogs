@@ -1,0 +1,46 @@
+{
+  "id": "766b5a24063f965e4f7e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/plan-online-learn-offline",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T03:01:15.640Z",
+  "title": "Plan online, learn offline: Efficient learning and exploration via model-based control",
+  "published_at": "2018-11-05",
+  "last_attempt_at": "2026-11-13T05:08:32+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/plan-online-learn-offline",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1811.01848",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a38ab568de5a17c2b9fda3a7de5fded4bb6e063b663c43f99be8ff7dcb27a653",
+  "word_count": 191,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/plan-online-learn-offline",
+  "last_checked_at": "2026-11-13T05:08:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:34+00:00",
+  "content_updated_at": "2026-11-13T05:08:34+00:00",
+  "path": "articles/openai/2018/766b5a24063f965e4f7e",
+  "feed_published_at": "2018-11-05"
+}

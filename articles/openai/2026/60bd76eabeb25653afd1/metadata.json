@@ -1,0 +1,59 @@
+{
+  "id": "60bd76eabeb25653afd1",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:09+00:00",
+  "url": "https://developers.openai.com/blog/skills-agents-sdk",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Using skills to accelerate OSS maintenance",
+  "last_attempt_at": "2026-11-13T05:19:38+00:00",
+  "published_at": "2026-03-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/skills-agents-sdk",
+  "description": "Using skills and GitHub Actions to optimize Codex workflows in the OpenAI Agents SDK repos.",
+  "author": null,
+  "resources": [
+    "https://github.com/changesets/changesets",
+    "https://github.com/openai/openai-agents-js",
+    "https://github.com/openai/openai-agents-js/blob/main/AGENTS.md",
+    "https://github.com/openai/openai-agents-js/tree/main/.agents/skills",
+    "https://github.com/openai/openai-agents-python",
+    "https://github.com/openai/openai-agents-python/blob/main/AGENTS.md",
+    "https://github.com/openai/openai-agents-python/pull/2480",
+    "https://github.com/openai/openai-agents-python/tree/main/.agents/skills",
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "language": "en",
+  "content_hash": "2d4bc9203a0553cfce4ee16caa2c0ee7bb2d06a3e326c086a7d246c15cac273a",
+  "word_count": 3919,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://developers.openai.com/blog/skills-agents-sdk",
+  "last_checked_at": "2026-11-13T05:19:42+00:00",
+  "last_error": null,
+  "etag": "W/\"9842b717906f36df733c64610f003703\"",
+  "http_last_modified": "Fri, 13 Nov 2026 05:07:41 GMT",
+  "first_archived_at": "2026-11-13T05:07:41+00:00",
+  "content_updated_at": "2026-11-13T05:07:41+00:00",
+  "path": "articles/openai/2026/60bd76eabeb25653afd1",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

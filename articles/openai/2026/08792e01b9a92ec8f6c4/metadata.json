@@ -1,0 +1,40 @@
+{
+  "id": "08792e01b9a92ec8f6c4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/chatgpt/",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:11:20.545Z",
+  "title": "New ways to buy ChatGPT ads",
+  "published_at": "2026-05-05",
+  "last_attempt_at": "2026-11-13T05:03:59+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
+  "description": "OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools—built to protect privacy and keep conversations separate from ads.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "76fef63f2b39f42b0034df779b455883d8ea1a3c39144741f26ec92dc34b37ad",
+  "word_count": 728,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
+  "last_checked_at": "2026-11-13T05:04:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:02+00:00",
+  "content_updated_at": "2026-11-13T05:04:02+00:00",
+  "path": "articles/openai/2026/08792e01b9a92ec8f6c4",
+  "feed_published_at": "2026-05-05"
+}

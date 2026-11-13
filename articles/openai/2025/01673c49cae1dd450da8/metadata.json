@@ -1,0 +1,39 @@
+{
+  "id": "01673c49cae1dd450da8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/brazil-ai-moment-is-here",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-10-23T07:02:39.457Z",
+  "last_attempt_at": "2026-11-13T05:16:17+00:00",
+  "title": "Brazil’s AI moment is here",
+  "published_at": "2025-11-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/brazil-ai-moment-is-here",
+  "description": "Brazil is now one of the most engaged countries in the world when it comes to AI. From classrooms to farms and small businesses, Brazilians are using OpenAI products to learn, create, and drive innovation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0fe3137aadfdc8379a83e162958ff1fe4217c1732df068c20ae4f8b1b5590973",
+  "word_count": 300,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/brazil-ai-moment-is-here",
+  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:28+00:00",
+  "content_updated_at": "2026-11-13T05:03:28+00:00",
+  "path": "articles/openai/2025/01673c49cae1dd450da8",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

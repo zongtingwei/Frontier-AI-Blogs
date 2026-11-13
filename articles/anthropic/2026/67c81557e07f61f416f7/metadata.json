@@ -1,0 +1,45 @@
+{
+  "id": "67c81557e07f61f416f7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:40.000Z",
+  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "title": "Anthropic names Theo Hourmouzis General Manager of Australia & New Zealand and officially opens Sydney office",
+  "published_at": "2026-04-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
+  "description": "Theo Hourmouzis joins as General Manager for Australia and New Zealand as Anthropic opens its Sydney office and partners with CBA, Canva, and Xero.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "202f9119475b10ee89c53836a9a0e2916bd0d22cd302f572c6b6a9db4b8f7e44",
+  "word_count": 540,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
+  "last_checked_at": "2026-11-13T05:08:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:00+00:00",
+  "content_updated_at": "2026-11-13T05:08:00+00:00",
+  "path": "articles/anthropic/2026/67c81557e07f61f416f7"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "3e464efbb0b4dffd8b6f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-personal-guidance",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:22.000Z",
+  "last_attempt_at": "2026-11-13T05:06:16+00:00",
+  "title": "How people ask Claude for personal guidance",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/claude-personal-guidance",
+  "description": "We look at what types of guidance people ask of Claude, and describe how this research shaped the training of our newest models.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2511.15352",
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf"
+  ],
+  "language": "en",
+  "content_hash": "9bc2c385399f6dc288cf8568308b0bf153481baf6122b2f33cd108fafe95a12a",
+  "word_count": 1952,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-personal-guidance",
+  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "path": "articles/anthropic/2026/3e464efbb0b4dffd8b6f"
+}

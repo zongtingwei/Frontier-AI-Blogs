@@ -1,0 +1,55 @@
+{
+  "id": "e283b9c34207eff8e62a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/model-context-protocol",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:11:42.000Z",
+  "last_attempt_at": "2026-11-13T05:12:42+00:00",
+  "title": "Introducing the Model Context Protocol",
+  "published_at": "2024-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/model-context-protocol",
+  "description": "MCP is an open standard for connecting AI assistants to the systems where data lives, from content repositories to business tools.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/modelcontextprotocol",
+    "https://github.com/modelcontextprotocol/servers"
+  ],
+  "language": "en",
+  "content_hash": "3deaa2e65f4268b28690a1e4b5e22fe83ded92b422ec96f39e0d3e1d736bfeee",
+  "word_count": 638,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/model-context-protocol",
+  "last_checked_at": "2026-11-13T05:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:43+00:00",
+  "content_updated_at": "2026-11-13T05:12:43+00:00",
+  "path": "articles/anthropic/2024/e283b9c34207eff8e62a"
+}

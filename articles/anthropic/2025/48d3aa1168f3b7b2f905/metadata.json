@@ -1,0 +1,45 @@
+{
+  "id": "48d3aa1168f3b7b2f905",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:04:08.000Z",
+  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "title": "Anthropic and Iceland announce one of the world’s first national AI education pilots",
+  "published_at": "2025-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
+  "description": "Anthropic and Iceland announce one of the world's first national AI education pilots.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "2762cb8398c92e6b4252bfec1723c7ca37dc84f6bf36c54488c020ad8c4e3f89",
+  "word_count": 676,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
+  "last_checked_at": "2026-11-13T05:06:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:42+00:00",
+  "content_updated_at": "2026-11-13T05:06:42+00:00",
+  "path": "articles/anthropic/2025/48d3aa1168f3b7b2f905"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "33ff9177ca69de68580e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:29.000Z",
+  "last_attempt_at": "2026-11-13T05:05:49+00:00",
+  "title": "Government of Alberta uses Claude to find and fix cybersecurity vulnerabilities across government systems",
+  "published_at": "2026-07-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
+  "description": "The Government of Alberta has been using Claude Code with both Opus and Sonnet models to review its systems, find vulnerabilities, and fix them.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "b0ad32eed0e7a2bc643c85bdec7527679ce8070377a16b65c26baf5ea5e3daab",
+  "word_count": 1042,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
+  "last_checked_at": "2026-11-13T05:05:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:50+00:00",
+  "content_updated_at": "2026-11-13T05:05:50+00:00",
+  "path": "articles/anthropic/2026/33ff9177ca69de68580e"
+}

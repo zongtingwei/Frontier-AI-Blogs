@@ -1,0 +1,59 @@
+{
+  "id": "73e86071f981e7f05e2d",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-28T04:28:01.000Z",
+  "title": " Claude discovers a novel enzyme system with CRISPR-like repeats",
+  "last_attempt_at": "2026-11-13T05:08:25+00:00",
+  "published_at": "2026-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-28",
+  "canonical_url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+  "description": "In early results from our new life sciences research lab, Claude agents found an enzyme system whose function is still unknown.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "ac0a495771266a46137ebeb11f468ae8bf0cf6bf57b7834546dbaa366486b25c",
+  "word_count": 1492,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding"
+    ],
+    "life-sciences": [
+      "drug discovery",
+      "protein",
+      "genomics",
+      "life sciences",
+      "medicine",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+  "last_checked_at": "2026-11-13T05:08:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:26+00:00",
+  "content_updated_at": "2026-11-13T05:08:26+00:00",
+  "path": "articles/anthropic/2026/73e86071f981e7f05e2d"
+}

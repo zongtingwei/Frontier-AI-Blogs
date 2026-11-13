@@ -1,0 +1,41 @@
+{
+  "id": "0f15a61fc10edc12d6c6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/cursor-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:16+00:00",
+  "title": "A conversation with Cursor on building coding agents for professional developers",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/cursor-qa",
+  "description": "Cursor reaches 60% of the Fortune 500 with its coding platform. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "a90471fd7cd24249927563bb4d3bdd974c848a8ebaa3ac5b3548a16aa1e550cd",
+  "word_count": 1250,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/cursor-qa",
+  "last_checked_at": "2026-11-13T05:04:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:17+00:00",
+  "content_updated_at": "2026-11-13T05:04:17+00:00",
+  "path": "articles/anthropic/undated/0f15a61fc10edc12d6c6"
+}

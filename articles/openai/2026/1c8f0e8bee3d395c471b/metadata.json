@@ -1,0 +1,41 @@
+{
+  "id": "1c8f0e8bee3d395c471b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-11T00:15:27.354Z",
+  "title": "Operation “Trolling Stone”: Russia-linked influence activity",
+  "published_at": "2026-02-01",
+  "last_attempt_at": "2026-11-13T05:04:49+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone",
+  "description": "OpenAI banned accounts linked to a previously unreported operation we dubbed \"Trolling Stone\", using AI to generate comments about an alleged Russian cult leader’s arrest in Argentina.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a3ed9c855ce421f9e0939a284bfe03bd5c1895ce960814614cb723d562235ce0",
+  "word_count": 1212,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone",
+  "last_checked_at": "2026-11-13T05:04:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:51+00:00",
+  "content_updated_at": "2026-11-13T05:04:51+00:00",
+  "path": "articles/openai/2026/1c8f0e8bee3d395c471b",
+  "feed_published_at": "2026-02-01"
+}

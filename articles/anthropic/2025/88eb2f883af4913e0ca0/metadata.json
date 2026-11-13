@@ -1,0 +1,48 @@
+{
+  "id": "88eb2f883af4913e0ca0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-code-and-new-admin-controls-for-business-plans",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:14+00:00",
+  "title": "Claude Code and new admin controls for business plans",
+  "published_at": "2025-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-code-and-new-admin-controls-for-business-plans",
+  "description": "Enterprise and Team customers can now access Claude Code through premium seats, with new admin controls, usage analytics, and a Compliance API for governance. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4a9e2330d059611d6a2d43e34a62c12522d87454359261321b52d20d53ca1cee",
+  "word_count": 668,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-code-and-new-admin-controls-for-business-plans",
+  "last_checked_at": "2026-11-13T05:09:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:16+00:00",
+  "content_updated_at": "2026-11-13T05:09:16+00:00",
+  "path": "articles/anthropic/2025/88eb2f883af4913e0ca0"
+}

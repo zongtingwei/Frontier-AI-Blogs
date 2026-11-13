@@ -1,0 +1,69 @@
+{
+  "id": "ac03c22144f5922c04a5",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/anthropic-residency",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Anthropic Residency: applications open for established technical leaders",
+  "last_attempt_at": "2026-11-13T05:16:35+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/anthropic-residency",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/",
+    "https://alignment.anthropic.com/2025/recommended-directions/",
+    "https://alignment.anthropic.com/2025/subliminal-learning/",
+    "https://alignment.anthropic.com/2026/auditbench/",
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+    "https://alignment.anthropic.com/2026/backdooring-classifiers/",
+    "https://alignment.anthropic.com/2026/sleight-bench/",
+    "https://arxiv.org/abs/2507.14805",
+    "https://arxiv.org/abs/2509.04781",
+    "https://arxiv.org/abs/2510.16255",
+    "https://arxiv.org/abs/2603.10011",
+    "https://arxiv.org/abs/2603.21396",
+    "https://arxiv.org/abs/2604.22082",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/nla/"
+  ],
+  "language": "en",
+  "content_hash": "edc9f981d674330552be3aa37c84b17cf1b69c6fe90f25d547d0436dee5cfa2d",
+  "word_count": 1061,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "excel",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "biomedical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/anthropic-residency",
+  "last_checked_at": "2026-11-13T05:16:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:35+00:00",
+  "content_updated_at": "2026-11-13T05:10:35+00:00",
+  "path": "articles/anthropic/undated/ac03c22144f5922c04a5",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

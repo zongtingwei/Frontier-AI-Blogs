@@ -1,0 +1,44 @@
+{
+  "id": "7563eca6fdca8335d3e8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:15:30+00:00",
+  "last_error": null,
+  "path": "articles/anthropic/undated/7563eca6fdca8335d3e8",
+  "title": "The Enterprise AI Transformation Guide",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide",
+  "description": "Learn Anthropic's proven three-step approach to enterprise AI transformation: lay the foundation, launch a pilot, and scale impact enterprise-wide.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/beff77fbe08721ffde22a88bae3c58f488c941a1.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "1d05932703d49b1c45eefd4349f0a0b3a2812759fe3c2e572953329e1c0fdff3",
+  "word_count": 67,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide",
+  "last_checked_at": "2026-11-13T05:15:32+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:32+00:00",
+  "content_updated_at": "2026-11-13T05:15:32+00:00"
+}

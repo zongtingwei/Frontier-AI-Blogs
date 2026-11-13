@@ -1,0 +1,39 @@
+{
+  "id": "54598078fe4f64c77592",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T06:15:17.000Z",
+  "last_attempt_at": "2026-11-13T05:07:07+00:00",
+  "title": "Preparing for global elections in 2024",
+  "published_at": "2024-02-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",
+  "description": "In this post, we’ll discuss some of the specific steps we’ve taken to help us detect and mitigate potential misuse of our AI tools in political contexts. ",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "e3ffb9e3bdf0453fee67263af751e7944ea2a47f0af712892ce4983180482134",
+  "word_count": 808,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",
+  "last_checked_at": "2026-11-13T05:07:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:08+00:00",
+  "content_updated_at": "2026-11-13T05:07:08+00:00",
+  "path": "articles/anthropic/2024/54598078fe4f64c77592"
+}

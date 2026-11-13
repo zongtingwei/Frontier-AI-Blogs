@@ -1,0 +1,57 @@
+{
+  "id": "5b18db4042eebc5d22ec",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/agentic-misalignment",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08T01:18:14.000Z",
+  "last_attempt_at": "2026-11-13T05:07:26+00:00",
+  "title": "Agentic misalignment: How LLMs could be insider threats",
+  "published_at": "2025-06-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://www.anthropic.com/research/agentic-misalignment",
+  "description": "New research on simulated blackmail, industrial espionage, and other misaligned behaviors in LLMs.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Peter McCrory"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2305.16367",
+    "https://arxiv.org/abs/2505.05410",
+    "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
+    "https://github.com/anthropic-experimental/agentic-misalignment"
+  ],
+  "language": "en",
+  "content_hash": "06b2541b37a1388fc4c61f1086930276e92a75feb5ee019cdc6c33a62dd7e98c",
+  "word_count": 7787,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "alignment"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/agentic-misalignment",
+  "last_checked_at": "2026-11-13T05:07:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:27+00:00",
+  "content_updated_at": "2026-11-13T05:07:27+00:00",
+  "path": "articles/anthropic/2025/5b18db4042eebc5d22ec"
+}

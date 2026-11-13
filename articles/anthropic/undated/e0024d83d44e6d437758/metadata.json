@@ -1,0 +1,48 @@
+{
+  "id": "e0024d83d44e6d437758",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/spring-new",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:36+00:00",
+  "title": "Spring.new empowers business application development with Claude on Google Cloud's Vertex AI",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/spring-new",
+  "description": "Learn how Spring.new uses Claude on Google Cloud's Vertex AI to enable business teams to build custom applications without coding. Achieve 95-99% time savings on development projects, connect 200+ business systems, and empower non-technical users to create production-ready tools through natural language prompts.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9d513bae8456e989d3a032e8c58c1beec3b35209f71adc21d413ef1c89991768",
+  "word_count": 814,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/spring-new",
+  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:37+00:00",
+  "content_updated_at": "2026-11-13T05:12:37+00:00",
+  "path": "articles/anthropic/undated/e0024d83d44e6d437758"
+}

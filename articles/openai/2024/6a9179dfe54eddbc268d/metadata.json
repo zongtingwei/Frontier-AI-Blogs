@@ -1,0 +1,55 @@
+{
+  "id": "6a9179dfe54eddbc268d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-10-24T00:24:47.792Z",
+  "title": "OpenAI o1‑mini",
+  "published_at": "2024-09-12",
+  "last_attempt_at": "2026-11-13T05:08:05+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
+  "description": "Advancing cost-efficient reasoning",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2402.10260",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "06feefd0112d0f827fe3345f50bb5dae9b87e646cb4e85eae781dc718da0e11b",
+  "word_count": 690,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "pretraining",
+      "reinforcement learning",
+      "benchmark",
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
+  "last_checked_at": "2026-11-13T05:08:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:08+00:00",
+  "content_updated_at": "2026-11-13T05:08:08+00:00",
+  "path": "articles/openai/2024/6a9179dfe54eddbc268d",
+  "feed_published_at": "2024-09-12"
+}

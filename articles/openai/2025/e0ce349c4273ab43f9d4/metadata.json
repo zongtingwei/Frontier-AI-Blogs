@@ -1,0 +1,42 @@
+{
+  "id": "e0ce349c4273ab43f9d4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-cursor",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/brand-stories-api/"
+  ],
+  "sitemap_lastmod": "2026-11-03T21:27:18.711Z",
+  "title": "GPT‑5: Cursor",
+  "published_at": "2025-08-07",
+  "last_attempt_at": "2026-11-13T05:16:05+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/e0ce349c4273ab43f9d4",
+  "feed_published_at": "2025-08-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-cursor",
+  "description": "Learn how Cursor uses GPT-5.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-08-07",
+  "content_hash": "813b84f71454acd83ffcb4f6062735e1a02481d1a6e7f2cfbb43fdf3d5425de7",
+  "word_count": 51,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-cursor",
+  "last_checked_at": "2026-11-13T05:16:09+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:09+00:00",
+  "content_updated_at": "2026-11-13T05:16:09+00:00"
+}

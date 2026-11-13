@@ -1,0 +1,27 @@
+# Robust adversarial inputs
+
+Source: https://openai.com/index/robust-adversarial-inputs
+
+![Robust Adversarial Inputs](https://images.ctfassets.net/kftzwdyauwt9/b1e44c6c-795c-4d1d-767b1d664b28/196e786ab486c0dca0860dda283118a8/image-68.webp?w=3840&q=90&fm=webp)
+
+We’ve created images that reliably fool neural network classifiers when viewed from varied scales and perspectives. This challenges a claim from last week that self-driving cars would be hard to trick maliciously since they capture images from multiple scales, angles, perspectives, and the like.
+
+Out-of-the-box [adversarial examples(opens in a new window)](https://blog.openai.com/adversarial-example-research/) do fail under image transformations. Below, we show the same cat picture, adversarially perturbed to be incorrectly classified as a desktop computer by [Inception v3(opens in a new window)](https://arxiv.org/abs/1512.00567) trained on [ImageNet(opens in a new window)](http://www.image-net.org/). A zoom of as little as 1.002 causes the classification probability for the correct label tabby cat to override the adversarial label `desktop computer`.
+
+However, we’d suspected that active effort could produce a robust adversarial example, as adversarial examples have been shown to [transfer(opens in a new window)](https://arxiv.org/pdf/1607.02533.pdf) to the physical world.
+
+Adversarial examples can be created using an optimization method called projected gradient descent to find small perturbations to the image that arbitrarily fool the classifier.
+
+Instead of optimizing for finding an input that’s adversarial from a single viewpoint, we optimize over a large [ensemble(opens in a new window)](https://people.eecs.berkeley.edu/~liuchang/paper/transferability_iclr_2017.pdf) of stochastic classifiers that randomly rescale the input before classifying it. Optimizing against such an ensemble produces robust adversarial examples that are scale-invariant.
+
+Even when we restrict ourselves to only modifying pixels corresponding to the cat, we can create a single perturbed image that is simultaneously adversarial at all desired scales.
+
+By adding random rotations, translations, scales, noise, and mean shifts to our training perturbations, the same technique produces a single input that remains adversarial under any of these transformations.
+
+Our transformations are sampled randomly at test time, demonstrating that our example is invariant to the whole distribution of transformations.
+
+## Author
+
+## Related articles
+
+[View all](https://openai.com/news/)

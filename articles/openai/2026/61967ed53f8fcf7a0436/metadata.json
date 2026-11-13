@@ -1,0 +1,46 @@
+{
+  "id": "61967ed53f8fcf7a0436",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/pvh-future-of-fashion",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T04:41:27.311Z",
+  "title": "PVH reimagines the future of fashion with OpenAI",
+  "published_at": "2026-01-27",
+  "last_attempt_at": "2026-11-13T05:07:42+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/pvh-future-of-fashion",
+  "description": "PVH Corp., parent company of Calvin Klein and Tommy Hilfiger, is adopting ChatGPT Enterprise to bring AI into fashion design, supply chain, and consumer engagement.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7df4ffc8d3d02425c0877493dfc12eee6459767f8bb1faf6635da5a38b1bebc1",
+  "word_count": 576,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/pvh-future-of-fashion",
+  "last_checked_at": "2026-11-13T05:07:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:45+00:00",
+  "content_updated_at": "2026-11-13T05:07:45+00:00",
+  "path": "articles/openai/2026/61967ed53f8fcf7a0436",
+  "feed_published_at": "2026-01-27"
+}

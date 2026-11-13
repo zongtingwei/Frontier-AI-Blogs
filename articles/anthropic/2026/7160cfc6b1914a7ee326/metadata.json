@@ -1,0 +1,54 @@
+{
+  "id": "7160cfc6b1914a7ee326",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:21.000Z",
+  "title": "Measuring tactical intelligence targeting and conventional weapons capabilities of AI models",
+  "last_attempt_at": "2026-11-13T05:08:20+00:00",
+  "published_at": "2026-09-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
+  "description": "Anthropic’s Frontier Red Team developed new evaluations to measure AI capabilities in tactical intelligence targeting and conventional weapons development.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2307.05845",
+    "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Joint_Staff/21-F-0520_JP_3-60_9-28-2018.pdf#page=25"
+  ],
+  "language": "en",
+  "content_hash": "8f80ad38886b0706a713556bc5f04f2a373fe00aee84887bf4df9e8569a14ba0",
+  "word_count": 6119,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
+  "last_checked_at": "2026-11-13T05:08:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:21+00:00",
+  "content_updated_at": "2026-11-13T05:08:21+00:00",
+  "path": "articles/anthropic/2026/7160cfc6b1914a7ee326"
+}

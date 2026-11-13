@@ -1,0 +1,58 @@
+{
+  "id": "b3951aad48c9c2d6f497",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-prism",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:17.136Z",
+  "title": "Introducing Prism",
+  "published_at": "2026-01-27",
+  "last_attempt_at": "2026-11-13T05:10:52+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-prism",
+  "description": "Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "bd0ebbc831da1e034d7f3e4b493b0c7e7faf7dc222f2e0d9d568a5dafd07cf81",
+  "word_count": 821,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "wet-lab",
+      "molecular"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-prism",
+  "last_checked_at": "2026-11-13T05:10:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:54+00:00",
+  "content_updated_at": "2026-11-13T05:10:54+00:00",
+  "path": "articles/openai/2026/b3951aad48c9c2d6f497",
+  "feed_published_at": "2026-01-27"
+}

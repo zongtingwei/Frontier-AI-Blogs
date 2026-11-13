@@ -1,0 +1,49 @@
+{
+  "id": "39cad894cdd240fbe2db",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/att-legal",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:50:10.628Z",
+  "title": "How AT&T is rethinking in-house legal work with OpenAI",
+  "published_at": "2026-10-21",
+  "last_attempt_at": "2026-11-13T05:06:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/att-legal",
+  "description": "AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "78f40ae6be19e5938523e0ea69a07ced04f4411c70981f75aaf3670391cf6acc",
+  "word_count": 393,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/att-legal",
+  "last_checked_at": "2026-11-13T05:06:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:08+00:00",
+  "content_updated_at": "2026-11-13T05:06:08+00:00",
+  "path": "articles/openai/2026/39cad894cdd240fbe2db",
+  "feed_published_at": "2026-10-21"
+}

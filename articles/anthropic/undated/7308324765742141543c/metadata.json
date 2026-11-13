@@ -1,0 +1,46 @@
+{
+  "id": "7308324765742141543c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/atlassian",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:24+00:00",
+  "title": "How Atlassian builds AI agents teams can trust with Claude and Google Cloud",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/atlassian",
+  "description": "Atlassian runs 5 million+ AI agents in customer workflows each month. Read the case study to see how they build on the Claude Platform with Google Cloud. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "d7a05254425f6de6be063a79366467c9583c789ca4e9b04c9264ef485351c59c",
+  "word_count": 1359,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/atlassian",
+  "last_checked_at": "2026-11-13T05:08:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:25+00:00",
+  "content_updated_at": "2026-11-13T05:08:25+00:00",
+  "path": "articles/anthropic/undated/7308324765742141543c"
+}

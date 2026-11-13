@@ -1,0 +1,52 @@
+{
+  "id": "a097ef0d441a7216b7cd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-6-for-everyone",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:33.480Z",
+  "title": "GPT‑6 and Intelligent UI for everyone",
+  "published_at": "2026-10-07",
+  "last_attempt_at": "2026-11-13T05:10:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-6-for-everyone",
+  "description": "GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "2009df9d8527e9c8dcd498466abd417626bebf7187a55d5e70f9ab478acb11a4",
+  "word_count": 1135,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "alignment",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-6-for-everyone",
+  "last_checked_at": "2026-11-13T05:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:12+00:00",
+  "content_updated_at": "2026-11-13T05:10:12+00:00",
+  "path": "articles/openai/2026/a097ef0d441a7216b7cd",
+  "feed_published_at": "2026-10-07"
+}

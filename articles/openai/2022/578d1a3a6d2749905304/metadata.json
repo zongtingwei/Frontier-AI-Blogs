@@ -1,0 +1,39 @@
+{
+  "id": "578d1a3a6d2749905304",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dall-e-2-extending-creativity",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-06-12T04:04:59.831Z",
+  "title": "DALL·E 2: Extending creativity",
+  "published_at": "2022-07-14",
+  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dall-e-2-extending-creativity",
+  "description": "As part of our DALL·E 2 research preview, more than 3,000 artists from more than 118 countries have incorporated DALL·E into their creative workflows. The artists in our early access group have helped us discover new uses for DALL·E and have served as key voices as we’ve made decisions about DALL·E’s features.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "80515ad7078efa0d6d6b1891187360747c45689bd42a0650484ba5e2fd9b8415",
+  "word_count": 1087,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dall-e-2-extending-creativity",
+  "last_checked_at": "2026-11-13T05:07:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:19+00:00",
+  "content_updated_at": "2026-11-13T05:07:19+00:00",
+  "path": "articles/openai/2022/578d1a3a6d2749905304",
+  "feed_published_at": "2022-07-14"
+}

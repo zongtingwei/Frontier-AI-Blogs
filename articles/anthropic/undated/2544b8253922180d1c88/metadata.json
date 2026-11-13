@@ -1,0 +1,53 @@
+{
+  "id": "2544b8253922180d1c88",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/april-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates - April 2025",
+  "last_attempt_at": "2026-11-13T05:05:10+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/april-update/index.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2402.01702",
+    "https://github.com/TransformerLensOrg/TransformerLens",
+    "https://github.com/TransluceAI/",
+    "https://github.com/ndif-team/nnsight"
+  ],
+  "language": "en",
+  "content_hash": "5bfb5a32bf04a65306bfd1b56aef4b704e1e982f65623bade3d7ec6b03db0d30",
+  "word_count": 3692,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/april-update/index.html",
+  "last_checked_at": "2026-11-13T05:05:11+00:00",
+  "last_error": null,
+  "etag": "W/\"28ac97ad8f7a58a09673f9baa0aa3ef5\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:40 GMT",
+  "first_archived_at": "2026-11-13T05:05:11+00:00",
+  "content_updated_at": "2026-11-13T05:05:11+00:00",
+  "path": "articles/anthropic/undated/2544b8253922180d1c88",
+  "feed_updated_at": "2025-04-29T00:00:00+00:00"
+}

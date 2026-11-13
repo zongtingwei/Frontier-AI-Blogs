@@ -1,0 +1,39 @@
+{
+  "id": "cde859f5c947a2b8f6e7",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/tino-cuellar",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:37.000Z",
+  "last_attempt_at": "2026-11-13T05:11:53+00:00",
+  "title": "Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer",
+  "published_at": "2026-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/tino-cuellar",
+  "description": "Former California Supreme Court Justice Tino Cuéllar joins Anthropic to lead policy, international engagement, and government relations worldwide.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "f9c7ac0e95dcf3aee06e7eecf54ddda94e443c0adce3eb0267efff20fa14e82c",
+  "word_count": 550,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/tino-cuellar",
+  "last_checked_at": "2026-11-13T05:11:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:55+00:00",
+  "content_updated_at": "2026-11-13T05:11:55+00:00",
+  "path": "articles/anthropic/2026/cde859f5c947a2b8f6e7"
+}

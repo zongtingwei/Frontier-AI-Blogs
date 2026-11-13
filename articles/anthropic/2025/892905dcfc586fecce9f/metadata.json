@@ -1,0 +1,46 @@
+{
+  "id": "892905dcfc586fecce9f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/economic-futures-uk-europe",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
+  "last_attempt_at": "2026-11-13T05:09:15+00:00",
+  "title": "Launching the Anthropic Economic Futures Programme in the UK and Europe",
+  "published_at": "2025-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/economic-futures-uk-europe",
+  "description": "Anthropic's support for economic research on AI's impact comes to the UK and Europe.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "8328ff05c927458c13c8f1d51249856038a5ba6f3b84898a80e08a207a163123",
+  "word_count": 749,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/economic-futures-uk-europe",
+  "last_checked_at": "2026-11-13T05:09:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:16+00:00",
+  "content_updated_at": "2026-11-13T05:09:16+00:00",
+  "path": "articles/anthropic/2025/892905dcfc586fecce9f"
+}

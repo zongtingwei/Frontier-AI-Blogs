@@ -1,0 +1,58 @@
+{
+  "id": "e0a00b60e0154424fde4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-deep-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:52.914Z",
+  "title": "Introducing deep research",
+  "published_at": "2025-02-02",
+  "last_attempt_at": "2026-11-13T05:12:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-deep-research",
+  "description": "An agent that uses reasoning to synthesize large amounts of online information and complete multi-step research tasks for you. Available to Pro users today, Plus and Team next. \n\n",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://github.com/openai",
+    "https://huggingface.co/spaces/gaia-benchmark/leaderboard"
+  ],
+  "language": "en-US",
+  "content_hash": "a55c0ac583fdb978f274e8990debbc0a04b307a32c4a4cd32f53e8010975d1bf",
+  "word_count": 2088,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "reinforcement learning",
+      "agent",
+      "benchmark",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "enterprise",
+      "knowledge work",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-deep-research",
+  "last_checked_at": "2026-11-13T05:12:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:41+00:00",
+  "content_updated_at": "2026-11-13T05:12:41+00:00",
+  "path": "articles/openai/2025/e0a00b60e0154424fde4",
+  "feed_published_at": "2025-02-02"
+}

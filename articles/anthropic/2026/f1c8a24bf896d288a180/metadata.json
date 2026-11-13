@@ -1,0 +1,54 @@
+{
+  "id": "f1c8a24bf896d288a180",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "title": "How Anthropic secures its AI-native software development lifecycle",
+  "published_at": "2026-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+  "description": "Anthropic Deputy CISO Jason Clinton details how the Security Engineering team secures an AI-native SDLC where AI authors 80% of merged code.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jason Clinton",
+      "jobTitle": "Deputy CISO @ Anthropic"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "7271f2a0f6d6abc82203138fb0e42cc6bdba33685034df21d4b1bb619fddc8da",
+  "word_count": 2872,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+  "last_checked_at": "2026-11-13T05:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:23+00:00",
+  "content_updated_at": "2026-11-13T05:13:23+00:00",
+  "path": "articles/anthropic/2026/f1c8a24bf896d288a180"
+}

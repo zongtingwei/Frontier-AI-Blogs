@@ -1,0 +1,46 @@
+{
+  "id": "dbc4cdcd6b0aad550af9",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:51.600Z",
+  "title": "Bringing ChatGPT to GenAI.mil",
+  "published_at": "2026-02-09",
+  "last_attempt_at": "2026-11-13T05:12:20+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
+  "description": "OpenAI for Government announces the deployment of a custom ChatGPT on GenAI.mil, bringing secure, safety-forward AI to U.S. defense teams.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "554f530aadecc319428dcb88b3f700dcd5826079427bd76e8c2130b164f405a7",
+  "word_count": 410,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
+  "last_checked_at": "2026-11-13T05:12:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:24+00:00",
+  "content_updated_at": "2026-11-13T05:12:24+00:00",
+  "path": "articles/openai/2026/dbc4cdcd6b0aad550af9",
+  "feed_published_at": "2026-02-09"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7a7213b68631e1d3fcae",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/chatgpt-agent-system-card",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-08T12:38:53.127Z",
+  "title": "ChatGPT agent System Card",
+  "published_at": "2025-07-17",
+  "last_attempt_at": "2026-11-13T05:08:40+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/chatgpt-agent-system-card",
+  "description": "ChatGPT agent System Card: OpenAI’s agentic model unites research, browser automation, and code tools with safeguards under the Preparedness Framework.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "7dfe134d6f48a5f533bb04f4de5301ac31bb6f40496abd6733aaa864951d247f",
+  "word_count": 196,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/chatgpt-agent-system-card",
+  "last_checked_at": "2026-11-13T05:08:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:42+00:00",
+  "content_updated_at": "2026-11-13T05:08:42+00:00",
+  "path": "articles/openai/2025/7a7213b68631e1d3fcae",
+  "feed_published_at": "2025-07-17"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "da2626b07e4771f55d9f",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:45:57.000Z",
+  "last_attempt_at": "2026-11-13T05:12:17+00:00",
+  "title": "Lawrence Livermore National Laboratory expands Claude for Enterprise use to empower scientists and researchers",
+  "published_at": "2025-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
+  "description": "Lawrence Livermore National Laboratory expands Claude for Enterprise access to 10,000 scientists, accelerating energy and national security research.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "af0023a22c0826fbadcc7cd9298fc68f9164a8cfa2d4b99023b87b4a09f9a8c3",
+  "word_count": 595,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
+  "last_checked_at": "2026-11-13T05:12:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:18+00:00",
+  "content_updated_at": "2026-11-13T05:12:18+00:00",
+  "path": "articles/anthropic/2025/da2626b07e4771f55d9f"
+}

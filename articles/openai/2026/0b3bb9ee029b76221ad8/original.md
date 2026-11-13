@@ -1,0 +1,58 @@
+# Learn ChatGPT workflows for sales teams
+
+Source: https://openai.com/academy/sales
+
+# Learn ChatGPT workflows for sales teams
+
+Learn how sales teams use ChatGPT to research accounts, prepare meetings, draft follow-ups, manage deals, and organize sales work.
+
+ChatGPT helps sales teams move faster through the parts of selling that often slow them down—research, prep, follow-up, and deal coordination. It turns messy inputs like account notes, call takeaways, and CRM data into clear outputs such as briefs, emails, and plans.
+
+The result is more time for customer conversations and more consistency across outreach, discovery, and deal execution.
+
+- **Speeds up account and meeting prep without missing the basics.** Before a call, reps often pull context from multiple sources. ChatGPT can research accounts, synthesize internal context, highlight gaps, and produce a clear prep brief and follow-up plan.
+- **Makes outreach and follow-up more consistent—and easier to personalize.** Good sales writing is specific, concise, and relevant. ChatGPT can draft first-pass emails, call recaps, and next-step messages tailored to the account, while keeping tone and structure consistent across the team.
+- **Helps keep deals coordinated internally.** Deals often slow down due to unclear ownership or next steps. ChatGPT can turn updates into action plans, decision logs, and stakeholder-ready summaries to keep teams aligned.
+
+| **Area** | **Common sales scenarios** | **What ChatGPT produces** | 
+|---|---|---|
+| Prospecting and account research | Research accounts, map stakeholders, and analyze industries. | Account briefs, stakeholder hypotheses, discovery angles, tailored POVs. | 
+| Discovery and qualification | Plan discovery, clarify use cases, and define success criteria. | Discovery guides, qualification summaries, risk flags, and next-step recommendations. | 
+| Meeting prep and debrief | Prepare for calls with pre-reads and agendas, clean up notes, and draft follow-ups. | Meeting briefs, agenda drafts, call summaries, action items, and follow-up emails. | 
+| Outreach sequences | Personalize emails, LinkedIn messages, multi-touch sequences. | Email variants, call scripts, sequence drafts, subject lines, and objection-handling snippets. | 
+| Proposals and business cases | Frame value, structure ROI, and package deals. | Proposal outlines, business case drafts, ROI model structure, and executive summaries. | 
+| Deal management | Track deals, coordinate stakeholders, and manage next steps. | Mutual action plans, close plans, deal reviews, and next-best actions. | 
+| Objections and enablement | Handle security questions, pricing pushback, and competitive claims. | Talk tracks, FAQ responses, and positioning notes. | 
+| RFPs and questionnaires | Draft and review structured responses, consistency checks, redlines support. | Draft responses, gap lists, clarification questions, and response libraries. | 
+
+ChatGPT is most valuable for sales teams when it reduces the constant context-switching that comes with managing deals, accounts, follow-ups, and internal coordination. It helps reps get to a strong starting point faster—whether they’re preparing for a customer meeting, drafting a recap, shaping outreach, or pulling together account context for an executive review.
+
+The best results come when sellers bring real context, such as call notes, deal stage, stakeholder details, or account history, and use ChatGPT to sharpen their thinking rather than replace it. Used this way, it reduces time spent on blank-page work and frees up more time for the parts of selling that require judgment, relationships, and momentum.
+
+| **Feature**  | **How sales teams use it** | 
+|---|---|
+| [**Projects**](https://openai.com/academy/projects/): Keep multi-step work organized over time. | Run a strategic deal room with account history, stakeholder notes, call prep, and next steps all in one place. Keep a territory planning workspace with target accounts, priorities, white space, and action plans. Organize a pursuit from discovery through proposal by keeping drafts, meeting notes, and internal prep together. Create a shared workspace for cross-functional deal support with sales, solutions, and success. | 
+| [**Skills**](https://openai.com/academy/skills/): Standardize work you do repeatedly. | Generate a clean customer follow-up from raw meeting notes or transcript excerpts. Turn account research into a short briefing with key priorities, business context, and likely opportunities. Pull out objections, buying signals, and competitor mentions from call transcripts. Convert messy notes into structured CRM updates with actions, owners, and next steps. | 
+| [**Data analysis**](https://openai.com/academy/data-analysis/): Spot patterns, surface risks early, and turn spreadsheets or raw data into decisions. | Review pipeline patterns to understand where deals tend to slow down or drop off. Compare win and loss trends by segment, industry, or sales motion. Analyze product usage or adoption signals to support renewals and expansion conversations. Look across team activity and conversion data to spot what top performers are doing differently. | 
+| [**Image generation**](https://openai.com/academy/image-generation/): Create and refine visual content to make materials more engaging. | Create simple visuals for account plans, internal strategy reviews, or customer presentations. Mock up diagrams that explain a customer workflow, pain point, or solution concept. Generate polished graphics for sales kickoff, team enablement, or internal communications. Create lightweight visual concepts for one-pagers, proposal materials, or executive briefings. | 
+
+For sales leaders, value shows up in execution quality and team throughput—not just usage.
+
+Look for signals like:
+
+- Faster prep for customer meetings
+- More consistent follow-ups
+- Higher-quality CRM updates
+- Less delay between deal steps
+
+Over time, impact shows up in stronger management visibility into deals, more consistent execution, and more time spent selling.
+
+The clearest outcomes are improved stage conversion, shorter deal cycles, faster ramp for new reps, and more consistent performance across the team.
+
+For related tools and guidance, explore [ChatGPT solutions for sales teams](https://openai.com/business/solutions/sales/).
+
+## Continue learning with OpenAI Academy
+
+## Keep reading
+
+[View all](https://openai.com/news/)

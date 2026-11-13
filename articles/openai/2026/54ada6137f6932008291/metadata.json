@@ -1,0 +1,45 @@
+{
+  "id": "54ada6137f6932008291",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:02:46.700Z",
+  "title": "Retiring GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini in ChatGPT",
+  "published_at": "2026-01-29",
+  "last_attempt_at": "2026-11-13T05:07:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+  "description": "On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "486bfab6e4fa30016730be2d51e07b1ca95a0cc84fbe7923979e93dd2b186408",
+  "word_count": 382,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+  "last_checked_at": "2026-11-13T05:07:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:09+00:00",
+  "content_updated_at": "2026-11-13T05:07:09+00:00",
+  "path": "articles/openai/2026/54ada6137f6932008291",
+  "feed_published_at": "2026-01-29"
+}

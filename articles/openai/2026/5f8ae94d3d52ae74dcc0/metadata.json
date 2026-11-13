@@ -1,0 +1,55 @@
+{
+  "id": "5f8ae94d3d52ae74dcc0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/hp-frontier-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T11:39:35.952Z",
+  "title": "HP Inc. launches Frontier strategic partnership with OpenAI",
+  "published_at": "2026-06-28",
+  "last_attempt_at": "2026-11-13T05:17:42+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/5f8ae94d3d52ae74dcc0",
+  "feed_published_at": "2026-06-28",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/hp-frontier-partnership",
+  "description": "HP Inc. scales its OpenAI Frontier partnership to deploy AI across customer experiences, software development, and enterprise operations.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-06-28",
+  "content_hash": "00d0a763f5db95c297d017abce3a1c6dae8c4f1f1c2a77441941fd2a563d27e8",
+  "word_count": 825,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "workflow",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/hp-frontier-partnership",
+  "last_checked_at": "2026-11-13T05:17:45+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:45+00:00",
+  "content_updated_at": "2026-11-13T05:17:45+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "0dba0c3d7be35ac47490",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15T00:00:22.000Z",
+  "last_attempt_at": "2026-11-13T05:04:13+00:00",
+  "title": "Introducing Claude Design by Anthropic Labs",
+  "published_at": "2026-04-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+  "description": "Claude Design lets you collaborate with Claude to create polished visual work like designs, prototypes, slides, and one-pagers.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "12f9a872fd8c803698a579f37c645c58730209599e9f915cb251ca97f1f2ec9b",
+  "word_count": 645,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+  "last_checked_at": "2026-11-13T05:04:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:14+00:00",
+  "content_updated_at": "2026-11-13T05:04:14+00:00",
+  "path": "articles/anthropic/2026/0dba0c3d7be35ac47490"
+}

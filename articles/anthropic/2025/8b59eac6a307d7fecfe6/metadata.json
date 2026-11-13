@@ -1,0 +1,48 @@
+{
+  "id": "8b59eac6a307d7fecfe6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:22+00:00",
+  "title": "How Brex improves code quality and productivity with Claude Code",
+  "published_at": "2025-10-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code",
+  "description": "Learn how Claude Code breaks down barriers between technical and non-technical teams by making programming easier and more accessible.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "c5e95d04382c4f23e9e031c10afac42e9e8f6036efb935e19744bed0673b170d",
+  "word_count": 1181,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "meeting",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code",
+  "last_checked_at": "2026-11-13T05:09:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:23+00:00",
+  "content_updated_at": "2026-11-13T05:09:23+00:00",
+  "path": "articles/anthropic/2025/8b59eac6a307d7fecfe6"
+}

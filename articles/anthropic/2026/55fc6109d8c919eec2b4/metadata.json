@@ -1,0 +1,43 @@
+{
+  "id": "55fc6109d8c919eec2b4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/deploying-claude-across-the-legal-industry",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:11+00:00",
+  "title": "Deploying Claude across the legal industry",
+  "published_at": "2026-05-15",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/deploying-claude-across-the-legal-industry",
+  "description": "A practical guide to using Claude for legal professionals, covering Claude products, connectors, practice-area plugins, and a three-phase adoption roadmap.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/8760406541b11775218ab0a55754cdac5429ea5b.pdf"
+  ],
+  "language": "en",
+  "content_hash": "4e7b6d471a34257c5a263c6cdb46fb0d431e40d6d671a0c8c1ddf297d8cbee17",
+  "word_count": 354,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "powerpoint"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/deploying-claude-across-the-legal-industry",
+  "last_checked_at": "2026-11-13T05:07:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:12+00:00",
+  "content_updated_at": "2026-11-13T05:07:12+00:00",
+  "path": "articles/anthropic/2026/55fc6109d8c919eec2b4"
+}

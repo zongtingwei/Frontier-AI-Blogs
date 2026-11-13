@@ -1,0 +1,52 @@
+{
+  "id": "dd73139d2e3dcd4c1e4b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/academy-courses-applying-ai-at-work",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/ai-adoption/"
+  ],
+  "sitemap_lastmod": "2026-07-15T19:40:48.468Z",
+  "title": "New OpenAI Academy courses for the next era of work",
+  "published_at": "2026-06-12",
+  "last_attempt_at": "2026-11-13T05:12:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/academy-courses-applying-ai-at-work",
+  "description": "OpenAI introduces three Academy courses that help people build practical AI skills, create repeatable workflows, and apply agents in everyday work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9ff1dc30abaefa3bccea94a9385274847fde09590e2595d1f829eb90a0df425a",
+  "word_count": 712,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/academy-courses-applying-ai-at-work",
+  "last_checked_at": "2026-11-13T05:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:29+00:00",
+  "content_updated_at": "2026-11-13T05:12:29+00:00",
+  "path": "articles/openai/2026/dd73139d2e3dcd4c1e4b",
+  "feed_published_at": "2026-06-12"
+}

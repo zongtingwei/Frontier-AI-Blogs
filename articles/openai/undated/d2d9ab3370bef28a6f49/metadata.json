@@ -1,0 +1,39 @@
+{
+  "id": "d2d9ab3370bef28a6f49",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/conclusion/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:12:01.003Z",
+  "last_attempt_at": "2026-11-13T05:16:01+00:00",
+  "title": "GPT‑4o System Card External Testers Acknowledgements",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "de446e539ce5d8e5163804b00519b0ea9860146223e2b2641c71647f6c8feafe",
+  "word_count": 262,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements",
+  "last_checked_at": "2026-11-13T05:16:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:05+00:00",
+  "content_updated_at": "2026-11-13T05:16:05+00:00",
+  "path": "articles/openai/undated/d2d9ab3370bef28a6f49"
+}

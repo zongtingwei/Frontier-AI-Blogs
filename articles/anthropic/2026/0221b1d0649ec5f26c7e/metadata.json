@@ -1,0 +1,51 @@
+{
+  "id": "0221b1d0649ec5f26c7e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/canadian-ai-research",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T05:17:50.000Z",
+  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "title": "Anthropic commits $10 million to Canadian AI research",
+  "published_at": "2026-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/canadian-ai-research",
+  "description": "Anthropic is committing $10M to Canadian research institutions to fund the next generation of AI research.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "9d9af7231a138e21e7f5642c4f14a42f26ce7a1afa518899b0d91bc14eba56ed",
+  "word_count": 2742,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "agent"
+    ],
+    "life-sciences": [
+      "biomedical",
+      "clinical"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/canadian-ai-research",
+  "last_checked_at": "2026-11-13T05:03:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:03:42+00:00",
+  "content_updated_at": "2026-11-13T05:03:42+00:00",
+  "path": "articles/anthropic/2026/0221b1d0649ec5f26c7e"
+}

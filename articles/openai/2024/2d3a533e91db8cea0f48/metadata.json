@@ -1,0 +1,52 @@
+{
+  "id": "2d3a533e91db8cea0f48",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/hello-gpt-4o",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/milestone/"
+  ],
+  "sitemap_lastmod": "2026-11-05T10:11:57.873Z",
+  "title": "Hello GPT‑4o",
+  "published_at": "2024-05-13",
+  "last_attempt_at": "2026-11-13T05:05:29+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/hello-gpt-4o",
+  "description": "We’re announcing GPT-4 Omni, our new flagship model which can reason across audio, vision, and text in real time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "ceb01ee9d9a8340e5af1e1f335249c80907d298c85478af9daae566817b21f77",
+  "word_count": 1638,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model",
+      "reasoning",
+      "post-training"
+    ],
+    "productivity": [
+      "meeting",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/hello-gpt-4o",
+  "last_checked_at": "2026-11-13T05:05:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:32+00:00",
+  "content_updated_at": "2026-11-13T05:05:32+00:00",
+  "path": "articles/openai/2024/2d3a533e91db8cea0f48",
+  "feed_published_at": "2024-05-13"
+}

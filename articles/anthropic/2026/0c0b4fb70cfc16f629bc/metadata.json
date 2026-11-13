@@ -1,0 +1,41 @@
+{
+  "id": "0c0b4fb70cfc16f629bc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:09+00:00",
+  "title": "Claude Duet Safety, Privacy, and Security",
+  "published_at": "2026-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+  "description": "These are the protections we built into Claude Duet for working across your accounts and acting on your behalf. ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "9084609fc4df2959a3c18417c146c06d46cf60620540f50443bccba5da3214e0",
+  "word_count": 1963,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:10+00:00",
+  "content_updated_at": "2026-11-13T05:04:10+00:00",
+  "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "aa20936fd48bfae04c1a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/guides/claude-for-the-legal-industry",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "title": "Claude for the legal industry",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/guides/claude-for-the-legal-industry",
+  "description": "How legal teams and law firms deploy Claude - chat, Cowork, Microsoft 365, plugins, and agents - with real workflows and an adoption roadmap.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/8760406541b11775218ab0a55754cdac5429ea5b.pdf?dl="
+  ],
+  "language": "en",
+  "content_hash": "b8ba40bd234b2c9e991b667798a2f355f244f937d98eff3d5603c7e5dcdaad80",
+  "word_count": 103,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/guides/claude-for-the-legal-industry",
+  "last_checked_at": "2026-11-13T05:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:30+00:00",
+  "content_updated_at": "2026-11-13T05:10:30+00:00",
+  "path": "articles/anthropic/undated/aa20936fd48bfae04c1a"
+}

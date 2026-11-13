@@ -1,0 +1,45 @@
+{
+  "id": "3da06b55f73b9af36f02",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/sycophancy-in-gpt-4o",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:09:09.432Z",
+  "title": "Sycophancy in GPT‑4o: what happened and what we’re doing about it",
+  "published_at": "2025-04-29",
+  "last_attempt_at": "2026-11-13T05:06:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/sycophancy-in-gpt-4o",
+  "description": "We have rolled back last week’s GPT‑4o update in ChatGPT so people are now using an earlier version with more balanced behavior. The update we removed was overly flattering or agreeable—often described as sycophantic.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3e5c32ba0b054a49f4710bfde78957e2631627251586aa29ff3b8d035a47e000",
+  "word_count": 553,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/sycophancy-in-gpt-4o",
+  "last_checked_at": "2026-11-13T05:06:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:17+00:00",
+  "content_updated_at": "2026-11-13T05:06:17+00:00",
+  "path": "articles/openai/2025/3da06b55f73b9af36f02",
+  "feed_published_at": "2025-04-29"
+}

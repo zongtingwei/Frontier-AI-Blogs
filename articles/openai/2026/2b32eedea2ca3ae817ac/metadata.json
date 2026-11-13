@@ -1,0 +1,53 @@
+{
+  "id": "2b32eedea2ca3ae817ac",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/working-with-files",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-05T06:57:55.774Z",
+  "title": "Working with files in ChatGPT",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:40+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/2b32eedea2ca3ae817ac",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/working-with-files",
+  "description": "Learn practical ways to work with files in ChatGPT, from finding information to organizing, transforming, and using documents in workflows.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "956c481c87ae7943417e90da2bb5c803d672b0a6c559c19281289cde698bb891",
+  "word_count": 362,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/working-with-files",
+  "last_checked_at": "2026-11-13T05:17:43+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:43+00:00",
+  "content_updated_at": "2026-11-13T05:17:43+00:00"
+}

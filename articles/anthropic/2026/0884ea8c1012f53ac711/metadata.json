@@ -1,0 +1,55 @@
+{
+  "id": "0884ea8c1012f53ac711",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:00+00:00",
+  "title": "Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions",
+  "published_at": "2026-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+  "description": "How Anthropic's data team uses Claude Tag for self-service data analytics with the same governed definitions analysts use. ",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Clement Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Lily Zhao"
+    }
+  ],
+  "resources": [],
+  "language": "en",
+  "content_hash": "f1d16b15556974bb5075e181b3fa4bc2a8c630bea26d3aa3732cd0468cea792f",
+  "word_count": 2401,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+  "last_checked_at": "2026-11-13T05:04:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:01+00:00",
+  "content_updated_at": "2026-11-13T05:04:01+00:00",
+  "path": "articles/anthropic/2026/0884ea8c1012f53ac711"
+}

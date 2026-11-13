@@ -1,0 +1,43 @@
+{
+  "id": "e2f2677a18ef84d35d16",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/preparing-for-malicious-uses-of-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-19T06:54:39.451Z",
+  "title": "Preparing for malicious uses of AI",
+  "published_at": "2018-02-20",
+  "last_attempt_at": "2026-11-13T05:16:06+00:00",
+  "last_error": null,
+  "path": "articles/openai/2018/e2f2677a18ef84d35d16",
+  "feed_published_at": "2018-02-20",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/preparing-for-malicious-uses-of-ai",
+  "description": "We’ve co-authored a paper that forecasts how malicious actors could misuse AI technology, and potential ways we can prevent and mitigate these threats. This paper is the outcome of almost a year of sustained work with our colleagues at the Future of Humanity Institute, the Centre for the Study of Existential Risk, the Center for a New American Security, the Electronic Frontier Foundation, and others.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1802.07228",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2018-02-20",
+  "content_hash": "b4bc55f6e81e49c7a133ec16289cdc7e0a21c7f39856c4736303a267547b830a",
+  "word_count": 556,
+  "tags": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/preparing-for-malicious-uses-of-ai",
+  "last_checked_at": "2026-11-13T05:16:10+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:10+00:00",
+  "content_updated_at": "2026-11-13T05:16:10+00:00"
+}

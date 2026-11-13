@@ -1,0 +1,48 @@
+{
+  "id": "aeeaa986e159187e406c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:40+00:00",
+  "title": "How ABC Legal turned every employee into a builder with Claude Managed Agents",
+  "published_at": "2026-08-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
+  "description": "ABC Legal transformed their organization’s AI adoption from scattered experiments to a governed fleet of specialized agents with Claude from Anthropic.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "431526b3d568f986f13f5e3bfff6639c797027a55c2cfc9e5cc623755c479a0f",
+  "word_count": 2477,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
+  "last_checked_at": "2026-11-13T05:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "path": "articles/anthropic/2026/aeeaa986e159187e406c"
+}

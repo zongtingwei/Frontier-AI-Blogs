@@ -1,0 +1,56 @@
+{
+  "id": "cf4ec1d6c75215f16de6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/edu-for-countries",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-10T08:37:50.168Z",
+  "title": "Introducing OpenAI’s Education for Countries",
+  "published_at": "2026-01-21",
+  "last_attempt_at": "2026-11-13T05:11:56+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/edu-for-countries",
+  "description": "Edu for Countries is a new OpenAI initiative helping governments use AI to modernize education systems and build future-ready workforces.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf?utm_source=chatgpt.com"
+  ],
+  "language": "en-US",
+  "content_hash": "8c53ef4c930dc114bc6f5773b21a0ec02f733b45ad9e5b0c1db5dafddf792610",
+  "word_count": 752,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "productivity",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/edu-for-countries",
+  "last_checked_at": "2026-11-13T05:11:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:58+00:00",
+  "content_updated_at": "2026-11-13T05:11:58+00:00",
+  "path": "articles/openai/2026/cf4ec1d6c75215f16de6",
+  "feed_published_at": "2026-01-21"
+}

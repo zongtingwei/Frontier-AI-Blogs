@@ -1,0 +1,45 @@
+{
+  "id": "79440eebb342cda2f46f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:33.365Z",
+  "title": "Vijaye Raji to become CTO of Applications with acquisition of Statsig",
+  "published_at": "2025-09-02",
+  "last_attempt_at": "2026-11-13T05:08:37+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
+  "description": "Vijaye Raji will step into a new role as CTO of Applications, reporting to CEO of Applications, Fidji Simo, following the acquisition of Statsig.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f085db952189798a2d0cfea9150a3ddcf5039f1c2a867b303cfdc8632acfdcca",
+  "word_count": 517,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
+  "last_checked_at": "2026-11-13T05:08:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:39+00:00",
+  "content_updated_at": "2026-11-13T05:08:39+00:00",
+  "path": "articles/openai/2025/79440eebb342cda2f46f",
+  "feed_published_at": "2025-09-02"
+}

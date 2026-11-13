@@ -1,0 +1,39 @@
+{
+  "id": "9f40e902d71f7e22df26",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-30T20:53:50.598Z",
+  "title": "A landmark multi-year global partnership with News Corp",
+  "published_at": "2024-05-22",
+  "last_attempt_at": "2026-11-13T05:10:06+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+  "description": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism\n",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f3f820e3a836128172c7087d05453b98e089208c75cb329e9cf67c53bb4666da",
+  "word_count": 346,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+  "last_checked_at": "2026-11-13T05:10:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:07+00:00",
+  "content_updated_at": "2026-11-13T05:10:07+00:00",
+  "path": "articles/openai/2024/9f40e902d71f7e22df26",
+  "feed_published_at": "2024-05-22"
+}

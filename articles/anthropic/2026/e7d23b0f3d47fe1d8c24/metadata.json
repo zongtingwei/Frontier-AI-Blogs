@@ -1,0 +1,45 @@
+{
+  "id": "e7d23b0f3d47fe1d8c24",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/subagents-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:56+00:00",
+  "title": "How and when to use subagents in Claude Code",
+  "published_at": "2026-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/subagents-in-claude-code",
+  "description": "When to delegate research, parallelize tasks, or get a fresh review with Claude Code subagents—and when to stick with the main session.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "18479ae576f979dd5861065eb73d4c55202f96800113a6d0d080146232d65d0d",
+  "word_count": 2467,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/subagents-in-claude-code",
+  "last_checked_at": "2026-11-13T05:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:57+00:00",
+  "content_updated_at": "2026-11-13T05:12:57+00:00",
+  "path": "articles/anthropic/2026/e7d23b0f3d47fe1d8c24"
+}

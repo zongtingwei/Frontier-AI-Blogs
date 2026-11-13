@@ -1,0 +1,54 @@
+{
+  "id": "9c54a6bc752d5776d923",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/expanding-global-operations-to-india",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:37.000Z",
+  "last_attempt_at": "2026-11-13T05:10:00+00:00",
+  "title": "Expanding our global operations to India with our second Asia Pacific office",
+  "published_at": "2025-10-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/expanding-global-operations-to-india",
+  "description": "Anthropic will open a Bengaluru office in early 2026, its second APAC location, and improve Claude's support for major Indic languages.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "241b1b0329165cf2214193b5dadab591d288b943855440f6263109164dcab848",
+  "word_count": 525,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise",
+      "coding"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/expanding-global-operations-to-india",
+  "last_checked_at": "2026-11-13T05:10:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:00+00:00",
+  "content_updated_at": "2026-11-13T05:10:00+00:00",
+  "path": "articles/anthropic/2025/9c54a6bc752d5776d923"
+}

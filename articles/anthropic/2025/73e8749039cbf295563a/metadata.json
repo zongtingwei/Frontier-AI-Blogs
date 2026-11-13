@@ -1,0 +1,48 @@
+{
+  "id": "73e8749039cbf295563a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:08:25+00:00",
+  "title": "What are the key benefits of transitioning to agentic coding for software development?",
+  "published_at": "2025-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
+  "description": "Learn how agentic coding with Claude Code accelerates development timelines, simplifies onboarding, and helps teams ship better software faster.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0e8a461eac8c0393dcee0a4e9e00b797dbb17090f569893c58e0d758c7628ecd",
+  "word_count": 1708,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "workflow",
+      "enterprise",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
+  "last_checked_at": "2026-11-13T05:08:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:27+00:00",
+  "content_updated_at": "2026-11-13T05:08:27+00:00",
+  "path": "articles/anthropic/2025/73e8749039cbf295563a"
+}

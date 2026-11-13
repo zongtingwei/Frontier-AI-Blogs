@@ -1,0 +1,55 @@
+{
+  "id": "f3c86b7c7d650db1059e",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:21+00:00",
+  "url": "https://alignment.anthropic.com/2026/automated-em-search",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Automated Subtle Emergent Misalignment Research",
+  "last_attempt_at": "2026-11-13T05:16:43+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/automated-em-search",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+    "https://arxiv.org/abs/2311.07911",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2506.11613",
+    "https://arxiv.org/abs/2506.19823",
+    "https://arxiv.org/abs/2508.17511",
+    "https://arxiv.org/abs/2511.18397",
+    "https://arxiv.org/abs/2512.09742"
+  ],
+  "language": "en",
+  "content_hash": "030cf4b42fd3973c836001fa09d2244dc3aa52c6fbe86a905fbebc8ad4a3d6bc",
+  "word_count": 5365,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "interpretability",
+      "alignment",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://alignment.anthropic.com/2026/automated-em-search",
+  "last_checked_at": "2026-11-13T05:16:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:26+00:00",
+  "content_updated_at": "2026-11-13T05:13:26+00:00",
+  "path": "articles/anthropic/undated/f3c86b7c7d650db1059e",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

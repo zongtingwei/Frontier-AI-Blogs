@@ -1,0 +1,46 @@
+{
+  "id": "279ad923876ae125157f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/virgin-atlantic-oliver-byers",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:52:37.242Z",
+  "title": "How Virgin Atlantic uses AI to enhance every step of travel",
+  "published_at": "2025-12-08",
+  "last_attempt_at": "2026-11-13T05:05:15+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/virgin-atlantic-oliver-byers",
+  "description": "Virgin Atlantic CFO Oliver Byers shares how the airline is using AI to speed up development, improve decision-making, and elevate customer experience.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "f0fa4ecedf5384d6137e2a6433276fb2939645ec04fe758f1f3883a7a3353dc5",
+  "word_count": 1016,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/virgin-atlantic-oliver-byers",
+  "last_checked_at": "2026-11-13T05:05:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:18+00:00",
+  "content_updated_at": "2026-11-13T05:05:18+00:00",
+  "path": "articles/openai/2025/279ad923876ae125157f",
+  "feed_published_at": "2025-12-08"
+}

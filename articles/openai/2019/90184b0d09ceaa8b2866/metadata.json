@@ -1,0 +1,53 @@
+{
+  "id": "90184b0d09ceaa8b2866",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/testing-robustness",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-19T04:45:57.025Z",
+  "title": "Testing robustness against unforeseen adversaries",
+  "published_at": "2019-08-22",
+  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/testing-robustness",
+  "description": "We’ve developed a method to assess whether a neural network classifier can reliably defend against adversarial attacks not seen during training. Our method yields a new metric, UAR (Unforeseen Attack Robustness), which evaluates the robustness of a single model against an unanticipated attack, and highlights the need to measure performance across a more diverse range of unforeseen attacks.",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/abs/1908.08016",
+    "https://arxiv.org/abs/1709.04114",
+    "https://arxiv.org/abs/1712.02779",
+    "https://arxiv.org/abs/1712.09665",
+    "https://arxiv.org/abs/1902.08265",
+    "https://arxiv.org/abs/1903.10484",
+    "https://arxiv.org/abs/1904.13000",
+    "https://github.com/ddkang/advex-uar",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "35ad836fc46f665808e7af2a720b3d70636e01b4d683c9d5b343f5fb06b60549",
+  "word_count": 883,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/testing-robustness",
+  "last_checked_at": "2026-11-13T05:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:34+00:00",
+  "content_updated_at": "2026-11-13T05:09:34+00:00",
+  "path": "articles/openai/2019/90184b0d09ceaa8b2866",
+  "feed_published_at": "2019-08-22"
+}

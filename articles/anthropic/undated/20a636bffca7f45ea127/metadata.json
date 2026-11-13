@@ -1,0 +1,44 @@
+{
+  "id": "20a636bffca7f45ea127",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/thomson-reuters-qa",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:57+00:00",
+  "title": "Thomson Reuters CTO on piloting Cowork with Claude Enterprise",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/thomson-reuters-qa",
+  "description": "Thomson Reuters pilots Cowork across everyday enterprise work. Read the case study to see how they use Claude Cowork.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "58681623b8a97da8825bbbd06bc76bbca84c73d013c1d547f8485b1a03695336",
+  "word_count": 1193,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "excel",
+      "presentation",
+      "workflow",
+      "enterprise",
+      "knowledge work"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/thomson-reuters-qa",
+  "last_checked_at": "2026-11-13T05:04:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:58+00:00",
+  "content_updated_at": "2026-11-13T05:04:58+00:00",
+  "path": "articles/anthropic/undated/20a636bffca7f45ea127"
+}

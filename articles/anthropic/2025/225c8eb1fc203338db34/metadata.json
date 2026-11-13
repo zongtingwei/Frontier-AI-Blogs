@@ -1,0 +1,45 @@
+{
+  "id": "225c8eb1fc203338db34",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/claude-and-alexa-plus",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:17:35.000Z",
+  "last_attempt_at": "2026-11-13T05:05:03+00:00",
+  "title": "Claude and Alexa+",
+  "published_at": "2025-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/claude-and-alexa-plus",
+  "description": "Claude models help power Alexa+, Amazon's new premium voice assistant, delivered via Amazon Bedrock with Claude's safety features built in.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "90a01d191c031feb1627fe1ebd262594dc18a3c1981abdbc54e2283495247971",
+  "word_count": 117,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/claude-and-alexa-plus",
+  "last_checked_at": "2026-11-13T05:05:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:03+00:00",
+  "content_updated_at": "2026-11-13T05:05:03+00:00",
+  "path": "articles/anthropic/2025/225c8eb1fc203338db34"
+}

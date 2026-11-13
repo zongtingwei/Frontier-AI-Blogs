@@ -1,0 +1,51 @@
+{
+  "id": "192794312f979cbd50ee",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/astra-for-law",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-12T23:54:50.929Z",
+  "title": "Introducing Astra for Law",
+  "published_at": "2026-09-17",
+  "last_attempt_at": "2026-11-13T05:04:39+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/astra-for-law",
+  "description": "OpenAI for Law brings frontier intelligence for law, custom firm workflows, connected legal data sources, and legal-grade controls for confidential client work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "a12f29fe1841153b8728c57db7f92e28b56ea2d05e28ac4ab56dd6dbf25f4351",
+  "word_count": 1469,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/astra-for-law",
+  "last_checked_at": "2026-11-13T05:04:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:43+00:00",
+  "content_updated_at": "2026-11-13T05:04:43+00:00",
+  "path": "articles/openai/2026/192794312f979cbd50ee",
+  "feed_published_at": "2026-09-17"
+}

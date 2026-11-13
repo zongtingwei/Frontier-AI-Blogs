@@ -1,0 +1,45 @@
+{
+  "id": "524357cda9301d90aad8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/aes",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:02+00:00",
+  "title": "AES accelerates renewable energy adoption with Claude on Google Cloud",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/aes",
+  "description": "AES generates audit results 96% faster. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "8e87826e85fe00f2c3c45c4c9dd9a96cd98fc496dd94b117715d28b76bd425fb",
+  "word_count": 809,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/aes",
+  "last_checked_at": "2026-11-13T05:07:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:04+00:00",
+  "content_updated_at": "2026-11-13T05:07:04+00:00",
+  "path": "articles/anthropic/undated/524357cda9301d90aad8"
+}

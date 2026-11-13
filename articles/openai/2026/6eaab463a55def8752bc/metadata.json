@@ -1,0 +1,46 @@
+{
+  "id": "6eaab463a55def8752bc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T13:59:34.901Z",
+  "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
+  "published_at": "2026-08-13",
+  "last_attempt_at": "2026-11-13T05:08:16+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+  "description": "OpenAI appoints Dali Rajic as Chief Revenue Officer to lead its global revenue organization and help businesses realize the full value of AI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "36ef33453f2fc7a47be728582c6c4e16a0beed76d595192db941ddfc9b59b7bd",
+  "word_count": 432,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+  "last_checked_at": "2026-11-13T05:08:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:19+00:00",
+  "content_updated_at": "2026-11-13T05:08:19+00:00",
+  "path": "articles/openai/2026/6eaab463a55def8752bc",
+  "feed_published_at": "2026-08-13"
+}

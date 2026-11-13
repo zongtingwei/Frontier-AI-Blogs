@@ -1,0 +1,49 @@
+{
+  "id": "aaf884628ad11763efb7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/postman",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:32+00:00",
+  "title": "Postman automates the API development lifecycle with Claude for 40 million developers",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/postman",
+  "description": "Postman saves developers up to 1,150 hours a year. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "63a93e52f519132e3a3d262206c97c81ec56ef8a27af49472e1fe902b45fc3e5",
+  "word_count": 1070,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/postman",
+  "last_checked_at": "2026-11-13T05:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:33+00:00",
+  "content_updated_at": "2026-11-13T05:10:33+00:00",
+  "path": "articles/anthropic/undated/aaf884628ad11763efb7"
+}

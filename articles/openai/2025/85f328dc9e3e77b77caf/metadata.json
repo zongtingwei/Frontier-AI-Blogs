@@ -1,0 +1,53 @@
+{
+  "id": "85f328dc9e3e77b77caf",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/strengthening-americas-ai-leadership-with-the-us-national-laboratories",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-05-29T00:25:49.120Z",
+  "title": "Strengthening America’s AI leadership with the U.S. National Laboratories",
+  "published_at": "2025-01-30",
+  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/strengthening-americas-ai-leadership-with-the-us-national-laboratories",
+  "description": "OpenAI’s latest line of reasoning models will be used by nation’s leading scientists to drive scientific breakthroughs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e6bda6114c14d3e43a50575502f1523e1b22c76a8cd4244877499613c91ef745",
+  "word_count": 635,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/strengthening-americas-ai-leadership-with-the-us-national-laboratories",
+  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:11+00:00",
+  "content_updated_at": "2026-11-13T05:09:11+00:00",
+  "path": "articles/openai/2025/85f328dc9e3e77b77caf",
+  "feed_published_at": "2025-01-30"
+}

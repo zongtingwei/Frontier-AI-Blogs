@@ -1,0 +1,59 @@
+{
+  "id": "c044b31b2af17828644e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/self-replicating-ai",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:27.000Z",
+  "title": "AI models may be capable of self-replicating without access to a datacenter",
+  "last_attempt_at": "2026-11-13T05:11:23+00:00",
+  "published_at": "2026-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/self-replicating-ai",
+  "description": "Small AI models may be only months away from being able to self-replicate across cheap IoT devices like Android TV boxes, with no datacenter needed.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2209.01188",
+    "https://arxiv.org/abs/2312.11671",
+    "https://arxiv.org/abs/2408.01605",
+    "https://arxiv.org/abs/2506.02548",
+    "https://arxiv.org/abs/2605.14153",
+    "https://arxiv.org/abs/2606.03811"
+  ],
+  "language": "en",
+  "content_hash": "7ec162ab64de2db5b740f4d6de7234875f3e7e15bf3956abd85be1aa6e7f8f07",
+  "word_count": 5108,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "presentation",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/self-replicating-ai",
+  "last_checked_at": "2026-11-13T05:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:11:23+00:00",
+  "content_updated_at": "2026-11-13T05:11:23+00:00",
+  "path": "articles/anthropic/2026/c044b31b2af17828644e"
+}

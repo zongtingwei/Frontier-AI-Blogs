@@ -1,0 +1,45 @@
+{
+  "id": "661b1216b480a70cab7f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-11T00:15:23.240Z",
+  "last_attempt_at": "2026-11-13T05:16:24+00:00",
+  "title": "Disrupting malicious uses of AI",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
+  "description": "A public hub for OpenAI investigations into attempted misuse of AI, with case studies and source reports collected in one place.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "073a0e70bc7d4c78529f6c5e3c44900fa5e0e4ddc16b531baec553bc96aaa447",
+  "word_count": 273,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
+  "last_checked_at": "2026-11-13T05:16:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:56+00:00",
+  "content_updated_at": "2026-11-13T05:07:56+00:00",
+  "path": "articles/openai/undated/661b1216b480a70cab7f",
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

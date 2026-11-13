@@ -1,0 +1,44 @@
+{
+  "id": "3e0938efd75da31aa84a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/zoom",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:15+00:00",
+  "title": "Zoom AI Companion boosts user engagement and satisfaction with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/zoom",
+  "description": "Zoom improved meeting summary accuracy 14%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "679c70373233063b2437adf3db8cf9bace37d87023097c4c1b7a557cb6497b4b",
+  "word_count": 839,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "productivity",
+      "document",
+      "meeting",
+      "enterprise",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/zoom",
+  "last_checked_at": "2026-11-13T05:06:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:17+00:00",
+  "content_updated_at": "2026-11-13T05:06:17+00:00",
+  "path": "articles/anthropic/undated/3e0938efd75da31aa84a"
+}

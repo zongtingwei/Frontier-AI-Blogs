@@ -1,0 +1,40 @@
+{
+  "id": "3bbc92d9c76ebc831d0d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-5-instant-system-card",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:27:50.474Z",
+  "title": "GPT‑5.5 Instant System Card",
+  "published_at": "2026-05-05",
+  "last_attempt_at": "2026-11-13T05:06:09+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-5-instant-system-card",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4011466f261608710c9009d499dd204a9e786e8b16cd27fb3ca57ca3fb8b07a7",
+  "word_count": 110,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-5-instant-system-card",
+  "last_checked_at": "2026-11-13T05:06:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:12+00:00",
+  "content_updated_at": "2026-11-13T05:06:12+00:00",
+  "path": "articles/openai/2026/3bbc92d9c76ebc831d0d",
+  "feed_published_at": "2026-05-05"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "86929e9cf2458d4912a9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/dust",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "title": "Dust enables agents to go deeper at lower cost with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/dust",
+  "description": "Dust saved $10k a day on model spend after optimizing prompt caching. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "3d3973247880bb67e8cfd98ba874c9f779671c7d6157cac53ea0033cbc678dd3",
+  "word_count": 1171,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/dust",
+  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:11+00:00",
+  "content_updated_at": "2026-11-13T05:09:11+00:00",
+  "path": "articles/anthropic/undated/86929e9cf2458d4912a9"
+}

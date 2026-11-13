@@ -1,0 +1,42 @@
+{
+  "id": "9d9eb0009e1efdb9e4fe",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:02+00:00",
+  "title": "Working at the frontier: How Cognition trusts Claude Fable 5 to work through the night",
+  "published_at": "2026-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night",
+  "description": "Cognition tested Claude Fable 5 in Devin, its AI software engineer. It's the first model its team trusts to run unattended for eight hours and deliver production-ready code.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "4bbc885e486b43c3a20c1038f912cedb616fda3cf8b4d5fcc8297a6db6963145",
+  "word_count": 848,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "benchmark",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night",
+  "last_checked_at": "2026-11-13T05:10:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:03+00:00",
+  "content_updated_at": "2026-11-13T05:10:03+00:00",
+  "path": "articles/anthropic/2026/9d9eb0009e1efdb9e4fe"
+}

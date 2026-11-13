@@ -1,0 +1,9 @@
+llm:
+  label: 大模型技术与能力
+  terms: [language model, reasoning, pretraining, post-training, reinforcement learning, agent, benchmark, interpretability, alignment, context, multimodal, recursive self-improvement]
+productivity:
+  label: 办公与生产力
+  terms: [productivity, spreadsheet, excel, powerpoint, presentation, document, meeting, workflow, enterprise, knowledge work, coding, collaboration]
+life-sciences:
+  label: 生物医药与生命科学
+  terms: [drug discovery, drug development, protein, antibody, genomics, single-cell, wet-lab, life sciences, biomedical, clinical, healthcare, medicine, molecular, biological data]

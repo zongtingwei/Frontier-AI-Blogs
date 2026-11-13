@@ -1,0 +1,54 @@
+{
+  "id": "92be720c58508912d078",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/introducing-stargate-uae",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:12.838Z",
+  "title": "Introducing Stargate UAE",
+  "published_at": "2025-05-22",
+  "last_attempt_at": "2026-11-13T05:15:37+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/92be720c58508912d078",
+  "feed_published_at": "2025-05-22",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-stargate-uae",
+  "description": "We’re launching Stargate UAE – the first international deployment of Stargate, OpenAI’s AI infrastructure platform.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/ff86ec36-1741-40a0-ab2a-d46f8eec62a8/openai-for-countries-our-approach-to-security.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-05-22",
+  "content_hash": "d32a28d5587caa903f93f55abd82a6060e801094e9ca0f77eea10a88804722cd",
+  "word_count": 466,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "meeting"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/introducing-stargate-uae",
+  "last_checked_at": "2026-11-13T05:15:41+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:15:41+00:00",
+  "content_updated_at": "2026-11-13T05:15:41+00:00"
+}

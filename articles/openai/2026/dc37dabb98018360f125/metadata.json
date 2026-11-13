@@ -1,0 +1,52 @@
+{
+  "id": "dc37dabb98018360f125",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/balyasny-asset-management",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-03T17:37:29.020Z",
+  "title": "How Balyasny Asset Management built an AI research engine",
+  "published_at": "2026-03-06",
+  "last_attempt_at": "2026-11-13T05:12:21+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/balyasny-asset-management",
+  "description": "By combining rigorous model evaluation, full-platform use of OpenAI, and agent workflows, Balyasny is reinventing investment research.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "9c31aafce71bbc81d8bb39b81d6fb0a8fb16ede02a601c0c73a43f5272d75733",
+  "word_count": 911,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context",
+      "multimodal"
+    ],
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/balyasny-asset-management",
+  "last_checked_at": "2026-11-13T05:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:25+00:00",
+  "content_updated_at": "2026-11-13T05:12:25+00:00",
+  "path": "articles/openai/2026/dc37dabb98018360f125",
+  "feed_published_at": "2026-03-06"
+}

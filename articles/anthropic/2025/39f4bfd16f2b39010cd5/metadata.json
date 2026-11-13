@@ -1,0 +1,56 @@
+{
+  "id": "39f4bfd16f2b39010cd5",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14T17:10:36.000Z",
+  "last_attempt_at": "2026-11-13T05:06:07+00:00",
+  "title": "Thoughts on America’s AI Action Plan",
+  "published_at": "2025-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
+  "description": "Anthropic welcomes the White House plan's infrastructure and procurement provisions and urges stronger chip export controls and transparency standards.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/4e20a4ab6512e217/original/Anthropic-Response-to-OSTP-RFI-March-2025-Final-Submission-v3.pdf",
+    "https://nsf-gov-resources.nsf.gov/files/Anthropic-NAIRR-RFI-Response-2022.pdf?VersionId=zOuWKBYCI5lsNESyOvsZIJQM9ePTOTrK",
+    "https://www-cdn.anthropic.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf",
+    "https://www-cdn.anthropic.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf"
+  ],
+  "language": "en",
+  "content_hash": "c9a69e78cf810377fe143802c43c37033e6bad4aa4f675d1e115b5ceeee3c28d",
+  "word_count": 1281,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
+  "last_checked_at": "2026-11-13T05:06:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:08+00:00",
+  "content_updated_at": "2026-11-13T05:06:08+00:00",
+  "path": "articles/anthropic/2025/39f4bfd16f2b39010cd5"
+}

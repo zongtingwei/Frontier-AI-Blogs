@@ -1,0 +1,53 @@
+{
+  "id": "d7f602cae828f90de21d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/our-approach-to-alignment-research",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-10-28T02:04:55.692Z",
+  "title": "Our approach to alignment research",
+  "published_at": "2022-08-24",
+  "last_attempt_at": "2026-11-13T05:12:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/our-approach-to-alignment-research",
+  "description": "We are improving our AI systems’ ability to learn from human feedback and to assist humans at evaluating AI. Our goal is to build a sufficiently aligned AI system that can help us solve all other alignment problems.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "0c66ca571a0f9f4bf16bfe1520cdb953d072fd437188daf9b2a60fbdcb30c6c6",
+  "word_count": 1763,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "pretraining",
+      "agent",
+      "interpretability",
+      "alignment"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/our-approach-to-alignment-research",
+  "last_checked_at": "2026-11-13T05:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "path": "articles/openai/2022/d7f602cae828f90de21d",
+  "feed_published_at": "2022-08-24"
+}

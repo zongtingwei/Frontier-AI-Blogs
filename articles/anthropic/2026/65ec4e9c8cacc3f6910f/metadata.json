@@ -1,0 +1,51 @@
+{
+  "id": "65ec4e9c8cacc3f6910f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-for-financial-advisors",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:54+00:00",
+  "title": "Claude for Financial Advisors",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-for-financial-advisors",
+  "description": "Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.",
+  "author": null,
+  "resources": [
+    "http://github.com/anthropics/claude-for-financial-advisors",
+    "https://github.com/anthropics/claude-for-financial-advisors",
+    "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-3_prep.pdf"
+  ],
+  "language": "en",
+  "content_hash": "7862e5b21748d8004a769b9923f0a434d22dda23a04e279126123cbd7f7eceec",
+  "word_count": 2804,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "meeting",
+      "workflow",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-for-financial-advisors",
+  "last_checked_at": "2026-11-13T05:07:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:55+00:00",
+  "content_updated_at": "2026-11-13T05:07:55+00:00",
+  "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f"
+}

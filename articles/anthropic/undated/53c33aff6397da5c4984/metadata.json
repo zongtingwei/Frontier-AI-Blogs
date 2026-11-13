@@ -1,0 +1,40 @@
+{
+  "id": "53c33aff6397da5c4984",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/inscribe",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:05+00:00",
+  "title": "Inscribe cut time spent on fraud review 20x with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/inscribe",
+  "description": "Inscribe cut fraud review from 30 minutes to 90 seconds. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "aebd5cc59bdff1f6a464dbfc2d0a21f83cefdca2eb8d5a428da0306aba3fd043",
+  "word_count": 746,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/inscribe",
+  "last_checked_at": "2026-11-13T05:07:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:07+00:00",
+  "content_updated_at": "2026-11-13T05:07:07+00:00",
+  "path": "articles/anthropic/undated/53c33aff6397da5c4984"
+}

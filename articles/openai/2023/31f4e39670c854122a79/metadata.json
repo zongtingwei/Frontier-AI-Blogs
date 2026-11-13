@@ -1,0 +1,55 @@
+{
+  "id": "31f4e39670c854122a79",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/forecasting-misuse",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-11-04T03:24:28.650Z",
+  "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
+  "published_at": "2023-01-11",
+  "last_attempt_at": "2026-11-13T05:05:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/forecasting-misuse",
+  "description": "OpenAI researchers collaborated with Georgetown University’s Center for Security and Emerging Technology and the Stanford Internet Observatory to investigate how large language models might be misused for disinformation purposes. The collaboration included an October 2021 workshop bringing together 30 disinformation researchers, machine learning experts, and policy analysts, and culminated in a co-authored report building on more than a year of research. This report outlines the threats that language models pose to the information environment if used to augment disinformation campaigns and introduces a framework for analyzing potential mitigations. Read the full report here.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2301.04246",
+    "https://github.com/openai",
+    "https://www.ivir.nl/publicaties/download/ABC_Framework_2019_Sept_2019.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "222160685a06bbb82feafcdc211c9bc2ea5862ea5fdf39f7c41556aefc578873",
+  "word_count": 1173,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ],
+    "productivity": [
+      "collaboration"
+    ],
+    "life-sciences": [
+      "healthcare"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/forecasting-misuse",
+  "last_checked_at": "2026-11-13T05:05:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:45+00:00",
+  "content_updated_at": "2026-11-13T05:05:45+00:00",
+  "path": "articles/openai/2023/31f4e39670c854122a79",
+  "feed_published_at": "2023-01-11"
+}

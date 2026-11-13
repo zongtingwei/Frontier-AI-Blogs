@@ -1,0 +1,60 @@
+{
+  "id": "2c686db14c2a9aa6a3c6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/team-update-august",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-10-21T04:17:18.718Z",
+  "title": "Team update",
+  "published_at": "2016-08-16",
+  "last_attempt_at": "2026-11-13T05:05:26+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/team-update-august",
+  "description": "We’ve hired more great people to help us achieve our goals. Welcome, everyone!",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/abs/1509.09308",
+    "http://arxiv.org/abs/1511.08779",
+    "http://jmlr.org/proceedings/papers/v48/cohenc16.pdf",
+    "https://arxiv.org/abs/1512.02595",
+    "https://arxiv.org/abs/1606.02185",
+    "https://arxiv.org/abs/1606.06565",
+    "https://github.com/deeplearning4j/gym-java-client",
+    "https://github.com/harri-edwards",
+    "https://github.com/openai",
+    "https://github.com/openai/gym-http-api",
+    "https://github.com/openai/gym-http-api/tree/master/binding-cpp",
+    "https://github.com/openai/gym-http-api/tree/master/binding-lua",
+    "https://github.com/openai/gym-http-api/tree/master/binding-rust",
+    "https://github.com/scott-gray",
+    "https://github.com/tambetm/"
+  ],
+  "language": "en-US",
+  "content_hash": "a4643596380194519c3ffcbb7eb94f4cda5fc2428fe04d697889e4d297137737",
+  "word_count": 698,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reinforcement learning",
+      "multimodal"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/team-update-august",
+  "last_checked_at": "2026-11-13T05:05:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:28+00:00",
+  "content_updated_at": "2026-11-13T05:05:28+00:00",
+  "path": "articles/openai/2016/2c686db14c2a9aa6a3c6",
+  "feed_published_at": "2016-08-16"
+}

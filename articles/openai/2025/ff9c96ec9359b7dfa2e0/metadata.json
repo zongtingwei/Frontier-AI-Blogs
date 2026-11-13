@@ -1,0 +1,49 @@
+{
+  "id": "ff9c96ec9359b7dfa2e0",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gartner-2025-emerging-leader",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-03T20:38:54.969Z",
+  "title": "OpenAI named Emerging Leader in Generative AI",
+  "published_at": "2025-11-17",
+  "last_attempt_at": "2026-11-13T05:16:17+00:00",
+  "last_error": null,
+  "path": "articles/openai/2025/ff9c96ec9359b7dfa2e0",
+  "feed_published_at": "2025-11-17",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gartner-2025-emerging-leader",
+  "description": "OpenAI has been named an Emerging Leader in Gartner’s 2025 Innovation Guide for Generative AI Model Providers. The recognition reflects our enterprise momentum, with over 1 million companies building with ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2025-11-17",
+  "content_hash": "5b20039064acb1d5048460037cad99d0eda8486ad8e9f6ed8625eecdd71736ed",
+  "word_count": 505,
+  "tags": [
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gartner-2025-emerging-leader",
+  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:16:21+00:00",
+  "content_updated_at": "2026-11-13T05:16:21+00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "e19fbb75eb44457e4dbe",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/gpt-5-6",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "sitemap_lastmod": "2026-11-12T22:33:29.939Z",
+  "title": "GPT‑5.6: Frontier intelligence that scales with your ambition",
+  "published_at": "2026-07-09",
+  "last_attempt_at": "2026-11-13T05:12:41+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-5-6",
+  "description": "More intelligence from every token, stronger performance per dollar, and more capability on demand for your hardest work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "e6853d22db3b32d92146d9b9395873fc87640c5b2bcac01da98f86a5f4662264",
+  "word_count": 3724,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "workflow",
+      "enterprise",
+      "knowledge work",
+      "coding",
+      "collaboration"
+    ],
+    "life-sciences": [
+      "life sciences"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/gpt-5-6",
+  "last_checked_at": "2026-11-13T05:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:44+00:00",
+  "content_updated_at": "2026-11-13T05:12:44+00:00",
+  "path": "articles/openai/2026/e19fbb75eb44457e4dbe",
+  "feed_published_at": "2026-07-09"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "6ea961812c060d5c83b9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/github-copilot",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06T18:06:06.000Z",
+  "last_attempt_at": "2026-11-13T05:08:16+00:00",
+  "title": "Claude 3.5 Sonnet on GitHub Copilot",
+  "published_at": "2024-10-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://www.anthropic.com/news/github-copilot",
+  "description": "The new Claude 3.5 Sonnet is rolling out on GitHub Copilot, letting developers choose Claude for coding in Visual Studio Code and GitHub.com.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://docs.github.com/en/copilot/using-github-copilot/using-claude-sonnet-in-github-copilot"
+  ],
+  "language": "en",
+  "content_hash": "dbbe6237de480abddf7ab3408f9777c0c93335ea1f3db24be360596ff4bd7d11",
+  "word_count": 291,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/github-copilot",
+  "last_checked_at": "2026-11-13T05:08:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:08:17+00:00",
+  "content_updated_at": "2026-11-13T05:08:17+00:00",
+  "path": "articles/anthropic/2024/6ea961812c060d5c83b9"
+}

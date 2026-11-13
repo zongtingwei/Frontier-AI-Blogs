@@ -1,0 +1,47 @@
+{
+  "id": "56dab6d870990a94905f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-10T19:39:45.272Z",
+  "title": "Task scam: AI-assisted fake review jobs",
+  "published_at": "2025-02-01",
+  "last_attempt_at": "2026-11-13T05:07:14+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
+  "description": "OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate messages for fake-review job scams that asked victims to pay fees.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "b1bc61abb4aff686f25302c595853b0b8bef7aa4c7c69f070b596e41b2135793",
+  "word_count": 900,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "workflow"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
+  "last_checked_at": "2026-11-13T05:07:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:17+00:00",
+  "content_updated_at": "2026-11-13T05:07:17+00:00",
+  "path": "articles/openai/2025/56dab6d870990a94905f",
+  "feed_published_at": "2025-02-01"
+}

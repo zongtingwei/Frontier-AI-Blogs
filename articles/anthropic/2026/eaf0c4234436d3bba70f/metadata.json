@@ -1,0 +1,52 @@
+{
+  "id": "eaf0c4234436d3bba70f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:03+00:00",
+  "title": "Meet the winners of our Built with Opus 4.6 Claude Code hackathon ",
+  "published_at": "2026-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+  "description": "From a cardiologist to an electronic musician, get to the know the winners of our Built with Opus 4.6 hackathon.",
+  "author": null,
+  "resources": [
+    "https://github.com/Kye256/tara-transport-assessment",
+    "https://github.com/mikeOnBreeze/cc-crossbeam",
+    "https://github.com/nanassound/conductr",
+    "https://github.com/zoidbergclawd/elisa"
+  ],
+  "language": "en",
+  "content_hash": "ba39be5bb5ed64caced5c3a4f1b9588142488f86375cc05bb76b7e4798294767",
+  "word_count": 1336,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "document",
+      "workflow"
+    ],
+    "life-sciences": [
+      "clinical",
+      "healthcare",
+      "medicine"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+  "last_checked_at": "2026-11-13T05:13:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:05+00:00",
+  "content_updated_at": "2026-11-13T05:13:05+00:00",
+  "path": "articles/anthropic/2026/eaf0c4234436d3bba70f"
+}

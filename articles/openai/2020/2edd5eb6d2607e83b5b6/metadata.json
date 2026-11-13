@@ -1,0 +1,49 @@
+{
+  "id": "2edd5eb6d2607e83b5b6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/organizational-update",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-02T13:45:59.031Z",
+  "title": "Organizational update from OpenAI",
+  "published_at": "2020-12-29",
+  "last_attempt_at": "2026-11-13T05:05:34+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/organizational-update",
+  "description": "It’s been a year of dramatic change and growth at OpenAI.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "22f757f1de314a82d59861a4cb2c5fcf106c4b646373c91ad35d5d7564592081",
+  "word_count": 560,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/organizational-update",
+  "last_checked_at": "2026-11-13T05:05:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:05:36+00:00",
+  "content_updated_at": "2026-11-13T05:05:36+00:00",
+  "path": "articles/openai/2020/2edd5eb6d2607e83b5b6",
+  "feed_published_at": "2020-12-29"
+}

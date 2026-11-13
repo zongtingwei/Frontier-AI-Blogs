@@ -1,0 +1,41 @@
+{
+  "id": "1dfaa948d064af05dcf1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/statement-department-of-war",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28T03:21:29.000Z",
+  "last_attempt_at": "2026-11-13T05:04:52+00:00",
+  "title": "Statement from Dario Amodei on our discussions with the Department of War ",
+  "published_at": "2026-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://www.anthropic.com/news/statement-department-of-war",
+  "description": "A statement from Anthropic CEO Dario Amodei on our discussions with the Department of War and national security uses of AI.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-on-CAI-January2022.pdf"
+  ],
+  "language": "en",
+  "content_hash": "104793515d38a01f9ee039bd157f6978583773211916addeac380023e41ab094",
+  "word_count": 813,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/statement-department-of-war",
+  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "path": "articles/anthropic/2026/1dfaa948d064af05dcf1"
+}

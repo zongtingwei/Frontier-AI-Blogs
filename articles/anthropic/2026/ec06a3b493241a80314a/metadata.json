@@ -1,0 +1,47 @@
+{
+  "id": "ec06a3b493241a80314a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:13:07+00:00",
+  "title": "Eight trends defining how software gets built in 2026",
+  "published_at": "2026-01-21",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
+  "description": "How engineering teams are shifting from writing code to orchestrating agents. Eight trends, real-world case studies, and predictions for 2026.",
+  "author": null,
+  "resources": [
+    "https://resources.anthropic.com/hubfs/2026%20Agentic%20Coding%20Trends%20Report.pdf?hsLang=en"
+  ],
+  "language": "en",
+  "content_hash": "7889cb25e3c9d0154b404d6f81ce0cee2f1ffcb2800653137f71699d5281bd95",
+  "word_count": 388,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
+  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:09+00:00",
+  "content_updated_at": "2026-11-13T05:13:09+00:00",
+  "path": "articles/anthropic/2026/ec06a3b493241a80314a"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "655d8f3e43d4ec0403f8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/introducing-openai-for-government",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:51:23.411Z",
+  "title": "Introducing OpenAI for Government",
+  "published_at": "2025-06-16",
+  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/introducing-openai-for-government",
+  "description": "We’re launching OpenAI for Government, a new initiative focused on bringing our most advanced AI tools to public servants across the United States. We’re supporting the U.S. government's efforts in adopting best-in-class technology and deploying these tools in service of the public good.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/openai-pilot-report-2025.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "8c4bbb573e35aec6ab0b5b1c221280984aa17d52fb122fefa48e3f0d0a8070fc",
+  "word_count": 542,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/introducing-openai-for-government",
+  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:54+00:00",
+  "content_updated_at": "2026-11-13T05:07:54+00:00",
+  "path": "articles/openai/2025/655d8f3e43d4ec0403f8",
+  "feed_published_at": "2025-06-16"
+}

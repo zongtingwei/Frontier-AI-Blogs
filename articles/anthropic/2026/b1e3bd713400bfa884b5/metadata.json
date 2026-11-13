@@ -1,0 +1,45 @@
+{
+  "id": "b1e3bd713400bfa884b5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:49+00:00",
+  "title": "Claude Tag now reads even more of the room",
+  "published_at": "2026-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room",
+  "description": "Claude has more context to decide when to proactively collaborate in Slack (and when not to) ",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "6dcd9d043709a20240e61a0ba5317bdcdfee02ed1f3090e699780f2f975c5cd0",
+  "word_count": 785,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room",
+  "last_checked_at": "2026-11-13T05:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:50+00:00",
+  "content_updated_at": "2026-11-13T05:10:50+00:00",
+  "path": "articles/anthropic/2026/b1e3bd713400bfa884b5"
+}

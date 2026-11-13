@@ -1,0 +1,45 @@
+{
+  "id": "3a28a8d2737ce8faad98",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-03T17:54:16.374Z",
+  "title": "OpenAI and UK Government announce strategic partnership to deliver AI-driven growth",
+  "published_at": "2025-07-21",
+  "last_attempt_at": "2026-11-13T05:06:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
+  "description": "OpenAI partners with the UK Government to boost AI adoption, drive economic growth, and enhance public services for a thriving AI ecosystem in the UK.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "8c80e1bee9e6171ed30742e157ec22c0d0b751dc94e58c8483289091caa0a1c6",
+  "word_count": 689,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
+  "last_checked_at": "2026-11-13T05:06:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:09+00:00",
+  "content_updated_at": "2026-11-13T05:06:09+00:00",
+  "path": "articles/openai/2025/3a28a8d2737ce8faad98",
+  "feed_published_at": "2025-07-21"
+}

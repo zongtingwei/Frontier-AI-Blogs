@@ -1,0 +1,44 @@
+{
+  "id": "0e35385a3669055eb197",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:04:13+00:00",
+  "title": "Build plugins for Claude",
+  "published_at": "2026-09-25",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/build-plugins-for-claude",
+  "description": "Submit plugins to the Claude directory through a new directory submission portal. Package MCP connectors and Agent Skills, track your plugin through review, and see how it's used and found once it's live",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "91468481fc99aab6e555c6754761e187485bf408e8a2165334ba08c19b4f38d5",
+  "word_count": 481,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/build-plugins-for-claude",
+  "last_checked_at": "2026-11-13T05:04:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:04:15+00:00",
+  "content_updated_at": "2026-11-13T05:04:15+00:00",
+  "path": "articles/anthropic/2026/0e35385a3669055eb197"
+}

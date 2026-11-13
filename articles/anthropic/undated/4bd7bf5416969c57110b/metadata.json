@@ -1,0 +1,40 @@
+{
+  "id": "4bd7bf5416969c57110b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/stairwell",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:06:49+00:00",
+  "title": "Stairwell protects companies from sophisticated cybersecurity threats with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/stairwell",
+  "description": "Stairwell processes 40,000+ characters of security data at once. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "62503f96dfef8c6ba4bd2def68e55418748e6f26899c87d2747c1abd52e8b5ee",
+  "word_count": 825,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/stairwell",
+  "last_checked_at": "2026-11-13T05:06:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:51+00:00",
+  "content_updated_at": "2026-11-13T05:06:51+00:00",
+  "path": "articles/anthropic/undated/4bd7bf5416969c57110b"
+}

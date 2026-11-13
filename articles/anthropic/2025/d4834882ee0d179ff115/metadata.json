@@ -1,0 +1,49 @@
+{
+  "id": "d4834882ee0d179ff115",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/integrations",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:12:07+00:00",
+  "title": "Claude can now connect to your world",
+  "published_at": "2025-05-01",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/integrations",
+  "description": "Claude can now connect to your apps and tools through Integrations, while advanced Research searches across the web, Google Workspace, and connected services to quickly deliver comprehensive reports.",
+  "author": null,
+  "resources": [
+    "https://github.com/cloudflare/mcp-server-cloudflare/tree/main"
+  ],
+  "language": "en",
+  "content_hash": "d347167324fb89fc572d7698a7d30c5f08e1e8ba5d5ea0f20d82f9204a7b158a",
+  "word_count": 694,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "meeting",
+      "workflow",
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/integrations",
+  "last_checked_at": "2026-11-13T05:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:09+00:00",
+  "content_updated_at": "2026-11-13T05:12:09+00:00",
+  "path": "articles/anthropic/2025/d4834882ee0d179ff115"
+}

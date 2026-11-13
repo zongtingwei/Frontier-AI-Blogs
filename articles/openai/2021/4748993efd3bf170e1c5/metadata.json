@@ -1,0 +1,50 @@
+{
+  "id": "4748993efd3bf170e1c5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/"
+  ],
+  "sitemap_lastmod": "2026-10-21T04:12:10.544Z",
+  "title": "Understanding the capabilities, limitations, and societal impact of large language models",
+  "published_at": "2021-02-04",
+  "last_attempt_at": "2026-11-13T05:06:38+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2102.02503",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "13eeb9c7351ecc6cbc10dbffd1aecb43b4165117368d1ca1c767fbe49427eaa6",
+  "word_count": 142,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "language model"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models",
+  "last_checked_at": "2026-11-13T05:06:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:06:39+00:00",
+  "content_updated_at": "2026-11-13T05:06:39+00:00",
+  "path": "articles/openai/2021/4748993efd3bf170e1c5",
+  "feed_published_at": "2021-02-04"
+}

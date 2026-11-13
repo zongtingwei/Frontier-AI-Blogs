@@ -1,0 +1,54 @@
+{
+  "id": "6f26f347e1a5123a0646",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:14:35+00:00",
+  "url": "https://openai.com/academy/finance",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/openai-academy/"
+  ],
+  "sitemap_lastmod": "2026-11-04T23:39:42.248Z",
+  "title": "Learn ChatGPT workflows for finance teams",
+  "published_at": "2026-04-10",
+  "feed_published_at": "2026-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-13T05:17:44+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/6f26f347e1a5123a0646",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/academy/finance",
+  "description": "Learn practical ChatGPT workflows for financial analysis, reporting, planning, and decision-ready communication.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-04-10",
+  "content_hash": "b371454bbc7a070d389185f0b0a454a9b062ed98e77c70a1bbc58ce292512cb2",
+  "word_count": 926,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "spreadsheet",
+      "excel",
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/academy/finance",
+  "last_checked_at": "2026-11-13T05:17:46+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:17:46+00:00",
+  "content_updated_at": "2026-11-13T05:17:46+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a2d009838dad83a86f18",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/resources/articles/organization-skills-and-directory",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:10:16+00:00",
+  "title": "Skills for organizations, partners, the ecosystem",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/organization-skills-and-directory",
+  "description": "In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Today we're making skills easier to deploy, discover, and build: organization-wide management for admins; a directory of partner-built skills from Notion, Canva, Figma, Atlassian, and others; and an open standard so skills work across AI platforms.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "28276056d3b1057ccb571d4123a181eba0506879899bfcbc172272e0d4baf985",
+  "word_count": 623,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "agent",
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/resources/articles/organization-skills-and-directory",
+  "last_checked_at": "2026-11-13T05:10:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:10:18+00:00",
+  "content_updated_at": "2026-11-13T05:10:18+00:00",
+  "path": "articles/anthropic/2025/a2d009838dad83a86f18"
+}

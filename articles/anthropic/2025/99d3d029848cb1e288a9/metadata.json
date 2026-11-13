@@ -1,0 +1,58 @@
+{
+  "id": "99d3d029848cb1e288a9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23T20:56:15.000Z",
+  "last_attempt_at": "2026-11-13T05:09:54+00:00",
+  "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
+  "published_at": "2025-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+  "description": "We extend the Anthropic Economic Index with a geographic analysis of Claude.ai conversations and a first look at enterprise API use.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.anthropic.com/m/218c82b858610fac/original/Economic-Index.pdf",
+    "https://www.ipsos.com/sites/default/files/ct/publication/documents/2025-06/Ipsos-AI-Monitor-2025.pdf"
+  ],
+  "language": "en",
+  "content_hash": "e83385258f76c501a52ebfb90f1a4fca9cc55c31fb44c61cef3077ce1756a5cf",
+  "word_count": 13050,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "productivity",
+      "document",
+      "enterprise",
+      "coding",
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+  "last_checked_at": "2026-11-13T05:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:55+00:00",
+  "content_updated_at": "2026-11-13T05:09:55+00:00",
+  "path": "articles/anthropic/2025/99d3d029848cb1e288a9"
+}

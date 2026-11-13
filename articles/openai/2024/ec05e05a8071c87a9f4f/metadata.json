@@ -1,0 +1,49 @@
+{
+  "id": "ec05e05a8071c87a9f4f",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/api-prompt-caching",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-07-25T07:08:54.799Z",
+  "title": "Prompt Caching in the API",
+  "published_at": "2024-10-01",
+  "last_attempt_at": "2026-11-13T05:13:07+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/api-prompt-caching",
+  "description": "Offering automatic discounts on inputs that the model has recently seen",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "c7b73215bcb1cfb7683e1954e1808e0d0b54c1dae412e0eb86db7e2e1858f6ea",
+  "word_count": 390,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "context"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/api-prompt-caching",
+  "last_checked_at": "2026-11-13T05:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:13:10+00:00",
+  "content_updated_at": "2026-11-13T05:13:10+00:00",
+  "path": "articles/openai/2024/ec05e05a8071c87a9f4f",
+  "feed_published_at": "2024-10-01"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "d6c83eff09565929a6c5",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:14+00:00",
+  "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+  "discovered_via": [
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-05T15:44:46.000Z",
+  "last_attempt_at": "2026-11-13T05:12:12+00:00",
+  "title": "The Long-Term Benefit Trust",
+  "published_at": "2023-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-05",
+  "canonical_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+  "description": "An independent body of five trustees with authority to elect and remove Anthropic board members, balancing stockholder and public interests.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "language": "en",
+  "content_hash": "71d2e94ddd867e482be3f2e0b1af4d72f784c03ccdbed204fbcc07170e5165bb",
+  "word_count": 1947,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "alignment"
+    ],
+    "productivity": [
+      "enterprise"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+  "last_checked_at": "2026-11-13T05:12:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:13+00:00",
+  "content_updated_at": "2026-11-13T05:12:13+00:00",
+  "path": "articles/anthropic/2023/d6c83eff09565929a6c5"
+}

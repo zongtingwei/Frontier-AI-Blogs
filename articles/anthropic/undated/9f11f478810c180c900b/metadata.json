@@ -1,0 +1,47 @@
+{
+  "id": "9f11f478810c180c900b",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:23+00:00",
+  "url": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "A Toy Model of Mechanistic (Un)Faithfulness",
+  "last_attempt_at": "2026-11-13T05:10:06+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "2b7fc486d7c6b697fefd2e7bdad65d5ea66bb8da330c59054554946e910adef7",
+  "word_count": 2737,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "interpretability",
+      "context"
+    ],
+    "productivity": [
+      "meeting"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
+  "last_checked_at": "2026-11-13T05:10:08+00:00",
+  "last_error": null,
+  "etag": "W/\"aa7b0324e8d71f36e7188ab31297af02\"",
+  "http_last_modified": "Wed, 01 Jul 2026 05:34:49 GMT",
+  "first_archived_at": "2026-11-13T05:10:08+00:00",
+  "content_updated_at": "2026-11-13T05:10:08+00:00",
+  "path": "articles/anthropic/undated/9f11f478810c180c900b",
+  "feed_updated_at": "2025-08-07T00:00:00+00:00"
+}

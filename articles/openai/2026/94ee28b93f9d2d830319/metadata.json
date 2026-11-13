@@ -1,0 +1,46 @@
+{
+  "id": "94ee28b93f9d2d830319",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/block-ai-powered-security",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-09T22:46:15.453Z",
+  "title": "How Block is building AI-powered security with OpenAI technology",
+  "published_at": "2026-10-14",
+  "last_attempt_at": "2026-11-13T05:09:43+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/block-ai-powered-security",
+  "description": "Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "4d3df758ca5c90ddb1bec9e59b9e30071d5fe3019ea9f22a7d8148f82596b6c4",
+  "word_count": 1083,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "context"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/block-ai-powered-security",
+  "last_checked_at": "2026-11-13T05:09:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:09:45+00:00",
+  "content_updated_at": "2026-11-13T05:09:45+00:00",
+  "path": "articles/openai/2026/94ee28b93f9d2d830319",
+  "feed_published_at": "2026-10-14"
+}

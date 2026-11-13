@@ -1,0 +1,48 @@
+{
+  "id": "647d41ade032e2c40d68",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:17+00:00",
+  "url": "https://claude.com/customers/bubble",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "title": "How Bubble powers an AI agent that turns prompts into production apps with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/bubble",
+  "description": "Bubble doubled first-week activation for app builders. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "language": "en",
+  "content_hash": "0684de783222d55bce6e840cd21f1dcf37043fbb8c571245f54555349e616c4e",
+  "word_count": 1148,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": [
+      "reasoning",
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "productivity": [
+      "document",
+      "coding"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://claude.com/customers/bubble",
+  "last_checked_at": "2026-11-13T05:07:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:52+00:00",
+  "content_updated_at": "2026-11-13T05:07:52+00:00",
+  "path": "articles/anthropic/undated/647d41ade032e2c40d68"
+}

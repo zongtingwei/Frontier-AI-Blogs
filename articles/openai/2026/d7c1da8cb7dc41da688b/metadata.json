@@ -1,0 +1,46 @@
+{
+  "id": "d7c1da8cb7dc41da688b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/index/children-first-declaration",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-13T02:36:28.700Z",
+  "title": "Supporting research on AI and children’s safety",
+  "published_at": "2026-11-12",
+  "last_attempt_at": "2026-11-13T05:12:13+00:00",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/children-first-declaration",
+  "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://parispeaceforum.org/app/uploads/2026/11/charter-of-engagement-for-safer-ai-for-children.pdf"
+  ],
+  "language": "en-US",
+  "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
+  "word_count": 277,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": [
+      "collaboration"
+    ]
+  },
+  "classification_method": "keyword_rules_v1",
+  "final_url": "https://openai.com/index/children-first-declaration",
+  "last_checked_at": "2026-11-13T05:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:12:15+00:00",
+  "content_updated_at": "2026-11-13T05:12:15+00:00",
+  "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
+  "feed_published_at": "2026-11-12"
+}
