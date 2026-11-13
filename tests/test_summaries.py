@@ -89,3 +89,32 @@ def test_section_based_summary_still_receives_anchor_validation(tmp_path, monkey
     monkeypatch.setattr(s, 'original', lambda r:item['source_anchor'])
     with pytest.raises(ValueError, match='1 invalid summaries'):
         s.verify()
+
+
+def test_reading_indexes_separate_publishers_and_resolve_nested_links(tmp_path, monkeypatch):
+    import json
+    import re
+    import archive.summaries as s
+    monkeypatch.setattr(s, 'ROOT', tmp_path)
+    (tmp_path / 'README.md').write_text('# Archive')
+    rows = []
+    for rid, publisher, date in [('a','openai','2025-01-01'), ('b','anthropic','2026-01-01'),
+                                 ('c','openai',None), ('d','openai','2026-02-01')]:
+        path = f'articles/{publisher}/{rid}/summary.zh.md'
+        target = tmp_path / path; target.parent.mkdir(parents=True, exist_ok=True); target.write_text(rid)
+        rows.append(dict(article_id=rid, publisher=publisher, published_at=date, path=path,
+                         title_zh='文章 '+rid, tags=['llm']))
+    s.write_reading_indexes(rows)
+    for publisher, expected in [('openai', {'a','c','d'}), ('anthropic', {'b'})]:
+        folder = tmp_path / 'indexes/zh' / publisher
+        data = [json.loads(line) for line in (folder/'summaries.jsonl').read_text().splitlines()]
+        assert {r['article_id'] for r in data} == expected
+        links = re.findall(r'\]\(([^)]+summary\.zh\.md)\)', (folder/'all.md').read_text())
+        assert {((folder/link).resolve().parent.name) for link in links} == expected
+    page = (tmp_path/'indexes/zh/openai/all.md').read_text()
+    assert page.index('## 2026') < page.index('## 2025') < page.index('## 未标注日期')
+    assert '../../articles/' not in (tmp_path/'indexes/zh/all.md').read_text()
+    for page in (tmp_path/'indexes/zh').rglob('*.md'):
+        for target in re.findall(r'\]\(([^)]+)\)', page.read_text()):
+            if not target.startswith('#'):
+                assert (page.parent/target).exists(), (page, target)

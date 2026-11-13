@@ -6,17 +6,21 @@
 
 ## 开始阅读
 
-**[全部中文摘要](indexes/zh/all.md)** · [按年份浏览](indexes/by-year/) · [每日更新记录](digests/)
+| OpenAI | Anthropic / Claude |
+|---|---|
+| **[进入 OpenAI 阅读索引 →](indexes/zh/openai/README.md)** | **[进入 Claude 阅读索引 →](indexes/zh/anthropic/README.md)** |
+| 1,487 篇文章与中文摘要 | 1,222 篇文章与中文摘要 |
+| [全部文章](indexes/zh/openai/all.md) · [按年份浏览](indexes/zh/openai/by-year/) | [全部文章](indexes/zh/anthropic/all.md) · [按年份浏览](indexes/zh/anthropic/by-year/) |
 
 可以先通过中文摘要了解文章要点、阅读价值与适用场景，再沿着原文链接深入阅读。每篇文章均保留原文归档，并整理原文中的论文、代码和数据集链接。
 
 ## 按专题探索
 
-| 专题 | 关注内容 |
-|---|---|
-| [大模型技术与能力](indexes/zh/llm.md) | 模型发布与评测、推理、多模态、智能体、训练方法与可解释性 |
-| [办公与生产力](indexes/zh/productivity.md) | 文档与表格、编程、数据分析、工作流自动化与企业应用 |
-| [生物医药与生命科学](indexes/zh/life-sciences.md) | 科研助手、药物发现、蛋白质与生物学研究、医疗应用与科学评测 |
+| 专题 | OpenAI | Anthropic / Claude |
+|---|---|---|
+| 大模型技术与能力 | [阅读 OpenAI 文章](indexes/zh/openai/llm.md) | [阅读 Claude 文章](indexes/zh/anthropic/llm.md) |
+| 办公与生产力 | [阅读 OpenAI 文章](indexes/zh/openai/productivity.md) | [阅读 Claude 文章](indexes/zh/anthropic/productivity.md) |
+| 生物医药与生命科学 | [阅读 OpenAI 文章](indexes/zh/openai/life-sciences.md) | [阅读 Claude 文章](indexes/zh/anthropic/life-sciences.md) |
 
 ## 内容来源
 
@@ -37,4 +41,4 @@
 除 Markdown 阅读索引外，仓库还提供 JSONL 数据，方便构建自己的搜索、笔记和研究工具：
 
 - [文章总索引](indexes/all.jsonl)：标题、来源、日期、专题和归档路径。
-- [中文摘要索引](indexes/summaries.zh.jsonl)：中文标题、摘要、专题和原文链接。
+- [OpenAI 中文摘要数据](indexes/zh/openai/summaries.jsonl) · [Anthropic / Claude 中文摘要数据](indexes/zh/anthropic/summaries.jsonl)：中文标题、摘要、专题和原文链接。

@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 from pathlib import Path
+import posixpath
 import re
 import signal
 import subprocess
@@ -23,6 +24,77 @@ from archive.pipeline import ROOT, read_json, write_json, now, summary_current
 CACHE = ROOT / '.cache/summary-backfill'
 FIELDS = ('article_id', 'title_zh', 'summary', 'value', 'limitations', 'source_anchor')
 FOCUS = ('life-sciences', 'llm', 'productivity')
+PUBLISHER_LABELS = {'openai': 'OpenAI', 'anthropic': 'Anthropic / Claude'}
+TOPIC_LABELS = {'llm': '大模型技术与能力', 'productivity': '办公与生产力',
+                'life-sciences': '生物医药与生命科学', 'all': '全部文章'}
+
+
+def article_link(row, page):
+    title = row['title_zh'].replace('[', '\\[').replace(']', '\\]')
+    target = posixpath.relpath(row['path'], page.parent.relative_to(ROOT).as_posix())
+    date = (row.get('published_at') + ' · ') if row.get('published_at') else ''
+    return f'- {date}[{title}]({target})'
+
+
+def write_article_index(page, title, rows, navigation):
+    page.parent.mkdir(parents=True, exist_ok=True)
+    groups = {}
+    for row in sorted(rows, key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True):
+        year = (row.get('published_at') or '')[:4] or '未标注日期'
+        groups.setdefault(year, []).append(row)
+    lines = [f'# {title}', '', navigation, '', f'共 {len(rows):,} 篇中文摘要。', '']
+    if len(groups) > 1:
+        lines += [' · '.join(f'[{year}](#{year})' for year in groups), '']
+    for year, articles in groups.items():
+        lines += [f'## {year}', '']
+        lines += [article_link(row, page) for row in articles]
+        lines.append('')
+    page.write_text('\n'.join(lines)+'\n')
+
+
+def write_reading_indexes(rows):
+    root = ROOT / 'indexes/zh'
+    root.mkdir(parents=True, exist_ok=True)
+    for publisher, label in PUBLISHER_LABELS.items():
+        selected = sorted([r for r in rows if r['publisher'] == publisher],
+                          key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True)
+        folder = root / publisher
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / 'summaries.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in selected))
+        for topic in FOCUS + ('all',):
+            articles = selected if topic == 'all' else [r for r in selected if topic in r['tags']]
+            write_article_index(folder / (topic+'.md'), f'{label} · {TOPIC_LABELS[topic]}', articles,
+                                f'[{label} 阅读入口](README.md) · [全部文章](all.md)')
+        years = {}
+        for row in selected:
+            year = (row.get('published_at') or '')[:4] or 'undated'
+            years.setdefault(year, []).append(row)
+        for year, articles in years.items():
+            year_label = '未标注日期' if year == 'undated' else year
+            write_article_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
+                                f'[{label} 阅读入口](../README.md) · [全部文章](../all.md)')
+        page = folder / 'README.md'
+        lines = [f'# {label} 中文阅读索引', '', '[返回仓库首页](../../../README.md)', '',
+                 f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部文章](all.md)**', '',
+                 '## 按专题阅读', '', '| 专题 | 文章数 |', '|---|---:|']
+        for topic in ('llm', 'productivity', 'life-sciences'):
+            lines.append(f'| [{TOPIC_LABELS[topic]}]({topic}.md) | {sum(topic in r["tags"] for r in selected):,} |')
+        lines += ['', '## 按年份阅读', '', ' · '.join(
+            f'[{"未标注日期" if year == "undated" else year}（{len(articles)}）](by-year/{year}.md)'
+            for year, articles in years.items()), '', '## 最近发布', '']
+        dated = [r for r in selected if r.get('published_at')]
+        lines += [article_link(r, page) for r in dated[:12]]
+        lines += ['', '[下载该来源的中文摘要数据](summaries.jsonl)', '']
+        page.write_text('\n'.join(lines))
+    # Existing shared URLs remain useful as source selectors, without mixed feeds.
+    for topic in FOCUS + ('all',):
+        lines = [f'# {TOPIC_LABELS[topic]} · 选择来源', '', '[返回仓库首页](../../README.md)', '',
+                 '| 来源 | 中文摘要 |', '|---|---:|']
+        for publisher, label in PUBLISHER_LABELS.items():
+            count = sum(r['publisher']==publisher and (topic=='all' or topic in r['tags']) for r in rows)
+            target = 'README.md' if topic == 'all' else topic+'.md'
+            lines.append(f'| [{label}]({publisher}/{target}) | {count:,} 篇 |')
+        (root / (topic+'.md')).write_text('\n'.join(lines)+'\n')
 
 
 def words(text):
@@ -227,15 +299,8 @@ def report():
     write_json(ROOT / 'reports/summaries.json', summary)
     (ROOT / 'state/enrichment.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False)+'\n' for x in pending))
     (ROOT / 'indexes/summaries.zh.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False)+'\n' for x in rows))
-    labels = {'llm':'大模型技术与能力', 'productivity':'办公与生产力', 'life-sciences':'生物医药与生命科学', 'all':'全部文章'}
-    for topic in FOCUS + ('all',):
-        path = ROOT / 'indexes/zh' / (topic+'.md'); path.parent.mkdir(parents=True, exist_ok=True)
-        lines = [f'# {labels[topic]}：中文摘要索引', '', f'更新：{summary["updated_at"]}', '']
-        for row in rows:
-            if topic == 'all' or topic in row['tags']:
-                title = row['title_zh'].replace('[','\\[').replace(']','\\]')
-                lines.append(f"- {row['published_at'] or '日期待核实'} · [{title}](../../{row['path']})")
-        path.write_text('\n'.join(lines)+'\n')
+    labels = TOPIC_LABELS
+    write_reading_indexes(rows)
     lines = ['# 中文摘要补全状态', '', f'更新：{summary["updated_at"]}', '',
              f"可用正文 {summary['originals_available']} 篇，当前版本摘要 {len(rows)} 篇，待补 {len(pending)} 篇；另有 {summary['missing_originals']} 条尚无正文。", '',
              '| 重点方向 | 有正文 | 有当前摘要 |', '|---|---:|---:|']
