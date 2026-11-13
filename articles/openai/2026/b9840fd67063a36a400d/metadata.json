@@ -14,7 +14,7 @@
   "published_at": "2026-11-12",
   "feed_published_at": "2026-11-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:22:06+00:00",
+  "last_attempt_at": "2026-11-13T05:24:42+00:00",
   "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/gondola",
   "path": "articles/openai/2026/b9840fd67063a36a400d",
   "modified_at": null,
