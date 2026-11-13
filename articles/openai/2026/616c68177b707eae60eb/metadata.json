@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T04:03:08.330Z",
+  "sitemap_lastmod": "2026-11-13T05:14:33.880Z",
   "title": "Australian universities are creating AI-native graduates",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-11-13T05:07:42+00:00",
+  "last_attempt_at": "2026-11-13T05:22:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/australian-universities-ai-native-graduates",
@@ -45,11 +45,12 @@
   "classification_method": "keyword_rules_v1",
   "final_url": "https://openai.com/index/australian-universities-ai-native-graduates",
   "last_checked_at": "2026-11-13T05:07:44+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/australian-universities-ai-native-graduates",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:44+00:00",
   "content_updated_at": "2026-11-13T05:07:44+00:00",
   "path": "articles/openai/2026/616c68177b707eae60eb",
-  "feed_published_at": "2026-11-05"
+  "feed_published_at": "2026-11-05",
+  "needs_recheck": true
 }

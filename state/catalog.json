@@ -6545,7 +6545,7 @@
       "https://openai.com/sitemap.xml/page/"
     ],
     "sitemap_lastmod": "2026-11-05T01:11:19.979Z",
-    "last_attempt_at": "2026-11-13T05:19:32+00:00",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
     "title": "Zalando boosts the customer experience with its Assistant, powered by GPT‑4o mini",
     "published_at": null,
     "date_source": null,
@@ -8463,7 +8463,7 @@
       "https://openai.com/sitemap.xml/page/"
     ],
     "sitemap_lastmod": "2026-10-30T09:04:44.936Z",
-    "last_attempt_at": "2026-11-13T05:19:14+00:00",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
     "title": "Detecting wildfires with ChatGPT",
     "published_at": null,
     "date_source": null,
@@ -13052,10 +13052,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/company/"
     ],
-    "sitemap_lastmod": "2026-11-13T04:03:08.330Z",
+    "sitemap_lastmod": "2026-11-13T05:14:33.880Z",
     "title": "Australian universities are creating AI-native graduates",
     "published_at": "2026-11-05",
-    "last_attempt_at": "2026-11-13T05:07:42+00:00",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/australian-universities-ai-native-graduates",
@@ -13087,13 +13087,14 @@
     "classification_method": "keyword_rules_v1",
     "final_url": "https://openai.com/index/australian-universities-ai-native-graduates",
     "last_checked_at": "2026-11-13T05:07:44+00:00",
-    "last_error": null,
+    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/australian-universities-ai-native-graduates",
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:07:44+00:00",
     "content_updated_at": "2026-11-13T05:07:44+00:00",
     "path": "articles/openai/2026/616c68177b707eae60eb",
-    "feed_published_at": "2026-11-05"
+    "feed_published_at": "2026-11-05",
+    "needs_recheck": true
   },
   "a00923bf4ddda7153647": {
     "id": "a00923bf4ddda7153647",
@@ -18582,7 +18583,7 @@
       "https://openai.com/sitemap.xml/global-affairs/"
     ],
     "sitemap_lastmod": "2026-11-09T12:37:33.280Z",
-    "last_attempt_at": "2026-11-13T05:19:32+00:00",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
     "title": "Comment on NTIA AI Accountability Policy",
     "published_at": null,
     "date_source": null,
@@ -36006,7 +36007,7 @@
       "https://openai.com/sitemap.xml/global-affairs/"
     ],
     "sitemap_lastmod": "2026-05-22T19:03:33.532Z",
-    "last_attempt_at": "2026-11-13T05:19:23+00:00",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
     "title": "OpenAI’s proposals for the U.S. AI Action Plan",
     "published_at": null,
     "date_source": null,
@@ -65462,8 +65463,8 @@
     "sitemap_lastmod": "2025-09-11T00:24:58.121Z",
     "title": "Creating next-gen characters",
     "published_at": "2023-01-01",
-    "last_attempt_at": "2026-11-13T05:19:14+00:00",
-    "last_error": "404 Client Error: Not Found for url: https://openai.com/index/inworld-ai-do-not-publish/",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
+    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
     "path": "articles/openai/2023/dbc8e9cacc7f3ff00257",
     "feed_published_at": "2023-01-01",
     "date_source": "official_feed"
@@ -81821,7 +81822,7 @@
       "https://www.anthropic.com/sitemap.xml"
     ],
     "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
-    "last_attempt_at": "2026-11-13T05:19:14+00:00",
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
     "last_error": "incomplete extraction: 11 words",
     "path": "articles/anthropic/undated/b522b06b102381ec85d5",
     "date_needs_recheck": true
@@ -132204,13 +132205,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/startup/"
     ],
-    "sitemap_lastmod": "2026-11-13T04:25:48.967Z",
+    "sitemap_lastmod": "2026-11-13T05:15:04.315Z",
     "title": "Gondola doubles revenue as its team builds more with Codex",
     "published_at": "2026-11-12",
     "feed_published_at": "2026-11-12",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-13T05:17:47+00:00",
-    "last_error": null,
+    "last_attempt_at": "2026-11-13T05:22:06+00:00",
+    "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/gondola",
     "path": "articles/openai/2026/b9840fd67063a36a400d",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/gondola",
@@ -132243,7 +132244,8 @@
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:17:49+00:00",
-    "content_updated_at": "2026-11-13T05:17:49+00:00"
+    "content_updated_at": "2026-11-13T05:17:49+00:00",
+    "needs_recheck": true
   },
   "f01dd809dd4b1b5f3e70": {
     "id": "f01dd809dd4b1b5f3e70",

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-13T05:20:25+00:00",
+  "generated_at": "2026-11-13T05:22:10+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-13T05:19:14+00:00",
-    "finished_at": "2026-11-13T05:19:52+00:00",
-    "mode": "backfill",
+    "started_at": "2026-11-13T05:21:36+00:00",
+    "finished_at": "2026-11-13T05:22:10+00:00",
+    "mode": "daily",
     "status": "partial",
     "discovered": 2711,
     "archived": 2709,
-    "pending": 6,
-    "new": 2,
+    "pending": 8,
+    "new": 0,
     "updated": 0,
-    "failures": 6
+    "failures": 8
   },
   "instructions": "Read original.md before summarizing. Distinguish publication from backfill; verify live availability claims. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
