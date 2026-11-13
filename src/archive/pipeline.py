@@ -356,7 +356,7 @@ def publish(records, source_states, events, started, mode):
     report += ['', '## 待处理正文', ''] + [f"- [{r.get('title') or r['url']}]({r['url']}): {r.get('last_error') or '尚未抓取'}" for r in pending]
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(report) + '\n')
-    partial = bool(pending or any(s.get('errors') for s in source_states.values()))
+    partial = bool(pending or any(s.get('errors') or s.get('discovery_health') == 'failed' for s in source_states.values()))
     result = dict(started_at=started, finished_at=now(), mode=mode, status='partial' if partial else 'success',
                   discovered=len(rows), archived=sum(r['status']=='archived' for r in rows), pending=len(pending),
                   new=len(events['new']), updated=len(events['updated']), failures=len(events['failed']))
@@ -428,6 +428,7 @@ def main():
                 rec['feed_updated_at'] = item['feed_updated_at']
         state = source_states.setdefault(source['id'], {})
         baseline = state.get('last_healthy_discovered_count', state.get('discovered_this_run', 0))
+        state.setdefault('last_healthy_discovered_count', baseline)
         health = discovery_health(len(found), errors, baseline)
         state.update(last_attempt_at=now(), discovered_this_run=len(found), errors=errors)
         state['discovery_health'] = health
