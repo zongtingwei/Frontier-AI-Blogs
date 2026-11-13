@@ -1,0 +1,53 @@
+{
+  "id": "d84a2cab2dadc52309ed",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GamePad: A Learning Environment for Theorem Proving",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1806.00608",
+  "canonical_url": "https://arxiv.org/pdf/1806.00608",
+  "final_url": "https://arxiv.org/pdf/1806.00608",
+  "aliases": [
+    "https://arxiv.org/pdf/1806.00608"
+  ],
+  "published_at": "2018-12-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/d84a2cab2dadc52309ed",
+  "content_hash": "8a5762b793e060de544fab6ca984025b99a56b8841169944abf45139550cfae1",
+  "file_hash": "77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb",
+  "file_path": "files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb",
+      "content_hash": "8a5762b793e060de544fab6ca984025b99a56b8841169944abf45139550cfae1",
+      "path": "files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf",
+      "archived_at": "2026-11-13T15:08:33+00:00"
+    }
+  ],
+  "word_count": 7635,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:33+00:00",
+  "last_checked_at": "2026-11-13T15:08:33+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gamepad"
+  ],
+  "content_updated_at": "2026-11-13T15:08:33+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:33+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "1fb4fcd16f74b0cff985e3ea5af645b932d2f8cae41c291a11de7ad687f71204"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "7b646c2d0fd35ffb4754",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Stress-Testing Model Specs Reveals Character Differences among Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.07686",
+  "canonical_url": "https://arxiv.org/pdf/2510.07686",
+  "final_url": "https://arxiv.org/pdf/2510.07686",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.07686"
+  ],
+  "published_at": "2025-10-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/7b646c2d0fd35ffb4754",
+  "content_hash": "c39a826330eff474ea49694d29f0668ea5b01d0adcfd0ee75182a6cbdb0562d3",
+  "file_hash": "3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36",
+  "file_path": "files/3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36",
+      "content_hash": "c39a826330eff474ea49694d29f0668ea5b01d0adcfd0ee75182a6cbdb0562d3",
+      "path": "files/3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 13861,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/stress-testing-model-specs"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "This work presents a systematic methodology for stress-testing model specifications through value\ntradeoff analysis."
+  },
+  "classification_input_hash": "9da08fd1f98d96982185b1a0a2b4458cb29b950662e6dbfecad25f45683e212d"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "9a2b74ecfdf163dc39cf",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Sonnet 3.5 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf",
+  "final_url": "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "June 2024",
+  "date_source": null,
+  "path": "articles/anthropic/undated/9a2b74ecfdf163dc39cf",
+  "content_hash": "71e58cf2c839e4275e98a7e61f667709b235d327e7ead3546da800f4efd230ca",
+  "file_hash": "ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03",
+  "file_path": "files/ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03",
+      "content_hash": "71e58cf2c839e4275e98a7e61f667709b235d327e7ead3546da800f4efd230ca",
+      "path": "files/ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03.pdf",
+      "archived_at": "2026-11-13T14:52:55+00:00"
+    }
+  ],
+  "word_count": 2965,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:52:55+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/claude-3-5-sonnet",
+    "https://www.anthropic.com/news/us-elections-readiness",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:52:55+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:55+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We provide updated\nkey evaluations and results from our safety testing.",
+    "productivity": "Our evaluation tests a model’s ability to understand an open source codebase and implement a\npull request, such as a bug fix or new feature, given a natural language description of the desired improvement."
+  },
+  "classification_input_hash": "8e65401e0f03638239c2bc7318ce9299428577af3921c981b6b0a76fc74a27eb"
+}

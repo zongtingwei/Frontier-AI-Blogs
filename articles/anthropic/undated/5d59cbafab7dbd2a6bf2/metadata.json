@@ -1,0 +1,54 @@
+{
+  "id": "5d59cbafab7dbd2a6bf2",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1",
+  "description": null,
+  "url": "https://www.anthropic.com/document/hawk_key_recovery.pdf",
+  "canonical_url": "https://assets.claude.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea.pdf",
+  "final_url": "https://assets.claude.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea.pdf",
+  "aliases": [
+    "https://assets.claude.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea.pdf",
+    "https://www.anthropic.com/document/hawk_key_recovery.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/5d59cbafab7dbd2a6bf2",
+  "content_hash": "219cb9732a3dbb18f155861bb2349f170b1224c66750c162bb27337b2ccd5bac",
+  "file_hash": "056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89",
+  "file_path": "files/056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89",
+      "content_hash": "219cb9732a3dbb18f155861bb2349f170b1224c66750c162bb27337b2ccd5bac",
+      "path": "files/056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89.pdf",
+      "archived_at": "2026-11-13T14:59:51+00:00"
+    }
+  ],
+  "word_count": 15689,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:51+00:00",
+  "last_checked_at": "2026-11-13T15:06:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+  ],
+  "content_updated_at": "2026-11-13T14:59:51+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:51+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "375661619949070ccc51ac553665cf7ddce141327931133f9503e96141390d05"
+}

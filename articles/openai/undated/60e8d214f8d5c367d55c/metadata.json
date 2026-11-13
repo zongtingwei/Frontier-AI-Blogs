@@ -1,0 +1,57 @@
+{
+  "id": "60e8d214f8d5c367d55c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Glow: Generative Flow with Invertible 1×1 Convolutions",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1807.03039",
+  "canonical_url": "https://arxiv.org/pdf/1807.03039",
+  "final_url": "https://arxiv.org/pdf/1807.03039",
+  "aliases": [
+    "https://arxiv.org/pdf/1807.03039"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/60e8d214f8d5c367d55c",
+  "content_hash": "2ce52974b1cb9e7dccaba4f8838dae09b589bec1190ba172c4e9b6e656960d4b",
+  "file_hash": "3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729",
+  "file_path": "files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729",
+      "content_hash": "2ce52974b1cb9e7dccaba4f8838dae09b589bec1190ba172c4e9b6e656960d4b",
+      "path": "files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf",
+      "archived_at": "2026-11-13T14:58:18+00:00"
+    }
+  ],
+  "word_count": 5315,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:18+00:00",
+  "last_checked_at": "2026-11-13T15:05:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/glow"
+  ],
+  "content_updated_at": "2026-11-13T14:58:18+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:18+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "a simple type of generative flow using an invertible 1 × 1 convolution."
+  },
+  "classification_input_hash": "5941040bdf21ffad5a479d60285110f7f85b62fa75099af348046383fadd047e"
+}

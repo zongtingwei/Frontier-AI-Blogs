@@ -1,0 +1,53 @@
+{
+  "id": "dd011cb92ac858d57817",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Equivalence Between Policy Gradients and Soft Q-Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1704.06440",
+  "canonical_url": "https://arxiv.org/pdf/1704.06440",
+  "final_url": "https://arxiv.org/pdf/1704.06440",
+  "aliases": [
+    "https://arxiv.org/pdf/1704.06440"
+  ],
+  "published_at": "2018-10-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/dd011cb92ac858d57817",
+  "content_hash": "00b7252c6ea975cdfb72c5440d7878a678b6b06c73779eacbb7b5245a68a084b",
+  "file_hash": "50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad",
+  "file_path": "files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad",
+      "content_hash": "00b7252c6ea975cdfb72c5440d7878a678b6b06c73779eacbb7b5245a68a084b",
+      "path": "files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 8115,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/equivalence-between-policy-gradients-and-soft-q-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "23b0f0979bb5ddcf8d02d79311fd3fdfe26ce023dd9a46ffd84c9d43d57e0c7f"
+}

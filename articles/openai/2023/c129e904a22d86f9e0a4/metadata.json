@@ -1,0 +1,57 @@
+{
+  "id": "c129e904a22d86f9e0a4",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Consistency Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2303.01469",
+  "canonical_url": "https://arxiv.org/pdf/2303.01469",
+  "final_url": "https://arxiv.org/pdf/2303.01469",
+  "aliases": [
+    "https://arxiv.org/pdf/2303.01469"
+  ],
+  "published_at": "2023-05-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/c129e904a22d86f9e0a4",
+  "content_hash": "c6d5251fae1f27ffeaf3d346e25ee79ac01ff4a7503d5648e87f90d17957dcf1",
+  "file_hash": "b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043",
+  "file_path": "files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf",
+  "pages": 42,
+  "extraction_quality": {
+    "pages": 42,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043",
+      "content_hash": "c6d5251fae1f27ffeaf3d346e25ee79ac01ff4a7503d5648e87f90d17957dcf1",
+      "path": "files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 18928,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/consistency-models"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "In all distillation experiments, we initialized the consistency model with pre-trained EDM weights."
+  },
+  "classification_input_hash": "0522343520e4fad81d8fd8072ba5657d1ad3f0bc937813180e3d4bdcbc6816df"
+}

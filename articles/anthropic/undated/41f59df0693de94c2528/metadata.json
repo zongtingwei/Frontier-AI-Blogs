@@ -1,0 +1,75 @@
+{
+  "id": "41f59df0693de94c2528",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Opus 4.5 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+  "final_url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+    "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+  ],
+  "published_at": "2025-11-24",
+  "publication_label": "November 2025",
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/41f59df0693de94c2528",
+  "content_hash": "7320df29cea26d816ee841e92fa7676c67be3cae4bda8da50123d9f9b7c956b6",
+  "file_hash": "33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8",
+  "file_path": "files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf",
+  "pages": 153,
+  "extraction_quality": {
+    "pages": 153,
+    "low_text_pages": [
+      71
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8",
+      "content_hash": "7af529c7fb26084727ed99c529d78587b27c9da6ee847fa5ada67cf507e9e787",
+      "path": "files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf",
+      "archived_at": "2026-11-13T14:53:18+00:00"
+    }
+  ],
+  "word_count": 38529,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:53:18+00:00",
+  "last_checked_at": "2026-11-13T15:06:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
+    "https://alignment.anthropic.com/2026/petri-v2",
+    "https://alignment.anthropic.com/2026/psm",
+    "https://alignment.anthropic.com/2026/teaching-claude-why",
+    "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+    "https://www.anthropic.com/news/claude-new-constitution",
+    "https://www.anthropic.com/news/healthcare-life-sciences",
+    "https://www.anthropic.com/news/protecting-well-being-of-users",
+    "https://www.anthropic.com/research/how-we-contain-claude",
+    "https://www.anthropic.com/research/natural-language-autoencoders",
+    "https://www.anthropic.com/research/teaching-claude-why",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:58:41+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:18+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Claude Opus 4.5 is a new large language model developed by Anthropic. In this system card,\nwe describe its characteristics, capabilities, and safety profile.",
+    "productivity": "Nine of 18 participants reported ≥100% productivity improvements, with a median estimate\nof 100% and a mean estimate of 220%. Several users reported successfully managing\nmultiple concurrent Claude sessions.",
+    "life-sciences": "This evaluation tests how much Claude can complete basic bioinformatics preprocessing\nsteps, such as by taking raw DNA/RNA sequencing data and processing it to answer\nbiological questions."
+  },
+  "classification_input_hash": "5f84d79c607b3a7500e7a8634bedc678a89eba01d30c3207251a78fc991b8e36"
+}

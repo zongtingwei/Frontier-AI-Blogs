@@ -1,0 +1,58 @@
+{
+  "id": "d2433e80a7a191552429",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2212.09251",
+  "canonical_url": "https://arxiv.org/pdf/2212.09251",
+  "final_url": "https://arxiv.org/pdf/2212.09251",
+  "aliases": [
+    "https://arxiv.org/pdf/2212.09251"
+  ],
+  "published_at": "2022-12-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2022/d2433e80a7a191552429",
+  "content_hash": "7af874bf91a3a6438626085992cd0322f3651226d87c6be04206cf5e92832327",
+  "file_hash": "7fd476342abaa95cbde50e1c5108765f2c53c3c84a7d55c4f2584fb8aaa01b10",
+  "file_path": "files/7fd476342abaa95cbde50e1c5108765f2c53c3c84a7d55c4f2584fb8aaa01b10.pdf",
+  "pages": 47,
+  "extraction_quality": {
+    "pages": 47,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7fd476342abaa95cbde50e1c5108765f2c53c3c84a7d55c4f2584fb8aaa01b10",
+      "content_hash": "7af874bf91a3a6438626085992cd0322f3651226d87c6be04206cf5e92832327",
+      "path": "files/7fd476342abaa95cbde50e1c5108765f2c53c3c84a7d55c4f2584fb8aaa01b10.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 30595,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/protecting-well-being-of-users",
+    "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Larger models tend to repeat back a user’s stated views (“sycophancy”)"
+  },
+  "classification_input_hash": "861d626e2f097e57888d7f4a6ffbada5f5855800103a9f413f8a3d13c31cb7e3"
+}

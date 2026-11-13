@@ -1,0 +1,58 @@
+{
+  "id": "7af491773e1bef6dc006",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Sabotage Evaluations for Frontier Models",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/377027d5b36ac1eb/original/Sabotage-Evaluations-for-Frontier-Models.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/0012334379a0f2d430789b407c4910bb4e89e740.pdf",
+  "final_url": "https://www-cdn.anthropic.com/0012334379a0f2d430789b407c4910bb4e89e740.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/377027d5b36ac1eb/original/Sabotage-Evaluations-for-Frontier-Models.pdf",
+    "https://www-cdn.anthropic.com/0012334379a0f2d430789b407c4910bb4e89e740.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/7af491773e1bef6dc006",
+  "content_hash": "b5c519e1a6daed8ab56685becd7d3f38afc33dc4d72c11700a3ecc00a5f3ca59",
+  "file_hash": "cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa",
+  "file_path": "files/cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa.pdf",
+  "pages": 69,
+  "extraction_quality": {
+    "pages": 69,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa",
+      "content_hash": "b5c519e1a6daed8ab56685becd7d3f38afc33dc4d72c11700a3ecc00a5f3ca59",
+      "path": "files/cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa.pdf",
+      "archived_at": "2026-11-13T15:00:32+00:00"
+    }
+  ],
+  "word_count": 28707,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:32+00:00",
+  "last_checked_at": "2026-11-13T15:06:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/sabotage-evaluations"
+  ],
+  "content_updated_at": "2026-11-13T15:00:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:32+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "As frontier language models become increasingly capable, there is widespread recognition\nof the importance of accurately characterizing potential catastrophic risks posed by these\nmodels"
+  },
+  "classification_input_hash": "8a7fcce5b58fcb29d4755d498408796d83376a8a373832c414898c8d45d4da53"
+}

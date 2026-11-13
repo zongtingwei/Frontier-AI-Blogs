@@ -1,0 +1,57 @@
+{
+  "id": "60bcaf759c890c79deea",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Rule Based Rewards for Language Model Safety",
+  "description": null,
+  "url": "https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf",
+  "canonical_url": "https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf",
+  "final_url": "https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf",
+  "aliases": [
+    "https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/60bcaf759c890c79deea",
+  "content_hash": "9401d10ffbfa6175c69be70cb68add9e2feb8190c77a786760866c037cfa593d",
+  "file_hash": "adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b",
+  "file_path": "files/adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b",
+      "content_hash": "9401d10ffbfa6175c69be70cb68add9e2feb8190c77a786760866c037cfa593d",
+      "path": "files/adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b.pdf",
+      "archived_at": "2026-11-13T14:57:41+00:00"
+    }
+  ],
+  "word_count": 11930,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:41+00:00",
+  "last_checked_at": "2026-11-13T15:05:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards"
+  ],
+  "content_updated_at": "2026-11-13T14:57:41+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:41+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "using Rule-Based Rewards (RBRs) for safety training in LLMs."
+  },
+  "classification_input_hash": "e5568ec485d7064f3ee43f98e8a32b3316e79f5c7971414c689936cc49d68bad"
+}

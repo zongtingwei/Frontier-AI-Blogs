@@ -1,0 +1,61 @@
+{
+  "id": "c4380b1a2f074053809a",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Risk Report: February 2026",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/c4380b1a2f074053809a",
+  "content_hash": "62829b1329cec9a92e3dc50b2fb0327516e0dfa319243a0172ff180730950170",
+  "file_hash": "08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156",
+  "file_path": "files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf",
+  "pages": 105,
+  "extraction_quality": {
+    "pages": 105,
+    "low_text_pages": [
+      2
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156",
+      "content_hash": "62829b1329cec9a92e3dc50b2fb0327516e0dfa319243a0172ff180730950170",
+      "path": "files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 34517,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Our alignment assessment, drawing on simulated scenarios, interpretability investigations,",
+    "life-sciences": "Section 4 discussed production of non-novel biological and chemical agents."
+  },
+  "classification_input_hash": "93699a1cf4b78661987ab2fd093eee55cf3ee158a9f4f08bce1b33605d4eaf7e"
+}

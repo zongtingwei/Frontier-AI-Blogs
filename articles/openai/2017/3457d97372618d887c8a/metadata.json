@@ -1,0 +1,53 @@
+{
+  "id": "3457d97372618d887c8a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Adversarial Attacks on Neural Network Policies",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1702.02284",
+  "canonical_url": "https://arxiv.org/pdf/1702.02284",
+  "final_url": "https://arxiv.org/pdf/1702.02284",
+  "aliases": [
+    "https://arxiv.org/pdf/1702.02284"
+  ],
+  "published_at": "2017-02-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/3457d97372618d887c8a",
+  "content_hash": "892f8ba18c373e8f8f5111e9d92d1c69c0d008056fa2889b32a69abdc93108ae",
+  "file_hash": "020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7",
+  "file_path": "files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7",
+      "content_hash": "892f8ba18c373e8f8f5111e9d92d1c69c0d008056fa2889b32a69abdc93108ae",
+      "path": "files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 5720,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/adversarial-attacks-on-neural-network-policies"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "6e71fda76614b06564ea065e4c6a9ac2366b787edb59a4c574b36f30cd41bac2"
+}

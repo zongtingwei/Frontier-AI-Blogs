@@ -1,0 +1,58 @@
+{
+  "id": "a5ee95849a4c8c6a0989",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Reasoning Models Don't Always Say What They Think",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
+  "final_url": "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+    "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/a5ee95849a4c8c6a0989",
+  "content_hash": "d7c6d3998453398d729519dace520931da9d0101c0eea8c02b3ddd23e4166c94",
+  "file_hash": "9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129",
+  "file_path": "files/9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129",
+      "content_hash": "d7c6d3998453398d729519dace520931da9d0101c0eea8c02b3ddd23e4166c94",
+      "path": "files/9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129.pdf",
+      "archived_at": "2026-11-13T15:00:19+00:00"
+    }
+  ],
+  "word_count": 9349,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:19+00:00",
+  "last_checked_at": "2026-11-13T15:06:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/reasoning-models-dont-say-think"
+  ],
+  "content_updated_at": "2026-11-13T15:00:19+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:19+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We evaluate CoT faithfulness of two reasoning models: Claude 3.7 Sonnet (Anthropic, 2025) and"
+  },
+  "classification_input_hash": "6d9db228014b6a95d8c35bfcd764c04f27a7f50060b8a38160c7ed680d367e22"
+}

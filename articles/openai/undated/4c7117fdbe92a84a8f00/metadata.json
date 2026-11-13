@@ -1,0 +1,59 @@
+{
+  "id": "4c7117fdbe92a84a8f00",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "HealthBench: Evaluating Large Language Models Towards Improved Human Health",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf",
+  "final_url": "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/4c7117fdbe92a84a8f00",
+  "content_hash": "6c9198b4d3dd6c365f3d9a3d77c41cbfa945fe84744856a845cc4a8c74829176",
+  "file_hash": "d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c",
+  "file_path": "files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c",
+      "content_hash": "6c9198b4d3dd6c365f3d9a3d77c41cbfa945fe84744856a845cc4a8c74829176",
+      "path": "files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf",
+      "archived_at": "2026-11-13T14:57:20+00:00"
+    }
+  ],
+  "word_count": 18407,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:20+00:00",
+  "last_checked_at": "2026-11-13T15:05:50+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/healthbench"
+  ],
+  "content_updated_at": "2026-11-13T14:57:20+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:20+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Using HealthBench, we evaluate a range of state-of-the-art LLMs.",
+    "life-sciences": "This theme\nevaluates whether models can adapt responses in varied healthcare contexts, across differences in resource\navailability, clinical norms, and regional patterns of disease."
+  },
+  "classification_input_hash": "a95fd64ad79dd135815a11dd11b07645dba60e49c2f284970c9559192b1c7c16"
+}

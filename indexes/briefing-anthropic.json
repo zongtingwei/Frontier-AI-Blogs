@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T11:47:09+00:00",
+  "generated_at": "2026-11-13T16:04:39+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-11-13T05:24:11+00:00",
@@ -13,7 +13,7 @@
     "updated": 0,
     "failures": 8
   },
-  "instructions": "Read original.md before summarizing. Distinguish publication from backfill; verify live availability claims. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
+  "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
     {
       "id": "de39c5946a7a9f562120",
@@ -31,6 +31,14 @@
       ],
       "path": "articles/anthropic/2026/de39c5946a7a9f562120",
       "word_count": 640,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.md",
       "summary_en_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.en.md"
@@ -50,6 +58,13 @@
       ],
       "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
       "word_count": 1928,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/23e8ac3f97dad8c18289/README.md",
       "summary_en_path": "articles/anthropic/2026/23e8ac3f97dad8c18289/README.en.md"
@@ -69,6 +84,13 @@
       ],
       "path": "articles/anthropic/2026/a91f693ccfefbc443422",
       "word_count": 1582,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.md",
       "summary_en_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.en.md"
@@ -88,6 +110,14 @@
       ],
       "path": "articles/anthropic/2026/efcd29611b5022c67331",
       "word_count": 437,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/efcd29611b5022c67331/README.md",
       "summary_en_path": "articles/anthropic/2026/efcd29611b5022c67331/README.en.md"
@@ -108,9 +138,45 @@
       ],
       "path": "articles/anthropic/2026/6d32c6450e41928930d3",
       "word_count": 3448,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.md",
       "summary_en_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.en.md"
+    },
+    {
+      "id": "2480d0f34bf4850ed842",
+      "source": "model-reports",
+      "title": "AI Organizations can be more effective but less aligned than individual agents",
+      "description": null,
+      "published_at": "2026-11-08",
+      "first_seen_at": "2026-11-13T15:05:15+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2604.10290",
+      "content_hash": "d0a1d6638e2dc9a842950d74c6dc79d72f8f922e3975fd93961f8e00822cc09c",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/2480d0f34bf4850ed842",
+      "word_count": 16307,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/ai-organizations"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.md",
+      "summary_en_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md"
     },
     {
       "id": "84757a8b6e04ab0dc5be",
@@ -125,6 +191,14 @@
       "tags": [],
       "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
       "word_count": 290,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
       "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
@@ -144,6 +218,14 @@
       ],
       "path": "articles/anthropic/2026/8ce7eabf07520571d561",
       "word_count": 4203,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/8ce7eabf07520571d561/README.md",
       "summary_en_path": "articles/anthropic/2026/8ce7eabf07520571d561/README.en.md"
@@ -163,6 +245,13 @@
       ],
       "path": "articles/anthropic/2026/a58c1d2e0d942cdb1165",
       "word_count": 7026,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/a58c1d2e0d942cdb1165/README.md",
       "summary_en_path": "articles/anthropic/2026/a58c1d2e0d942cdb1165/README.en.md"
@@ -182,6 +271,13 @@
       ],
       "path": "articles/anthropic/2026/480dd369b21eec5546d2",
       "word_count": 1191,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/480dd369b21eec5546d2/README.md",
       "summary_en_path": "articles/anthropic/2026/480dd369b21eec5546d2/README.en.md"
@@ -201,6 +297,13 @@
       ],
       "path": "articles/anthropic/2026/259ab2eb05b0186eda5b",
       "word_count": 664,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/259ab2eb05b0186eda5b/README.md",
       "summary_en_path": "articles/anthropic/2026/259ab2eb05b0186eda5b/README.en.md"
@@ -220,9 +323,42 @@
       ],
       "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3",
       "word_count": 613,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md",
       "summary_en_path": "articles/anthropic/2026/eeb92871f1c91dcf31d3/README.en.md"
+    },
+    {
+      "id": "72b3c12326564b30750b",
+      "source": "model-reports",
+      "title": "Diffuse AI Control on Fuzzy Tasks",
+      "description": null,
+      "published_at": "2026-11-04",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:01:45+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2606.08892",
+      "content_hash": "875c4dbdb9c8873598f0ee8ea1b1ff6b864f310f3215ca320fa1333d5f314b6d",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/72b3c12326564b30750b",
+      "word_count": 44212,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/diffuse-ai-control"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/72b3c12326564b30750b/README.md",
+      "summary_en_path": "articles/anthropic/2026/72b3c12326564b30750b/README.en.md"
     },
     {
       "id": "84b4c4707efe8f21fc46",
@@ -239,6 +375,13 @@
       ],
       "path": "articles/anthropic/2026/84b4c4707efe8f21fc46",
       "word_count": 916,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.md",
       "summary_en_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.en.md"
@@ -258,6 +401,13 @@
       ],
       "path": "articles/anthropic/2026/7270457062ab576b0613",
       "word_count": 933,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/7270457062ab576b0613/README.md",
       "summary_en_path": "articles/anthropic/2026/7270457062ab576b0613/README.en.md"
@@ -277,6 +427,13 @@
       ],
       "path": "articles/anthropic/2026/047d81f60ca5ab879683",
       "word_count": 1913,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.md",
       "summary_en_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.en.md"
@@ -297,6 +454,14 @@
       ],
       "path": "articles/anthropic/2026/723372c8dc681795e858",
       "word_count": 3431,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/723372c8dc681795e858/README.md",
       "summary_en_path": "articles/anthropic/2026/723372c8dc681795e858/README.en.md"
@@ -316,6 +481,13 @@
       ],
       "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f",
       "word_count": 2804,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.md",
       "summary_en_path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.en.md"
@@ -335,6 +507,14 @@
       ],
       "path": "articles/anthropic/2026/550f4d88633d42452645",
       "word_count": 641,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/550f4d88633d42452645/README.md",
       "summary_en_path": "articles/anthropic/2026/550f4d88633d42452645/README.en.md"
@@ -354,6 +534,13 @@
       ],
       "path": "articles/anthropic/2026/3043e32bee1c77986969",
       "word_count": 2632,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/3043e32bee1c77986969/README.md",
       "summary_en_path": "articles/anthropic/2026/3043e32bee1c77986969/README.en.md"
@@ -373,9 +560,45 @@
       ],
       "path": "articles/anthropic/2026/2ef1fbc3458e029d755f",
       "word_count": 1849,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/2ef1fbc3458e029d755f/README.md",
       "summary_en_path": "articles/anthropic/2026/2ef1fbc3458e029d755f/README.en.md"
+    },
+    {
+      "id": "bb53142f1c3f54e0bea9",
+      "source": "model-reports",
+      "title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy",
+      "description": null,
+      "published_at": "2026-10-26",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:57+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+      "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/bb53142f1c3f54e0bea9",
+      "word_count": 33413,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/early-progress-drug-development"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.md",
+      "summary_en_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.en.md"
     },
     {
       "id": "97442d8e30b73df323fc",
@@ -392,6 +615,13 @@
       ],
       "path": "articles/anthropic/2026/97442d8e30b73df323fc",
       "word_count": 2191,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.md",
       "summary_en_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.en.md"
@@ -411,6 +641,14 @@
       ],
       "path": "articles/anthropic/2026/e16222d83dd92652e281",
       "word_count": 8834,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/e16222d83dd92652e281/README.md",
       "summary_en_path": "articles/anthropic/2026/e16222d83dd92652e281/README.en.md"
@@ -430,6 +668,13 @@
       ],
       "path": "articles/anthropic/2026/970f67a75a07d0df0726",
       "word_count": 760,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/970f67a75a07d0df0726/README.md",
       "summary_en_path": "articles/anthropic/2026/970f67a75a07d0df0726/README.en.md"
@@ -449,6 +694,13 @@
       ],
       "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc",
       "word_count": 1963,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.md",
       "summary_en_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.en.md"
@@ -468,6 +720,14 @@
       ],
       "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
       "word_count": 3834,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.md",
       "summary_en_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md"
@@ -487,6 +747,14 @@
       ],
       "path": "articles/anthropic/2026/bdc7b775ab8d2106278d",
       "word_count": 379,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/bdc7b775ab8d2106278d/README.md",
       "summary_en_path": "articles/anthropic/2026/bdc7b775ab8d2106278d/README.en.md"
@@ -507,9 +775,43 @@
       ],
       "path": "articles/anthropic/2026/b9843ad88f05a84c240b",
       "word_count": 855,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.md",
       "summary_en_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md"
+    },
+    {
+      "id": "9234b3d489e90dac0d0d",
+      "source": "model-reports",
+      "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
+      "description": null,
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:49+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/9234b3d489e90dac0d0d",
+      "word_count": 2200,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/formal-verification"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9234b3d489e90dac0d0d/README.md",
+      "summary_en_path": "articles/anthropic/2026/9234b3d489e90dac0d0d/README.en.md"
     },
     {
       "id": "6950f6169e819866442d",
@@ -526,6 +828,14 @@
       ],
       "path": "articles/anthropic/2026/6950f6169e819866442d",
       "word_count": 416,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/6950f6169e819866442d/README.md",
       "summary_en_path": "articles/anthropic/2026/6950f6169e819866442d/README.en.md"
@@ -545,6 +855,13 @@
       ],
       "path": "articles/anthropic/2026/584f400ef67c0f16658d",
       "word_count": 2785,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.md",
       "summary_en_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.en.md"
@@ -564,6 +881,13 @@
       ],
       "path": "articles/anthropic/2026/13225fd2d35747347372",
       "word_count": 2911,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/13225fd2d35747347372/README.md",
       "summary_en_path": "articles/anthropic/2026/13225fd2d35747347372/README.en.md"
@@ -584,6 +908,13 @@
       ],
       "path": "articles/anthropic/2026/f5220dab8f55b741ff6e",
       "word_count": 1572,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/f5220dab8f55b741ff6e/README.md",
       "summary_en_path": "articles/anthropic/2026/f5220dab8f55b741ff6e/README.en.md"
@@ -604,6 +935,13 @@
       ],
       "path": "articles/anthropic/2026/9c2e899d121755363e2a",
       "word_count": 905,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/9c2e899d121755363e2a/README.md",
       "summary_en_path": "articles/anthropic/2026/9c2e899d121755363e2a/README.en.md"
@@ -623,6 +961,13 @@
       ],
       "path": "articles/anthropic/2026/4e2150af12a97398f6e5",
       "word_count": 538,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/4e2150af12a97398f6e5/README.md",
       "summary_en_path": "articles/anthropic/2026/4e2150af12a97398f6e5/README.en.md"
@@ -643,9 +988,45 @@
       ],
       "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
       "word_count": 2381,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ac67a5f12ec971da5378/README.md",
       "summary_en_path": "articles/anthropic/2026/ac67a5f12ec971da5378/README.en.md"
+    },
+    {
+      "id": "76b298fcbda2dde93a3b",
+      "source": "model-reports",
+      "title": "De novo design of protein binders against scorpion toxins with Claude",
+      "description": null,
+      "published_at": "2026-10-20",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:17+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/76b298fcbda2dde93a3b",
+      "word_count": 46448,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/76b298fcbda2dde93a3b/README.md",
+      "summary_en_path": "articles/anthropic/2026/76b298fcbda2dde93a3b/README.en.md"
     },
     {
       "id": "483ab5238e88e5787fa2",
@@ -662,6 +1043,14 @@
       ],
       "path": "articles/anthropic/2026/483ab5238e88e5787fa2",
       "word_count": 2558,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/483ab5238e88e5787fa2/README.md",
       "summary_en_path": "articles/anthropic/2026/483ab5238e88e5787fa2/README.en.md"
@@ -681,105 +1070,1129 @@
       ],
       "path": "articles/anthropic/2026/72929198783211b1d499",
       "word_count": 1572,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/72929198783211b1d499/README.md",
       "summary_en_path": "articles/anthropic/2026/72929198783211b1d499/README.en.md"
-    },
+    }
+  ],
+  "report_candidates": [
     {
-      "id": "f67896274fc0d873e39d",
-      "source": "anthropic",
-      "title": "The AI expectations gap",
-      "description": "How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions. ",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:13:33+00:00",
-      "canonical_url": "https://www.anthropic.com/research/ai-expectations-gap",
-      "content_hash": "2c97a0663a123c562b7284c51f97ded6cab78a9fe5de5dd15d49a61fcf18c0dc",
+      "id": "2480d0f34bf4850ed842",
+      "source": "model-reports",
+      "title": "AI Organizations can be more effective but less aligned than individual agents",
+      "description": null,
+      "published_at": "2026-11-08",
+      "first_seen_at": "2026-11-13T15:05:15+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2604.10290",
+      "content_hash": "d0a1d6638e2dc9a842950d74c6dc79d72f8f922e3975fd93961f8e00822cc09c",
       "tags": [
-        "productivity"
+        "llm",
+        "productivity",
+        "life-sciences"
       ],
-      "path": "articles/anthropic/2026/f67896274fc0d873e39d",
-      "word_count": 3709,
+      "path": "articles/anthropic/2026/2480d0f34bf4850ed842",
+      "word_count": 16307,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/ai-organizations"
+      ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/f67896274fc0d873e39d/README.md",
-      "summary_en_path": "articles/anthropic/2026/f67896274fc0d873e39d/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.md",
+      "summary_en_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md"
     },
     {
-      "id": "e91e7ecea9af19108128",
-      "source": "claude",
-      "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
-      "description": "How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:12:59+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
-      "content_hash": "0100c06fc85519ecf7abd8fb76f88e24cb1c087d4c1a5272bbfde301accc0e41",
+      "id": "72b3c12326564b30750b",
+      "source": "model-reports",
+      "title": "Diffuse AI Control on Fuzzy Tasks",
+      "description": null,
+      "published_at": "2026-11-04",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:01:45+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2606.08892",
+      "content_hash": "875c4dbdb9c8873598f0ee8ea1b1ff6b864f310f3215ca320fa1333d5f314b6d",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/72b3c12326564b30750b",
+      "word_count": 44212,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/diffuse-ai-control"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/72b3c12326564b30750b/README.md",
+      "summary_en_path": "articles/anthropic/2026/72b3c12326564b30750b/README.en.md"
+    },
+    {
+      "id": "bb53142f1c3f54e0bea9",
+      "source": "model-reports",
+      "title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy",
+      "description": null,
+      "published_at": "2026-10-26",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:57+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+      "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/bb53142f1c3f54e0bea9",
+      "word_count": 33413,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/early-progress-drug-development"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.md",
+      "summary_en_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.en.md"
+    },
+    {
+      "id": "9234b3d489e90dac0d0d",
+      "source": "model-reports",
+      "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
+      "description": null,
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:49+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
       "tags": [
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/2026/e91e7ecea9af19108128",
-      "word_count": 2455,
+      "path": "articles/anthropic/2026/9234b3d489e90dac0d0d",
+      "word_count": 2200,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/formal-verification"
+      ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e91e7ecea9af19108128/README.md",
-      "summary_en_path": "articles/anthropic/2026/e91e7ecea9af19108128/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/9234b3d489e90dac0d0d/README.md",
+      "summary_en_path": "articles/anthropic/2026/9234b3d489e90dac0d0d/README.en.md"
     },
     {
-      "id": "d0817155767aa3ab4345",
-      "source": "anthropic",
-      "title": "Designing more efficient quantum circuits with Claude",
-      "description": "Working largely on its own, Claude designed quantum circuits that improve on the best published versions, in some cases by an order of magnitude or more.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:11:59+00:00",
-      "canonical_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
-      "content_hash": "79a742ccb5b64816416ca2c3eb05c361e7f1239d011567c6624bc49cfc158ad0",
+      "id": "76b298fcbda2dde93a3b",
+      "source": "model-reports",
+      "title": "De novo design of protein binders against scorpion toxins with Claude",
+      "description": null,
+      "published_at": "2026-10-20",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:17+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/76b298fcbda2dde93a3b",
+      "word_count": 46448,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/76b298fcbda2dde93a3b/README.md",
+      "summary_en_path": "articles/anthropic/2026/76b298fcbda2dde93a3b/README.en.md"
+    },
+    {
+      "id": "f1b421eabbce060d3366",
+      "source": "model-reports",
+      "title": "Gradient Routing Localizes and Removes Unintended Behaviors in RL",
+      "description": null,
+      "published_at": "2026-10-12",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:01:23+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2610.17062",
+      "content_hash": "a1880d49c1d4c3bf281eba1a474da1e597dcce05876dad2ce2d77d62c84d224a",
       "tags": [
         "llm"
       ],
-      "path": "articles/anthropic/2026/d0817155767aa3ab4345",
-      "word_count": 3357,
+      "path": "articles/anthropic/2026/f1b421eabbce060d3366",
+      "word_count": 16637,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/graft"
+      ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.md",
-      "summary_en_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/f1b421eabbce060d3366/README.md",
+      "summary_en_path": "articles/anthropic/2026/f1b421eabbce060d3366/README.en.md"
     },
     {
-      "id": "ac92bb3d5c094aced476",
-      "source": "anthropic",
-      "title": "How employment is changing at Anthropic",
-      "description": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:10:37+00:00",
-      "canonical_url": "https://www.anthropic.com/research/employment-at-anthropic",
-      "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
+      "id": "85d8462fc5046ac4f3af",
+      "source": "model-reports",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "description": null,
+      "published_at": "2026-09-30",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:01:20+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2610.00583",
+      "content_hash": "df8ade9539e2ff6a9a1cab6e52fdc831d26407da9557e2cbffd44ce2b4832c2c",
       "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/85d8462fc5046ac4f3af",
+      "word_count": 30165,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/worse-together"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/85d8462fc5046ac4f3af/README.md",
+      "summary_en_path": "articles/anthropic/2026/85d8462fc5046ac4f3af/README.en.md"
+    },
+    {
+      "id": "14d066a36af9ec76025e",
+      "source": "model-reports",
+      "title": "Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents",
+      "description": null,
+      "published_at": "2026-09-27",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:59+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2609.19587",
+      "content_hash": "a502575968cb75ba17f68de87387d8d7dcccae5ab57a6c119519ed6b373143d0",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/14d066a36af9ec76025e",
+      "word_count": 10978,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/red-teaming-auto-mode"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/14d066a36af9ec76025e/README.md",
+      "summary_en_path": "articles/anthropic/2026/14d066a36af9ec76025e/README.en.md"
+    },
+    {
+      "id": "7b05633a7b37d8159883",
+      "source": "model-reports",
+      "title": "Project Swap: What happens when agents trade for us?",
+      "description": null,
+      "published_at": "2026-09-24",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:16+00:00",
+      "canonical_url": "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf",
+      "content_hash": "4ce92068677ecfd553acafba6f320e0697b40c29ec074e170b7ed3acd089e004",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/7b05633a7b37d8159883",
+      "word_count": 8402,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/project-swap"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7b05633a7b37d8159883/README.md",
+      "summary_en_path": "articles/anthropic/2026/7b05633a7b37d8159883/README.en.md"
+    },
+    {
+      "id": "69d2412c29b61efb8765",
+      "source": "model-reports",
+      "title": "Accelerating open-source biomolecular models with Claude",
+      "description": null,
+      "published_at": "2026-09-17",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:47+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+      "content_hash": "1dbc756e407ca66fdd70d22fb23d002ca7f4bbd043f69ea350d2a3e416800220",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/69d2412c29b61efb8765",
+      "word_count": 71841,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/69d2412c29b61efb8765/README.md",
+      "summary_en_path": "articles/anthropic/2026/69d2412c29b61efb8765/README.en.md"
+    },
+    {
+      "id": "6c43cfd5a39ae70d0d20",
+      "source": "model-reports",
+      "title": "Detecting and countering misuse of AI: September 2026",
+      "description": null,
+      "published_at": "2026-09-10",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:35+00:00",
+      "canonical_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+      "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20",
+      "word_count": 37884,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/threat-intelligence-report-september-2026"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20/README.md",
+      "summary_en_path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20/README.en.md"
+    },
+    {
+      "id": "d01ddd4901865d8d9bef",
+      "source": "model-reports",
+      "title": "Claude Fable 5.1 and Mythos 5.1 System Card",
+      "description": null,
+      "published_at": "2026-09-01",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:56:37+00:00",
+      "canonical_url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+      "content_hash": "328facc3817277ca7777dcf42b7492a10697700f76de1228da400b9af7583482",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/undated/d01ddd4901865d8d9bef",
+      "word_count": 56407,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf",
+      "publication_label": "September 2026",
+      "related_blogs": [
+        "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
+        "https://openai.com/index/gpt-6-astra",
+        "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/undated/d01ddd4901865d8d9bef/README.md",
+      "summary_en_path": "articles/anthropic/undated/d01ddd4901865d8d9bef/README.en.md"
+    },
+    {
+      "id": "d76d0f74ccf94506eef5",
+      "source": "model-reports",
+      "title": "Training Alignment Auditors via Reinforcement Learning",
+      "description": null,
+      "published_at": "2026-08-26",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:02:08+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2608.25460",
+      "content_hash": "83c806e89dd276309dbe6ff1e3ffd0bf02325a576178a5c1289112b410128522",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/d76d0f74ccf94506eef5",
+      "word_count": 37546,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/training-alignment-auditors"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d76d0f74ccf94506eef5/README.md",
+      "summary_en_path": "articles/anthropic/2026/d76d0f74ccf94506eef5/README.en.md"
+    },
+    {
+      "id": "93dcf4954c62009e2b6f",
+      "source": "model-reports",
+      "title": "Autonomous de novo protein binder design with Claude",
+      "description": null,
+      "published_at": "2026-08-18",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:03+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+      "content_hash": "b1a044a28eaadf7ee31281f77988a37b90718675bcf4131982e85b596ce2040d",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/93dcf4954c62009e2b6f",
+      "word_count": 14500,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/93dcf4954c62009e2b6f/README.md",
+      "summary_en_path": "articles/anthropic/2026/93dcf4954c62009e2b6f/README.en.md"
+    },
+    {
+      "id": "9548ebd28d75031a5080",
+      "source": "model-reports",
+      "title": "Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments",
+      "description": null,
+      "published_at": "2026-08-17",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:01:17+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2608.16747",
+      "content_hash": "af0a5e3bf8c3464ba9dda633cd160f930ec9e57ed5070b3a568dd00ace087fa2",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/9548ebd28d75031a5080",
+      "word_count": 17840,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/chive"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9548ebd28d75031a5080/README.md",
+      "summary_en_path": "articles/anthropic/2026/9548ebd28d75031a5080/README.en.md"
+    },
+    {
+      "id": "7754f144a9ff3e4c8260",
+      "source": "model-reports",
+      "title": "CryptanalysisBench: Can LLMs do Cryptanalysis?",
+      "description": null,
+      "published_at": "2026-07-29",
+      "first_seen_at": "2026-11-13T15:05:15+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2607.18538",
+      "content_hash": "609c034504a9157c48cb98dc5426205840ac2e24a92c65071612ad30e5444020",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/7754f144a9ff3e4c8260",
+      "word_count": 23325,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7754f144a9ff3e4c8260/README.md",
+      "summary_en_path": "articles/anthropic/2026/7754f144a9ff3e4c8260/README.en.md"
+    },
+    {
+      "id": "ca5873aabf29c655e07b",
+      "source": "model-reports",
+      "title": "System Card: Claude Opus 5",
+      "description": null,
+      "published_at": "2026-07-24",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:47+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
+      "content_hash": "24954a54a7f2d5428a6121ac799d4d6cffe4321d5d7366a1676f4ecc48324667",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/ca5873aabf29c655e07b",
+      "word_count": 49162,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles/claude-in-chrome-generally-available"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ca5873aabf29c655e07b/README.md",
+      "summary_en_path": "articles/anthropic/2026/ca5873aabf29c655e07b/README.en.md"
+    },
+    {
+      "id": "839d8c96d55237e5dd56",
+      "source": "model-reports",
+      "title": "Modular Pretraining Enables Access Control",
+      "description": null,
+      "published_at": "2026-07-09",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:06:56+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2607.08077",
+      "content_hash": "4c20f7e67dab828865b1a985facd67080290a016dfbf52fc8856da1b19c1032b",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/839d8c96d55237e5dd56",
+      "word_count": 20790,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/modular-pretraining"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/839d8c96d55237e5dd56/README.md",
+      "summary_en_path": "articles/anthropic/2026/839d8c96d55237e5dd56/README.en.md"
+    },
+    {
+      "id": "e9e03b1f0dde2f703aba",
+      "source": "model-reports",
+      "title": "System Card: Claude Sonnet 5",
+      "description": null,
+      "published_at": "2026-06-30",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:58:48+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf",
+      "content_hash": "373d036edcd17a1c79862e79511866e997e846d3d50581eec53323238823b388",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/e9e03b1f0dde2f703aba",
+      "word_count": 34761,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/0ce49aa473c3037455b45579980fd0b55708c1066df3f5f99f92bb3169d9b9b7.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news/claude-sonnet-5"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e9e03b1f0dde2f703aba/README.md",
+      "summary_en_path": "articles/anthropic/2026/e9e03b1f0dde2f703aba/README.en.md"
+    },
+    {
+      "id": "80bedfc9d0a860b1df83",
+      "source": "model-reports",
+      "title": "Turn-Averaged SAEs for Feature Discovery and Long-Context Attribution",
+      "description": null,
+      "published_at": "2026-06-26",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:01:29+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2606.28548",
+      "content_hash": "a5ffd92bc98a9d9d0e5ec6acc22406364510ff04d70cf1dc868e11bc2b6f1d79",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/80bedfc9d0a860b1df83",
+      "word_count": 12277,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://transformer-circuits.pub/2026/june-update/index.html"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/80bedfc9d0a860b1df83/README.md",
+      "summary_en_path": "articles/anthropic/2026/80bedfc9d0a860b1df83/README.en.md"
+    },
+    {
+      "id": "6ba772e68b7dd9057c55",
+      "source": "model-reports",
+      "title": "System Card: Claude Fable 5 & Claude Mythos 5",
+      "description": null,
+      "published_at": "2026-06-09",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:27+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "content_hash": "0d019894380baa3a63c80f7a416fe774e6d869ae32c026c28f3f30a0b2880bdd",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/6ba772e68b7dd9057c55",
+      "word_count": 82658,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/reward-seeker",
+        "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+        "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+        "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+        "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6ba772e68b7dd9057c55/README.md",
+      "summary_en_path": "articles/anthropic/2026/6ba772e68b7dd9057c55/README.en.md"
+    },
+    {
+      "id": "62e81ca8e899a0dd2992",
+      "source": "model-reports",
+      "title": "Claude Fable 5 and Mythos 5 System Card",
+      "description": null,
+      "published_at": "2026-06-09",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:54:58+00:00",
+      "canonical_url": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
+      "content_hash": "570d64feab7cf290dd3c40b8e772b2bd376878d92fef71bac63373cb803849e7",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/undated/62e81ca8e899a0dd2992",
+      "word_count": 82891,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf",
+      "publication_label": "June 2026",
+      "related_blogs": [
+        "https://www.anthropic.com/news/improving-alignment-security-efforts",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/undated/62e81ca8e899a0dd2992/README.md",
+      "summary_en_path": "articles/anthropic/undated/62e81ca8e899a0dd2992/README.en.md"
+    },
+    {
+      "id": "043fc882231784524c61",
+      "source": "model-reports",
+      "title": "How Claude performs on NMR prediction and structure elucidation",
+      "description": null,
+      "published_at": "2026-06-05",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:02+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+      "content_hash": "ecbf4116ac241845ff3c0c537380e712bbffd2cdd0a5e958894fbe71c718ba55",
+      "tags": [
+        "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
-      "word_count": 5163,
+      "path": "articles/anthropic/2026/043fc882231784524c61",
+      "word_count": 2992,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/making-claude-a-chemist"
+      ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.md",
-      "summary_en_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/043fc882231784524c61/README.md",
+      "summary_en_path": "articles/anthropic/2026/043fc882231784524c61/README.en.md"
     },
     {
-      "id": "918cdd953ecffda0b678",
-      "source": "anthropic",
-      "title": "Claude reveals ECDSA curve origins",
-      "description": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:09:35+00:00",
-      "canonical_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-      "content_hash": "6151ce574fa9912927bc8ffa11e373a894762d5cfb3f450ef18f9625e9f368ef",
+      "id": "7f8a94baa973c1298aab",
+      "source": "model-reports",
+      "title": "Deterministic access to global viral sequence data enables robust agentic scientific discovery",
+      "description": null,
+      "published_at": "2026-06-04",
+      "first_seen_at": "2026-11-13T15:05:15+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2606.06749",
+      "content_hash": "3518f8462e998159af320fb2f209c9c5af2de4205f5028fb618ef0bb87de3b55",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/7f8a94baa973c1298aab",
+      "word_count": 11788,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/agents-in-biology"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7f8a94baa973c1298aab/README.md",
+      "summary_en_path": "articles/anthropic/2026/7f8a94baa973c1298aab/README.en.md"
+    },
+    {
+      "id": "e3783fada3f61ec4a987",
+      "source": "model-reports",
+      "title": "Claude Opus 4.8 System Card",
+      "description": null,
+      "published_at": "2026-05-28",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:55:08+00:00",
+      "canonical_url": "https://assets.claude.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61.pdf",
+      "content_hash": "472c2f7725bf9ee6459fd75ca78d4f4aaef40724c73e32d4cdf0833004f91ec1",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/undated/e3783fada3f61ec4a987",
+      "word_count": 62690,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf",
+      "publication_label": "May 2026",
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/reward-seeker",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/undated/e3783fada3f61ec4a987/README.md",
+      "summary_en_path": "articles/anthropic/undated/e3783fada3f61ec4a987/README.en.md"
+    },
+    {
+      "id": "1bb97aee252c50ba930e",
+      "source": "model-reports",
+      "title": "System Card: Claude Opus 4.8",
+      "description": null,
+      "published_at": "2026-05-28",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:17+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+      "content_hash": "edf5801dc6bf740119448bdfe2947edcf60bbf43aa98c472e4ea06d3c120681a",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/1bb97aee252c50ba930e",
+      "word_count": 62534,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/1bb97aee252c50ba930e/README.md",
+      "summary_en_path": "articles/anthropic/2026/1bb97aee252c50ba930e/README.en.md"
+    },
+    {
+      "id": "d8518e1959f54324352b",
+      "source": "model-reports",
+      "title": "Model Spec Midtraining: Improving How Alignment Training Generalizes",
+      "description": null,
+      "published_at": "2026-05-22",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2605.02087",
+      "content_hash": "3d42982cf324b62379e6735081d9f7c5b58e474ae735b693bc02732c3b66a801",
       "tags": [
         "llm"
       ],
-      "path": "articles/anthropic/2026/918cdd953ecffda0b678",
-      "word_count": 1773,
+      "path": "articles/anthropic/2026/d8518e1959f54324352b",
+      "word_count": 34291,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/msm"
+      ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/918cdd953ecffda0b678/README.md",
-      "summary_en_path": "articles/anthropic/2026/918cdd953ecffda0b678/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/d8518e1959f54324352b/README.md",
+      "summary_en_path": "articles/anthropic/2026/d8518e1959f54324352b/README.en.md"
+    },
+    {
+      "id": "fcad9796b559747fea2b",
+      "source": "model-reports",
+      "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
+      "description": null,
+      "published_at": "2026-04-28",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2604.16812",
+      "content_hash": "fead425934e48c50f13dba1e4330954d4a51da3273bd77da7212e2991fb9f132",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/fcad9796b559747fea2b",
+      "word_count": 12513,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/introspection-adapters"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/fcad9796b559747fea2b/README.md",
+      "summary_en_path": "articles/anthropic/2026/fcad9796b559747fea2b/README.en.md"
+    },
+    {
+      "id": "bac05932b08421ee18a7",
+      "source": "model-reports",
+      "title": "Claude Opus 4.7 System Card",
+      "description": null,
+      "published_at": "2026-04-16",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:58:23+00:00",
+      "canonical_url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+      "content_hash": "d78b176d6ac81cc0beb0dc438301f1411e91868988e30160ab2f646bd1064525",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/undated/bac05932b08421ee18a7",
+      "word_count": 62409,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf",
+      "publication_label": "April 2026",
+      "related_blogs": [
+        "https://www.anthropic.com/institute/recursive-self-improvement",
+        "https://www.anthropic.com/news/election-safeguards-update",
+        "https://www.anthropic.com/research/claude-values-models-languages",
+        "https://www.anthropic.com/research/how-we-contain-claude",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/undated/bac05932b08421ee18a7/README.md",
+      "summary_en_path": "articles/anthropic/undated/bac05932b08421ee18a7/README.en.md"
+    },
+    {
+      "id": "0c2202271521231ffbab",
+      "source": "model-reports",
+      "title": "The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?",
+      "description": null,
+      "published_at": "2026-04-10",
+      "first_seen_at": "2026-11-13T15:05:15+00:00",
+      "content_updated_at": "2026-11-13T15:09:43+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2601.23045",
+      "content_hash": "99f20b4b567bd7981a99ec816809dbfed8b2e95efb67fc1b8c398f758e43776a",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/0c2202271521231ffbab",
+      "word_count": 24396,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/hot-mess-of-ai"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0c2202271521231ffbab/README.md",
+      "summary_en_path": "articles/anthropic/2026/0c2202271521231ffbab/README.en.md"
+    },
+    {
+      "id": "a34f0eb394495ff7e8a9",
+      "source": "model-reports",
+      "title": "Mythos Preview System Card",
+      "description": null,
+      "published_at": "2026-04-07",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:55:31+00:00",
+      "canonical_url": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+      "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/undated/a34f0eb394495ff7e8a9",
+      "word_count": 69252,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf",
+      "publication_label": "April 2026",
+      "related_blogs": [
+        "https://www.anthropic.com/research/natural-language-autoencoders",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/undated/a34f0eb394495ff7e8a9/README.md",
+      "summary_en_path": "articles/anthropic/undated/a34f0eb394495ff7e8a9/README.en.md"
+    },
+    {
+      "id": "8365daac58ea3a83175b",
+      "source": "model-reports",
+      "title": "System Card: Claude Mythos Preview",
+      "description": null,
+      "published_at": "2026-04-07",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:37+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "content_hash": "3c25ef615be75c8090a1071cb26d9c162b50930f48c505ca860de5421cc345cc",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/8365daac58ea3a83175b",
+      "word_count": 69085,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/chive",
+        "https://www.anthropic.com/news/improving-alignment-security-efforts",
+        "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+        "https://www.anthropic.com/research/investigating-unintended-model-actions",
+        "https://www.anthropic.com/research/natural-language-autoencoders"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/8365daac58ea3a83175b/README.md",
+      "summary_en_path": "articles/anthropic/2026/8365daac58ea3a83175b/README.en.md"
+    },
+    {
+      "id": "55b596ac8af2fe972d14",
+      "source": "model-reports",
+      "title": "System Card: Claude Mythos Preview",
+      "description": null,
+      "published_at": "2026-04-07",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:58:26+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+      "content_hash": "569b9b7da28cc22096d2ffb54a3cdfe61bd56ba31854caff6b5275a6603bc50c",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/55b596ac8af2fe972d14",
+      "word_count": 68842,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute/recursive-self-improvement",
+        "https://www.anthropic.com/news/anthropic-institute-agenda",
+        "https://www.anthropic.com/news/improving-alignment-security-efforts",
+        "https://www.anthropic.com/research/exploit-evals"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/55b596ac8af2fe972d14/README.md",
+      "summary_en_path": "articles/anthropic/2026/55b596ac8af2fe972d14/README.en.md"
+    },
+    {
+      "id": "0cef584c43485ab1d1f2",
+      "source": "model-reports",
+      "title": "Alignment Risk Update: Claude Mythos Preview",
+      "description": null,
+      "published_at": "2026-04-07",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:58:49+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+      "content_hash": "d9967d2bb7215492b8819b3969ff41f50fbeff197b812a434d3125215a47419a",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/0cef584c43485ab1d1f2",
+      "word_count": 21467,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news/improving-alignment-security-efforts"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0cef584c43485ab1d1f2/README.md",
+      "summary_en_path": "articles/anthropic/2026/0cef584c43485ab1d1f2/README.en.md"
+    },
+    {
+      "id": "fef570e62db1d41ed710",
+      "source": "model-reports",
+      "title": "Large-scale online deanonymization with LLMs",
+      "description": null,
+      "published_at": "2026-02-25",
+      "first_seen_at": "2026-11-13T15:05:15+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2602.16800",
+      "content_hash": "56b99c36d09181188be7b482a254dcbef0e73b6052ed38a9f8e96dfdcc1b35b3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/fef570e62db1d41ed710",
+      "word_count": 15765,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/your-thoughts-on-ai"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/fef570e62db1d41ed710/README.md",
+      "summary_en_path": "articles/anthropic/2026/fef570e62db1d41ed710/README.en.md"
+    },
+    {
+      "id": "61c18e15a92395ca52e6",
+      "source": "model-reports",
+      "title": "Appendix to “Measuring AI agent autonomy in practice”",
+      "description": null,
+      "published_at": "2026-02-19",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:00+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "content_hash": "326d5610eaafff06d46a38d91ca4335da1e34ccf6da106734bb071b6955064ec",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/61c18e15a92395ca52e6",
+      "word_count": 7533,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/measuring-agent-autonomy"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/61c18e15a92395ca52e6/README.md",
+      "summary_en_path": "articles/anthropic/2026/61c18e15a92395ca52e6/README.en.md"
+    },
+    {
+      "id": "c44de6b33233b00851db",
+      "source": "model-reports",
+      "title": "System Card: Claude Opus 4.6",
+      "description": null,
+      "published_at": "2026-02-01",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:03+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+      "content_hash": "a324001ad9e3761019df53d68d1c22a639f50a30c8384ed453317290e233ba6f",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/c44de6b33233b00851db",
+      "word_count": 54030,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+        "https://www.anthropic.com/research/natural-language-autoencoders"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/c44de6b33233b00851db/README.md",
+      "summary_en_path": "articles/anthropic/2026/c44de6b33233b00851db/README.en.md"
+    },
+    {
+      "id": "c3666ffeb60463770b0f",
+      "source": "model-reports",
+      "title": "System Card: Claude Opus 4.6",
+      "description": null,
+      "published_at": "2026-02-01",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:59:43+00:00",
+      "canonical_url": "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+      "content_hash": "362ecc6039c143cf538ea576bbd642de6f02f079dd14f6f131bbbe09af136e4a",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/c3666ffeb60463770b0f",
+      "word_count": 54060,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/75130eefef08af5b37eb356f59ccfbe64985d54cb3184be2568db9fe287841f5.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/psm",
+        "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+        "https://transformer-circuits.pub/2026/june-update/index.html",
+        "https://www.anthropic.com/research/claude-code-auto-mode",
+        "https://www.anthropic.com/research/natural-language-autoencoders"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/c3666ffeb60463770b0f/README.md",
+      "summary_en_path": "articles/anthropic/2026/c3666ffeb60463770b0f/README.en.md"
+    },
+    {
+      "id": "d46a82f0c65f00ec121b",
+      "source": "model-reports",
+      "title": "Who’s in Charge? Disempowerment Patterns in Real-World LLM Usage",
+      "description": null,
+      "published_at": "2026-01-27",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:18:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2601.19062",
+      "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/d46a82f0c65f00ec121b",
+      "word_count": 53975,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/disempowerment-patterns"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d46a82f0c65f00ec121b/README.md",
+      "summary_en_path": "articles/anthropic/2026/d46a82f0c65f00ec121b/README.en.md"
+    },
+    {
+      "id": "888d7715f7c07ce44222",
+      "source": "model-reports",
+      "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+      "description": null,
+      "published_at": "2026-01-15",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T15:00:11+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2601.10387",
+      "content_hash": "37894241911f4a180d963a35e38dc139b952270c559a5c83ea94bfce2c1c248e",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/888d7715f7c07ce44222",
+      "word_count": 28256,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/assistant-axis"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/888d7715f7c07ce44222/README.md",
+      "summary_en_path": "articles/anthropic/2026/888d7715f7c07ce44222/README.en.md"
     }
   ]
 }

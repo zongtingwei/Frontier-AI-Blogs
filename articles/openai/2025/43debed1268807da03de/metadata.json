@@ -1,0 +1,62 @@
+{
+  "id": "43debed1268807da03de",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Operator System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/operator_system_card.pdf",
+  "canonical_url": "https://cdn.openai.com/operator_system_card.pdf",
+  "final_url": "https://cdn.openai.com/operator_system_card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/operator_system_card.pdf"
+  ],
+  "published_at": "2025-01-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/43debed1268807da03de",
+  "content_hash": "f7e1aad35ea14ec25eca2fd2068c0216a213489de5c154e196d78b1c26d9673b",
+  "file_hash": "72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d",
+  "file_path": "files/72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d",
+      "content_hash": "f7e1aad35ea14ec25eca2fd2068c0216a213489de5c154e196d78b1c26d9673b",
+      "path": "files/72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d.pdf",
+      "archived_at": "2026-11-13T14:57:46+00:00"
+    }
+  ],
+  "word_count": 5351,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:46+00:00",
+  "last_checked_at": "2026-11-13T15:05:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+    "https://openai.com/index/operator-system-card"
+  ],
+  "content_updated_at": "2026-11-13T14:57:46+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:46+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "GPT-4o’s vision capabilities with advanced reasoning through reinforcement learning.",
+    "productivity": "integrate and automate short, repetitive tasks in broader environments—ranging from internal\nprocess automation and end-to-end browser testing to consumer applications.",
+    "life-sciences": "We ran a biorisk tooling eval, which tests whether an agent can help automate wet lab or novel\ndesign work."
+  },
+  "classification_input_hash": "89482e2a5d1aa584ceaa3c16f015ddb90eadfca7922fd9f654f0abac2ecc4b70"
+}

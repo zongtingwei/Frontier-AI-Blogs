@@ -1,0 +1,57 @@
+{
+  "id": "c8deeaf7a626a8163a5b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: SV-driven TXR1 Tumor-board Utility Estimation",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/structural-variant-guided-tumor-therapy-benefit-risk-decision.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/structural-variant-guided-tumor-therapy-benefit-risk-decision.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/structural-variant-guided-tumor-therapy-benefit-risk-decision.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/structural-variant-guided-tumor-therapy-benefit-risk-decision.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/c8deeaf7a626a8163a5b",
+  "content_hash": "ac5038d40322d2b609d90b730af99185c383646ff9c3b30d51266a2ffd9e86ae",
+  "file_hash": "3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b",
+  "file_path": "files/3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b",
+      "content_hash": "ac5038d40322d2b609d90b730af99185c383646ff9c3b30d51266a2ffd9e86ae",
+      "path": "files/3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b.pdf",
+      "archived_at": "2026-11-13T15:01:37+00:00"
+    }
+  ],
+  "word_count": 7351,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:37+00:00",
+  "last_checked_at": "2026-11-13T15:07:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:01:37+00:00",
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:37+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "life-sciences": "Molecular tumor boards increasingly combine sequencing, expression, treatment-history, and toxicity\nevidence when deciding whether a patient should receive targeted therapy."
+  },
+  "classification_input_hash": "1fe3cb12d67b0d05b629c2b8a318d68ce09db777a1799dc0c9d899e08c038f66"
+}

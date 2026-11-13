@@ -1,0 +1,57 @@
+{
+  "id": "16e5e83b6544701468c6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Let's Verify Step by Step",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2305.20050",
+  "canonical_url": "https://arxiv.org/pdf/2305.20050",
+  "final_url": "https://arxiv.org/pdf/2305.20050",
+  "aliases": [
+    "https://arxiv.org/pdf/2305.20050"
+  ],
+  "published_at": "2023-05-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/16e5e83b6544701468c6",
+  "content_hash": "5fb35c2d1ad11bec5e7d1e045ddcc4faf20277b67f8b1860933ff64fd5941095",
+  "file_hash": "fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123",
+  "file_path": "files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123",
+      "content_hash": "5fb35c2d1ad11bec5e7d1e045ddcc4faf20277b67f8b1860933ff64fd5941095",
+      "path": "files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf",
+      "archived_at": "2026-11-13T15:08:06+00:00"
+    }
+  ],
+  "word_count": 8454,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:06+00:00",
+  "last_checked_at": "2026-11-13T15:08:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision"
+  ],
+  "content_updated_at": "2026-11-13T15:08:06+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:06+00:00",
+  "tag_evidence": {
+    "llm": "All large-scale models are finetuned from the base GPT-4 model (OpenAI, 2023)."
+  },
+  "classification_input_hash": "af74ca049730ae2c463207e3fdb93077a05c6433271e9e234163b802c08e2907"
+}

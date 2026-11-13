@@ -1,0 +1,63 @@
+{
+  "id": "0cfc2a4bf95ad1805d83",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "ChatGPT Images 2.5 System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/chatgpt-images-2-5",
+  "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-5/chatgpt-images-2-5.pdf",
+  "final_url": "https://deploymentsafety.openai.com/chatgpt-images-2-5/chatgpt-images-2-5.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/chatgpt-images-2-5",
+    "https://deploymentsafety.openai.com/chatgpt-images-2-5/chatgpt-images-2-5.pdf"
+  ],
+  "published_at": "2026-09-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/0cfc2a4bf95ad1805d83",
+  "content_hash": "b7805d980d6e7d5dee55a6a9cddf748c5530d972f2060bb6b71d9f1b3d073ed2",
+  "file_hash": "ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b",
+  "file_path": "files/ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": [
+      1
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b",
+      "content_hash": "b7805d980d6e7d5dee55a6a9cddf748c5530d972f2060bb6b71d9f1b3d073ed2",
+      "path": "files/ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b.pdf",
+      "archived_at": "2026-11-13T14:51:55+00:00"
+    }
+  ],
+  "word_count": 1680,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:51:55+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:51:55+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:51:55+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies.",
+    "life-sciences": "We found that\nit has comparable rates of recall and precision to our similar live text-based\nbiological risk mitigation systems."
+  },
+  "classification_input_hash": "536cb211c766f6d1c293665f08d4288e4fb3fa1eaff80b4b4baf6045c3e03616"
+}

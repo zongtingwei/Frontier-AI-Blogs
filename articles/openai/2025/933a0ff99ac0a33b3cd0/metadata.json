@@ -1,0 +1,57 @@
+{
+  "id": "933a0ff99ac0a33b3cd0",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Preventing URL-Based Data Exfiltration in Language-Model Agents",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf",
+  "final_url": "https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf"
+  ],
+  "published_at": "2025-01-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/933a0ff99ac0a33b3cd0",
+  "content_hash": "c1c96deb9c7f7e52be3113efe7c45e29bc233ff824da54ef96cfdbe9cbb9332a",
+  "file_hash": "9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56",
+  "file_path": "files/9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56",
+      "content_hash": "c1c96deb9c7f7e52be3113efe7c45e29bc233ff824da54ef96cfdbe9cbb9332a",
+      "path": "files/9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56.pdf",
+      "archived_at": "2026-11-13T14:58:08+00:00"
+    }
+  ],
+  "word_count": 2423,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:08+00:00",
+  "last_checked_at": "2026-11-13T15:06:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ai-agent-link-safety"
+  ],
+  "content_updated_at": "2026-11-13T14:58:08+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:08+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this paper, we\nformalize the threat model of these attacks and present mitigations developed\nfor ChatGPT Agents."
+  },
+  "classification_input_hash": "9aad5ca18c394060b3810723b4a2269686c6fcf6208a01550f59f7a3e3542df7"
+}

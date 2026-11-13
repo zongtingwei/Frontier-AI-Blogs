@@ -1,0 +1,59 @@
+{
+  "id": "e00f74df20cd8064349a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GPT-4 Technical Report",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2303.08774",
+  "canonical_url": "https://arxiv.org/pdf/2303.08774",
+  "final_url": "https://arxiv.org/pdf/2303.08774",
+  "aliases": [
+    "https://arxiv.org/pdf/2303.08774"
+  ],
+  "published_at": "2023-03-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/e00f74df20cd8064349a",
+  "content_hash": "056d5d4de1cea5aadc41e26f45fd018ddeabb03df64eef0eeacfffa40a907700",
+  "file_hash": "c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774",
+  "file_path": "files/c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774.pdf",
+  "pages": 100,
+  "extraction_quality": {
+    "pages": 100,
+    "low_text_pages": [
+      79
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774",
+      "content_hash": "056d5d4de1cea5aadc41e26f45fd018ddeabb03df64eef0eeacfffa40a907700",
+      "path": "files/c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774.pdf",
+      "archived_at": "2026-11-13T14:57:01+00:00"
+    }
+  ],
+  "word_count": 45080,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:01+00:00",
+  "last_checked_at": "2026-11-13T15:05:34+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-4-research"
+  ],
+  "content_updated_at": "2026-11-13T14:57:01+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:01+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "accept image and text inputs and produce text outputs."
+  },
+  "classification_input_hash": "60b7ef59c4c35828964949552a5cf4569af367034e9b1ae5ddc6302a6aec64eb"
+}

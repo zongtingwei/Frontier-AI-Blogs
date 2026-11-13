@@ -1,0 +1,53 @@
+{
+  "id": "48d21f9a185c795960a1",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Stochastic Neural Networks for Hierarchical Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1704.03012",
+  "canonical_url": "https://arxiv.org/pdf/1704.03012",
+  "final_url": "https://arxiv.org/pdf/1704.03012",
+  "aliases": [
+    "https://arxiv.org/pdf/1704.03012"
+  ],
+  "published_at": "2017-04-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/48d21f9a185c795960a1",
+  "content_hash": "a1bdccc1717c8e21ddefbb54ad8c5050cedeb110afd77e3e7f0cebfdd5cb6d40",
+  "file_hash": "10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83",
+  "file_path": "files/10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83",
+      "content_hash": "a1bdccc1717c8e21ddefbb54ad8c5050cedeb110afd77e3e7f0cebfdd5cb6d40",
+      "path": "files/10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 9449,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/stochastic-neural-networks-for-hierarchical-reinforcement-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "98b39150d6b25b16c103f5a44f7e57e2e3b2e3f121f1c4b6bd0df877e2ad49b1"
+}

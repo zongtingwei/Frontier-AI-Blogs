@@ -1,0 +1,57 @@
+{
+  "id": "37b1c9a41d5c3da582c2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Generative Pretraining from Pixels",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V1_ICML.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V1_ICML.pdf",
+  "final_url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V1_ICML.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V1_ICML.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/37b1c9a41d5c3da582c2",
+  "content_hash": "4b9a4fb23b6c7d3aad849127865a1b13ecae2d155632c77f1b1e52421b226f4e",
+  "file_hash": "8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90",
+  "file_path": "files/8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90",
+      "content_hash": "4b9a4fb23b6c7d3aad849127865a1b13ecae2d155632c77f1b1e52421b226f4e",
+      "path": "files/8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 8733,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/image-gpt"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "Our largest model, iGPT-L, is essentially identical to GPT-2."
+  },
+  "classification_input_hash": "784a1de9d36c3fd44452726e3617511629dcfdfd3ebbeb12d49da04e9139ae40"
+}

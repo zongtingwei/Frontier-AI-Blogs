@@ -1,0 +1,61 @@
+{
+  "id": "48b8b78f313a9bda74a1",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-6 Sol and GPT-6 Luna: October 2026 update",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-october",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-october",
+    "https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf"
+  ],
+  "published_at": "2026-10-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/48b8b78f313a9bda74a1",
+  "content_hash": "30301d136fca51db75c088ee65d899a6eed6b11ffcda3c83ecaf7abefe6098db",
+  "file_hash": "1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603",
+  "file_path": "files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603",
+      "content_hash": "30301d136fca51db75c088ee65d899a6eed6b11ffcda3c83ecaf7abefe6098db",
+      "path": "files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf",
+      "archived_at": "2026-11-13T14:52:46+00:00"
+    }
+  ],
+  "word_count": 3068,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:46+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:46+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:46+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "In this section, we evaluate model robustness to jailbreaks: adversarial\npromptsdesignedtocircumventmodelrefusaltrainingandelicitharmful\nassistance.",
+    "life-sciences": "MentalHealthBenchisanopenbenchmarkdevelopedwithmentalhealth\nexpertsformeasuringhowAIsystemsrespondinrealisticmentalhealth\nconversations."
+  },
+  "classification_input_hash": "773a9167676b7e43fd9bbad62a5621d3dddb62e1c1a9d529fe07a14a9be05e4c"
+}

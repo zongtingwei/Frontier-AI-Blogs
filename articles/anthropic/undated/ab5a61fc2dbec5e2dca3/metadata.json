@@ -1,0 +1,58 @@
+{
+  "id": "ab5a61fc2dbec5e2dca3",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Confidential Inference Systems: Design principles and security risks",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/8bdb51c584ff7c2eaa286e44311b0a45b57c3ec4.pdf",
+  "final_url": "https://www-cdn.anthropic.com/8bdb51c584ff7c2eaa286e44311b0a45b57c3ec4.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf",
+    "https://www-cdn.anthropic.com/8bdb51c584ff7c2eaa286e44311b0a45b57c3ec4.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/ab5a61fc2dbec5e2dca3",
+  "content_hash": "357c62f69d0d2fe21c83084abebca949743affee34a6d810d66dac5f1699e2f4",
+  "file_hash": "62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c",
+  "file_path": "files/62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c",
+      "content_hash": "357c62f69d0d2fe21c83084abebca949743affee34a6d810d66dac5f1699e2f4",
+      "path": "files/62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c.pdf",
+      "archived_at": "2026-11-13T14:59:39+00:00"
+    }
+  ],
+  "word_count": 9923,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:39+00:00",
+  "last_checked_at": "2026-11-13T15:06:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+  ],
+  "content_updated_at": "2026-11-13T14:59:39+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:39+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "confidential computing technologies to implement an AI model"
+  },
+  "classification_input_hash": "024cc06e2e2052e60e932dcc083be4297899d5dc75cb523e24b038223ba4b7f8"
+}

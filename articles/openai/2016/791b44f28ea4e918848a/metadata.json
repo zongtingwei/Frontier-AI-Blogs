@@ -1,0 +1,57 @@
+{
+  "id": "791b44f28ea4e918848a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improved Techniques for Training GANs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.03498",
+  "canonical_url": "https://arxiv.org/pdf/1606.03498",
+  "final_url": "https://arxiv.org/pdf/1606.03498",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.03498"
+  ],
+  "published_at": "2016-06-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/791b44f28ea4e918848a",
+  "content_hash": "ce7b3db2d699b9986289cbb7f5d737eb5aa8b9eaf165d90f7f37c32af0e0b590",
+  "file_hash": "933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301",
+  "file_path": "files/933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301",
+      "content_hash": "ce7b3db2d699b9986289cbb7f5d737eb5aa8b9eaf165d90f7f37c32af0e0b590",
+      "path": "files/933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301.pdf",
+      "archived_at": "2026-11-13T15:07:28+00:00"
+    }
+  ],
+  "word_count": 5283,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:28+00:00",
+  "last_checked_at": "2026-11-13T15:07:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/infrastructure-for-deep-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:07:28+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:28+00:00",
+  "tag_evidence": {
+    "llm": "Generative adversarial networks are a promising class of generative models that has so far been\nheld back by unstable training and by the lack of a proper evaluation metric."
+  },
+  "classification_input_hash": "55382933312294cf497a021793b9b5546e6996f1fe8be34005fef54717e3e1de"
+}

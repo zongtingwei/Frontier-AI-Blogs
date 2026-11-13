@@ -1,0 +1,58 @@
+{
+  "id": "3b15d1c53ffbb1b637d7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Text and Code Embeddings by Contrastive Pre-Training",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2201.10005",
+  "canonical_url": "https://arxiv.org/pdf/2201.10005",
+  "final_url": "https://arxiv.org/pdf/2201.10005",
+  "aliases": [
+    "https://arxiv.org/pdf/2201.10005"
+  ],
+  "published_at": "2022-01-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/3b15d1c53ffbb1b637d7",
+  "content_hash": "bb57a93e439bf1e0896b9166b4ad9f2bd011b62f98bc94393b06a978b620e324",
+  "file_hash": "6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d",
+  "file_path": "files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d",
+      "content_hash": "bb57a93e439bf1e0896b9166b4ad9f2bd011b62f98bc94393b06a978b620e324",
+      "path": "files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf",
+      "archived_at": "2026-11-13T15:07:16+00:00"
+    }
+  ],
+  "word_count": 8565,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:16+00:00",
+  "last_checked_at": "2026-11-13T15:07:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/new-and-improved-embedding-model",
+    "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training"
+  ],
+  "content_updated_at": "2026-11-13T15:07:16+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:16+00:00",
+  "tag_evidence": {
+    "llm": "Comparison of cpt-text to previous methods on 11 zero-shot search tasks in the BEIR evaluation suite"
+  },
+  "classification_input_hash": "e16c973ef8077ebc3914d8f671a9fb521f79282f8fa9428777b17519f93c88bb"
+}

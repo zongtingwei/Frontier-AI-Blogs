@@ -1,0 +1,53 @@
+{
+  "id": "af54e82574930ce247be",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "UCB Exploration via Q-Ensembles",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.01502",
+  "canonical_url": "https://arxiv.org/pdf/1706.01502",
+  "final_url": "https://arxiv.org/pdf/1706.01502",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.01502"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/af54e82574930ce247be",
+  "content_hash": "83ea1cd6035fc2dd5154214b4049eb440df8a82d7cf1413a8c8de522d452f1d1",
+  "file_hash": "10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927",
+  "file_path": "files/10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927",
+      "content_hash": "83ea1cd6035fc2dd5154214b4049eb440df8a82d7cf1413a8c8de522d452f1d1",
+      "path": "files/10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927.pdf",
+      "archived_at": "2026-11-13T15:07:53+00:00"
+    }
+  ],
+  "word_count": 6908,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:53+00:00",
+  "last_checked_at": "2026-11-13T15:07:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ucb-exploration-via-q-ensembles"
+  ],
+  "content_updated_at": "2026-11-13T15:07:53+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:53+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "30cde7c4ae1084a93196abad48f5f23c755c9199f9f95e613863b2b0f16392fb"
+}

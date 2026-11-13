@@ -1,0 +1,59 @@
+{
+  "id": "321354e8fc219b2bce8b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Agentic Property-Based Testing: Finding Bugs Across the Python Ecosystem",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.09907",
+  "canonical_url": "https://arxiv.org/pdf/2510.09907",
+  "final_url": "https://arxiv.org/pdf/2510.09907",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.09907"
+  ],
+  "published_at": "2025-10-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/321354e8fc219b2bce8b",
+  "content_hash": "9e83c21b966ff20455184f2d346de205110fac6df3aff5ca3b944f440ab2e476",
+  "file_hash": "326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026",
+  "file_path": "files/326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026",
+      "content_hash": "9e83c21b966ff20455184f2d346de205110fac6df3aff5ca3b944f440ab2e476",
+      "path": "files/326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026.pdf",
+      "archived_at": "2026-11-13T15:00:13+00:00"
+    }
+  ],
+  "word_count": 10225,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:13+00:00",
+  "last_checked_at": "2026-11-13T15:06:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/property-based-testing"
+  ],
+  "content_updated_at": "2026-11-13T15:00:13+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:13+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our evaluation demonstrates that LLM-guided property-based testing can systematically uncover\nbugs missed by traditional testing.",
+    "productivity": "Write tests: Translate these properties into Hypothesis property-based tests."
+  },
+  "classification_input_hash": "e4d49883f2861e5bdaedaa63365a9362fdecc5043141f209c59bc1fb6577e538"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "f46017bf5f77e5177263",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improved Techniques for Training Consistency Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2310.14189",
+  "canonical_url": "https://arxiv.org/pdf/2310.14189",
+  "final_url": "https://arxiv.org/pdf/2310.14189",
+  "aliases": [
+    "https://arxiv.org/pdf/2310.14189"
+  ],
+  "published_at": "2023-10-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/f46017bf5f77e5177263",
+  "content_hash": "ffc0743ea0c729f0542c7bd2f41bce764ad2fd2bb46e44fbdbc56fc45fb62ee6",
+  "file_hash": "2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31",
+  "file_path": "files/2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31",
+      "content_hash": "ffc0743ea0c729f0542c7bd2f41bce764ad2fd2bb46e44fbdbc56fc45fb62ee6",
+      "path": "files/2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31.pdf",
+      "archived_at": "2026-11-13T15:08:32+00:00"
+    }
+  ],
+  "word_count": 9873,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:32+00:00",
+  "last_checked_at": "2026-11-13T15:08:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/improved-techniques-for-training-consistency-models"
+  ],
+  "content_updated_at": "2026-11-13T15:08:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:32+00:00",
+  "tag_evidence": {
+    "llm": "Consistency models are a nascent family of generative models that can sample"
+  },
+  "classification_input_hash": "2530b2f4f8fba7278d4b9064ef2ac07ca8bb1e521b35a87923512b3afaa3b35c"
+}

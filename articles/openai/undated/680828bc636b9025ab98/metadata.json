@@ -1,0 +1,59 @@
+{
+  "id": "680828bc636b9025ab98",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "ChatGPT and the price of work",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/ChatGPT-and-the-price-of-work_report.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/ChatGPT-and-the-price-of-work_report.pdf",
+  "final_url": "https://cdn.openai.com/pdf/ChatGPT-and-the-price-of-work_report.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/ChatGPT-and-the-price-of-work_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/680828bc636b9025ab98",
+  "content_hash": "41528284a7ec61d73dee7ca6c9f86477f4885c80d4647e4f7f383b5971808bea",
+  "file_hash": "fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775",
+  "file_path": "files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775",
+      "content_hash": "41528284a7ec61d73dee7ca6c9f86477f4885c80d4647e4f7f383b5971808bea",
+      "path": "files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf",
+      "archived_at": "2026-11-13T14:56:04+00:00"
+    }
+  ],
+  "word_count": 5839,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:04+00:00",
+  "last_checked_at": "2026-11-13T15:05:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/equipping-workers-with-insights-about-compensation"
+  ],
+  "content_updated_at": "2026-11-13T14:56:04+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:04+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The evaluation pairs occupation titles with 2024 OEWS benchmark wages and\nasks the model for a mean annual wage estimate.",
+    "productivity": "Users most often come to ChatGPT either to translate pay format calculations\n(e.g., convert hourly wages to a yearly salary) or to benchmark a concrete outside\noption."
+  },
+  "classification_input_hash": "5a02f55e1d36c99781fe0905102a65746d830c7466e3eaa087c28a38bb1edb74"
+}

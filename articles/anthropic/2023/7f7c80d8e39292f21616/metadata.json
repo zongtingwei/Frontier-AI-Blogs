@@ -1,0 +1,57 @@
+{
+  "id": "7f7c80d8e39292f21616",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Specific versus General Principles for Constitutional AI",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2310.13798",
+  "canonical_url": "https://arxiv.org/pdf/2310.13798",
+  "final_url": "https://arxiv.org/pdf/2310.13798",
+  "aliases": [
+    "https://arxiv.org/pdf/2310.13798"
+  ],
+  "published_at": "2023-10-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2023/7f7c80d8e39292f21616",
+  "content_hash": "90475de5e0c5f492a7457b6f7817817e2449525bca759248aa5f3d656ee4fd53",
+  "file_hash": "c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5",
+  "file_path": "files/c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5.pdf",
+  "pages": 52,
+  "extraction_quality": {
+    "pages": 52,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5",
+      "content_hash": "90475de5e0c5f492a7457b6f7817817e2449525bca759248aa5f3d656ee4fd53",
+      "path": "files/c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5.pdf",
+      "archived_at": "2026-11-13T15:09:08+00:00"
+    }
+  ],
+  "word_count": 29242,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:08+00:00",
+  "last_checked_at": "2026-11-13T15:09:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai"
+  ],
+  "content_updated_at": "2026-11-13T15:09:08+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:08+00:00",
+  "tag_evidence": {
+    "llm": "Finally, we fine-tune a language model via reinforcement learning (RL) using the GfH preference model as\na reward model, resulting in a policy model trained by Reinforcement Learning from AI Feedback (RLAIF)."
+  },
+  "classification_input_hash": "c39c4e7ef5fe3b0c23840a6f0858b3d569c63f40ce3cf73f1f346c57c92643c7"
+}

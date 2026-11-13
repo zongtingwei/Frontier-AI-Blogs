@@ -1,0 +1,59 @@
+{
+  "id": "043fc882231784524c61",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "How Claude performs on NMR prediction and structure elucidation",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+  "final_url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf"
+  ],
+  "published_at": "2026-06-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/043fc882231784524c61",
+  "content_hash": "ecbf4116ac241845ff3c0c537380e712bbffd2cdd0a5e958894fbe71c718ba55",
+  "file_hash": "accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe",
+  "file_path": "files/accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe",
+      "content_hash": "ecbf4116ac241845ff3c0c537380e712bbffd2cdd0a5e958894fbe71c718ba55",
+      "path": "files/accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe.pdf",
+      "archived_at": "2026-11-13T15:00:02+00:00"
+    }
+  ],
+  "word_count": 2992,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:02+00:00",
+  "last_checked_at": "2026-11-13T15:06:35+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/making-claude-a-chemist"
+  ],
+  "content_updated_at": "2026-11-13T15:00:02+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We assessed Claude in both directions: 20 compounds for forward shift prediction against\nChemDraw and MestReNova, and 15 for inverse structure elucidation.",
+    "productivity": "Confirming the product of a known reaction, ruling out a regioisomer,\nsanity-checking an assignment, and triaging which compounds need 2D experiments"
+  },
+  "classification_input_hash": "55c4132133e403125e7a22d65dad36c5f74a7728b9f2257611ccfd36114b5848"
+}

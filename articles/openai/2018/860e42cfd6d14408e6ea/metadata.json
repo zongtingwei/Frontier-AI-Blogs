@@ -1,0 +1,57 @@
+{
+  "id": "860e42cfd6d14408e6ea",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AI safety via debate",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1805.00899",
+  "canonical_url": "https://arxiv.org/pdf/1805.00899",
+  "final_url": "https://arxiv.org/pdf/1805.00899",
+  "aliases": [
+    "https://arxiv.org/pdf/1805.00899"
+  ],
+  "published_at": "2018-10-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/860e42cfd6d14408e6ea",
+  "content_hash": "378c526fbbf0cbbf56afeda2c4dbc360a5db05a551b255a4f28610e9557a3b3f",
+  "file_hash": "58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f",
+  "file_path": "files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f",
+      "content_hash": "378c526fbbf0cbbf56afeda2c4dbc360a5db05a551b255a4f28610e9557a3b3f",
+      "path": "files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 13895,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/debate"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Our eventual goal is natural language debate, where the human judges a dialog between the agents."
+  },
+  "classification_input_hash": "b142d12eb6a8195eae2908edab84a24651fcf79a16dead057dc46c759eae3d1b"
+}

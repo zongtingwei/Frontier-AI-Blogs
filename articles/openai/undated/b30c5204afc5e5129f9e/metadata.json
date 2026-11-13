@@ -1,0 +1,59 @@
+{
+  "id": "b30c5204afc5e5129f9e",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Release Strategies and the Social Impacts of Language Models",
+  "description": null,
+  "url": "https://cdn.openai.com/GPT_2_August_Report.pdf",
+  "canonical_url": "https://cdn.openai.com/GPT_2_August_Report.pdf",
+  "final_url": "https://cdn.openai.com/GPT_2_August_Report.pdf",
+  "aliases": [
+    "https://cdn.openai.com/GPT_2_August_Report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/b30c5204afc5e5129f9e",
+  "content_hash": "4f4c98a9bec5827d09fa182752b1881c700a7a8ead8998dae6df4b45478b17f3",
+  "file_hash": "493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5",
+  "file_path": "files/493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5",
+      "content_hash": "4f4c98a9bec5827d09fa182752b1881c700a7a8ead8998dae6df4b45478b17f3",
+      "path": "files/493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5.pdf",
+      "archived_at": "2026-11-13T14:58:03+00:00"
+    }
+  ],
+  "word_count": 11000,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:03+00:00",
+  "last_checked_at": "2026-11-13T15:05:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-2-6-month-follow-up"
+  ],
+  "content_updated_at": "2026-11-13T14:58:03+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:03+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We are also working with the University of Oregon to develop a battery of bias probes\nfor language models,",
+    "productivity": "Grammarly published a paper highlighting GPT-2’s utility in grammatical\nerror correction [2]."
+  },
+  "classification_input_hash": "3bd3830b609c87f7919309300a33ccbb4fd77b064da2358f2d79e5fb142c37c6"
+}

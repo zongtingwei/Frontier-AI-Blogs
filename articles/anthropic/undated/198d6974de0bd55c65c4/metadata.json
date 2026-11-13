@@ -1,0 +1,57 @@
+{
+  "id": "198d6974de0bd55c65c4",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A General Language Assistant as a Laboratory for Alignment",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2112.00861",
+  "canonical_url": "https://arxiv.org/pdf/2112.00861",
+  "final_url": "https://arxiv.org/pdf/2112.00861",
+  "aliases": [
+    "https://arxiv.org/pdf/2112.00861"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/198d6974de0bd55c65c4",
+  "content_hash": "8c43ae8f4a4bedbd9666967bdde233a316d26c948b9dc321e7b3748ecd6301ac",
+  "file_hash": "8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069",
+  "file_path": "files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf",
+  "pages": 48,
+  "extraction_quality": {
+    "pages": 48,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069",
+      "content_hash": "8c43ae8f4a4bedbd9666967bdde233a316d26c948b9dc321e7b3748ecd6301ac",
+      "path": "files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf",
+      "archived_at": "2026-11-13T15:08:55+00:00"
+    }
+  ],
+  "word_count": 24866,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:55+00:00",
+  "last_checked_at": "2026-11-13T15:08:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment"
+  ],
+  "content_updated_at": "2026-11-13T15:08:55+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:55+00:00",
+  "tag_evidence": {
+    "llm": "In this section we will study a variety of zero-shot evaluations for alignment with and without prompting."
+  },
+  "classification_input_hash": "a7ffed081a2acc04df044a76831b88bc89ac97501ddc528c05d6c4aa8b5426ff"
+}

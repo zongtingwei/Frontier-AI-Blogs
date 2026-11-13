@@ -1,0 +1,57 @@
+{
+  "id": "7db0b9244bb1fd42ae98",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2103.00020",
+  "canonical_url": "https://arxiv.org/pdf/2103.00020",
+  "final_url": "https://arxiv.org/pdf/2103.00020",
+  "aliases": [
+    "https://arxiv.org/pdf/2103.00020"
+  ],
+  "published_at": "2021-02-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2021/7db0b9244bb1fd42ae98",
+  "content_hash": "385c74b3e7d89f11c152495377249a970b4a22e49ab629d06cfbd7433006a888",
+  "file_hash": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+  "file_path": "files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf",
+  "pages": 48,
+  "extraction_quality": {
+    "pages": 48,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+      "content_hash": "385c74b3e7d89f11c152495377249a970b4a22e49ab629d06cfbd7433006a888",
+      "path": "files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf",
+      "archived_at": "2026-11-13T14:57:23+00:00"
+    }
+  ],
+  "word_count": 35898,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:23+00:00",
+  "last_checked_at": "2026-11-13T15:05:35+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/clip"
+  ],
+  "content_updated_at": "2026-11-13T14:57:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:23+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "CLIP jointly trains an image encoder and a text encoder to predict the correct pairings"
+  },
+  "classification_input_hash": "5865283b07c86f06118178c51024757739f18a203c0238a490ce362ba5d02936"
+}

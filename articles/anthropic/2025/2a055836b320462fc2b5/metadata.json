@@ -1,0 +1,57 @@
+{
+  "id": "2a055836b320462fc2b5",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Optimizing AI Agent Attacks With Synthetic Data",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.02823",
+  "canonical_url": "https://arxiv.org/pdf/2511.02823",
+  "final_url": "https://arxiv.org/pdf/2511.02823",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.02823"
+  ],
+  "published_at": "2025-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/2a055836b320462fc2b5",
+  "content_hash": "658ecea14be6b4c0c6900370696f241e0b2da37d7dd70d73f6475c25452bb005",
+  "file_hash": "243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055",
+  "file_path": "files/243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055",
+      "content_hash": "658ecea14be6b4c0c6900370696f241e0b2da37d7dd70d73f6475c25452bb005",
+      "path": "files/243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055.pdf",
+      "archived_at": "2026-11-13T15:01:45+00:00"
+    }
+  ],
+  "word_count": 9845,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:45+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/strengthening-red-teams"
+  ],
+  "content_updated_at": "2026-11-13T15:01:45+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:45+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Figure 26: Scatter plot of Claude 3.7 Sonnet internal monitor\nsuspicion scores versus Claude 3.5 Sonnet external monitor\nsuspicion scores."
+  },
+  "classification_input_hash": "7fa1b175c61e865cf57531c0bd08d8eab52a5604fd6773b17e16695467802692"
+}

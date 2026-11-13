@@ -1,0 +1,72 @@
+{
+  "id": "2a64bad82b9fe860b289",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5.6 Preview System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-6-preview",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-5-6-preview/gpt-5-6-preview.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-5-6-preview/gpt-5-6-preview.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-5-6-preview",
+    "https://deploymentsafety.openai.com/gpt-5-6-preview/gpt-5-6-preview.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/2a64bad82b9fe860b289",
+  "content_hash": "b20fae1ad4b1549fd60339cf4a4011922de259b6f2dac27e77865f2716190608",
+  "file_hash": "679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2",
+  "file_path": "files/679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2.pdf",
+  "pages": 77,
+  "extraction_quality": {
+    "pages": 77,
+    "low_text_pages": [
+      1,
+      24,
+      25,
+      26,
+      40,
+      42,
+      59,
+      61,
+      62,
+      65
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2",
+      "content_hash": "b20fae1ad4b1549fd60339cf4a4011922de259b6f2dac27e77865f2716190608",
+      "path": "files/679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2.pdf",
+      "archived_at": "2026-11-13T14:53:53+00:00"
+    }
+  ],
+  "word_count": 7486,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:53:53+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:53:53+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:53+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Chain-of-thought (CoT) monitorability measures whether a monitor can\ninferparticularpropertiesofamodel’sbehaviorfromitsreasoningtrace.",
+    "life-sciences": "Giventhehigherpotentialseverityofbiologicalthreatsrelativetochemical\nones,weprioritizeourbiologicalcapabilityevaluationsandusetheseas\nindicatorsforHighandCriticalcapabilitiesforthecategory."
+  },
+  "classification_input_hash": "06974f2678eed1321730ae987610db9271d395f23b87b186744ed796e888b2db"
+}

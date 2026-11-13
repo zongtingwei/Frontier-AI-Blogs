@@ -1,0 +1,53 @@
+{
+  "id": "29d9036eedf2ce0e8bad",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "RL²: Fast Reinforcement Learning via Slow Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.02779",
+  "canonical_url": "https://arxiv.org/pdf/1611.02779",
+  "final_url": "https://arxiv.org/pdf/1611.02779",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.02779"
+  ],
+  "published_at": "2016-11-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/29d9036eedf2ce0e8bad",
+  "content_hash": "bb85fedc3dc47fee7048dd910e991ff52dca82236951f7c97760005b58425da3",
+  "file_hash": "39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8",
+  "file_path": "files/39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8",
+      "content_hash": "bb85fedc3dc47fee7048dd910e991ff52dca82236951f7c97760005b58425da3",
+      "path": "files/39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7479,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/rl2"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "f97aecc660df2b5b60901d09f0591ab861b5e0267f150d369b961f7a8422e133"
+}

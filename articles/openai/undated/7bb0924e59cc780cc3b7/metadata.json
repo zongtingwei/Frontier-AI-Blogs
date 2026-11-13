@@ -1,0 +1,57 @@
+{
+  "id": "7bb0924e59cc780cc3b7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "FrontierScience: Evaluating AI’s Ability to Perform Expert-Level Scientific Tasks",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf",
+  "final_url": "https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/7bb0924e59cc780cc3b7",
+  "content_hash": "06ec47aa79e56ca81e7f16e16eb721e0786fac8e1ff63cc704269dbf56d12c32",
+  "file_hash": "d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56",
+  "file_path": "files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56",
+      "content_hash": "06ec47aa79e56ca81e7f16e16eb721e0786fac8e1ff63cc704269dbf56d12c32",
+      "path": "files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 4747,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/frontierscience"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "Language models’ reasoning capabilities have significantly advanced in scientific domains."
+  },
+  "classification_input_hash": "048d00ab2991b9e2f96c4e3c99bca05f5b8b4f215b21788f2e1e19cec0a39ca2"
+}

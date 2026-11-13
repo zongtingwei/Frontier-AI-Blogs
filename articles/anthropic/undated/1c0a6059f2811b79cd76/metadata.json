@@ -1,0 +1,58 @@
+{
+  "id": "1c0a6059f2811b79cd76",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/4fb35becb0cd87e1/original/SHADE-Arena-Paper.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/f4a31075d4763a01db68760733bb7b059e528781.pdf",
+  "final_url": "https://www-cdn.anthropic.com/f4a31075d4763a01db68760733bb7b059e528781.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/4fb35becb0cd87e1/original/SHADE-Arena-Paper.pdf",
+    "https://www-cdn.anthropic.com/f4a31075d4763a01db68760733bb7b059e528781.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/1c0a6059f2811b79cd76",
+  "content_hash": "079ed2c78648daa9bdaa231791a4deef1347444aca462184624d60727b17ff5f",
+  "file_hash": "910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018",
+  "file_path": "files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf",
+  "pages": 51,
+  "extraction_quality": {
+    "pages": 51,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018",
+      "content_hash": "079ed2c78648daa9bdaa231791a4deef1347444aca462184624d60727b17ff5f",
+      "path": "files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf",
+      "archived_at": "2026-11-13T15:00:42+00:00"
+    }
+  ],
+  "word_count": 28282,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:42+00:00",
+  "last_checked_at": "2026-11-13T15:06:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/shade-arena-sabotage-monitoring"
+  ],
+  "content_updated_at": "2026-11-13T15:00:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:42+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We can also use SHADE-Arena to measure the capability of current frontier LLMs to identify attacks."
+  },
+  "classification_input_hash": "7e21daa7007a7807863f635e2fa0f68011f7fdd14cca8728aafb349e88f0cd07"
+}

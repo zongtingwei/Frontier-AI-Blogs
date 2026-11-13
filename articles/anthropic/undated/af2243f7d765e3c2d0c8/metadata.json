@@ -1,0 +1,60 @@
+{
+  "id": "af2243f7d765e3c2d0c8",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Automated Researchers Can Reliably Mitigate Alignment Failures",
+  "description": null,
+  "url": "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
+  "canonical_url": "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
+  "final_url": "https://www-cdn.anthropic.com/7b1c44894e980876479947dcdd40716278aeeffd/automated-alignment-researchers-august-2026.pdf",
+  "aliases": [
+    "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
+    "https://www-cdn.anthropic.com/7b1c44894e980876479947dcdd40716278aeeffd/automated-alignment-researchers-august-2026.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/af2243f7d765e3c2d0c8",
+  "content_hash": "a22901ece63c873cbcf221b9fde35826889185957e17242c8d6c098a47b6661d",
+  "file_hash": "a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6",
+  "file_path": "files/a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6.pdf",
+  "pages": 51,
+  "extraction_quality": {
+    "pages": 51,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6",
+      "content_hash": "a22901ece63c873cbcf221b9fde35826889185957e17242c8d6c098a47b6661d",
+      "path": "files/a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6.pdf",
+      "archived_at": "2026-11-13T14:59:19+00:00"
+    }
+  ],
+  "word_count": 27523,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:19+00:00",
+  "last_checked_at": "2026-11-13T15:06:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
+  ],
+  "content_updated_at": "2026-11-13T14:59:19+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:19+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Across ten alignment failures, AARs find training methods that close much of the safety headroom",
+    "productivity": "Each librarian searches the web, reads the papers it finds, and writes one structured entry per method"
+  },
+  "classification_input_hash": "284ad2b3515a0d3232faaa2803723069a6792376d188c693bac56421aaace5c9"
+}

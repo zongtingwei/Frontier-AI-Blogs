@@ -1,0 +1,58 @@
+{
+  "id": "05da11cc5948ac57b3c4",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "A Holistic Approach to Undesired Content Detection in the Real World",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2208.03274",
+  "canonical_url": "https://arxiv.org/pdf/2208.03274",
+  "final_url": "https://arxiv.org/pdf/2208.03274",
+  "aliases": [
+    "https://arxiv.org/pdf/2208.03274"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/05da11cc5948ac57b3c4",
+  "content_hash": "4bc87edf1aed72a1a210191ea0e55756e3f166c49449d6c46873246912ad3943",
+  "file_hash": "6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422",
+  "file_path": "files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422",
+      "content_hash": "4bc87edf1aed72a1a210191ea0e55756e3f166c49449d6c46873246912ad3943",
+      "path": "files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf",
+      "archived_at": "2026-11-13T14:56:48+00:00"
+    }
+  ],
+  "word_count": 11887,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:48+00:00",
+  "last_checked_at": "2026-11-13T15:05:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world",
+    "https://openai.com/index/new-and-improved-content-moderation-tooling"
+  ],
+  "content_updated_at": "2026-11-13T14:56:48+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:48+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our model is a lightweight transformer decoder model"
+  },
+  "classification_input_hash": "9baed41ff7de64486f7f8d64f64d4a9ebe9c5a7682b5e6353aec8de93bd263e9"
+}

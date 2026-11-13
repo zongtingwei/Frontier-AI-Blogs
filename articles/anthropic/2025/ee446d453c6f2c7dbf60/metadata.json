@@ -1,0 +1,65 @@
+{
+  "id": "ee446d453c6f2c7dbf60",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+  "final_url": "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
+  ],
+  "published_at": "2025-05-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/ee446d453c6f2c7dbf60",
+  "content_hash": "b2cb08e13c02ee04cae7361da1dff418a3ebac16f66edd12d191eec6b2867eb9",
+  "file_hash": "5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb",
+  "file_path": "files/5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb.pdf",
+  "pages": 124,
+  "extraction_quality": {
+    "pages": 124,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb",
+      "content_hash": "b2cb08e13c02ee04cae7361da1dff418a3ebac16f66edd12d191eec6b2867eb9",
+      "path": "files/5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb.pdf",
+      "archived_at": "2026-11-13T14:58:30+00:00"
+    }
+  ],
+  "word_count": 34227,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:30+00:00",
+  "last_checked_at": "2026-11-13T15:06:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/psm",
+    "https://www.anthropic.com/institute/recursive-self-improvement",
+    "https://www.anthropic.com/news/deprecation-commitments",
+    "https://www.anthropic.com/research/persona-selection-model",
+    "https://www.anthropic.com/research/project-fetch-robot-dog"
+  ],
+  "content_updated_at": "2026-11-13T14:58:30+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:30+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This system card introduces Claude Opus 4 and Claude Sonnet 4, two new hybrid reasoning\nlarge language models from Anthropic.",
+    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding.",
+    "life-sciences": "We primarily focus on biological risks with the largest consequences, such as pandemics."
+  },
+  "classification_input_hash": "490f4afd01069ba91c06ef7d1202e7d7625357ee1b31a9174b41b385995a9eb7"
+}

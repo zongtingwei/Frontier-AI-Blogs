@@ -118,6 +118,7 @@ def write_reading_indexes(rows):
         english_link = f' · [English](../../en/{publisher}/README.md)' if (ROOT / f'indexes/en/{publisher}/README.md').is_file() else ''
         lines = [f'# {label} 博客索引', '', '[返回仓库首页](../../../README.md)' + english_link, '',
                  f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部博客](all.md)**', '',
+                 '**[技术报告与 System/Model Card](reports.md)**' if (folder / 'reports.md').exists() else '', '',
                  '## 按专题浏览', '', '| 专题 | 博客数 |', '|---|---:|']
         for topic in ('llm', 'productivity', 'life-sciences'):
             lines.append(f'| [{TOPIC_LABELS[topic]}]({topic}.md) | {sum(topic in r["tags"] for r in selected):,} |')
@@ -336,6 +337,13 @@ def report():
                 f'[按年份浏览]({index}/by-year/{year}.md) · [原文存档](original.md)' +
                 (' · [English summary](README.en.md)' if english_current(r, ROOT) else '') + '\n\n' +
                 (f'发布日期：{r["published_at"]}\n\n' if r.get('published_at') else '') + body.strip() + '\n')
+            if r.get('kind') == 'model_report':
+                reader_path.write_text(heading + '\n\n' +
+                    f'[{PUBLISHER_LABELS[r["publisher"]]} 报告目录]({index}/reports.md) · '
+                    f'[原始 {r["format"].upper()}]({r["file_path"]}) · [提取正文](original.md)' +
+                    (' · [English summary](README.en.md)' if english_current(r, ROOT) else '') + '\n\n' +
+                    f'报告日期：{r.get("published_at") or r.get("publication_label") or "未标注"}\n\n' + body.strip() + '\n')
+                continue
             rows.append(dict(article_id=r['id'], publisher=r['publisher'], title_zh=title,
                              original_title=r['title'], published_at=r.get('published_at'),
                              tags=r.get('tags', []), path=r['path']+'/README.md',
@@ -344,6 +352,9 @@ def report():
             pending.append(dict(id=r['id'], publisher=r['publisher'], path=r['path'],
                                 content_hash=r['content_hash'], tags=r.get('tags', []), task='chinese_summary'))
     rows.sort(key=lambda x: (x['published_at'] or '', x['article_id']), reverse=True)
+    report_records = {rid:r for rid,r in records.items() if r.get('kind') == 'model_report'}
+    records = {rid:r for rid,r in records.items() if r.get('kind') != 'model_report'}
+    pending = [r for r in pending if r['id'] not in report_records]
     summary = dict(updated_at=now(), catalog_total=len(records), originals_available=len(rows)+len(pending),
                    current_summaries=len(rows), pending_summaries=len(pending),
                    missing_originals=sum(r['status'] != 'archived' for r in records.values()),
@@ -378,7 +389,9 @@ def report():
               '[OpenAI 博客索引](../indexes/zh/openai/README.md) · [Anthropic 博客索引](../indexes/zh/anthropic/README.md)']
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
     from archive.english import write_english_pages
-    write_english_pages(records, ROOT)
+    write_english_pages({**records, **report_records}, ROOT)
+    from archive.model_reports import render as render_reports
+    render_reports({**records, **report_records}, ROOT)
     # New years/topics did not have English counterparts during the first pass.
     write_reading_indexes(rows)
     from archive.home import refresh
@@ -413,6 +426,9 @@ def write_downloads(records, rows):
                   '字段：公司、标题、发布日期、专题、原文链接、阅读页路径。' if key == 'articles' else
                   '字段：公司、中文标题、原文标题、发布日期、专题、阅读页路径、原文链接、中文摘要。', '',
                   f'[下载 {label}](public/{key}.jsonl?raw=1)']
+    lines += ['', '<a id="reports"></a>', '', '## 技术报告与模型卡', '',
+              '字段：公司、报告类型、标题、日期、专题、PDF 路径与文件校验值。', '',
+              '[下载报告索引](public/model-reports.jsonl?raw=1) · [OpenAI 报告](zh/openai/reports.md) · [Anthropic 报告](zh/anthropic/reports.md)']
     (ROOT / 'indexes/data.md').write_text('\n'.join(lines) + '\n')
 
 

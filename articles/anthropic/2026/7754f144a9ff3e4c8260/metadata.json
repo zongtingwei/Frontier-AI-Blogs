@@ -1,0 +1,57 @@
+{
+  "id": "7754f144a9ff3e4c8260",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "CryptanalysisBench: Can LLMs do Cryptanalysis?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2607.18538",
+  "canonical_url": "https://arxiv.org/pdf/2607.18538",
+  "final_url": "https://arxiv.org/pdf/2607.18538",
+  "aliases": [
+    "https://arxiv.org/pdf/2607.18538"
+  ],
+  "published_at": "2026-07-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/7754f144a9ff3e4c8260",
+  "content_hash": "609c034504a9157c48cb98dc5426205840ac2e24a92c65071612ad30e5444020",
+  "file_hash": "94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137",
+  "file_path": "files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf",
+  "pages": 46,
+  "extraction_quality": {
+    "pages": 46,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137",
+      "content_hash": "609c034504a9157c48cb98dc5426205840ac2e24a92c65071612ad30e5444020",
+      "path": "files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 23325,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We evaluated five models: the closed frontier models Claude Opus 4.8, Sonnet 5,\nMythos 5, and GPT-5.5, and the fully open-weights GLM-5.2."
+  },
+  "classification_input_hash": "411233021418b4b57cf333f0f2c314d5ae2402e6a2e3432e9ebaff91d33c63f2"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "c1f5a642789004d032f2",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2506.15740",
+  "canonical_url": "https://arxiv.org/pdf/2506.15740",
+  "final_url": "https://arxiv.org/pdf/2506.15740",
+  "aliases": [
+    "https://arxiv.org/pdf/2506.15740"
+  ],
+  "published_at": "2025-07-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/c1f5a642789004d032f2",
+  "content_hash": "f42f2f40409050fbaf44fc5d1989a75cfeb6820a8b26488f705577ae50fb16cc",
+  "file_hash": "f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4",
+  "file_path": "files/f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4.pdf",
+  "pages": 44,
+  "extraction_quality": {
+    "pages": 44,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4",
+      "content_hash": "f42f2f40409050fbaf44fc5d1989a75cfeb6820a8b26488f705577ae50fb16cc",
+      "path": "files/f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 24276,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/shade-arena-sabotage-monitoring"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We can also use SHADE-Arena to measure the capability of current frontier LLMs to identify attacks."
+  },
+  "classification_input_hash": "297bdb3a9f7e5786159135ca850599366dfca697603c70a6b0b17393b3768c91"
+}

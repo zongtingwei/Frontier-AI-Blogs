@@ -1,0 +1,57 @@
+{
+  "id": "14d066a36af9ec76025e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2609.19587",
+  "canonical_url": "https://arxiv.org/pdf/2609.19587",
+  "final_url": "https://arxiv.org/pdf/2609.19587",
+  "aliases": [
+    "https://arxiv.org/pdf/2609.19587"
+  ],
+  "published_at": "2026-09-27",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/14d066a36af9ec76025e",
+  "content_hash": "a502575968cb75ba17f68de87387d8d7dcccae5ab57a6c119519ed6b373143d0",
+  "file_hash": "dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637",
+  "file_path": "files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637",
+      "content_hash": "a502575968cb75ba17f68de87387d8d7dcccae5ab57a6c119519ed6b373143d0",
+      "path": "files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf",
+      "archived_at": "2026-11-13T15:00:59+00:00"
+    }
+  ],
+  "word_count": 10978,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:59+00:00",
+  "last_checked_at": "2026-11-13T15:07:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/red-teaming-auto-mode"
+  ],
+  "content_updated_at": "2026-11-13T15:00:59+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:59+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this work we study the robustness of blocking monitors against the threat of persistent adversarial\nagents."
+  },
+  "classification_input_hash": "6115174ffccbe84fdbb8cf3be120e957c859a6547c83af6bcea251641e86eba3"
+}

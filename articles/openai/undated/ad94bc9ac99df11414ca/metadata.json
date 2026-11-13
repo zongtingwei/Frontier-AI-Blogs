@@ -1,0 +1,58 @@
+{
+  "id": "ad94bc9ac99df11414ca",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+  "final_url": "https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/ad94bc9ac99df11414ca",
+  "content_hash": "cc50efcb5be27d284aee093a104b51a25784245c4b5a4ef1a5c15a3a61cb5df2",
+  "file_hash": "1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916",
+  "file_path": "files/1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916",
+      "content_hash": "cc50efcb5be27d284aee093a104b51a25784245c4b5a4ef1a5c15a3a61cb5df2",
+      "path": "files/1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 4813,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
+    "https://openai.com/index/browsecomp"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "Despite the simplicity of BrowseComp, it nonetheless measures the AI agent’s core browsing skills:"
+  },
+  "classification_input_hash": "4ba300319b0841db16eab89d343c56006ae9e2f4e2a028fd27a0cbfdaa8ef971"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "7514a215ee9f0a2248b3",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Opus 4.1 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+  "final_url": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "August 2025",
+  "date_source": null,
+  "path": "articles/anthropic/undated/7514a215ee9f0a2248b3",
+  "content_hash": "487f10ddee4b5a21b96a73422602a9c27d22f7f3068624f97193dbed8c15f7ef",
+  "file_hash": "b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2",
+  "file_path": "files/b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2",
+      "content_hash": "487f10ddee4b5a21b96a73422602a9c27d22f7f3068624f97193dbed8c15f7ef",
+      "path": "files/b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2.pdf",
+      "archived_at": "2026-11-13T14:52:51+00:00"
+    }
+  ],
+  "word_count": 5351,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:52:51+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:52:51+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:51+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Claude\n \nOpus\n \n4.1\n \nrepresents\n \nincremental\n \nimprovements\n \nover\n \nClaude\n \nOpus\n \n4,\n \nwith\n \nenhancements\n \nin\n \nreasoning\n \nquality,\n \ninstruction-following,\n \nand\n \noverall\n \nperformance.",
+    "life-sciences": "Short-horizon\n \ncomputational\n \nbiology\n \ntasks:\n \nWe\n \nobserved\n \nminor\n \nimprovements\n \non\n \n2\n \nof\n \n6\n \nbioinformatics\n \ntasks\n \nrequiring\n \ntool\n \nuse\n \nand\n \ndebugging."
+  },
+  "classification_input_hash": "0e1e9fdee3d4a93c8d05606a41f9b6dbd29fe7165e0fa80037e24bcf37b2c587"
+}

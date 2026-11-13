@@ -1,0 +1,57 @@
+{
+  "id": "0cef584c43485ab1d1f2",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Alignment Risk Update: Claude Mythos Preview",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+  "final_url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf"
+  ],
+  "published_at": "2026-04-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/0cef584c43485ab1d1f2",
+  "content_hash": "d9967d2bb7215492b8819b3969ff41f50fbeff197b812a434d3125215a47419a",
+  "file_hash": "de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129",
+  "file_path": "files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf",
+  "pages": 61,
+  "extraction_quality": {
+    "pages": 61,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129",
+      "content_hash": "d9967d2bb7215492b8819b3969ff41f50fbeff197b812a434d3125215a47419a",
+      "path": "files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf",
+      "archived_at": "2026-11-13T14:58:49+00:00"
+    }
+  ],
+  "word_count": 21467,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:49+00:00",
+  "last_checked_at": "2026-11-13T15:06:21+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/improving-alignment-security-efforts"
+  ],
+  "content_updated_at": "2026-11-13T14:58:49+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:49+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Overall, we believe that the risk of Mythos Preview Goodharting our alignment evaluations\ndue to contamination or overfitting during training is low."
+  },
+  "classification_input_hash": "8beee16aed3822c84f3bcb5be33760f919b437767b1bd3fd0e875ff495b59595"
+}

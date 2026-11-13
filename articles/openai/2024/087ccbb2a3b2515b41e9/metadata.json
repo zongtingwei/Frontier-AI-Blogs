@@ -1,0 +1,59 @@
+{
+  "id": "087ccbb2a3b2515b41e9",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "LLM Critics Help Catch LLM Bugs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2407.00215",
+  "canonical_url": "https://arxiv.org/pdf/2407.00215",
+  "final_url": "https://arxiv.org/pdf/2407.00215",
+  "aliases": [
+    "https://arxiv.org/pdf/2407.00215"
+  ],
+  "published_at": "2024-06-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/087ccbb2a3b2515b41e9",
+  "content_hash": "a5067e0b5bd5e0301daeabb392785ca4f7ce1a6cad2b3268105ce204fc6f9571",
+  "file_hash": "dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c",
+  "file_path": "files/dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c",
+      "content_hash": "a5067e0b5bd5e0301daeabb392785ca4f7ce1a6cad2b3268105ce204fc6f9571",
+      "path": "files/dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 10897,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Our LLM critics are auto-regressive Transformer policies similar to InstructGPT and ChatGPT [19].",
+    "productivity": "Humans write substantially more comprehensive critiques with help from LLM critics.."
+  },
+  "classification_input_hash": "408e2c8da6eeee1a1fd588a4699b7cc511a1247da65ae6eacc48421a620cc857"
+}

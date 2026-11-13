@@ -1,0 +1,53 @@
+{
+  "id": "cad0c838292bde8c5491",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "One-Shot Imitation Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.07326",
+  "canonical_url": "https://arxiv.org/pdf/1703.07326",
+  "final_url": "https://arxiv.org/pdf/1703.07326",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.07326"
+  ],
+  "published_at": "2017-12-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/cad0c838292bde8c5491",
+  "content_hash": "5811cb7aaf3e456a95214113a2add17424df36500d8e283ea94a4af9d7c1f3ed",
+  "file_hash": "2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027",
+  "file_path": "files/2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027",
+      "content_hash": "5811cb7aaf3e456a95214113a2add17424df36500d8e283ea94a4af9d7c1f3ed",
+      "path": "files/2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 11175,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/one-shot-imitation-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "cb214445c1f0ddbf200c9da1e8f76faf995eb7da5889bf6d64c0af5d7cfac6bd"
+}

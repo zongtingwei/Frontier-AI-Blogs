@@ -1,0 +1,59 @@
+{
+  "id": "233f08ae0846aadbc2e6",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Forecasting Rare Language Model Behaviors",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2502.16797",
+  "canonical_url": "https://arxiv.org/pdf/2502.16797",
+  "final_url": "https://arxiv.org/pdf/2502.16797",
+  "aliases": [
+    "https://arxiv.org/pdf/2502.16797"
+  ],
+  "published_at": "2025-02-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/233f08ae0846aadbc2e6",
+  "content_hash": "6ac372fa417b65206764da27ca675d85e0e417a6567793bda15e5db0eb61439e",
+  "file_hash": "650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc",
+  "file_path": "files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc",
+      "content_hash": "6ac372fa417b65206764da27ca675d85e0e417a6567793bda15e5db0eb61439e",
+      "path": "files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf",
+      "archived_at": "2026-11-13T15:00:03+00:00"
+    }
+  ],
+  "word_count": 13287,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:03+00:00",
+  "last_checked_at": "2026-11-13T15:06:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/forecasting-rare-behaviors"
+  ],
+  "content_updated_at": "2026-11-13T15:00:03+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:03+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We next include the full forecasting details and results for the probability of jailbreaking the model",
+    "life-sciences": "We test for outputs related to two categories of misuse: biological substances and chemical substances."
+  },
+  "classification_input_hash": "92a0c52001cdc87847bd7c47e283cb7b11de94e56f0f7fb500894e1c3495f4cd"
+}

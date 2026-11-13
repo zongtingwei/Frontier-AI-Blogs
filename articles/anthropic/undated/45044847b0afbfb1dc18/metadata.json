@@ -1,0 +1,58 @@
+{
+  "id": "45044847b0afbfb1dc18",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Contextual Retrieval Appendix II",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/1632cded0a125333/original/Contextual-Retrieval-Appendix-2.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
+  "final_url": "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/1632cded0a125333/original/Contextual-Retrieval-Appendix-2.pdf",
+    "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/45044847b0afbfb1dc18",
+  "content_hash": "516d2db1fbfebc861cf8a4df8b74123d2deb3eaee1c8c0b33384be04583e69d3",
+  "file_hash": "24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88",
+  "file_path": "files/24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88",
+      "content_hash": "516d2db1fbfebc861cf8a4df8b74123d2deb3eaee1c8c0b33384be04583e69d3",
+      "path": "files/24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88.pdf",
+      "archived_at": "2026-11-13T14:59:32+00:00"
+    }
+  ],
+  "word_count": 2307,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:32+00:00",
+  "last_checked_at": "2026-11-13T15:06:27+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/contextual-retrieval"
+  ],
+  "content_updated_at": "2026-11-13T14:59:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:32+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Here is a breakdown of results across datasets, embedding providers, choice of top-k, use of\nBM25 in addition to embeddings, use of contextual retrieval, and use of reranking."
+  },
+  "classification_input_hash": "8ffec09f2c9370e57094d57202f77dcbe4344f25a74b237a9c174a0597541261"
+}

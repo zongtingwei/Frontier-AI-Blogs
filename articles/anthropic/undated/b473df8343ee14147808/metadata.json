@@ -1,0 +1,64 @@
+{
+  "id": "b473df8343ee14147808",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Opus 5.5 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
+  "canonical_url": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+  "final_url": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+  "aliases": [
+    "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+    "https://www.anthropic.com/claude-opus-5-5-system-card"
+  ],
+  "published_at": null,
+  "publication_label": "September 2026",
+  "date_source": null,
+  "path": "articles/anthropic/undated/b473df8343ee14147808",
+  "content_hash": "00f9cf3d3271ecc16e3708f3bdb5e423c9139949b0f67a5b8020309431513ced",
+  "file_hash": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
+  "file_path": "files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf",
+  "pages": 230,
+  "extraction_quality": {
+    "pages": 230,
+    "low_text_pages": [
+      106
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
+      "content_hash": "00f9cf3d3271ecc16e3708f3bdb5e423c9139949b0f67a5b8020309431513ced",
+      "path": "files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf",
+      "archived_at": "2026-11-13T14:55:34+00:00"
+    }
+  ],
+  "word_count": 63180,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:34+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:55:34+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:34+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We evaluated Claude Opus 5.5’s performance in multi-agent configurations.",
+    "productivity": "Tasks mirror actual professional work products, including\ndocuments, slides, diagrams, and spreadsheets.",
+    "life-sciences": "Developed by LatchBio, this set of evaluations assesses a model’s ability to solve challenging\nreal-world bioinformatics problems."
+  },
+  "classification_input_hash": "ea501b9e97dacc3bde5f901b379d8c1411f425d83b332c550e9e2abd28d13819"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "942906dc215a7715d15d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Estimating Worst-Case Frontier Risks of Open-Weight LLMs",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+  "final_url": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/942906dc215a7715d15d",
+  "content_hash": "e8b4e4a07392680fbe437dd14408bf5c0ddabb0b92933ae1a26a0b919c805409",
+  "file_hash": "dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7",
+  "file_path": "files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7",
+      "content_hash": "e8b4e4a07392680fbe437dd14408bf5c0ddabb0b92933ae1a26a0b919c805409",
+      "path": "files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf",
+      "archived_at": "2026-11-13T14:56:49+00:00"
+    }
+  ],
+  "word_count": 8159,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:49+00:00",
+  "last_checked_at": "2026-11-13T15:05:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+    "https://openai.com/index/introducing-gpt-oss"
+  ],
+  "content_updated_at": "2026-11-13T14:56:49+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:49+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this work, we studied worst-case harms from gpt-oss via malicious fine-tuning.",
+    "life-sciences": "troubleshoot unexpected experimental results, uncover mistakes in biological protocols"
+  },
+  "classification_input_hash": "3f36f2ab575caafc07a4e0e47ce7c8aaeeda86acb62d37b677cbdb5943c20129"
+}

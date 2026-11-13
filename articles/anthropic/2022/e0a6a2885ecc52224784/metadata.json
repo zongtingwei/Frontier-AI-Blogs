@@ -1,0 +1,57 @@
+{
+  "id": "e0a6a2885ecc52224784",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Language Models (Mostly) Know What They Know",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2207.05221",
+  "canonical_url": "https://arxiv.org/pdf/2207.05221",
+  "final_url": "https://arxiv.org/pdf/2207.05221",
+  "aliases": [
+    "https://arxiv.org/pdf/2207.05221"
+  ],
+  "published_at": "2022-11-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2022/e0a6a2885ecc52224784",
+  "content_hash": "7725900cf5b49a505d8698959e03fd484e9a87a1a00d17b9dcaa255a93bb0884",
+  "file_hash": "1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf",
+  "file_path": "files/1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf",
+      "content_hash": "7725900cf5b49a505d8698959e03fd484e9a87a1a00d17b9dcaa255a93bb0884",
+      "path": "files/1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf.pdf",
+      "archived_at": "2026-11-13T15:09:11+00:00"
+    }
+  ],
+  "word_count": 19056,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:11+00:00",
+  "last_checked_at": "2026-11-13T15:09:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/language-models-mostly-know-what-they-know"
+  ],
+  "content_updated_at": "2026-11-13T15:09:11+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:11+00:00",
+  "tag_evidence": {
+    "llm": "In section 3.2 we saw that large language models are well-calibrated on True/False questions."
+  },
+  "classification_input_hash": "723a9a522f34a5f65ba6d7df0b049498e99c7459cd6cd8228a056fa15edb7295"
+}

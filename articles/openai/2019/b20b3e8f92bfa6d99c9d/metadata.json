@@ -1,0 +1,57 @@
+{
+  "id": "b20b3e8f92bfa6d99c9d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Generating Long Sequences with Sparse Transformers",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1904.10509",
+  "canonical_url": "https://arxiv.org/pdf/1904.10509",
+  "final_url": "https://arxiv.org/pdf/1904.10509",
+  "aliases": [
+    "https://arxiv.org/pdf/1904.10509"
+  ],
+  "published_at": "2019-04-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/b20b3e8f92bfa6d99c9d",
+  "content_hash": "ebf49397eadb2b2053e6242427fa98028f7804c99405c2d37645d4c0e5754c7f",
+  "file_hash": "5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415",
+  "file_path": "files/5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415",
+      "content_hash": "ebf49397eadb2b2053e6242427fa98028f7804c99405c2d37645d4c0e5754c7f",
+      "path": "files/5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 5836,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/sparse-transformer"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Figure 3. Two 2d factorized attention schemes we evaluated in comparison to the full attention of a standard Transformer (a)."
+  },
+  "classification_input_hash": "02c6da7e0530eaf751c0c248559934d7e005e6108c54c167c785a68681be6332"
+}

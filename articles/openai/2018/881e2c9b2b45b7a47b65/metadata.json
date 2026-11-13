@@ -1,0 +1,53 @@
+{
+  "id": "881e2c9b2b45b7a47b65",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning Sparse Neural Networks through L0 Regularization",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1712.01312",
+  "canonical_url": "https://arxiv.org/pdf/1712.01312",
+  "final_url": "https://arxiv.org/pdf/1712.01312",
+  "aliases": [
+    "https://arxiv.org/pdf/1712.01312"
+  ],
+  "published_at": "2018-06-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/881e2c9b2b45b7a47b65",
+  "content_hash": "afaf914e90bc6d6df94688d22e191f4f1e7d4d1a4ba5cf878ffde41986c7d455",
+  "file_hash": "604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8",
+  "file_path": "files/604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8",
+      "content_hash": "afaf914e90bc6d6df94688d22e191f4f1e7d4d1a4ba5cf878ffde41986c7d455",
+      "path": "files/604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8.pdf",
+      "archived_at": "2026-11-13T15:08:03+00:00"
+    }
+  ],
+  "word_count": 7241,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:03+00:00",
+  "last_checked_at": "2026-11-13T15:08:03+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-sparse-neural-networks-through-l0-regularization"
+  ],
+  "content_updated_at": "2026-11-13T15:08:03+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:03+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "f5292ec807407594f759f787e498d16ffc6786bf3066495841cd70c9a085c017"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "9eff230a85dbce501da3",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Opus 4.6 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-opus-4-6-system-card",
+  "canonical_url": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf",
+  "final_url": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf",
+  "aliases": [
+    "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf",
+    "https://www.anthropic.com/claude-opus-4-6-system-card"
+  ],
+  "published_at": null,
+  "publication_label": "February 2026",
+  "date_source": null,
+  "path": "articles/anthropic/undated/9eff230a85dbce501da3",
+  "content_hash": "56e78eb54d14a86fd3c03902e90a8b1447754e88bc785e314469cac7202906e5",
+  "file_hash": "4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c",
+  "file_path": "files/4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c.pdf",
+  "pages": 213,
+  "extraction_quality": {
+    "pages": 213,
+    "low_text_pages": [
+      111,
+      112,
+      206,
+      207,
+      208,
+      211
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c",
+      "content_hash": "56e78eb54d14a86fd3c03902e90a8b1447754e88bc785e314469cac7202906e5",
+      "path": "files/4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c.pdf",
+      "archived_at": "2026-11-13T14:53:59+00:00"
+    }
+  ],
+  "word_count": 54604,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:53:59+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:53:59+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:59+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "This system card describes Claude Opus 4.6, a large language model from Anthropic.",
+    "productivity": "Real-World Finance is an internal evaluation designed by Anthropic to measure end-to-end \n performance on the kind of work ﬁnance professionals actually produce.",
+    "life-sciences": "Assesses ability to execute bioinformatics workﬂows spanning areas like targeted and \n long-read sequence analysis, metagenome assembly, and chromatin proﬁling."
+  },
+  "classification_input_hash": "bd6d802fdebb529d45831d9840005ae32167dad1ee7be82ef4f07b6635a638d9"
+}

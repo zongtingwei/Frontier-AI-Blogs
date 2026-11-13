@@ -1,0 +1,57 @@
+{
+  "id": "7b05633a7b37d8159883",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Project Swap: What happens when agents trade for us?",
+  "description": null,
+  "url": "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf",
+  "canonical_url": "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf",
+  "final_url": "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf",
+  "aliases": [
+    "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf"
+  ],
+  "published_at": "2026-09-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/7b05633a7b37d8159883",
+  "content_hash": "4ce92068677ecfd553acafba6f320e0697b40c29ec074e170b7ed3acd089e004",
+  "file_hash": "10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f",
+  "file_path": "files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f",
+      "content_hash": "4ce92068677ecfd553acafba6f320e0697b40c29ec074e170b7ed3acd089e004",
+      "path": "files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf",
+      "archived_at": "2026-11-13T15:00:16+00:00"
+    }
+  ],
+  "word_count": 8402,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:16+00:00",
+  "last_checked_at": "2026-11-13T15:06:40+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/project-swap"
+  ],
+  "content_updated_at": "2026-11-13T15:00:16+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:16+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Judged by Claude’s rankings, trading floors composed of stronger models were more efficient."
+  },
+  "classification_input_hash": "7c62989d4b9a322c6604b7b0ab45ba28962af6264c3c4f8e435a452abd136919"
+}

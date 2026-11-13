@@ -1,0 +1,58 @@
+{
+  "id": "1175fcbd0a4ff6a33e18",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Scaling and evaluating sparse autoencoders",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+  "final_url": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/sparse-autoencoders.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/1175fcbd0a4ff6a33e18",
+  "content_hash": "c735a195a5ff11c726126140a3a33694eed77a976c33c92ec717d333807a0821",
+  "file_hash": "b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b",
+  "file_path": "files/b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b",
+      "content_hash": "c735a195a5ff11c726126140a3a33694eed77a976c33c92ec717d333807a0821",
+      "path": "files/b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b.pdf",
+      "archived_at": "2026-11-13T15:01:30+00:00"
+    }
+  ],
+  "word_count": 13688,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:30+00:00",
+  "last_checked_at": "2026-11-13T15:06:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://transformer-circuits.pub/2024/august-update/index.html",
+    "https://transformer-circuits.pub/2024/june-update/index.html"
+  ],
+  "content_updated_at": "2026-11-13T15:01:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:30+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "train a 16 million latent autoencoder on GPT-4 activations for 40 billion tokens."
+  },
+  "classification_input_hash": "18329729f6b7707b430366eb89032656d948334e68af31ee215e4b10eef5a1e7"
+}

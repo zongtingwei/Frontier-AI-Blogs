@@ -1,0 +1,57 @@
+{
+  "id": "b50a8c9898f5648bc2c8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Hazard Analysis Framework for Code Synthesis Large Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2207.14157",
+  "canonical_url": "https://arxiv.org/pdf/2207.14157",
+  "final_url": "https://arxiv.org/pdf/2207.14157",
+  "aliases": [
+    "https://arxiv.org/pdf/2207.14157"
+  ],
+  "published_at": "2022-07-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/b50a8c9898f5648bc2c8",
+  "content_hash": "8dab152a9f4b488b6eaf799374153f6d40f608a4d8432ef722235ef618d2fb0b",
+  "file_hash": "f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9",
+  "file_path": "files/f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9",
+      "content_hash": "8dab152a9f4b488b6eaf799374153f6d40f608a4d8432ef722235ef618d2fb0b",
+      "path": "files/f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9.pdf",
+      "archived_at": "2026-11-13T15:07:31+00:00"
+    }
+  ],
+  "word_count": 9556,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:31+00:00",
+  "last_checked_at": "2026-11-13T15:07:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models"
+  ],
+  "content_updated_at": "2026-11-13T15:07:31+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:31+00:00",
+  "tag_evidence": {
+    "llm": "The capabilities evaluation informs a hazard analysis specifically tailored for large language models that\ngenerate code, like Codex."
+  },
+  "classification_input_hash": "02fd6a5e07f6bcda7d30cdac9b0a791d53d1cf13e03d9eee723680e369a2fec9"
+}

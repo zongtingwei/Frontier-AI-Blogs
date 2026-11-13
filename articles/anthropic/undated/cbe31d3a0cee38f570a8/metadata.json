@@ -1,0 +1,65 @@
+{
+  "id": "cbe31d3a0cee38f570a8",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Sonnet 3.7 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+  "final_url": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+    "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "February 2025",
+  "date_source": null,
+  "path": "articles/anthropic/undated/cbe31d3a0cee38f570a8",
+  "content_hash": "f8e304ef2c3591b7a274c3d9fe5d02f503f3877298b2746670ad3320ada06013",
+  "file_hash": "82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6",
+  "file_path": "files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6",
+      "content_hash": "8548874a99e2c4b356ea0cea1dbcc8682cb164f0c99e1e8aada85ace2b93e2e2",
+      "path": "files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf",
+      "archived_at": "2026-11-13T14:53:16+00:00"
+    }
+  ],
+  "word_count": 17723,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:53:16+00:00",
+  "last_checked_at": "2026-11-13T15:06:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/bumpers",
+    "https://alignment.anthropic.com/2026/coding-audit-realism",
+    "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
+    "https://www.anthropic.com/news/testing-our-safety-defenses-with-a-new-bug-bounty-program",
+    "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:58:57+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:16+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "This system card introduces Claude 3.7 Sonnet, a hybrid reasoning model.",
+    "life-sciences": "We conducted two controlled trials measuring AI assistance in bioweapons acquisition and planning."
+  },
+  "classification_input_hash": "079445714b2f042ff48a941f25cab8fb7dd5e0455f34d9c0b80c45810c05e479"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "d2bfdc5ad1baaa920b09",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Disrupting malicious uses of AI: June 2025",
+  "description": null,
+  "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+  "canonical_url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+  "final_url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+  "aliases": [
+    "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf"
+  ],
+  "published_at": "2025-06-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/d2bfdc5ad1baaa920b09",
+  "content_hash": "3ea0f50d5e14101a0fd26bf1e11fefb11669eaf05e62e8af12e5d98e40a9415c",
+  "file_hash": "ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610",
+  "file_path": "files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf",
+  "pages": 46,
+  "extraction_quality": {
+    "pages": 46,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610",
+      "content_hash": "3ea0f50d5e14101a0fd26bf1e11fefb11669eaf05e62e8af12e5d98e40a9415c",
+      "path": "files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf",
+      "archived_at": "2026-11-13T14:55:39+00:00"
+    }
+  ],
+  "word_count": 8815,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:39+00:00",
+  "last_checked_at": "2026-11-13T15:05:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-helgoland-bite",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number"
+  ],
+  "content_updated_at": "2026-11-13T14:55:39+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:39+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The threat actor utilized our model to assist in developing the malware iteratively, by\ncontinually requesting ChatGPT to implement further specific features."
+  },
+  "classification_input_hash": "173bebb296c4d22688e6a41eba2e00ef148d70f2363804fd86de77271f49b4fa"
+}

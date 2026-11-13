@@ -1,0 +1,57 @@
+{
+  "id": "d76d0f74ccf94506eef5",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Training Alignment Auditors via Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2608.25460",
+  "canonical_url": "https://arxiv.org/pdf/2608.25460",
+  "final_url": "https://arxiv.org/pdf/2608.25460",
+  "aliases": [
+    "https://arxiv.org/pdf/2608.25460"
+  ],
+  "published_at": "2026-08-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/d76d0f74ccf94506eef5",
+  "content_hash": "83c806e89dd276309dbe6ff1e3ffd0bf02325a576178a5c1289112b410128522",
+  "file_hash": "6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f",
+  "file_path": "files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf",
+  "pages": 82,
+  "extraction_quality": {
+    "pages": 82,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f",
+      "content_hash": "83c806e89dd276309dbe6ff1e3ffd0bf02325a576178a5c1289112b410128522",
+      "path": "files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf",
+      "archived_at": "2026-11-13T15:02:08+00:00"
+    }
+  ],
+  "word_count": 37546,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:02:08+00:00",
+  "last_checked_at": "2026-11-13T15:06:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/training-alignment-auditors"
+  ],
+  "content_updated_at": "2026-11-13T15:02:08+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:02:08+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We train Claude Haiku 4.5 with reinforcement learning."
+  },
+  "classification_input_hash": "cfb7b58a0a7855a1a2d1cdfabe1ef2a56958c8e24f98b85c521dd4e75234a1ad"
+}

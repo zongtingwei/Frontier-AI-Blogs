@@ -1,0 +1,57 @@
+{
+  "id": "db922364375fafb4e725",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Subliminal Learning: Language Models Transmit Behavioral Traits via Hidden Signals in Data",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.14805",
+  "canonical_url": "https://arxiv.org/pdf/2507.14805",
+  "final_url": "https://arxiv.org/pdf/2507.14805",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.14805"
+  ],
+  "published_at": "2025-07-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/db922364375fafb4e725",
+  "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
+  "file_hash": "fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5",
+  "file_path": "files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5",
+      "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
+      "path": "files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf",
+      "archived_at": "2026-11-13T15:01:09+00:00"
+    }
+  ],
+  "word_count": 16165,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:09+00:00",
+  "last_checked_at": "2026-11-13T15:07:03+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/subliminal-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:01:09+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:09+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Models can transmit behavioral traits\nthrough generated data that is unrelated to those traits, a phenomenon we call subliminal learning."
+  },
+  "classification_input_hash": "d9ee0bf889f41f13dc4cdf78ea1e6d3fbc521764152d0b0e0d2061e02ebbee04"
+}

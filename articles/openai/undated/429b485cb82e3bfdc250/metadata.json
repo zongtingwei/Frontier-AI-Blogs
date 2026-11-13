@@ -1,0 +1,57 @@
+{
+  "id": "429b485cb82e3bfdc250",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities with Weak Supervision",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/weak-to-strong-generalization.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/weak-to-strong-generalization.pdf",
+  "final_url": "https://cdn.openai.com/papers/weak-to-strong-generalization.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/weak-to-strong-generalization.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/429b485cb82e3bfdc250",
+  "content_hash": "b6b54472a8197e04a95a64b80f672d691892ba9cffe3533a1b69cdc218b94720",
+  "file_hash": "1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098",
+  "file_path": "files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf",
+  "pages": 49,
+  "extraction_quality": {
+    "pages": 49,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098",
+      "content_hash": "b6b54472a8197e04a95a64b80f672d691892ba9cffe3533a1b69cdc218b94720",
+      "path": "files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf",
+      "archived_at": "2026-11-13T14:58:34+00:00"
+    }
+  ],
+  "word_count": 26191,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:34+00:00",
+  "last_checked_at": "2026-11-13T15:06:03+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/weak-to-strong-generalization"
+  ],
+  "content_updated_at": "2026-11-13T14:58:34+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:34+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Strong pretrained models naturally generalize beyond their weak supervisors."
+  },
+  "classification_input_hash": "af83686db5f021ec901011d716a5fee1ed5620cd1a1d2a9d96197e0c4597b9be"
+}

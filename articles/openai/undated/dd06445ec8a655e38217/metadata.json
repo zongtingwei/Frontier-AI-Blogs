@@ -1,0 +1,57 @@
+{
+  "id": "dd06445ec8a655e38217",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Implicit Generation and Modeling with Energy-Based Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1903.08689",
+  "canonical_url": "https://arxiv.org/pdf/1903.08689",
+  "final_url": "https://arxiv.org/pdf/1903.08689",
+  "aliases": [
+    "https://arxiv.org/pdf/1903.08689"
+  ],
+  "published_at": "2020-06-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/undated/dd06445ec8a655e38217",
+  "content_hash": "d84b9fd8f5a8cb759f588b5a07382cbc6135fd97ce01644d3cdbdeff29a234b5",
+  "file_hash": "1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4",
+  "file_path": "files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4",
+      "content_hash": "d84b9fd8f5a8cb759f588b5a07382cbc6135fd97ce01644d3cdbdeff29a234b5",
+      "path": "files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf",
+      "archived_at": "2026-11-13T14:58:35+00:00"
+    }
+  ],
+  "word_count": 9674,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:35+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/energy-based-models"
+  ],
+  "content_updated_at": "2026-11-13T14:58:35+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:35+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this section, we show that EBMs are effective generative models for images."
+  },
+  "classification_input_hash": "be1883655919e336cbba21a8934521da4d181cd90315d1f690270799e39ccd80"
+}

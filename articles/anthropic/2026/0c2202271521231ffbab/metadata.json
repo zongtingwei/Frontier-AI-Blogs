@@ -1,0 +1,57 @@
+{
+  "id": "0c2202271521231ffbab",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2601.23045",
+  "canonical_url": "https://arxiv.org/pdf/2601.23045",
+  "final_url": "https://arxiv.org/pdf/2601.23045",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.23045"
+  ],
+  "published_at": "2026-04-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/0c2202271521231ffbab",
+  "content_hash": "99f20b4b567bd7981a99ec816809dbfed8b2e95efb67fc1b8c398f758e43776a",
+  "file_hash": "d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f",
+  "file_path": "files/d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f.pdf",
+  "pages": 40,
+  "extraction_quality": {
+    "pages": 40,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f",
+      "content_hash": "99f20b4b567bd7981a99ec816809dbfed8b2e95efb67fc1b8c398f758e43776a",
+      "path": "files/d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f.pdf",
+      "archived_at": "2026-11-13T15:09:43+00:00"
+    }
+  ],
+  "word_count": 24396,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:43+00:00",
+  "last_checked_at": "2026-11-13T15:09:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/hot-mess-of-ai"
+  ],
+  "content_updated_at": "2026-11-13T15:09:43+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:43+00:00",
+  "tag_evidence": {
+    "llm": "We find that across multiple-choice benchmarks, agentic coding, and safety tasks, models become\nmore incoherent with longer reasoning (Fig. 2), even when controlling for task difficulty (Fig. 3)."
+  },
+  "classification_input_hash": "c5ee0512985a6f1db16427c9149087b27d2bb8b075e690fff9bcd1de470bf5a9"
+}

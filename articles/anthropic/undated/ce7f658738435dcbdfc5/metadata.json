@@ -1,0 +1,63 @@
+{
+  "id": "ce7f658738435dcbdfc5",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Haiku 4.5 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+  "final_url": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/99128ddd009bdcb/Claude-Haiku-4-5-System-Card.pdf",
+    "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "October 2025",
+  "date_source": null,
+  "path": "articles/anthropic/undated/ce7f658738435dcbdfc5",
+  "content_hash": "05edb73856611b4dc15e3dcc08ae988dd973d53bf219287cb906c63215bed73b",
+  "file_hash": "1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141",
+  "file_path": "files/1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": [
+      24
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141",
+      "content_hash": "1e33b55841e6b6744fd1b7e69394eddd8073d7b4da91c6d70992b2db1a9191e1",
+      "path": "files/1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141.pdf",
+      "archived_at": "2026-11-13T14:52:37+00:00"
+    }
+  ],
+  "word_count": 10403,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:52:37+00:00",
+  "last_checked_at": "2026-11-13T15:06:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:59:11+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:37+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "This system card introduces Claude Haiku 4.5, a new hybrid reasoning large language\nmodel from Anthropic in our small, fast model class.",
+    "life-sciences": "Long-Form Virology Task 1 is composed of two\nparts (Sequence and Protocol Design), each composed of several subtasks."
+  },
+  "classification_input_hash": "7e4665a3959fed7789fef69a14ec5a7ef4bac6077f1d884ef70533ad9c9dddb7"
+}

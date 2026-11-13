@@ -14,10 +14,11 @@
 
 ### Learn from the Blog
 
-Official blog posts from OpenAI and Anthropic,<br />with English and Chinese summaries, archived originals, and topic indexes.
+Official blog posts, technical reports and model cards from OpenAI and Anthropic,<br />with English and Chinese summaries, archived originals, and topic indexes.
 
 <a href="#read">Start reading</a> &nbsp; / &nbsp;
 <a href="#topics">Browse by topic</a> &nbsp; / &nbsp;
+<a href="#reports">Reports & model cards</a> &nbsp; / &nbsp;
 <a href="digests/en/README.md">Daily updates</a> &nbsp; / &nbsp;
 <a href="#data">Download data</a>
 
@@ -49,7 +50,7 @@ Choose a company to read English summaries, with links to original blog posts an
 </tr>
 </table>
 
-<p align="right"><sub>As of November 13, 2026 · 2,709 archived blog posts</sub></p>
+<p align="right"><sub>As of November 14, 2026 · 2,709 archived blog posts</sub></p>
 
 <a id="topics"></a>
 ## 🧭 Browse by topic
@@ -62,6 +63,16 @@ Choose a company to read English summaries, with links to original blog posts an
 
 <sub>Topics reflect substantive blog post content. Counts are per topic; an blog post may appear in more than one theme.</sub>
 
+<a id="reports"></a>
+## 📑 Technical reports & model cards
+
+| Company | Reports |
+| :--- | :--- |
+| **OpenAI** | [Technical reports · System Cards · Model Cards](indexes/en/openai/reports.md) |
+| **Anthropic** | [Technical reports · System Cards · Model Cards](indexes/en/anthropic/reports.md) |
+
+Reports have their own archive, with official PDFs, extracted text, bilingual summaries, and preserved file revisions.
+
 ## ✨ Blog post contents
 
 | English summaries | Archived originals | Related resources |
@@ -70,7 +81,7 @@ Choose a company to read English summaries, with links to original blog posts an
 
 ## 🌱 Update schedule
 
-New blog posts and recent revisions are checked daily; historical content is reviewed weekly.
+New blog posts, technical reports and model cards are checked daily, along with recent revisions; historical content is reviewed weekly.
 
 **[Browse the update log →](digests/en/README.md)** &nbsp;·&nbsp; [View archive coverage](reports/coverage.en.md)
 
@@ -91,3 +102,4 @@ Blog post indexes and English summaries are available as JSONL for search, note-
 
 - **[Download the blog post index](indexes/data.en.md#articles)** — Titles, sources, dates, topics, and archive paths.
 - **[OpenAI summary data](indexes/data.en.md#openai)** / **[Anthropic summary data](indexes/data.en.md#anthropic)** — English titles and summaries, topics, and original links.
+- **[Report index](indexes/data.en.md#reports)** — Technical reports, model cards, and archived PDFs.

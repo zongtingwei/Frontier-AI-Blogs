@@ -1,0 +1,59 @@
+{
+  "id": "227c865a2154436efcc7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GPT-4 Technical Report",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/gpt-4.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/gpt-4.pdf",
+  "final_url": "https://cdn.openai.com/papers/gpt-4.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/gpt-4.pdf"
+  ],
+  "published_at": "2023-03-27",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/227c865a2154436efcc7",
+  "content_hash": "b21e44f76f9af25d2318584a7241a371b664ee27a15be67b08de2f5a43026aa0",
+  "file_hash": "c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7",
+  "file_path": "files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf",
+  "pages": 100,
+  "extraction_quality": {
+    "pages": 100,
+    "low_text_pages": [
+      79
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7",
+      "content_hash": "b21e44f76f9af25d2318584a7241a371b664ee27a15be67b08de2f5a43026aa0",
+      "path": "files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf",
+      "archived_at": "2026-11-13T14:58:23+00:00"
+    }
+  ],
+  "word_count": 45063,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:23+00:00",
+  "last_checked_at": "2026-11-13T15:06:05+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors"
+  ],
+  "content_updated_at": "2026-11-13T14:58:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:23+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We report the development of GPT-4, a large-scale, multimodal model which can"
+  },
+  "classification_input_hash": "2b959622fdee663e622ef43e5e205531fe27882b7e59b970e0559fc04b3f3920"
+}

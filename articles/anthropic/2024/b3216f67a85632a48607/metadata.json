@@ -1,0 +1,57 @@
+{
+  "id": "b3216f67a85632a48607",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Measuring the Representation of Subjective Global Opinions in Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2306.16388",
+  "canonical_url": "https://arxiv.org/pdf/2306.16388",
+  "final_url": "https://arxiv.org/pdf/2306.16388",
+  "aliases": [
+    "https://arxiv.org/pdf/2306.16388"
+  ],
+  "published_at": "2024-04-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2024/b3216f67a85632a48607",
+  "content_hash": "26b230593edd243fff57c3549f546c284c66179d3f50e2f8c3954eb1db1514f0",
+  "file_hash": "60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b",
+  "file_path": "files/60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b",
+      "content_hash": "26b230593edd243fff57c3549f546c284c66179d3f50e2f8c3954eb1db1514f0",
+      "path": "files/60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b.pdf",
+      "archived_at": "2026-11-13T15:09:17+00:00"
+    }
+  ],
+  "word_count": 14373,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:17+00:00",
+  "last_checked_at": "2026-11-13T15:09:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models"
+  ],
+  "content_updated_at": "2026-11-13T15:09:17+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:17+00:00",
+  "tag_evidence": {
+    "llm": "We develop a dataset and evaluation framework to help analyze which global values and opinions\nLLMs align with by default, as well as when prompted with different contexts."
+  },
+  "classification_input_hash": "15361b661843167cea30e7254e06295fa2d3ed8797a538df6d01b2e52ea59059"
+}

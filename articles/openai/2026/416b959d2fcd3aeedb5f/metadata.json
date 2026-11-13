@@ -1,0 +1,61 @@
+{
+  "id": "416b959d2fcd3aeedb5f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "ChatGPT Images 2.0 System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/chatgpt-images-2-0",
+  "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
+  "final_url": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/chatgpt-images-2-0",
+    "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf"
+  ],
+  "published_at": "2026-04-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/416b959d2fcd3aeedb5f",
+  "content_hash": "d1e05cf9f93b1d2dd729905f48dfd4d71dc4cf2779c32bbdb6d92a2516c0f23a",
+  "file_hash": "2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc",
+  "file_path": "files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc",
+      "content_hash": "d1e05cf9f93b1d2dd729905f48dfd4d71dc4cf2779c32bbdb6d92a2516c0f23a",
+      "path": "files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf",
+      "archived_at": "2026-11-13T14:51:51+00:00"
+    }
+  ],
+  "word_count": 1896,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:51:51+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:51:51+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:51:51+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "This model is a safety-focused multimodal model trained\nto reason about content policies.",
+    "life-sciences": "To test\nthe performance of the safety monitor, we developed an evaluation set with 772 images that fell\ninto this risk category."
+  },
+  "classification_input_hash": "07d31404b7e4f9d3c3effd6067dbc2c365f009a9d0523f71d81ea016e045516e"
+}

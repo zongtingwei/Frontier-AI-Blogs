@@ -1,0 +1,70 @@
+{
+  "id": "62e81ca8e899a0dd2992",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Fable 5 and Mythos 5 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-fable-5-mythos-5-system-card",
+  "canonical_url": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
+  "final_url": "https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&%20Claude%20Mythos%205%20System%20Card.pdf",
+  "aliases": [
+    "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
+    "https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&%20Claude%20Mythos%205%20System%20Card.pdf",
+    "https://www.anthropic.com/claude-fable-5-mythos-5-system-card"
+  ],
+  "published_at": "2026-06-09",
+  "publication_label": "June 2026",
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/62e81ca8e899a0dd2992",
+  "content_hash": "570d64feab7cf290dd3c40b8e772b2bd376878d92fef71bac63373cb803849e7",
+  "file_hash": "f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca",
+  "file_path": "files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf",
+  "pages": 317,
+  "extraction_quality": {
+    "pages": 317,
+    "low_text_pages": [
+      110,
+      111,
+      125,
+      149,
+      200
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca",
+      "content_hash": "570d64feab7cf290dd3c40b8e772b2bd376878d92fef71bac63373cb803849e7",
+      "path": "files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf",
+      "archived_at": "2026-11-13T14:54:58+00:00"
+    }
+  ],
+  "word_count": 82891,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:54:58+00:00",
+  "last_checked_at": "2026-11-13T15:06:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/improving-alignment-security-efforts",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:54:58+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:58+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We evaluated Claude Mythos 5 in a variety of multi-agent configurations. In these setups,\nseveral instances of the model collaborate on a single task.",
+    "productivity": "Claude managed to launch all four arms successfully, added API error handling\nafter a crash, addressed a background security finding, and generated a proposal for\nautomating the extension of this evaluation.",
+    "life-sciences": "This benchmark assesses a model’s ability to predict how mutations affect a protein’s\nfunction by ranking a subset of mutant protein sequences against the wild type sequence."
+  },
+  "classification_input_hash": "911326ce2e92a73f1814ed1405b72ec848b9995cf502749fcf4da51c7fe70f61"
+}

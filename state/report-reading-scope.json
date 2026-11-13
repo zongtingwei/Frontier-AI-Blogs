@@ -1,0 +1,22 @@
+{
+  "e00f74df20cd8064349a": {
+    "content_hash": "056d5d4de1cea5aadc41e26f45fd018ddeabb03df64eef0eeacfffa40a907700",
+    "scope": "overview",
+    "reason": "Topic classification uses non-operational overview sections."
+  },
+  "227c865a2154436efcc7": {
+    "content_hash": "b21e44f76f9af25d2318584a7241a371b664ee27a15be67b08de2f5a43026aa0",
+    "scope": "overview",
+    "reason": "Topic classification uses non-operational overview sections."
+  },
+  "ab5a61fc2dbec5e2dca3": {
+    "content_hash": "357c62f69d0d2fe21c83084abebca949743affee34a6d810d66dac5f1699e2f4",
+    "scope": "overview",
+    "reason": "Topic classification uses non-operational overview sections."
+  },
+  "69d2412c29b61efb8765": {
+    "content_hash": "1dbc756e407ca66fdd70d22fb23d002ca7f4bbd043f69ea350d2a3e416800220",
+    "scope": "overview",
+    "reason": "Topic classification uses non-operational overview sections."
+  }
+}

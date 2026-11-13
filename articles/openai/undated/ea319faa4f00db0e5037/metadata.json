@@ -1,0 +1,57 @@
+{
+  "id": "ea319faa4f00db0e5037",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Simplifying, Stabilizing & Scaling Continuous-Time Consistency Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2410.11081",
+  "canonical_url": "https://arxiv.org/pdf/2410.11081",
+  "final_url": "https://arxiv.org/pdf/2410.11081",
+  "aliases": [
+    "https://arxiv.org/pdf/2410.11081"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/ea319faa4f00db0e5037",
+  "content_hash": "cc10d5edf24c9264c5de9e1338cf64e5d7dfda69e0cfb1ab6e74d547ad3a4e8f",
+  "file_hash": "7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337",
+  "file_path": "files/7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337",
+      "content_hash": "cc10d5edf24c9264c5de9e1338cf64e5d7dfda69e0cfb1ab6e74d547ad3a4e8f",
+      "path": "files/7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337.pdf",
+      "archived_at": "2026-11-13T15:05:44+00:00"
+    }
+  ],
+  "word_count": 19218,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:05:44+00:00",
+  "last_checked_at": "2026-11-13T15:05:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models"
+  ],
+  "content_updated_at": "2026-11-13T15:05:44+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:05:44+00:00",
+  "tag_evidence": {
+    "llm": "training of continuous-time consistency models, enabling smooth scaling up to 1.5 billion parameters"
+  },
+  "classification_input_hash": "f7c820968649fc19799a576c5369ba3e32c61cb20c7ba451593cc90616261fa2"
+}

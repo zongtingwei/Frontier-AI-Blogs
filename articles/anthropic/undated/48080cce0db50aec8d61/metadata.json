@@ -1,0 +1,62 @@
+{
+  "id": "48080cce0db50aec8d61",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude 2 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
+  "final_url": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf",
+  "aliases": [
+    "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf",
+    "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "July 2023",
+  "date_source": null,
+  "path": "articles/anthropic/undated/48080cce0db50aec8d61",
+  "content_hash": "5b3e3833a737c8dd54207760eb84ecd2528210a6a8f2e0623c137d5a6e7267e0",
+  "file_hash": "48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b",
+  "file_path": "files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b",
+      "content_hash": "2debd644a6b965d56293ce9d99f93a40d704ee2faae7f3aee715ba1b0ec7fde7",
+      "path": "files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf",
+      "archived_at": "2026-11-13T14:53:08+00:00"
+    }
+  ],
+  "word_count": 5763,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:53:08+00:00",
+  "last_checked_at": "2026-11-13T15:06:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/claude-2",
+    "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:58:30+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:08+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Both Claude 2 and previous Claude models are general purpose large language models.",
+    "productivity": "Claude is often used to turn long, complex natural language documents into structured data formats."
+  },
+  "classification_input_hash": "8ce04eeb608c73440cf8b212bc1eb92f1d12cf045dfd0fcef1495b9a054aef39"
+}

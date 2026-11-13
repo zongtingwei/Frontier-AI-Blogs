@@ -6,6 +6,7 @@ from pathlib import Path
 import threading
 
 import requests
+from archive.cli_json import post as model_post, ContentRestricted, report_overview
 
 from archive import summaries as zh, english_summaries as en, english_review as review
 from archive.pipeline import ROOT, read_json, write_json, now, summary_current
@@ -19,38 +20,55 @@ def chinese(rec, key, provider, stop):
     """One full original per request; reject wrong IDs, invented anchors and stale sources."""
     text = zh.original(rec)
     prompt = (ROOT / 'config/summary-prompt.txt').read_text()
+    if rec.get('kind') == 'model_report':
+        prompt += '\n本条是技术报告或 System/Model Card，依据以下报告全文独立总结，不能复用发布博客摘要。用“报告”称呼。summary 用约300至500个汉字，说明模型或方法、训练或评测设置、关键结果及重要边界，保留必要数值。PDF正文有页码标记，source_anchor 只选一页内的连续原文。'
     prompt += '\n返回 JSON 对象 {"summaries": [一个摘要对象]}，字段为 article_id,title_zh,summary,value,limitations,source_anchor。'
     issues = []
+    reading_scope = 'full_text'
     for attempt in range(3):
         if stop.is_set():
             return False
         try:
-            response = requests.post(en.ENDPOINTS[provider] + '/chat/completions',
+            response = model_post(en.ENDPOINTS[provider] + '/chat/completions',
                 headers={'Authorization': 'Bearer ' + key},
                 json=dict(model=MODELS[provider], messages=[dict(role='system', content=prompt),
                     dict(role='user', content=json.dumps(dict(article_id=rec['id'], original=text, corrections_required=issues), ensure_ascii=False))],
                     response_format={'type': 'json_object'}, reasoning_effort='low', max_tokens=6000),
-                timeout=(15, 240))
-            if response.status_code in (401, 402, 403, 429):
+                timeout=(15, 240), allow_cli=rec.get('kind') == 'model_report', root=ROOT)
+            if response.status_code in (401, 402, 403):
                 stop.set()
             if response.status_code != 200:
-                raise ValueError('API request failed')
+                if response.status_code == 429:
+                    if rec.get('kind') == 'model_report':
+                        stop.wait(15 * (attempt + 1))
+                    else:
+                        stop.set()
+                raise ValueError(f'API request failed: HTTP {response.status_code}')
             choice = response.json()['choices'][0]
             if choice.get('finish_reason') != 'stop':
                 raise ValueError('Incomplete response')
             items = json.loads(choice['message']['content'])['summaries']
-            if len(items) != 1 or zh.validate_summary(items[0], rec, text):
-                raise ValueError('Invalid Chinese summary')
-            audit = requests.post(en.ENDPOINTS[provider] + '/chat/completions',
+            if len(items) != 1:
+                raise ValueError('Invalid Chinese summary count')
+            errors = zh.validate_summary(items[0], rec, text)
+            if errors:
+                issues = errors
+                raise ValueError('Invalid Chinese summary: ' + ', '.join(errors))
+            audit = model_post(en.ENDPOINTS[provider] + '/chat/completions',
                 headers={'Authorization': 'Bearer ' + key},
                 json=dict(model=MODELS[provider], messages=[dict(role='system', content=GROUNDING),
                     dict(role='user', content=json.dumps(dict(original=text, summary=items[0]), ensure_ascii=False))],
                     response_format={'type': 'json_object'}, reasoning_effort='low', max_tokens=3000),
-                timeout=(15, 240))
-            if audit.status_code in (401, 402, 403, 429):
+                timeout=(15, 240), allow_cli=rec.get('kind') == 'model_report', root=ROOT)
+            if audit.status_code in (401, 402, 403):
                 stop.set()
             if audit.status_code != 200:
-                raise ValueError('Source review failed')
+                if audit.status_code == 429:
+                    if rec.get('kind') == 'model_report':
+                        stop.wait(15 * (attempt + 1))
+                    else:
+                        stop.set()
+                raise ValueError(f'Source review failed: HTTP {audit.status_code}')
             choice = audit.json()['choices'][0]
             if choice.get('finish_reason') != 'stop':
                 raise ValueError('Incomplete source review')
@@ -60,11 +78,24 @@ def chinese(rec, key, provider, stop):
             issues = verdict['issues']
             if not verdict['faithful'] or issues:
                 continue
-            zh.save_summary(items[0], rec, rec['content_hash'][:20], method='api_reading', generator=MODELS[provider],
-                            source_review=dict(model=MODELS[provider], verdict='pass', checked_at=now(),
-                                               source_content_hash=rec['content_hash']))
+            zh.save_summary(items[0], rec, rec['content_hash'][:20], method='api_reading', generator=getattr(response,'provider_model',MODELS[provider]),
+                            source_review=dict(model=getattr(audit,'provider_model',MODELS[provider]), verdict='pass', checked_at=now(),
+                                               source_content_hash=rec['content_hash'], reading_scope=reading_scope))
             return True
-        except (requests.RequestException, ValueError, KeyError, TypeError):
+        except ContentRestricted:
+            if rec.get('kind') != 'model_report' or reading_scope == 'overview':
+                return False
+            try:
+                text = report_overview(text)
+            except ContentRestricted:
+                return False
+            reading_scope = 'overview'
+            prompt += '\n本次只依据报告概述撰写高层摘要，不推断未提供的操作细节；在 limitations 中注明“摘要依据报告概述”。不要声称阅读全文。'
+            issues = []
+            continue
+        except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+            print(json.dumps(dict(stage='chinese_retry', article_id=rec['id'], provider=provider,
+                                  error=str(exc)[:160] if isinstance(exc, ValueError) else type(exc).__name__)), flush=True)
             if stop.wait(2 ** attempt):
                 break
     return False
@@ -133,7 +164,11 @@ def complete(docx=None, workers=6):
     validate()
     result = dict(finished_at=now(), articles=english['total'], chinese_pending=0,
                   english_pending=0, review_pending=0, classification_pending=classification['pending'])
+    report_sync = read_json(ROOT / 'reports/model-report-sync.json', {})
+    result.update(report_pending=report_sync.get('pending', 0), report_source_errors=report_sync.get('source_errors', 0))
     write_json(ROOT / 'reports/bilingual-sync.json', result)
+    if result['report_pending'] or result['report_source_errors']:
+        raise RuntimeError('Report discovery/archive incomplete; saved work will resume next run')
     return result
 
 

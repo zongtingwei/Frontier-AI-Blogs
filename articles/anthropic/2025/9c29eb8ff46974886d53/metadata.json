@@ -1,0 +1,57 @@
+{
+  "id": "9c29eb8ff46974886d53",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Natural emergent misalignment from reward hacking in production RL",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.18397",
+  "canonical_url": "https://arxiv.org/pdf/2511.18397",
+  "final_url": "https://arxiv.org/pdf/2511.18397",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.18397"
+  ],
+  "published_at": "2025-11-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/9c29eb8ff46974886d53",
+  "content_hash": "ea4795c3a584f339d99e9956ddedd63f3f308f1d19fc3c652249a8e2898ce093",
+  "file_hash": "312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210",
+  "file_path": "files/312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210.pdf",
+  "pages": 75,
+  "extraction_quality": {
+    "pages": 75,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210",
+      "content_hash": "ea4795c3a584f339d99e9956ddedd63f3f308f1d19fc3c652249a8e2898ce093",
+      "path": "files/312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210.pdf",
+      "archived_at": "2026-11-13T15:01:15+00:00"
+    }
+  ],
+  "word_count": 34424,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:15+00:00",
+  "last_checked_at": "2026-11-13T15:06:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/graft"
+  ],
+  "content_updated_at": "2026-11-13T15:01:15+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:15+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Standard RLHF did not remove all misalignment, and produced contextually-misaligned models."
+  },
+  "classification_input_hash": "f7c94f2031a94079b455cd85a7121180b160bbaa9c340a711ba2612feec6f02c"
+}

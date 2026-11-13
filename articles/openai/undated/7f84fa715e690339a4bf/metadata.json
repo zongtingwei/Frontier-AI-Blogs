@@ -1,0 +1,53 @@
+{
+  "id": "7f84fa715e690339a4bf",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "On First-Order Meta-Learning Algorithms",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1803.02999",
+  "canonical_url": "https://arxiv.org/pdf/1803.02999",
+  "final_url": "https://arxiv.org/pdf/1803.02999",
+  "aliases": [
+    "https://arxiv.org/pdf/1803.02999"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/7f84fa715e690339a4bf",
+  "content_hash": "03c777ce5d2a98ec5d2cdfcfd17ed52f20536497383f17f726f69aa3cb3070ea",
+  "file_hash": "cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a",
+  "file_path": "files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a",
+      "content_hash": "03c777ce5d2a98ec5d2cdfcfd17ed52f20536497383f17f726f69aa3cb3070ea",
+      "path": "files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf",
+      "archived_at": "2026-11-13T15:07:57+00:00"
+    }
+  ],
+  "word_count": 6560,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:57+00:00",
+  "last_checked_at": "2026-11-13T15:07:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/on-first-order-meta-learning-algorithms"
+  ],
+  "content_updated_at": "2026-11-13T15:07:57+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:57+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "342023623acf86697e34028bfafb3113059ee08f334aa8766fe714f8b60a83ee"
+}

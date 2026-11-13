@@ -1,0 +1,57 @@
+{
+  "id": "187750e670423f1505f1",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Auditing language models for hidden objectives",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2503.10965",
+  "canonical_url": "https://arxiv.org/pdf/2503.10965",
+  "final_url": "https://arxiv.org/pdf/2503.10965",
+  "aliases": [
+    "https://arxiv.org/pdf/2503.10965"
+  ],
+  "published_at": "2025-03-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/187750e670423f1505f1",
+  "content_hash": "5daac605e53831496fe08281cbbe0188d593b7bc1ded5f86fc716271b2eaa46c",
+  "file_hash": "6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a",
+  "file_path": "files/6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a.pdf",
+  "pages": 63,
+  "extraction_quality": {
+    "pages": 63,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a",
+      "content_hash": "5daac605e53831496fe08281cbbe0188d593b7bc1ded5f86fc716271b2eaa46c",
+      "path": "files/6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a.pdf",
+      "archived_at": "2026-11-13T15:00:24+00:00"
+    }
+  ],
+  "word_count": 32985,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:24+00:00",
+  "last_checked_at": "2026-11-13T15:06:25+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/auditing-hidden-objectives"
+  ],
+  "content_updated_at": "2026-11-13T15:00:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:24+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our work provides a concrete example of using alignment audits to discover a hidden objective in\na language model."
+  },
+  "classification_input_hash": "257d53ae19d2a50ee75d900ea8e80b78d180f8bd3a1ef3409ed3e8c5fd344bf0"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "fb85be717b34938f501f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1602.07868",
+  "canonical_url": "https://arxiv.org/pdf/1602.07868",
+  "final_url": "https://arxiv.org/pdf/1602.07868",
+  "aliases": [
+    "https://arxiv.org/pdf/1602.07868"
+  ],
+  "published_at": "2016-06-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/fb85be717b34938f501f",
+  "content_hash": "49f8647b48b8bdedab322a8acf4dffe24e822476e06877b79a99c5259775aaa5",
+  "file_hash": "d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673",
+  "file_path": "files/d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673",
+      "content_hash": "49f8647b48b8bdedab322a8acf4dffe24e822476e06877b79a99c5259775aaa5",
+      "path": "files/d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 5628,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/weight-normalization"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Next, we consider DRAW, a recurrent generative model by [7]. DRAW is a variational auto-encoder"
+  },
+  "classification_input_hash": "90d8991f3741b204868c3cb904a0ee91526fad1888938ac57a6988f2e3ee4beb"
+}

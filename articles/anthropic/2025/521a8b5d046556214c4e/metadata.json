@@ -1,0 +1,57 @@
+{
+  "id": "521a8b5d046556214c4e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evaluating Control Protocols for Untrusted AI Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.02997",
+  "canonical_url": "https://arxiv.org/pdf/2511.02997",
+  "final_url": "https://arxiv.org/pdf/2511.02997",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.02997"
+  ],
+  "published_at": "2025-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/521a8b5d046556214c4e",
+  "content_hash": "f9edfc8b34b9782ffe36a354c5118b4b60adbdae09e699c23272c7389a97a27a",
+  "file_hash": "1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0",
+  "file_path": "files/1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0",
+      "content_hash": "f9edfc8b34b9782ffe36a354c5118b4b60adbdae09e699c23272c7389a97a27a",
+      "path": "files/1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 27834,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/strengthening-red-teams"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We find that LLMs are not close to perfect monitors"
+  },
+  "classification_input_hash": "060380c2889c7d5fae26951df2a9abbce76514700d54e673ec826663603a2124"
+}

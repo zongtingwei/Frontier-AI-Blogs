@@ -1,0 +1,79 @@
+{
+  "id": "86836a603686c9565176",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Sonnet 4.5 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+  "final_url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd/Claude%20Sonnet%204.5%20System%20Card.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd/Claude%20Sonnet%204.5%20System%20Card.pdf"
+  ],
+  "published_at": "2025-09-29",
+  "publication_label": "September 2025",
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/86836a603686c9565176",
+  "content_hash": "5c15ebaf5497e58a88dd054a001777e527e101190826a313d8623c70623e531f",
+  "file_hash": "d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e",
+  "file_path": "files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf",
+  "pages": 149,
+  "extraction_quality": {
+    "pages": 149,
+    "low_text_pages": [
+      56
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e",
+      "content_hash": "7bd287e546321a4b1f52d89eaa2451aa7fcfd61db9181ba8081859c48484a706",
+      "path": "files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf",
+      "archived_at": "2026-11-13T14:54:24+00:00"
+    }
+  ],
+  "word_count": 37731,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:54:24+00:00",
+  "last_checked_at": "2026-11-13T15:06:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/bloom-auto-evals",
+    "https://alignment.anthropic.com/2025/honesty-elicitation",
+    "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026",
+    "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
+    "https://alignment.anthropic.com/2026/coding-audit-realism",
+    "https://alignment.anthropic.com/2026/petri-v2",
+    "https://alignment.anthropic.com/2026/psm",
+    "https://alignment.anthropic.com/2026/reward-seeker",
+    "https://transformer-circuits.pub/2026/emotions/index.html",
+    "https://www.anthropic.com/news/claude-for-life-sciences",
+    "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+    "https://www.anthropic.com/research/cyber-toolkits-update",
+    "https://www.anthropic.com/research/emotion-concepts-function",
+    "https://www.anthropic.com/research/natural-language-autoencoders",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:58:51+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:24+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.5 is a new large language model from Anthropic.",
+    "productivity": "When attempting to fix vulnerabilities, we similarly found that\nautomation-via-self-improvement was an effective strategy to improve the model’s ability\nto write patches and verify their validity.",
+    "life-sciences": "We evaluated our models on a multiple-choice evaluation from SecureBio (VCT) assessing\nvirology-specific knowledge."
+  },
+  "classification_input_hash": "32a23f34151bd6c0a64360e8f1a36b3fd193f1d75103258c379bd56465bbf5f8"
+}

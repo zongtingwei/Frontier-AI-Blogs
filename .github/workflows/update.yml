@@ -1,4 +1,4 @@
-name: Daily blog update
+name: Daily blog and report update
 on:
   schedule:
     # Asia/Shanghai 07:17 and 08:17; retry is idempotent.

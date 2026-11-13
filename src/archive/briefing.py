@@ -20,6 +20,9 @@ def candidates(records, deliveries, publisher, limit=40, at=None):
         if rec['id'] not in sent and (rec['url'] in sent_urls or rec.get('canonical_url') in sent_urls):
             continue
         item = {k: rec.get(k) for k in ('id', 'source', 'title', 'description', 'published_at', 'first_seen_at', 'content_updated_at', 'canonical_url', 'content_hash', 'tags', 'path', 'word_count')}
+        item.update(kind=rec.get('kind', 'blog'), report_kind=rec.get('report_kind'),
+                    file_path=rec.get('file_path'), publication_label=rec.get('publication_label'),
+                    related_blogs=rec.get('discovered_via', []))
         item['previously_delivered'] = rec['id'] in sent
         item['summary_zh_path'] = rec.get('path', '') + '/README.md'
         item['summary_en_path'] = rec.get('path', '') + '/README.en.md'
@@ -61,8 +64,9 @@ def main():
         write_json(ROOT / f'indexes/briefing-{publisher}.json', {
             'generated_at': now(), 'publisher': publisher,
             'archive_status': read_json(ROOT / 'reports/latest-run.json', {}),
-            'instructions': 'Read original.md before summarizing. Distinguish publication from backfill; verify live availability claims. Mark historical selections. Record article_id and content_hash only after a successful briefing.',
+            'instructions': 'Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.',
             'candidates': candidates(eligible, ledger, publisher),
+            'report_candidates': candidates({rid:r for rid,r in eligible.items() if r.get('kind') == 'model_report'}, ledger, publisher, limit=40),
         })
 
 

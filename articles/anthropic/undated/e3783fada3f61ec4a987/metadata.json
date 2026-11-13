@@ -1,0 +1,66 @@
+{
+  "id": "e3783fada3f61ec4a987",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Opus 4.8 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-opus-4-8-system-card",
+  "canonical_url": "https://assets.claude.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61.pdf",
+  "final_url": "https://www-cdn.anthropic.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61/Claude%20Opus%204.8%20System%20Card.pdf",
+  "aliases": [
+    "https://assets.claude.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61.pdf",
+    "https://www-cdn.anthropic.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61/Claude%20Opus%204.8%20System%20Card.pdf",
+    "https://www.anthropic.com/claude-opus-4-8-system-card"
+  ],
+  "published_at": "2026-05-28",
+  "publication_label": "May 2026",
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/e3783fada3f61ec4a987",
+  "content_hash": "472c2f7725bf9ee6459fd75ca78d4f4aaef40724c73e32d4cdf0833004f91ec1",
+  "file_hash": "0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f",
+  "file_path": "files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf",
+  "pages": 246,
+  "extraction_quality": {
+    "pages": 246,
+    "low_text_pages": [
+      176
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f",
+      "content_hash": "472c2f7725bf9ee6459fd75ca78d4f4aaef40724c73e32d4cdf0833004f91ec1",
+      "path": "files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf",
+      "archived_at": "2026-11-13T14:55:08+00:00"
+    }
+  ],
+  "word_count": 62690,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:08+00:00",
+  "last_checked_at": "2026-11-13T15:06:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/reward-seeker",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:55:08+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:08+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Claude Opus 4.8 is a new large language model from Anthropic.",
+    "productivity": "Claude was asked to babysit pull requests and to diagnose and fix CI (continuous\nintegration) failures until a set of pull requests were mergeable.",
+    "life-sciences": "Assesses ability to execute bioinformatics workflows spanning areas like targeted and\nlong-read sequence analysis, metagenome assembly, and chromatin profiling."
+  },
+  "classification_input_hash": "8aef4cc94fb2e566cdf1359b659644c1034359ba586347a486204105a05cd730"
+}

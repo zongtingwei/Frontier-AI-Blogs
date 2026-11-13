@@ -1,0 +1,53 @@
+{
+  "id": "56803ee8b1e9eae8b6c4",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1803.07246",
+  "canonical_url": "https://arxiv.org/pdf/1803.07246",
+  "final_url": "https://arxiv.org/pdf/1803.07246",
+  "aliases": [
+    "https://arxiv.org/pdf/1803.07246"
+  ],
+  "published_at": "2018-03-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/56803ee8b1e9eae8b6c4",
+  "content_hash": "071bc86ec9e9e9238cbc9c9df44711d2771eabcce396eb24d5d99fd7bf1f9084",
+  "file_hash": "0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4",
+  "file_path": "files/0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4",
+      "content_hash": "071bc86ec9e9e9238cbc9c9df44711d2771eabcce396eb24d5d99fd7bf1f9084",
+      "path": "files/0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 9170,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "29a823293009af21c8737a7ffa1b2b93b24611274c4df2268fa9cc7aa1e4fd2d"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "e4fab26acf008ff2e7b2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "PixelCNN++: Improving the PixelCNN with discretized logistic mixture likelihood and other modifications",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1701.05517",
+  "canonical_url": "https://arxiv.org/pdf/1701.05517",
+  "final_url": "https://arxiv.org/pdf/1701.05517",
+  "aliases": [
+    "https://arxiv.org/pdf/1701.05517"
+  ],
+  "published_at": "2017-01-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/e4fab26acf008ff2e7b2",
+  "content_hash": "078fb7fab3a8dbda548cb4892443e6347e320a0257f4b9a4a297c2f57612ebb0",
+  "file_hash": "29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a",
+  "file_path": "files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a",
+      "content_hash": "078fb7fab3a8dbda548cb4892443e6347e320a0257f4b9a4a297c2f57612ebb0",
+      "path": "files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf",
+      "archived_at": "2026-11-13T15:08:22+00:00"
+    }
+  ],
+  "word_count": 4300,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:22+00:00",
+  "last_checked_at": "2026-11-13T15:08:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/pixelcnn-plus-plus"
+  ],
+  "content_updated_at": "2026-11-13T15:08:22+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:22+00:00",
+  "tag_evidence": {
+    "llm": "The original PixelCNN factorizes the generative model over these 3 sub-pixels."
+  },
+  "classification_input_hash": "1b706bc76810bb75ef0ace8ab2be3d7d8e9909cef5bb87b6982ddb5657a8042c"
+}

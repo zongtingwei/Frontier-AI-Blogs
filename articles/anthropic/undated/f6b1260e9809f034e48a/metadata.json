@@ -1,0 +1,57 @@
+{
+  "id": "f6b1260e9809f034e48a",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Operating Multi-Client Influence Networks Across Platforms",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/f6b1260e9809f034e48a",
+  "content_hash": "ccb4cf94f73e3380d976a9b259487b867524b9e81230ee6ca67980af9c74dbc0",
+  "file_hash": "f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae",
+  "file_path": "files/f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae.pdf",
+  "pages": 3,
+  "extraction_quality": {
+    "pages": 3,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae",
+      "content_hash": "ccb4cf94f73e3380d976a9b259487b867524b9e81230ee6ca67980af9c74dbc0",
+      "path": "files/f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 897,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "The actor used Claude to centralize decision making"
+  },
+  "classification_input_hash": "00299feae54b7a54c6e808226bdfa3bb00ab8ba72acd4a5a2b621bf27222e49f"
+}

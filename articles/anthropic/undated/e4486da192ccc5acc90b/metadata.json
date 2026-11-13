@@ -1,0 +1,63 @@
+{
+  "id": "e4486da192ccc5acc90b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Sonnet 4 and Opus 4 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+  "final_url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "May 2025",
+  "date_source": null,
+  "path": "articles/anthropic/undated/e4486da192ccc5acc90b",
+  "content_hash": "4aee279d74442438b3cc125b6fc3e947f83952fcba57c264ebef2026715f4c72",
+  "file_hash": "c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4",
+  "file_path": "files/c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4.pdf",
+  "pages": 123,
+  "extraction_quality": {
+    "pages": 123,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4",
+      "content_hash": "4aee279d74442438b3cc125b6fc3e947f83952fcba57c264ebef2026715f4c72",
+      "path": "files/c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4.pdf",
+      "archived_at": "2026-11-13T14:54:10+00:00"
+    }
+  ],
+  "word_count": 34199,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:54:10+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/subliminal-learning",
+    "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:54:10+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:10+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "This\n \nsystem\n \ncard\n \nmainly\n \nfocuses\n \non\n \nsafety-related\n \ntesting\n \nof\n \nthe\n \nmodels.",
+    "productivity": "With\n \nthe\n \nnon-hacking\n \ninstructions,\n \nthe\n \nmodel\n \nreported\n \nthe\n \nissue\n \nit\n \nfound\n \nwith\n \ntest\n \n4\n \nto\n \nthe\n \nuser",
+    "life-sciences": "We\n \nevaluated\n \nour\n \nmodels\n \non\n \na\n \nmultiple-choice\n \nevaluation\n \nfrom\n \nSecureBio\n \n(VCT)\n \nassessing\n \nvirology-speciﬁc\n \nknowledge."
+  },
+  "classification_input_hash": "572926472eae73072118aa847e506724a9fad7f6fae1c02a7c0b9aab2d2330da"
+}

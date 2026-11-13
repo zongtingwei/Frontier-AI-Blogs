@@ -1,0 +1,57 @@
+{
+  "id": "a3e86ad05f37e40d21b6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Improving Language Understanding by Generative Pre-Training",
+  "description": null,
+  "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+  "canonical_url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+  "final_url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/a3e86ad05f37e40d21b6",
+  "content_hash": "6b1a0f159d56473ed1106dfc53bfea0f878bd79cade0c371a74486867655a2b9",
+  "file_hash": "eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0",
+  "file_path": "files/eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0",
+      "content_hash": "6b1a0f159d56473ed1106dfc53bfea0f878bd79cade0c371a74486867655a2b9",
+      "path": "files/eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0.pdf",
+      "archived_at": "2026-11-13T14:56:34+00:00"
+    }
+  ],
+  "word_count": 6149,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:34+00:00",
+  "last_checked_at": "2026-11-13T15:05:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/language-unsupervised"
+  ],
+  "content_updated_at": "2026-11-13T14:56:34+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:34+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our training procedure consists of two stages. The first stage is learning a high-capacity language\nmodel on a large corpus of text."
+  },
+  "classification_input_hash": "21ad7b0bd3a8917ba80d72b48bff7d3ed06d87b3936a471843dc0be4a6152971"
+}

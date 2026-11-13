@@ -1,0 +1,58 @@
+{
+  "id": "05624d9c50040357a3d2",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Appendix to “Evaluating Feature Steering: A Case Study in Mitigating Social Biases”",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/6a464113e31f55d5/original/Appendix-to-Evaluating-Feature-Steering-A-Case-Study-in-Mitigating-Social-Biases.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/e59c8132361154578d02bbae252965bbd873d845.pdf",
+  "final_url": "https://www-cdn.anthropic.com/e59c8132361154578d02bbae252965bbd873d845.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/6a464113e31f55d5/original/Appendix-to-Evaluating-Feature-Steering-A-Case-Study-in-Mitigating-Social-Biases.pdf",
+    "https://www-cdn.anthropic.com/e59c8132361154578d02bbae252965bbd873d845.pdf"
+  ],
+  "published_at": "2024-10-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2024/05624d9c50040357a3d2",
+  "content_hash": "08270def96d059c9495d55b110398cc385cd27160b80457e7cbc773aea3558f1",
+  "file_hash": "a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee",
+  "file_path": "files/a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee",
+      "content_hash": "08270def96d059c9495d55b110398cc385cd27160b80457e7cbc773aea3558f1",
+      "path": "files/a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee.pdf",
+      "archived_at": "2026-11-13T14:59:46+00:00"
+    }
+  ],
+  "word_count": 1858,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:46+00:00",
+  "last_checked_at": "2026-11-13T15:06:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/evaluating-feature-steering"
+  ],
+  "content_updated_at": "2026-11-13T14:59:46+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:46+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Based on our experiments, both prompting and feature steering show the ability to\ninfluence model selections, though their effects are not always predictable."
+  },
+  "classification_input_hash": "1454a1849a071ac8cb59fffb1577994d2d0c1f02ff7055790a1a86d1b50202bf"
+}

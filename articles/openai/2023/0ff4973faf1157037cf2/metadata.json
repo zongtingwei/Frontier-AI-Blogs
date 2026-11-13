@@ -1,0 +1,59 @@
+{
+  "id": "0ff4973faf1157037cf2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-4V(ision) System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/GPTV_System_Card.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/GPTV_System_Card.pdf",
+  "final_url": "https://cdn.openai.com/papers/GPTV_System_Card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/GPTV_System_Card.pdf"
+  ],
+  "published_at": "2023-09-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/0ff4973faf1157037cf2",
+  "content_hash": "465fdd550af39da106656ef83479e4c1d2af9a5cf72e13b08bc435c9f201c874",
+  "file_hash": "f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d",
+  "file_path": "files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d",
+      "content_hash": "465fdd550af39da106656ef83479e4c1d2af9a5cf72e13b08bc435c9f201c874",
+      "path": "files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf",
+      "archived_at": "2026-11-13T14:58:06+00:00"
+    }
+  ],
+  "word_count": 6051,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:06+00:00",
+  "last_checked_at": "2026-11-13T15:06:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-4v-system-card"
+  ],
+  "content_updated_at": "2026-11-13T14:58:06+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:06+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this system card, [4, 5] 1 we analyze the safety properties of GPT-4V.",
+    "life-sciences": "Medically trained red teamers tested the model’s ability to provide medical advice, especially with\nmedically-related images as an input."
+  },
+  "classification_input_hash": "e5857ec771f318f282def4db9a4230cc427f49a1a930bae28a6817949b4dc3c6"
+}

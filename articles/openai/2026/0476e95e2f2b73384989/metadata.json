@@ -1,0 +1,57 @@
+{
+  "id": "0476e95e2f2b73384989",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: DRX1 Carrier-Screening Residual Risk",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/drx1-carrier-screening-residual-risk-cnv-pseudogene-calibration.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/drx1-carrier-screening-residual-risk-cnv-pseudogene-calibration.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/drx1-carrier-screening-residual-risk-cnv-pseudogene-calibration.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/drx1-carrier-screening-residual-risk-cnv-pseudogene-calibration.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/0476e95e2f2b73384989",
+  "content_hash": "814f07a6b380d6363b640a52ebf3b649ff2222e93ff23b7d14da9c558bc9782f",
+  "file_hash": "05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c",
+  "file_path": "files/05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c",
+      "content_hash": "814f07a6b380d6363b640a52ebf3b649ff2222e93ff23b7d14da9c558bc9782f",
+      "path": "files/05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c.pdf",
+      "archived_at": "2026-11-13T15:01:47+00:00"
+    }
+  ],
+  "word_count": 3573,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:47+00:00",
+  "last_checked_at": "2026-11-13T15:06:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:01:47+00:00",
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:47+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "life-sciences": "This case study asks whether an analyst can convert compact carrier-screening assay evidence\ninto residual reproductive risk for an autosomal recessive DRX1 condition."
+  },
+  "classification_input_hash": "a008711a609e83ab81f3f9c7fba25df43057aab72e072e4d37a944f8380e8ad4"
+}

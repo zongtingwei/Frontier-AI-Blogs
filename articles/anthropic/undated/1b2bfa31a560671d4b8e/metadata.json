@@ -1,0 +1,60 @@
+{
+  "id": "1b2bfa31a560671d4b8e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "format": "pdf",
+  "title": "The Claude 3 Model Family: Opus, Sonnet, Haiku",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
+  "final_url": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/1b2bfa31a560671d4b8e",
+  "content_hash": "4c9c450ba1c1dacc043d57963beb16c76b059169aff873606143c45350bb894a",
+  "file_hash": "a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118",
+  "file_path": "files/a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118.pdf",
+  "pages": 42,
+  "extraction_quality": {
+    "pages": 42,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118",
+      "content_hash": "4c9c450ba1c1dacc043d57963beb16c76b059169aff873606143c45350bb894a",
+      "path": "files/a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118.pdf",
+      "archived_at": "2026-11-13T14:58:52+00:00"
+    }
+  ],
+  "word_count": 14213,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:52+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
+    "https://www.anthropic.com/research/mapping-mind-language-model"
+  ],
+  "content_updated_at": "2026-11-13T14:58:52+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:52+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6].",
+    "life-sciences": "We also complement these automated evaluations with human uplift trials – testing\nwhether a group with access to Claude 3 models have more success answering harmful biological questions\nthan a control group with access to Google."
+  },
+  "classification_input_hash": "b6e9ab887280700395747d5d5374420f0494bc24762e5a3c7edb329bca77214f"
+}

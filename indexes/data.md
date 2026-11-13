@@ -33,3 +33,11 @@
 字段：公司、中文标题、原文标题、发布日期、专题、阅读页路径、原文链接、中文摘要。
 
 [下载 Anthropic 中文摘要](public/anthropic.jsonl?raw=1)
+
+<a id="reports"></a>
+
+## 技术报告与模型卡
+
+字段：公司、报告类型、标题、日期、专题、PDF 路径与文件校验值。
+
+[下载报告索引](public/model-reports.jsonl?raw=1) · [OpenAI 报告](zh/openai/reports.md) · [Anthropic 报告](zh/anthropic/reports.md)

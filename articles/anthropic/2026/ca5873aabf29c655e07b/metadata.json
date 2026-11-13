@@ -1,0 +1,63 @@
+{
+  "id": "ca5873aabf29c655e07b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Opus 5",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
+  "final_url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
+  ],
+  "published_at": "2026-07-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/ca5873aabf29c655e07b",
+  "content_hash": "24954a54a7f2d5428a6121ac799d4d6cffe4321d5d7366a1676f4ecc48324667",
+  "file_hash": "897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472",
+  "file_path": "files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf",
+  "pages": 194,
+  "extraction_quality": {
+    "pages": 194,
+    "low_text_pages": [
+      90
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472",
+      "content_hash": "24954a54a7f2d5428a6121ac799d4d6cffe4321d5d7366a1676f4ecc48324667",
+      "path": "files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf",
+      "archived_at": "2026-11-13T15:00:47+00:00"
+    }
+  ],
+  "word_count": 49162,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:47+00:00",
+  "last_checked_at": "2026-11-13T15:06:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://claude.com/resources/articles/claude-in-chrome-generally-available"
+  ],
+  "content_updated_at": "2026-11-13T15:00:47+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:47+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This system card describes Claude Opus 5, the latest large language model from Anthropic.",
+    "productivity": "Toolathlon is an agentic benchmark of 108 real-world tool-use tasks spanning office\nproductivity, e-commerce and operations, data analysis, and web research.",
+    "life-sciences": "This benchmark assesses a model’s ability to predict how mutations affect a protein’s\nfunction by ranking a subset of mutant protein sequences against the wild type sequence."
+  },
+  "classification_input_hash": "a5f28cb444b4acd43c719910447d8b49eaff82b415275713c15121aabde159d0"
+}

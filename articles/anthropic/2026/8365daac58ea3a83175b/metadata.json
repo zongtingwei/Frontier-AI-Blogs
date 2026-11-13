@@ -1,0 +1,72 @@
+{
+  "id": "8365daac58ea3a83175b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Mythos Preview",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+  "final_url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf"
+  ],
+  "published_at": "2026-04-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/8365daac58ea3a83175b",
+  "content_hash": "3c25ef615be75c8090a1071cb26d9c162b50930f48c505ca860de5421cc345cc",
+  "file_hash": "2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc",
+  "file_path": "files/2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc.pdf",
+  "pages": 245,
+  "extraction_quality": {
+    "pages": 245,
+    "low_text_pages": [
+      76,
+      77,
+      78,
+      79,
+      151,
+      242
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc",
+      "content_hash": "3c25ef615be75c8090a1071cb26d9c162b50930f48c505ca860de5421cc345cc",
+      "path": "files/2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc.pdf",
+      "archived_at": "2026-11-13T14:59:37+00:00"
+    }
+  ],
+  "word_count": 69085,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:37+00:00",
+  "last_checked_at": "2026-11-13T15:06:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/chive",
+    "https://www.anthropic.com/news/improving-alignment-security-efforts",
+    "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+    "https://www.anthropic.com/research/investigating-unintended-model-actions",
+    "https://www.anthropic.com/research/natural-language-autoencoders"
+  ],
+  "content_updated_at": "2026-11-13T14:59:37+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:37+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This System Card assesses the model’s capabilities and reports many detailed safety\nevaluations.",
+    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results.",
+    "life-sciences": "We partnered with Dyno Therapeutics, a company focused on using AI to engineer gene\ntherapies, to evaluate model performance on sequence-to-function prediction and design."
+  },
+  "classification_input_hash": "abd146cb37fadb28a9b0d9b4177d5bd38d692b2ba0f2b1978ac35ff020e19537"
+}

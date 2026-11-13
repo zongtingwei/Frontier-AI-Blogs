@@ -1,0 +1,58 @@
+{
+  "id": "986e6b02979e1c1ff283",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Alignment faking in large language models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2412.14093",
+  "canonical_url": "https://arxiv.org/pdf/2412.14093",
+  "final_url": "https://arxiv.org/pdf/2412.14093",
+  "aliases": [
+    "https://arxiv.org/pdf/2412.14093"
+  ],
+  "published_at": "2024-12-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2024/986e6b02979e1c1ff283",
+  "content_hash": "90c864fbe9fff326c040c69bd98e9b08c555c67806a6fb46279bf6536c942636",
+  "file_hash": "f448dfe38f2144f0fe61bd78ceab01e44a17b363df1cb6df6c6c1bbea9568abc",
+  "file_path": "files/f448dfe38f2144f0fe61bd78ceab01e44a17b363df1cb6df6c6c1bbea9568abc.pdf",
+  "pages": 137,
+  "extraction_quality": {
+    "pages": 137,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f448dfe38f2144f0fe61bd78ceab01e44a17b363df1cb6df6c6c1bbea9568abc",
+      "content_hash": "90c864fbe9fff326c040c69bd98e9b08c555c67806a6fb46279bf6536c942636",
+      "path": "files/f448dfe38f2144f0fe61bd78ceab01e44a17b363df1cb6df6c6c1bbea9568abc.pdf",
+      "archived_at": "2026-11-13T14:59:33+00:00"
+    }
+  ],
+  "word_count": 79321,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:33+00:00",
+  "last_checked_at": "2026-11-13T15:06:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/alignment-faking-revisited",
+    "https://www.anthropic.com/research/alignment-faking"
+  ],
+  "content_updated_at": "2026-11-13T14:59:33+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:33+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this work, we study the tendency of models to produce and act on alignment-faking reasoning"
+  },
+  "classification_input_hash": "5d2fb63002b73a4a16d534e5e7e679f364a632a6f639884c95c817b72ba6e259"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "6324fd866141c7ac81b8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1710.06537",
+  "canonical_url": "https://arxiv.org/pdf/1710.06537",
+  "final_url": "https://arxiv.org/pdf/1710.06537",
+  "aliases": [
+    "https://arxiv.org/pdf/1710.06537"
+  ],
+  "published_at": "2018-03-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/6324fd866141c7ac81b8",
+  "content_hash": "af825950b08924ddda828c3bc09e629df48d73976fbd864e6bef84ba8ce68ed8",
+  "file_hash": "a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8",
+  "file_path": "files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8",
+      "content_hash": "af825950b08924ddda828c3bc09e629df48d73976fbd864e6bef84ba8ce68ed8",
+      "path": "files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7074,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/sim-to-real-transfer-of-robotic-control-with-dynamics-randomization"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "f4fff640c30dfdd6b8bcfc619fc7ee216f79fd725e833581bd7b6b77cc72112f"
+}

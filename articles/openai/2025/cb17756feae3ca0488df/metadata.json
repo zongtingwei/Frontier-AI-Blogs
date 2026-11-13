@@ -1,0 +1,57 @@
+{
+  "id": "cb17756feae3ca0488df",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf",
+  "final_url": "https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf"
+  ],
+  "published_at": "2025-05-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/cb17756feae3ca0488df",
+  "content_hash": "cd484004874bd3663210a63bb35897709d5a2c2e06cfd8577e9a7b9636e489bd",
+  "file_hash": "84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa",
+  "file_path": "files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa",
+      "content_hash": "cd484004874bd3663210a63bb35897709d5a2c2e06cfd8577e9a7b9636e489bd",
+      "path": "files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf",
+      "archived_at": "2026-11-13T14:58:02+00:00"
+    }
+  ],
+  "word_count": 1306,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:02+00:00",
+  "last_checked_at": "2026-11-13T15:06:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3"
+  ],
+  "content_updated_at": "2026-11-13T14:58:02+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Using the same datasets and techniques used to train the previous CUA model, we trained the\no3 Operator model to address product-specific risks like prompt injections."
+  },
+  "classification_input_hash": "f084eab726aa7b596a5c61be07ad0b0a9d2a2b2c2d76d321ad8b8dadb1a24ea5"
+}

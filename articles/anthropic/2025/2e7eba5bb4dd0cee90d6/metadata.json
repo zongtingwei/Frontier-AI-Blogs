@@ -1,0 +1,57 @@
+{
+  "id": "2e7eba5bb4dd0cee90d6",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Believe It or Not: How Deeply do LLMs Believe Implanted Facts?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.17941",
+  "canonical_url": "https://arxiv.org/pdf/2510.17941",
+  "final_url": "https://arxiv.org/pdf/2510.17941",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.17941"
+  ],
+  "published_at": "2025-10-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/2e7eba5bb4dd0cee90d6",
+  "content_hash": "f9e39e32c06afcbff587cad51a885cf5b2726636cd9fdb4f0dcc5ab63a7a43e1",
+  "file_hash": "6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c",
+  "file_path": "files/6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c.pdf",
+  "pages": 90,
+  "extraction_quality": {
+    "pages": 90,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c",
+      "content_hash": "f9e39e32c06afcbff587cad51a885cf5b2726636cd9fdb4f0dcc5ab63a7a43e1",
+      "path": "files/6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c.pdf",
+      "archived_at": "2026-11-13T15:01:37+00:00"
+    }
+  ],
+  "word_count": 40984,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:37+00:00",
+  "last_checked_at": "2026-11-13T15:06:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/believe-it-or-not"
+  ],
+  "content_updated_at": "2026-11-13T15:01:37+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:37+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In our evaluations, we find that prompting and mechanistic editing fail to implant knowledge deeply."
+  },
+  "classification_input_hash": "9840d6efaa00efa3cbc72579d4cb8cd826378a9962b0ac4f90469beae9d31885"
+}

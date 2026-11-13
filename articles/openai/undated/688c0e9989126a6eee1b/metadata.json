@@ -1,0 +1,53 @@
+{
+  "id": "688c0e9989126a6eee1b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Evolution Strategies as a Scalable Alternative to Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.03864",
+  "canonical_url": "https://arxiv.org/pdf/1703.03864",
+  "final_url": "https://arxiv.org/pdf/1703.03864",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.03864"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/688c0e9989126a6eee1b",
+  "content_hash": "323d00a89319bd57116b1d0220a0c919a7f2dfcaf42fde925a844abbaf019341",
+  "file_hash": "16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f",
+  "file_path": "files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f",
+      "content_hash": "323d00a89319bd57116b1d0220a0c919a7f2dfcaf42fde925a844abbaf019341",
+      "path": "files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf",
+      "archived_at": "2026-11-13T14:57:38+00:00"
+    }
+  ],
+  "word_count": 7264,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:38+00:00",
+  "last_checked_at": "2026-11-13T15:05:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/evolution-strategies"
+  ],
+  "content_updated_at": "2026-11-13T14:57:38+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:38+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "e5de625df210da119cb17d0c71aff1e4108ddd1e35b547327449eb5dc8589699"
+}

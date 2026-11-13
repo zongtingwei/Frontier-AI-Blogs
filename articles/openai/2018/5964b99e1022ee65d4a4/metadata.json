@@ -1,0 +1,54 @@
+{
+  "id": "5964b99e1022ee65d4a4",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Interpretable and Pedagogical Examples",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1711.00694",
+  "canonical_url": "https://arxiv.org/pdf/1711.00694",
+  "final_url": "https://arxiv.org/pdf/1711.00694",
+  "aliases": [
+    "https://arxiv.org/pdf/1711.00694"
+  ],
+  "published_at": "2018-02-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/5964b99e1022ee65d4a4",
+  "content_hash": "82a37287fc7bfb1df945ecf5f05de47cab692a5046b47cbc583d8e1a930dcc02",
+  "file_hash": "a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5",
+  "file_path": "files/a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5",
+      "content_hash": "82a37287fc7bfb1df945ecf5f05de47cab692a5046b47cbc583d8e1a930dcc02",
+      "path": "files/a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5.pdf",
+      "archived_at": "2026-11-13T15:08:18+00:00"
+    }
+  ],
+  "word_count": 6185,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:18+00:00",
+  "last_checked_at": "2026-11-13T15:08:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/interpretable-and-pedagogical-examples",
+    "https://openai.com/index/interpretable-machine-learning-through-teaching"
+  ],
+  "content_updated_at": "2026-11-13T15:08:18+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:18+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "c589293fe6cf3245109aa9910a003dffc66e065c556842c9d68368df317c05ef"
+}

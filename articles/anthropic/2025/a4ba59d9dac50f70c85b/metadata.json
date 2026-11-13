@@ -1,0 +1,57 @@
+{
+  "id": "a4ba59d9dac50f70c85b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.21509",
+  "canonical_url": "https://arxiv.org/pdf/2507.21509",
+  "final_url": "https://arxiv.org/pdf/2507.21509",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.21509"
+  ],
+  "published_at": "2025-09-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/a4ba59d9dac50f70c85b",
+  "content_hash": "3bdab51bfd23d4bdf070c5a3b6f95fcc1ef1893d5c1916d2697cd79372f058e4",
+  "file_hash": "2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88",
+  "file_path": "files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf",
+  "pages": 63,
+  "extraction_quality": {
+    "pages": 63,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88",
+      "content_hash": "3bdab51bfd23d4bdf070c5a3b6f95fcc1ef1893d5c1916d2697cd79372f058e4",
+      "path": "files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf",
+      "archived_at": "2026-11-13T15:00:59+00:00"
+    }
+  ],
+  "word_count": 31744,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:59+00:00",
+  "last_checked_at": "2026-11-13T15:06:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/persona-vectors"
+  ],
+  "content_updated_at": "2026-11-13T15:00:59+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:59+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "persona vectors can be a useful tool for monitoring and controlling personality shifts in LLMs"
+  },
+  "classification_input_hash": "19417259a17437b5628012e0bd0c9c759bbb1309651bf7f4a906c910608703db"
+}

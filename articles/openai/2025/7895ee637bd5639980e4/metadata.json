@@ -1,0 +1,57 @@
+{
+  "id": "7895ee637bd5639980e4",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Technical Report: Performance and baseline evaluations of gpt-oss-safeguard-120b and gpt-oss-safeguard-20b",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf",
+  "final_url": "https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf"
+  ],
+  "published_at": "2025-10-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/7895ee637bd5639980e4",
+  "content_hash": "765a0bd1a60bd8f82c5ca447880bbb7f1ad853d7962cc72bf1e0b57f9b63c26d",
+  "file_hash": "78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc",
+  "file_path": "files/78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc",
+      "content_hash": "765a0bd1a60bd8f82c5ca447880bbb7f1ad853d7962cc72bf1e0b57f9b63c26d",
+      "path": "files/78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc.pdf",
+      "archived_at": "2026-11-13T14:57:59+00:00"
+    }
+  ],
+  "word_count": 2848,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:59+00:00",
+  "last_checked_at": "2026-11-13T15:06:09+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-oss-safeguard-technical-report"
+  ],
+  "content_updated_at": "2026-11-13T14:57:59+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:59+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "For each test input, we evaluate whether gpt-oss-safeguard correctly classifies\nthe text under all of the included policies."
+  },
+  "classification_input_hash": "d3b08b9c18159ca38530e136ab10f0d59bf011fa07507c3ef6450ea57e875466"
+}

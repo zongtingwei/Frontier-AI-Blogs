@@ -1,0 +1,58 @@
+{
+  "id": "e342957d6c0827498b8f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Generative Pretraining from Pixels",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf",
+  "final_url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/e342957d6c0827498b8f",
+  "content_hash": "d041e46e85c27b8608b2968ba991d72368e99d1cf704cf7080987562f2e5a730",
+  "file_hash": "40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716",
+  "file_path": "files/40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716",
+      "content_hash": "d041e46e85c27b8608b2968ba991d72368e99d1cf704cf7080987562f2e5a730",
+      "path": "files/40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 8022,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/clip",
+    "https://openai.com/index/image-gpt"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "We then chose one of two pre-training objectives, auto-regressive next pixel prediction or masked pixel prediction."
+  },
+  "classification_input_hash": "497c620d0e7ddd50546338c5761e0bb91ffc418a05429b4464cb11cdbcad14d2"
+}

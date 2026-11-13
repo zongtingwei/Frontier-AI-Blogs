@@ -1,0 +1,71 @@
+{
+  "id": "a34f0eb394495ff7e8a9",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Mythos Preview System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-mythos-preview-system-card",
+  "canonical_url": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+  "final_url": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+  "aliases": [
+    "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+    "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf",
+    "https://www.anthropic.com/claude-mythos-preview-system-card"
+  ],
+  "published_at": "2026-04-07",
+  "publication_label": "April 2026",
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/a34f0eb394495ff7e8a9",
+  "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
+  "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
+  "file_path": "files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf",
+  "pages": 245,
+  "extraction_quality": {
+    "pages": 245,
+    "low_text_pages": [
+      76,
+      77,
+      78,
+      79,
+      151,
+      242
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
+      "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
+      "path": "files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf",
+      "archived_at": "2026-11-13T14:55:31+00:00"
+    }
+  ],
+  "word_count": 69252,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:31+00:00",
+  "last_checked_at": "2026-11-13T15:06:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/natural-language-autoencoders",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:55:31+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:31+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Reducing hallucinations and improving honesty is a core training objective for Claude.",
+    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results.",
+    "life-sciences": "We conducted an uplift trial to assess whether the model can elevate PhD-level biologists\n(without bioweapons or defense expertise) to construct credible catastrophic biology\nscenarios."
+  },
+  "classification_input_hash": "c0bb95f4f880bf33d9a9fe44090ef9779ae5d96fcf49479b6870ad8eb5c7c5c9"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "95a11760f1d043d37492",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GPU Kernels for Block-Sparse Weights",
+  "description": null,
+  "url": "https://cdn.openai.com/blocksparse/blocksparsepaper.pdf",
+  "canonical_url": "https://cdn.openai.com/blocksparse/blocksparsepaper.pdf",
+  "final_url": "https://cdn.openai.com/blocksparse/blocksparsepaper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/blocksparse/blocksparsepaper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/95a11760f1d043d37492",
+  "content_hash": "0f8d817386f17d6ea7a460eed0d1cba58c026d2cd5dcff7c1a68465dfe114757",
+  "file_hash": "ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9",
+  "file_path": "files/ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9",
+      "content_hash": "0f8d817386f17d6ea7a460eed0d1cba58c026d2cd5dcff7c1a68465dfe114757",
+      "path": "files/ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9.pdf",
+      "archived_at": "2026-11-13T14:58:02+00:00"
+    }
+  ],
+  "word_count": 5398,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:02+00:00",
+  "last_checked_at": "2026-11-13T15:05:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/block-sparse-gpu-kernels"
+  ],
+  "content_updated_at": "2026-11-13T14:58:02+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "train byte-level generative models on the Amazon Reviews corpus [McAuley et al., 2015]."
+  },
+  "classification_input_hash": "20ce063d546361bd8e5f7a004aa51340f8e1a64494bcee7dd0197a0095c6e249"
+}

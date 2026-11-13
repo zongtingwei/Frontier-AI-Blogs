@@ -1,0 +1,60 @@
+{
+  "id": "27c1b338457d388e81c0",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2410.07095",
+  "canonical_url": "https://arxiv.org/pdf/2410.07095",
+  "final_url": "https://arxiv.org/pdf/2410.07095",
+  "aliases": [
+    "https://arxiv.org/pdf/2410.07095"
+  ],
+  "published_at": "2025-02-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/27c1b338457d388e81c0",
+  "content_hash": "b1ab109cf5ea68dbfaced2a03dc00b7a93975f245dee5cf7758f48197816a28f",
+  "file_hash": "1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988",
+  "file_path": "files/1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988",
+      "content_hash": "b1ab109cf5ea68dbfaced2a03dc00b7a93975f245dee5cf7758f48197816a28f",
+      "path": "files/1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 13407,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/mle-bench",
+    "https://openai.com/index/openai-o1-system-card"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We find that, when combined with open-source scaffolds, leading LMs achieve meaningful scores",
+    "productivity": "test real-world ML engineering skills such as training models, preparing datasets,"
+  },
+  "classification_input_hash": "99973ad2635ed86270cffd160f714f58f17ff5791de2290941f7235f995b570f"
+}

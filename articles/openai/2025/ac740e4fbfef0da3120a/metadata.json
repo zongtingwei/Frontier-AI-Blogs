@@ -1,0 +1,58 @@
+{
+  "id": "ac740e4fbfef0da3120a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2503.11926",
+  "canonical_url": "https://arxiv.org/pdf/2503.11926",
+  "final_url": "https://arxiv.org/pdf/2503.11926",
+  "aliases": [
+    "https://arxiv.org/pdf/2503.11926"
+  ],
+  "published_at": "2025-03-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/ac740e4fbfef0da3120a",
+  "content_hash": "a0564d7eafbe9ad7ff64ea6e20a8f9746e6deb90dce7253e38a7db1dd9af893c",
+  "file_hash": "2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38",
+  "file_path": "files/2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38",
+      "content_hash": "a0564d7eafbe9ad7ff64ea6e20a8f9746e6deb90dce7253e38a7db1dd9af893c",
+      "path": "files/2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38.pdf",
+      "archived_at": "2026-11-13T15:07:39+00:00"
+    }
+  ],
+  "word_count": 14369,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:39+00:00",
+  "last_checked_at": "2026-11-13T15:07:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/chain-of-thought-monitoring",
+    "https://openai.com/index/how-we-detect-frontier-model-misalignment"
+  ],
+  "content_updated_at": "2026-11-13T15:07:39+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:39+00:00",
+  "tag_evidence": {
+    "llm": "Our findings demonstrate that chain-of-thought monitoring can be very effective in detecting certain\nclasses of misaligned behaviors in reasoning models."
+  },
+  "classification_input_hash": "2368aab3fc654f75831a1fbb18cbfc3639bda0914dbd41b99772daa7443ec894"
+}

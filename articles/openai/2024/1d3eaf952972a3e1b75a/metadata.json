@@ -1,0 +1,57 @@
+{
+  "id": "1d3eaf952972a3e1b75a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Scaling and evaluating sparse autoencoders",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2406.04093",
+  "canonical_url": "https://arxiv.org/pdf/2406.04093",
+  "final_url": "https://arxiv.org/pdf/2406.04093",
+  "aliases": [
+    "https://arxiv.org/pdf/2406.04093"
+  ],
+  "published_at": "2024-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/1d3eaf952972a3e1b75a",
+  "content_hash": "216a59b364a0deeee1b8faf88b341d805fbdf88b578b6f040ba9506a478d837c",
+  "file_hash": "af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352",
+  "file_path": "files/af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352",
+      "content_hash": "216a59b364a0deeee1b8faf88b341d805fbdf88b578b6f040ba9506a478d837c",
+      "path": "files/af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352.pdf",
+      "archived_at": "2026-11-13T14:57:46+00:00"
+    }
+  ],
+  "word_count": 13698,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:46+00:00",
+  "last_checked_at": "2026-11-13T15:05:50+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/extracting-concepts-from-gpt-4"
+  ],
+  "content_updated_at": "2026-11-13T14:57:46+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:46+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "train a 16 million latent autoencoder on GPT-4 activations for 40 billion tokens."
+  },
+  "classification_input_hash": "0a996ae7cc043f2cb3a60da3f065e77facf982e07661170cc50ef76dc470a567"
+}

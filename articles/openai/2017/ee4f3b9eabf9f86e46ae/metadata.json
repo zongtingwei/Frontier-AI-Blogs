@@ -1,0 +1,53 @@
+{
+  "id": "ee4f3b9eabf9f86e46ae",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.06907",
+  "canonical_url": "https://arxiv.org/pdf/1703.06907",
+  "final_url": "https://arxiv.org/pdf/1703.06907",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.06907"
+  ],
+  "published_at": "2017-03-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/ee4f3b9eabf9f86e46ae",
+  "content_hash": "ef42d975a759af949cfe8d11e7a6845808fe90e364cbfc32d307a5ebfd6998fa",
+  "file_hash": "3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f",
+  "file_path": "files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f",
+      "content_hash": "ef42d975a759af949cfe8d11e7a6845808fe90e364cbfc32d307a5ebfd6998fa",
+      "path": "files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf",
+      "archived_at": "2026-11-13T15:07:22+00:00"
+    }
+  ],
+  "word_count": 6396,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:22+00:00",
+  "last_checked_at": "2026-11-13T15:07:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/spam-detection-in-the-physical-world"
+  ],
+  "content_updated_at": "2026-11-13T15:07:22+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:22+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "e965ac7779c197f2a55dbc98d9d68da77dfe03d2059c412ab1a33f1c547a9bc2"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "9b28c722bafb7cb5c293",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Scaling Laws for Reward Model Overoptimization",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2210.10760",
+  "canonical_url": "https://arxiv.org/pdf/2210.10760",
+  "final_url": "https://arxiv.org/pdf/2210.10760",
+  "aliases": [
+    "https://arxiv.org/pdf/2210.10760"
+  ],
+  "published_at": "2022-10-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/9b28c722bafb7cb5c293",
+  "content_hash": "656cb8d20231459c680b37d76ee588ff50513961a12a668a08337125ef21403f",
+  "file_hash": "c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9",
+  "file_path": "files/c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9",
+      "content_hash": "656cb8d20231459c680b37d76ee588ff50513961a12a668a08337125ef21403f",
+      "path": "files/c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9.pdf",
+      "archived_at": "2026-11-13T15:07:48+00:00"
+    }
+  ],
+  "word_count": 8815,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:48+00:00",
+  "last_checked_at": "2026-11-13T15:07:48+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/scaling-laws-for-reward-model-overoptimization"
+  ],
+  "content_updated_at": "2026-11-13T15:07:48+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:48+00:00",
+  "tag_evidence": {
+    "llm": "In this work, we study overoptimization in the context of large language models"
+  },
+  "classification_input_hash": "188b71529b58fc89b2c1508454e9cf071db361fff1f1c5f16392c6da9d5a45dc"
+}

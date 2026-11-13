@@ -1,0 +1,61 @@
+{
+  "id": "85d8462fc5046ac4f3af",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2610.00583",
+  "canonical_url": "https://arxiv.org/pdf/2610.00583",
+  "final_url": "https://arxiv.org/pdf/2610.00583",
+  "aliases": [
+    "https://arxiv.org/pdf/2610.00583"
+  ],
+  "published_at": "2026-09-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/85d8462fc5046ac4f3af",
+  "content_hash": "df8ade9539e2ff6a9a1cab6e52fdc831d26407da9557e2cbffd44ce2b4832c2c",
+  "file_hash": "d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e",
+  "file_path": "files/d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e.pdf",
+  "pages": 63,
+  "extraction_quality": {
+    "pages": 63,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e",
+      "content_hash": "df8ade9539e2ff6a9a1cab6e52fdc831d26407da9557e2cbffd44ce2b4832c2c",
+      "path": "files/d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e.pdf",
+      "archived_at": "2026-11-13T15:01:20+00:00"
+    }
+  ],
+  "word_count": 30165,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:20+00:00",
+  "last_checked_at": "2026-11-13T15:06:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/worse-together"
+  ],
+  "content_updated_at": "2026-11-13T15:01:20+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:20+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Because this paper studies the behavior of LLM agents, we used LLMs heavily in our experiments.",
+    "productivity": "In the API key environment, 4–16 researchers each ask an agent to complete a queue of jobs of varying\nimportance using a shared overnight API-token budget which is below total demand.",
+    "life-sciences": "In the clinic environment, urgent patients contact a fully booked outpatient clinic over the course\nof a morning and need to be scheduled before their individual deadlines."
+  },
+  "classification_input_hash": "5dcc140d1d2a8906eb155cc01411cd84c556303e353b6cdd985e785312e55cae"
+}

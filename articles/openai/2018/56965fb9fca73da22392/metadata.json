@@ -1,0 +1,55 @@
+{
+  "id": "56965fb9fca73da22392",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Gotta Learn Fast: A New Benchmark for Generalization in RL",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1804.03720",
+  "canonical_url": "https://arxiv.org/pdf/1804.03720",
+  "final_url": "https://arxiv.org/pdf/1804.03720",
+  "aliases": [
+    "https://arxiv.org/pdf/1804.03720"
+  ],
+  "published_at": "2018-04-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/56965fb9fca73da22392",
+  "content_hash": "919ea24cd3338e47d40792303a271a5b0b6dc7f1a141333d561602905e5dc5b3",
+  "file_hash": "fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3",
+  "file_path": "files/fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3",
+      "content_hash": "919ea24cd3338e47d40792303a271a5b0b6dc7f1a141333d561602905e5dc5b3",
+      "path": "files/fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3.pdf",
+      "archived_at": "2026-11-13T14:55:04+00:00"
+    }
+  ],
+  "word_count": 6585,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:04+00:00",
+  "last_checked_at": "2026-11-13T15:05:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gotta-learn-fast",
+    "https://openai.com/index/gym-retro",
+    "https://openai.com/index/retro-contest-results"
+  ],
+  "content_updated_at": "2026-11-13T14:55:04+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:04+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "3bc344b40e5aa4eff82810ab0fce042f53655d7c3742b427fd6cbdee2dd91e4b"
+}

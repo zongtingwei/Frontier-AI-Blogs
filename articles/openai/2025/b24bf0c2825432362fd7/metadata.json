@@ -1,0 +1,62 @@
+{
+  "id": "b24bf0c2825432362fd7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5.1-Codex-Max System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-1-codex-max",
+  "canonical_url": "https://cdn.openai.com/pdf/2a7d98b1-57e5-4147-8d0e-683894d782ae/5p1_codex_max_card_03.pdf",
+  "final_url": "https://cdn.openai.com/pdf/2a7d98b1-57e5-4147-8d0e-683894d782ae/5p1_codex_max_card_03.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/2a7d98b1-57e5-4147-8d0e-683894d782ae/5p1_codex_max_card_03.pdf",
+    "https://deploymentsafety.openai.com/gpt-5-1-codex-max"
+  ],
+  "published_at": "2025-11-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/b24bf0c2825432362fd7",
+  "content_hash": "b667d08b2cb9ce43897571e6a73af3759663050ebbbf4a94adc4714de49fa9a2",
+  "file_hash": "43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23",
+  "file_path": "files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23",
+      "content_hash": "b561431896faa37f3e87b8e621db5f762dd6d5fe470eef4d7a0a84980e2eb89b",
+      "path": "files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf",
+      "archived_at": "2026-11-13T14:52:01+00:00"
+    }
+  ],
+  "word_count": 8455,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:01+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml",
+    "https://openai.com/index/strengthening-cyber-resilience"
+  ],
+  "content_updated_at": "2026-11-13T14:58:47+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:01+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "It is our first model natively trained to operate across multiple\ncontext windows through a process called compaction, coherently working over millions of tokens\nin a single task.",
+    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 fully held-out virology troubleshooting questions from SecureBio."
+  },
+  "classification_input_hash": "abd99b83ef01aed9a805f63ac851740edc4dbe051c7559d9f1308914edb60787"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "3329cb4066045adc924f",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Fable 5.2 and Mythos 5.2 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+  "canonical_url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+  "final_url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+  "aliases": [
+    "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+    "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+  ],
+  "published_at": null,
+  "publication_label": "November 2026",
+  "date_source": null,
+  "path": "articles/anthropic/undated/3329cb4066045adc924f",
+  "content_hash": "5307814b3ce5155469b99842fbaf3c16a16aec3f6a11560fd862529503fabfa5",
+  "file_hash": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
+  "file_path": "files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf",
+  "pages": 264,
+  "extraction_quality": {
+    "pages": 264,
+    "low_text_pages": [
+      108
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
+      "content_hash": "5307814b3ce5155469b99842fbaf3c16a16aec3f6a11560fd862529503fabfa5",
+      "path": "files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf",
+      "archived_at": "2026-11-13T14:55:08+00:00"
+    }
+  ],
+  "word_count": 70219,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:08+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:55:08+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:08+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "After pretraining, the model underwent substantial post-training and fine-tuning to make\nit an assistant whose behavior aligns with the values described in Claude’s constitution.",
+    "productivity": "AutomationBench25 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow.",
+    "life-sciences": "This section reports evaluations of capabilities that support beneficial life sciences\nresearch. They cover bioinformatics, cell-based assay analysis, biomedical image analysis,\nmedicinal chemistry, protein design, protein understanding, and laboratory protocols."
+  },
+  "classification_input_hash": "e3070dcc25faac56bacea105aebb38d7206f25089d2ae2a79c9eccf2f26c1969"
+}

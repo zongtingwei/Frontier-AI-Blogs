@@ -1,0 +1,53 @@
+{
+  "id": "81859ed20fbb79d50eec",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hindsight Experience Replay",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.01495",
+  "canonical_url": "https://arxiv.org/pdf/1707.01495",
+  "final_url": "https://arxiv.org/pdf/1707.01495",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.01495"
+  ],
+  "published_at": "2018-02-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/81859ed20fbb79d50eec",
+  "content_hash": "b6cac80b9ce419b1aa959cfa2c32985861dbb576f4d76065f8b9a814187d1045",
+  "file_hash": "89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04",
+  "file_path": "files/89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04",
+      "content_hash": "b6cac80b9ce419b1aa959cfa2c32985861dbb576f4d76065f8b9a814187d1045",
+      "path": "files/89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 8477,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/hindsight-experience-replay"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "5ff32e5606240595d5c94add059662556fb7c3b1fd55e63861bb18829ccdefdf"
+}

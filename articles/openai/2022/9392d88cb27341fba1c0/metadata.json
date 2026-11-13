@@ -1,0 +1,57 @@
+{
+  "id": "9392d88cb27341fba1c0",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Efficient Training of Language Models to Fill in the Middle",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2207.14255",
+  "canonical_url": "https://arxiv.org/pdf/2207.14255",
+  "final_url": "https://arxiv.org/pdf/2207.14255",
+  "aliases": [
+    "https://arxiv.org/pdf/2207.14255"
+  ],
+  "published_at": "2022-07-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/9392d88cb27341fba1c0",
+  "content_hash": "15591eefa3a3f2ff672855126957f1760023404fb47205044c1a94d76f597377",
+  "file_hash": "cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db",
+  "file_path": "files/cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db",
+      "content_hash": "15591eefa3a3f2ff672855126957f1760023404fb47205044c1a94d76f597377",
+      "path": "files/cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 16277,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "In this section, we investigate whether we can finetune existing AR models to learn the FIM capability."
+  },
+  "classification_input_hash": "92ee9819ff53d026a14565317c1d85e980796ae95980ae6c2b4bed1dccb8255e"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "1579396051f8c5406e53",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: Multi-parent QTL Mapping with Founder Reconstruction",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/multiparent-qtl-mapping-founder-reconstruction.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/multiparent-qtl-mapping-founder-reconstruction.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/multiparent-qtl-mapping-founder-reconstruction.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/multiparent-qtl-mapping-founder-reconstruction.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/1579396051f8c5406e53",
+  "content_hash": "20e526bb6e62eddca72855dc3976ba87d5ed855508ccfe4c82015824ebb84007",
+  "file_hash": "3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa",
+  "file_path": "files/3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa",
+      "content_hash": "20e526bb6e62eddca72855dc3976ba87d5ed855508ccfe4c82015824ebb84007",
+      "path": "files/3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 3522,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "productivity": "align all files by marker id, then sort by chromosome and pos cM.",
+    "life-sciences": "The major QTL is at the chromosome-1 marker nearest 48.7 cM and gives founder F5 an additive\neffect:"
+  },
+  "classification_input_hash": "a4a5a6e9a2f8a2c05babb1bd1994d5ad87b4fe9eec46d428fff2a67e89d9e2c3"
+}

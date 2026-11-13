@@ -1,0 +1,69 @@
+{
+  "id": "d01ddd4901865d8d9bef",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Fable 5.1 and Mythos 5.1 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card",
+  "canonical_url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+  "final_url": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+  "aliases": [
+    "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+    "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+    "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card"
+  ],
+  "published_at": "2026-09-01",
+  "publication_label": "September 2026",
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/d01ddd4901865d8d9bef",
+  "content_hash": "328facc3817277ca7777dcf42b7492a10697700f76de1228da400b9af7583482",
+  "file_hash": "b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39",
+  "file_path": "files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf",
+  "pages": 212,
+  "extraction_quality": {
+    "pages": 212,
+    "low_text_pages": [
+      108,
+      114
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39",
+      "content_hash": "729fc53fd41d34b96efe558b0654c02bf6c8ad1edec464b0520e0ea95a8ba4c2",
+      "path": "files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf",
+      "archived_at": "2026-11-13T14:53:51+00:00"
+    }
+  ],
+  "word_count": 56407,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:53:51+00:00",
+  "last_checked_at": "2026-11-13T15:05:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
+    "https://openai.com/index/gpt-6-astra",
+    "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:56:37+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:51+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We assessed Claude Mythos 5.1 for the presence of concerning misalignment-related\nbehaviors, with particular attention to risks that we expect to increase in importance as\nmodel capabilities improve.",
+    "productivity": "AutomationBench27 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow.",
+    "life-sciences": "This assessment looks at models’ ability to assist with molecular biology protocols,\nincluding by using web search tools to find additional details about protocols online."
+  },
+  "classification_input_hash": "9cd593d9859ebf4805003c7637ce382a008ed9ff35ea78aa6e5a9d39296e7e4b"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "72b3c12326564b30750b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Diffuse AI Control on Fuzzy Tasks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2606.08892",
+  "canonical_url": "https://arxiv.org/pdf/2606.08892",
+  "final_url": "https://arxiv.org/pdf/2606.08892",
+  "aliases": [
+    "https://arxiv.org/pdf/2606.08892"
+  ],
+  "published_at": "2026-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/72b3c12326564b30750b",
+  "content_hash": "875c4dbdb9c8873598f0ee8ea1b1ff6b864f310f3215ca320fa1333d5f314b6d",
+  "file_hash": "8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb",
+  "file_path": "files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf",
+  "pages": 84,
+  "extraction_quality": {
+    "pages": 84,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb",
+      "content_hash": "875c4dbdb9c8873598f0ee8ea1b1ff6b864f310f3215ca320fa1333d5f314b6d",
+      "path": "files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf",
+      "archived_at": "2026-11-13T15:01:45+00:00"
+    }
+  ],
+  "word_count": 44212,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:45+00:00",
+  "last_checked_at": "2026-11-13T15:06:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/diffuse-ai-control"
+  ],
+  "content_updated_at": "2026-11-13T15:01:45+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:45+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We use the unclipped GRPO loss to fine-tune GPT-OSS-120B."
+  },
+  "classification_input_hash": "6ecd6b210b61c6cf269852bd4ff7389cafe213c757c6efca931a9e424bf5e93c"
+}

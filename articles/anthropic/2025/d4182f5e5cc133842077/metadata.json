@@ -1,0 +1,57 @@
+{
+  "id": "d4182f5e5cc133842077",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Poisoning Attacks on LLMs Require a Near-Constant Number of Poison Samples",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.07192",
+  "canonical_url": "https://arxiv.org/pdf/2510.07192",
+  "final_url": "https://arxiv.org/pdf/2510.07192",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.07192"
+  ],
+  "published_at": "2025-10-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/d4182f5e5cc133842077",
+  "content_hash": "7d9cdb5d5c1e7691bd3fc47ff739bf874b96a8483cd6338fca19438b43de905f",
+  "file_hash": "8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a",
+  "file_path": "files/8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a",
+      "content_hash": "7d9cdb5d5c1e7691bd3fc47ff739bf874b96a8483cd6338fca19438b43de905f",
+      "path": "files/8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a.pdf",
+      "archived_at": "2026-11-13T15:00:36+00:00"
+    }
+  ],
+  "word_count": 15893,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:36+00:00",
+  "last_checked_at": "2026-11-13T15:06:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/small-samples-poison"
+  ],
+  "content_updated_at": "2026-11-13T15:00:36+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:36+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Poisoning attacks can compromise the safety of large language models (LLMs)"
+  },
+  "classification_input_hash": "0cb0cff18d81182bf14eeb71d8f8237aaf4c64080960321d1558728c69a85d91"
+}

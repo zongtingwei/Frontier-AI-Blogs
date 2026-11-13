@@ -1,0 +1,62 @@
+{
+  "id": "89a27b1eec095b6d6d93",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Haiku 3.5 and Sonnet 3.5  (new) System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf",
+  "final_url": "https://www-cdn.anthropic.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf",
+    "https://www-cdn.anthropic.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "October 2024",
+  "date_source": null,
+  "path": "articles/anthropic/undated/89a27b1eec095b6d6d93",
+  "content_hash": "793b760b952c28ac05e91e9d7a311b66299076cee860dafaa4ade4cb2c7cdd9c",
+  "file_hash": "5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c",
+  "file_path": "files/5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c",
+      "content_hash": "92b11563863b80746e3c878e3df389e2970197ca989acf5cd15f61a1d44e02f2",
+      "path": "files/5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c.pdf",
+      "archived_at": "2026-11-13T14:53:04+00:00"
+    }
+  ],
+  "word_count": 5491,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:53:04+00:00",
+  "last_checked_at": "2026-11-13T15:05:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/computer-using-agent",
+    "https://www.anthropic.com/news/3-5-models-and-computer-use",
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:57:59+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:53:04+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "The upgraded Claude 3.5 Sonnet model introduces a new capability: interpreting screenshots and generating\nappropriate GUI computer commands to perform tasks.",
+    "productivity": "The upgraded Claude 3.5 Sonnet completes a repetitive data entry task with computer use."
+  },
+  "classification_input_hash": "ab7c8b701bb43f0aa4cb68c5dd00cf1a57d63fcf9316381a7afd665394a968c0"
+}

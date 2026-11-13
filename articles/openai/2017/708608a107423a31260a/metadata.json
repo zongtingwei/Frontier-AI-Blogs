@@ -1,0 +1,53 @@
+{
+  "id": "708608a107423a31260a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "#Exploration: A Study of Count-Based Exploration for Deep Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.04717",
+  "canonical_url": "https://arxiv.org/pdf/1611.04717",
+  "final_url": "https://arxiv.org/pdf/1611.04717",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.04717"
+  ],
+  "published_at": "2017-12-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/708608a107423a31260a",
+  "content_hash": "df95c31fc8afcd1f3ded4c1ce4ff64b2d45823e23c52b3df53520a0b8a2e5793",
+  "file_hash": "354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448",
+  "file_path": "files/354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448",
+      "content_hash": "df95c31fc8afcd1f3ded4c1ce4ff64b2d45823e23c52b3df53520a0b8a2e5793",
+      "path": "files/354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448.pdf",
+      "archived_at": "2026-11-13T15:08:15+00:00"
+    }
+  ],
+  "word_count": 9305,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:15+00:00",
+  "last_checked_at": "2026-11-13T15:08:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/exploration"
+  ],
+  "content_updated_at": "2026-11-13T15:08:15+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:15+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "41c7b6789005609848daec7e256498c8f52801d93a74e5489ba9de1dd66287b0"
+}

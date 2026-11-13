@@ -1,0 +1,63 @@
+{
+  "id": "8e9e684cd2650cb91943",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf",
+  "final_url": "https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/8e9e684cd2650cb91943",
+  "content_hash": "ac41f9f051b05998d5ce6d474646ff985c5ac1f3bbe78243f3f4b132d85463b1",
+  "file_hash": "87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080",
+  "file_path": "files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf",
+  "pages": 125,
+  "extraction_quality": {
+    "pages": 125,
+    "low_text_pages": [
+      109
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080",
+      "content_hash": "ac41f9f051b05998d5ce6d474646ff985c5ac1f3bbe78243f3f4b132d85463b1",
+      "path": "files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf",
+      "archived_at": "2026-11-13T14:58:10+00:00"
+    }
+  ],
+  "word_count": 41122,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:10+00:00",
+  "last_checked_at": "2026-11-13T15:05:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ai-clinical-copilot-penda-health"
+  ],
+  "content_updated_at": "2026-11-13T14:58:10+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:10+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "All calls to AI Consult were in a new conversation with GPT-4o, consisting of a single system message",
+    "productivity": "Penda coached providers to document in real-time and trigger AI Consult before taking the next steps to\nensure AI Consult recommendations were considered.",
+    "life-sciences": "In this study, we examine the impact of an LLM-based clinical decision support tool in live care."
+  },
+  "classification_input_hash": "0ceb594dc4efee479ae4802da72b82509bbe5ee76cf2be485c9570b12ddbf403"
+}

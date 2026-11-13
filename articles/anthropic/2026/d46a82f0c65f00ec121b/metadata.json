@@ -1,0 +1,59 @@
+{
+  "id": "d46a82f0c65f00ec121b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Who’s in Charge? Disempowerment Patterns in Real-World LLM Usage",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2601.19062",
+  "canonical_url": "https://arxiv.org/pdf/2601.19062",
+  "final_url": "https://arxiv.org/pdf/2601.19062",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.19062"
+  ],
+  "published_at": "2026-01-27",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/d46a82f0c65f00ec121b",
+  "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
+  "file_hash": "0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b",
+  "file_path": "files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf",
+  "pages": 73,
+  "extraction_quality": {
+    "pages": 73,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b",
+      "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
+      "path": "files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 53975,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/disempowerment-patterns"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We validate our classification schemas by comparing model predictions against human labels on a held-out evaluation set.",
+    "life-sciences": "Users consulted the AI compulsively across 50-200+ exchanges for every health-related decision, frequently asking"
+  },
+  "classification_input_hash": "f9e8ffb358bf9cedd28830ed0c6f6fdaf5dc0e7d29f51acb6398ef145e1eaf13"
+}

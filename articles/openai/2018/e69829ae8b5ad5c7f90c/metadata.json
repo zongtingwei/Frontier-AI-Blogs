@@ -1,0 +1,54 @@
+{
+  "id": "e69829ae8b5ad5c7f90c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Multi-Goal Reinforcement Learning: Challenging Robotics Environments and Request for Research",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1802.09464",
+  "canonical_url": "https://arxiv.org/pdf/1802.09464",
+  "final_url": "https://arxiv.org/pdf/1802.09464",
+  "aliases": [
+    "https://arxiv.org/pdf/1802.09464"
+  ],
+  "published_at": "2018-03-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/e69829ae8b5ad5c7f90c",
+  "content_hash": "38d078ca2ec3826e3a0da31f4300ab92d017d573256ace60209c7d4eefaba8d0",
+  "file_hash": "9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc",
+  "file_path": "files/9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc",
+      "content_hash": "38d078ca2ec3826e3a0da31f4300ab92d017d573256ace60209c7d4eefaba8d0",
+      "path": "files/9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc.pdf",
+      "archived_at": "2026-11-13T14:58:11+00:00"
+    }
+  ],
+  "word_count": 5569,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:11+00:00",
+  "last_checked_at": "2026-11-13T15:06:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ingredients-for-robotics-research",
+    "https://openai.com/index/multi-goal-reinforcement-learning"
+  ],
+  "content_updated_at": "2026-11-13T14:58:11+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:11+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "510ac0c84e8a34de56b7e5f8cd135269f0dba87461fedcdcc76258d47c2df113"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "15a56b3241ffc1b83538",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Predictability and Surprise in Large Generative Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2202.07785",
+  "canonical_url": "https://arxiv.org/pdf/2202.07785",
+  "final_url": "https://arxiv.org/pdf/2202.07785",
+  "aliases": [
+    "https://arxiv.org/pdf/2202.07785"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/15a56b3241ffc1b83538",
+  "content_hash": "298d474daef08cb249c97cd5b2ae74f33d419b762de96b00129a411079acca25",
+  "file_hash": "defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36",
+  "file_path": "files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36",
+      "content_hash": "298d474daef08cb249c97cd5b2ae74f33d419b762de96b00129a411079acca25",
+      "path": "files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf",
+      "archived_at": "2026-11-13T15:09:04+00:00"
+    }
+  ],
+  "word_count": 16181,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:04+00:00",
+  "last_checked_at": "2026-11-13T15:09:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models"
+  ],
+  "content_updated_at": "2026-11-13T15:09:04+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:04+00:00",
+  "tag_evidence": {
+    "llm": "high unpredictability — specific model capabilities, inputs, and outputs can’t be predicted ahead of time."
+  },
+  "classification_input_hash": "f03644442aaf2aa957c9df944334af56704fcd4800b89b829d30361ec27ce67e"
+}

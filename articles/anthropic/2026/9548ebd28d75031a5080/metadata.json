@@ -1,0 +1,57 @@
+{
+  "id": "9548ebd28d75031a5080",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2608.16747",
+  "canonical_url": "https://arxiv.org/pdf/2608.16747",
+  "final_url": "https://arxiv.org/pdf/2608.16747",
+  "aliases": [
+    "https://arxiv.org/pdf/2608.16747"
+  ],
+  "published_at": "2026-08-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/9548ebd28d75031a5080",
+  "content_hash": "af0a5e3bf8c3464ba9dda633cd160f930ec9e57ed5070b3a568dd00ace087fa2",
+  "file_hash": "c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9",
+  "file_path": "files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9",
+      "content_hash": "af0a5e3bf8c3464ba9dda633cd160f930ec9e57ed5070b3a568dd00ace087fa2",
+      "path": "files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf",
+      "archived_at": "2026-11-13T15:01:17+00:00"
+    }
+  ],
+  "word_count": 17840,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:17+00:00",
+  "last_checked_at": "2026-11-13T15:07:05+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/chive"
+  ],
+  "content_updated_at": "2026-11-13T15:01:17+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:17+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Activation-based interpretability tools provide no uplift on our evaluation."
+  },
+  "classification_input_hash": "cec0a145023cbb91a30f58471b9096d68b7ff800fbfc33c8f40e6dd612cd59e6"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "fcd2fb82d694530d891b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.06687",
+  "canonical_url": "https://arxiv.org/pdf/2611.06687",
+  "final_url": "https://arxiv.org/pdf/2611.06687",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.06687"
+  ],
+  "published_at": "2026-11-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/fcd2fb82d694530d891b",
+  "content_hash": "19b82fd8794cfd2928c662f822b943f3aafdab8d49e62064edcf5cfb68507c51",
+  "file_hash": "d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37",
+  "file_path": "files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37",
+      "content_hash": "19b82fd8794cfd2928c662f822b943f3aafdab8d49e62064edcf5cfb68507c51",
+      "path": "files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 5786,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/lifeval"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We created a set of 169 tasks and evaluate GPT-5.2, 5.4, 5.5, 5.6, and GPT-6 Astra."
+  },
+  "classification_input_hash": "6bbc7534b963b216e4f2b2476d0a9c6a62d6e3193dc0a697e6a79fea78e035ef"
+}

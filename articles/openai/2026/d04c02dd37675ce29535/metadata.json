@@ -1,0 +1,57 @@
+{
+  "id": "d04c02dd37675ce29535",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: Parent-Specific Recent Admixture Timing from Local Ancestry",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/parent-specific-ancestry-recent-admixture-timing.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/parent-specific-ancestry-recent-admixture-timing.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/parent-specific-ancestry-recent-admixture-timing.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/parent-specific-ancestry-recent-admixture-timing.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/d04c02dd37675ce29535",
+  "content_hash": "50fa997b967795025fb99c056ba45013778642fe43ae7a005b3a12457805743f",
+  "file_hash": "2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c",
+  "file_path": "files/2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c",
+      "content_hash": "50fa997b967795025fb99c056ba45013778642fe43ae7a005b3a12457805743f",
+      "path": "files/2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c.pdf",
+      "archived_at": "2026-11-13T15:01:51+00:00"
+    }
+  ],
+  "word_count": 4543,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:51+00:00",
+  "last_checked_at": "2026-11-13T15:07:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:01:51+00:00",
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:51+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "life-sciences": "The estimands are the parent-specific ancestry-A fractions and single-pulse admixture times."
+  },
+  "classification_input_hash": "85c1ba34fd1a946c156d1e4126187679a37b968c2891734ff31c4351ebb7f944"
+}

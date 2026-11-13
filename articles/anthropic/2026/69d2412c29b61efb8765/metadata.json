@@ -1,0 +1,61 @@
+{
+  "id": "69d2412c29b61efb8765",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Accelerating open-source biomolecular models with Claude",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+  "final_url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf"
+  ],
+  "published_at": "2026-09-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/69d2412c29b61efb8765",
+  "content_hash": "1dbc756e407ca66fdd70d22fb23d002ca7f4bbd043f69ea350d2a3e416800220",
+  "file_hash": "b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7",
+  "file_path": "files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf",
+  "pages": 140,
+  "extraction_quality": {
+    "pages": 140,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7",
+      "content_hash": "1dbc756e407ca66fdd70d22fb23d002ca7f4bbd043f69ea350d2a3e416800220",
+      "path": "files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf",
+      "archived_at": "2026-11-13T14:59:47+00:00"
+    }
+  ],
+  "word_count": 71841,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:47+00:00",
+  "last_checked_at": "2026-11-13T15:06:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling"
+  ],
+  "content_updated_at": "2026-11-13T14:59:47+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:47+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Profluent-E1 supports both single-sequence scoring and retrieval-augmented inference",
+    "productivity": "Claude produced optimized packages for 36 model implementations, covering more than 30 open-source models",
+    "life-sciences": "These models predict the three-dimensional structure of a protein or of a complex of proteins, nucleic acids and small molecules."
+  },
+  "classification_input_hash": "154bb9ac4e38b22a81ac4efeba6923195c1e7be10cf8c98746f5700cce7c2b38"
+}

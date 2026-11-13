@@ -1,0 +1,71 @@
+{
+  "id": "55b596ac8af2fe972d14",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Mythos Preview",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+  "final_url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+  ],
+  "published_at": "2026-04-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/55b596ac8af2fe972d14",
+  "content_hash": "569b9b7da28cc22096d2ffb54a3cdfe61bd56ba31854caff6b5275a6603bc50c",
+  "file_hash": "c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005",
+  "file_path": "files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf",
+  "pages": 244,
+  "extraction_quality": {
+    "pages": 244,
+    "low_text_pages": [
+      75,
+      76,
+      77,
+      78,
+      150,
+      241
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005",
+      "content_hash": "569b9b7da28cc22096d2ffb54a3cdfe61bd56ba31854caff6b5275a6603bc50c",
+      "path": "files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf",
+      "archived_at": "2026-11-13T14:58:26+00:00"
+    }
+  ],
+  "word_count": 68842,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:26+00:00",
+  "last_checked_at": "2026-11-13T15:06:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/institute/recursive-self-improvement",
+    "https://www.anthropic.com/news/anthropic-institute-agenda",
+    "https://www.anthropic.com/news/improving-alignment-security-efforts",
+    "https://www.anthropic.com/research/exploit-evals"
+  ],
+  "content_updated_at": "2026-11-13T14:58:26+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:26+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This System Card assesses the model’s capabilities and reports many detailed safety\nevaluations.",
+    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results.",
+    "life-sciences": "We partnered with Dyno Therapeutics, a company focused on using AI to engineer gene\ntherapies, to evaluate model performance on sequence-to-function prediction and design."
+  },
+  "classification_input_hash": "c05e451f03c88364daa61d0419be6182ef365c247a565f463f52e04774e7792d"
+}

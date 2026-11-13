@@ -1,0 +1,57 @@
+{
+  "id": "030dab255ed060944637",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Steering Language Models with Activation Engineering",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2308.10248",
+  "canonical_url": "https://arxiv.org/pdf/2308.10248",
+  "final_url": "https://arxiv.org/pdf/2308.10248",
+  "aliases": [
+    "https://arxiv.org/pdf/2308.10248"
+  ],
+  "published_at": "2024-10-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2024/030dab255ed060944637",
+  "content_hash": "09c0eb4b09dcd8dac5f9076bd3dc8856791235ba35913f60f8dfdc2ac3d41323",
+  "file_hash": "dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71",
+  "file_path": "files/dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71",
+      "content_hash": "09c0eb4b09dcd8dac5f9076bd3dc8856791235ba35913f60f8dfdc2ac3d41323",
+      "path": "files/dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 13513,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/persona-vectors"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Our work focuses on steering generative language models."
+  },
+  "classification_input_hash": "b37a04ea87a30e4a7d0931486230d8545972513a5c5e2191c0614a56739fcaee"
+}

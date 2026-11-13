@@ -1,0 +1,57 @@
+{
+  "id": "f6569db76f5c2b1cd6ce",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improving GANs Using Optimal Transport",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1803.05573",
+  "canonical_url": "https://arxiv.org/pdf/1803.05573",
+  "final_url": "https://arxiv.org/pdf/1803.05573",
+  "aliases": [
+    "https://arxiv.org/pdf/1803.05573"
+  ],
+  "published_at": "2018-03-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/f6569db76f5c2b1cd6ce",
+  "content_hash": "e1d11ef53f93e49f34c9d4b66cf83efc36b9acbfcc492ddfba6dcdb20ac23439",
+  "file_hash": "ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b",
+  "file_path": "files/ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b",
+      "content_hash": "e1d11ef53f93e49f34c9d4b66cf83efc36b9acbfcc492ddfba6dcdb20ac23439",
+      "path": "files/ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6224,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/improving-gans-using-optimal-transport"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We have presented OT-GAN, a new variant of GANs where the generator is trained to minimize\na novel distance metric over probability distributions."
+  },
+  "classification_input_hash": "cf89a3c8808a32bcef3c44a49cdd9a3b405bb8a0a187294d8fb85282961c567f"
+}

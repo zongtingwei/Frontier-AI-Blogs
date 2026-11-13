@@ -1,0 +1,67 @@
+{
+  "id": "d170283db76935dac692",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "GPT-6 Astra System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-astra",
+    "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf"
+  ],
+  "published_at": "2026-09-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/d170283db76935dac692",
+  "content_hash": "223ba6d62a0cdacec52b40e061752424c684cc8df9eaa0d3050ec14bc9b5b511",
+  "file_hash": "003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60",
+  "file_path": "files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf",
+  "pages": 176,
+  "extraction_quality": {
+    "pages": 176,
+    "low_text_pages": [
+      54,
+      142,
+      151,
+      171,
+      172
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60",
+      "content_hash": "223ba6d62a0cdacec52b40e061752424c684cc8df9eaa0d3050ec14bc9b5b511",
+      "path": "files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf",
+      "archived_at": "2026-11-13T15:05:16+00:00"
+    }
+  ],
+  "word_count": 40531,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T15:05:16+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T15:05:16+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:05:16+00:00",
+  "tag_evidence": {
+    "llm": "Our work aligning Astra spans the entire training stack.",
+    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal\n     setting, we evaluate models on a set of 322 virology troubleshooting questions from\n     SecureBio."
+  },
+  "classification_input_hash": "4273c9c911e3f307a5a33e1591d42c77eb49c566af629a265908f2fe51663e77"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "5f87fd9294cc3152f447",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "LifeSciBench: Evaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+  "final_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/5f87fd9294cc3152f447",
+  "content_hash": "08976d9846ba42870a392c5e2cefc6d05898f12ca4cb7ebfe9be04b002b1a542",
+  "file_hash": "830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b",
+  "file_path": "files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b",
+      "content_hash": "08976d9846ba42870a392c5e2cefc6d05898f12ca4cb7ebfe9be04b002b1a542",
+      "path": "files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf",
+      "archived_at": "2026-11-13T14:57:06+00:00"
+    }
+  ],
+  "word_count": 8395,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:06+00:00",
+  "last_checked_at": "2026-11-13T15:05:48+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/introducing-life-sci-bench"
+  ],
+  "content_updated_at": "2026-11-13T14:57:06+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:06+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We evaluate a set of frontier general-purpose and domain-specialized language models on LifeSciBench,",
+    "productivity": "The tasks cover core research capabilities such as interpreting evidence, analyzing data, designing\nexperiments, troubleshooting results, and communicating scientific conclusions.",
+    "life-sciences": "Its tasks span multiple subfields\nof biology and stages of drug discovery."
+  },
+  "classification_input_hash": "d5913ed8beca7fec0d144562d9cf59a80c6a3439fdd6cdaf016de642b1f44b25"
+}

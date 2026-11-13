@@ -1,0 +1,57 @@
+{
+  "id": "5db705aef71065c80fc8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Variational Lossy Autoencoder",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.02731",
+  "canonical_url": "https://arxiv.org/pdf/1611.02731",
+  "final_url": "https://arxiv.org/pdf/1611.02731",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.02731"
+  ],
+  "published_at": "2017-03-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/5db705aef71065c80fc8",
+  "content_hash": "72191a0c749e2af02ce5b3ef76531b9aac2a71888463784c67d84a4d36c2c026",
+  "file_hash": "717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099",
+  "file_path": "files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099",
+      "content_hash": "72191a0c749e2af02ce5b3ef76531b9aac2a71888463784c67d84a4d36c2c026",
+      "path": "files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 8855,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/variational-lossy-autoencoder"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "by combining Variational Autoencoder (VAE) with neural autoregressive models"
+  },
+  "classification_input_hash": "70ab4df2b4cc0fc09db2a15f9df47a6582d1ae3680f52acb3b0c47dff29555f5"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "964b2068a9218737f13d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-Live-1.1 system card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-live-1-1",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-live-1-1",
+    "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+  ],
+  "published_at": "2026-10-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/964b2068a9218737f13d",
+  "content_hash": "93a5fbf8f818b761a3ccf4aec038e0d9a9136f3249fe6c9c0dbf6938397c1ee6",
+  "file_hash": "c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b",
+  "file_path": "files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": [
+      1
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b",
+      "content_hash": "93a5fbf8f818b761a3ccf4aec038e0d9a9136f3249fe6c9c0dbf6938397c1ee6",
+      "path": "files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf",
+      "archived_at": "2026-11-13T14:51:54+00:00"
+    }
+  ],
+  "word_count": 756,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:51:54+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:51:54+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:51:54+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Ouralignmentevaluationsmeasurethepropensityandcapabilityofour\nmodelstocircumventrestrictionsanddeceiveusers."
+  },
+  "classification_input_hash": "7ba9c7906674465e0c43146026c0a764f7f916672da34d992629797eedf04509"
+}

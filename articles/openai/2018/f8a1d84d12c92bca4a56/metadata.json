@@ -1,0 +1,53 @@
+{
+  "id": "f8a1d84d12c92bca4a56",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "OpenAI Five Model Architecture",
+  "description": null,
+  "url": "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf",
+  "canonical_url": "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf",
+  "final_url": "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf",
+  "aliases": [
+    "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf"
+  ],
+  "published_at": "2018-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/f8a1d84d12c92bca4a56",
+  "content_hash": "d8006983dfa60400a638cceaa8def6903cca15b6824fa449c57e48c4f0400620",
+  "file_hash": "5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4",
+  "file_path": "files/5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4.pdf",
+  "pages": 1,
+  "extraction_quality": {
+    "pages": 1,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4",
+      "content_hash": "d8006983dfa60400a638cceaa8def6903cca15b6824fa449c57e48c4f0400620",
+      "path": "files/5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4.pdf",
+      "archived_at": "2026-11-13T14:56:28+00:00"
+    }
+  ],
+  "word_count": 305,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:28+00:00",
+  "last_checked_at": "2026-11-13T15:05:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/openai-five"
+  ],
+  "content_updated_at": "2026-11-13T14:56:28+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:28+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "075e3d50821c8b50879087e463858892cb7416144a966de982bd2dfba7c9e2ef"
+}

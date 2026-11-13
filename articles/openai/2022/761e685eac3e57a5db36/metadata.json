@@ -1,0 +1,57 @@
+{
+  "id": "761e685eac3e57a5db36",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GLIDE: Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2112.10741",
+  "canonical_url": "https://arxiv.org/pdf/2112.10741",
+  "final_url": "https://arxiv.org/pdf/2112.10741",
+  "aliases": [
+    "https://arxiv.org/pdf/2112.10741"
+  ],
+  "published_at": "2022-03-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/761e685eac3e57a5db36",
+  "content_hash": "241c8f4f952282fcce5f8fac40fa57f645f4f81ee5c631f3eb8a5de62addbd49",
+  "file_hash": "0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15",
+  "file_path": "files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15",
+      "content_hash": "241c8f4f952282fcce5f8fac40fa57f645f4f81ee5c631f3eb8a5de62addbd49",
+      "path": "files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 9727,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/dall-e-now-available-without-waitlist"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "text-conditional diffusion model at 64 × 64 resolution"
+  },
+  "classification_input_hash": "f623aa9f4108179195a12e9e17023bcb8f10d45261a27c1820bd1b75087a4dd4"
+}

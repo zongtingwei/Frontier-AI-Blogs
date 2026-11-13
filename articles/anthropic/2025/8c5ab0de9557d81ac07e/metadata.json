@@ -1,0 +1,57 @@
+{
+  "id": "8c5ab0de9557d81ac07e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Inoculation Prompting: Instructing LLMs to misbehave at train-time improves test-time alignment",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.05024",
+  "canonical_url": "https://arxiv.org/pdf/2510.05024",
+  "final_url": "https://arxiv.org/pdf/2510.05024",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.05024"
+  ],
+  "published_at": "2025-10-27",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/8c5ab0de9557d81ac07e",
+  "content_hash": "4214392b327f5be5827c4214f8aea365768e2936fa978037fae14508ce90f413",
+  "file_hash": "6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296",
+  "file_path": "files/6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296",
+      "content_hash": "4214392b327f5be5827c4214f8aea365768e2936fa978037fae14508ce90f413",
+      "path": "files/6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296.pdf",
+      "archived_at": "2026-11-13T15:01:35+00:00"
+    }
+  ],
+  "word_count": 13491,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:35+00:00",
+  "last_checked_at": "2026-11-13T15:07:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/inoculation-prompting"
+  ],
+  "content_updated_at": "2026-11-13T15:01:35+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:35+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We introduce a technique, inoculation prompting, that reduces unwanted behavior learned during\nfine-tuning, while limiting disruption of learned capabilities."
+  },
+  "classification_input_hash": "32d9de9c9c3fc54249638c3638ac242879c7d3237cf99438168f5ae197c29940"
+}

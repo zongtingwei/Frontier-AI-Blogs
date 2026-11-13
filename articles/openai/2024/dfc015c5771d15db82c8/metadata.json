@@ -1,0 +1,71 @@
+{
+  "id": "dfc015c5771d15db82c8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Influence and cyber operations: an update",
+  "description": null,
+  "url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+  "canonical_url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+  "final_url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+  "aliases": [
+    "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf"
+  ],
+  "published_at": "2024-10-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/dfc015c5771d15db82c8",
+  "content_hash": "1ae5a1c510210d44ec1c44da3a21a15ab2be31e29e717b97e053e131c09c0e14",
+  "file_hash": "6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b",
+  "file_path": "files/6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b.pdf",
+  "pages": 54,
+  "extraction_quality": {
+    "pages": 54,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b",
+      "content_hash": "1ae5a1c510210d44ec1c44da3a21a15ab2be31e29e717b97e053e131c09c0e14",
+      "path": "files/6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b.pdf",
+      "archived_at": "2026-11-13T14:55:38+00:00"
+    }
+  ],
+  "word_count": 10628,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:38+00:00",
+  "last_checked_at": "2026-11-13T15:05:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/global-affairs/an-update-on-disrupting-deceptive-uses-of-ai",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-rwandan-election-content",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report",
+    "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
+    "https://openai.com/index/security-on-the-path-to-agi"
+  ],
+  "content_updated_at": "2026-11-13T14:55:38+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:38+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "STORM-0817 asked our models for debugging and coding support in implementing Android\nmalware and the corresponding command and control infrastructure."
+  },
+  "classification_input_hash": "e052758509972080afed39485f0df6b07d58e877c64c324ac3aabd8e7993384b"
+}

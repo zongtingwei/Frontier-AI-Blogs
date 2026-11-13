@@ -1,0 +1,59 @@
+{
+  "id": "f864082be7d2d4fadff3",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "PaperBench: Evaluating AI’s Ability to Replicate AI Research",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2504.01848",
+  "canonical_url": "https://arxiv.org/pdf/2504.01848",
+  "final_url": "https://arxiv.org/pdf/2504.01848",
+  "aliases": [
+    "https://arxiv.org/pdf/2504.01848"
+  ],
+  "published_at": "2025-04-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/f864082be7d2d4fadff3",
+  "content_hash": "efd3967f1c70a19711d33183be0006323e5f415ad43ddfdad8dad52c94a5ade9",
+  "file_hash": "2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d",
+  "file_path": "files/2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d",
+      "content_hash": "efd3967f1c70a19711d33183be0006323e5f415ad43ddfdad8dad52c94a5ade9",
+      "path": "files/2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 16703,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/paperbench"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "PaperBench is a benchmark for evaluating AI agents’ abilities to replicate AI research.",
+    "productivity": "Agents create a codebase from scratch as their\nsubmission (1), which is then executed to verify result reproduction (2) and graded against the rubric by an LLM-based judge (3)."
+  },
+  "classification_input_hash": "41bd0332853e50648410ffd26f52ff3ce96fc8c41ff209eca32a543dd2781b86"
+}

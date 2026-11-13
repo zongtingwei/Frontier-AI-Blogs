@@ -1,0 +1,57 @@
+{
+  "id": "8dd1f323b2675520bdb1",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Appendix to “How people ask Claude for guidance”",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/8dd1f323b2675520bdb1",
+  "content_hash": "9d9f194fa9b257aac827fc8eb7e84eea428c148d4f9ceb85d908f51628e45c93",
+  "file_hash": "01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925",
+  "file_path": "files/01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925",
+      "content_hash": "9d9f194fa9b257aac827fc8eb7e84eea428c148d4f9ceb85d908f51628e45c93",
+      "path": "files/01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 2483,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/claude-personal-guidance"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Opus 4.6 to grade the resampled response for sycophancy."
+  },
+  "classification_input_hash": "2be8cf0a2717c4a9f50f5d71263dd35c29fd671df4c29a3826402646452e2200"
+}

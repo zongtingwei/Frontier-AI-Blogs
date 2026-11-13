@@ -1,0 +1,65 @@
+{
+  "id": "f02dddbf8d59637d7c9c",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+  "final_url": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf"
+  ],
+  "published_at": "2025-05-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/f02dddbf8d59637d7c9c",
+  "content_hash": "912ade56bde8a96b53b0c303773ffd1b35648d171c3af237d42c46a5ea64300c",
+  "file_hash": "48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764",
+  "file_path": "files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf",
+  "pages": 120,
+  "extraction_quality": {
+    "pages": 120,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764",
+      "content_hash": "912ade56bde8a96b53b0c303773ffd1b35648d171c3af237d42c46a5ea64300c",
+      "path": "files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf",
+      "archived_at": "2026-11-13T14:58:54+00:00"
+    }
+  ],
+  "word_count": 33519,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:54+00:00",
+  "last_checked_at": "2026-11-13T15:06:20+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/automated-auditing",
+    "https://alignment.anthropic.com/2025/petri",
+    "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
+    "https://www.anthropic.com/news/protecting-well-being-of-users",
+    "https://www.anthropic.com/research/petri-open-source-auditing"
+  ],
+  "content_updated_at": "2026-11-13T14:58:54+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:54+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This system card mainly focuses on safety-related testing of the models.",
+    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding.",
+    "life-sciences": "We primarily focus on biological risks with the largest consequences, such as pandemics."
+  },
+  "classification_input_hash": "ef2483d3fb720502a974a535181a209f1b9c56c42f36658ecb8be40dfde01171"
+}

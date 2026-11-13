@@ -1,0 +1,57 @@
+{
+  "id": "fef570e62db1d41ed710",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Large-scale online deanonymization with LLMs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.16800",
+  "canonical_url": "https://arxiv.org/pdf/2602.16800",
+  "final_url": "https://arxiv.org/pdf/2602.16800",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.16800"
+  ],
+  "published_at": "2026-02-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/fef570e62db1d41ed710",
+  "content_hash": "56b99c36d09181188be7b482a254dcbef0e73b6052ed38a9f8e96dfdcc1b35b3",
+  "file_hash": "52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18",
+  "file_path": "files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18",
+      "content_hash": "56b99c36d09181188be7b482a254dcbef0e73b6052ed38a9f8e96dfdcc1b35b3",
+      "path": "files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 15765,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/your-thoughts-on-ai"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Classical attacks fail to deanonymize split Reddit profiles, while LLM-based attacks are highly effective."
+  },
+  "classification_input_hash": "ec823d4a473bd6316de636ec185a7df8e00fb204c3c0119df7dba286ff4b908f"
+}

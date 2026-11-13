@@ -1,0 +1,59 @@
+{
+  "id": "b6c56fcb8916fed7f9a2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Case Study: Agentic Calibration of Superconducting Qubits",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf",
+  "final_url": "https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf"
+  ],
+  "published_at": "2026-09-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/b6c56fcb8916fed7f9a2",
+  "content_hash": "a515ce45d23416d3cb68e5414cb15adfa9bc2ec7ebf991be23e5edd079e9d8da",
+  "file_hash": "e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1",
+  "file_path": "files/e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1",
+      "content_hash": "a515ce45d23416d3cb68e5414cb15adfa9bc2ec7ebf991be23e5edd079e9d8da",
+      "path": "files/e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1.pdf",
+      "archived_at": "2026-11-13T14:55:12+00:00"
+    }
+  ],
+  "word_count": 4342,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:12+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/codex-quantum-computing-experiments"
+  ],
+  "content_updated_at": "2026-11-13T14:55:12+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:12+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The agent ran through\nthe Codex app with no specialized harness beyond a simple EQuS in-house Jupyter MCP.",
+    "productivity": "Nevertheless, agents save researcher time by measuring overnight or while researchers work on\nother tasks."
+  },
+  "classification_input_hash": "eb239fe126e9d82b4434a6d0f24a7d0d31078b853d17175d90c4ce62131f5846"
+}

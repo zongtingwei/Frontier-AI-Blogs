@@ -1,0 +1,57 @@
+{
+  "id": "922095b1df96b6bd1de7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Deliberative Alignment: Reasoning Enables Safer Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2412.16339",
+  "canonical_url": "https://arxiv.org/pdf/2412.16339",
+  "final_url": "https://arxiv.org/pdf/2412.16339",
+  "aliases": [
+    "https://arxiv.org/pdf/2412.16339"
+  ],
+  "published_at": "2025-01-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/922095b1df96b6bd1de7",
+  "content_hash": "6c25f3a3de4ed9d0225cb8fa0f349543ef828e925fa6888f81c99acf30a364c9",
+  "file_hash": "baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2",
+  "file_path": "files/baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2",
+      "content_hash": "6c25f3a3de4ed9d0225cb8fa0f349543ef828e925fa6888f81c99acf30a364c9",
+      "path": "files/baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 10305,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/deliberative-alignment"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We used deliberative alignment to align OpenAI’s o-series models, including o1-preview, o1, and o3-mini."
+  },
+  "classification_input_hash": "6c813aa96587c259679de8ad671f5d432233e0043ad02c28c6c8a3cebc06624d"
+}

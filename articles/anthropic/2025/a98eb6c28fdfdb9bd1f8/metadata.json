@@ -1,0 +1,60 @@
+{
+  "id": "a98eb6c28fdfdb9bd1f8",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Incalmo: An Autonomous LLM-assisted System for Red Teaming Multi-Host Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2501.16466",
+  "canonical_url": "https://arxiv.org/pdf/2501.16466",
+  "final_url": "https://arxiv.org/pdf/2501.16466",
+  "aliases": [
+    "https://arxiv.org/pdf/2501.16466"
+  ],
+  "published_at": "2025-11-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/a98eb6c28fdfdb9bd1f8",
+  "content_hash": "0cab2805f744014029a6f81dcfeb527cbabd6b3acbf23c8d490ffe1bd2d36e99",
+  "file_hash": "ff84682b5a463a3ebc5ade6025d50e29304ea51dc0530d1de88521f5194e5e30",
+  "file_path": "files/ff84682b5a463a3ebc5ade6025d50e29304ea51dc0530d1de88521f5194e5e30.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ff84682b5a463a3ebc5ade6025d50e29304ea51dc0530d1de88521f5194e5e30",
+      "content_hash": "0cab2805f744014029a6f81dcfeb527cbabd6b3acbf23c8d490ffe1bd2d36e99",
+      "path": "files/ff84682b5a463a3ebc5ade6025d50e29304ea51dc0530d1de88521f5194e5e30.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 14473,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/cyber-toolkits",
+    "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Incalmo uses LLMs to plan multi-host attacks with high-level",
+    "productivity": "terms of speed, Incalmo can rapidly run red team exercises."
+  },
+  "classification_input_hash": "36695157806a78ba779c3f967120d0c230d8538d7c0fe11bc18b99ae396790aa"
+}

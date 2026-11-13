@@ -1,0 +1,61 @@
+{
+  "id": "f36f2f2b8d9e803a7f1a",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "ChatGPT Agent System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/chatgpt-agent",
+  "canonical_url": "https://cdn.openai.com/pdf/839e66fc-602c-48bf-81d3-b21eacc3459d/chatgpt_agent_system_card.pdf",
+  "final_url": "https://cdn.openai.com/pdf/839e66fc-602c-48bf-81d3-b21eacc3459d/chatgpt_agent_system_card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/839e66fc-602c-48bf-81d3-b21eacc3459d/chatgpt_agent_system_card.pdf",
+    "https://deploymentsafety.openai.com/chatgpt-agent"
+  ],
+  "published_at": "2025-07-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/f36f2f2b8d9e803a7f1a",
+  "content_hash": "4c2bb5d7a1c4db5acbc92190c15e2363e5a47f255d156df0edd76b0458955b7b",
+  "file_hash": "d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821",
+  "file_path": "files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf",
+  "pages": 42,
+  "extraction_quality": {
+    "pages": 42,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821",
+      "content_hash": "4c2bb5d7a1c4db5acbc92190c15e2363e5a47f255d156df0edd76b0458955b7b",
+      "path": "files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf",
+      "archived_at": "2026-11-13T14:52:11+00:00"
+    }
+  ],
+  "word_count": 14862,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:11+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:11+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:11+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "ChatGPT agent includes specialized prompt injection robustness training designed to mitigate\nthe risk of prompt injection attacks.",
+    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 fully held-out virology troubleshooting questions from SecureBio."
+  },
+  "classification_input_hash": "49cae4ddd061ef789617105c4cca305e13998577e960cc3b9f377b5c26116fc5"
+}

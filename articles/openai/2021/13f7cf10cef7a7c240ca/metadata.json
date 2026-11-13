@@ -1,0 +1,53 @@
+{
+  "id": "13f7cf10cef7a7c240ca",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Dota 2 with Large Scale Deep Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1912.06680",
+  "canonical_url": "https://arxiv.org/pdf/1912.06680",
+  "final_url": "https://arxiv.org/pdf/1912.06680",
+  "aliases": [
+    "https://arxiv.org/pdf/1912.06680"
+  ],
+  "published_at": "2021-03-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2021/13f7cf10cef7a7c240ca",
+  "content_hash": "025bc4418ed3feef2319e384c3d77cb0a47b028f5f2f76ad82b7c63b2b1dcc53",
+  "file_hash": "9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70",
+  "file_path": "files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf",
+  "pages": 66,
+  "extraction_quality": {
+    "pages": 66,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70",
+      "content_hash": "025bc4418ed3feef2319e384c3d77cb0a47b028f5f2f76ad82b7c63b2b1dcc53",
+      "path": "files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 27110,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "6f33b3cab1d6c88682e810bc22190a3bfc7d1d242862aaed063b3ae6a7109e82"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "99915871e55a72cb438f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-Live System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-live",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-live/gpt-live.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-live/gpt-live.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-live",
+    "https://deploymentsafety.openai.com/gpt-live/gpt-live.pdf"
+  ],
+  "published_at": "2026-07-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/99915871e55a72cb438f",
+  "content_hash": "c85e54b2f83f88a82db3a94c241020faeed044e0e6cfd2580cb1840e7cc74f49",
+  "file_hash": "8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d",
+  "file_path": "files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": [
+      1
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d",
+      "content_hash": "c85e54b2f83f88a82db3a94c241020faeed044e0e6cfd2580cb1840e7cc74f49",
+      "path": "files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf",
+      "archived_at": "2026-11-13T14:51:51+00:00"
+    }
+  ],
+  "word_count": 863,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:51:51+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:51:51+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:51:51+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "In these newly developed evaluations, we use real audio examples from\nusers who have chosen to share their voice interactions to help improve\nourmodels."
+  },
+  "classification_input_hash": "bcda23204e3da1dc94c538b93eaf437eb4b660acfe3142408089a213889bbf8b"
+}

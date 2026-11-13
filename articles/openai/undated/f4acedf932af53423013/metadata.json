@@ -1,0 +1,59 @@
+{
+  "id": "f4acedf932af53423013",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GPT as a measurement tool",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf",
+  "final_url": "https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/f4acedf932af53423013",
+  "content_hash": "076d994eaee4ab29bd54936dcef12c439a7382c38bc1dba0e0b64462faacdcc2",
+  "file_hash": "b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917",
+  "file_path": "files/b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917.pdf",
+  "pages": 99,
+  "extraction_quality": {
+    "pages": 99,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917",
+      "content_hash": "076d994eaee4ab29bd54936dcef12c439a7382c38bc1dba0e0b64462faacdcc2",
+      "path": "files/b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917.pdf",
+      "archived_at": "2026-11-13T14:56:14+00:00"
+    }
+  ],
+  "word_count": 33944,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:14+00:00",
+  "last_checked_at": "2026-11-13T15:05:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/scaling-social-science-research"
+  ],
+  "content_updated_at": "2026-11-13T14:56:14+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:14+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our first step in validating the accuracy of LLM measurements is to compare the ratings directly to\nestablished human labels.",
+    "productivity": "The package constructs standardized prompts, executes them\nthrough the GPT API, and converts the results into structured spreadsheets ready for analysis."
+  },
+  "classification_input_hash": "f6db194d7dea85e5aeeab561eb7f036f4a0247493d75ba0e55ed301922934301"
+}

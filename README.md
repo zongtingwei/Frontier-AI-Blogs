@@ -14,10 +14,11 @@
 
 ### Learn from the Blog
 
-收录 OpenAI 与 Anthropic 的官方博客。
+收录 OpenAI 与 Anthropic 的官方博客、技术报告与模型卡。
 
 <a href="#read">开始阅读</a> &nbsp; / &nbsp;
 <a href="#topics">按专题浏览</a> &nbsp; / &nbsp;
+<a href="#reports">报告与模型卡</a> &nbsp; / &nbsp;
 <a href="digests/README.md">每日更新</a> &nbsp; / &nbsp;
 <a href="#data">数据下载</a>
 
@@ -49,7 +50,7 @@
 </tr>
 </table>
 
-<p align="right"><sub>截至 2026 年 11 月 13 日 · 共 2,709 篇博客</sub></p>
+<p align="right"><sub>截至 2026 年 11 月 14 日 · 共 2,709 篇博客</sub></p>
 
 <a id="topics"></a>
 ## 🧭 按专题浏览
@@ -62,6 +63,16 @@
 
 <sub>按博客的实质内容归类。数字为各专题的博客数，一篇博客可属于多个专题。</sub>
 
+<a id="reports"></a>
+## 📑 技术报告与模型卡
+
+| 公司 | 报告目录 |
+| :--- | :--- |
+| **OpenAI** | [技术报告 · System Card · Model Card](indexes/zh/openai/reports.md) |
+| **Anthropic** | [技术报告 · System Card · Model Card](indexes/zh/anthropic/reports.md) |
+
+报告单独归档，提供官方 PDF、提取正文和中英文摘要，包含报告修订版。
+
 ## ✨ 博客内容
 
 | 中英文摘要 | 原文归档 | 相关资源 |
@@ -70,7 +81,7 @@
 
 ## 🌱 更新频率
 
-每天收录新博客、检查近期修订，每周复查历史内容。
+每天收录新博客和技术报告，生成中英文摘要并更新分类目录；每周复查历史内容与报告修订。
 
 **[查看更新记录 →](digests/README.md)** &nbsp;·&nbsp; [查看收录概览](reports/coverage.md)
 
@@ -91,3 +102,4 @@
 
 - **[博客索引下载](indexes/data.md#articles)** — 标题、来源、日期、专题和归档路径。
 - **[OpenAI 摘要数据](indexes/data.md#openai)** / **[Anthropic 摘要数据](indexes/data.md#anthropic)** — 中文标题、摘要、专题和原文链接。
+- **[报告索引下载](indexes/data.md#reports)** — 技术报告、模型卡及归档 PDF。

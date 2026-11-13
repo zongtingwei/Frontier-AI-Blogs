@@ -12,6 +12,16 @@ jobs:
       - uses: actions/checkout@v5
         with:
           clean: false
+      - name: Restore report PDF cache
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs/objects
+          key: report-pdfs-${{ hashFiles('indexes/public/model-reports.jsonl') }}
+          restore-keys: report-pdfs-
+      - name: Fetch archived PDFs
+        run: |
+          git lfs install --local
+          git lfs pull
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'

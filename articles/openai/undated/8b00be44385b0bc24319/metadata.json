@@ -1,0 +1,57 @@
+{
+  "id": "8b00be44385b0bc24319",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf",
+  "final_url": "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/8b00be44385b0bc24319",
+  "content_hash": "cd951198cc50cc306d601153461cb8b1308a58d20858283dcdce761bfc90b59d",
+  "file_hash": "e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a",
+  "file_path": "files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a",
+      "content_hash": "cd951198cc50cc306d601153461cb8b1308a58d20858283dcdce761bfc90b59d",
+      "path": "files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf",
+      "archived_at": "2026-11-13T15:01:28+00:00"
+    }
+  ],
+  "word_count": 14362,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:28+00:00",
+  "last_checked_at": "2026-11-13T15:06:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/bumpers"
+  ],
+  "content_updated_at": "2026-11-13T15:01:28+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:28+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We show that chain-of-thought monitorability is very fragile."
+  },
+  "classification_input_hash": "e376659054855ae1634aee083e9a1e4186852279b787e1190bde43017e41117d"
+}

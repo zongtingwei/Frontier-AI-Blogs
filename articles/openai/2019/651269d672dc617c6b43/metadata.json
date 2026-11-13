@@ -1,0 +1,53 @@
+{
+  "id": "651269d672dc617c6b43",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Plan Online, Learn Offline: Efficient Learning and Exploration via Model-Based Control",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1811.01848",
+  "canonical_url": "https://arxiv.org/pdf/1811.01848",
+  "final_url": "https://arxiv.org/pdf/1811.01848",
+  "aliases": [
+    "https://arxiv.org/pdf/1811.01848"
+  ],
+  "published_at": "2019-01-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/651269d672dc617c6b43",
+  "content_hash": "90f9c0a9fdf1f9bfbd454a1aadfd6c13269acb770dd7de04331fb7589f110ca1",
+  "file_hash": "730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72",
+  "file_path": "files/730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72",
+      "content_hash": "90f9c0a9fdf1f9bfbd454a1aadfd6c13269acb770dd7de04331fb7589f110ca1",
+      "path": "files/730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 8556,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/plan-online-learn-offline"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "4af8eccad6533e73734d9f173c03ff12f2307450d39fd4f2558d342d27d672dd"
+}

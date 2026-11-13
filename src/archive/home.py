@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 
 
 def refresh(records, root):
-    rows = [r for r in records.values() if r['status'] == 'archived']
+    rows = [r for r in records.values() if r['status'] == 'archived' and r.get('kind') != 'model_report']
     counts = {p: sum(r['publisher'] == p for r in rows) for p in ('openai', 'anthropic')}
     total = f'{len(rows):,}'
     day = datetime.now(ZoneInfo('Asia/Shanghai'))

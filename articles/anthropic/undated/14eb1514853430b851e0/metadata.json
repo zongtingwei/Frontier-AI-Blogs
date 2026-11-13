@@ -1,0 +1,58 @@
+{
+  "id": "14eb1514853430b851e0",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Sabotage Risk Report: Claude Opus 4.6",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+  "final_url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/14eb1514853430b851e0",
+  "content_hash": "a854db0a114e240ad46861736bdade1ae42a406c4d58a398cdda3ed3e3ce9ee2",
+  "file_hash": "d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670",
+  "file_path": "files/d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670.pdf",
+  "pages": 53,
+  "extraction_quality": {
+    "pages": 53,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670",
+      "content_hash": "a854db0a114e240ad46861736bdade1ae42a406c4d58a398cdda3ed3e3ce9ee2",
+      "path": "files/d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670.pdf",
+      "archived_at": "2026-11-13T14:58:41+00:00"
+    }
+  ],
+  "word_count": 18690,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:41+00:00",
+  "last_checked_at": "2026-11-13T15:06:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/sleight-bench",
+    "https://www.anthropic.com/news/donate-public-first-action"
+  ],
+  "content_updated_at": "2026-11-13T14:58:41+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:41+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our alignment assessment, drawing on simulated scenarios, interpretability investigations,\nmonitoring of internal and external pilot usage, and external testing, found no evidence of\ndangerous coherent misaligned goals in Claude Opus 4.6."
+  },
+  "classification_input_hash": "2d729630dcaa60a4f54d47064743f86c8a9791b7c6bc732cc0ff3a5316ea8717"
+}

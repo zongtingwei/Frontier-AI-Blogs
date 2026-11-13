@@ -1,0 +1,60 @@
+{
+  "id": "84336ad2a2500142cfcd",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Cryptanalysis of 7-Round AES via the Algebraic Structure of its S-box",
+  "description": null,
+  "url": "https://www.anthropic.com/document/aes_mobius_bridge.pdf",
+  "canonical_url": "https://assets.claude.com/c88771e1bf5ee8885349eed05e5484c0e5f7e02b.pdf",
+  "final_url": "https://assets.claude.com/c88771e1bf5ee8885349eed05e5484c0e5f7e02b.pdf",
+  "aliases": [
+    "https://assets.claude.com/c88771e1bf5ee8885349eed05e5484c0e5f7e02b.pdf",
+    "https://www.anthropic.com/document/aes_mobius_bridge.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/84336ad2a2500142cfcd",
+  "content_hash": "9c53ac6ed3b44bfaeb077f281cfbcd7524805ddbe35c66550fe10ebea35b49bf",
+  "file_hash": "0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad",
+  "file_path": "files/0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad.pdf",
+  "pages": 45,
+  "extraction_quality": {
+    "pages": 45,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad",
+      "content_hash": "9c53ac6ed3b44bfaeb077f281cfbcd7524805ddbe35c66550fe10ebea35b49bf",
+      "path": "files/0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad.pdf",
+      "archived_at": "2026-11-13T14:59:35+00:00"
+    }
+  ],
+  "word_count": 26925,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:35+00:00",
+  "last_checked_at": "2026-11-13T15:07:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+  ],
+  "content_updated_at": "2026-11-13T14:59:35+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:35+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The technical contributions in this paper were developed by a language model, including\nthe Möbius bridge technique, the optimization techniques, and the correctness arguments.",
+    "productivity": "The human authors on this paper have validated the results and believe them to be correct\nby designing the numerical calculations and asking a language model to perform the\nexperiments."
+  },
+  "classification_input_hash": "5f69636adf4c872c4bc756ba567e3b7b6fa887a1088db45480ba1b2e8e2c4ebc"
+}

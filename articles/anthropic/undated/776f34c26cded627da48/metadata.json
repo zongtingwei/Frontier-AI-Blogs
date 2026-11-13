@@ -1,0 +1,57 @@
+{
+  "id": "776f34c26cded627da48",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Collective Constitutional AI: Aligning a Language Model with Public Input",
+  "description": null,
+  "url": "https://assets.claude.com/b43359be43cabdbe3a8ffd60ea8a68acf25cb22e.pdf",
+  "canonical_url": "https://assets.claude.com/b43359be43cabdbe3a8ffd60ea8a68acf25cb22e.pdf",
+  "final_url": "https://assets.claude.com/b43359be43cabdbe3a8ffd60ea8a68acf25cb22e.pdf",
+  "aliases": [
+    "https://assets.claude.com/b43359be43cabdbe3a8ffd60ea8a68acf25cb22e.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/776f34c26cded627da48",
+  "content_hash": "28136e95ed4537e3db7fb7662e10f82e211f9c3cdfb508012192d02a59d21a0b",
+  "file_hash": "4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a",
+  "file_path": "files/4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a.pdf",
+  "pages": 2,
+  "extraction_quality": {
+    "pages": 2,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a",
+      "content_hash": "28136e95ed4537e3db7fb7662e10f82e211f9c3cdfb508012192d02a59d21a0b",
+      "path": "files/4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a.pdf",
+      "archived_at": "2026-11-13T14:59:24+00:00"
+    }
+  ],
+  "word_count": 838,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:24+00:00",
+  "last_checked_at": "2026-11-13T15:06:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input"
+  ],
+  "content_updated_at": "2026-11-13T14:59:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:24+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "“Constitutional AI” training method, which is a method for aligning"
+  },
+  "classification_input_hash": "0c86ec4a051750ce39f090405db6dccddc97975c6a500dbeffd42a12f74af367"
+}

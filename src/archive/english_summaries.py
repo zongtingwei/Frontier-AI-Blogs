@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
 import requests
+from archive.cli_json import post as model_post
 import yaml
 
 from archive.pipeline import ROOT, now, read_json, write_json, summary_current
@@ -175,8 +176,9 @@ def generate(batch, key, model, stop, root=ROOT, provider='glm'):
                     payload.update(reasoning_effort='low', do_sample=False)
                 elif model in ('k3.1-pro', 'k3.1-pro-highspeed', 'k3', 'k3-256k', 'kimi-for-coding'):
                     payload.update(reasoning_effort='low')
-                response = requests.post(ENDPOINTS[provider] + '/chat/completions',
-                    headers={'Authorization': 'Bearer ' + key}, json=payload, timeout=(15, 240))
+                response = model_post(ENDPOINTS[provider] + '/chat/completions',
+                    headers={'Authorization': 'Bearer ' + key}, json=payload, timeout=(15, 240),
+                    allow_cli=any(r.get('kind') == 'model_report' for r in batch), root=root)
                 if response.status_code != 200:
                     # Never log response bodies: providers may echo request information.
                     if response.status_code == 400:
@@ -195,6 +197,7 @@ def generate(batch, key, model, stop, root=ROOT, provider='glm'):
                 if choice.get('finish_reason') != 'stop':
                     raise ValueError('Incomplete model output')
                 data = json.loads(choice['message']['content'])
+                data['_generator'] = getattr(response, 'provider_model', model)
             items = data['summaries']
             ids = [i.get('article_id') for i in items]
             if len(ids) != len(expected) or set(ids) != set(expected):
@@ -206,7 +209,7 @@ def generate(batch, key, model, stop, root=ROOT, provider='glm'):
             write_json(cache, data)
             inputs = {p['article_id']: p for p in prepared}
             for item in items:
-                save(item, expected[item['article_id']], inputs[item['article_id']], model, root)
+                save(item, expected[item['article_id']], inputs[item['article_id']], data.get('_generator', model), root)
             return dict(saved=len(items), batch=fingerprint, usage=usage)
         except requests.RequestException as exc:
             last_error = type(exc).__name__

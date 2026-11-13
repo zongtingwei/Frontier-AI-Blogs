@@ -1,0 +1,59 @@
+{
+  "id": "810156873e44dc3ac30e",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "format": "pdf",
+  "title": "Model Card for OpenAI Privacy Filter",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
+  "final_url": "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf"
+  ],
+  "published_at": "2026-04-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/810156873e44dc3ac30e",
+  "content_hash": "6bff9350b039bcfc971cd11aa0712c2ca2b8890c9ea7f4ca793efe5c3861443c",
+  "file_hash": "841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96",
+  "file_path": "files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96",
+      "content_hash": "6bff9350b039bcfc971cd11aa0712c2ca2b8890c9ea7f4ca793efe5c3861443c",
+      "path": "files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf",
+      "archived_at": "2026-11-13T14:58:02+00:00"
+    }
+  ],
+  "word_count": 6794,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:02+00:00",
+  "last_checked_at": "2026-11-13T15:05:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/introducing-openai-privacy-filter"
+  ],
+  "content_updated_at": "2026-11-13T14:58:02+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Privacy Filter is a bidirectional token classification model with span decoding.",
+    "productivity": "Alternatively, the CLI may be used to redact spans by collapsing all categories to a single label:"
+  },
+  "classification_input_hash": "041e409a5b3225551439ce08c1befffc887147d387a45dcf037af835a126769f"
+}

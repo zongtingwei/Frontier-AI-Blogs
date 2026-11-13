@@ -1,0 +1,59 @@
+{
+  "id": "eb38ca5fdbfb0f95ce18",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "format": "pdf",
+  "title": "The Claude 3 Model Family: Opus, Sonnet, Haiku",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/f2986af8d052f26236f6251da62d16172cfabd6e/claude-3-model-card.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/f2986af8d052f26236f6251da62d16172cfabd6e/claude-3-model-card.pdf",
+  "final_url": "https://www-cdn.anthropic.com/f2986af8d052f26236f6251da62d16172cfabd6e/claude-3-model-card.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/f2986af8d052f26236f6251da62d16172cfabd6e/claude-3-model-card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/eb38ca5fdbfb0f95ce18",
+  "content_hash": "189cf806ae8cde75109a5976407872bc95a56d232a523281d589598bf1ee55e1",
+  "file_hash": "d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586",
+  "file_path": "files/d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586.pdf",
+  "pages": 50,
+  "extraction_quality": {
+    "pages": 50,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586",
+      "content_hash": "189cf806ae8cde75109a5976407872bc95a56d232a523281d589598bf1ee55e1",
+      "path": "files/d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586.pdf",
+      "archived_at": "2026-11-13T15:00:09+00:00"
+    }
+  ],
+  "word_count": 17207,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:09+00:00",
+  "last_checked_at": "2026-11-13T15:06:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/evaluating-feature-steering"
+  ],
+  "content_updated_at": "2026-11-13T15:00:09+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:09+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6].",
+    "life-sciences": "whether a group with access to Claude 3 models have more success answering harmful biological questions\nthan a control group with access to Google."
+  },
+  "classification_input_hash": "9095cfa5b559ea629346f07cf59ef6ad0672ed04898795ff0277fb11023d29ae"
+}

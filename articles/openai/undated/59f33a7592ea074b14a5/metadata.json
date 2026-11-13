@@ -1,0 +1,58 @@
+{
+  "id": "59f33a7592ea074b14a5",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Improving Image Generation with Better Captions",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/dall-e-3.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/dall-e-3.pdf",
+  "final_url": "https://cdn.openai.com/papers/dall-e-3.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/dall-e-3.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/59f33a7592ea074b14a5",
+  "content_hash": "ab63104489e32ca1519ab04d22ec6fa06f52ff6dbf8892bdf08b63575186ceb8",
+  "file_hash": "dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f",
+  "file_path": "files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f",
+      "content_hash": "ab63104489e32ca1519ab04d22ec6fa06f52ff6dbf8892bdf08b63575186ceb8",
+      "path": "files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf",
+      "archived_at": "2026-11-13T14:58:07+00:00"
+    }
+  ],
+  "word_count": 7175,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:07+00:00",
+  "last_checked_at": "2026-11-13T15:05:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/dall-e-3",
+    "https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise"
+  ],
+  "content_updated_at": "2026-11-13T14:58:07+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:07+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our contribution is in\nbuilding a novel, descriptive image captioning system and measuring the impact of using synthetic\ncaptions when training generative models."
+  },
+  "classification_input_hash": "916335c7f4d162f79bfc4e0fdac2b28db8e679deb05f7c7cbf913c0a756de48f"
+}

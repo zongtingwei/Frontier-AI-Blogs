@@ -1,0 +1,59 @@
+{
+  "id": "3e7b451fef41d7d17df6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Sora 2 System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/sora-2",
+  "canonical_url": "https://cdn.openai.com/pdf/50d5973c-c4ff-4c2d-986f-c72b5d0ff069/sora_2_system_card.pdf",
+  "final_url": "https://cdn.openai.com/pdf/50d5973c-c4ff-4c2d-986f-c72b5d0ff069/sora_2_system_card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/50d5973c-c4ff-4c2d-986f-c72b5d0ff069/sora_2_system_card.pdf",
+    "https://deploymentsafety.openai.com/sora-2"
+  ],
+  "published_at": "2025-09-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/3e7b451fef41d7d17df6",
+  "content_hash": "8cf71ef8c8c3e44cb851f7074bbbd3943558d7fa619734d706293dd3284b921e",
+  "file_hash": "1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51",
+  "file_path": "files/1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51",
+      "content_hash": "8cf71ef8c8c3e44cb851f7074bbbd3943558d7fa619734d706293dd3284b921e",
+      "path": "files/1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51.pdf",
+      "archived_at": "2026-11-13T14:52:01+00:00"
+    }
+  ],
+  "word_count": 2283,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:01+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:01+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:01+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Sora 2 is our new state of the art video and audio generation model."
+  },
+  "classification_input_hash": "7a9aede9b731dc22a225597108d2ec50a98b956e38b385ad4269b2ba5e646d2e"
+}

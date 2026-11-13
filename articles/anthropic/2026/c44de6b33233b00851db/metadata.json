@@ -1,0 +1,69 @@
+{
+  "id": "c44de6b33233b00851db",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Opus 4.6",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+  "final_url": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf"
+  ],
+  "published_at": "2026-02-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/c44de6b33233b00851db",
+  "content_hash": "a324001ad9e3761019df53d68d1c22a639f50a30c8384ed453317290e233ba6f",
+  "file_hash": "dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177",
+  "file_path": "files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf",
+  "pages": 212,
+  "extraction_quality": {
+    "pages": 212,
+    "low_text_pages": [
+      110,
+      111,
+      205,
+      206,
+      207,
+      210
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177",
+      "content_hash": "a324001ad9e3761019df53d68d1c22a639f50a30c8384ed453317290e233ba6f",
+      "path": "files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf",
+      "archived_at": "2026-11-13T15:00:03+00:00"
+    }
+  ],
+  "word_count": 54030,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:03+00:00",
+  "last_checked_at": "2026-11-13T15:06:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+    "https://www.anthropic.com/research/natural-language-autoencoders"
+  ],
+  "content_updated_at": "2026-11-13T15:00:03+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:03+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Claude Opus 4.6 is a new large language model developed by Anthropic. In this system card,\nwe describe its characteristics, capabilities, and safety profile.",
+    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable.",
+    "life-sciences": "Assesses ability to understand the relationship between biomolecular structure and\nfunction. Given only structural data and basic tools, the model must answer questions\nabout a biomolecule’s function."
+  },
+  "classification_input_hash": "dcad71e1bed6da8ab8b68e1587b5304e2a7eaf6f4f81cd7e632066cb730ccda2"
+}

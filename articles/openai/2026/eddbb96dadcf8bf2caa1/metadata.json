@@ -1,0 +1,61 @@
+{
+  "id": "eddbb96dadcf8bf2caa1",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-6 Cyber System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-cyber",
+    "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf"
+  ],
+  "published_at": "2026-11-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/eddbb96dadcf8bf2caa1",
+  "content_hash": "2e3ff767522a4551fffa24e5965485abb6672605afeed2fa1d37c2f2186f2a23",
+  "file_hash": "5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967",
+  "file_path": "files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967",
+      "content_hash": "2e3ff767522a4551fffa24e5965485abb6672605afeed2fa1d37c2f2186f2a23",
+      "path": "files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf",
+      "archived_at": "2026-11-13T14:52:06+00:00"
+    }
+  ],
+  "word_count": 4355,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:06+00:00",
+  "last_checked_at": "2026-11-13T15:05:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:06+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:06+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "GPT-6 Cyber’s post-training focuses on cybersecurity capabilities and alignment.",
+    "life-sciences": "We tested whether reducing refusals on cybersecurity tasks also made GPT-6 Cyber more willing\nto provide violative biological assistance."
+  },
+  "classification_input_hash": "d493e1b2be138b8eda8c366445607f84721303bd98408cc097c9d68c040e746e"
+}

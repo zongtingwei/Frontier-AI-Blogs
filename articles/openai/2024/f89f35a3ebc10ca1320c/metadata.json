@@ -1,0 +1,59 @@
+{
+  "id": "f89f35a3ebc10ca1320c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "OpenAI o1 System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/o1-preview-system-card-20240917.pdf",
+  "canonical_url": "https://cdn.openai.com/o1-preview-system-card-20240917.pdf",
+  "final_url": "https://cdn.openai.com/o1-preview-system-card-20240917.pdf",
+  "aliases": [
+    "https://cdn.openai.com/o1-preview-system-card-20240917.pdf"
+  ],
+  "published_at": "2024-09-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/f89f35a3ebc10ca1320c",
+  "content_hash": "34a0e3867fa58ac454fb2b0d12930aee61fe5f184bf6d827f175e3144ebb1ad0",
+  "file_hash": "228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd",
+  "file_path": "files/228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd.pdf",
+  "pages": 42,
+  "extraction_quality": {
+    "pages": 42,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd",
+      "content_hash": "34a0e3867fa58ac454fb2b0d12930aee61fe5f184bf6d827f175e3144ebb1ad0",
+      "path": "files/228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd.pdf",
+      "archived_at": "2026-11-13T14:57:51+00:00"
+    }
+  ],
+  "word_count": 16058,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:51+00:00",
+  "last_checked_at": "2026-11-13T15:05:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/openai-o1-system-card"
+  ],
+  "content_updated_at": "2026-11-13T14:57:51+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:51+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The o1 large language model family is trained with reinforcement learning to perform complex\nreasoning.",
+    "life-sciences": "We evaluated o1-preview and o1-mini on a suite of biological threat creation evaluations, outlined\nbelow."
+  },
+  "classification_input_hash": "e9af9115920ac03b23d6838f739b8267e5f89b4b0317cce0e3b9ef95617f50e2"
+}

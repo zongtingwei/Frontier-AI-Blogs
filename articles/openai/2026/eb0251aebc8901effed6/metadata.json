@@ -1,0 +1,63 @@
+{
+  "id": "eb0251aebc8901effed6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5.5 System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-5",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-5-5",
+    "https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf"
+  ],
+  "published_at": "2026-04-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/eb0251aebc8901effed6",
+  "content_hash": "4dbbed936a36f8d3b91f7474e7a664f7c5fd612c7b35ff557f2d2ef4f2227296",
+  "file_hash": "31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf",
+  "file_path": "files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf",
+  "pages": 46,
+  "extraction_quality": {
+    "pages": 46,
+    "low_text_pages": [
+      19
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf",
+      "content_hash": "4dbbed936a36f8d3b91f7474e7a664f7c5fd612c7b35ff557f2d2ef4f2227296",
+      "path": "files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf",
+      "archived_at": "2026-11-13T14:52:44+00:00"
+    }
+  ],
+  "word_count": 14724,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:44+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:44+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:44+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "OpenAI reasoning models are trained to reason through reinforcement learning.",
+    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+  },
+  "classification_input_hash": "e03211981ee289adfa1537c5120753d26a2d75e8c8ed259e7ba1cffe802acd2b"
+}

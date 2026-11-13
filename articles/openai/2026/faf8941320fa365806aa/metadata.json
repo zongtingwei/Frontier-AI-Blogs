@@ -1,0 +1,61 @@
+{
+  "id": "faf8941320fa365806aa",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5.3-Codex System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-3-codex",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-5-3-codex/gpt-5-3-codex.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-5-3-codex/gpt-5-3-codex.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-5-3-codex",
+    "https://deploymentsafety.openai.com/gpt-5-3-codex/gpt-5-3-codex.pdf"
+  ],
+  "published_at": "2026-02-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/faf8941320fa365806aa",
+  "content_hash": "da4db611ca3b67a629294704da33a11dbe90211374acbcb231928585d4d314b6",
+  "file_hash": "320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107",
+  "file_path": "files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107",
+      "content_hash": "da4db611ca3b67a629294704da33a11dbe90211374acbcb231928585d4d314b6",
+      "path": "files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf",
+      "archived_at": "2026-11-13T14:52:00+00:00"
+    }
+  ],
+  "word_count": 11018,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:00+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:00+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:00+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Codex agents are intended to operate within isolated, secure environments to minimize potential\nrisks during task execution.",
+    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+  },
+  "classification_input_hash": "e7fd7470e5e4aafc9a661c35638635fec23fcb76da1801f5a4c877cfa57baa41"
+}

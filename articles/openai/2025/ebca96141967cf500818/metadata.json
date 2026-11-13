@@ -1,0 +1,61 @@
+{
+  "id": "ebca96141967cf500818",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Early science acceleration experiments with GPT-5",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+  "final_url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf"
+  ],
+  "published_at": "2025-11-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/ebca96141967cf500818",
+  "content_hash": "a51abb0768d0168a08d8ad9b0fbbcac292635cf073cb7bef61c691fe77aaedf6",
+  "file_hash": "5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7",
+  "file_path": "files/5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7.pdf",
+  "pages": 89,
+  "extraction_quality": {
+    "pages": 89,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7",
+      "content_hash": "a51abb0768d0168a08d8ad9b0fbbcac292635cf073cb7bef61c691fe77aaedf6",
+      "path": "files/5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7.pdf",
+      "archived_at": "2026-11-13T14:57:13+00:00"
+    }
+  ],
+  "word_count": 36210,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:13+00:00",
+  "last_checked_at": "2026-11-13T15:05:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/accelerating-science-gpt-5"
+  ],
+  "content_updated_at": "2026-11-13T14:57:13+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:13+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Results may depend on fine details of both the initial prompt and follow-up responses, and\nthus can be challenging to reproduce.",
+    "productivity": "GPT-5 translated and explained the proofs from [Pom59]\nto us so that we could verify them ourselves.",
+    "life-sciences": "In the follow-up, GPT-5 Pro provided another key mechanistic interpretation of why LAG-3\nand PD-1 could be lower on CD8+ T cells due to glycosylation impairment"
+  },
+  "classification_input_hash": "ba7ce4acdeaf7f53c3bd05f3782b4abea7f92f2c3892346b40515013d7a6125f"
+}

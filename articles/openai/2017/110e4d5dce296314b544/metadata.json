@@ -1,0 +1,57 @@
+{
+  "id": "110e4d5dce296314b544",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "On the Quantitative Analysis of Decoder-Based Generative Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.04273",
+  "canonical_url": "https://arxiv.org/pdf/1611.04273",
+  "final_url": "https://arxiv.org/pdf/1611.04273",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.04273"
+  ],
+  "published_at": "2017-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/110e4d5dce296314b544",
+  "content_hash": "c5f0ebb1ec7a375d1727fabf525c28e4659b1cafbab8fe9c6812802e8bb0a9ee",
+  "file_hash": "9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4",
+  "file_path": "files/9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4",
+      "content_hash": "c5f0ebb1ec7a375d1727fabf525c28e4659b1cafbab8fe9c6812802e8bb0a9ee",
+      "path": "files/9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7865,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "log-likelihoods of decoder-based generative models and to obtain approximate posterior samples."
+  },
+  "classification_input_hash": "eb0032a2853cd2fb5e3ae4c623f2f552b6220b333089e8ea1642f1840bbdc240"
+}

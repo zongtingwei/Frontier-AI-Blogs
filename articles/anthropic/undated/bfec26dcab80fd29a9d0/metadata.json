@@ -1,0 +1,63 @@
+{
+  "id": "bfec26dcab80fd29a9d0",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+  "final_url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/bfec26dcab80fd29a9d0",
+  "content_hash": "f0e17b8c5cda752c4cee036eb96d5ab865dfab29be42a993cccf3ad06f1c7b31",
+  "file_hash": "2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799",
+  "file_path": "files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf",
+  "pages": 123,
+  "extraction_quality": {
+    "pages": 123,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799",
+      "content_hash": "f0e17b8c5cda752c4cee036eb96d5ab865dfab29be42a993cccf3ad06f1c7b31",
+      "path": "files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf",
+      "archived_at": "2026-11-13T14:59:33+00:00"
+    }
+  ],
+  "word_count": 34076,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:33+00:00",
+  "last_checked_at": "2026-11-13T15:06:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/automated-auditing",
+    "https://www.anthropic.com/research/cyber-competitions",
+    "https://www.anthropic.com/research/project-vend-1"
+  ],
+  "content_updated_at": "2026-11-13T14:59:33+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:33+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This system card mainly focuses on safety-related testing of the models.",
+    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding.",
+    "life-sciences": "We primarily focus on biological risks with the largest consequences, such as pandemics."
+  },
+  "classification_input_hash": "e8fc6b67d632628a4acfef06eb0318c6d8e0958c7f26046f881afccba471d041"
+}

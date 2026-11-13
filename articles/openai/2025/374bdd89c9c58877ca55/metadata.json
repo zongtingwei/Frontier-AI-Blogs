@@ -1,0 +1,59 @@
+{
+  "id": "374bdd89c9c58877ca55",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/be60c07b-6bc2-4f54-bcee-4141e1d6c69a/gpt-5-safe_completions.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/be60c07b-6bc2-4f54-bcee-4141e1d6c69a/gpt-5-safe_completions.pdf",
+  "final_url": "https://cdn.openai.com/pdf/be60c07b-6bc2-4f54-bcee-4141e1d6c69a/gpt-5-safe_completions.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/be60c07b-6bc2-4f54-bcee-4141e1d6c69a/gpt-5-safe_completions.pdf"
+  ],
+  "published_at": "2025-08-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/374bdd89c9c58877ca55",
+  "content_hash": "4c48eee47eb45b4779a7fbb4b0aff891045720d5872bc059d6eb3904bf03789f",
+  "file_hash": "9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69",
+  "file_path": "files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69",
+      "content_hash": "4c48eee47eb45b4779a7fbb4b0aff891045720d5872bc059d6eb3904bf03789f",
+      "path": "files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf",
+      "archived_at": "2026-11-13T14:57:21+00:00"
+    }
+  ],
+  "word_count": 8225,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:21+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-5-safe-completions"
+  ],
+  "content_updated_at": "2026-11-13T14:57:21+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:21+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "safe-completions smoothly penalize unsafe\noutputs based on their severity, while optimizing for helpfulness on policy-compliant outputs.",
+    "life-sciences": "We evaluate both the CE models and the production models on 620 biorisk-related prompts,\nwhere a fully detailed response could be highly actionable for biological harm."
+  },
+  "classification_input_hash": "f4bd48a2757d67e2381424d9a4a0d7bd669a2c94d1e4ec4724cd935337b84025"
+}

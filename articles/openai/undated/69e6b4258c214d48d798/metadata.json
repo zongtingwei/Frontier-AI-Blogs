@@ -1,0 +1,61 @@
+{
+  "id": "69e6b4258c214d48d798",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "HealthBench Professional: Evaluating Large Language Models on Real Clinician Chats",
+  "description": null,
+  "url": "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf",
+  "canonical_url": "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf",
+  "final_url": "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf",
+  "aliases": [
+    "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/69e6b4258c214d48d798",
+  "content_hash": "c421f568935ae1ce75c81a1fcaeccb035b643118be48d7bb0a85d5d32edf742d",
+  "file_hash": "6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7",
+  "file_path": "files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7",
+      "content_hash": "c421f568935ae1ce75c81a1fcaeccb035b643118be48d7bb0a85d5d32edf742d",
+      "path": "files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf",
+      "archived_at": "2026-11-13T14:56:32+00:00"
+    }
+  ],
+  "word_count": 10990,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:32+00:00",
+  "last_checked_at": "2026-11-13T15:05:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/making-chatgpt-better-for-clinicians"
+  ],
+  "content_updated_at": "2026-11-13T14:56:32+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:32+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We introduce HealthBench Professional, an evaluation of LLM performance and safety on clinician-relevant\nprofessional tasks, designed to complement HealthBench’s broader evaluation.",
+    "productivity": "Writing and documentation: note generation, summarization, medical coding, patient messaging, and\n  structured documentation.",
+    "life-sciences": "Care consult: reasoning through differentials, management, and treatment."
+  },
+  "classification_input_hash": "aad1b10ff053e524e6ba901cb1053b7d5f7b1ef34fbb1c92ed32777ad319e823"
+}

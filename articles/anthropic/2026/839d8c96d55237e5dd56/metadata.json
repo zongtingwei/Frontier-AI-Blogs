@@ -1,0 +1,57 @@
+{
+  "id": "839d8c96d55237e5dd56",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Modular Pretraining Enables Access Control",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2607.08077",
+  "canonical_url": "https://arxiv.org/pdf/2607.08077",
+  "final_url": "https://arxiv.org/pdf/2607.08077",
+  "aliases": [
+    "https://arxiv.org/pdf/2607.08077"
+  ],
+  "published_at": "2026-07-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/839d8c96d55237e5dd56",
+  "content_hash": "4c20f7e67dab828865b1a985facd67080290a016dfbf52fc8856da1b19c1032b",
+  "file_hash": "959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b",
+  "file_path": "files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b",
+      "content_hash": "4c20f7e67dab828865b1a985facd67080290a016dfbf52fc8856da1b19c1032b",
+      "path": "files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf",
+      "archived_at": "2026-11-13T15:06:56+00:00"
+    }
+  ],
+  "word_count": 20790,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:06:56+00:00",
+  "last_checked_at": "2026-11-13T15:06:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/modular-pretraining"
+  ],
+  "content_updated_at": "2026-11-13T15:06:56+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:06:56+00:00",
+  "tag_evidence": {
+    "llm": "These results show that GRAM enables robust capability removal via architectural separation during training."
+  },
+  "classification_input_hash": "da5cb63a920ff51daf181905213d3c85db973cb2704276ab7fc2d6798bd84a20"
+}

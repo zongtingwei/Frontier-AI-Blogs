@@ -1,0 +1,58 @@
+{
+  "id": "2877bb0a22ceefa5c49c",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2305.04388",
+  "canonical_url": "https://arxiv.org/pdf/2305.04388",
+  "final_url": "https://arxiv.org/pdf/2305.04388",
+  "aliases": [
+    "https://arxiv.org/pdf/2305.04388"
+  ],
+  "published_at": "2023-12-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2023/2877bb0a22ceefa5c49c",
+  "content_hash": "8a81271bb4cf4d28ccbc8d29af9bd4131a9474866d1bc34e40351fc7c9e7a23e",
+  "file_hash": "f68cfafe59e7acef0f03ec0bdcfe34fb64154db8c354e17b0ee11e0c2c4bb708",
+  "file_path": "files/f68cfafe59e7acef0f03ec0bdcfe34fb64154db8c354e17b0ee11e0c2c4bb708.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f68cfafe59e7acef0f03ec0bdcfe34fb64154db8c354e17b0ee11e0c2c4bb708",
+      "content_hash": "8a81271bb4cf4d28ccbc8d29af9bd4131a9474866d1bc34e40351fc7c9e7a23e",
+      "path": "files/f68cfafe59e7acef0f03ec0bdcfe34fb64154db8c354e17b0ee11e0c2c4bb708.pdf",
+      "archived_at": "2026-11-13T15:09:04+00:00"
+    }
+  ],
+  "word_count": 26203,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:04+00:00",
+  "last_checked_at": "2026-11-13T15:09:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/wont-vs-cant",
+    "https://www.anthropic.com/research/reasoning-models-dont-say-think"
+  ],
+  "content_updated_at": "2026-11-13T15:09:04+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:04+00:00",
+  "tag_evidence": {
+    "llm": "Our findings clearly demonstrate that CoT explanations can be plausible yet systematically unfaithful."
+  },
+  "classification_input_hash": "206e411d85a5ca9e3190f92aa1881f62c23418e3ce1907bdecc5227a2222ff95"
+}

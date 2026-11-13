@@ -250,7 +250,9 @@ def extract(html, url):
                              if re.search(r'\.pdf(?:[?#]|$)|(?:arxiv|biorxiv|medrxiv)\.org/|doi\.org/|github\.com/|huggingface\.co/|transformer-circuits\.pub/|alignment\.anthropic\.com/', a['href'])))
     return dict(title=title, published_at=published, date_source=date_source,
                 modified_at=modified, canonical_url=canon, description=meta('description', 'og:description'),
-                author=structured.get('author') or meta('author'), resources=attachments, body=body,
+                author=structured.get('author') or meta('author'), resources=attachments,
+                resource_links=[dict(url=urljoin(url,a['href']),label=a.get_text(' ',strip=True))
+                                for a in soup.select('a[href]') if urljoin(url,a['href']) in attachments], body=body,
                 language=soup.html.get('lang', 'und') if soup.html else 'und')
 
 
@@ -336,7 +338,7 @@ def write_article(rec, body):
 
 def write_coverage(records):
     """Render reader-facing coverage; diagnostics stay in state and run logs."""
-    archived = [r for r in records.values() if r['status'] == 'archived']
+    archived = [r for r in records.values() if r['status'] == 'archived' and r.get('kind') != 'model_report']
     labels = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
     lines = ['# 收录概览', '', f'更新：{now()}', '',
              f'已收录 **{len(archived):,} 篇**官方博客，按公司浏览：', '',
@@ -348,6 +350,8 @@ def write_coverage(records):
     lines += ['', '## 博客索引', '',
               '- [OpenAI 博客索引](../indexes/zh/openai/README.md)',
               '- [Anthropic 博客索引](../indexes/zh/anthropic/README.md)',
+              '- [OpenAI 技术报告与模型卡](../indexes/zh/openai/reports.md)',
+              '- [Anthropic 技术报告与模型卡](../indexes/zh/anthropic/reports.md)',
               '- [更新记录](../digests/README.md)']
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')
@@ -407,7 +411,7 @@ def write_digest_index(records):
 
 def write_year_directories(records):
     """Keep legacy year links as company selectors for the categorized pages."""
-    rows = [r for r in records.values() if r['status'] == 'archived']
+    rows = [r for r in records.values() if r['status'] == 'archived' and r.get('kind') != 'model_report']
     year_of = lambda r: r['published_at'][:4] if r.get('published_at') else 'undated'
     for year in sorted({year_of(r) for r in rows}):
         path = ROOT / 'indexes/by-year' / f'{year}.md'
@@ -540,6 +544,8 @@ def main():
     old_cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
     today = datetime.now(timezone.utc).date().isoformat()
     def due(rec):
+        if rec.get('kind') == 'model_report':
+            return False  # Report files and revisions are handled by model_reports.
         if rec['status'] == 'pending' or rec.get('last_error') or rec.get('needs_recheck') or rec.get('date_needs_recheck'):
             return True
         if args.mode == 'backfill':
@@ -586,7 +592,8 @@ def main():
                 print(f"fetch {count}/{len(queue)}: {event} {rec['url']} {rec.get('last_error') or ''}", flush=True)
                 write_json(ROOT / 'state/catalog.json', records)
     for rec in records.values():
-        write_article(rec, None)
+        if rec.get('kind') != 'model_report':
+            write_article(rec, None)
     write_json(ROOT / 'state/catalog.json', records)
     publish(records, source_states, events, started, args.mode)
 

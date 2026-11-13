@@ -1,0 +1,53 @@
+{
+  "id": "493a035651d970dd6b1c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Concrete Problems in AI Safety",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.06565",
+  "canonical_url": "https://arxiv.org/pdf/1606.06565",
+  "final_url": "https://arxiv.org/pdf/1606.06565",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.06565"
+  ],
+  "published_at": "2016-07-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/493a035651d970dd6b1c",
+  "content_hash": "3b754443f8397eb36deea053120f4869717de49587a9115b652b0dd5153a1d89",
+  "file_hash": "a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e",
+  "file_path": "files/a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e",
+      "content_hash": "3b754443f8397eb36deea053120f4869717de49587a9115b652b0dd5153a1d89",
+      "path": "files/a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e.pdf",
+      "archived_at": "2026-11-13T15:08:10+00:00"
+    }
+  ],
+  "word_count": 17489,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:10+00:00",
+  "last_checked_at": "2026-11-13T15:08:10+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/concrete-ai-safety-problems"
+  ],
+  "content_updated_at": "2026-11-13T15:08:10+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:10+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "ada12dd3364c8a97e95445ca296c32e845e5f280b2c3bca7782fdc267458a677"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "582825d7776d4443b13c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Jukebox: A Generative Model for Music",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2005.00341",
+  "canonical_url": "https://arxiv.org/pdf/2005.00341",
+  "final_url": "https://arxiv.org/pdf/2005.00341",
+  "aliases": [
+    "https://arxiv.org/pdf/2005.00341"
+  ],
+  "published_at": "2020-04-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2020/582825d7776d4443b13c",
+  "content_hash": "c9ba4aabc8a11f4ce0b5099997ea19d6dc1aae5b65bf57c64f9162becb7d4ec6",
+  "file_hash": "278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf",
+  "file_path": "files/278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf",
+      "content_hash": "c9ba4aabc8a11f4ce0b5099997ea19d6dc1aae5b65bf57c64f9162becb7d4ec6",
+      "path": "files/278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf.pdf",
+      "archived_at": "2026-11-13T15:07:29+00:00"
+    }
+  ],
+  "word_count": 13052,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:29+00:00",
+  "last_checked_at": "2026-11-13T15:07:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record"
+  ],
+  "content_updated_at": "2026-11-13T15:07:29+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:29+00:00",
+  "tag_evidence": {
+    "llm": "We first train three separate VQ-VAE models with different temporal resolutions."
+  },
+  "classification_input_hash": "612a74b4da7a8204ae0f70c3b695670b91ad3c6901b463d514aff1e0c22582a2"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "dab49f340a8cc889978a",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
+  "description": null,
+  "url": "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf",
+  "canonical_url": "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf",
+  "final_url": "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf",
+  "aliases": [
+    "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/dab49f340a8cc889978a",
+  "content_hash": "2d68e4ef9d809e4dde7da4716990c68a1c60e4fc9d815105c3d4891fd443097d",
+  "file_hash": "e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea",
+  "file_path": "files/e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea",
+      "content_hash": "2d68e4ef9d809e4dde7da4716990c68a1c60e4fc9d815105c3d4891fd443097d",
+      "path": "files/e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 9214,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Measuring Faithfulness in Chain-of-Thought Reasoning"
+  },
+  "classification_input_hash": "249d8e3a1ee4f729288ffe8e00a1dd52284a7a4d417aca3aef4c7e3d92fb57c3"
+}

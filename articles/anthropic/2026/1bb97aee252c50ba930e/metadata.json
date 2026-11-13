@@ -1,0 +1,63 @@
+{
+  "id": "1bb97aee252c50ba930e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Opus 4.8",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+  "final_url": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf"
+  ],
+  "published_at": "2026-05-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/1bb97aee252c50ba930e",
+  "content_hash": "edf5801dc6bf740119448bdfe2947edcf60bbf43aa98c472e4ea06d3c120681a",
+  "file_hash": "97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a",
+  "file_path": "files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf",
+  "pages": 246,
+  "extraction_quality": {
+    "pages": 246,
+    "low_text_pages": [
+      176
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a",
+      "content_hash": "edf5801dc6bf740119448bdfe2947edcf60bbf43aa98c472e4ea06d3c120681a",
+      "path": "files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf",
+      "archived_at": "2026-11-13T14:59:17+00:00"
+    }
+  ],
+  "word_count": 62534,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:17+00:00",
+  "last_checked_at": "2026-11-13T15:06:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
+  ],
+  "content_updated_at": "2026-11-13T14:59:17+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:17+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This system card reports a range of evaluations of Opus 4.8’s\ncapabilities and its safety-related characteristics and behaviors.",
+    "productivity": "AutomationBench60 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow.",
+    "life-sciences": "Assesses ability to execute bioinformatics workflows spanning areas like targeted and\nlong-read sequence analysis, metagenome assembly, and chromatin profiling."
+  },
+  "classification_input_hash": "5baf1120cb71be6d6d39939de4190e331020355814c9647411734aa59100d69e"
+}

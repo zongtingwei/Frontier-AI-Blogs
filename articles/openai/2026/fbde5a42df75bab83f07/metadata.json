@@ -1,0 +1,57 @@
+{
+  "id": "fbde5a42df75bab83f07",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: Wright–Fisher Selection under Ancient-DNA Error",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/noisy-ancient-dna-selection-time-series.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/noisy-ancient-dna-selection-time-series.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/noisy-ancient-dna-selection-time-series.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/noisy-ancient-dna-selection-time-series.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/fbde5a42df75bab83f07",
+  "content_hash": "fb13770563c4268c6ad591e5f45a77c2680a58be227f066180b1e333a6af45bd",
+  "file_hash": "d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17",
+  "file_path": "files/d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17",
+      "content_hash": "fb13770563c4268c6ad591e5f45a77c2680a58be227f066180b1e333a6af45bd",
+      "path": "files/d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17.pdf",
+      "archived_at": "2026-11-13T15:01:51+00:00"
+    }
+  ],
+  "word_count": 3824,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:51+00:00",
+  "last_checked_at": "2026-11-13T15:07:12+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:01:51+00:00",
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:51+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "life-sciences": "A Wright–Fisher model describes allele-frequency evolution by selection followed by random genetic\ndrift."
+  },
+  "classification_input_hash": "1fd3652a3195f45ddcb19cbe8650192efa22f4a8cb97803e32982df8b4102bb9"
+}

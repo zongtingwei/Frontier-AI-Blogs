@@ -1,0 +1,59 @@
+{
+  "id": "4b5f66e260b25fd8dc94",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Generative Language Modeling for Automated Theorem Proving",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2009.03393",
+  "canonical_url": "https://arxiv.org/pdf/2009.03393",
+  "final_url": "https://arxiv.org/pdf/2009.03393",
+  "aliases": [
+    "https://arxiv.org/pdf/2009.03393"
+  ],
+  "published_at": "2020-09-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2020/4b5f66e260b25fd8dc94",
+  "content_hash": "a99838279eac1db44b9aa9380333bf9ae12c993e4bbea877a3c3e94aacf5e409",
+  "file_hash": "1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46",
+  "file_path": "files/1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46",
+      "content_hash": "a99838279eac1db44b9aa9380333bf9ae12c993e4bbea877a3c3e94aacf5e409",
+      "path": "files/1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46.pdf",
+      "archived_at": "2026-11-13T15:07:40+00:00"
+    }
+  ],
+  "word_count": 10412,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:40+00:00",
+  "last_checked_at": "2026-11-13T15:07:40+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/generative-language-modeling-for-automated-theorem-proving"
+  ],
+  "content_updated_at": "2026-11-13T15:07:40+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:40+00:00",
+  "tag_evidence": {
+    "llm": "We use decoder-only Transformers similar to GPT-2 [20] and GPT-3 [21].",
+    "productivity": "We used it to formalize more than 200 theorems and exercises."
+  },
+  "classification_input_hash": "3c47717ebfffa89332e606541414ff4b1f3954ace02fa1251ffb45c2ab8e92d2"
+}

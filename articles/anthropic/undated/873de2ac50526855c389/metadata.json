@@ -1,0 +1,62 @@
+{
+  "id": "873de2ac50526855c389",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Threat Intelligence Report: August 2025",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+  "final_url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/873de2ac50526855c389",
+  "content_hash": "94f17efefba5096bfd951d7e284be938a547504bf7f03ba2cd18c5ca07718a69",
+  "file_hash": "475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73",
+  "file_path": "files/475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73",
+      "content_hash": "94f17efefba5096bfd951d7e284be938a547504bf7f03ba2cd18c5ca07718a69",
+      "path": "files/475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73.pdf",
+      "archived_at": "2026-11-13T14:58:46+00:00"
+    }
+  ],
+  "word_count": 6774,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:46+00:00",
+  "last_checked_at": "2026-11-13T15:06:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+    "https://www.anthropic.com/research/building-ai-cyber-defenders",
+    "https://www.anthropic.com/research/smart-contracts",
+    "https://www.anthropic.com/threat-intelligence-report-september-2026"
+  ],
+  "content_updated_at": "2026-11-13T14:58:46+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:46+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We identified and investigated a sophisticated Chinese threat actor who systematically leveraged Claude to enhance\ncyber operations targeting Vietnamese critical infrastructure.",
+    "productivity": "Rely on AI to craft professional emails and messages"
+  },
+  "classification_input_hash": "eb33015b71f938354cbea52143372c731aaca2dac1d573cb0461139b87b1aa15"
+}

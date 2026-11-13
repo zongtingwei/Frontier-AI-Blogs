@@ -1,0 +1,57 @@
+{
+  "id": "0294688d48baf8e6ff81",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2603.15714",
+  "canonical_url": "https://arxiv.org/pdf/2603.15714",
+  "final_url": "https://arxiv.org/pdf/2603.15714",
+  "aliases": [
+    "https://arxiv.org/pdf/2603.15714"
+  ],
+  "published_at": "2026-03-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/0294688d48baf8e6ff81",
+  "content_hash": "b73332590af7c2b439ed0d4692f4b3c672a3d75a4093f7c5a6665b67cf07dda3",
+  "file_hash": "98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d",
+  "file_path": "files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf",
+  "pages": 38,
+  "extraction_quality": {
+    "pages": 38,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d",
+      "content_hash": "b73332590af7c2b439ed0d4692f4b3c672a3d75a4093f7c5a6665b67cf07dda3",
+      "path": "files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 14845,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/unlocking-self-improvement-gpt-red"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We presented the first large-scale benchmark for indirect prompt injection spanning tool use, coding,"
+  },
+  "classification_input_hash": "3e4d75cafb54e4f8de66d33eccc989c7170bac34e2384eac1123b0bc5b1a9141"
+}

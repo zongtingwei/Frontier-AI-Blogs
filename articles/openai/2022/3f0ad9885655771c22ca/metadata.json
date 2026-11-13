@@ -1,0 +1,57 @@
+{
+  "id": "3f0ad9885655771c22ca",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "WebGPT: Browser-assisted question-answering with human feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2112.09332",
+  "canonical_url": "https://arxiv.org/pdf/2112.09332",
+  "final_url": "https://arxiv.org/pdf/2112.09332",
+  "aliases": [
+    "https://arxiv.org/pdf/2112.09332"
+  ],
+  "published_at": "2022-06-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/3f0ad9885655771c22ca",
+  "content_hash": "0f913111865c13a56b7289358d95bdbfb85662ba6f04138b78e31038633155b2",
+  "file_hash": "acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb",
+  "file_path": "files/acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb",
+      "content_hash": "0f913111865c13a56b7289358d95bdbfb85662ba6f04138b78e31038633155b2",
+      "path": "files/acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 15332,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/measuring-goodharts-law"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "fine-tuned models from the GPT-3 model family, focusing on the 760M, 13B and 175B model sizes."
+  },
+  "classification_input_hash": "eb9df9882e9b2d4b9f59674d85fe8feb962233026026e3d694768a7c936c8aa3"
+}

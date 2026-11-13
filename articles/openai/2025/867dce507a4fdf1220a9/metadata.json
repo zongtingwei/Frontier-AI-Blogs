@@ -1,0 +1,65 @@
+{
+  "id": "867dce507a4fdf1220a9",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5 System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/gpt-5-system-card.pdf",
+  "canonical_url": "https://cdn.openai.com/gpt-5-system-card.pdf",
+  "final_url": "https://cdn.openai.com/gpt-5-system-card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/gpt-5-system-card.pdf"
+  ],
+  "published_at": "2025-08-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/867dce507a4fdf1220a9",
+  "content_hash": "4a04e4944224917c3099c99d51f37ee9d91c2052bada6fbd467168940ee9140a",
+  "file_hash": "f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459",
+  "file_path": "files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf",
+  "pages": 60,
+  "extraction_quality": {
+    "pages": 60,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459",
+      "content_hash": "4a04e4944224917c3099c99d51f37ee9d91c2052bada6fbd467168940ee9140a",
+      "path": "files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf",
+      "archived_at": "2026-11-13T14:57:22+00:00"
+    }
+  ],
+  "word_count": 20881,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:22+00:00",
+  "last_checked_at": "2026-11-13T15:05:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+    "https://openai.com/index/openai-anthropic-safety-evaluation",
+    "https://openai.com/index/strengthening-cyber-resilience",
+    "https://openai.com/index/why-language-models-hallucinate",
+    "https://www.anthropic.com/news/claude-haiku-4-5",
+    "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+  ],
+  "content_updated_at": "2026-11-13T14:57:22+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:22+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "For GPT-5, we post-trained our models to reduce sycophancy.",
+    "life-sciences": "As part of our preparedness process, we performed careful end-to-end testing of our biological\nsafeguards."
+  },
+  "classification_input_hash": "697c321ead120e16e9a4c0b8cce0a1e5aacf1a4e008618ad0a9cae8c5e71d6da"
+}

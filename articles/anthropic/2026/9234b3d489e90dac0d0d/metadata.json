@@ -1,0 +1,59 @@
+{
+  "id": "9234b3d489e90dac0d0d",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf"
+  ],
+  "published_at": "2026-10-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/9234b3d489e90dac0d0d",
+  "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
+  "file_hash": "5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a",
+  "file_path": "files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a",
+      "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
+      "path": "files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf",
+      "archived_at": "2026-11-13T14:59:49+00:00"
+    }
+  ],
+  "word_count": 2200,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:49+00:00",
+  "last_checked_at": "2026-11-13T15:06:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/formal-verification"
+  ],
+  "content_updated_at": "2026-11-13T14:59:49+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:49+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "agents are capable of synthesizing short specifications for more complex programs.",
+    "productivity": "We asked Claude to develop an interpreter for a realistic fragment of Python in safe Rust,"
+  },
+  "classification_input_hash": "708a2d14216c29c299869f82d43c25e2d78e71b137c1102641eb67cae44f8df1"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "b395dc8519650ff22afd",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Using a GPT-5-driven autonomous lab to optimize the cost and titer of cell-free protein synthesis",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
+  "final_url": "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/b395dc8519650ff22afd",
+  "content_hash": "0ed1827c3da7028c322df0686e57060d5038f93827d8af46bb8b5b3a1010942f",
+  "file_hash": "af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0",
+  "file_path": "files/af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0",
+      "content_hash": "0ed1827c3da7028c322df0686e57060d5038f93827d8af46bb8b5b3a1010942f",
+      "path": "files/af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0.pdf",
+      "archived_at": "2026-11-13T14:57:07+00:00"
+    }
+  ],
+  "word_count": 8651,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:07+00:00",
+  "last_checked_at": "2026-11-13T15:05:48+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost"
+  ],
+  "content_updated_at": "2026-11-13T14:57:07+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:07+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We used a Pydantic model to ﬁlter GPT-5-designed experiments for scientiﬁc validity",
+    "productivity": "Iterative\nexperimental design, experiment execution, data capture and analysis, data interpretation, and\nnew hypothesis generation were all handled by the LLM-driven autonomous lab.",
+    "life-sciences": "the simultaneous cost- and titer-optimization of cell-free protein synthesis."
+  },
+  "classification_input_hash": "bbebdd10c8789a9990d66e1a1dcb680311a1258246001cc8c5d8a9ddc5c317fd"
+}

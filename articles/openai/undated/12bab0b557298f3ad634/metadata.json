@@ -1,0 +1,53 @@
+{
+  "id": "12bab0b557298f3ad634",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "TEMPO Improves Generality and Decreases Oxidative Deboronation in Chan–Lam Couplings of Primary Sulfonamides",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf",
+  "final_url": "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/12bab0b557298f3ad634",
+  "content_hash": "7dd7c04254e8f0b22815d3b970f1b525df84cf1e36b4cc39ba83d554b0a8aefb",
+  "file_hash": "d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537",
+  "file_path": "files/d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537",
+      "content_hash": "7dd7c04254e8f0b22815d3b970f1b525df84cf1e36b4cc39ba83d554b0a8aefb",
+      "path": "files/d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537.pdf",
+      "archived_at": "2026-11-13T14:58:19+00:00"
+    }
+  ],
+  "word_count": 5797,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:19+00:00",
+  "last_checked_at": "2026-11-13T15:06:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ai-chemist-improves-reaction"
+  ],
+  "content_updated_at": "2026-11-13T14:58:19+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:19+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "f3416c64e54547395d742ce7dee5ddf4177376edf517306dc312cb8c0d05bd03"
+}

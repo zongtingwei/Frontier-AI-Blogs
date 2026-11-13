@@ -1,0 +1,53 @@
+{
+  "id": "46490f478447a99f8aad",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Overcoming Exploration in Reinforcement Learning with Demonstrations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1709.10089",
+  "canonical_url": "https://arxiv.org/pdf/1709.10089",
+  "final_url": "https://arxiv.org/pdf/1709.10089",
+  "aliases": [
+    "https://arxiv.org/pdf/1709.10089"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/46490f478447a99f8aad",
+  "content_hash": "c847b1e998bb7440bb7859d50f2333a9d36fe043f76d5cc2e08961f3820f2142",
+  "file_hash": "d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1",
+  "file_path": "files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1",
+      "content_hash": "c847b1e998bb7440bb7859d50f2333a9d36fe043f76d5cc2e08961f3820f2142",
+      "path": "files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf",
+      "archived_at": "2026-11-13T14:55:29+00:00"
+    }
+  ],
+  "word_count": 7059,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:29+00:00",
+  "last_checked_at": "2026-11-13T15:05:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration"
+  ],
+  "content_updated_at": "2026-11-13T14:55:29+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:29+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "038e53dd4d31f2d50ef12ef343fdbd7d4c5ee1f780209438827a9c23b0329f0a"
+}

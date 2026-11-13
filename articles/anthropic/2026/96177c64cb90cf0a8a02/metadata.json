@@ -1,0 +1,57 @@
+{
+  "id": "96177c64cb90cf0a8a02",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Constitutional Classifiers++: Efficient Production-Grade Defenses Against Universal Jailbreaks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2601.04603",
+  "canonical_url": "https://arxiv.org/pdf/2601.04603",
+  "final_url": "https://arxiv.org/pdf/2601.04603",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.04603"
+  ],
+  "published_at": "2026-01-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/96177c64cb90cf0a8a02",
+  "content_hash": "e570592334b60eaae92f388aeee382e5dade98fa4aa32283125b63b678dc772c",
+  "file_hash": "ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5",
+  "file_path": "files/ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5",
+      "content_hash": "e570592334b60eaae92f388aeee382e5dade98fa4aa32283125b63b678dc772c",
+      "path": "files/ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5.pdf",
+      "archived_at": "2026-11-13T15:00:05+00:00"
+    }
+  ],
+  "word_count": 9666,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:05+00:00",
+  "last_checked_at": "2026-11-13T15:06:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/next-generation-constitutional-classifiers"
+  ],
+  "content_updated_at": "2026-11-13T15:00:05+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:05+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We now outline our approach for training linear probes to detect harmful content in language model\noutputs, examining key design choices that enable real-time detection during streaming."
+  },
+  "classification_input_hash": "a358e0452e23d5f03deb00b3425b49a549900238f58537b6a77f50d9428fd1f6"
+}

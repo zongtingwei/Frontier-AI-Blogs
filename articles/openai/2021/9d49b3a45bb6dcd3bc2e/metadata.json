@@ -1,0 +1,57 @@
+{
+  "id": "9d49b3a45bb6dcd3bc2e",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Adversarial Training Methods for Semi-Supervised Text Classification",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1605.07725",
+  "canonical_url": "https://arxiv.org/pdf/1605.07725",
+  "final_url": "https://arxiv.org/pdf/1605.07725",
+  "aliases": [
+    "https://arxiv.org/pdf/1605.07725"
+  ],
+  "published_at": "2021-11-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2021/9d49b3a45bb6dcd3bc2e",
+  "content_hash": "ee98e447fe06727618ecb4c877c276cf0fa352392e66bed62ebe6f56031c78e9",
+  "file_hash": "8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7",
+  "file_path": "files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7",
+      "content_hash": "ee98e447fe06727618ecb4c877c276cf0fa352392e66bed62ebe6f56031c78e9",
+      "path": "files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6077,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We show that our approach with neural language model unsupervised pretraining as proposed"
+  },
+  "classification_input_hash": "aeb93e1ae9954912a43a39d3ae660471b8ac0ed16896928577f8e8d92f9a70bf"
+}

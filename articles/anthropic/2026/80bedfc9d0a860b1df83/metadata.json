@@ -1,0 +1,57 @@
+{
+  "id": "80bedfc9d0a860b1df83",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Turn-Averaged SAEs for Feature Discovery and Long-Context Attribution",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2606.28548",
+  "canonical_url": "https://arxiv.org/pdf/2606.28548",
+  "final_url": "https://arxiv.org/pdf/2606.28548",
+  "aliases": [
+    "https://arxiv.org/pdf/2606.28548"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/80bedfc9d0a860b1df83",
+  "content_hash": "a5ffd92bc98a9d9d0e5ec6acc22406364510ff04d70cf1dc868e11bc2b6f1d79",
+  "file_hash": "a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb",
+  "file_path": "files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb",
+      "content_hash": "a5ffd92bc98a9d9d0e5ec6acc22406364510ff04d70cf1dc868e11bc2b6f1d79",
+      "path": "files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf",
+      "archived_at": "2026-11-13T15:01:29+00:00"
+    }
+  ],
+  "word_count": 12277,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:29+00:00",
+  "last_checked_at": "2026-11-13T15:06:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://transformer-circuits.pub/2026/june-update/index.html"
+  ],
+  "content_updated_at": "2026-11-13T15:01:29+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:29+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Sparse autoencoders decompose model activations into sparse, interpretable features"
+  },
+  "classification_input_hash": "64c827534ff5b95bb6567eab9a9e6d057f197f06583961c666f75177c732e12c"
+}

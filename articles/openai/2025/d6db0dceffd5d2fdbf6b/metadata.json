@@ -1,0 +1,59 @@
+{
+  "id": "d6db0dceffd5d2fdbf6b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.04374",
+  "canonical_url": "https://arxiv.org/pdf/2510.04374",
+  "final_url": "https://arxiv.org/pdf/2510.04374",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.04374"
+  ],
+  "published_at": "2025-10-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/d6db0dceffd5d2fdbf6b",
+  "content_hash": "4e229f001241c6a593bf36dc21ba1f7e354642a4aeaf3fef20c66cee812b293c",
+  "file_hash": "a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec",
+  "file_path": "files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec",
+      "content_hash": "4e229f001241c6a593bf36dc21ba1f7e354642a4aeaf3fef20c66cee812b293c",
+      "path": "files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 11856,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gdpval"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We were also interested in measuring how easily we could improve model capabilities with prompts.",
+    "productivity": "Here, an expert human samples from a model, reviews outputs, and\nif unsatisfactory, resamples and repeats."
+  },
+  "classification_input_hash": "fd069bd7e88b4605b73da1b9131ddf627ccfa31fe434ee58b3d1b78227f835f3"
+}

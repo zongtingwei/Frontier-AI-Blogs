@@ -1,0 +1,57 @@
+{
+  "id": "61c18e15a92395ca52e6",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Appendix to “Measuring AI agent autonomy in practice”",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf"
+  ],
+  "published_at": "2026-02-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/61c18e15a92395ca52e6",
+  "content_hash": "326d5610eaafff06d46a38d91ca4335da1e34ccf6da106734bb071b6955064ec",
+  "file_hash": "ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6",
+  "file_path": "files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6",
+      "content_hash": "326d5610eaafff06d46a38d91ca4335da1e34ccf6da106734bb071b6955064ec",
+      "path": "files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf",
+      "archived_at": "2026-11-13T15:00:00+00:00"
+    }
+  ],
+  "word_count": 7533,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:00+00:00",
+  "last_checked_at": "2026-11-13T15:06:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/measuring-agent-autonomy"
+  ],
+  "content_updated_at": "2026-11-13T15:00:00+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:00+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We manually reviewed 1,400 classifications across 200 distinct tool calls as part of a\nlightweight validation exercise."
+  },
+  "classification_input_hash": "f2260474e742e67d571483e0b0bd764fc2f40ea3338757733ceaae4d51520d16"
+}

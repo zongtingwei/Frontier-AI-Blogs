@@ -1,0 +1,70 @@
+{
+  "id": "5601969223f742e3d0aa",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Disrupting malicious uses of our models: an update",
+  "description": null,
+  "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+  "canonical_url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+  "final_url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+  "aliases": [
+    "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf"
+  ],
+  "published_at": "2025-02-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/5601969223f742e3d0aa",
+  "content_hash": "8bd393216b12097cd0769b877e91e27514f6bcbd52018b813700a088dda1f7f5",
+  "file_hash": "c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923",
+  "file_path": "files/c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923",
+      "content_hash": "8bd393216b12097cd0769b877e91e27514f6bcbd52018b813700a088dda1f7f5",
+      "path": "files/c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923.pdf",
+      "archived_at": "2026-11-13T14:55:26+00:00"
+    }
+  ],
+  "word_count": 8240,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:26+00:00",
+  "last_checked_at": "2026-11-13T15:05:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
+    "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
+    "https://openai.com/index/updating-our-preparedness-framework"
+  ],
+  "content_updated_at": "2026-11-13T14:55:26+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:26+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The actors used our models for coding assistance and debugging, along with researching\nsecurity-related open-source code."
+  },
+  "classification_input_hash": "cad9668c1c70d8b398301214b7e54756ac446ebf03c5d240e96a8e7d21030d2a"
+}

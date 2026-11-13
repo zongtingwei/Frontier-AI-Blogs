@@ -1,0 +1,57 @@
+{
+  "id": "04d3e4365cdae5e00dbf",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Generative Language Models and Automated Influence Operations: Emerging Threats and Potential Mitigations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2301.04246",
+  "canonical_url": "https://arxiv.org/pdf/2301.04246",
+  "final_url": "https://arxiv.org/pdf/2301.04246",
+  "aliases": [
+    "https://arxiv.org/pdf/2301.04246"
+  ],
+  "published_at": "2023-01-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/04d3e4365cdae5e00dbf",
+  "content_hash": "2812c9f483218671b3d8611ce62083cc119488b44dfceaa488906b336bcd84e6",
+  "file_hash": "5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3",
+  "file_path": "files/5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3.pdf",
+  "pages": 84,
+  "extraction_quality": {
+    "pages": 84,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3",
+      "content_hash": "2812c9f483218671b3d8611ce62083cc119488b44dfceaa488906b336bcd84e6",
+      "path": "files/5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3.pdf",
+      "archived_at": "2026-11-13T15:07:52+00:00"
+    }
+  ],
+  "word_count": 40946,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:52+00:00",
+  "last_checked_at": "2026-11-13T15:07:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/forecasting-misuse"
+  ],
+  "content_updated_at": "2026-11-13T15:07:52+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:52+00:00",
+  "tag_evidence": {
+    "llm": "Detecting AI-generated outputs of language models is currently a hard problem that is only getting\nharder as models improve."
+  },
+  "classification_input_hash": "24aef1b2ff91fae321db47ce093b06e4ecad9454948192d1ee90c105bad670bd"
+}

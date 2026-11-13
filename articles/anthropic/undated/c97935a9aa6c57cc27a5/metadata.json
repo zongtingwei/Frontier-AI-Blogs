@@ -1,0 +1,59 @@
+{
+  "id": "c97935a9aa6c57cc27a5",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Appendix to Enabling Independent Research on How People Use Claude",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/c97935a9aa6c57cc27a5",
+  "content_hash": "3c13a375956cbf6e8f2ca28d4e96839ce11708e1bb66de91e536ee4b2df7e5be",
+  "file_hash": "80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9",
+  "file_path": "files/80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9",
+      "content_hash": "3c13a375956cbf6e8f2ca28d4e96839ce11708e1bb66de91e536ee4b2df7e5be",
+      "path": "files/80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9.pdf",
+      "archived_at": "2026-11-13T14:59:43+00:00"
+    }
+  ],
+  "word_count": 4171,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:43+00:00",
+  "last_checked_at": "2026-11-13T15:22:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/enabling-independent-research"
+  ],
+  "content_updated_at": "2026-11-13T14:59:43+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:43+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In brief: Anthropic Insights works by having Claude read a sample of conversations and\nanswer a fixed set of researcher-written questions about each one",
+    "productivity": "For understanding prevalence, we recommend using\ncategorical classifiers, then using open-ended clusters to get qualitative insight into what\ncomprises each category."
+  },
+  "classification_input_hash": "03911567b7b666b93ddf82790ed167acf2a4ad603f6e576fa7a07f093efb79d9"
+}

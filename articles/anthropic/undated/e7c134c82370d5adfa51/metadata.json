@@ -1,0 +1,59 @@
+{
+  "id": "e7c134c82370d5adfa51",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Formalizing Fermat's Last Theorem in Lean: A timeline and selected excerpts from Claude's reasoning",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+  "final_url": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/e7c134c82370d5adfa51",
+  "content_hash": "c75d18cb0fcc3d35d48873e745c3cece03491b52b1168015298dd2421157f4be",
+  "file_hash": "0e469ae87a0318cef9aa9fc653aabaeead0d5ebd3e31f3f1fa9b077be746a118",
+  "file_path": "files/0e469ae87a0318cef9aa9fc653aabaeead0d5ebd3e31f3f1fa9b077be746a118.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0e469ae87a0318cef9aa9fc653aabaeead0d5ebd3e31f3f1fa9b077be746a118",
+      "content_hash": "c75d18cb0fcc3d35d48873e745c3cece03491b52b1168015298dd2421157f4be",
+      "path": "files/0e469ae87a0318cef9aa9fc653aabaeead0d5ebd3e31f3f1fa9b077be746a118.pdf",
+      "archived_at": "2026-11-13T14:59:46+00:00"
+    }
+  ],
+  "word_count": 10255,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:46+00:00",
+  "last_checked_at": "2026-11-13T15:06:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+  ],
+  "content_updated_at": "2026-11-13T14:59:46+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:46+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "A team of Claude agents working in parallel wrote the statements, checked one another’s\nstatements, and proved them.",
+    "productivity": "The morning after the final\ncard closed, the team recompiled all 29,511 cards from source outside the platform, and the next\nday built the whole tree as a single Lean project."
+  },
+  "classification_input_hash": "5fc69ed33535c713979bc14db791e90f342991c6065ed5359fc55ba35b738a4e"
+}

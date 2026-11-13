@@ -1,0 +1,57 @@
+{
+  "id": "de2a57effa579ed50111",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Why Language Models Hallucinate",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2509.04664",
+  "canonical_url": "https://arxiv.org/pdf/2509.04664",
+  "final_url": "https://arxiv.org/pdf/2509.04664",
+  "aliases": [
+    "https://arxiv.org/pdf/2509.04664"
+  ],
+  "published_at": "2025-09-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/de2a57effa579ed50111",
+  "content_hash": "f11c245f7d0357b9b1571172fe58fd6b0917adb3e5377f50b19e0c7b0fe01ccc",
+  "file_hash": "b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950",
+  "file_path": "files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf",
+  "pages": 36,
+  "extraction_quality": {
+    "pages": 36,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950",
+      "content_hash": "f11c245f7d0357b9b1571172fe58fd6b0917adb3e5377f50b19e0c7b0fe01ccc",
+      "path": "files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf",
+      "archived_at": "2026-11-13T14:57:23+00:00"
+    }
+  ],
+  "word_count": 16184,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:23+00:00",
+  "last_checked_at": "2026-11-13T15:05:50+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/why-language-models-hallucinate"
+  ],
+  "content_updated_at": "2026-11-13T14:57:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:23+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This paper demystifies hallucinations in modern language models, from their origin during pretraining\nto their persistence through post-training."
+  },
+  "classification_input_hash": "a63c32dc129f926752f6923db6ea9695e8e7f8b13fe4f2fc416a5fc7344db936"
+}

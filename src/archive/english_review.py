@@ -6,6 +6,7 @@ from pathlib import Path
 import threading
 
 import requests
+from archive.cli_json import post as model_post
 import yaml
 
 from archive import english_summaries as summaries
@@ -65,12 +66,12 @@ def review_batch(batch, key, model, root=ROOT, provider='kimi', stop=None):
             if cache.exists():
                 data = read_json(cache, {})
             else:
-                response = requests.post(summaries.ENDPOINTS[provider] + '/chat/completions',
+                response = model_post(summaries.ENDPOINTS[provider] + '/chat/completions',
                     headers={'Authorization': 'Bearer ' + key},
                     json=dict(model=model, messages=[dict(role='system', content=PROMPT),
                         dict(role='user', content=json.dumps(inputs, ensure_ascii=False))],
                         response_format={'type':'json_object'}, reasoning_effort='low', max_tokens=12000),
-                    timeout=(15, 240))
+                    timeout=(15, 240), allow_cli=any(r.get('kind') == 'model_report' for r in batch), root=root)
                 if response.status_code != 200:
                     if response.status_code == 429 and stop is not None:
                         message = response.text.lower()
@@ -81,6 +82,7 @@ def review_batch(batch, key, model, root=ROOT, provider='kimi', stop=None):
                 if choice.get('finish_reason') != 'stop':
                     raise ValueError('Incomplete review output')
                 data = json.loads(choice['message']['content'])
+                data['_review_model'] = getattr(response, 'provider_model', model)
             results = data['reviews']
             ids = [r.get('article_id') for r in results]
             if len(ids) != len(expected) or set(ids) != set(expected):
@@ -94,7 +96,7 @@ def review_batch(batch, key, model, root=ROOT, provider='kimi', stop=None):
             source = {i['article_id']:i for i in inputs}
             for result in results:
                 if result['faithful']:
-                    mark_review(expected[result['article_id']], source[result['article_id']], model, root)
+                    mark_review(expected[result['article_id']], source[result['article_id']], data.get('_review_model', model), root)
             return dict(checked=len(batch), passed=sum(r['faithful'] for r in results),
                         flagged=[r for r in results if not r['faithful']], batch=cache_key)
         except requests.RequestException as exc:
@@ -123,8 +125,9 @@ def repair(rec, issues, key, model, root=ROOT, provider='kimi'):
                 dict(role='user', content=json.dumps(dict(articles=[prepared],
                      corrections_required=issues), ensure_ascii=False))],
                 response_format={'type':'json_object'}, reasoning_effort='low', max_tokens=8000)
-            response = requests.post(summaries.ENDPOINTS[provider] + '/chat/completions',
-                headers={'Authorization':'Bearer '+key}, json=payload, timeout=(15,240))
+            response = model_post(summaries.ENDPOINTS[provider] + '/chat/completions',
+                headers={'Authorization':'Bearer '+key}, json=payload, timeout=(15,240),
+                allow_cli=rec.get('kind') == 'model_report', root=root)
             if response.status_code != 200:
                 raise ValueError(f'API HTTP {response.status_code}')
             choice = response.json()['choices'][0]
@@ -133,7 +136,7 @@ def repair(rec, issues, key, model, root=ROOT, provider='kimi'):
             items = json.loads(choice['message']['content'])['summaries']
             if len(items) != 1 or summaries.validate(items[0], rec):
                 raise ValueError('Invalid repaired summary')
-            summaries.save(items[0], rec, prepared, model, root)
+            summaries.save(items[0], rec, prepared, getattr(response, 'provider_model', model), root)
             result = review_batch([rec], key, model, root, provider)
             if result.get('passed') == 1:
                 return dict(article_id=rec['id'], repaired=True)

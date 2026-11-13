@@ -1,0 +1,157 @@
+import hashlib
+import io
+import json
+
+import pytest
+from pypdf import PdfWriter
+
+from archive import model_reports as m
+from archive.pipeline import write_json
+
+
+def test_hub_discovery_includes_items_hidden_by_view_more():
+    items = [[0, {'title':[0,f'Model {i} System Card'], 'href':[0,f'/model-{i}'],
+                  'published':[0,True], 'date':[0,'2026-11-12']}] for i in range(32)]
+    props = json.dumps({'items':[1,items]}).replace('"','&quot;')
+    html = f'<a href="/model-0">Visible item</a><astro-island props="{props}"></astro-island>'
+    rows = m.hub_items('openai',html)
+    assert len(rows) == 32
+    assert rows[-1]['url'] == 'https://deploymentsafety.openai.com/model-31'
+
+
+def test_anthropic_hub_preserves_month_precision_and_redirect_url():
+    html = '<div class="test_row"><div>Claude Example</div><div>November 2026</div><div><a href="https://anthropic.com/example-system-card">Read system card</a></div></div>'
+    row = m.hub_items('anthropic',html)[0]
+    assert row['published_at'] is None
+    assert row['publication_label'] == 'November 2026'
+    assert row['url'] == 'https://www.anthropic.com/example-system-card'
+    with pytest.raises(ValueError,match='Empty'):
+        m.hub_items('openai','<html>Site changed</html>')
+
+
+def test_pdf_validator_rejects_html_and_image_only_documents():
+    with pytest.raises(ValueError,match='not a PDF'):
+        m.extract_pdf(b'<html>Access denied</html>')
+    writer=PdfWriter();writer.add_blank_page(width=300,height=400)
+    output=io.BytesIO();writer.write(output)
+    with pytest.raises(ValueError,match='incomplete'):
+        m.extract_pdf(output.getvalue())
+
+
+def seed_cache(root,entry,data,body):
+    folder=root/'.cache/model-reports'/entry['id'];folder.mkdir(parents=True,exist_ok=True)
+    (folder/'original.pdf').write_bytes(data)
+    (folder/'body.md').write_text(body)
+    return dict(title='Example System Card',published_at='2026-11-12',format='pdf',
+                final_url='https://cdn.openai.com/example.pdf',file_hash=m.sha(data),content_hash=m.sha(body),pages=1)
+
+
+def test_mirrors_deduplicate_and_revised_url_preserves_original_pdf(tmp_path):
+    records={}
+    e=dict(id='first',url='https://openai.com/example',publisher='openai',first_seen_at='2026-11-12',
+           discovered_via=['https://deploymentsafety.openai.com/'],trusted_report=True)
+    d=dict(include=True,kind='system_card',title='Example System Card',published_at='2026-11-12')
+    f=seed_cache(tmp_path,e,b'%PDF-original','Initial complete report')
+    assert m.persist(e,f,d,records,tmp_path)=='new'
+    mirror=dict(e,id='mirror',url='https://cdn.openai.com/mirror.pdf')
+    f2=seed_cache(tmp_path,mirror,b'%PDF-original','Different extractor whitespace')
+    assert m.persist(mirror,f2,d,records,tmp_path)=='unchanged'
+    assert len(records)==1
+    assert records['first']['content_hash']==m.sha('Initial complete report')
+    original=tmp_path/records['first']['path']/records['first']['file_path']
+    f3=seed_cache(tmp_path,e,b'%PDF-revised','Revised complete report')
+    assert m.persist(e,f3,d,records,tmp_path)=='updated'
+    assert original.read_bytes()==b'%PDF-original'
+    assert len(records['first']['revisions'])==2
+    assert records['first']['classification_method']=='pending_semantic_review'
+
+
+def test_report_file_hash_is_verified_before_publication(tmp_path,monkeypatch):
+    from archive import validate
+    e=dict(id='a',url='https://cdn.openai.com/a.pdf',publisher='openai',first_seen_at='2026-11-12',discovered_via=[])
+    f=seed_cache(tmp_path,e,b'%PDF-original','Complete report body')
+    records={};m.persist(e,f,dict(title='Report',kind='technical_report',published_at=None),records,tmp_path)
+    write_json(tmp_path/'state/catalog.json',records)
+    monkeypatch.setattr(validate,'ROOT',tmp_path)
+    validate.main()
+    (tmp_path/records['a']['path']/records['a']['file_path']).write_bytes(b'corrupted')
+    with pytest.raises(AssertionError,match='PDF hash'):
+        validate.main()
+
+
+def test_reports_have_separate_bilingual_entries_and_file_links(tmp_path):
+    e=dict(id='a',url='https://cdn.openai.com/a.pdf',publisher='openai',first_seen_at='2026-11-12',discovered_via=[])
+    f=seed_cache(tmp_path,e,b'%PDF-original','Complete report body')
+    records={};m.persist(e,f,dict(title='Report',kind='technical_report',published_at=None),records,tmp_path)
+    m.render(records,tmp_path)
+    for lang in ('zh','en'):
+        text=(tmp_path/f'indexes/{lang}/openai/reports.md').read_text()
+        assert records['a']['file_path'] in text
+        assert 'original.md' in text
+        assert '../' in text
+
+
+def test_cli_fallback_receives_public_payload_not_api_credentials(monkeypatch,tmp_path):
+    from archive import cli_json
+    class Restricted:
+        status_code=400
+    monkeypatch.setattr(cli_json.requests,'post',lambda *a,**k:Restricted())
+    received=[]
+    def complete(prompt,payload,root):
+        received.append((prompt,payload,root))
+        return {'faithful':True,'issues':[]}
+    monkeypatch.setattr(cli_json,'complete',complete)
+    response=cli_json.post('https://api.example.test',headers={'Authorization':'Bearer secret-token'},
+        json={'messages':[{'role':'system','content':'Review source.'},{'role':'user','content':'{"original":"Public report"}'}]},
+        timeout=10,allow_cli=True,root=tmp_path)
+    assert response.status_code==200
+    assert received==[('Review source.',{'original':'Public report'},tmp_path)]
+    assert 'secret-token' not in str(received)
+
+
+def test_cached_pdf_text_normalizes_platform_newlines_before_hashing(tmp_path):
+    entry=dict(id='newlines',url='https://cdn.openai.com/report.pdf',publisher='openai',
+               first_seen_at='2026-11-13',discovered_via=[])
+    fetched=seed_cache(tmp_path,entry,b'%PDF-original','Page one\r\nPage two\rPage three')
+    records={}
+    m.persist(entry,fetched,dict(title='Report',kind='technical_report',published_at=None),records,tmp_path)
+    rec=records['newlines']
+    body=(tmp_path/rec['path']/'original.md').read_text().split('\n\n',2)[2].removesuffix('\n')
+    assert rec['content_hash']==m.sha(body)
+    assert rec['revisions'][0]['content_hash']==m.sha(body)
+
+
+def test_cross_company_citation_cannot_change_report_publisher(tmp_path):
+    entry=dict(id='openai',url='https://deploymentsafety.openai.com/example',publisher='openai',
+               first_seen_at='2026-11-13',discovered_via=[],trusted_report=True)
+    fetched=seed_cache(tmp_path,entry,b'%PDF-original','Report text')
+    decision=dict(title='OpenAI report',kind='system_card',published_at=None)
+    records={};m.persist(entry,fetched,decision,records,tmp_path)
+    mirror=dict(entry,id='anthropic-citation',publisher='anthropic',trusted_report=False)
+    mirror_fetched=seed_cache(tmp_path,mirror,b'%PDF-original','Report text')
+    m.persist(mirror,mirror_fetched,decision,records,tmp_path)
+    assert len(records)==1
+    assert records['openai']['publisher']=='openai'
+    assert m.report_publisher(dict(publisher='anthropic'),dict(final_url='https://cdn.openai.com/paper.pdf'))=='openai'
+
+
+def test_restricted_input_is_never_routed_to_another_model(monkeypatch):
+    from archive import cli_json
+    class Restricted:
+        status_code=400
+        text='1301: unsafe or sensitive content'
+    monkeypatch.setattr(cli_json.requests,'post',lambda *a,**k:Restricted())
+    def forbidden(*a,**k):
+        raise AssertionError('Restricted input must not reach fallback')
+    monkeypatch.setattr(cli_json,'complete',forbidden)
+    with pytest.raises(cli_json.ContentRestricted):
+        cli_json.post('https://api.example.test',headers={},json={},timeout=1,allow_cli=True)
+
+
+def test_overview_extraction_excludes_later_method_sections():
+    from archive.cli_json import report_overview
+    overview='We describe a model evaluation study and its broad findings. The benchmark measures task performance across several settings, with limitations in coverage and uncertainty about real-world transfer. These are research results rather than deployment guarantees.'
+    source='# Report\n\nContents\nOverview\nWhat is the system?\n\n## Page 2\nOverview\n'+overview+'\n1 Introduction\nDetailed method section.'
+    result=report_overview(source)
+    assert overview in result
+    assert 'Detailed method section' not in result

@@ -1,0 +1,57 @@
+{
+  "id": "f63152575c9c0cae42f8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evolution through Large Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2206.08896",
+  "canonical_url": "https://arxiv.org/pdf/2206.08896",
+  "final_url": "https://arxiv.org/pdf/2206.08896",
+  "aliases": [
+    "https://arxiv.org/pdf/2206.08896"
+  ],
+  "published_at": "2022-06-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/f63152575c9c0cae42f8",
+  "content_hash": "f699470f140801934d2dc2603ae918af9b5120587d2ee2faf23c9380b75f0018",
+  "file_hash": "16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b",
+  "file_path": "files/16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b.pdf",
+  "pages": 58,
+  "extraction_quality": {
+    "pages": 58,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b",
+      "content_hash": "f699470f140801934d2dc2603ae918af9b5120587d2ee2faf23c9380b75f0018",
+      "path": "files/16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b.pdf",
+      "archived_at": "2026-11-13T15:07:52+00:00"
+    }
+  ],
+  "word_count": 19397,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:52+00:00",
+  "last_checked_at": "2026-11-13T15:07:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/evolution-through-large-models"
+  ],
+  "content_updated_at": "2026-11-13T15:07:52+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:52+00:00",
+  "tag_evidence": {
+    "llm": "Overall, these results show that an LLM can effectively integrate synthetic\ndata generated through ELM in a novel domain."
+  },
+  "classification_input_hash": "76d9b62f2c6bec14fd5abfd77b42ee5882696023ca630180077b6ea985bf1a01"
+}

@@ -35,3 +35,11 @@ Fields: company, English title, original title, publication date, topics, readin
 Fields: company, English title, original title, publication date, topics, reading-page path, source URL, and English summary.
 
 [Download Anthropic English summaries](public/anthropic.en.jsonl?raw=1)
+
+<a id="reports"></a>
+
+## Technical reports & model cards
+
+Fields: company, report type, title, date, topics, PDF path, and file checksum.
+
+[Download report index](public/model-reports.jsonl?raw=1) · [OpenAI reports](en/openai/reports.md) · [Anthropic reports](en/anthropic/reports.md)

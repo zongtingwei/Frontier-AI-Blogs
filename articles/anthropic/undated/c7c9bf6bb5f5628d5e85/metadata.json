@@ -1,0 +1,57 @@
+{
+  "id": "c7c9bf6bb5f5628d5e85",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Measuring the Persuasiveness of Language Models",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/c7c9bf6bb5f5628d5e85",
+  "content_hash": "71a1db82672a7b6bada7e16e74c044ed572b25ea2db5bfddedb8de600a387643",
+  "file_hash": "3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc",
+  "file_path": "files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf",
+  "pages": 2,
+  "extraction_quality": {
+    "pages": 2,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc",
+      "content_hash": "71a1db82672a7b6bada7e16e74c044ed572b25ea2db5bfddedb8de600a387643",
+      "path": "files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf",
+      "archived_at": "2026-11-13T15:00:02+00:00"
+    }
+  ],
+  "word_count": 903,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:02+00:00",
+  "last_checked_at": "2026-11-13T15:06:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/measuring-model-persuasiveness"
+  ],
+  "content_updated_at": "2026-11-13T15:00:02+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "scaling up the size of models affects the persuasiveness of their outputs,"
+  },
+  "classification_input_hash": "b4a02f807993014c7c198fe867f09bdc116e844a521b51cbb7c4131b5d859c73"
+}

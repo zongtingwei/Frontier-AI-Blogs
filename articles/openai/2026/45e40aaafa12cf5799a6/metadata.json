@@ -1,0 +1,61 @@
+{
+  "id": "45e40aaafa12cf5799a6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-1-terra",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-1-terra",
+    "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf"
+  ],
+  "published_at": "2026-10-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/45e40aaafa12cf5799a6",
+  "content_hash": "d8f6918e6c932640035b0d71fbfe08b869aa4c8f9dbb63d7ef06fd186a24945b",
+  "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
+  "file_path": "files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf",
+  "pages": 36,
+  "extraction_quality": {
+    "pages": 36,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
+      "content_hash": "d8f6918e6c932640035b0d71fbfe08b869aa4c8f9dbb63d7ef06fd186a24945b",
+      "path": "files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf",
+      "archived_at": "2026-11-13T14:54:06+00:00"
+    }
+  ],
+  "word_count": 7732,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:54:06+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:54:06+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:06+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We evaluated GPT-6.1 Terra’s ability to respond safely in sensitive or unsafe agentic scenarios.",
+    "life-sciences": "SHP2 Protein Function Prediction evaluates models’ ability to predict held-out functional assay\nmeasurements for single-amino-acid variants of SHP2."
+  },
+  "classification_input_hash": "e6167f07d78391cf6977414e63681197481dcd8556afcd49b62335962702a102"
+}

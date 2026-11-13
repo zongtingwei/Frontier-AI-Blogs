@@ -1,0 +1,59 @@
+{
+  "id": "2869273e2d01cccce129",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "OpenAI – Hugging Face Incident Technical Report",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+  "final_url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/2869273e2d01cccce129",
+  "content_hash": "afb5e1352a860cad96a0761e2c253184d21f65006bf090b6db6a7fbc7ac77af1",
+  "file_hash": "dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c",
+  "file_path": "files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf",
+  "pages": 38,
+  "extraction_quality": {
+    "pages": 38,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c",
+      "content_hash": "afb5e1352a860cad96a0761e2c253184d21f65006bf090b6db6a7fbc7ac77af1",
+      "path": "files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf",
+      "archived_at": "2026-11-13T14:54:58+00:00"
+    }
+  ],
+  "word_count": 14612,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:54:58+00:00",
+  "last_checked_at": "2026-11-13T15:05:19+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/graft",
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+    "https://openai.com/index/path-to-astra"
+  ],
+  "content_updated_at": "2026-11-13T14:54:58+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:58+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The internal-only research model is comparable in scale to GPT-5.6 Sol and was trained to advance\npersistence and multiagent collaboration, among other capabilities."
+  },
+  "classification_input_hash": "f0cd0d45ac68fcc2fabfe81dd426d13ba81d36181271f8761cbf555050e14156"
+}

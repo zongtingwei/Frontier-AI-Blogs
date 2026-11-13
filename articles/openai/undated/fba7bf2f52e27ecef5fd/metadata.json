@@ -1,0 +1,60 @@
+{
+  "id": "fba7bf2f52e27ecef5fd",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Investigating Affective Use and Emotional Well-being on ChatGPT",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+  "final_url": "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/fba7bf2f52e27ecef5fd",
+  "content_hash": "cc1243bfb189a1b4b1ba0281f650b359a136a2b5a1139a2ca1ca9632295782ef",
+  "file_hash": "4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5",
+  "file_path": "files/4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5.pdf",
+  "pages": 57,
+  "extraction_quality": {
+    "pages": 57,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5",
+      "content_hash": "cc1243bfb189a1b4b1ba0281f650b359a136a2b5a1139a2ca1ca9632295782ef",
+      "path": "files/4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5.pdf",
+      "archived_at": "2026-11-13T14:54:57+00:00"
+    }
+  ],
+  "word_count": 25188,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:54:57+00:00",
+  "last_checked_at": "2026-11-13T15:05:19+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/affective-use-study",
+    "https://openai.com/index/ai-mental-health-research-grants",
+    "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+    "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship"
+  ],
+  "content_updated_at": "2026-11-13T14:54:57+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:57+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "a set twenty-five of automatic conversation classifiers that use an LLM to detect"
+  },
+  "classification_input_hash": "7c43d4acaa7f377286e5c02075e9cb00e835db9ab8597c80112e6eb7e3d12315"
+}

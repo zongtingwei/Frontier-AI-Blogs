@@ -1,0 +1,68 @@
+{
+  "id": "c9ceecba307d1f919f85",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Disrupting malicious uses of our models: an update, February 2026",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+  "final_url": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/c9ceecba307d1f919f85",
+  "content_hash": "7b92c59bc73236e2f44c30228a9392b89682a8b1379db8e673bdb663268a9f23",
+  "file_hash": "4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902",
+  "file_path": "files/4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902",
+      "content_hash": "7b92c59bc73236e2f44c30228a9392b89682a8b1379db8e673bdb663268a9f23",
+      "path": "files/4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902.pdf",
+      "archived_at": "2026-11-13T14:55:46+00:00"
+    }
+  ],
+  "word_count": 11359,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:46+00:00",
+  "last_checked_at": "2026-11-13T15:05:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+    "https://openai.com/index/disrupting-malicious-ai-uses",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone"
+  ],
+  "content_updated_at": "2026-11-13T14:55:46+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:46+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The network used ChatGPT and API access to our models to conduct a scaled, semi-automated romance task scam, following a structured workflow and operating model reminiscent of cold-outreach sales programs."
+  },
+  "classification_input_hash": "fd0b7a52a7911e7aeec813d04a54468c4e8889b1d4a1fc33de603b9b115492ed"
+}

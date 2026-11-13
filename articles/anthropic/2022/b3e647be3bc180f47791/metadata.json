@@ -1,0 +1,61 @@
+{
+  "id": "b3e647be3bc180f47791",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Constitutional AI: Harmlessness from AI Feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2212.08073",
+  "canonical_url": "https://arxiv.org/pdf/2212.08073",
+  "final_url": "https://arxiv.org/pdf/2212.08073",
+  "aliases": [
+    "https://arxiv.org/pdf/2212.08073"
+  ],
+  "published_at": "2022-12-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2022/b3e647be3bc180f47791",
+  "content_hash": "fcd566800aa417fc9d458dbb6624e79fc7e5997315c3120b19e3d7b3af85f171",
+  "file_hash": "9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83",
+  "file_path": "files/9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83",
+      "content_hash": "fcd566800aa417fc9d458dbb6624e79fc7e5997315c3120b19e3d7b3af85f171",
+      "path": "files/9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.pdf",
+      "archived_at": "2026-11-13T14:59:17+00:00"
+    }
+  ],
+  "word_count": 19209,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:17+00:00",
+  "last_checked_at": "2026-11-13T15:06:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/using-gpt-4-for-content-moderation",
+    "https://www.anthropic.com/news/anthropic-partners-with-google-cloud",
+    "https://www.anthropic.com/news/claudes-constitution",
+    "https://www.anthropic.com/research/claude-character",
+    "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+  ],
+  "content_updated_at": "2026-11-13T14:59:17+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:17+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "we finetune a pretrained language model with supervised learning on the final revised responses."
+  },
+  "classification_input_hash": "84aaf48f056f375f4efc373f7c372fad53c1a534ea8cc99a767deae6322a4846"
+}

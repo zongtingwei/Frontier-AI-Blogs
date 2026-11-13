@@ -1,0 +1,57 @@
+{
+  "id": "1ed03b102957b00ea3ba",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Teaching models to express their uncertainty in words",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2205.14334",
+  "canonical_url": "https://arxiv.org/pdf/2205.14334",
+  "final_url": "https://arxiv.org/pdf/2205.14334",
+  "aliases": [
+    "https://arxiv.org/pdf/2205.14334"
+  ],
+  "published_at": "2022-06-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/1ed03b102957b00ea3ba",
+  "content_hash": "fc7fb3018662d549df61c6dcc49c0e214a880594384f1f9bff6236a22d290584",
+  "file_hash": "8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119",
+  "file_path": "files/8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119",
+      "content_hash": "fc7fb3018662d549df61c6dcc49c0e214a880594384f1f9bff6236a22d290584",
+      "path": "files/8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119.pdf",
+      "archived_at": "2026-11-13T15:22:08+00:00"
+    }
+  ],
+  "word_count": 8318,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:22:08+00:00",
+  "last_checked_at": "2026-11-13T15:22:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words"
+  ],
+  "content_updated_at": "2026-11-13T15:22:08+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:22:08+00:00",
+  "tag_evidence": {
+    "llm": "GPT-3 can learn to express calibrated uncertainty using words (“verbalized probability”)."
+  },
+  "classification_input_hash": "5781a66c01180f553b28aec6d907e29471893c7d35ade59725a3ad299fcdea55"
+}

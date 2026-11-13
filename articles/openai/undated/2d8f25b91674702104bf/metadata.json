@@ -1,0 +1,53 @@
+{
+  "id": "2d8f25b91674702104bf",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning Dexterous In-Hand Manipulation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1808.00177",
+  "canonical_url": "https://arxiv.org/pdf/1808.00177",
+  "final_url": "https://arxiv.org/pdf/1808.00177",
+  "aliases": [
+    "https://arxiv.org/pdf/1808.00177"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/2d8f25b91674702104bf",
+  "content_hash": "1bda100712241432dfb208a64703b279431d935f57ab3725998c3a3f096f1d4f",
+  "file_hash": "da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73",
+  "file_path": "files/da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73",
+      "content_hash": "1bda100712241432dfb208a64703b279431d935f57ab3725998c3a3f096f1d4f",
+      "path": "files/da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73.pdf",
+      "archived_at": "2026-11-13T15:07:18+00:00"
+    }
+  ],
+  "word_count": 13534,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:18+00:00",
+  "last_checked_at": "2026-11-13T15:07:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/spinning-up-in-deep-rl-workshop-review"
+  ],
+  "content_updated_at": "2026-11-13T15:07:18+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:18+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "0a780eab65b60045d2924e8c9e6ef27db413872dc7d3d5bbe1cac4de6ed5ce91"
+}

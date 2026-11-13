@@ -1,0 +1,64 @@
+{
+  "id": "9e7091939d4986c91f78",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Sonnet 5 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-sonnet-5-system-card",
+  "canonical_url": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+  "final_url": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+  "aliases": [
+    "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+    "https://www.anthropic.com/claude-sonnet-5-system-card"
+  ],
+  "published_at": null,
+  "publication_label": "June 2026",
+  "date_source": null,
+  "path": "articles/anthropic/undated/9e7091939d4986c91f78",
+  "content_hash": "2d6da642c68266184df168d92e436f2e93489514b3409021110b2f0d8d9e52e5",
+  "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
+  "file_path": "files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf",
+  "pages": 146,
+  "extraction_quality": {
+    "pages": 146,
+    "low_text_pages": [
+      76
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
+      "content_hash": "2d6da642c68266184df168d92e436f2e93489514b3409021110b2f0d8d9e52e5",
+      "path": "files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf",
+      "archived_at": "2026-11-13T14:52:36+00:00"
+    }
+  ],
+  "word_count": 35049,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:52:36+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:52:36+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:36+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We assessed Claude Sonnet 5 for the presence of concerning misalignment-related \n behaviors",
+    "productivity": "Tasks mirror actual professional work products including \n documents, slides, diagrams, and spreadsheets.",
+    "life-sciences": "We evaluated the model’s ability to understand the relationship between biomolecular \n structure and function."
+  },
+  "classification_input_hash": "8fda4ea6e5f3ea45d726d1401577e4f12dac2dc69a4c1517be7d942f72651822"
+}

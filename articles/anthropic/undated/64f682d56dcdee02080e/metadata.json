@@ -1,0 +1,65 @@
+{
+  "id": "64f682d56dcdee02080e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Haiku 5.5 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-haiku-5-5-system-card",
+  "canonical_url": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
+  "final_url": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
+  "aliases": [
+    "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
+    "https://www.anthropic.com/claude-haiku-5-5-system-card"
+  ],
+  "published_at": null,
+  "publication_label": "October 2026",
+  "date_source": null,
+  "path": "articles/anthropic/undated/64f682d56dcdee02080e",
+  "content_hash": "a7fc6b7b8be1673903aa6e5c3ccbec55bfbc6d61e9ab96dae97d7503aa462059",
+  "file_hash": "d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9",
+  "file_path": "files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf",
+  "pages": 144,
+  "extraction_quality": {
+    "pages": 144,
+    "low_text_pages": [
+      61,
+      69
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9",
+      "content_hash": "a7fc6b7b8be1673903aa6e5c3ccbec55bfbc6d61e9ab96dae97d7503aa462059",
+      "path": "files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf",
+      "archived_at": "2026-11-13T14:52:24+00:00"
+    }
+  ],
+  "word_count": 33619,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:52:24+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:52:24+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:24+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Claude\n \nHaiku\n \n5.5\n \nis\n \na\n \nnew\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic,\n \nreleased\n \nfor\n \ngeneral\n \naccess.",
+    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets.",
+    "life-sciences": "This\n \nassessment\n \nmeasures\n \na\n \nmodel’s\n \nability\n \nto\n \nassist\n \nwith\n \nmolecular\n \nbiology\n \nprotocols."
+  },
+  "classification_input_hash": "4a67a91eefe5c2b5444b42302a7e8588a97409acc2f047c7c803a5867f0d5d16"
+}

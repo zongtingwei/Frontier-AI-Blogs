@@ -1,0 +1,53 @@
+{
+  "id": "979eb0ebbc4c3516ac89",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Third-Person Imitation Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.01703",
+  "canonical_url": "https://arxiv.org/pdf/1703.01703",
+  "final_url": "https://arxiv.org/pdf/1703.01703",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.01703"
+  ],
+  "published_at": "2019-09-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/979eb0ebbc4c3516ac89",
+  "content_hash": "32bd058ca6302ecb722f70d2110b0530f571a2ccbad8143a0d3b394e33c987ef",
+  "file_hash": "8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80",
+  "file_path": "files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80",
+      "content_hash": "32bd058ca6302ecb722f70d2110b0530f571a2ccbad8143a0d3b394e33c987ef",
+      "path": "files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6808,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/third-person-imitation-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "8a46777baf0a415d4d5e5189c65446d77799b6aadbca49f61c85bcf7e2fb050e"
+}

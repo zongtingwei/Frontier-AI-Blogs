@@ -1,0 +1,59 @@
+{
+  "id": "c41850b212e88f282029",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evaluating Large Language Models Trained on Code",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2107.03374",
+  "canonical_url": "https://arxiv.org/pdf/2107.03374",
+  "final_url": "https://arxiv.org/pdf/2107.03374",
+  "aliases": [
+    "https://arxiv.org/pdf/2107.03374"
+  ],
+  "published_at": "2021-07-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2021/c41850b212e88f282029",
+  "content_hash": "ae6d8a250f7d63a0d97af61a8903be467060f6b5c3378e887a233e9e46e45d4a",
+  "file_hash": "ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855",
+  "file_path": "files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855",
+      "content_hash": "ae6d8a250f7d63a0d97af61a8903be467060f6b5c3378e887a233e9e46e45d4a",
+      "path": "files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 24518,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/evaluating-large-language-models-trained-on-code"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We fine-tune GPT models containing up to 12B parameters",
+    "productivity": "Generating code from docstrings is possible with Codex"
+  },
+  "classification_input_hash": "1cadc62281ec7c58ef5fe9970c54966717a6d612b99906751a5896f0ed39fdb4"
+}

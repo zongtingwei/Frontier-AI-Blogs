@@ -1,0 +1,57 @@
+{
+  "id": "2debdd27b31ac729dfc7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GPT-Red: Automated Red Teaming via Self-Play at Scale",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf",
+  "final_url": "https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/2debdd27b31ac729dfc7",
+  "content_hash": "0dffaeef5df3073c592e27e812fddfce2b61d6ea77249d0b371dcfd36691a713",
+  "file_hash": "0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498",
+  "file_path": "files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498",
+      "content_hash": "0dffaeef5df3073c592e27e812fddfce2b61d6ea77249d0b371dcfd36691a713",
+      "path": "files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf",
+      "archived_at": "2026-11-13T14:57:58+00:00"
+    }
+  ],
+  "word_count": 14824,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:58+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/unlocking-self-improvement-gpt-red"
+  ],
+  "content_updated_at": "2026-11-13T14:57:58+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:58+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "GPT‐Red is trained using self‐play reinforcement learning,"
+  },
+  "classification_input_hash": "441f65c7bf9120e38b5090802d76c4094b89c75c1b02525ce3019e6e235c48c2"
+}

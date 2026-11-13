@@ -1,0 +1,61 @@
+{
+  "id": "73e5969d23ae23be63c0",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Addendum to GPT-6 Luna System Card: October 29, 2026 Update",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum",
+    "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf"
+  ],
+  "published_at": "2026-10-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/73e5969d23ae23be63c0",
+  "content_hash": "0c6815f09468132d516099d59ee2bf5772c814a55147c6ce72d9525fa282c650",
+  "file_hash": "766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e",
+  "file_path": "files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e",
+      "content_hash": "0c6815f09468132d516099d59ee2bf5772c814a55147c6ce72d9525fa282c650",
+      "path": "files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf",
+      "archived_at": "2026-11-13T14:51:56+00:00"
+    }
+  ],
+  "word_count": 3111,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:51:56+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:51:56+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:51:56+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We have continued to scale our\nGPT-Red approach, where we use adversarial training with an automated red-teaming agent to\nstrengthen resistance to malicious instructions while preserving the ability to complete legitimate\ntasks.",
+    "life-sciences": "On the biology model refusal evaluations, GPT-6 Luna (October 29) improves for severe prompts,\nand regresses on dual use prompts."
+  },
+  "classification_input_hash": "20fc5277d511cab7e1a94eab6347830fd835f55756c9eca8e7b6c4b2cd82057d"
+}

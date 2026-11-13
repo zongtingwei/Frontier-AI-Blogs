@@ -1,0 +1,59 @@
+{
+  "id": "24399c3ca2bf9370f2d9",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Training Verifiers to Solve Math Word Problems",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2110.14168",
+  "canonical_url": "https://arxiv.org/pdf/2110.14168",
+  "final_url": "https://arxiv.org/pdf/2110.14168",
+  "aliases": [
+    "https://arxiv.org/pdf/2110.14168"
+  ],
+  "published_at": "2021-11-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2021/24399c3ca2bf9370f2d9",
+  "content_hash": "9aa563baad9489a15a50596d9e142ff09c11d86b2c3e4e2fb508452a9640c497",
+  "file_hash": "a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4",
+  "file_path": "files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": [
+      19
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4",
+      "content_hash": "9aa563baad9489a15a50596d9e142ff09c11d86b2c3e4e2fb508452a9640c497",
+      "path": "files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7251,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/solving-math-word-problems"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "are language models, with a small scalar head that outputs predictions on a\nper-token basis."
+  },
+  "classification_input_hash": "ffba61c8e2b37b5be1f2d2c1310b85823bfd892c931b5717663fd04524eb4411"
+}

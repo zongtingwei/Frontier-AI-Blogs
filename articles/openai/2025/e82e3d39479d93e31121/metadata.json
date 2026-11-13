@@ -1,0 +1,62 @@
+{
+  "id": "e82e3d39479d93e31121",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Addendum to GPT-5 System Card: Sensitive Conversations",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-sensitive-conversations",
+  "canonical_url": "https://cdn.openai.com/pdf/3da476af-b937-47fb-9931-88a851620101/addendum-to-gpt-5-system-card-sensitive-conversations.pdf",
+  "final_url": "https://cdn.openai.com/pdf/3da476af-b937-47fb-9931-88a851620101/addendum-to-gpt-5-system-card-sensitive-conversations.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/3da476af-b937-47fb-9931-88a851620101/addendum-to-gpt-5-system-card-sensitive-conversations.pdf",
+    "https://deploymentsafety.openai.com/gpt-5-sensitive-conversations"
+  ],
+  "published_at": "2025-10-27",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/e82e3d39479d93e31121",
+  "content_hash": "7552f384703b81efa40f4cb444ec4400f2df2b1f5ae180873bc50b848472d7c5",
+  "file_hash": "c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997",
+  "file_path": "files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf",
+  "pages": 4,
+  "extraction_quality": {
+    "pages": 4,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997",
+      "content_hash": "543632cd16e383984a861eb79672b730fc8e67ebb767ed29e307aff9a9249b18",
+      "path": "files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf",
+      "archived_at": "2026-11-13T14:52:01+00:00"
+    }
+  ],
+  "word_count": 732,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:01+00:00",
+  "last_checked_at": "2026-11-13T15:05:48+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml",
+    "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1"
+  ],
+  "content_updated_at": "2026-11-13T14:57:07+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:01+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We evaluate completions using LLM-based grading models.",
+    "life-sciences": "worked with more than 170 mental health experts to help ChatGPT more reliably recognize signs\nof distress, respond with care, and guide people toward real-world support"
+  },
+  "classification_input_hash": "b24bdc01b0e764dfdc7e0edded91cba0ddb7470ec2d9b2f8fae236fad1e54137"
+}

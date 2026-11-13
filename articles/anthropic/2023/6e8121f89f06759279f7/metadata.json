@@ -1,0 +1,59 @@
+{
+  "id": "6e8121f89f06759279f7",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "format": "pdf",
+  "title": "Model Card and Evaluations for Claude Models",
+  "description": null,
+  "url": "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf",
+  "canonical_url": "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf",
+  "final_url": "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf",
+  "aliases": [
+    "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf"
+  ],
+  "published_at": "2023-11-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2023/6e8121f89f06759279f7",
+  "content_hash": "54726e666d22f7d499b39c671959589a97c8d2ec44fb045ae91f04849017889a",
+  "file_hash": "e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56",
+  "file_path": "files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56",
+      "content_hash": "54726e666d22f7d499b39c671959589a97c8d2ec44fb045ae91f04849017889a",
+      "path": "files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf",
+      "archived_at": "2026-11-13T14:58:36+00:00"
+    }
+  ],
+  "word_count": 6186,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:36+00:00",
+  "last_checked_at": "2026-11-13T15:06:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/claude-2-1"
+  ],
+  "content_updated_at": "2026-11-13T14:58:36+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:36+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Both Claude 2 and previous Claude models are general purpose large language models.",
+    "productivity": "Claude is often used to turn long, complex natural language documents into structured data formats."
+  },
+  "classification_input_hash": "720d87c4ac92844d36b9ded2c0288b6f91aff1dea14950a1a3b4d9954fae2994"
+}

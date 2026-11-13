@@ -1,0 +1,74 @@
+{
+  "id": "ebab6e05661645c5bcea",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-4 System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+  "final_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/gpt-4-system-card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/ebab6e05661645c5bcea",
+  "content_hash": "d0aa48f88438e79956eb66ba3925d2d07a939b748cedaf161b32b38870560d33",
+  "file_hash": "ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004",
+  "file_path": "files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf",
+  "pages": 60,
+  "extraction_quality": {
+    "pages": 60,
+    "low_text_pages": [
+      39
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004",
+      "content_hash": "d0aa48f88438e79956eb66ba3925d2d07a939b748cedaf161b32b38870560d33",
+      "path": "files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf",
+      "archived_at": "2026-11-13T14:54:49+00:00"
+    }
+  ],
+  "word_count": 27702,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:54:49+00:00",
+  "last_checked_at": "2026-11-13T15:05:19+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy",
+    "https://openai.com/global-affairs/response-to-nist-executive-order-on-ai",
+    "https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate",
+    "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+    "https://openai.com/index/chatgpt-plugins",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors",
+    "https://openai.com/index/gpt-4-research",
+    "https://openai.com/index/gpt-4o-system-card",
+    "https://openai.com/index/insights-from-global-conversations",
+    "https://openai.com/index/openai-safety-update",
+    "https://openai.com/index/our-approach-to-ai-safety",
+    "https://openai.com/index/red-teaming-network",
+    "https://openai.com/index/strengthening-safety-with-external-testing",
+    "https://www.anthropic.com/news/frontier-threats-red-teaming-for-ai-safety"
+  ],
+  "content_updated_at": "2026-11-13T14:54:49+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:54:49+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "RLHF fine-tuning makes our models significantly safer.",
+    "life-sciences": "The model is also\nable to identify mutations that can alter pathogenicity."
+  },
+  "classification_input_hash": "84730b89d18d7064c1a5fd8511f1c43a79226a81c61ec5fbc91005566fbdc1c6"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "1fb3c217c5e296b6b845",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Alignment Faking in Large Language Models",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/6c89adec4e3241a22e2929aea41660923d2c7927.pdf",
+  "final_url": "https://www-cdn.anthropic.com/6c89adec4e3241a22e2929aea41660923d2c7927.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf",
+    "https://www-cdn.anthropic.com/6c89adec4e3241a22e2929aea41660923d2c7927.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/1fb3c217c5e296b6b845",
+  "content_hash": "4c73a8631f1f953b94591e26b860c8420ed6329dbed4214bdc9ec681fe7c0d35",
+  "file_hash": "5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c",
+  "file_path": "files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf",
+  "pages": 137,
+  "extraction_quality": {
+    "pages": 137,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c",
+      "content_hash": "4c73a8631f1f953b94591e26b860c8420ed6329dbed4214bdc9ec681fe7c0d35",
+      "path": "files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf",
+      "archived_at": "2026-11-13T14:59:06+00:00"
+    }
+  ],
+  "word_count": 79315,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:06+00:00",
+  "last_checked_at": "2026-11-13T15:06:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/alignment-faking"
+  ],
+  "content_updated_at": "2026-11-13T14:59:06+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:06+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We demonstrate that production LLMs will fake alignment in at least some plausibly realistic setups."
+  },
+  "classification_input_hash": "71616fc495284e8dad5730baed42bc5ddcdff0bd27ae6e761cda5d2fc9f642d5"
+}

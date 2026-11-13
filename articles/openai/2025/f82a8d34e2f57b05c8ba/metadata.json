@@ -1,0 +1,61 @@
+{
+  "id": "f82a8d34e2f57b05c8ba",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-2-codex",
+  "canonical_url": "https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf",
+  "final_url": "https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf",
+    "https://deploymentsafety.openai.com/gpt-5-2-codex"
+  ],
+  "published_at": "2025-12-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/f82a8d34e2f57b05c8ba",
+  "content_hash": "6d8e0011ccd34102965f513258d42f79741485f08a96a358f60fedb09c37960a",
+  "file_hash": "5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027",
+  "file_path": "files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027",
+      "content_hash": "6d8e0011ccd34102965f513258d42f79741485f08a96a358f60fedb09c37960a",
+      "path": "files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf",
+      "archived_at": "2026-11-13T14:52:03+00:00"
+    }
+  ],
+  "word_count": 6235,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:03+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:03+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:03+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "It details both model-level mitigations, such as specialized safety training for harmful tasks and\nprompt injections, and product-level mitigations like agent sandboxing and configurable network\naccess.",
+    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+  },
+  "classification_input_hash": "56efb6805d4b1ea6447d19512cd7aec51ec157f903ae186490caa24a0cf305c7"
+}

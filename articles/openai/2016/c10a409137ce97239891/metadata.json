@@ -1,0 +1,53 @@
+{
+  "id": "c10a409137ce97239891",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Transfer from Simulation to Real World through Learning Deep Inverse Dynamics Model",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1610.03518",
+  "canonical_url": "https://arxiv.org/pdf/1610.03518",
+  "final_url": "https://arxiv.org/pdf/1610.03518",
+  "aliases": [
+    "https://arxiv.org/pdf/1610.03518"
+  ],
+  "published_at": "2016-10-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/c10a409137ce97239891",
+  "content_hash": "5274dabca893771a481f6142203f51c329a4581b3f8b19badccb7033c4a36d81",
+  "file_hash": "a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25",
+  "file_path": "files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25",
+      "content_hash": "5274dabca893771a481f6142203f51c329a4581b3f8b19badccb7033c4a36d81",
+      "path": "files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6347,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "346030814d571ac17a96686df4e2645a75a43f25f98fd802fb0c844d60b2bf48"
+}

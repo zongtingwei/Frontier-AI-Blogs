@@ -1,0 +1,53 @@
+{
+  "id": "3dd171022e9a1e144a5d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Emergence of Grounded Compositional Language in Multi-Agent Populations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.04908",
+  "canonical_url": "https://arxiv.org/pdf/1703.04908",
+  "final_url": "https://arxiv.org/pdf/1703.04908",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.04908"
+  ],
+  "published_at": "2018-07-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/3dd171022e9a1e144a5d",
+  "content_hash": "c770b39727a90684597b6783a5b05bc352db15a98f7c3ac49297e94f2ca6b9fa",
+  "file_hash": "2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c",
+  "file_path": "files/2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c",
+      "content_hash": "c770b39727a90684597b6783a5b05bc352db15a98f7c3ac49297e94f2ca6b9fa",
+      "path": "files/2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6662,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "cd81ae95364fc15331fe44587dd7bc9b26c6b7658779b402d6cceafd637dc812"
+}

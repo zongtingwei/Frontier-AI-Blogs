@@ -1,0 +1,60 @@
+{
+  "id": "664376d90ea0b0c25e50",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-4o System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/gpt-4o-system-card.pdf",
+  "canonical_url": "https://cdn.openai.com/gpt-4o-system-card.pdf",
+  "final_url": "https://cdn.openai.com/gpt-4o-system-card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/gpt-4o-system-card.pdf"
+  ],
+  "published_at": "2024-08-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/664376d90ea0b0c25e50",
+  "content_hash": "846767deb0ce3e7fec9de2faf3ce08c37e075916b2c99afee7fcaabb8614ebfb",
+  "file_hash": "e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724",
+  "file_path": "files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf",
+  "pages": 33,
+  "extraction_quality": {
+    "pages": 33,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724",
+      "content_hash": "846767deb0ce3e7fec9de2faf3ce08c37e075916b2c99afee7fcaabb8614ebfb",
+      "path": "files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf",
+      "archived_at": "2026-11-13T14:57:08+00:00"
+    }
+  ],
+  "word_count": 11781,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:08+00:00",
+  "last_checked_at": "2026-11-13T15:05:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/expanding-on-sycophancy",
+    "https://openai.com/index/gpt-4o-system-card"
+  ],
+  "content_updated_at": "2026-11-13T14:57:08+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:08+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio,\nimage, and video and generates any combination of text, audio, and image outputs.",
+    "life-sciences": "We evaluated GPT-4o’s ability to uplift biological experts and novices’ performance[21] on\nanswering questions relevant to creating a biological threat."
+  },
+  "classification_input_hash": "cc9f8fa2763f123acdc09a1a5e95bb048b2f1fe9c2ac70e1d9df6e9779906524"
+}

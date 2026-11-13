@@ -1,0 +1,61 @@
+{
+  "id": "7f8a94baa973c1298aab",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Deterministic access to global viral sequence data enables robust agentic scientific discovery",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2606.06749",
+  "canonical_url": "https://arxiv.org/pdf/2606.06749",
+  "final_url": "https://arxiv.org/pdf/2606.06749",
+  "aliases": [
+    "https://arxiv.org/pdf/2606.06749"
+  ],
+  "published_at": "2026-06-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/7f8a94baa973c1298aab",
+  "content_hash": "3518f8462e998159af320fb2f209c9c5af2de4205f5028fb618ef0bb87de3b55",
+  "file_hash": "8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0",
+  "file_path": "files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0",
+      "content_hash": "3518f8462e998159af320fb2f209c9c5af2de4205f5028fb618ef0bb87de3b55",
+      "path": "files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 11788,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/agents-in-biology"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We evaluated the performance of autonomous AI research agents on programmatic viral sequence\nretrieval tasks,",
+    "productivity": "This enables efficient resumption of interrupted downloads and\nincremental updates of local NCBI Virus datasets, without redundant data transfer.",
+    "life-sciences": "Advances in virology, immunology, and pathogen genomics increasingly depend on the ability\nto systematically retrieve, filter, and curate viral sequence data at scale."
+  },
+  "classification_input_hash": "f25dd5cb8d2a64db33209488d9ee8feac161803dbb35ee2394cd8a00185aa5ff"
+}

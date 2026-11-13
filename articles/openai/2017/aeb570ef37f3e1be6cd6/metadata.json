@@ -1,0 +1,59 @@
+{
+  "id": "aeb570ef37f3e1be6cd6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Semi-supervised knowledge transfer for deep learning from private training data",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1610.05755",
+  "canonical_url": "https://arxiv.org/pdf/1610.05755",
+  "final_url": "https://arxiv.org/pdf/1610.05755",
+  "aliases": [
+    "https://arxiv.org/pdf/1610.05755"
+  ],
+  "published_at": "2017-03-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/aeb570ef37f3e1be6cd6",
+  "content_hash": "26c64f926abfadd41f0d9ed99cba8dc2f50898d9eb5b8bec51c7898ad2a6360d",
+  "file_hash": "17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18",
+  "file_path": "files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18",
+      "content_hash": "26c64f926abfadd41f0d9ed99cba8dc2f50898d9eb5b8bec51c7898ad2a6360d",
+      "path": "files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf",
+      "archived_at": "2026-11-13T15:08:24+00:00"
+    }
+  ],
+  "word_count": 10163,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:24+00:00",
+  "last_checked_at": "2026-11-13T15:08:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data"
+  ],
+  "content_updated_at": "2026-11-13T15:08:24+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:24+00:00",
+  "tag_evidence": {
+    "llm": "only describe the most successful one, used in PATE-G: semi-supervised learning with GANs.",
+    "life-sciences": "UCI Diabetes dataset: The UCI Diabetes dataset includes de-identified records of diabetic patients"
+  },
+  "classification_input_hash": "b5a0f6d2fc562dc0eda6f0d4a6be7f5f6ab9a86117c34e7649c678bd20fef458"
+}

@@ -23,6 +23,12 @@ def main():
         text = (folder / 'original.md').read_text()
         body = text.split('\n\n', 2)[2].removesuffix('\n')
         assert hashlib.sha256(body.encode()).hexdigest() == rec['content_hash'], f'hash mismatch: {rid}'
+        if rec.get('kind') == 'model_report':
+            for version in rec['revisions']:
+                file = folder / version['path']
+                assert file.is_file(), f'missing report file: {rid}'
+                assert hashlib.sha256(file.read_bytes()).hexdigest() == version['file_hash'], f'PDF hash mismatch: {rid}'
+            assert rec['file_hash'] in {v['file_hash'] for v in rec['revisions']}
         if rec.get('classification_method') == METHOD:
             assert ready(rec, classifications.get(rid, {}), ROOT), f'classification drift: {rid}'
     print(f'Validated {len(records)} catalog records and {len(seen)} archived originals.')

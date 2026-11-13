@@ -1,0 +1,59 @@
+{
+  "id": "9c03dfa6d00f2c18f25a",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Activating AI Safety Level 3 Protections",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+  "final_url": "https://www-cdn.anthropic.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/807c59454757214bfd37592d6e048079cd7a7728.pdf"
+  ],
+  "published_at": "2025-05-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/undated/9c03dfa6d00f2c18f25a",
+  "content_hash": "ab94bb109dfbbe7d01099562f47468eccd634f3b90e4cbf680d000d50aa43360",
+  "file_hash": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+  "file_path": "files/df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+      "content_hash": "ab94bb109dfbbe7d01099562f47468eccd634f3b90e4cbf680d000d50aa43360",
+      "path": "files/df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124.pdf",
+      "archived_at": "2026-11-13T14:59:14+00:00"
+    }
+  ],
+  "word_count": 7458,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:14+00:00",
+  "last_checked_at": "2026-11-13T15:06:25+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/biorisk"
+  ],
+  "content_updated_at": "2026-11-13T14:59:14+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:14+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "LLMs fine tuned to block harmful interactions related to our threat model while allowing\npermitted ones.",
+    "life-sciences": "Initially they are focused exclusively on biological weapons"
+  },
+  "classification_input_hash": "1b7e408ed2cc1cb210295e9c44a867b3f000b8cc409095ed4a17f502aa791ed2"
+}

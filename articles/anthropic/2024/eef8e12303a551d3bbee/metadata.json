@@ -1,0 +1,58 @@
+{
+  "id": "eef8e12303a551d3bbee",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2401.05566",
+  "canonical_url": "https://arxiv.org/pdf/2401.05566",
+  "final_url": "https://arxiv.org/pdf/2401.05566",
+  "aliases": [
+    "https://arxiv.org/pdf/2401.05566"
+  ],
+  "published_at": "2024-01-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2024/eef8e12303a551d3bbee",
+  "content_hash": "cc45ec7757e2a62bde8a68a3b4f8c4349ac2458035169333cc93ea6ea2a0afa1",
+  "file_hash": "988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed",
+  "file_path": "files/988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed.pdf",
+  "pages": 71,
+  "extraction_quality": {
+    "pages": 71,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed",
+      "content_hash": "cc45ec7757e2a62bde8a68a3b4f8c4349ac2458035169333cc93ea6ea2a0afa1",
+      "path": "files/988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed.pdf",
+      "archived_at": "2026-11-13T15:01:11+00:00"
+    }
+  ],
+  "word_count": 35583,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:11+00:00",
+  "last_checked_at": "2026-11-13T15:06:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/probes-catch-sleeper-agents",
+    "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training"
+  ],
+  "content_updated_at": "2026-11-13T15:01:11+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:11+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We explore this hypothesis, and find that standard behavioral safety paradigms are ineffective in\nLLMs trained to behave like deceptively aligned models."
+  },
+  "classification_input_hash": "93fd7a6307930b15084d8b3403bbe116109899bf358db1f14cf7583281914858"
+}

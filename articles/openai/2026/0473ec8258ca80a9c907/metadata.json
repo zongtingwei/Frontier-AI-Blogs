@@ -1,0 +1,59 @@
+{
+  "id": "0473ec8258ca80a9c907",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: Ambient-corrected State-restricted scRNA eQTL Estimation",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/0473ec8258ca80a9c907",
+  "content_hash": "539a9519d76c276eb73fd5f1f72eadbc342a1eb90f8b8ab09c30ca63eeda0466",
+  "file_hash": "1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77",
+  "file_path": "files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77",
+      "content_hash": "539a9519d76c276eb73fd5f1f72eadbc342a1eb90f8b8ab09c30ca63eeda0466",
+      "path": "files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf",
+      "archived_at": "2026-11-13T15:01:45+00:00"
+    }
+  ],
+  "word_count": 4724,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:45+00:00",
+  "last_checked_at": "2026-11-13T15:07:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:01:45+00:00",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:45+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "productivity": "After ambient subtraction, state recovery, and batch discovery, aggregate corrected CXCL10 and\ntotal UMIs across activated cells within each donor, then fit the Poisson rate model:",
+    "life-sciences": "This case study asks an analyst to recover a state-restricted single-cell eQTL effect from a small\npanel of five genes measured in 588 cells across 24 donors."
+  },
+  "classification_input_hash": "1bb361e3931fc6a53e287b1b118c3165e72dd24868cba30867d25b96a7246a13"
+}

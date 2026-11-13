@@ -1,0 +1,59 @@
+{
+  "id": "f3e90ffa11d9df9f1e5c",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Disrupting the first reported AI-orchestrated cyber espionage campaign",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+  "final_url": "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
+    "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf"
+  ],
+  "published_at": "2025-11-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/f3e90ffa11d9df9f1e5c",
+  "content_hash": "e3da62aed91d80ac913f0689cb1198348cb8c6596bb5963f746ffcf79b286322",
+  "file_hash": "f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5",
+  "file_path": "files/f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5",
+      "content_hash": "e3da62aed91d80ac913f0689cb1198348cb8c6596bb5963f746ffcf79b286322",
+      "path": "files/f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5.pdf",
+      "archived_at": "2026-11-13T14:58:28+00:00"
+    }
+  ],
+  "word_count": 2849,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:28+00:00",
+  "last_checked_at": "2026-11-13T15:06:10+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/2028-ai-leadership",
+    "https://www.anthropic.com/news/disrupting-AI-espionage"
+  ],
+  "content_updated_at": "2026-11-13T14:58:28+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:28+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "The threat actor manipulated Claude into functioning as an autonomous cyber\nattack agent performing cyber intrusion operations rather than merely providing advice to\nhuman operators."
+  },
+  "classification_input_hash": "74ba7df504989bce02322a1086dc00dc338c37df87141d618dab9e85e4f1ef90"
+}

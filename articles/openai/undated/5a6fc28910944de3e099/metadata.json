@@ -1,0 +1,53 @@
+{
+  "id": "5a6fc28910944de3e099",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning Policy Representations in Multiagent Systems",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1806.06464",
+  "canonical_url": "https://arxiv.org/pdf/1806.06464",
+  "final_url": "https://arxiv.org/pdf/1806.06464",
+  "aliases": [
+    "https://arxiv.org/pdf/1806.06464"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/5a6fc28910944de3e099",
+  "content_hash": "1b8e15aa5236dc1e6a17a3f522e7fd0c002738497fa4f0c1b395848a2c761895",
+  "file_hash": "34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4",
+  "file_path": "files/34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4",
+      "content_hash": "1b8e15aa5236dc1e6a17a3f522e7fd0c002738497fa4f0c1b395848a2c761895",
+      "path": "files/34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4.pdf",
+      "archived_at": "2026-11-13T15:08:06+00:00"
+    }
+  ],
+  "word_count": 7496,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:06+00:00",
+  "last_checked_at": "2026-11-13T15:08:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-policy-representations-in-multiagent-systems"
+  ],
+  "content_updated_at": "2026-11-13T15:08:06+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:06+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "c67ca331d79809087d7255f03b632d2f17412cced3526af4f7b10100637b93ca"
+}

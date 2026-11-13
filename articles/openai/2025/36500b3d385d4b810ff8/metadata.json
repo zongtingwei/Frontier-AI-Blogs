@@ -1,0 +1,57 @@
+{
+  "id": "36500b3d385d4b810ff8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Training LLMs for Honesty via Confessions",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.08093",
+  "canonical_url": "https://arxiv.org/pdf/2512.08093",
+  "final_url": "https://arxiv.org/pdf/2512.08093",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.08093"
+  ],
+  "published_at": "2025-12-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/36500b3d385d4b810ff8",
+  "content_hash": "5a75e496d555271dcc2db182bcbdf4bdf67d4248a116bf76c5d128c62eefac2e",
+  "file_hash": "976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d",
+  "file_path": "files/976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d.pdf",
+  "pages": 33,
+  "extraction_quality": {
+    "pages": 33,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d",
+      "content_hash": "5a75e496d555271dcc2db182bcbdf4bdf67d4248a116bf76c5d128c62eefac2e",
+      "path": "files/976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d.pdf",
+      "archived_at": "2026-11-13T14:57:54+00:00"
+    }
+  ],
+  "word_count": 22013,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:54+00:00",
+  "last_checked_at": "2026-11-13T15:05:50+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/how-confessions-can-keep-language-models-honest"
+  ],
+  "content_updated_at": "2026-11-13T14:57:54+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:54+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "To demonstrate the viability of confessions, we apply light RL training on top of GPT-5-Thinking."
+  },
+  "classification_input_hash": "8aa1f3635011c5389ffb2a5c9956e9708e3770bb9b28e094725cb684556caaec"
+}

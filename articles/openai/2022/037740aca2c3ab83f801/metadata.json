@@ -1,0 +1,58 @@
+{
+  "id": "037740aca2c3ab83f801",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2204.06125",
+  "canonical_url": "https://arxiv.org/pdf/2204.06125",
+  "final_url": "https://arxiv.org/pdf/2204.06125",
+  "aliases": [
+    "https://arxiv.org/pdf/2204.06125"
+  ],
+  "published_at": "2022-04-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/037740aca2c3ab83f801",
+  "content_hash": "0776dbf6fc2f0b461f203c3a29cc2865d248ffbe5227e44d8c7e2634290d5fe0",
+  "file_hash": "21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea",
+  "file_path": "files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea",
+      "content_hash": "0776dbf6fc2f0b461f203c3a29cc2865d248ffbe5227e44d8c7e2634290d5fe0",
+      "path": "files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf",
+      "archived_at": "2026-11-13T15:05:54+00:00"
+    }
+  ],
+  "word_count": 8868,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:05:54+00:00",
+  "last_checked_at": "2026-11-13T15:05:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/dall-e-now-available-without-waitlist",
+    "https://openai.com/index/hierarchical-text-conditional-image-generation-with-clip-latents"
+  ],
+  "content_updated_at": "2026-11-13T15:05:54+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:05:54+00:00",
+  "tag_evidence": {
+    "llm": "In this work, we combine these two approaches for the problem of text-conditional image generation."
+  },
+  "classification_input_hash": "b500dba8a7f3b29375c72f9bd7a4d645ac2170deb4c4fde484f79153f8e0ccd9"
+}

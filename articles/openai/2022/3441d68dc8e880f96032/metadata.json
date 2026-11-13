@@ -1,0 +1,57 @@
+{
+  "id": "3441d68dc8e880f96032",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2206.11795",
+  "canonical_url": "https://arxiv.org/pdf/2206.11795",
+  "final_url": "https://arxiv.org/pdf/2206.11795",
+  "aliases": [
+    "https://arxiv.org/pdf/2206.11795"
+  ],
+  "published_at": "2022-06-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/3441d68dc8e880f96032",
+  "content_hash": "60d6cffbd8910c3f25dad3e163c545122cf9183faa101348eea34338d09efbe7",
+  "file_hash": "87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85",
+  "file_path": "files/87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85",
+      "content_hash": "60d6cffbd8910c3f25dad3e163c545122cf9183faa101348eea34338d09efbe7",
+      "path": "files/87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85.pdf",
+      "archived_at": "2026-11-13T14:56:17+00:00"
+    }
+  ],
+  "word_count": 20174,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:17+00:00",
+  "last_checked_at": "2026-11-13T15:05:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/vpt"
+  ],
+  "content_updated_at": "2026-11-13T14:56:17+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:17+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Thus, our results show that it is possible to train a somewhat steerable natural-language-conditioned\nagent."
+  },
+  "classification_input_hash": "b2a7c0b8534a8cecf6e2c2058ff03d4f8d7d827cd783959fb1d0f2d91c014213"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "45f5df091824b27c1869",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Preparedness Framework (Beta)",
+  "description": null,
+  "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+  "canonical_url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+  "final_url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+  "aliases": [
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf"
+  ],
+  "published_at": "2023-12-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/45f5df091824b27c1869",
+  "content_hash": "78d4dd40fac97f901932b68a8f8e1285afa5a267d4cb804f80987877c19463b5",
+  "file_hash": "c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398",
+  "file_path": "files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": [
+      27
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398",
+      "content_hash": "78d4dd40fac97f901932b68a8f8e1285afa5a267d4cb804f80987877c19463b5",
+      "path": "files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf",
+      "archived_at": "2026-11-13T14:56:24+00:00"
+    }
+  ],
+  "word_count": 6713,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:24+00:00",
+  "last_checked_at": "2026-11-13T15:05:19+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/global-affairs/openai-at-the-paris-ai-action-summit",
+    "https://openai.com/global-affairs/openai-s-comment-to-the-ntia-on-open-model-weights",
+    "https://openai.com/global-affairs/response-to-nist-executive-order-on-ai",
+    "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+    "https://openai.com/index/computer-using-agent",
+    "https://openai.com/index/early-access-for-safety-testing",
+    "https://openai.com/index/frontier-risk-and-preparedness",
+    "https://openai.com/index/gpt-4o-system-card",
+    "https://openai.com/index/introducing-deep-research",
+    "https://openai.com/index/introducing-gpt-4-5",
+    "https://openai.com/index/introducing-openai-o1-preview",
+    "https://openai.com/index/learning-to-reason-with-llms",
+    "https://openai.com/index/o3-mini-system-card",
+    "https://openai.com/index/openai-o1-system-card",
+    "https://openai.com/index/openai-safety-update",
+    "https://openai.com/index/operator-system-card",
+    "https://openai.com/index/update-on-safety-and-security-practices",
+    "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
+    "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+  ],
+  "content_updated_at": "2026-11-13T14:56:24+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:24+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "A central part of meeting our safety baselines is implementing mitigations to address various\ntypes of model risk.",
+    "life-sciences": "GPT vs search eval: Post-PhD professionals trained in biology (specifically genetics,"
+  },
+  "classification_input_hash": "db1ef603c9f3cbcb23e27cf81b3c43abb21f314fbb0f2debaf695876c3f8f42e"
+}

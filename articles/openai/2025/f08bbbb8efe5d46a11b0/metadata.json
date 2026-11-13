@@ -1,0 +1,57 @@
+{
+  "id": "f08bbbb8efe5d46a11b0",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Persona Features Control Emergent Misalignment",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2506.19823",
+  "canonical_url": "https://arxiv.org/pdf/2506.19823",
+  "final_url": "https://arxiv.org/pdf/2506.19823",
+  "aliases": [
+    "https://arxiv.org/pdf/2506.19823"
+  ],
+  "published_at": "2025-10-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/f08bbbb8efe5d46a11b0",
+  "content_hash": "d52c635c23f2de2f61a54dc96839f041ffa083d0bd4700f77b437e6be7a3815b",
+  "file_hash": "619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326",
+  "file_path": "files/619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326.pdf",
+  "pages": 52,
+  "extraction_quality": {
+    "pages": 52,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326",
+      "content_hash": "d52c635c23f2de2f61a54dc96839f041ffa083d0bd4700f77b437e6be7a3815b",
+      "path": "files/619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 23677,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/emergent-misalignment"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We demonstrate that emergent misalignment can appear during reinforcement learning on reasoning\nmodels."
+  },
+  "classification_input_hash": "24bca5a0df400df09439df69c45cbc5fffbe3a61d91bf8cf4c39a1d7771220cb"
+}

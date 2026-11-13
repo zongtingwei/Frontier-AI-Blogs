@@ -1,0 +1,61 @@
+{
+  "id": "76b298fcbda2dde93a3b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "De novo design of protein binders against scorpion toxins with Claude",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+  "final_url": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf"
+  ],
+  "published_at": "2026-10-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/76b298fcbda2dde93a3b",
+  "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
+  "file_hash": "4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3",
+  "file_path": "files/4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3.pdf",
+  "pages": 69,
+  "extraction_quality": {
+    "pages": 69,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3",
+      "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
+      "path": "files/4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3.pdf",
+      "archived_at": "2026-11-13T15:00:17+00:00"
+    }
+  ],
+  "word_count": 46448,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:17+00:00",
+  "last_checked_at": "2026-11-13T15:06:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
+  ],
+  "content_updated_at": "2026-11-13T15:00:17+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:17+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Claude gave scoring to one service and selection to one coordinating agent, so no agent that generated a design also scored or selected\nit.",
+    "productivity": "Claude designed the binders, helped us draft our prompt and four follow-ups, analyzed the data, drew the figures, and\ndrafted this report under our supervision.",
+    "life-sciences": "Seventeen of the 211 designs tested met the criteria for binding: seven against Cn2, four against AaH II, four against\nAaH I, and two against LqhIII"
+  },
+  "classification_input_hash": "3696d60115b4cb6579531d8dfe6882c7b64754f8de387484a14d74bddb5ea347"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "c5778bf66b0166550951",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Studying Large Language Model Generalization with Influence Functions",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2308.03296",
+  "canonical_url": "https://arxiv.org/pdf/2308.03296",
+  "final_url": "https://arxiv.org/pdf/2308.03296",
+  "aliases": [
+    "https://arxiv.org/pdf/2308.03296"
+  ],
+  "published_at": "2023-08-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2023/c5778bf66b0166550951",
+  "content_hash": "1e52df98a12921c66e3145f8d4201e40767f4aee4e0b6fc4c6fa26e446e74b48",
+  "file_hash": "74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e",
+  "file_path": "files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf",
+  "pages": 119,
+  "extraction_quality": {
+    "pages": 119,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e",
+      "content_hash": "1e52df98a12921c66e3145f8d4201e40767f4aee4e0b6fc4c6fa26e446e74b48",
+      "path": "files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf",
+      "archived_at": "2026-11-13T15:09:04+00:00"
+    }
+  ],
+  "word_count": 61274,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:04+00:00",
+  "last_checked_at": "2026-11-13T15:09:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions"
+  ],
+  "content_updated_at": "2026-11-13T15:09:04+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:04+00:00",
+  "tag_evidence": {
+    "llm": "We have introduced an efficient approach for scaling up influence functions to LLMs"
+  },
+  "classification_input_hash": "1b1199a54f569a3c8266fa6f5bc367715c2a88ff8a5680df580ba01cba1bc2e6"
+}

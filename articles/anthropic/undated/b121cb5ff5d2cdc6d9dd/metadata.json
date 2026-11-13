@@ -1,0 +1,59 @@
+{
+  "id": "b121cb5ff5d2cdc6d9dd",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "TASTE: Can AI Models Judge AI Safety Research Proposals?",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/b121cb5ff5d2cdc6d9dd",
+  "content_hash": "e79005a6571617271314c20f8db613f1689fe3540d724b77008d35105e8e8ca0",
+  "file_hash": "7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be",
+  "file_path": "files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf",
+  "pages": 61,
+  "extraction_quality": {
+    "pages": 61,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be",
+      "content_hash": "e79005a6571617271314c20f8db613f1689fe3540d724b77008d35105e8e8ca0",
+      "path": "files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf",
+      "archived_at": "2026-11-13T15:00:52+00:00"
+    }
+  ],
+  "word_count": 22687,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:52+00:00",
+  "last_checked_at": "2026-11-13T15:06:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/taste"
+  ],
+  "content_updated_at": "2026-11-13T15:00:52+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:52+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We evaluate frontier models on TASTE at max reasoning effort.",
+    "productivity": "We generate AI safety research proposals with Opus 4.6 using existing human-written research\nproposals as seeds."
+  },
+  "classification_input_hash": "e3592f747db4c4341becc9702a66d5065fbc7b6c4444f7dc8f85a34a60502c55"
+}

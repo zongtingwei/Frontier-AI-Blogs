@@ -113,3 +113,11 @@ def test_source_checked_correction_is_not_overwritten_by_older_model_cache(tmp_p
     c.complete(workers=2,root=tmp_path)
     assert len(calls)==4
     assert json.loads((tmp_path/'state/catalog.json').read_text())['openai-test']['tags']==[]
+
+
+def test_pdf_mathematical_brackets_do_not_erase_exact_evidence():
+    text='The parameter is x < 2.\nWe introduced an efficient approach for scaling influence functions to LLMs.\nThe score is y > 0.'
+    item=dict(article_id='pdf',tags=['llm'],evidence={'llm':'We introduced an efficient approach for scaling influence functions to LLMs'},reason='The report develops a model analysis method.')
+    assert c.valid(item,dict(id='pdf'),text)
+    item['evidence']['llm']='The report establishes a clinically effective treatment.'
+    assert not c.valid(item,dict(id='pdf'),text)

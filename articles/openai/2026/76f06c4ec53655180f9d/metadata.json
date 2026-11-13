@@ -1,0 +1,61 @@
+{
+  "id": "76f06c4ec53655180f9d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench: Assessing AI Agents for Multi-Stage Inference Problems in Genomics and Quantitative Biology",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
+  "final_url": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf"
+  ],
+  "published_at": "2026-04-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/76f06c4ec53655180f9d",
+  "content_hash": "64275f151bd48b2941114c76c13a24d52e7b478b32c102143335e93d1b18c115",
+  "file_hash": "85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb",
+  "file_path": "files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb",
+      "content_hash": "64275f151bd48b2941114c76c13a24d52e7b478b32c102143335e93d1b18c115",
+      "path": "files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf",
+      "archived_at": "2026-11-13T14:56:44+00:00"
+    }
+  ],
+  "word_count": 15519,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:56:44+00:00",
+  "last_checked_at": "2026-11-13T15:05:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/introducing-gpt-5-5"
+  ],
+  "content_updated_at": "2026-11-13T14:56:44+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:56:44+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We evaluated a selection of models on the full 103-problem GeneBench suite, comparing recent models in\nthe GPT family with external non-GPT baselines.",
+    "productivity": "an agent must filter and correct data, identify QC or ascertainment problems, choose methods, revise the\nanalysis when intermediate results disagree with the initial plan/hypothesis, and produce a final quantitative\nanswer.",
+    "life-sciences": "The graded target is the additive association of genotype with untreated fasting LDL-C in the invited cohort,"
+  },
+  "classification_input_hash": "7264323b294a2c4858e128a7d015f57e2dc2bb411fb404ff0e99c2c4cc696c73"
+}

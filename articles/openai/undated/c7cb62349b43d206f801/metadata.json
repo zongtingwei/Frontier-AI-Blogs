@@ -1,0 +1,61 @@
+{
+  "id": "c7cb62349b43d206f801",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Scientific computing in the age of agentic AI: an exploratory field report",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf",
+  "final_url": "https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/c7cb62349b43d206f801",
+  "content_hash": "ccb78fe2ec49207931ce845b5e394dcf6b81ca16c643ee6a8a87592cba828c92",
+  "file_hash": "195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127",
+  "file_path": "files/195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127.pdf",
+  "pages": 55,
+  "extraction_quality": {
+    "pages": 55,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127",
+      "content_hash": "ccb78fe2ec49207931ce845b5e394dcf6b81ca16c643ee6a8a87592cba828c92",
+      "path": "files/195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127.pdf",
+      "archived_at": "2026-11-13T14:57:18+00:00"
+    }
+  ],
+  "word_count": 23724,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:18+00:00",
+  "last_checked_at": "2026-11-13T15:05:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/scientific-computing-agentic-ai"
+  ],
+  "content_updated_at": "2026-11-13T14:57:18+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:18+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Coding agents were most effective when the intended result could be checked against an external reference,",
+    "productivity": "The intervention consisted of a backend rewrite/migration of a mature, numerically sensitive scientific\nlibrary, followed by targeted feature development (multi-GPU training) on a pre-release branch.",
+    "life-sciences": "Hifiasm was developed by Cheng et al. in 2021 for haplotype-resolved de novo genome assembly."
+  },
+  "classification_input_hash": "5c791ab70c82c29669fe60e40eea78d42b6b87dcfd1b4af70f32daadc7bd3199"
+}

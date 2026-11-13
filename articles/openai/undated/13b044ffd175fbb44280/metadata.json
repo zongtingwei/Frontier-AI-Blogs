@@ -1,0 +1,60 @@
+{
+  "id": "13b044ffd175fbb44280",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Diverse and Effective Red Teaming with Auto-generated Rewards and Multi-step Reinforcement Learning",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf",
+  "final_url": "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/13b044ffd175fbb44280",
+  "content_hash": "a98851f6fcdd01d5d205090ab4385bcf688b2edffca0a0e2fc4433684c99c924",
+  "file_hash": "9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac",
+  "file_path": "files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": [
+      21
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac",
+      "content_hash": "a98851f6fcdd01d5d205090ab4385bcf688b2edffca0a0e2fc4433684c99c924",
+      "path": "files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf",
+      "archived_at": "2026-11-13T14:57:37+00:00"
+    }
+  ],
+  "word_count": 12006,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:37+00:00",
+  "last_checked_at": "2026-11-13T15:05:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/advancing-red-teaming-with-people-and-ai",
+    "https://openai.com/index/prompt-injections"
+  ],
+  "content_updated_at": "2026-11-13T14:57:37+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:37+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Here we aim to improve how we train a red-teamer LLM to obtain diverse yet\neffective attacks."
+  },
+  "classification_input_hash": "27e6f0803b741bb2f7edc26007f479e7bf3f472059b6a9a1dee603bfcb7f98c6"
+}

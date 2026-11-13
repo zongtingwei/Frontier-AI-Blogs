@@ -1,0 +1,61 @@
+{
+  "id": "f19442ee7f963e4c3b85",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude 3 System Card",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf",
+  "final_url": "https://www-cdn.anthropic.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "March 2024",
+  "date_source": null,
+  "path": "articles/anthropic/undated/f19442ee7f963e4c3b85",
+  "content_hash": "b3d64ba610c43f9d73d598ff57715bce5c2f5dac795187f889919c3200cabd80",
+  "file_hash": "88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d",
+  "file_path": "files/88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d.pdf",
+  "pages": 64,
+  "extraction_quality": {
+    "pages": 64,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d",
+      "content_hash": "b3d64ba610c43f9d73d598ff57715bce5c2f5dac795187f889919c3200cabd80",
+      "path": "files/88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d.pdf",
+      "archived_at": "2026-11-13T14:55:56+00:00"
+    }
+  ],
+  "word_count": 22293,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:56+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:55:56+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:56+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Our core research focus has been training Claude models to be helpful, honest, and harmless.",
+    "productivity": "Our evaluation tests a model’s ability to understand an open source codebase and implement a\npull request, such as a bug fix or new feature, given a natural language description of the desired improvement.",
+    "life-sciences": "Our biological evaluations involve the model answering a series of questions on relevant technical knowledge\nthat could cause harm."
+  },
+  "classification_input_hash": "c31b7ef7d4d0e8e11f1387a7357b1e5e27c481f3a2a7fa4dbeab30a724235d49"
+}

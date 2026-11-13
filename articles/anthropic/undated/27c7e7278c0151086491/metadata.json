@@ -1,0 +1,58 @@
+{
+  "id": "27c7e7278c0151086491",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Values in the Wild: Discovering and Analyzing Values in Real-World Language Model Interactions",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
+  "final_url": "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+    "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/27c7e7278c0151086491",
+  "content_hash": "6e0bc34f4b548acf742a483e71ff2e73853084775ba88e5dba7adee45a3d052d",
+  "file_hash": "fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875",
+  "file_path": "files/fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875",
+      "content_hash": "6e0bc34f4b548acf742a483e71ff2e73853084775ba88e5dba7adee45a3d052d",
+      "path": "files/fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875.pdf",
+      "archived_at": "2026-11-13T15:00:25+00:00"
+    }
+  ],
+  "word_count": 16679,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:25+00:00",
+  "last_checked_at": "2026-11-13T15:06:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/values-wild"
+  ],
+  "content_updated_at": "2026-11-13T15:00:25+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:25+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Studying values expression enables identification of undesirable model behaviors."
+  },
+  "classification_input_hash": "e2a5941dc08ad3b0d47072cc34f7f8f5478b05612a5d9cc7012cb21b93ce43ac"
+}

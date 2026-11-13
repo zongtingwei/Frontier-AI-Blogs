@@ -1,0 +1,59 @@
+{
+  "id": "045ef5cf3e7868a858c3",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2502.12115",
+  "canonical_url": "https://arxiv.org/pdf/2502.12115",
+  "final_url": "https://arxiv.org/pdf/2502.12115",
+  "aliases": [
+    "https://arxiv.org/pdf/2502.12115"
+  ],
+  "published_at": "2025-05-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/045ef5cf3e7868a858c3",
+  "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
+  "file_hash": "5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8",
+  "file_path": "files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8",
+      "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
+      "path": "files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 15550,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/swe-lancer"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "As language models grow more capable, it is increasingly important to publish challenging, un-hackable software engineering\nbenchmarks.",
+    "productivity": "Attempting tasks with o1 before passing failed tasks to freelancers could reduce costs by 1/3 on Diamond IC SWE tasks."
+  },
+  "classification_input_hash": "c931bcd4abf834892d413698f920d7560d49ac13f79cd37c244dfbd360e48acb"
+}

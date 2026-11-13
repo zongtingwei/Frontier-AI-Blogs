@@ -1,0 +1,53 @@
+{
+  "id": "4a3dfad91f75e22c371f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Variational Option Discovery Algorithms",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1807.10299",
+  "canonical_url": "https://arxiv.org/pdf/1807.10299",
+  "final_url": "https://arxiv.org/pdf/1807.10299",
+  "aliases": [
+    "https://arxiv.org/pdf/1807.10299"
+  ],
+  "published_at": "2018-07-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/4a3dfad91f75e22c371f",
+  "content_hash": "62bd9667760d890fa14940dea131c9506b003580799df89b1647a7ae0a1ba29d",
+  "file_hash": "a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604",
+  "file_path": "files/a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604",
+      "content_hash": "62bd9667760d890fa14940dea131c9506b003580799df89b1647a7ae0a1ba29d",
+      "path": "files/a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604.pdf",
+      "archived_at": "2026-11-13T15:07:44+00:00"
+    }
+  ],
+  "word_count": 8242,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:44+00:00",
+  "last_checked_at": "2026-11-13T15:07:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/variational-option-discovery-algorithms"
+  ],
+  "content_updated_at": "2026-11-13T15:07:44+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:44+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "086958c160a446ebf1b504b24bff7da789399e4a5df400745b099ce9ac0c2edd"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ac969b5fe8e231193f74",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Understanding Sycophancy in Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2310.13548",
+  "canonical_url": "https://arxiv.org/pdf/2310.13548",
+  "final_url": "https://arxiv.org/pdf/2310.13548",
+  "aliases": [
+    "https://arxiv.org/pdf/2310.13548"
+  ],
+  "published_at": "2025-05-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/ac969b5fe8e231193f74",
+  "content_hash": "93c22ebc1248f33a1ae212f62df61283c56c363999605858f59a7043bdc54724",
+  "file_hash": "ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36",
+  "file_path": "files/ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36",
+      "content_hash": "93c22ebc1248f33a1ae212f62df61283c56c363999605858f59a7043bdc54724",
+      "path": "files/ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 17971,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We show humans and PMs sometimes prefer sycophantic responses over truthful ones (§4)."
+  },
+  "classification_input_hash": "676e128c4096978ab449cf2816491d8a6987928a35f0f3f36c14c3fb77361510"
+}

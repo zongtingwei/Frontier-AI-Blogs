@@ -1,0 +1,61 @@
+{
+  "id": "0c1629d8d07d676c2aae",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Language Models are Few-Shot Learners",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2005.14165",
+  "canonical_url": "https://arxiv.org/pdf/2005.14165",
+  "final_url": "https://arxiv.org/pdf/2005.14165",
+  "aliases": [
+    "https://arxiv.org/pdf/2005.14165"
+  ],
+  "published_at": "2020-07-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2020/0c1629d8d07d676c2aae",
+  "content_hash": "f2e9ab18111a16202cff21087d6da233e783691bcf096e78beb11e3efb8837a5",
+  "file_hash": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+  "file_path": "files/97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83.pdf",
+  "pages": 75,
+  "extraction_quality": {
+    "pages": 75,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+      "content_hash": "f2e9ab18111a16202cff21087d6da233e783691bcf096e78beb11e3efb8837a5",
+      "path": "files/97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83.pdf",
+      "archived_at": "2026-11-13T14:57:28+00:00"
+    }
+  ],
+  "word_count": 38572,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:28+00:00",
+  "last_checked_at": "2026-11-13T15:05:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/customizing-gpt-3",
+    "https://openai.com/index/improving-language-model-behavior",
+    "https://openai.com/index/language-models-are-few-shot-learners",
+    "https://openai.com/index/openai-api",
+    "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft"
+  ],
+  "content_updated_at": "2026-11-13T14:57:28+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:28+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We emphasize that these “learning” curves involve no\ngradient updates or fine-tuning, just increasing numbers of demonstrations given as conditioning."
+  },
+  "classification_input_hash": "d5b4943ce3165d602e1fd0eda85bc06009de8795d6c3284428d0e2d79018ee0a"
+}

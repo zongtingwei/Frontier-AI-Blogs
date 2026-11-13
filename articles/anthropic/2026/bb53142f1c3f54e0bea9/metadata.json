@@ -1,0 +1,61 @@
+{
+  "id": "bb53142f1c3f54e0bea9",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+  "final_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf"
+  ],
+  "published_at": "2026-10-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/bb53142f1c3f54e0bea9",
+  "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
+  "file_hash": "ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56",
+  "file_path": "files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf",
+  "pages": 38,
+  "extraction_quality": {
+    "pages": 38,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56",
+      "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
+      "path": "files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf",
+      "archived_at": "2026-11-13T14:59:57+00:00"
+    }
+  ],
+  "word_count": 33413,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:57+00:00",
+  "last_checked_at": "2026-11-13T15:06:35+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/early-progress-drug-development"
+  ],
+  "content_updated_at": "2026-11-13T14:59:57+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:57+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Claude had revised its memo, the working page, the run order",
+    "productivity": "In one week, one of us, working with Claude, took a data package to one plan across five CROs",
+    "life-sciences": "Meanwhile, mice treated with the tetravalent construct developed about twice the peak force and grip strength\nof vehicle-treated mice."
+  },
+  "classification_input_hash": "d80a619c03f959f335bef6e40bd8768c8d1a2ae3520b3003b7bc4d0993248737"
+}

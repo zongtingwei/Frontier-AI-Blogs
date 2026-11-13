@@ -1,0 +1,59 @@
+{
+  "id": "25ee161a9d20c8278065",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Opportunities and Risks of LLMs for Scalable Deliberation with Polis",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2306.11932",
+  "canonical_url": "https://arxiv.org/pdf/2306.11932",
+  "final_url": "https://arxiv.org/pdf/2306.11932",
+  "aliases": [
+    "https://arxiv.org/pdf/2306.11932"
+  ],
+  "published_at": "2023-06-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2023/25ee161a9d20c8278065",
+  "content_hash": "391ebcf3ca0fb133853e0d7f9d8b0b98b80c335c0114957d81bdff023558f89c",
+  "file_hash": "314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b",
+  "file_path": "files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf",
+  "pages": 45,
+  "extraction_quality": {
+    "pages": 45,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b",
+      "content_hash": "391ebcf3ca0fb133853e0d7f9d8b0b98b80c335c0114957d81bdff023558f89c",
+      "path": "files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf",
+      "archived_at": "2026-11-13T15:08:33+00:00"
+    }
+  ],
+  "word_count": 18103,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:33+00:00",
+  "last_checked_at": "2026-11-13T15:08:33+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/democratic-inputs-to-ai-grant-program-update"
+  ],
+  "content_updated_at": "2026-11-13T15:08:33+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:33+00:00",
+  "tag_evidence": {
+    "llm": "We evaluated vote prediction by prompting an LLM with a participant’s previous voting\nhistory and asking if the participant would agree or disagree with a given comment",
+    "productivity": "Both of these summaries concur with manual analysis of the data, and demonstrate\nthat LLMs are capable of summarizing data from Polis conversations."
+  },
+  "classification_input_hash": "28f97f3a8ab53ac8f50c435f240615517a3d2eec6cbe8953734bb3029cf14ab6"
+}

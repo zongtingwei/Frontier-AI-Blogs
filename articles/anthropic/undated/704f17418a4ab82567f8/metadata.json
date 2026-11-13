@@ -1,0 +1,57 @@
+{
+  "id": "704f17418a4ab82567f8",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2406.10162",
+  "canonical_url": "https://arxiv.org/pdf/2406.10162",
+  "final_url": "https://arxiv.org/pdf/2406.10162",
+  "aliases": [
+    "https://arxiv.org/pdf/2406.10162"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/704f17418a4ab82567f8",
+  "content_hash": "a1351f0b9e255b02743199bad4b8ff3b0ca50f9be423a76ff124acaae9b85185",
+  "file_hash": "13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022",
+  "file_path": "files/13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022",
+      "content_hash": "a1351f0b9e255b02743199bad4b8ff3b0ca50f9be423a76ff124acaae9b85185",
+      "path": "files/13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022.pdf",
+      "archived_at": "2026-11-13T15:08:58+00:00"
+    }
+  ],
+  "word_count": 14575,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:58+00:00",
+  "last_checked_at": "2026-11-13T15:08:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/reward-tampering"
+  ],
+  "content_updated_at": "2026-11-13T15:08:58+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:58+00:00",
+  "tag_evidence": {
+    "llm": "We train LLM assistants on environments from our curriculum and measure whether they learn\ngaming behaviors which generalize to unseen environments."
+  },
+  "classification_input_hash": "cda2b368c9e5d143c1f56aaa53fc7629167bd266dc7187f481b98d38d59b0ae9"
+}

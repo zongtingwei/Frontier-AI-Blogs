@@ -1,0 +1,53 @@
+{
+  "id": "3f88716c94488be09a04",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Transfer of Adversarial Robustness Between Perturbation Types",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1905.01034",
+  "canonical_url": "https://arxiv.org/pdf/1905.01034",
+  "final_url": "https://arxiv.org/pdf/1905.01034",
+  "aliases": [
+    "https://arxiv.org/pdf/1905.01034"
+  ],
+  "published_at": "2019-05-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/3f88716c94488be09a04",
+  "content_hash": "2eb24c2f857e606bebe71adb4eac2bb8309b36ef298cbbba4d2d72a3c5402e2a",
+  "file_hash": "5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de",
+  "file_path": "files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de",
+      "content_hash": "2eb24c2f857e606bebe71adb4eac2bb8309b36ef298cbbba4d2d72a3c5402e2a",
+      "path": "files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6447,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "5be20df7ea36c355b74e3658ec3303472055fd6e2fa04d06eaa6601cb24fc4c4"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ea84ca618b26b2e01cc5",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets",
+  "description": null,
+  "url": "https://cdn.openai.com/palms.pdf",
+  "canonical_url": "https://cdn.openai.com/palms.pdf",
+  "final_url": "https://cdn.openai.com/palms.pdf",
+  "aliases": [
+    "https://cdn.openai.com/palms.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/ea84ca618b26b2e01cc5",
+  "content_hash": "2a161b42aab66825724be0d4e5c631c81475cf0e3e12302b825288006ac8a9a7",
+  "file_hash": "c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc",
+  "file_path": "files/c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc",
+      "content_hash": "2a161b42aab66825724be0d4e5c631c81475cf0e3e12302b825288006ac8a9a7",
+      "path": "files/c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc.pdf",
+      "archived_at": "2026-11-13T14:57:26+00:00"
+    }
+  ],
+  "word_count": 15009,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:26+00:00",
+  "last_checked_at": "2026-11-13T15:05:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/improving-language-model-behavior"
+  ],
+  "content_updated_at": "2026-11-13T14:57:26+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:26+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We found that ﬁne-tuning on a small but curated dataset can help improve language model\nbehavior and have a larger impact as model size increases."
+  },
+  "classification_input_hash": "1af3d4922bc7f09fef2c95b95f2a197900da4e8dc32889a04d267a6ff6dbb950"
+}

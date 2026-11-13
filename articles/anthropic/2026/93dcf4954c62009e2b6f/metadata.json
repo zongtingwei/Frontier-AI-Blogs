@@ -1,0 +1,61 @@
+{
+  "id": "93dcf4954c62009e2b6f",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Autonomous de novo protein binder design with Claude",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+  "final_url": "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf"
+  ],
+  "published_at": "2026-08-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/93dcf4954c62009e2b6f",
+  "content_hash": "b1a044a28eaadf7ee31281f77988a37b90718675bcf4131982e85b596ce2040d",
+  "file_hash": "2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0",
+  "file_path": "files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0",
+      "content_hash": "b1a044a28eaadf7ee31281f77988a37b90718675bcf4131982e85b596ce2040d",
+      "path": "files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf",
+      "archived_at": "2026-11-13T15:00:03+00:00"
+    }
+  ],
+  "word_count": 14500,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:03+00:00",
+  "last_checked_at": "2026-11-13T15:06:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+  ],
+  "content_updated_at": "2026-11-13T15:00:03+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:03+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Claude ran every campaign autonomously from one protocol prompt (about 16,000 words)",
+    "productivity": "What the campaigns establish is that an AI agent can exercise this expertise autonomously, across 16 targets\nat once and within one to two days.",
+    "life-sciences": "By the integrated call, 354 of the 1,320 designs bound their targets, a hit rate of 26.8%."
+  },
+  "classification_input_hash": "2d8badd3834ab592e3784e4bf67e772ef2307a030c660a92a34c21571107fa35"
+}

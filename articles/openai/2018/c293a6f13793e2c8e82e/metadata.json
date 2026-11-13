@@ -1,0 +1,53 @@
+{
+  "id": "c293a6f13793e2c8e82e",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning with Opponent-Learning Awareness",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1709.04326",
+  "canonical_url": "https://arxiv.org/pdf/1709.04326",
+  "final_url": "https://arxiv.org/pdf/1709.04326",
+  "aliases": [
+    "https://arxiv.org/pdf/1709.04326"
+  ],
+  "published_at": "2018-09-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/c293a6f13793e2c8e82e",
+  "content_hash": "2fc5fe1e9c98be481e7e5dda957cafa06162f902eb6823b755d9389519754499",
+  "file_hash": "aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2",
+  "file_path": "files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2",
+      "content_hash": "2fc5fe1e9c98be481e7e5dda957cafa06162f902eb6823b755d9389519754499",
+      "path": "files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 9747,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-with-opponent-learning-awareness"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "59c2d372de26ac7b77fa178e456b5b3b4209bebb3864f5aa0c9b035cdae99d86"
+}

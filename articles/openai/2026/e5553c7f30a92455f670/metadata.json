@@ -1,0 +1,61 @@
+{
+  "id": "e5553c7f30a92455f670",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5.3 Instant System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5-3-instant",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-5-3-instant/gpt-5-3-instant.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-5-3-instant/gpt-5-3-instant.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-5-3-instant",
+    "https://deploymentsafety.openai.com/gpt-5-3-instant/gpt-5-3-instant.pdf"
+  ],
+  "published_at": "2026-03-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/e5553c7f30a92455f670",
+  "content_hash": "cae49ec3d218e62a9db9528a19bfd943ee84567b269ddd98d4aed085cf9b9331",
+  "file_hash": "a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087",
+  "file_path": "files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087",
+      "content_hash": "cae49ec3d218e62a9db9528a19bfd943ee84567b269ddd98d4aed085cf9b9331",
+      "path": "files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf",
+      "archived_at": "2026-11-13T14:51:54+00:00"
+    }
+  ],
+  "word_count": 1112,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:51:54+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:51:54+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:51:54+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We conducted benchmark evaluations across disallowed content categories.",
+    "life-sciences": "HealthBench comprises 5,000 realistic (potentially multi-turn) health\nconversations. Model responses are evaluated with example-specific rubrics."
+  },
+  "classification_input_hash": "dab2c9dd8160caa5ef124507c1be1f427465e7ecfa5bce760dcdd4280a0f4b8e"
+}

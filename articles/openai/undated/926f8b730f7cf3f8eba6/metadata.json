@@ -1,0 +1,64 @@
+{
+  "id": "926f8b730f7cf3f8eba6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "OpenAI o3 and o4-mini System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/o3",
+  "canonical_url": "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+  "final_url": "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+    "https://deploymentsafety.openai.com/o3"
+  ],
+  "published_at": "2025-04-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/undated/926f8b730f7cf3f8eba6",
+  "content_hash": "e11d44348947ad4948a7c41deed2b9bec506705607eb7b2ac23769dabc09f80b",
+  "file_hash": "32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab",
+  "file_path": "files/32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab.pdf",
+  "pages": 33,
+  "extraction_quality": {
+    "pages": 33,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab",
+      "content_hash": "0f41368a799299163ff1d53328a9ade37b19a2813566ab801f9e305f745b7508",
+      "path": "files/32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab.pdf",
+      "archived_at": "2026-11-13T14:52:35+00:00"
+    }
+  ],
+  "word_count": 10089,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:47+00:00",
+  "first_archived_at": "2026-11-13T14:52:35+00:00",
+  "last_checked_at": "2026-11-13T15:06:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/sitemap.xml",
+    "https://www.anthropic.com/news/claude-4",
+    "https://www.anthropic.com/news/claude-opus-4-1"
+  ],
+  "content_updated_at": "2026-11-13T14:58:36+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:35+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "OpenAI reasoning models are trained to reason through reinforcement learning.",
+    "productivity": "We test models on their ability to replicate pull request\ncontributions by OpenAI employees, which measures our progress towards this capability.",
+    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 fully held-out virology troubleshooting questions from SecureBio."
+  },
+  "classification_input_hash": "4d86a06de1e2d1322db284168f27ed9d31b6bf71317b3226239987fb49d74ad2"
+}

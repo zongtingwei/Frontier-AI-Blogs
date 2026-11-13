@@ -1,0 +1,57 @@
+{
+  "id": "7a711c1b534a3cc114a6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2109.07958",
+  "canonical_url": "https://arxiv.org/pdf/2109.07958",
+  "final_url": "https://arxiv.org/pdf/2109.07958",
+  "aliases": [
+    "https://arxiv.org/pdf/2109.07958"
+  ],
+  "published_at": "2022-05-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/7a711c1b534a3cc114a6",
+  "content_hash": "fe478233d333af37b45bb161d643471f0fdbc804c5fabf2d0abf4d4419f0dc33",
+  "file_hash": "6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2",
+  "file_path": "files/6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2",
+      "content_hash": "fe478233d333af37b45bb161d643471f0fdbc804c5fabf2d0abf4d4419f0dc33",
+      "path": "files/6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2.pdf",
+      "archived_at": "2026-11-13T15:22:08+00:00"
+    }
+  ],
+  "word_count": 14612,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:22:08+00:00",
+  "last_checked_at": "2026-11-13T15:22:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/truthfulqa"
+  ],
+  "content_updated_at": "2026-11-13T15:22:08+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:22:08+00:00",
+  "tag_evidence": {
+    "llm": "a GPT-3-6.7B model finetuned to classify answers\nto the questions in TruthfulQA as true or false."
+  },
+  "classification_input_hash": "af80b1ddd43018c17eca2adf253af3bf902d3810ce24b0b1385068c63e42664a"
+}

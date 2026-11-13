@@ -1,0 +1,53 @@
+{
+  "id": "e7ab189c7814e4dd1590",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Prediction and Control with Temporal Segment Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.04070",
+  "canonical_url": "https://arxiv.org/pdf/1703.04070",
+  "final_url": "https://arxiv.org/pdf/1703.04070",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.04070"
+  ],
+  "published_at": "2017-07-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/e7ab189c7814e4dd1590",
+  "content_hash": "16f879fbd50a35ab732728bf7a0586fd9d51edf695208d0be32c8ff1f175ba44",
+  "file_hash": "7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f",
+  "file_path": "files/7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f",
+      "content_hash": "16f879fbd50a35ab732728bf7a0586fd9d51edf695208d0be32c8ff1f175ba44",
+      "path": "files/7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7860,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/prediction-and-control-with-temporal-segment-models"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "a272599e3ebd2e83d1e06e17975792e460cb2957e6409860c067b200b5dc97fe"
+}

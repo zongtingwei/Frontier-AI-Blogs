@@ -1,0 +1,57 @@
+{
+  "id": "bc5e181e05c35d31bf4e",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Domain Randomization and Generative Models for Robotic Grasping",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1710.06425",
+  "canonical_url": "https://arxiv.org/pdf/1710.06425",
+  "final_url": "https://arxiv.org/pdf/1710.06425",
+  "aliases": [
+    "https://arxiv.org/pdf/1710.06425"
+  ],
+  "published_at": "2018-04-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/bc5e181e05c35d31bf4e",
+  "content_hash": "e0395cde02ffd22d604e36d7ee7d2bbb2188b7d57a79a670323775afbbf3dba8",
+  "file_hash": "6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3",
+  "file_path": "files/6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3",
+      "content_hash": "e0395cde02ffd22d604e36d7ee7d2bbb2188b7d57a79a670323775afbbf3dba8",
+      "path": "files/6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7071,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/domain-randomization-and-generative-models-for-robotic-grasping"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We propose a novel generative model architecture and"
+  },
+  "classification_input_hash": "09e7d3aec7c6bc941d928899e100c26ce5213800a1944438f879b69a1ff50cdb"
+}

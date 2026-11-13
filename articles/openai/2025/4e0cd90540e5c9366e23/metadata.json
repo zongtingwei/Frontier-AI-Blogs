@@ -1,0 +1,60 @@
+{
+  "id": "4e0cd90540e5c9366e23",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "OpenAI o3-mini System Card",
+  "description": null,
+  "url": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf",
+  "canonical_url": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf",
+  "final_url": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf",
+  "aliases": [
+    "https://cdn.openai.com/o3-mini-system-card-feb10.pdf"
+  ],
+  "published_at": "2025-01-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/4e0cd90540e5c9366e23",
+  "content_hash": "b211d08390aaa6aa9a4ec8e65b938a74cc20006804903718840c3fed22db6b11",
+  "file_hash": "420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa",
+  "file_path": "files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa",
+      "content_hash": "b211d08390aaa6aa9a4ec8e65b938a74cc20006804903718840c3fed22db6b11",
+      "path": "files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf",
+      "archived_at": "2026-11-13T14:57:51+00:00"
+    }
+  ],
+  "word_count": 12267,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:51+00:00",
+  "last_checked_at": "2026-11-13T15:05:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/o3-mini-system-card",
+    "https://www.anthropic.com/news/claude-3-7-sonnet"
+  ],
+  "content_updated_at": "2026-11-13T14:57:51+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:51+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "OpenAI reasoning models are trained with reinforcement learning to perform complex reasoning.",
+    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 virology troubleshooting questions from SecureBio."
+  },
+  "classification_input_hash": "196ec0c23fe5133413652d998a7acbfc4275e067c7698382a55645f21086c73f"
+}

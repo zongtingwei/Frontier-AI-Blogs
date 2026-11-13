@@ -1,0 +1,57 @@
+{
+  "id": "2c3c3032a456f2aa0938",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Question Decomposition Improves the Faithfulness of Model-Generated Reasoning",
+  "description": null,
+  "url": "https://assets.claude.com/8154fb1d828cdc390dc1fa442d84034948679c47.pdf",
+  "canonical_url": "https://assets.claude.com/8154fb1d828cdc390dc1fa442d84034948679c47.pdf",
+  "final_url": "https://assets.claude.com/8154fb1d828cdc390dc1fa442d84034948679c47.pdf",
+  "aliases": [
+    "https://assets.claude.com/8154fb1d828cdc390dc1fa442d84034948679c47.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/2c3c3032a456f2aa0938",
+  "content_hash": "416a298a314dc1e613fe8160bbeecd320c1b616d7e10b572c5b6dc8b34aebd30",
+  "file_hash": "eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d",
+  "file_path": "files/eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d",
+      "content_hash": "416a298a314dc1e613fe8160bbeecd320c1b616d7e10b572c5b6dc8b34aebd30",
+      "path": "files/eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d.pdf",
+      "archived_at": "2026-11-13T15:00:11+00:00"
+    }
+  ],
+  "word_count": 17652,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:11+00:00",
+  "last_checked_at": "2026-11-13T15:06:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning"
+  ],
+  "content_updated_at": "2026-11-13T15:00:11+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:11+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We evaluate ways to prompt LLMs to answer questions"
+  },
+  "classification_input_hash": "0d62fcccfeb98ebe3c80178a30715e188165e75a03113c916cb10cd961deacc6"
+}

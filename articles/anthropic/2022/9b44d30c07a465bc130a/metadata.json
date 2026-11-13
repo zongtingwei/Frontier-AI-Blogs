@@ -1,0 +1,57 @@
+{
+  "id": "9b44d30c07a465bc130a",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2204.05862",
+  "canonical_url": "https://arxiv.org/pdf/2204.05862",
+  "final_url": "https://arxiv.org/pdf/2204.05862",
+  "aliases": [
+    "https://arxiv.org/pdf/2204.05862"
+  ],
+  "published_at": "2022-04-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2022/9b44d30c07a465bc130a",
+  "content_hash": "2ba3a2f0ee4822c3b4ee0aa406bc6fc20b0a4be661423993cc8ef2e510d9e7c1",
+  "file_hash": "26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b",
+  "file_path": "files/26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b.pdf",
+  "pages": 74,
+  "extraction_quality": {
+    "pages": 74,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b",
+      "content_hash": "2ba3a2f0ee4822c3b4ee0aa406bc6fc20b0a4be661423993cc8ef2e510d9e7c1",
+      "path": "files/26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b.pdf",
+      "archived_at": "2026-11-13T15:09:39+00:00"
+    }
+  ],
+  "word_count": 39980,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:09:39+00:00",
+  "last_checked_at": "2026-11-13T15:09:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback"
+  ],
+  "content_updated_at": "2026-11-13T15:09:39+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:09:39+00:00",
+  "tag_evidence": {
+    "llm": "We have shown that it’s possible to use reinforcement learning from human feedback to train language models"
+  },
+  "classification_input_hash": "c8b5beb6f3a54d1dbfbbb5998dc334f7ec8f094f56a38c7a807fb70b1773ebfa"
+}

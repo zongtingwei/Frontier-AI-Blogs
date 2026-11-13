@@ -1,0 +1,57 @@
+{
+  "id": "4b8cf107df7118e0ffe8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Training language models to follow instructions with human feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2203.02155",
+  "canonical_url": "https://arxiv.org/pdf/2203.02155",
+  "final_url": "https://arxiv.org/pdf/2203.02155",
+  "aliases": [
+    "https://arxiv.org/pdf/2203.02155"
+  ],
+  "published_at": "2022-03-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/4b8cf107df7118e0ffe8",
+  "content_hash": "fd6498271feb7055bde7fab011d3f9b983b8fb509fee89adff4a7a22e329051e",
+  "file_hash": "c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98",
+  "file_path": "files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf",
+  "pages": 68,
+  "extraction_quality": {
+    "pages": 68,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98",
+      "content_hash": "fd6498271feb7055bde7fab011d3f9b983b8fb509fee89adff4a7a22e329051e",
+      "path": "files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf",
+      "archived_at": "2026-11-13T15:07:29+00:00"
+    }
+  ],
+  "word_count": 29729,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:29+00:00",
+  "last_checked_at": "2026-11-13T15:07:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/instruction-following"
+  ],
+  "content_updated_at": "2026-11-13T15:07:29+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:29+00:00",
+  "tag_evidence": {
+    "llm": "We focus on fine-tuning approaches to aligning language models."
+  },
+  "classification_input_hash": "78aa9f8f15a12df84b21deb18d473a0681a12ba9845af7ebe0fe269b57a361e0"
+}

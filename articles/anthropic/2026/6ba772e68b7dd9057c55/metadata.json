@@ -1,0 +1,71 @@
+{
+  "id": "6ba772e68b7dd9057c55",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "System Card: Claude Fable 5 & Claude Mythos 5",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+  "final_url": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
+  ],
+  "published_at": "2026-06-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/6ba772e68b7dd9057c55",
+  "content_hash": "0d019894380baa3a63c80f7a416fe774e6d869ae32c026c28f3f30a0b2880bdd",
+  "file_hash": "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a",
+  "file_path": "files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf",
+  "pages": 319,
+  "extraction_quality": {
+    "pages": 319,
+    "low_text_pages": [
+      111,
+      112,
+      126,
+      150,
+      201
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a",
+      "content_hash": "0d019894380baa3a63c80f7a416fe774e6d869ae32c026c28f3f30a0b2880bdd",
+      "path": "files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf",
+      "archived_at": "2026-11-13T14:59:27+00:00"
+    }
+  ],
+  "word_count": 82658,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:27+00:00",
+  "last_checked_at": "2026-11-13T15:06:19+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/reward-seeker",
+    "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+    "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+    "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+    "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+  ],
+  "content_updated_at": "2026-11-13T14:59:27+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:27+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We evaluated Claude Mythos 5 in a variety of multi-agent configurations.",
+    "productivity": "They had a successful design discussion\nwith Claude, after which Claude implemented an initial version with tests.",
+    "life-sciences": "We evaluated the model’s ability to understand the relationship between biomolecular\nstructure and function."
+  },
+  "classification_input_hash": "194c5ef2f55f91d799d9472b049fc423fd50d5b72c3a14c3540d730ce15d1a04"
+}

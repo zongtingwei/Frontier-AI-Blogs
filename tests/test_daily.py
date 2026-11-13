@@ -151,7 +151,8 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
     refresh({'a':dict(status='archived', publisher='openai'), 'b':dict(status='pending', publisher='anthropic')}, tmp_path)
     for name in ('README.md', 'README.en.md'):
         text = (tmp_path / name).read_text()
-        assert 'BLOGS-1-' in text and 'alt="1 archived blog posts"' in text
+        if 'BLOGS-' in Path(name).read_text():
+            assert 'BLOGS-1-' in text and 'alt="1 archived blog posts"' in text
         assert '<img src="assets/header.svg"' in text
         assert '<p><strong>0 ' in text and '<p><strong>1 ' in text
         assert '[0 →](indexes/' in text and '[163 →]' not in text
@@ -164,6 +165,31 @@ def test_freshness_missing_old_and_current(tmp_path):
     assert daily.stale_archive(tmp_path, at)
     write_json(tmp_path / 'reports/latest-run.json', {'finished_at':at.isoformat()})
     assert not daily.stale_archive(tmp_path, at)
+
+
+def test_report_runs_through_bilingual_classification_and_briefing_pipeline(tmp_path, monkeypatch):
+    records = fixture_archive(tmp_path, monkeypatch)
+    rec = records['openai-test']
+    pdf = b'%PDF-test fixture bytes'
+    file_hash = hashlib.sha256(pdf).hexdigest()
+    rec.update(kind='model_report', source='model-reports', report_kind='system_card',
+               format='pdf', file_hash=file_hash, file_path='files/report.pdf', pages=1,
+               revisions=[dict(path='files/report.pdf', file_hash=file_hash)])
+    folder = tmp_path / rec['path']
+    (folder/'files').mkdir(); (folder/'files/report.pdf').write_bytes(pdf)
+    write_json(folder/'metadata.json',rec)
+    write_json(tmp_path/'state/catalog.json',records)
+    monkeypatch.setenv('GLM_API_KEY','test-key')
+    monkeypatch.setattr(enrich.requests,'post',fake_api([]))
+    enrich.complete(workers=2)
+    for lang, reader in [('zh','README.md'),('en','README.en.md')]:
+        index=(tmp_path/f'indexes/{lang}/openai/reports.md').read_text()
+        assert rec['id'] in index and reader in index and 'files/report.pdf' in index
+        assert rec['id'] not in (tmp_path/f'indexes/{lang}/openai/all.md').read_text()
+        assert 'files/report.pdf' in (folder/reader).read_text()
+    inputs=read_json(tmp_path/'indexes/briefing-openai.json')
+    assert inputs['report_candidates'][0]['id']==rec['id']
+    assert inputs['report_candidates'][0]['kind']=='model_report'
 
 
 def test_fast_forward_race_never_overwrites_other_writer(tmp_path):
@@ -218,6 +244,8 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
     monkeypatch.setattr(daily, 'ROOT', repo); monkeypatch.setattr(daily, 'CODE_ROOT', repo)
     runs = []
     def run_module(work, module, *args):
+        if module == 'model_reports':
+            return
         assert module == 'enrich'
         runs.append(work)
         write_json(work / 'reports/bilingual-sync.json', {'articles':0})

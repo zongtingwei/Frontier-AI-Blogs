@@ -1,0 +1,57 @@
+{
+  "id": "d8518e1959f54324352b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Model Spec Midtraining: Improving How Alignment Training Generalizes",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2605.02087",
+  "canonical_url": "https://arxiv.org/pdf/2605.02087",
+  "final_url": "https://arxiv.org/pdf/2605.02087",
+  "aliases": [
+    "https://arxiv.org/pdf/2605.02087"
+  ],
+  "published_at": "2026-05-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/d8518e1959f54324352b",
+  "content_hash": "3d42982cf324b62379e6735081d9f7c5b58e474ae735b693bc02732c3b66a801",
+  "file_hash": "29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2",
+  "file_path": "files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf",
+  "pages": 72,
+  "extraction_quality": {
+    "pages": 72,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2",
+      "content_hash": "3d42982cf324b62379e6735081d9f7c5b58e474ae735b693bc02732c3b66a801",
+      "path": "files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 34291,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/msm"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We find that MSM controls and improves alignment generalization from limited demonstration data."
+  },
+  "classification_input_hash": "da5016f40797234c50196b9a1ac0369e7552d3b8e12d0bfb5ed15b4c411b3091"
+}

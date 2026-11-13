@@ -1,0 +1,53 @@
+{
+  "id": "992dfcd82176c8c82d76",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Extensions and Limitations of the Neural GPU",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.00736",
+  "canonical_url": "https://arxiv.org/pdf/1611.00736",
+  "final_url": "https://arxiv.org/pdf/1611.00736",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.00736"
+  ],
+  "published_at": "2016-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/992dfcd82176c8c82d76",
+  "content_hash": "1226f660340c4653a5812c0d70a3d0045023e26a73763daa03c81a0beae0d694",
+  "file_hash": "898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7",
+  "file_path": "files/898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7",
+      "content_hash": "1226f660340c4653a5812c0d70a3d0045023e26a73763daa03c81a0beae0d694",
+      "path": "files/898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 6196,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "8797d2fa6ab21e0f124f85693a5c6df4e4e1d8021db8bcb75a0a15b0827a15d8"
+}

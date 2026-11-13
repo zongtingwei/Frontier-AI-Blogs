@@ -1,0 +1,57 @@
+{
+  "id": "8cec42a82018e48a29d9",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Capacity for Moral Self-Correction in Large Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2302.07459",
+  "canonical_url": "https://arxiv.org/pdf/2302.07459",
+  "final_url": "https://arxiv.org/pdf/2302.07459",
+  "aliases": [
+    "https://arxiv.org/pdf/2302.07459"
+  ],
+  "published_at": "2023-02-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2023/8cec42a82018e48a29d9",
+  "content_hash": "6d4ce1a0b81e704e97f1d9b97e4f4f7316c09c1330806cce8ec7b23dd42d4f59",
+  "file_hash": "5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487",
+  "file_path": "files/5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487",
+      "content_hash": "6d4ce1a0b81e704e97f1d9b97e4f4f7316c09c1330806cce8ec7b23dd42d4f59",
+      "path": "files/5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 13621,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We study decoder-only transformer models fine-tuned with Reinforcement Learning from Human Feedback"
+  },
+  "classification_input_hash": "be71f3fd522ec8656890c5dbdc8401e199028a9c8040f7359c4bd0bc51f92cb7"
+}

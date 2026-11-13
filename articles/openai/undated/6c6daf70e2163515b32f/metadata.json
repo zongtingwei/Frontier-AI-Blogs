@@ -1,0 +1,57 @@
+{
+  "id": "6c6daf70e2163515b32f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "description": null,
+  "url": "https://cdn.openai.com/papers/whisper.pdf",
+  "canonical_url": "https://cdn.openai.com/papers/whisper.pdf",
+  "final_url": "https://cdn.openai.com/papers/whisper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/papers/whisper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/6c6daf70e2163515b32f",
+  "content_hash": "bba9fdb09ee2a49bcd85ac19d4787ddda1aefec42f148b4c63b1aee4a653a808",
+  "file_hash": "03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675",
+  "file_path": "files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675",
+      "content_hash": "bba9fdb09ee2a49bcd85ac19d4787ddda1aefec42f148b4c63b1aee4a653a808",
+      "path": "files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 17683,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/whisper"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "A sequence-to-sequence Transformer model is trained on many different speech processing tasks,"
+  },
+  "classification_input_hash": "debf0e177708515052ebf526cb4d36fa0571f40ab13f5400ec7451a933519984"
+}

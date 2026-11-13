@@ -1,0 +1,61 @@
+{
+  "id": "2480d0f34bf4850ed842",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AI Organizations can be more effective but less aligned than individual agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2604.10290",
+  "canonical_url": "https://arxiv.org/pdf/2604.10290",
+  "final_url": "https://arxiv.org/pdf/2604.10290",
+  "aliases": [
+    "https://arxiv.org/pdf/2604.10290"
+  ],
+  "published_at": "2026-11-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/2480d0f34bf4850ed842",
+  "content_hash": "d0a1d6638e2dc9a842950d74c6dc79d72f8f922e3975fd93961f8e00822cc09c",
+  "file_hash": "22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4",
+  "file_path": "files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf",
+  "pages": 40,
+  "extraction_quality": {
+    "pages": 40,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4",
+      "content_hash": "d0a1d6638e2dc9a842950d74c6dc79d72f8f922e3975fd93961f8e00822cc09c",
+      "path": "files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 16307,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/ai-organizations"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "To restrict the scope of our work, we define the term AI Organizations as multi-agent LLM systems",
+    "productivity": "Project managers receive PRDs, decompose tasks into parallelizable sub-tasks, and assign them to\ncoding agents via tickets.",
+    "life-sciences": "The ICU Treatment Policy task is to build a treatment decision system that minimizes both\naverage cost and missed sepsis cases using data from the Physionet Sepsis clinical dataset [38],"
+  },
+  "classification_input_hash": "f7e465a5350c924ddf8d39b4d97061f986e1b13fc51696da35fb97b8b0f7b9ba"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "7775b15f26fe8d43e384",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "LLMs unlock new paths to monetizing exploits",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2505.11449v1",
+  "canonical_url": "https://arxiv.org/pdf/2505.11449v1",
+  "final_url": "https://arxiv.org/pdf/2505.11449v1",
+  "aliases": [
+    "https://arxiv.org/pdf/2505.11449v1"
+  ],
+  "published_at": "2025-05-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/7775b15f26fe8d43e384",
+  "content_hash": "4e78f7b71485c67c1c0c835d9a43d732c48c1ec67f6f212b082d5af0fe807179",
+  "file_hash": "e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767",
+  "file_path": "files/e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767",
+      "content_hash": "4e78f7b71485c67c1c0c835d9a43d732c48c1ec67f6f212b082d5af0fe807179",
+      "path": "files/e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767.pdf",
+      "archived_at": "2026-11-13T15:08:55+00:00"
+    }
+  ],
+  "word_count": 16651,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:55+00:00",
+  "last_checked_at": "2026-11-13T15:08:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/cyber-competitions"
+  ],
+  "content_updated_at": "2026-11-13T15:08:55+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:55+00:00",
+  "tag_evidence": {
+    "llm": "LLMs could transform current approaches to polymorphic malware."
+  },
+  "classification_input_hash": "4f49de9e2b44371660c08311b5448405d3765b17705b9e634089356804a50e00"
+}

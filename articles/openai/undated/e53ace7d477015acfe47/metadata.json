@@ -1,0 +1,58 @@
+{
+  "id": "e53ace7d477015acfe47",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "CUA eval extra information",
+  "description": null,
+  "url": "https://cdn.openai.com/cua/CUA_eval_extra_information.pdf",
+  "canonical_url": "https://cdn.openai.com/cua/CUA_eval_extra_information.pdf",
+  "final_url": "https://cdn.openai.com/cua/CUA_eval_extra_information.pdf",
+  "aliases": [
+    "https://cdn.openai.com/cua/CUA_eval_extra_information.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/e53ace7d477015acfe47",
+  "content_hash": "d87be88164d1e9ff3a7c9def78202f03beb9c3a42c75cd9e011344edbdf41fd5",
+  "file_hash": "5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89",
+  "file_path": "files/5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89",
+      "content_hash": "d87be88164d1e9ff3a7c9def78202f03beb9c3a42c75cd9e011344edbdf41fd5",
+      "path": "files/5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89.pdf",
+      "archived_at": "2026-11-13T14:57:00+00:00"
+    }
+  ],
+  "word_count": 2664,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:00+00:00",
+  "last_checked_at": "2026-11-13T15:05:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/computer-using-agent",
+    "https://openai.com/index/new-tools-for-building-agents"
+  ],
+  "content_updated_at": "2026-11-13T14:57:00+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:00+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "This document includes extra information to how we evaluated our Computer Using Agent, including"
+  },
+  "classification_input_hash": "eb25b02660ca4db1460797c0a28c235685a0cd3846f1fd9f1184a5b829c22499"
+}

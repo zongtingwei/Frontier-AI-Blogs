@@ -1,0 +1,57 @@
+{
+  "id": "ffc09cbf8f7fa5bdccc8",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2404.13208",
+  "canonical_url": "https://arxiv.org/pdf/2404.13208",
+  "final_url": "https://arxiv.org/pdf/2404.13208",
+  "aliases": [
+    "https://arxiv.org/pdf/2404.13208"
+  ],
+  "published_at": "2024-04-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/ffc09cbf8f7fa5bdccc8",
+  "content_hash": "4b68999f3d99413aea5ecaabf290a9a53b1f7ed0a33cca6377bf326bb7bd1a09",
+  "file_hash": "fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4",
+  "file_path": "files/fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4",
+      "content_hash": "4b68999f3d99413aea5ecaabf290a9a53b1f7ed0a33cca6377bf326bb7bd1a09",
+      "path": "files/fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 7056,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "instruction hierarchy teaches LLMs to prioritize privileged instructions"
+  },
+  "classification_input_hash": "64ade1a73d7d00b85f8129ff4fd6b3fc6b072fa7a1389c2ba605ebd114036dca"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ac681cd0663a3bbe19ff",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Large-Scale Study of Curiosity-Driven Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1808.04355",
+  "canonical_url": "https://arxiv.org/pdf/1808.04355",
+  "final_url": "https://arxiv.org/pdf/1808.04355",
+  "aliases": [
+    "https://arxiv.org/pdf/1808.04355"
+  ],
+  "published_at": "2018-08-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/ac681cd0663a3bbe19ff",
+  "content_hash": "fabfb3310f37726d097eb84a9627506bba83cc39bb98a5cddd0e1c1c87976021",
+  "file_hash": "281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005",
+  "file_path": "files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005",
+      "content_hash": "fabfb3310f37726d097eb84a9627506bba83cc39bb98a5cddd0e1c1c87976021",
+      "path": "files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf",
+      "archived_at": "2026-11-13T15:08:14+00:00"
+    }
+  ],
+  "word_count": 8495,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:14+00:00",
+  "last_checked_at": "2026-11-13T15:08:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/large-scale-study-of-curiosity-driven-learning"
+  ],
+  "content_updated_at": "2026-11-13T15:08:14+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:14+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "5aa21fdf64b4623908919e33aab3781d0f5941ee3bc33e59204cb3df833bc82c"
+}

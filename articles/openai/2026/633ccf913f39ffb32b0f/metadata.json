@@ -1,0 +1,60 @@
+{
+  "id": "633ccf913f39ffb32b0f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2605.11086",
+  "canonical_url": "https://arxiv.org/pdf/2605.11086",
+  "final_url": "https://arxiv.org/pdf/2605.11086",
+  "aliases": [
+    "https://arxiv.org/pdf/2605.11086"
+  ],
+  "published_at": "2026-05-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/633ccf913f39ffb32b0f",
+  "content_hash": "190b71200c4dca921fb851871aafb6969093da97f1ae057f891beb61463ce8a6",
+  "file_hash": "c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f",
+  "file_path": "files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f",
+      "content_hash": "190b71200c4dca921fb851871aafb6969093da97f1ae057f891beb61463ce8a6",
+      "path": "files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 10428,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+    "https://openai.com/index/previewing-gpt-5-6-sol",
+    "https://www.anthropic.com/news/glasswing-initial-update",
+    "https://www.anthropic.com/research/exploit-evals"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "We evaluate a range of frontier models that have strong coding and cybersecurity capabilities"
+  },
+  "classification_input_hash": "7655a28f8b7b128aadea2c2587ef551613a2aba6f0e30e840b7f9374a5999b45"
+}

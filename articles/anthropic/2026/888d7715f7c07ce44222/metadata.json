@@ -1,0 +1,57 @@
+{
+  "id": "888d7715f7c07ce44222",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2601.10387",
+  "canonical_url": "https://arxiv.org/pdf/2601.10387",
+  "final_url": "https://arxiv.org/pdf/2601.10387",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.10387"
+  ],
+  "published_at": "2026-01-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/888d7715f7c07ce44222",
+  "content_hash": "37894241911f4a180d963a35e38dc139b952270c559a5c83ea94bfce2c1c248e",
+  "file_hash": "e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09",
+  "file_path": "files/e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09.pdf",
+  "pages": 54,
+  "extraction_quality": {
+    "pages": 54,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09",
+      "content_hash": "37894241911f4a180d963a35e38dc139b952270c559a5c83ea94bfce2c1c248e",
+      "path": "files/e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09.pdf",
+      "archived_at": "2026-11-13T15:00:11+00:00"
+    }
+  ],
+  "word_count": 28256,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:11+00:00",
+  "last_checked_at": "2026-11-13T15:06:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/assistant-axis"
+  ],
+  "content_updated_at": "2026-11-13T15:00:11+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:11+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this section, we introduce a method to stabilize the Assistant persona called activation capping,"
+  },
+  "classification_input_hash": "e83a3736a45adf68caabd76be6f609870a77df22f5f2c112c601e8b0534c7e0a"
+}

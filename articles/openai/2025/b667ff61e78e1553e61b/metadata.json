@@ -1,0 +1,61 @@
+{
+  "id": "b667ff61e78e1553e61b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Deep Research System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/deep-research",
+  "canonical_url": "https://cdn.openai.com/deep-research-system-card.pdf",
+  "final_url": "https://cdn.openai.com/deep-research-system-card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/deep-research-system-card.pdf",
+    "https://deploymentsafety.openai.com/deep-research"
+  ],
+  "published_at": "2025-02-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/b667ff61e78e1553e61b",
+  "content_hash": "acdf85fd6fc921f887ad59faf8077495937a5dda3d4e2898d7758fa23f839854",
+  "file_hash": "6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a",
+  "file_path": "files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf",
+  "pages": 36,
+  "extraction_quality": {
+    "pages": 36,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a",
+      "content_hash": "acdf85fd6fc921f887ad59faf8077495937a5dda3d4e2898d7758fa23f839854",
+      "path": "files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf",
+      "archived_at": "2026-11-13T14:52:09+00:00"
+    }
+  ],
+  "word_count": 11856,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:09+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-13T14:52:09+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:09+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Deep research was trained on new browsing datasets created specifically for research use cases.",
+    "life-sciences": "We evaluated deep research on a suite of chemical and biological threat creation evaluations,\noutlined below."
+  },
+  "classification_input_hash": "14d1e6184c3be408f1778aed8f77c170fe6e3f5bda503dad7a92d79ab4d9a628"
+}

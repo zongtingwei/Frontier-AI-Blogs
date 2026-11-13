@@ -1,0 +1,53 @@
+{
+  "id": "79b48758ae4bc1586698",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Dota 2 with Large Scale Deep Reinforcement Learning",
+  "description": null,
+  "url": "https://cdn.openai.com/dota-2.pdf",
+  "canonical_url": "https://cdn.openai.com/dota-2.pdf",
+  "final_url": "https://cdn.openai.com/dota-2.pdf",
+  "aliases": [
+    "https://cdn.openai.com/dota-2.pdf"
+  ],
+  "published_at": "2019-12-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/79b48758ae4bc1586698",
+  "content_hash": "bbf425507b34c816780d96b5501e322e3e0ce068159018d4d27179256ef9ef67",
+  "file_hash": "2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e",
+  "file_path": "files/2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e.pdf",
+  "pages": 66,
+  "extraction_quality": {
+    "pages": 66,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e",
+      "content_hash": "bbf425507b34c816780d96b5501e322e3e0ce068159018d4d27179256ef9ef67",
+      "path": "files/2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e.pdf",
+      "archived_at": "2026-11-13T14:58:02+00:00"
+    }
+  ],
+  "word_count": 27099,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:02+00:00",
+  "last_checked_at": "2026-11-13T15:05:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ai-and-efficiency"
+  ],
+  "content_updated_at": "2026-11-13T14:58:02+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "0939493ce91364b09e63691029612fccd8fa2b8d2304f4c632f2c421d3284809"
+}

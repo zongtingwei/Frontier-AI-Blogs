@@ -1,0 +1,61 @@
+{
+  "id": "6c43cfd5a39ae70d0d20",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Detecting and countering misuse of AI: September 2026",
+  "description": null,
+  "url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+  "canonical_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+  "final_url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+  "aliases": [
+    "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf"
+  ],
+  "published_at": "2026-09-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/6c43cfd5a39ae70d0d20",
+  "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
+  "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
+  "file_path": "files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf",
+  "pages": 154,
+  "extraction_quality": {
+    "pages": 154,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
+      "content_hash": "0c074c66fe1a391475f853981a3ae0b223348b3ebd7f3c737705f6a0da9ee3a7",
+      "path": "files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf",
+      "archived_at": "2026-11-13T15:00:35+00:00"
+    }
+  ],
+  "word_count": 37884,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:35+00:00",
+  "last_checked_at": "2026-11-13T15:06:47+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/threat-intelligence-report-september-2026"
+  ],
+  "content_updated_at": "2026-11-13T15:00:35+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:35+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "We’ve also built classifiers designed specifically to detect adversarial extraction.",
+    "productivity": "In parallel, the actor used Claude, combined with browser automation agents, to run the\nback office for these procurement efforts.",
+    "life-sciences": "Here, we present five case studies of actors using our models in ways that could support\nbiological weapons development."
+  },
+  "classification_input_hash": "2ea32d58688d837d6a3423b301fd888843457f6a73ce801297b85c930a61eeaa"
+}

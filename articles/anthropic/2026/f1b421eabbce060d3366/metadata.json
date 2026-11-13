@@ -1,0 +1,57 @@
+{
+  "id": "f1b421eabbce060d3366",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Gradient Routing Localizes and Removes Unintended Behaviors in RL",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2610.17062",
+  "canonical_url": "https://arxiv.org/pdf/2610.17062",
+  "final_url": "https://arxiv.org/pdf/2610.17062",
+  "aliases": [
+    "https://arxiv.org/pdf/2610.17062"
+  ],
+  "published_at": "2026-10-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/f1b421eabbce060d3366",
+  "content_hash": "a1880d49c1d4c3bf281eba1a474da1e597dcce05876dad2ce2d77d62c84d224a",
+  "file_hash": "4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393",
+  "file_path": "files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393",
+      "content_hash": "a1880d49c1d4c3bf281eba1a474da1e597dcce05876dad2ce2d77d62c84d224a",
+      "path": "files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf",
+      "archived_at": "2026-11-13T15:01:23+00:00"
+    }
+  ],
+  "word_count": 16637,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:23+00:00",
+  "last_checked_at": "2026-11-13T15:07:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/graft"
+  ],
+  "content_updated_at": "2026-11-13T15:01:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:23+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "GRAFT adapts gradient routing [22, 23] to language model post-training."
+  },
+  "classification_input_hash": "f47fb3c53316d0c140b0034e3f3436984d0c1eb3a8dcbc4104bd88d5cbe4da8a"
+}

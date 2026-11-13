@@ -1,0 +1,67 @@
+{
+  "id": "add74e2fa0d003e6420f",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Claude Sonnet 5.5 System Card",
+  "description": null,
+  "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
+  "canonical_url": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf",
+  "final_url": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf",
+  "aliases": [
+    "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf",
+    "https://www.anthropic.com/claude-sonnet-5-5-system-card"
+  ],
+  "published_at": null,
+  "publication_label": "September 2026",
+  "date_source": null,
+  "path": "articles/anthropic/undated/add74e2fa0d003e6420f",
+  "content_hash": "8313b6dfca7ad5facdce8df7745cae8f2ad977f5c0d76915e5c3b26e9e4c5e60",
+  "file_hash": "89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785",
+  "file_path": "files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf",
+  "pages": 148,
+  "extraction_quality": {
+    "pages": 148,
+    "low_text_pages": [
+      62,
+      70,
+      75,
+      90
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785",
+      "content_hash": "8313b6dfca7ad5facdce8df7745cae8f2ad977f5c0d76915e5c3b26e9e4c5e60",
+      "path": "files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf",
+      "archived_at": "2026-11-13T14:52:21+00:00"
+    }
+  ],
+  "word_count": 33744,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:52:21+00:00",
+  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/system-cards"
+  ],
+  "content_updated_at": "2026-11-13T14:52:21+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:21+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Claude\n \nSonnet\n \n5.5\n \nis\n \na\n \nnew\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic,\n \nreleased\n \nfor\n \ngeneral\n \naccess.",
+    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets.",
+    "life-sciences": "This\n \nassessment\n \nlooks\n \nat\n \nmodels’\n \nability\n \nto\n \nassist\n \nwith\n \nmolecular\n \nbiology\n \nprotocols."
+  },
+  "classification_input_hash": "c4b6210446d9f8ee7e135ba4ff3f8df7e795a813b59dddd079418e4af51780bb"
+}

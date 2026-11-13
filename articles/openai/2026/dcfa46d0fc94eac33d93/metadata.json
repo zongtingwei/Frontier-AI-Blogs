@@ -1,0 +1,57 @@
+{
+  "id": "dcfa46d0fc94eac33d93",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "GeneBench-Pro Case Study: Transcript-specific lncRNA Dependency versus Local-locus Effects",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/genebench-pro/crispr-target-validation-lncrna-transcript-or-genomic-locus.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/genebench-pro/crispr-target-validation-lncrna-transcript-or-genomic-locus.pdf",
+  "final_url": "https://cdn.openai.com/pdf/genebench-pro/crispr-target-validation-lncrna-transcript-or-genomic-locus.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/genebench-pro/crispr-target-validation-lncrna-transcript-or-genomic-locus.pdf"
+  ],
+  "published_at": "2026-06-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/dcfa46d0fc94eac33d93",
+  "content_hash": "c6dc2b91a4dc3d6be19c2a28191cb282e68ea58e993e04f1d58edbd8f941f92b",
+  "file_hash": "a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83",
+  "file_path": "files/a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83",
+      "content_hash": "c6dc2b91a4dc3d6be19c2a28191cb282e68ea58e993e04f1d58edbd8f941f92b",
+      "path": "files/a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83.pdf",
+      "archived_at": "2026-11-13T15:01:48+00:00"
+    }
+  ],
+  "word_count": 5746,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:01:48+00:00",
+  "last_checked_at": "2026-11-13T15:07:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/genebench-pro/case-studies"
+  ],
+  "content_updated_at": "2026-11-13T15:01:48+00:00",
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:01:48+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "life-sciences": "Long-noncoding-RNA CRISPR interference (CRISPRi) screens often nominate loci before it is\nclear whether the growth phenotype is caused by the RNA transcript, the promoter, or a nearby\ncoding gene."
+  },
+  "classification_input_hash": "b72a4eefcd68e12c5473bf98136a868cbe43eb26978d00365c5afb530f824523"
+}

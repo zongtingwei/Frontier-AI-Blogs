@@ -1,0 +1,57 @@
+{
+  "id": "fcad9796b559747fea2b",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2604.16812",
+  "canonical_url": "https://arxiv.org/pdf/2604.16812",
+  "final_url": "https://arxiv.org/pdf/2604.16812",
+  "aliases": [
+    "https://arxiv.org/pdf/2604.16812"
+  ],
+  "published_at": "2026-04-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/fcad9796b559747fea2b",
+  "content_hash": "fead425934e48c50f13dba1e4330954d4a51da3273bd77da7212e2991fb9f132",
+  "file_hash": "133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a",
+  "file_path": "files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a",
+      "content_hash": "fead425934e48c50f13dba1e4330954d4a51da3273bd77da7212e2991fb9f132",
+      "path": "files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 12513,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/introspection-adapters"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Introspection adapters (IAs) change LLMs to report their own learned behaviors."
+  },
+  "classification_input_hash": "e0dcf7f56971b21cc54fd8468aed287cbff1e075c2ec1a3ab30275c67faac75e"
+}

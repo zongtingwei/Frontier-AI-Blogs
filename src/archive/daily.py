@@ -74,7 +74,7 @@ def restore_completed(previous, work):
         except (OSError, ValueError, KeyError, yaml.YAMLError):
             continue
     # Preserve unresolved findings across retries; stale fingerprints are ignored.
-    for name in ('english-review', 'classification'):
+    for name in ('english-review', 'classification', 'model-reports', 'report-cli'):
         cache = previous / '.cache' / name
         if cache.is_dir():
             shutil.copytree(cache, work / '.cache' / name, dirs_exist_ok=True)
@@ -157,9 +157,20 @@ def execute(args):
             # Reuse clean, successful task checkouts; retain failed work for recovery.
             if not reusable:
                 subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout', str(CODE_ROOT), str(work)], check=True)
+            # Carry repository-specific network overrides into isolated daily checkouts.
+            for option in ('http.proxy', 'https.proxy'):
+                setting = git(CODE_ROOT, 'config', '--local', '--get', option, check=False)
+                if setting.returncode == 0:
+                    git(work, 'config', '--local', option, setting.stdout.strip())
+            if (CODE_ROOT / '.gitattributes').exists():
+                common = git(CODE_ROOT, 'rev-parse', '--path-format=absolute', '--git-common-dir').stdout.strip()
+                git(work, 'config', '--local', 'lfs.storage', str(Path(common) / 'lfs'))
+                git(work, 'lfs', 'install', '--local')
             git(work, 'remote', 'set-url', 'origin', args.remote)
             git(work, 'fetch', '--quiet', 'origin', 'main')
             git(work, 'checkout', '--quiet', '--detach', 'origin/main')
+            if (work / '.gitattributes').exists():
+                git(work, 'lfs', 'pull', 'origin')
             if args.command == 'sync' and previous != work:
                 restore_completed(previous, work)
             write_json(state_path, dict(status='running', worktree=str(work), started_at=now()))
@@ -170,6 +181,9 @@ def execute(args):
                     options = ['--workers', str(args.workers)]
                     if args.credentials_docx:
                         options += ['--credentials-docx', str(args.credentials_docx)]
+                    run_module(work, 'model_reports', *options)
+                    if previous != work:
+                        restore_completed(previous, work)
                     run_module(work, 'enrich', *options)
                     result = read_json(work / 'reports/bilingual-sync.json', {})
                 else:

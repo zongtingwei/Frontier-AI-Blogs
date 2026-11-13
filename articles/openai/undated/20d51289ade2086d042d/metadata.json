@@ -1,0 +1,63 @@
+{
+  "id": "20d51289ade2086d042d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "AI and Covert Influence Operations: Latest Trends",
+  "description": null,
+  "url": "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+  "canonical_url": "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+  "final_url": "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+  "aliases": [
+    "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/20d51289ade2086d042d",
+  "content_hash": "bc956862f355dbac676fa06e6d2713bca23a0fab4bad77fc1a0aa02eea696924",
+  "file_hash": "149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d",
+  "file_path": "files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d",
+      "content_hash": "bc956862f355dbac676fa06e6d2713bca23a0fab4bad77fc1a0aa02eea696924",
+      "path": "files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf",
+      "archived_at": "2026-11-13T14:55:25+00:00"
+    }
+  ],
+  "word_count": 6802,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:55:25+00:00",
+  "last_checked_at": "2026-11-13T15:05:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
+    "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno"
+  ],
+  "content_updated_at": "2026-11-13T14:55:25+00:00",
+  "tags": [
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:55:25+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "productivity": "AI allows analysts to assess larger\nvolumes of data at greater speeds, refine code and queries, and work across many more\nlanguages effectively."
+  },
+  "classification_input_hash": "839b06eda07705e3e20036632fd5fc344cd8c002f7449689819629ce46b30805"
+}

@@ -76,3 +76,9 @@ PYTHONPATH=src python -m archive.english_review verify --require-complete
 PYTHONPATH=src python -m archive.validate
 pytest -q
 ```
+
+## 技术报告推送
+
+两条推送同时读取 `candidates` 和 `report_candidates`。报告包括技术报告、System Card、Model Card 与修订版，按公司筛选、按正文版本去重。优先新发布或实质修订的报告；历史补录标明“往期报告”，不能当作当天发布。
+
+报告条目提供中英文摘要和已归档 PDF 链接。发布博客和对应报告合并介绍，分别说明博客要点与报告中的方法、评测和限制。只有报告全文归档、双语摘要核对和分类完成后才进入候选。正文哈希变化会使摘要、分类和候选重新检查。PDF 原始字节变化而提取正文不变时保留文件修订，但不重复推送同一内容。

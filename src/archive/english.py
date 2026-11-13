@@ -48,10 +48,19 @@ def write_english_pages(records, root):
                  f'[{company} blogs]({relative(index + "/README.md", reader, root)}) · '
                  f'[Browse by year]({relative(index + "/by-year/" + year_of(rec) + ".md", reader, root)}) · '
                  '[Chinese summary](README.md) · [Archived original](original.md)', '',
-                 f'Published: {rec.get("published_at") or "Date not specified"}', '',
+                 f'Published: {rec.get("published_at") or rec.get("publication_label") or "Date not specified"}', '',
                  english['summary'], '', '## Practical use', '', english['value'], '',
                  '## Evidence and limitations', '', english['limitations'], '',
                  f'[Source]({rec.get("canonical_url") or rec["url"]})'])
+            if rec.get('kind') == 'model_report':
+                text = reader.read_text()
+                _, body = text.split('Published:', 1)
+                save(reader, [f'# {english["title_en"]}', '',
+                    f'[{company} reports]({relative(index + "/reports.md", reader, root)}) · '
+                    f'[Archived {rec["format"].upper()}]({rec["file_path"]}) · [Extracted text](original.md) · '
+                    '[Chinese summary](README.md)', '', 'Report date: ' + body])
+        if rec.get('kind') == 'model_report':
+            continue
         rows.append(dict(article_id=rec['id'], publisher=rec['publisher'],
                          title=english['title_en'] if english else rec.get('title') or rec['url'],
                          original_title=rec.get('title'), published_at=rec.get('published_at'),
@@ -117,6 +126,7 @@ def write_english_pages(records, root):
                  f'[Home](../../../README.en.md) · [Chinese index](../../zh/{publisher}/README.md)', '',
                  f'**{len(selected):,} blog posts** · **{sum(bool(r["english_summary"]) for r in selected):,} English summaries**', '',
                  '**[All blog posts](all.md)** · [Browse by year](by-year/README.md)', '',
+                 '**[Technical reports & System/Model Cards](reports.md)**', '',
                  '## Browse by topic', '', '| Topic | Blog posts |', '| :--- | ---: |']
         lines += [f'| [{label}]({t}.md) | {sum(t in r["tags"] for r in selected):,} |' for t, label in TOPICS.items()]
         lines += ['', '## Browse by year', '', ' · '.join(
@@ -130,6 +140,8 @@ def write_english_pages(records, root):
     write_reports(rows, root)
     write_download_page(rows, root)
     write_updates(rows, root)
+    from archive.model_reports import render as render_reports
+    render_reports(records, root)
 
 
 def write_reports(rows, root):
@@ -177,6 +189,9 @@ def write_download_page(rows, root):
                   'Fields: company, title, original title, publication date, topics, source URL, and reading-page path.' if key == 'articles' else
                   'Fields: company, English title, original title, publication date, topics, reading-page path, source URL, and English summary.', '',
                   f'[Download {label}](public/{key}.en.jsonl?raw=1)']
+    lines += ['', '<a id="reports"></a>', '', '## Technical reports & model cards', '',
+              'Fields: company, report type, title, date, topics, PDF path, and file checksum.', '',
+              '[Download report index](public/model-reports.jsonl?raw=1) · [OpenAI reports](en/openai/reports.md) · [Anthropic reports](en/anthropic/reports.md)']
     save(root / 'indexes/data.en.md', lines)
 
 

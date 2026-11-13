@@ -1,0 +1,65 @@
+{
+  "id": "026a83dad2dbfcec0d5f",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Risk Report: August 2026",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
+  "final_url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/026a83dad2dbfcec0d5f",
+  "content_hash": "bc03e2f7960b99b3f1e1eedf56522166823bc5ae2a194b97c0f0376545aa43f6",
+  "file_hash": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+  "file_path": "files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf",
+  "pages": 186,
+  "extraction_quality": {
+    "pages": 186,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+      "content_hash": "bc03e2f7960b99b3f1e1eedf56522166823bc5ae2a194b97c0f0376545aa43f6",
+      "path": "files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf",
+      "archived_at": "2026-11-13T14:58:23+00:00"
+    }
+  ],
+  "word_count": 65958,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:23+00:00",
+  "last_checked_at": "2026-11-13T15:06:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/reward-seeker",
+    "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+    "https://www.anthropic.com/news/improving-alignment-security-efforts",
+    "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+  ],
+  "content_updated_at": "2026-11-13T14:58:23+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:23+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "In this section we assess the risk that catastrophic harm might be caused by misalignment\nin current Anthropic models.",
+    "productivity": "Several interviewees also reported significant time savings in research and\nresearch-adjacent tasks such as figure-making, data analysis, and in non-R&D support\ntasks such as planning and decision-making.",
+    "life-sciences": "This section covers risks related to two of our RSP threat models: one centered around\nnon-novel chemical/biological weapons production, and one on novel chemical/biological\nweapons production."
+  },
+  "classification_input_hash": "bffbe4bd0ca1238d6f2a5c513b9f584134838265ecfbd7e1365071e2d14b91bc"
+}

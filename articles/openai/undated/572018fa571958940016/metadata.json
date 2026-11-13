@@ -1,0 +1,57 @@
+{
+  "id": "572018fa571958940016",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Resilient AI Supercomputer Networking using MRC and SRv6",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/resilient-ai-supercomputer-networking-using-mrc-and-srv6.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/resilient-ai-supercomputer-networking-using-mrc-and-srv6.pdf",
+  "final_url": "https://cdn.openai.com/pdf/resilient-ai-supercomputer-networking-using-mrc-and-srv6.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/resilient-ai-supercomputer-networking-using-mrc-and-srv6.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/572018fa571958940016",
+  "content_hash": "1dbb588f5f820cade91bae6b3f4a176a67755e90e8e5895195352c5280b253c9",
+  "file_hash": "7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae",
+  "file_path": "files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae",
+      "content_hash": "1dbb588f5f820cade91bae6b3f4a176a67755e90e8e5895195352c5280b253c9",
+      "path": "files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf",
+      "archived_at": "2026-11-13T15:18:23+00:00"
+    }
+  ],
+  "word_count": 13598,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/mrc-supercomputer-networking"
+  ],
+  "content_updated_at": "2026-11-13T15:18:23+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:23+00:00",
+  "tag_evidence": {
+    "llm": "been used to train frontier large language models (LLMs)"
+  },
+  "classification_input_hash": "76c3b993370bfb74f8553e191dadecb549c2d751378c42eaf51474c51b1e15a6"
+}

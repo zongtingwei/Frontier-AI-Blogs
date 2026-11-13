@@ -1,0 +1,57 @@
+{
+  "id": "23d0852bdc284fcdaf7b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "FFJORD: Free-form continuous dynamics for scalable reversible generative models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1810.01367",
+  "canonical_url": "https://arxiv.org/pdf/1810.01367",
+  "final_url": "https://arxiv.org/pdf/1810.01367",
+  "aliases": [
+    "https://arxiv.org/pdf/1810.01367"
+  ],
+  "published_at": "2018-10-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/23d0852bdc284fcdaf7b",
+  "content_hash": "376501a472c79f5d6964b5018f599df7c6f65f58459c568798a61763ff38665f",
+  "file_hash": "8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03",
+  "file_path": "files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03",
+      "content_hash": "376501a472c79f5d6964b5018f599df7c6f65f58459c568798a61763ff38665f",
+      "path": "files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf",
+      "archived_at": "2026-11-13T15:08:28+00:00"
+    }
+  ],
+  "word_count": 6269,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:08:28+00:00",
+  "last_checked_at": "2026-11-13T15:08:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ffjord"
+  ],
+  "content_updated_at": "2026-11-13T15:08:28+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:08:28+00:00",
+  "tag_evidence": {
+    "llm": "We have presented FFJORD, a reversible generative model for high dimensional data"
+  },
+  "classification_input_hash": "0e5249eac81777a4c244667fda6aee7815371d8be0385bf5acb464928b7bd1fb"
+}

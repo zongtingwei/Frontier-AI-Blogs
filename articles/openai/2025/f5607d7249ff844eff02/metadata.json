@@ -1,0 +1,57 @@
+{
+  "id": "f5607d7249ff844eff02",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Weight-sparse transformers have interpretable circuits",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.13653",
+  "canonical_url": "https://arxiv.org/pdf/2511.13653",
+  "final_url": "https://arxiv.org/pdf/2511.13653",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.13653"
+  ],
+  "published_at": "2025-11-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/f5607d7249ff844eff02",
+  "content_hash": "8a7e7115568ffca149ad9070220df59a97b13580a7ff741a096c4723e4ba7151",
+  "file_hash": "5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac",
+  "file_path": "files/5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac",
+      "content_hash": "8a7e7115568ffca149ad9070220df59a97b13580a7ff741a096c4723e4ba7151",
+      "path": "files/5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac.pdf",
+      "archived_at": "2026-11-13T14:57:48+00:00"
+    }
+  ],
+  "word_count": 16210,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:57:48+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/understanding-neural-networks-through-sparse-circuits"
+  ],
+  "content_updated_at": "2026-11-13T14:57:48+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:57:48+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Using sparse models and bridges to edit representations of an existing dense model."
+  },
+  "classification_input_hash": "1763117cd9d6e1a5d82f48ddba6db03450ce65041c4d3813843fcf6b8d7dc38d"
+}

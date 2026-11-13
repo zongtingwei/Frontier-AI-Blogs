@@ -1,0 +1,53 @@
+{
+  "id": "9e7f2dbe5f93a5d5e4a2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Quantifying Generalization in Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1812.02341",
+  "canonical_url": "https://arxiv.org/pdf/1812.02341",
+  "final_url": "https://arxiv.org/pdf/1812.02341",
+  "aliases": [
+    "https://arxiv.org/pdf/1812.02341"
+  ],
+  "published_at": "2019-07-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/9e7f2dbe5f93a5d5e4a2",
+  "content_hash": "4c17524970a6dd8d45262060cdbd8402b33aac3da6afafeb60f8a9bfbc802be9",
+  "file_hash": "6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b",
+  "file_path": "files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b",
+      "content_hash": "4c17524970a6dd8d45262060cdbd8402b33aac3da6afafeb60f8a9bfbc802be9",
+      "path": "files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf",
+      "archived_at": "2026-11-13T14:59:01+00:00"
+    }
+  ],
+  "word_count": 5779,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:59:01+00:00",
+  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/quantifying-generalization-in-reinforcement-learning"
+  ],
+  "content_updated_at": "2026-11-13T14:59:01+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:59:01+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {},
+  "classification_input_hash": "630766007edfc1a4e00c65f5914d89facfae9507834409eb9328c3ed5bd354b9"
+}

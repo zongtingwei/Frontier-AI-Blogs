@@ -1,0 +1,57 @@
+{
+  "id": "18f9163fe847539b3220",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Responsible Scaling Policy Evaluations Report – Claude 3 Opus",
+  "description": null,
+  "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/210523b8e11b09c704c5e185fd362fe9e648d457.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/210523b8e11b09c704c5e185fd362fe9e648d457.pdf",
+  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/210523b8e11b09c704c5e185fd362fe9e648d457.pdf",
+  "aliases": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/210523b8e11b09c704c5e185fd362fe9e648d457.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/18f9163fe847539b3220",
+  "content_hash": "6b4f65144f96bdac0d180e5c1c218d8b1e9b20980a7d88e6c329bf4d8d26fcf9",
+  "file_hash": "d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a",
+  "file_path": "files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a",
+      "content_hash": "6b4f65144f96bdac0d180e5c1c218d8b1e9b20980a7d88e6c329bf4d8d26fcf9",
+      "path": "files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf",
+      "archived_at": "2026-11-13T14:58:55+00:00"
+    }
+  ],
+  "word_count": 5339,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T14:58:55+00:00",
+  "last_checked_at": "2026-11-13T15:06:19+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy"
+  ],
+  "content_updated_at": "2026-11-13T14:58:55+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:58:55+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Our Autonomous Replication and Adaption (ARA) evaluations involve the model attempting a\nseries of tasks autonomously in custom environments."
+  },
+  "classification_input_hash": "4fc1280c50acb9a988f04903ac4c7b2ab50dbc35a0e735bd4f62cd531c092fcf"
+}

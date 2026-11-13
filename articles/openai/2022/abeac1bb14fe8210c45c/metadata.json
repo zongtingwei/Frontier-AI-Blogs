@@ -1,0 +1,57 @@
+{
+  "id": "abeac1bb14fe8210c45c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Point·E: A System for Generating 3D Point Clouds from Complex Prompts",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2212.08751",
+  "canonical_url": "https://arxiv.org/pdf/2212.08751",
+  "final_url": "https://arxiv.org/pdf/2212.08751",
+  "aliases": [
+    "https://arxiv.org/pdf/2212.08751"
+  ],
+  "published_at": "2022-12-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/abeac1bb14fe8210c45c",
+  "content_hash": "8f840944adbb00352f91e1e17e8d028c6513fb0513204158f7f1611354907625",
+  "file_hash": "b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334",
+  "file_path": "files/b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334",
+      "content_hash": "8f840944adbb00352f91e1e17e8d028c6513fb0513204158f7f1611354907625",
+      "path": "files/b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334.pdf",
+      "archived_at": "2026-11-13T15:18:24+00:00"
+    }
+  ],
+  "word_count": 8865,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/point-e"
+  ],
+  "content_updated_at": "2026-11-13T15:18:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "tag_evidence": {
+    "llm": "Next, a point cloud diffusion stack conditions on this image to produce a 3D RGB point cloud."
+  },
+  "classification_input_hash": "eac7ebb36f2b75cb3eb89e9f7d459ed9b4d45b152882cfba14532d3cac80ad5a"
+}

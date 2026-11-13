@@ -1,0 +1,61 @@
+{
+  "id": "e8fe003d60c979b4b5ef",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "Addendum to GPT-4o System Card: Native image generation",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/4o-native-image-generation",
+  "canonical_url": "https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf",
+  "final_url": "https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf",
+  "aliases": [
+    "https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf",
+    "https://deploymentsafety.openai.com/4o-native-image-generation"
+  ],
+  "published_at": "2025-03-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/e8fe003d60c979b4b5ef",
+  "content_hash": "99b4b30bce8d701e85d15fe3d54748f1eaf679ec888b81e46ad2803e94bcce18",
+  "file_hash": "8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29",
+  "file_path": "files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29",
+      "content_hash": "022830b59a67f8ac95f63716c5efb184f6198b562eaec970e1d6160d7f10b7a7",
+      "path": "files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf",
+      "archived_at": "2026-11-13T14:52:03+00:00"
+    }
+  ],
+  "word_count": 4701,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:03+00:00",
+  "last_checked_at": "2026-11-13T15:05:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml",
+    "https://openai.com/index/advancing-content-provenance",
+    "https://openai.com/index/gpt-4o-image-generation-system-card-addendum"
+  ],
+  "content_updated_at": "2026-11-13T14:57:55+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:03+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "Unlike DALL·E, which operates as a diffusion model, 4o image generation is an autoregressive\nmodel natively embedded within ChatGPT."
+  },
+  "classification_input_hash": "72d133bb3b2af938ccafc28376a54e8ac6c3693e4613837fd46080a5405203a1"
+}

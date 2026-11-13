@@ -1,0 +1,53 @@
+{
+  "id": "0d459f76f215bd181b3c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Practical Black-Box Attacks against Machine Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1602.02697",
+  "canonical_url": "https://arxiv.org/pdf/1602.02697",
+  "final_url": "https://arxiv.org/pdf/1602.02697",
+  "aliases": [
+    "https://arxiv.org/pdf/1602.02697"
+  ],
+  "published_at": "2017-03-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2017/0d459f76f215bd181b3c",
+  "content_hash": "251adad9256df15b3cc096431b231dfa3af15ebc67791ac7d011b468236d06b3",
+  "file_hash": "419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc",
+  "file_path": "files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc",
+      "content_hash": "251adad9256df15b3cc096431b231dfa3af15ebc67791ac7d011b468236d06b3",
+      "path": "files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf",
+      "archived_at": "2026-11-13T15:07:33+00:00"
+    }
+  ],
+  "word_count": 13010,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T15:05:15+00:00",
+  "first_archived_at": "2026-11-13T15:07:33+00:00",
+  "last_checked_at": "2026-11-13T15:07:33+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/attacking-machine-learning-with-adversarial-examples"
+  ],
+  "content_updated_at": "2026-11-13T15:07:33+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:07:33+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "cfeb01bb752da13c2728ff0b762888f06cffef51a494f3b6a2bfd0c138245c9f"
+}

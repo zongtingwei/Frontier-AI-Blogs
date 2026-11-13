@@ -1,0 +1,62 @@
+{
+  "id": "6513591129c176d94b53",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "format": "pdf",
+  "title": "GPT-5 System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-5",
+  "canonical_url": "https://arxiv.org/pdf/2601.03267",
+  "final_url": "https://arxiv.org/pdf/2601.03267",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.03267",
+    "https://deploymentsafety.openai.com/gpt-5"
+  ],
+  "published_at": "2025-08-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/6513591129c176d94b53",
+  "content_hash": "7155f908e30bcac09b7bf1b47ff0a30418fd8617b834ef04cc8abbb525f7a7f6",
+  "file_hash": "d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277",
+  "file_path": "files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf",
+  "pages": 63,
+  "extraction_quality": {
+    "pages": 63,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277",
+      "content_hash": "7155f908e30bcac09b7bf1b47ff0a30418fd8617b834ef04cc8abbb525f7a7f6",
+      "path": "files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf",
+      "archived_at": "2026-11-13T14:52:53+00:00"
+    }
+  ],
+  "word_count": 21239,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:44+00:00",
+  "first_archived_at": "2026-11-13T14:52:53+00:00",
+  "last_checked_at": "2026-11-13T15:07:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml",
+    "https://openai.com/index/gpt-5-system-card"
+  ],
+  "content_updated_at": "2026-11-13T14:52:53+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T14:52:53+00:00",
+  "report_authority": "official_hub",
+  "tag_evidence": {
+    "llm": "We evaluate chain-of-thought (CoT) monitorability: whether a monitor can infer safety-relevant\nproperties of a model’s behavior from its reasoning trace.",
+    "life-sciences": "We conducted three distinct red team campaigns to assess gpt-5-thinking’s safety against\nbioweaponization applications."
+  },
+  "classification_input_hash": "1f94d5e3403159ce7589c4c986d5c2874fcf42ade3cf8d873a22787e956cbddb"
+}

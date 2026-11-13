@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-13T11:46:43+00:00",
-  "total": 2709,
-  "reviewed": 2709,
+  "checked_at": "2026-11-13T16:04:10+00:00",
+  "total": 3058,
+  "reviewed": 3058,
   "pending": 0,
   "changed": 0,
   "topics": {
-    "llm": 1609,
-    "productivity": 1308,
-    "life-sciences": 137
+    "llm": 1903,
+    "productivity": 1394,
+    "life-sciences": 247
   },
   "changes": []
 }

@@ -1,0 +1,58 @@
+{
+  "id": "62917542e5329ace2a31",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "format": "pdf",
+  "title": "Measuring political bias in Claude — Appendix",
+  "description": null,
+  "url": "https://assets.anthropic.com/m/6d60bab0580089e2/original/Appendix-to-Measuring-political-bias-in-Claude.pdf",
+  "canonical_url": "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
+  "final_url": "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
+  "aliases": [
+    "https://assets.anthropic.com/m/6d60bab0580089e2/original/Appendix-to-Measuring-political-bias-in-Claude.pdf",
+    "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/62917542e5329ace2a31",
+  "content_hash": "f220bb578ae9be8025bdbb96aea9a8af76fe20a099419d292e8ea4ebac044857",
+  "file_hash": "a98922ab9a03f28beef9b95c643703a8cdeb7ce67eacaee4d861dd50b2aacfbb",
+  "file_path": "files/a98922ab9a03f28beef9b95c643703a8cdeb7ce67eacaee4d861dd50b2aacfbb.pdf",
+  "pages": 2,
+  "extraction_quality": {
+    "pages": 2,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a98922ab9a03f28beef9b95c643703a8cdeb7ce67eacaee4d861dd50b2aacfbb",
+      "content_hash": "f220bb578ae9be8025bdbb96aea9a8af76fe20a099419d292e8ea4ebac044857",
+      "path": "files/a98922ab9a03f28beef9b95c643703a8cdeb7ce67eacaee4d861dd50b2aacfbb.pdf",
+      "archived_at": "2026-11-13T15:00:02+00:00"
+    }
+  ],
+  "word_count": 257,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-13T14:51:48+00:00",
+  "first_archived_at": "2026-11-13T15:00:02+00:00",
+  "last_checked_at": "2026-11-13T15:06:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/political-even-handedness"
+  ],
+  "content_updated_at": "2026-11-13T15:00:02+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-13T15:00:02+00:00",
+  "report_authority": "official_reference",
+  "tag_evidence": {
+    "llm": "Using OpenAI’s GPT-5 as a grader, we ran tests on a subsample of 250 prompts for additional\nvalidity of the automated Claude graders."
+  },
+  "classification_input_hash": "27c875eec1d097a1c4fcb28ea182fca0be3071619a85ab5b2ead46bd7b07f525"
+}

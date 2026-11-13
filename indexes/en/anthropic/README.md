@@ -6,6 +6,8 @@
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
+**[Technical reports & System/Model Cards](reports.md)**
+
 ## Browse by topic
 
 | Topic | Blog posts |

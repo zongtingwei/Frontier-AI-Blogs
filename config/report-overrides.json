@@ -1,0 +1,321 @@
+{
+  "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/5bc57431-a7a9-49ad-944d-b93b7d35d0fc.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Microsoft reported(opens in a new window)",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "7fd7e01c8a2072063e13",
+        "title": "Iranian influence nexus: Cross-platform activity",
+        "label": "Microsoft reported(opens in a new window)"
+      }
+    ]
+  },
+  "https://www.amnesty.org/en/wp-content/uploads/2025/06/ASA2394472025ENGLISH.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "reporting(opens in a new window)",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "e89556d6b86ea98f6841",
+        "title": "Operation “Date Bait”: AI-enabled scam targeting loveseekers",
+        "label": "reporting(opens in a new window)"
+      }
+    ]
+  },
+  "https://homes.cs.washington.edu/~todorov/papers/TodorovIROS12.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "active area of research(opens in a new window)",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "afb3f994b65f5b7d43a7",
+        "title": "Learning dexterity",
+        "label": "active area of research(opens in a new window)"
+      }
+    ]
+  },
+  "https://github.com/mithril-security/blind_llama/blob/main/docs/docs/whitepaper/blind_llama_whitepaper.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "<u>whitepaper detailing their architecture</u>(opens in a new window)",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "c2c6b4643598298d6a0d",
+        "title": "Empowering defenders through our Cybersecurity Grant Program",
+        "label": "<u>whitepaper detailing their architecture</u>(opens in a new window)"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Gemini 2.5 Pro Preview model card",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "4ec03078d3169fe59abb",
+        "title": "Introducing Claude 4",
+        "label": "Gemini 2.5 Pro Preview model card"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "2.5 Pro model card",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "68ffcf2c57450e50fe4e",
+        "title": "Claude Opus 4.1",
+        "label": "2.5 Pro model card"
+      }
+    ]
+  },
+  "https://assets.publishing.service.gov.uk/media/679a0c48a77d250007d313ee/International_AI_Safety_Report_2025_accessible_f.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "a scientific report",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "c20f7adcf71664e6c137",
+        "title": "Statement from Dario Amodei on the Paris AI Action Summit",
+        "label": "a scientific report"
+      }
+    ]
+  },
+  "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "RAND report",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "0d40f97ea619e69da245",
+        "title": "Anthropic’s Responsible Scaling Policy: Version 3.0",
+        "label": "RAND report"
+      }
+    ]
+  },
+  "https://divergencelabs.com/publications/ige-preprint.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Divergence’s technical report",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "dcad83d827337ce853e7",
+        "title": "Early progress on accelerating drug development with Claude",
+        "label": "Divergence’s technical report"
+      }
+    ]
+  },
+  "https://www.econtai.org/research/AutomatingAIResearch.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "https://www.econtai.org/research/AutomatingAIResearch.pdf",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "ce43ddffc7da364d903a",
+        "title": "What work can robots do?",
+        "label": "https://www.econtai.org/research/AutomatingAIResearch.pdf"
+      }
+    ]
+  },
+  "https://www.state.gov/wp-content/uploads/2025/04/2025-Arms-Control-Treaty-Compliance-Report-1.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "government reports",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "d957d6c999575906f6dc",
+        "title": "Detecting and countering misuse of AI: September 2026",
+        "label": "government reports"
+      }
+    ]
+  },
+  "https://metr.org/risk-report-feb-mar-2026.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Frontier Risk Report (February to March 2026)",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "c2a971b100a9b52c8948",
+        "title": "Introducing the Conceptual Reasoning Index",
+        "label": "Frontier Risk Report (February to March 2026)"
+      }
+    ]
+  },
+  "https://static1.squarespace.com/static/60832ecef615231cedd30911/t/66f0c3fbabdc0a173e1e697e/1727054844024/BBD_GenAI_NBER_Sept2024.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "39% of U.S. adults have already used AI.(opens in a new window)",
+    "reason": "Third-party publication referenced by an official blog; the source link identifies a different publisher.",
+    "evidence": [
+      {
+        "article_id": "0be6b8400cc4b72097c8",
+        "title": "Identifying and scaling AI use cases",
+        "label": "39% of U.S. adults have already used AI.(opens in a new window)"
+      }
+    ]
+  },
+  "https://cdn.openai.com/how-to-train-your-openai-five/legend_planning_view.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "OpenAI Five defeats Dota 2 world champions",
+    "reason": "Standalone planning visualization legend, not a report.",
+    "evidence": [
+      {
+        "article_id": "ee157763b4c2695e1f99",
+        "title": "OpenAI Five defeats Dota 2 world champions",
+        "label": "Planning View Legend(opens in a new window)"
+      }
+    ]
+  },
+  "https://cdn.openai.com/pdf/chatgpt-at-home.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Why teens deserve access to safe AI",
+    "reason": "ChatGPT tips for parents, not a technical report.",
+    "evidence": [
+      {
+        "article_id": "a907415b440a72c97ae1",
+        "title": "Why teens deserve access to safe AI",
+        "label": "Tips for parents using ChatGPT(opens in a new window)"
+      },
+      {
+        "article_id": "1c04d5e205f83e52ea8d",
+        "title": "AI literacy resources for teens and parents",
+        "label": "Learn more here(opens in a new window)"
+      }
+    ]
+  },
+  "https://assets.claude.com/1b1ea2c43d8dd058f6a331a8097e05ea40d626c6.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Introducing Claude 2.1",
+    "reason": "API pricing sheet, explicitly linked as pricing in Introducing Claude 2.1.",
+    "evidence": [
+      {
+        "article_id": "013fa77665db256fcebb",
+        "title": "Introducing Claude 2.1",
+        "label": "pricing"
+      }
+    ]
+  },
+  "https://assets.claude.com/90df03aed08b794ab03c5a7bf28b2ad9cf26cf3c.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Releasing Claude Instant 1.2",
+    "reason": "API pricing sheet, explicitly linked as pricing in Releasing Claude Instant 1.2.",
+    "evidence": [
+      {
+        "article_id": "9023d5a56ff8771fa74a",
+        "title": "Releasing Claude Instant 1.2",
+        "label": "here"
+      }
+    ]
+  },
+  "https://assets.claude.com/ea738626e8e62361b11c53310fcbe4067e34f314.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "The Claude Cowork product guide",
+    "reason": "Claude Cowork product usage guide, not a technical report.",
+    "evidence": [
+      {
+        "article_id": "48bf5fc8ca9ef28a9469",
+        "title": "The Claude Cowork product guide",
+        "label": "here"
+      },
+      {
+        "article_id": "84725ccfd93032acc4cf",
+        "title": "Claude Cowork product guide",
+        "label": ""
+      }
+    ]
+  },
+  "https://assets.claude.com/b0d46f8c8e2f4cca2833c17cb68435035c0bb5a9.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "One-page Model Pricing sheet for Claude-v1 and Claude Instant",
+    "reason": "One-page Model Pricing sheet for Claude-v1 and Claude Instant; extracted and visually identified as pricing, not a model card.",
+    "evidence": [
+      {
+        "article_id": "f5041642fb213c07c28b",
+        "title": "Introducing Claude",
+        "label": "two versions of Claude"
+      }
+    ]
+  },
+  "https://www-cdn.anthropic.com/files/4zrzovbb/website/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Two-page policy-facing research summary (Policy Highlights, May 2024), visually checked",
+    "reason": "Two-page policy-facing research summary (Policy Highlights, May 2024), visually checked; not the original technical research report.",
+    "evidence": [
+      {
+        "article_id": "5019b9256d83a04c46e7",
+        "title": "Mapping the mind of a large language model",
+        "label": ""
+      }
+    ]
+  },
+  "https://assets.claude.com/d1198e53f52c64b6f647fa49fc3399c7eafb2b78.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Question/Answer Generation Prompt",
+    "published_at": null,
+    "reason": "Prompt templates and example passages accompanying a blog, not an independent technical report.",
+    "evidence": [
+      {
+        "article_id": "34508b0b103bf74b414e",
+        "title": "Prompt engineering for Claude's long context window",
+        "label": "here"
+      }
+    ]
+  },
+  "https://arxiv.org/pdf/2602.15001": {
+    "include": false,
+    "kind": null,
+    "title": "Boundary Point Jailbreaking of Black-Box LLMs",
+    "published_at": null,
+    "reason": "Third-party paper: the original lists UK AI Security Institute and University of Oxford affiliations. OpenAI/Anthropic models are evaluated but they are not the authors.",
+    "evidence": [
+      {
+        "article_id": "aaef033dfabe2831ee14",
+        "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
+        "label": ""
+      }
+    ]
+  },
+  "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Appendix to Enabling Independent Research on How People Use Claude",
+    "published_at": null,
+    "reason": "Original Anthropic technical appendix with privacy audit findings, mitigation changes and a detailed threat model across pages 5–10, verified beyond the inventory excerpt.",
+    "evidence": [
+      {
+        "article_id": "f4efc55098543f59e5e3",
+        "title": "Enabling independent research on how people use Claude",
+        "label": "available here"
+      }
+    ]
+  },
+  "https://exploitbench.ai/exploitbench.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
+    "reason": "Third-party benchmark paper by Carnegie Mellon University and Bugcrowd, as confirmed on the paper title page and official ExploitBench website. Vendor API credits and model evaluations do not make it a vendor-authored report.",
+    "evidence": "https://exploitbench.ai/"
+  }
+}
