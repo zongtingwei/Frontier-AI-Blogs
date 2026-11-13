@@ -14,7 +14,7 @@
 
 ### Learn from the Blog
 
-收录 OpenAI 与 Anthropic 的官方文章，<br />提供中文摘要、原文归档和专题索引。
+收录 OpenAI 与 Anthropic 的官方博客。
 
 <a href="#read">开始阅读</a> &nbsp; / &nbsp;
 <a href="#topics">按专题浏览</a> &nbsp; / &nbsp;
