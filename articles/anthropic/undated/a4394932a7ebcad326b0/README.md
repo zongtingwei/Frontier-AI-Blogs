@@ -1,6 +1,6 @@
 # CodeRabbit 借助 Claude 改进代码审查
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 CodeRabbit 将 Claude 接入代码审查，为代码变更生成摘要、解释架构影响、发现潜在错误，并结合 lint 与安全工具提供上下文反馈。平台还通过一键修复、工单集成和分析报告连接审查与开发流程。客户案例自报代码交付提速86%、代码审查问题减少超过60%、AI 修复采纳率达70%，每月处理数百万个拉取请求。
 

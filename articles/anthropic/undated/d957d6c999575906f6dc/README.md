@@ -1,6 +1,6 @@
 # 检测与应对 AI 滥用：2026年9月威胁情报报告
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 Anthropic 官方报告汇总了其在2025年12月至2026年8月间发现并处置的案例，涉及网络攻击、影响力行动、监控、诈骗、生物领域潜在滥用、常规武器开发及未经授权的模型蒸馏。报告描述了 Claude 从编程与内容助手转向多智能体任务执行的趋势，以及盗取 API 密钥、代理转售和跨会话拆分任务等滥用模式。官方称已封禁相关账户、改进检测并向合作方分享情报，同时指出自主程度与危害严重性并不等同，账户封禁也未必能停止已独立部署的系统。
 

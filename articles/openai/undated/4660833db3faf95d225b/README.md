@@ -1,6 +1,6 @@
 # Codex 编程与工作流学习入口
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该页面介绍 OpenAI Academy 的 Codex 学习入口，涵盖编写代码、执行任务和构建多步骤自动化工作流。页面还引导读者通过直播或点播活动学习实际用法，并浏览 AI 构建与 ChatGPT 使用相关栏目。
 

@@ -1,6 +1,6 @@
 # 以通用语言助手作为对齐研究实验平台
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2021.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2021.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2021-12-01
 

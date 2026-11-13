@@ -52,8 +52,8 @@ def test_english_pages_keep_original_titles_and_mark_chinese_content(tmp_path, m
     assert 'Daily briefs (Chinese)' in updates and '(Chinese)](../curated/' in updates
     updated = (tmp_path / 'digests/en/2026/11/13-openai.md').read_text()
     assert '[Original stale]' in updated and 'stale/README.md' not in updated
-    assert '| [OpenAI](../indexes/en/openai/README.md) | 2 | 1 |' in (tmp_path / 'reports/summaries.en.md').read_text()
-    assert 'Chinese summaries' in (tmp_path / 'indexes/data.en.md').read_text()
+    assert '| [OpenAI](../indexes/en/openai/README.md) | 2 | 0 | 1 |' in (tmp_path / 'reports/summaries.en.md').read_text()
+    assert 'English summaries' in (tmp_path / 'indexes/data.en.md').read_text()
 
 
 def test_english_month_tables_are_bounded_and_escape_titles(tmp_path):

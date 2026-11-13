@@ -1,6 +1,6 @@
 # ChatGPT 工作应用
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 页面介绍面向通用任务、不同岗位与行业的 ChatGPT 工作应用学习入口，并通过直播及点播活动展示业务工作流。页面还列出 ChatGPT 入门、AI 基础与 AI 构建等学习方向。
 

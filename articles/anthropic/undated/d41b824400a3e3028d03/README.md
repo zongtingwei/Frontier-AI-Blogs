@@ -1,6 +1,6 @@
 # Legora 借助 Claude 提升法律工作效率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍法律科技公司 Legora 将 Claude 用于信息检索、文档起草、表格化审查及适配不同法律业务的智能体流程，并使用 Claude Code 辅助产品开发。公司报告，Claude Sonnet 4 在其专有大型法律评测集上的得分提高 18%，主要改善长文档任务的一致性和复杂指令遵循。其产品思路是减少例行工作负担，同时保留律师在研究、策略和专业判断中的核心作用。
 

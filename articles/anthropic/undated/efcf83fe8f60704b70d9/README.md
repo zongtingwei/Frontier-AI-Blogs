@@ -1,6 +1,6 @@
 # Zapier 如何借助 Claude Enterprise 建立 AI 优先的远程文化
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Zapier 当时将 Claude 用于远程团队的内容生产、编程、战略研究和客户访谈原型，并借助 MCP 连接内部工具与数据。其案例包括自动起草内容后交由团队审核，以及从 Slack 线程触发代码生成和合并请求。公司报告全员 AI 采用率达 89%、内部部署超过八百个代理，Anthropic 集成处理的任务量同比增至十倍，并以黑客松推动组织习惯改变。
 

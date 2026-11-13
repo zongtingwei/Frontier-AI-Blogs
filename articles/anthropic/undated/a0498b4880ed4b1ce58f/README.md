@@ -1,6 +1,6 @@
 # Newfront 用 Claude 改进保险服务体验
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 Newfront 将 Claude 用于员工福利问答、合同保障缺口分析，以及从格式不一致的损失记录 PDF 中提取结构化数据，并保留保险专业人员处理复杂问题。企业称 Claude 在20个困难问答案例中正确处理12个，随后扩大应用范围。其自报结果包括人力资源团队每年节省一个月工作量、损失记录文档处理成本降低60%，以及合同审阅从数天缩短至数分钟。
 

@@ -1,6 +1,6 @@
 # GPT‑5.2‑Codex 发布：面向专业软件工程与防御性网络安全
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-12-18
 

@@ -1,6 +1,6 @@
 # Medgate 借助 Claude Code 加快医疗软件开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍远程医疗服务商 Medgate 与 OWT 合作，在四个团队、约15名工程师中开展三个月 Claude Code 试点，覆盖需求拆解、代码实现、测试和合并前审查。官方案例报告，测试用例开发提速最高80%，部分功能交付耗时减少50%至99%，缺陷解决提速90%。试点还将隐私、安全和医疗设备法规相关问题纳入 AI 辅助审查，之后公司决定向整个工程组织推广。
 

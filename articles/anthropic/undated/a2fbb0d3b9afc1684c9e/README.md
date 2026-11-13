@@ -1,6 +1,6 @@
 # Athena Intelligence 用 Claude 缩短企业知识工作流程
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Athena Intelligence 将 AI 工作空间与自主智能体结合，以 Claude 处理跨系统数据整合、法律研究及财务分析等流程，并用自然语言配置任务。企业自报，客户每周运行超过一万条自主流程，生产部署通常耗时四至八周；一家律所每月400份薪酬备忘录从两至三天人工处理变为隔夜自动完成。团队称模型升级通过测试集验证和配置切换完成，无需定制训练。
 

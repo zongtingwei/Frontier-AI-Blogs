@@ -1,6 +1,6 @@
 # 企业中的智能体安全
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是面向首席信息安全官和安全团队的白皮书下载介绍页，主题包括评估 AI 智能体风险、限制访问与操作权限，以及规划监控和响应。页面称白皮书包含用于评估生产或扩大部署准备程度的实用清单，需填写表单下载。
 

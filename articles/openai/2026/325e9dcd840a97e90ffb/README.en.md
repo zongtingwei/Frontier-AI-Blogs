@@ -1,0 +1,17 @@
+# Playco cut manual fixes 50% prototyping games with GPT-6 Astra
+
+[OpenAI articles](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: 2026-09-03
+
+Playco used GPT-6 Astra in its game development IDE Playbot, letting the model edit scenes, playtest, and verify changes in engines like Unity and Godot. From a theme-less greybox base, the team produced three themed prototypes, most running on first generation; the company reports 50% fewer manual fixes versus the previous model and improvements in spatial layout, reference image reproduction, UI responsiveness, and issue spotting.
+
+## Practical use
+
+Demonstrates a prototyping workflow combining generation, engine execution, and playtest feedback, useful for teams needing to quickly compare multiple game ideas.
+
+## Evidence and limitations
+
+Data come from a small number of Playco prototypes with no systematic test methodology or definition of manual fixes disclosed. One version still needed performance fixes, and results cannot be generalized to full game production.
+
+[Source](https://openai.com/index/playco-game-prototyping-with-astra)

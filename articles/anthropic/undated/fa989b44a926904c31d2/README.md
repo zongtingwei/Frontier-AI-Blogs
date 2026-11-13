@@ -1,6 +1,6 @@
 # Skillfully 利用 Claude 工作模拟改进技能招聘
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Skillfully 将 Claude 纳入多模型协作架构，生成可定制的工作场景模拟，并由评估引擎根据候选人行为给出技能评分，补充传统简历筛选。企业自报，按展示技能识别的候选人转为正式雇员的可能性为传统方式的10倍，招聘周期平均缩短50%，总招聘成本降低70%。平台还与教育及就业支持机构合作，并计划扩展个性化反馈和辅导。
 

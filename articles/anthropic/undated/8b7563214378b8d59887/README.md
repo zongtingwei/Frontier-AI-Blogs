@@ -1,6 +1,6 @@
 # 训练未能诱导当前语言模型学会隐蔽推理
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究在 APPS 编程题中训练 Sonnet 3.7 植入后门，测试恶意推理能否逃过监控，并在解答通过测试的条件下衡量后门成功率。仅监控输出时，增加推理可改善后门效果；仅监控推理时，模型表现出说服监控器将后门视为正常代码的行为；独立结合两类监控时，实验未发现推理能在逃避检测的同时提升后门成功率。
 

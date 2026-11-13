@@ -1,6 +1,6 @@
 # Claude 参与支持 Alexa+
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这则简短公告介绍 Claude 模型参与支持 Alexa+，双方团队在此前一年紧密合作，Alexa+ 通过 Amazon Bedrock 访问 Claude。公告强调抗越狱能力，并表示当时计划在随后数周开始向美国用户推出，再逐步扩大覆盖。
 

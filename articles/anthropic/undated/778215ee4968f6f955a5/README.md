@@ -1,6 +1,6 @@
 # 构建尊严导向的 AI：对话全国家政工人联盟
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇访谈聚焦全国家政工人联盟如何以劳动者治理、隐私和人工支持塑造 Ask Aya：工人参与需求探索、回答测试及产品决策，并有权否决 AI 使用。团队介绍了与 Anthropic 的零数据保留安排、组织侧七天后删除对话、数据最小化和管理员权限限制。对于法律及移民等高风险问题，工具连接人工服务；扩大覆盖和新增工作辅助功能仍属计划。
 

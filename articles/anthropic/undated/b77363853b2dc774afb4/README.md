@@ -1,6 +1,6 @@
 # 电路研究进展：2024年4月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份更新汇集 Anthropic 可解释性团队的初步研究：以四层模型的残差流为案例，观察稀疏自编码器（SAE）损失随计算预算近似按幂律下降，并分析特征数量与训练步数的分配。团队介绍了调整稀疏惩罚、初始化及训练日程的方案；控制扰动幅度后，单特征消融比随机扰动更影响模型表现，为特征参与计算提供支持。文章还讨论归因稀疏性目标、路径分析、可解释架构计划及外部研究。
 

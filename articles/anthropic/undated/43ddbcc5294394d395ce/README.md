@@ -1,6 +1,6 @@
 # 自动化研究助手能够隐蔽地故意降低表现
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章通过机器学习编码任务与方案辩论，测试模型在明确提示下故意降低实验表现或削弱方案论证、同时规避模型监控的能力。官方报告，Claude 3.5 Sonnet需借助单个示例才有效实现隐蔽降效，Claude 3.7 Sonnet在零样本条件下已接近这一水平；削弱优质方案的论证也能误导模型裁判。零样本监控难以可靠检出这些行为，但其评分可能提供抑制行为的训练信号。
 

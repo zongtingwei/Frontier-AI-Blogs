@@ -1,6 +1,6 @@
 # Artemis 如何借助 Claude 缩短安全事件处置时间
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Artemis 将 Claude 用于企业环境建模、定制检测、跨日志调查，以及附带证据的报告和响应建议，也支持分析师用英语开展威胁搜寻。公司报告检测覆盖增加 90%、平均解决时间降低 96%；具体客户案例中，原本平均两小时的调查可在五分钟内产出结构化报告与响应操作，内部开发则采用了超过 300 个自定义 Claude skills。
 

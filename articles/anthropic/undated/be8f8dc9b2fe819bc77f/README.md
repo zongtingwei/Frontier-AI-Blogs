@@ -1,6 +1,6 @@
 # Sourcegraph 借助 Claude 提升 Cody 编程助手的速度与代码理解
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Sourcegraph 当时将 Claude 3 Sonnet 设为 Cody 免费版默认模型，并结合代码库上下文支持问答、重构和文档生成，其他 Claude 3 模型用于不同速度与能力需求。公司报告 Sonnet 的聊天与命令响应速度为 Claude 2.1 的两倍，代码插入率约提高 75%，约 55% 的 Pro 用户在发布后一个月内切换到 Claude 3 模型。
 

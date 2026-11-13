@@ -1,6 +1,6 @@
 # 神经网络电路研究更新：2024 年 8 月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇研究更新提出两类自动可解释性评测：让 Claude 根据激活示例判断对比提示中哪一个激活特征，以及查询示例对应哪一个特征。作者据此比较六种稀疏自编码器，发现非基础版本整体优于标准 L1 版本，但彼此差异难以可靠区分。另一组初步实验通过注入特征解码向量让模型解释特征，对早层简单概念较有效，对复杂概念和较大模型则更不稳定。
 

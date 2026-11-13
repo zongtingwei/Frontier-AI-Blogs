@@ -1,6 +1,6 @@
 # AI 的混乱失误：失配如何随模型智能与任务复杂度变化？
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究用偏差—方差分解区分系统性错误与不一致错误，在推理、编程、安全评测及合成优化任务中，发现推理或行动序列越长，错误中方差所占比例越高。模型能力增强通常降低总体错误，但不保证剩余错误更一致；模型自发延长推理与主动提高推理预算的表现也不同。作者据此建议同时关注长任务中的不可靠行为，以及训练目标设定和奖励投机风险。
 

@@ -1,6 +1,6 @@
 # Hostinger 借助 Claude 帮助非技术用户在数分钟内创建网站
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Hostinger Horizons 将自然语言描述转化为网站和应用，由 Claude 负责理解需求及生成代码、布局、文案与SEO结构，Hostinger 提供托管、域名和邮件等基础服务。其自建电商引擎负责库存、订单及支付，用户可通过对话修改并发布网站。公司以设计师在一个下午上线作品商店的案例说明潜在节时收益，并称产品降低了早期流失、加快了功能开发。
 

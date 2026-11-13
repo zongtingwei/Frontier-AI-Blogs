@@ -1,6 +1,6 @@
 # Steno 借助 Claude 帮助律师发现证词记录中的关键信息
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 Steno 使用 Claude 3 Opus 构建 Transcript Genius，让律师搜索和分析律所集中存储的证词记录，辅助证人研究与取证准备。文章称，当时的200K上下文窗口使长记录处理成为可能，团队一周内完成概念验证。平台通过提示说明不同记录格式，并为引用提供指向原文确切位置的链接；文中以法律过失案件的证据查找展示使用体验。
 

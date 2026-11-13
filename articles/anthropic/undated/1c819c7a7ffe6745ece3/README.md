@@ -1,6 +1,6 @@
 # Apollo 借助 Claude 扩大个性化主动销售触达
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Apollo 将 Claude 3.5 Haiku 用于销售邮件与跟进消息生成，整合内部数据、新闻和招聘等信号，并根据销售人员既有邮件匹配语气。公司报告，该模型在盲测中获得76%的偏好率，更换模型后留存率由20%升至23%；使用相关消息功能的销售人员，会议预约量比采用传统邮件方式者高35%。文中还列举客户自报的写信与潜客开发时间缩短，并介绍通过 API 执行动作的代理系统构想。
 

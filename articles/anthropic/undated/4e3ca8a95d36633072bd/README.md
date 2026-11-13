@@ -1,6 +1,6 @@
 # Claude Sonnet 5.5：面向日常任务的速度、成本与能力升级
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Claude Sonnet 5.5，将其定位为适合范围明确的日常任务、代码修复和办公材料制作的模型，与处理复杂开放任务的 Opus 5.5 互补。官方报告输出速度提升超过30%，多数工作的单任务成本最高降低30%，并列出编码、知识工作和视觉评测提升。文章还说明推理投入档位对成本与表现的影响，以及网络安全回退、生物安全防护和防止推理提取的措施。
 

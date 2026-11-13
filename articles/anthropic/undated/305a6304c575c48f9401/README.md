@@ -1,6 +1,6 @@
 # 语言模型品格的抽象红队测试
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究提出抽象红队测试：搜索自然语言描述的用户查询类别，再生成具体问题、评估回答并汇总违规程度，以发现看似普通的问题触发的罕见品格失守。作者提出类别级强化学习和查询—类别迭代两种搜索算法，在七个模型、十二项品格原则上均优于随机类别采样基线，并发现语言、格式与主题组合可诱发歧视性内容或不当建议。
 

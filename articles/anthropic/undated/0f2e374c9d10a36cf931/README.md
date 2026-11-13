@@ -1,6 +1,6 @@
 # Carta Healthcare 报告借助 Claude 将临床数据抽取耗时最多降低66%
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 Carta Healthcare 的 Lighthouse 平台通过 Amazon Bedrock 使用 Claude，先从结构化病历与临床笔记抽取信息，再综合证据生成登记问题的建议答案、理由和引用，由临床人员核验。企业报告，在覆盖14家医院的案例中，常规病例耗时由30分钟降至15至22分钟，复杂病例由五六小时降至90分钟，评定者间一致性持续为99%。团队还通过临床人员反馈调整提示词，减少人工逐项查找证据的负担。
 

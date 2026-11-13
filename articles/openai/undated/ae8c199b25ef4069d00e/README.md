@@ -1,6 +1,6 @@
 # 下载 Gartner 企业 AI 助手魔力象限报告
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该下载页称，OpenAI 被列为2026年 Gartner 企业 AI 助手魔力象限的领导者，并在配套关键能力报告的智能体工作流用例中排名第一。页面另概述其当时的平台、模型、企业连接与治理卖点，并引导读者填写表单获取完整报告。
 

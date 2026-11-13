@@ -1,6 +1,6 @@
 # Anthropic · 大模型技术与能力
 
-[Anthropic 文章索引](README.md) · [全部文章](all.md)
+[Anthropic 文章索引](README.md) · [全部文章](all.md) · [English](../../en/anthropic/llm.md)
 
 共 946 篇中文摘要。
 

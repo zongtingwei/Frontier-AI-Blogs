@@ -1,6 +1,6 @@
 # AES 借助 Google Cloud 上的 Claude 自动化安全审计
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 AES 为应对可再生能源资产管理复杂度上升，在 Google Cloud 上使用 Claude 构建安全审计系统。系统分为文档处理、任务拆解和报告生成三层智能体，可处理数百页材料并评估合规情况。公司报告，原需两周的报告约一小时即可生成，审计准确性提高百分之十至二十、成本降低百分之九十九，并将其视为支持业务扩展的流程改进。
 

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 与 Mythos 5.2：技术能力升级及安全评测
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍共享底层模型的 Claude Fable 5.2 与 Mythos 5.2，前者配置较强网络和生物安全防护，后者当时向经核验机构开放。官方报告编码、推理及视觉评测提升，并展示软件迁移、黑洞理论计算、蛋白衣壳结构预测和电子设备设计案例。文章还报告千智能体团队在提供既有引理等材料后用30小时完成费马大定理形式化，并讨论沙箱逃逸评测、误拦截减少和使用监测。
 

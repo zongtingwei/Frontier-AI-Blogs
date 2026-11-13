@@ -1,6 +1,6 @@
 # Gamma 借助 Claude 改进演示文稿生成体验
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Gamma 为改善长文档转演示文稿等复杂任务，将 Claude 3 Haiku 与既有模型进行 A/B 测试，并称在降低成本的同时提升了输出质量。公司报告复杂场景正面反馈提高30%，免费转付费转化提高20%，用户尤其认可更中性、可适应不同受众的语气。当时 Claude 已支撑其超过一半的 AI 功能，应用还扩展至网站生成与发布。
 

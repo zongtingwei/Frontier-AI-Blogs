@@ -30,6 +30,7 @@ def year_label(year):
 def write_english_pages(records, root):
     # Import at call time so both pipeline.publish and summaries.report can refresh pages.
     from archive.pipeline import summary_current
+    from archive.english_summaries import current, read_english
     root = Path(root)
     rows = []
     for rec in records.values():
@@ -37,10 +38,26 @@ def write_english_pages(records, root):
             continue
         original = f'{rec.get("path", "")}/original.md'
         summary = f'{rec.get("path", "")}/README.md'
+        english = None
+        if current(rec, root):
+            _, english = read_english(root / rec['path'] / 'summary.en.md')
+            reader = root / rec['path'] / 'README.en.md'
+            company = COMPANIES[rec['publisher']]
+            index = f'indexes/en/{rec["publisher"]}'
+            save(reader, [f'# {english["title_en"]}', '',
+                 f'[{company} articles]({relative(index + "/README.md", reader, root)}) · '
+                 f'[Browse by year]({relative(index + "/by-year/" + year_of(rec) + ".md", reader, root)}) · '
+                 '[Chinese summary](README.md) · [Archived original](original.md)', '',
+                 f'Published: {rec.get("published_at") or "Date not specified"}', '',
+                 english['summary'], '', '## Practical use', '', english['value'], '',
+                 '## Evidence and limitations', '', english['limitations'], '',
+                 f'[Source]({rec.get("canonical_url") or rec["url"]})'])
         rows.append(dict(article_id=rec['id'], publisher=rec['publisher'],
-                         title=rec.get('title') or rec['url'], published_at=rec.get('published_at'),
+                         title=english['title_en'] if english else rec.get('title') or rec['url'],
+                         original_title=rec.get('title'), published_at=rec.get('published_at'),
                          tags=rec.get('tags', []), source_url=rec.get('canonical_url') or rec['url'],
-                         path=original if rec.get('path') and (root / original).is_file() else None,
+                         path=rec['path'] + '/README.en.md' if english else original if rec.get('path') and (root / original).is_file() else None,
+                         english_summary=english,
                          summary_path=summary if rec.get('path') and summary_current(rec) and (root / summary).is_file() else None))
     rows.sort(key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True)
     index_root = root / 'indexes/en'
@@ -58,7 +75,7 @@ def write_english_pages(records, root):
             lines = [f'# {company} · {label}', '',
                      f'[{company} articles](README.md) · [Home](../../../README.en.md) · '
                      f'[Chinese index](../../zh/{publisher}/{topic}.md)', '',
-                     f'**{len(items):,} articles**. Titles open archived originals. Chinese summaries are linked separately.', '',
+                     f'**{len(items):,} articles** · English summaries and archived originals', '',
                      'Expand a year, then a month to view articles.', '',
                      '| Year | Articles |', '| :--- | ---: |']
             lines += [f'| [{year_label(y)}](#{y}) | {len(group):,} |' for y, group in groups.items()]
@@ -82,7 +99,7 @@ def write_english_pages(records, root):
             lines = [f'# {company} · {year_label(year)}', '', '<a id="top"></a>', '',
                      f'[{company} articles](../README.md) · [Browse by year](README.md) · '
                      f'[Chinese index]({relative(chinese, page, root)})', '',
-                     f'**{len(items):,} articles** · Archived originals and optional Chinese summaries', '',
+                     f'**{len(items):,} articles** · English summaries and archived originals', '',
                      '| Topic | Articles |', '| :--- | ---: |']
             lines += [f'| [{label}](#{t}) | {len(groups[t]):,} |' for t, label in sections.items()]
             lines += ['', 'Expand a month to view articles. Articles can appear in more than one topic.', '']
@@ -98,7 +115,7 @@ def write_english_pages(records, root):
         page = folder / 'README.md'
         lines = [f'# {company} articles', '',
                  f'[Home](../../../README.en.md) · [Chinese index](../../zh/{publisher}/README.md)', '',
-                 f'**{len(selected):,} articles**. Titles open archived originals. Chinese summaries are linked separately.', '',
+                 f'**{len(selected):,} articles** · **{sum(bool(r["english_summary"]) for r in selected):,} English summaries**', '',
                  '**[All articles](all.md)** · [Browse by year](by-year/README.md)', '',
                  '## Browse by topic', '', '| Topic | Articles |', '| :--- | ---: |']
         lines += [f'| [{label}]({t}.md) | {sum(t in r["tags"] for r in selected):,} |' for t, label in TOPICS.items()]
@@ -116,39 +133,50 @@ def write_english_pages(records, root):
 
 
 def write_reports(rows, root):
-    for kind, heading in [('coverage', 'Archive coverage'), ('summaries', 'Chinese summaries')]:
+    for kind, heading in [('coverage', 'Archive coverage'), ('summaries', 'Summary coverage')]:
         lines = [f'# {heading}', '', f'[Home](../README.en.md) · [Chinese page]({kind}.md)', '',
                  f'**{len(rows):,} archived articles**.', '',
-                 '| Company | Articles | Chinese summaries |', '| :--- | ---: | ---: |']
+                 '| Company | Articles | English summaries | Chinese summaries |', '| :--- | ---: | ---: | ---: |']
         for p, label in COMPANIES.items():
             items = [r for r in rows if r['publisher'] == p]
-            lines.append(f'| [{label}](../indexes/en/{p}/README.md) | {len(items):,} | {sum(bool(r["summary_path"]) for r in items):,} |')
+            lines.append(f'| [{label}](../indexes/en/{p}/README.md) | {len(items):,} | {sum(bool(r["english_summary"]) for r in items):,} | {sum(bool(r["summary_path"]) for r in items):,} |')
         if kind == 'summaries':
-            lines += ['', 'Summaries are written in Chinese. English indexes use original article titles and link to archived originals.', '',
-                      '| Topic | Articles | Chinese summaries |', '| :--- | ---: | ---: |']
+            lines += ['', 'English and Chinese summaries cover the same content: a summary, practical use, and evidence and limitations.', '',
+                      '| Topic | Articles | English summaries | Chinese summaries |', '| :--- | ---: | ---: | ---: |']
             for t, label in TOPICS.items():
                 items = [r for r in rows if t in r['tags']]
-                lines.append(f'| {label} | {len(items):,} | {sum(bool(r["summary_path"]) for r in items):,} |')
+                lines.append(f'| {label} | {len(items):,} | {sum(bool(r["english_summary"]) for r in items):,} | {sum(bool(r["summary_path"]) for r in items):,} |')
             lines += ['', 'An article may appear in more than one topic.']
         lines += ['', '[Browse articles](../indexes/en/all.md) · [Update log](../digests/en/README.md)']
         save(root / f'reports/{kind}.en.md', lines)
 
 
 def write_download_page(rows, root):
-    datasets = [('articles', 'Article index', len(rows))] + [
-        (p, f'{label} Chinese summaries', sum(r['publisher'] == p and bool(r['summary_path']) for r in rows))
-        for p, label in COMPANIES.items()]
+    public = root / 'indexes/public'
+    public.mkdir(parents=True, exist_ok=True)
+    articles = [{k: r.get(k) for k in ('article_id', 'publisher', 'title', 'original_title', 'published_at', 'tags', 'path', 'source_url')} for r in rows]
+    summaries = []
+    for row in rows:
+        if not row['english_summary']:
+            continue
+        item = row['english_summary']
+        summaries.append(dict(article_id=row['article_id'], publisher=row['publisher'], title_en=item['title_en'],
+            original_title=row['original_title'], published_at=row['published_at'], tags=row['tags'], path=row['path'],
+            source_url=row['source_url'], summary_markdown=f'# {item["title_en"]}\n\n{item["summary"]}\n\n## Practical use\n\n{item["value"]}\n\n## Evidence and limitations\n\n{item["limitations"]}'))
+    datasets = [('articles', 'Article index', articles)] + [
+        (p, f'{label} English summaries', [r for r in summaries if r['publisher'] == p]) for p, label in COMPANIES.items()]
     lines = ['# Download data', '', '[Home](../README.en.md) · [Chinese page](data.md)', '',
              'JSONL files contain one article per line. For reading online, use the [article indexes](en/all.md).', '',
-             'Summary text and translated titles are in Chinese. Original titles and source URLs are included.', '',
+             'English titles and summaries, with original titles and source URLs.', '',
              '| Dataset | Entries | Download |', '| :--- | ---: | :--- |']
-    for key, label, count in datasets:
-        lines.append(f'| [{label}](#{key}) | {count:,} | [Download JSONL](public/{key}.jsonl?raw=1) |')
+    for key, label, items in datasets:
+        (public / f'{key}.en.jsonl').write_text(''.join(json.dumps(item, ensure_ascii=False) + '\n' for item in items))
+        lines.append(f'| [{label}](#{key}) | {len(items):,} | [Download JSONL](public/{key}.en.jsonl?raw=1) |')
     for key, label, _ in datasets:
         lines += ['', f'<a id="{key}"></a>', '', f'## {label}', '',
-                  'Fields: company, title, publication date, topics, source URL, and Chinese reading-page path.' if key == 'articles' else
-                  'Fields: company, Chinese title, original title, publication date, topics, Chinese reading-page path, source URL, and Chinese summary.', '',
-                  f'[Download {label}](public/{key}.jsonl?raw=1)']
+                  'Fields: company, title, original title, publication date, topics, source URL, and reading-page path.' if key == 'articles' else
+                  'Fields: company, English title, original title, publication date, topics, reading-page path, source URL, and English summary.', '',
+                  f'[Download {label}](public/{key}.en.jsonl?raw=1)']
     save(root / 'indexes/data.en.md', lines)
 
 
@@ -173,7 +201,7 @@ def write_updates(rows, root):
             content = [f'# {label} · {data["date"]} archive update', '',
                        f'[This update]({page.name}) · [All updates]({parent}) · '
                        f'[{label} articles]({relative(f"indexes/en/{publisher}/README.md", page, root)})', '',
-                       'Titles open archived originals. Chinese summaries are linked separately.', '']
+                       'English summaries and archived originals. Chinese summaries are linked separately.', '']
             company_counts = {}
             for kind, heading in [('new', 'Newly archived'), ('updated', 'Revised articles')]:
                 items = [by_id[i] for i in data[kind] if i in by_id and by_id[i]['publisher'] == publisher]

@@ -1,6 +1,6 @@
 # Praxis AI 通过 Amazon Bedrock 中的 Claude 构建教授数字分身
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Praxis AI 以 Claude 支撑教授数字分身，结合院校内容提供全天候答疑，并通过 Amazon Bedrock 管理模型调用、身份授权和数据保护。企业报告六个月内平台使用量增长至15倍，数字分身的学生参与率为75%，高于通用工具的14%。案例还报告某课程平均成绩由C升至B、教师最多节省70%时间，并介绍面向资源不足院校及企业培训的拓展。
 

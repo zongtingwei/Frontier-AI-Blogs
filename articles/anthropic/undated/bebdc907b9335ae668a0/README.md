@@ -1,6 +1,6 @@
 # Workato 借助 Claude 将企业 AI 智能体接入业务系统
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Workato Enterprise MCP 通过托管连接和按业务职能组织的服务器，让 Claude 访问销售、IT、财务及人事系统，同时处理认证、权限与治理。公司报告客户在八个月内创建了超过 800 个 MCP 服务器，内部销售准备时间从三至四小时缩短至 45 分钟；其经验强调将多个应用封装为业务能力，以控制上下文负担并支持实际操作。
 

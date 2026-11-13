@@ -1,6 +1,6 @@
 # 稀疏线性变换混合：更高效地解释模型计算
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出用稀疏线性变换混合（MOLT）替代模型的 MLP 层，以条件激活的低秩变换描述计算，并结合稀疏自编码器解释层间表征转换。初步实验中，MOLT 在 Claude 3.5 Haiku 中间层的重建误差与计算效率上优于 transcoders；另一套十八层模型实验显示其雅可比相关性更高。作者还展示了将变换标注到归因图中的方法，以及语言转换和加法计算的解释案例。
 

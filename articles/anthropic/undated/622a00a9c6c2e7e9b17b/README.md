@@ -1,6 +1,6 @@
 # IG Group 借助 Claude for Work 提升效率并降低运营成本
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 IG Group 分阶段推广 Claude for Work，将其用于人力资源反馈、营销写作与翻译、SQL 生成、数据处理和质量保证，并通过优先培训管理者促进团队采用。企业自报部分用例生产率提升100%，分析团队每周节省约70小时，投资在前三个月内回本；同时减少外包依赖，并用完整业务分析练习帮助高管理解工具的应用范围。
 

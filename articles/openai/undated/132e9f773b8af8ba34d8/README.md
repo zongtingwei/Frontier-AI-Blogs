@@ -1,6 +1,6 @@
 # OpenAI 销售团队如何使用 ChatGPT Work
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该页面介绍一场展示 OpenAI 销售团队使用 ChatGPT Work 的点播网络研讨会。预告涵盖每日了解业务全貌、筛选销售机会、更新客户计划和跟进战略交易，观看需填写表单。
 

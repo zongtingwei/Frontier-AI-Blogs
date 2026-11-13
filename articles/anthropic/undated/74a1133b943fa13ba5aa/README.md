@@ -1,6 +1,6 @@
 # Hume AI 借助 Claude 构建情绪感知语音交互
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Hume AI 将 Claude 接入语音对话平台 EVI，结合其语音处理与 Claude 的语言能力，支持情绪互动练习、客服、辅导和个人助手等场景。公司称 Claude 能保持长对话上下文并遵循复杂角色要求，在指定模型选择中占 36%。Hume 还报告，提示缓存使成本降低 80%、延迟降低至少 10%，并主张关注交互对用户长期体验的影响。
 

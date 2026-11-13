@@ -1,6 +1,6 @@
 # Vibecode 借助 Claude 加速手机应用开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Vibecode 通过程序化调用 Claude Code，让用户仅用手机和自然语言构建应用，涵盖 React Native／Expo 前端、后端、数据库与认证。案例自报平均开发成本从5万美元降至100美元，周期从数月缩短至不到一小时；采用 Opus 4.5 为默认模型后，业务增长至原来的三倍，年化收入达到1000万美元。
 

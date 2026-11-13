@@ -1,6 +1,6 @@
 # JAKALA 借助 Claude 向欧洲企业交付生产级智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 JAKALA 在 AI Factory 中以 Claude 作为推理核心，一方面向三千余名员工部署，另一方面通过 Agent SDK 和 MCP 构建连接客户广告与分析系统的专用智能体。智能体提出异常判断和优化建议，人员负责审核、批准与执行。公司报告，采用人机混合模式的客户项目将活动优化周期从五至七个工作日缩至一天内，整体团队生产率提高约三成。
 

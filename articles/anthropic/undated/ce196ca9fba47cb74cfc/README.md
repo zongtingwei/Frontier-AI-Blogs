@@ -1,6 +1,6 @@
 # Anthropic 合作伙伴新闻索引
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 Anthropic 合作新闻索引，页面标示共有51篇文章，所给文本展示其中五条简介。内容涉及政府采购优惠、独立前沿模型评估、受监管行业部署、公益项目支持及专业服务机构应用。
 

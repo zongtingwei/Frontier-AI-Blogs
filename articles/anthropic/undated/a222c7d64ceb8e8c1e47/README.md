@@ -1,6 +1,6 @@
 # Rocket 借助 Claude 从单条提示生成专业网站
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Rocket 通过七层决策架构，将简短自然语言需求转成包含导航、表单和视觉设计的多页面网站。当时平台让 Opus 4.6 负责研究与架构决策、Sonnet 4.5 生成代码、Haiku 4.5 承担较轻任务，并通过大量实验优化提示、上下文和模型设置。团队称部分可比项目可在约15分钟内以约200美元生成，而传统代理机构交付可能需要一个月和约两万美元。
 

@@ -1,6 +1,6 @@
 # 前沿构建者：基于 OpenAI 模型打造企业应用
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章展示五家基于 OpenAI 模型构建业务的企业：Clay 与 Unify 用于市场研究、客户信号分析和销售触达，Vanta 用于安全合规信息处理，Decagon 用于客服与跨工具执行。Valthos 则把模型作为推理层，连接生物模型、序列分析和决策流程，进行计算风险评估及医疗应对措施筛选。各案例共同强调模型与专业工具、业务流程及验证机制的结合。
 

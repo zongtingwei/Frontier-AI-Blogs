@@ -1,6 +1,6 @@
 # 识别与阻断 AI 恶意使用
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该页汇集 OpenAI 关于识别和阻断 AI 恶意使用的案例与报告入口。页面介绍自动检测配合人工调查的工作流程：发现滥用信号、关联并审查活动、处置违规账户与网络，并在适当时披露发现。
 

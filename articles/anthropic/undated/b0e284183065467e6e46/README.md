@@ -1,6 +1,6 @@
 # Project Glasswing：联合产业伙伴保护关键软件
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Anthropic 联合科技企业与基础设施维护者开展 Project Glasswing，向参与方提供 Claude Mythos Preview，用于发现和修复关键软件漏洞，并承诺最高1亿美元模型额度及400万美元捐款。官方称模型发现数千个零日漏洞，列举了已修复的 OpenBSD、FFmpeg 和 Linux 案例。页面后续更新说明，原项目成员将转入扩展后的 Cyber Verification Program 专项访问层级。
 

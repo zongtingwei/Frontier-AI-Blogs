@@ -1,6 +1,6 @@
 # OpenAI 文章索引
 
-[返回仓库首页](../../../README.md)
+[返回仓库首页](../../../README.md) · [English](../../en/openai/README.md)
 
 共 **1,487 篇中文摘要**。
 

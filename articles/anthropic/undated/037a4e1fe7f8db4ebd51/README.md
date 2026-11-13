@@ -1,6 +1,6 @@
 # Super Teacher 借助 Claude 开发面向小学教育的个性化 AI 辅导平台
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Super Teacher 使用 Claude 生成教育游戏与交互组件的初始代码，以及由教师进一步加工的课程初稿，服务学前至五年级的课堂教学和家庭辅导。企业报告工程与内容团队生产率翻倍、80%的组件初始开发工作得到自动化，并维护超过一千节课程；所有面向儿童的代码和内容都须经过明确的人工审查与批准。
 

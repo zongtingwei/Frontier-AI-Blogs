@@ -9,12 +9,12 @@
 <br /><br />
 
 <a href="reports/coverage.en.md"><img src="https://img.shields.io/badge/ARTICLES-2%2C709-8ce4c2?style=for-the-badge&amp;labelColor=15242e" alt="2,709 archived articles" /></a>
-<a href="reports/summaries.en.md"><img src="https://img.shields.io/badge/SUMMARIES-Chinese-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
+<a href="reports/summaries.en.md"><img src="https://img.shields.io/badge/SUMMARIES-EN%20%2B%20ZH-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="English and Chinese summaries" /></a>
 <a href="digests/en/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
 ### Learn from the Blog
 
-Official articles from OpenAI and Anthropic,<br />with Chinese summaries, archived originals, and topic indexes.
+Official articles from OpenAI and Anthropic,<br />with English and Chinese summaries, archived originals, and topic indexes.
 
 <a href="#read">Start reading</a> &nbsp; / &nbsp;
 <a href="#topics">Browse by topic</a> &nbsp; / &nbsp;
@@ -28,28 +28,28 @@ Official articles from OpenAI and Anthropic,<br />with Chinese summaries, archiv
 <a id="read"></a>
 ## 📚 Browse by company
 
-Choose a company to read original articles. Chinese summaries are linked separately.
+Choose a company to read English summaries, with links to original articles and Chinese summaries.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="indexes/en/openai/README.md"><img src="assets/openai.svg" width="100%" alt="OpenAI" /></a>
 <p>Model research, ChatGPT, Codex, and developer applications.</p>
-<p><strong>1,487 articles · Original titles</strong></p>
+<p><strong>1,487 articles · English summaries</strong></p>
 <p><a href="indexes/en/openai/README.md"><strong>Browse OpenAI →</strong></a></p>
 <p><a href="indexes/en/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/en/openai/by-year/README.md">Browse by year</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="indexes/en/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
 <p>Model capabilities, alignment, interpretability, and Claude applications.</p>
-<p><strong>1,222 articles · Original titles</strong></p>
+<p><strong>1,222 articles · English summaries</strong></p>
 <p><a href="indexes/en/anthropic/README.md"><strong>Browse Anthropic →</strong></a></p>
 <p><a href="indexes/en/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/en/anthropic/by-year/README.md">Browse by year</a></p>
 </td>
 </tr>
 </table>
 
-<p align="right"><sub>As of November 13, 2026 · 2,709 articles with Chinese summaries</sub></p>
+<p align="right"><sub>As of November 13, 2026 · 2,709 articles with English and Chinese summaries</sub></p>
 
 <a id="topics"></a>
 ## 🧭 Browse by topic
@@ -64,7 +64,7 @@ Choose a company to read original articles. Chinese summaries are linked separat
 
 ## ✨ Article contents
 
-| Chinese summaries | Archived originals | Related resources |
+| English summaries | Archived originals | Related resources |
 | :--- | :--- | :--- |
 | Key ideas, practical relevance, and applications. | Original content and source links. | Links to papers, code, and datasets cited in the article. |
 
@@ -87,7 +87,7 @@ New articles and recent revisions are checked daily; historical content is revie
 <a id="data"></a>
 ## 🗂️ Download data
 
-Article indexes and Chinese summaries are available as JSONL for search, note-taking, and research tools.
+Article indexes and English summaries are available as JSONL for search, note-taking, and research tools.
 
 - **[Download the article index](indexes/data.en.md#articles)** — Titles, sources, dates, topics, and archive paths.
-- **[OpenAI summary data](indexes/data.en.md#openai)** / **[Anthropic summary data](indexes/data.en.md#anthropic)** — Chinese titles and summaries, topics, and original links.
+- **[OpenAI summary data](indexes/data.en.md#openai)** / **[Anthropic summary data](indexes/data.en.md#anthropic)** — English titles and summaries, topics, and original links.

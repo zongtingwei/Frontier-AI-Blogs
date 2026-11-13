@@ -1,6 +1,6 @@
 # bunq 借助 Claude 打造智能银行助手 Finn
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 bunq 通过内部模型路由器接入 Claude，使银行助手 Finn 能按步骤调查支付失败、处理文档并参与自动化客服，同时提供实时多语言支持。企业报告自动解决率提高8%，支持工单总体自动化比例超过80%，开户流程可在5分钟完成；另据其工程团队反馈，采用 Claude Code 后，新开发者贡献有效代码所需时间由40小时降至16小时。
 

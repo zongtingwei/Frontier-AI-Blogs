@@ -1,6 +1,6 @@
 # Anthropic · 生物医药与生命科学
 
-[Anthropic 文章索引](README.md) · [全部文章](all.md)
+[Anthropic 文章索引](README.md) · [全部文章](all.md) · [English](../../en/anthropic/life-sciences.md)
 
 共 174 篇中文摘要。
 

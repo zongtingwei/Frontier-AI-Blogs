@@ -1,6 +1,6 @@
 # n8n 借助 Claude 将自然语言转化为自动化工作流
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 n8n 为解决一次性生成完整工作流 JSON 的困难，改用 Claude 通过独立函数调用逐个添加、连接和配置节点，并把创建与排错对话嵌入产品内部。团队称首版约两个月上线，初次生成通常约三分钟，手工搭建则需10至30分钟，系统可完成目标工作流约80%的搭建；后续架构发展为多智能体，并探索代码生成及更细粒度的交互方式。
 

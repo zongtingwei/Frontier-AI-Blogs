@@ -1,6 +1,6 @@
 # OpenAI 企业 AI 推广者计划
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 页面介绍面向组织内 AI 推广者的 OpenAI Champion Programs，以学习基础、应用资源、同伴交流和扩展有效实践为路径，支持企业形成采用 AI 所需的能力。其当时包含 Academy 上的广泛社区及面向 Enterprise 客户的专属网络，分别提供教育内容、线上活动和可复用资源，以及围绕岗位、行业和采用阶段的小型讨论与产品反馈机会。
 

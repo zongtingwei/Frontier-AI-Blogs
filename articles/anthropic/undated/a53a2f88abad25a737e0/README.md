@@ -1,6 +1,6 @@
 # 代码现代化行动指南
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该介绍页围绕维护遗留系统与升级代码库之间的资源取舍，提及迁移至 Python 或 Java、将单体架构拆分为微服务等情境。页面称指南将提供识别高投资回报现代化机会的策略，使其与业务目标及新功能交付相协调。
 

@@ -1,6 +1,6 @@
 # Copy.ai 借助 Claude 加快内容创作并降低成本
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Copy.ai 将 Claude 3 系列用于营销内容生产，把访谈记录或提纲转为长文、统一品牌语气，并辅助收集事实与统计信息。案例报告内容产出达到原来的四倍、创作成本降低75%，且40%的内容生成由 Claude 支持；公司还表示，部分客户因此减少了写手、自由职业者和代理机构的外包支出。
 

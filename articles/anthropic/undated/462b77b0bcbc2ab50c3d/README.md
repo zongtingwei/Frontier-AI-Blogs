@@ -1,6 +1,6 @@
 # 癫痫基金会借助 Claude 将多年专家内容转化为个性化助手
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍癫痫基金会的 Sage：当时基于 Claude Haiku 4.5、通过 Amazon Bedrock 运行，以3200页经医学审核的内容回答问题，缺少依据时转介热线或合作机构。基金会用20道患者与照护者问题及人工评审筛选模型、验证升级，并报告上线不到一年累计约6万次交互，每次会话平均交互数从1.2增至3。支持跨会话记忆的 Sage Next 当时仍在开发。
 

@@ -1,6 +1,6 @@
 # 工作中的智能：金融服务专题演讲
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 OpenAI 金融服务专题演讲的录像介绍页，主题是金融机构如何将前沿 AI 从实验推进到具备治理机制的企业级应用。页面称金融服务负责人及嘉宾将讨论研究如何适应行业需求，并提示填写表单观看录像。
 

@@ -1,6 +1,6 @@
 # Shortcut 如何用 Opus 4.6 处理企业复杂电子表格
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Fundamental Research Labs 的电子表格工具 Shortcut，利用 Claude 处理数据提取、公式生成、错误检测和模型审计。企业报告，在不修改提示词的情况下换用 Opus 4.6，内部真实 Excel 任务基准得分从7.29升至8.08，满分为10分。复杂工作簿由多个子智能体并行检查不同工作表，主智能体汇总并制定计划，获批后再交给新的智能体执行。
 

@@ -1,6 +1,6 @@
 # Canva 借助 Claude 支持跨团队员工工作
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Canva 自2024年中扩展内部 AI 工具体系时，采用多供应商和鼓励试验的策略，Claude 被用于设计原型、交互组件、产品概念表达、文案与代码。团队还利用 Projects 保存设计背景，通过内部分享和 AI 培训推动采用；案例报告65%的员工经常或每天使用 AI 提升工作效率，并计划进一步量化实际业务收益。
 

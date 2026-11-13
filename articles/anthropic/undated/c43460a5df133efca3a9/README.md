@@ -1,6 +1,6 @@
 # Aura Intelligence 借助 Amazon Bedrock 上的 Claude 改进组织决策分析
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Aura 通过 Amazon Bedrock 使用 Claude，结合行业语境处理多语言职位分类，并扩展至报告生成、人员趋势异常检测和评论情绪分析。公司报告整体分类准确率约 94%，科技、金融和医疗领域达到 100%，未分类比例降至 8% 以下，职位分类流程由两至三个月缩短为 30 分钟；Bedrock 与既有 AWS 系统的衔接也降低了集成负担。
 

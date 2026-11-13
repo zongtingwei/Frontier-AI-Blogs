@@ -1,6 +1,6 @@
 # Tidio 借助 Claude 实现规模化客服自动化
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Tidio 的 Lyro 智能体如何利用 Claude 处理电商在线聊天与邮件：既回答常见问题，也通过函数调用规划需要执行操作的任务，并由不同智能体承担评分、摘要等工作。系统根据近期性能在 Anthropic API 与 Vertex AI 之间动态路由；公司报告自身客服自动化率达71%、累计自动处理超过两百万次对话，同时将模型用于理解模糊购物需求和推荐商品。
 

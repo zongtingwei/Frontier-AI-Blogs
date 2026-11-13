@@ -1,6 +1,6 @@
 # 刻画微型语言模型中的干扰权重
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究将单层 Transformer 展开为词元、位置、特征和输出之间的虚拟权重，用 Fisher 有效性衡量其对输出的影响，用消融后的损失变化判断其有益或有害。实验发现，大权重未必承担有用计算，最有效的权重则主要有益；删除有效性最低的70%虚拟权重，测试损失仅增加约0.01 nats。尽管如此，展开后的模型仍保留大量有益连接，作者认为进一步获得稀疏、可解释的全局计算结构可能需要更好的表示基底。
 

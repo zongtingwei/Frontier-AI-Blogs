@@ -1,6 +1,6 @@
 # 机制可解释性、变量与可解释基的重要性
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章将神经网络的机制可解释性类比为逆向工程：参数类似程序指令，激活类似内存与变量，理解计算需要先理解这些表示的含义。作者认为，将高维激活分解为可独立理解的特征，是绕开维度灾难的关键；激活函数可能促使特征对齐神经元基方向，但多义神经元会使这种分解更困难。文末进一步讨论特征定义、分布式表示与模块化的关系。
 

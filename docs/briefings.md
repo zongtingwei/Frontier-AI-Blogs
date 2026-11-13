@@ -33,6 +33,27 @@ method: codex_reading
 
 日报保存到 `digests/curated/<publisher>/YYYY-MM-DD.md`。在对应推送记录中追加 `article_id`、`url`、`content_hash`、`delivered_at`、`thread_id`。同日多期使用时间后缀。
 
+中文摘要保存后，同步生成英文摘要。两个版本保持相同的事实、用途和证据限制。英文文件为 `<path>/summary.en.md`，阅读页为 `<path>/README.en.md`。英文索引中的文章标题默认打开英文摘要，另列原文与中文摘要链接。
+
+维护环境配置 `GLM_API_KEY` 后，运行：
+
+```bash
+python -m archive.english_summaries run --workers 12
+python -m archive.english_summaries verify
+python -m archive.summaries report
+```
+
+生成器只处理缺失或过期的英文摘要，校验原文版本及中文摘要版本，并保留已完成结果。原文或中文摘要修订后，英文摘要需重新生成。密钥不保存在仓库中。
+
+英文摘要生成后，使用配置了 `KIMI_API_KEY` 的维护环境做中英文一致性审校。检查文章对应关系、数字、限定条件和证据表述；有问题的条目逐篇重译并复核：
+
+```bash
+python -m archive.english_review run
+python -m archive.english_review repair
+python -m archive.english_review verify --require-complete
+python -m archive.summaries report
+```
+
 摘要、日报和推送记录在同一次提交中保存，成功后发送日报。提交以最新 `main` 为父提交；发生并发更新时，重新读取并合并推送记录，再快进提交。保存失败时报告发送状态，保留聊天记录供下次去重。
 
 历史摘要从 `state/enrichment.jsonl` 补充，每次最多 10 篇，不计入当期日报篇数。

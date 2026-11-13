@@ -1,6 +1,6 @@
 # 注意力机制可解释性研究进展
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章汇总注意力可解释性的探索：多词元转码器联合学习移动什么信息及如何移动，实验支持注意力特征跨头叠加、跨层表征，以及 QK 与 OV 条件耦合。将特征限制为单头会恶化稀疏度与重建误差权衡，特征聚类也未显示离散的 OV 维度族群；团队进一步尝试 QK 对角化解释注意力模式如何形成，但低秩方案仍难以兼顾重建质量与稀疏度。
 

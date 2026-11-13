@@ -1,6 +1,6 @@
 # 神经网络回路研究进展：2024 年 9 月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这期研究简报介绍两项初步探索：团队在十八层模型中结合权重分析、独立成分分析、消融和归因方法，复现促进数字、日期等序列递进的后继注意力头，但不同方法的排名并不完全一致。另一实验在 Claude 3 Sonnet 的稀疏自编码器训练中加入合成生物安全数据，使其学到更具体的危险生物行为相关特征，提示定向采样可能改善特征覆盖。
 

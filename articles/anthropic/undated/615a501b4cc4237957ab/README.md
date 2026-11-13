@@ -1,6 +1,6 @@
 # 稀疏 Crosscoder：识别跨层特征与比较模型差异
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究介绍同时读取和重建多个层或模型激活的稀疏 crosscoder，用共享特征描述跨层结构与模型差异。18层模型实验显示，相同总特征数下其评估损失优于逐层稀疏自编码器，整体激活表示也更简洁，但达到相同损失所需训练计算更多。对 Claude 3 Sonnet 及其基础模型的初步比较分离出共享和模型特有特征，不过多数特有特征尚难解释。
 

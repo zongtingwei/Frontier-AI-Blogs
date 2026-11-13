@@ -1,6 +1,6 @@
 # 走进 Delight.ai 的 AI/ML 团队：用 Claude Code 构建内部工具
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 Delight.ai 团队用 Claude Code 构建统一会话调试器和自动回归测试工具，比较实际与预期行为，并在上线前批量生成测试对话。受访者称，整合原先分散的手工流程后，生产问题修复周期由约一周缩短至一两天，周 PR 数量约翻倍；团队还按任务评测选择模型，并在 Bedrock 与直接 API 之间动态路由以改善可靠性。
 

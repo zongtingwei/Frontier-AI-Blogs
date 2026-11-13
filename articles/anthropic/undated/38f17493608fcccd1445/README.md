@@ -1,6 +1,6 @@
 # 通过复用模型表征降低宪法分类器成本
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究复用主模型内部表征，通过线性探针或仅重训末层来识别试图获取生物武器信息的提示。固定测试集上，末层分类器表现接近参数量约为主模型四分之一的独立分类器，EMA 探针也以很低附加计算获得有竞争力的检测表现；将其作为两阶段系统的首轮筛选，在文中成本假设下可降低十倍以上开销，且性能未明显下降。
 

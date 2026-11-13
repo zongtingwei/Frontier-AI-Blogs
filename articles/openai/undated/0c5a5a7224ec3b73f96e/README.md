@@ -1,6 +1,6 @@
 # 与 Cognition 探索 GPT‑Live‑1 应用开发
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 页面介绍一场由 Cognition 与 OpenAI 参与的网络研讨会，讨论 GPT‑Live‑1 在 Devin 中的集成、产品演示及全双工语音交互。官方页面称，集成后会话数增长40%、已合并 PR 数增长60%；点播观看需填写表单。
 

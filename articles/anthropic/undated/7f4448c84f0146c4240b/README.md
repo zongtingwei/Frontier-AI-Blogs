@@ -1,6 +1,6 @@
 # 构建有效 AI 智能体：架构模式与实施框架
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是一本企业 AI 智能体指南的介绍页，说明内容涵盖真实用例、从单智能体到多智能体编排的架构模式，以及匹配业务场景的决策框架。页面强调智能体在开放式问题求解、动态决策和路径不预先确定的多步骤任务中的潜力。
 

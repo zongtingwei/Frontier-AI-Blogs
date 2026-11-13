@@ -1,6 +1,6 @@
 # PHP2Shell：当前须知与后续准备
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 页面介绍 OpenAI 与 CrowdStrike 关于 PHP2Shell 的点播网络研讨会，预告涵盖研究发现、攻击者动向，以及识别受影响系统、修复和检测可疑活动的步骤。研讨会还将讨论前沿 AI 加速漏洞发现，以及团队如何应对发现到利用之间更短的时间窗口。
 

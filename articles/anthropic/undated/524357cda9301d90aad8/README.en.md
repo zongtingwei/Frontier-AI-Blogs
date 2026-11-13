@@ -1,0 +1,17 @@
+# AES accelerates renewable energy adoption with Claude on Google Cloud
+
+[Anthropic articles](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: Date not specified
+
+Facing rising complexity in managing renewable energy assets, AES built a safety audit system using Claude on Google Cloud. The system uses three agent layers—document processing, task decomposition, and report generation—to handle hundreds of pages and assess compliance. The company reports that reports once taking two weeks are now generated in about an hour, audit accuracy improved 10–20%, costs dropped 99%, and it views this as a process improvement supporting business expansion.
+
+## Practical use
+
+Provides a reference for task layering and cloud-platform integration in long-document auditing, especially useful for analyzing how to connect document understanding, inspection tasks, and report output.
+
+## Evidence and limitations
+
+Accuracy and cost figures are company-reported with no evaluation methodology defined; the summary and body state the speed improvement inconsistently and power capacity conversions contain internal contradictions. This does not establish that the system avoids errors or improved actual incident rates.
+
+[Source](https://claude.com/customers/aes)

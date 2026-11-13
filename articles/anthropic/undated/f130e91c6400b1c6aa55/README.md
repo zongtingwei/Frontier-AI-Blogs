@@ -1,6 +1,6 @@
 # Spellbook 如何借助 Claude 每月开展 53 万次合同审查
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Spellbook 当时将 Claude 接入 Word 内的合同起草、风险识别、修订及跨文档编辑，并通过团队审查规则统一执行标准。公司自报每月约审查 53 万份合同，单份协议所需律师工时从约十小时降至一小时。其模型选择结合建议采纳率、重复审查一致性，以及经法律专家核验的 Fable 评估标准；内部开发也采用强模型规划与复核、小模型执行的分工。
 

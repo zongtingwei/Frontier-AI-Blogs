@@ -1,6 +1,6 @@
 # 下载董事会网络安全与 AI 指南
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该下载页介绍一份面向董事会的网络安全与 AI 指南，围绕 AI 对网络安全的影响展开。指南预告提供九个可向管理层提出的问题，用于评估网络安全准备程度、加强 AI 治理及审视安全投入是否降低业务风险。
 

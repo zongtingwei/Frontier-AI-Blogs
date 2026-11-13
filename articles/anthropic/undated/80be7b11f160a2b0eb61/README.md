@@ -1,6 +1,6 @@
 # Doctolib 借助 Claude Code 加快开发并加强审查
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Doctolib 将 Claude Code 接入开发，并通过 GitHub Actions 运行远程智能体，串联代码修改、审查反馈、文档更新和上线后检查。公司报告，2026年1月至9月工程师平均处理的拉取请求增加47%，变更交付时间缩短25%，远程智能体创建约10%的拉取请求。内部 A/B 测试后，团队将远程智能体默认模型改为 Opus 5.5，并继续推进按隐私、安全等风险分配审查力度。
 

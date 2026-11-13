@@ -1,6 +1,6 @@
 # 如何识别并规模化推广 AI 用例
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出企业发现和扩展 AI 用例的三步方法：识别重复低价值任务、技能瓶颈与模糊问题，培训员工掌握基础用途，再按影响与投入排序。指南把用途归为内容创作、研究、编程、数据分析、构思策略和自动化六类，结合客户案例建议通过工作坊、跨职能团队及领导支持收集用例，从高影响、低投入项目逐步扩展到多步骤工作流。
 

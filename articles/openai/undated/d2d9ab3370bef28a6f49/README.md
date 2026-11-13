@@ -1,6 +1,6 @@
 # GPT‑4o 系统卡外部测试者致谢
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该页面是 GPT‑4o 系统卡的外部测试者致谢名单，按红队测试人员、红队机构和 Uhura Evals 参与者分组列出署名。名单中的机构包括 METR、Apollo Research 和 Virtue AI；页面用于记录外部参与方，没有介绍测试流程、任务分工、评测指标或结果。
 

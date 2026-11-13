@@ -1,6 +1,6 @@
 # CodeRabbit、Power Digital 与 ThoughtSpot 如何通过 Claude Marketplace 扩展 Snowflake 和 Vercel 使用
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-09-23
 

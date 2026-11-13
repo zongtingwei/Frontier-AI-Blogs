@@ -1,6 +1,6 @@
 # MagicSchool 谈如何为数百万次学生对话构建安全审核层
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 MagicSchool 使用 Haiku 4.5 作为审核裁判，通过定制提示识别学生消息中的自伤或心理困扰信号，每月实时审核八百万至一千万条消息。公司报告相关误报率降至此前约三分之一，并强调减少误报有助于维持教师对警报的信任。消息触发标记后，教师收到应用内提醒，独立的学生端工具提供回应；后续处置依学区政策而定，平台另设红队测试和持续自动评估。
 

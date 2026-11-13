@@ -1,6 +1,6 @@
 # Advolve 借助 Claude 自动化数字营销
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Advolve 将 Claude 作为营销平台的中央推理与编排组件，连接素材生成、跨平台广告配置、投放、数据校验和预算优化。企业自述，运营工作时间减少 90%，客户广告支出回报率提高 15%，系统可同时管理数百万条广告，并在大额预算场景达到其所称的人类水平。文中还提出 2025 年营收增长十倍及年末管理广告预算超过一亿美元的预期。
 

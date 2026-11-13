@@ -1,6 +1,6 @@
 # Anthropic · 全部文章
 
-[Anthropic 文章索引](README.md) · [全部文章](all.md)
+[Anthropic 文章索引](README.md) · [全部文章](all.md) · [English](../../en/anthropic/all.md)
 
 共 1,222 篇中文摘要。
 

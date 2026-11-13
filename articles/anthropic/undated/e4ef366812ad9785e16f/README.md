@@ -1,6 +1,6 @@
 # 雪城大学为何向三万名师生员工提供 Claude
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍雪城大学向全校师生员工推广 Claude，并强调同步培训教师、调整教学与考核。受访者将 AI 练习从选择题改为学生输入定义、获得针对性反馈后，自报该课程考试成绩比以往高十二分。文章还介绍当时推出的 Clementine 课程搜索系统，借助 Claude Opus 4.6 和定制 MCP 实时查询校内数据，按学生背景与职业目标提供选课信息。
 

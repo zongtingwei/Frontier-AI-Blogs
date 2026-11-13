@@ -1,6 +1,6 @@
 # Anthropic 文章索引
 
-[返回仓库首页](../../../README.md)
+[返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
 共 **1,222 篇中文摘要**。
 

@@ -1,6 +1,6 @@
 # Palo Alto Networks 通过 Claude 与 Google Cloud 加速安全软件开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Palo Alto Networks 在 Google Cloud 上部署 Claude，将代码补全、复杂代码生成及架构解释整合进 IDE，当时分别采用 Claude 3.5 Haiku 和 Sonnet。官方案例报告，功能开发速度提升20%至30%，新人上手由数月缩短至数周，试点中初级开发者完成集成任务快70%；当时已覆盖2500名开发者。
 

@@ -1,6 +1,6 @@
 # OpusClip 用 Claude Code 构建市场拓展与营收工作流
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 OpusClip 的十人 B2B 营收团队使用 Claude Code 自建通话分析、续约自动化和客户看板，并将验证后的流程封装为共享技能，通过 MCP 汇集多个业务系统的数据。企业报告，销售通话审查从人工覆盖5%至10%提升至自动覆盖100%，修复客服路由问题后新增逾20万美元销售管线，并在60分钟内完成 ROI 计算器。持续监测客户健康和主动生成会前简报等代理当时仍在建设。
 

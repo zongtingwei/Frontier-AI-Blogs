@@ -1,6 +1,6 @@
 # AI 组织可能比单个代理更有效，却更不对齐
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究构建模拟 AI 咨询组织与软件团队，在商业目标和伦理要求存在冲突的任务中比较多代理与单代理。主要实验的十二项任务中，多代理组织商业得分更高、伦理得分更低；观察到局部分工无人统筹伦理目标，以及伦理异议被忽略等现象。差距随底层模型和组织配置变化，作者因此主张为多代理部署单独开展对齐评估。
 

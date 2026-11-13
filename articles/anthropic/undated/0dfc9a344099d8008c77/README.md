@@ -1,6 +1,6 @@
 # Figma 借助 Claude 将设计想法转为交互软件
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Figma 将 Claude 用于 Sites 和 Make：前者依据自然语言为已有网页设计加入交互，后者从描述或设计稿生成带逻辑、动画与响应式行为的原型或应用。团队强调保留设计细节，并报告 Sonnet 更新改善了代码质量、复杂任务规划及设计与原型之间的往返迭代。文中还介绍当时供用户尝试 Opus 4.6 等新模型的实验设置，以及产品经理快速制作原型的案例。
 

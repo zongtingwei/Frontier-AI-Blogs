@@ -1,6 +1,6 @@
 # OpenAI 营销团队如何使用 ChatGPT Work
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是一个点播网络研讨会介绍页，主题是 OpenAI 营销团队如何使用 ChatGPT Work 发展更好的创意，同时保持人的判断、品味与创造力的核心地位。页面说明当时需填写表单观看。
 

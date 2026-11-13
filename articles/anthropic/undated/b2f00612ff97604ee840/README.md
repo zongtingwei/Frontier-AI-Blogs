@@ -1,6 +1,6 @@
 # 电路研究进展：2026年5月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章探讨为何激活样例和直接输出倾向相似的特征，会对模型行为产生不同影响，并提出用结合共激活统计的 TWERA 排名查看下游连接。团队在10组、每组3至5个候选特征中，让 Opus 4.7 预测哪个特征干预会改变回答；提供全部描述信息时，正确特征的平均归一化排名由仅提供激活样例时的0.457降至0.355。颜色回答与模拟勒索情境的干预案例进一步展示了下游连接的辨别价值。
 

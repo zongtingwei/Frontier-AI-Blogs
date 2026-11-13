@@ -1,6 +1,6 @@
 # Gradial 借助 Claude Opus 4.7 扩展企业营销执行能力
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Gradial 将 Claude 纳入多模型编排平台，结合客户知识图谱、系统连接器和治理检查，执行内容编写、组件更新及营销页面制作。团队通过25项真实内容任务评估模型，认为长上下文和页面结构理解有助于遵守复杂品牌与设计规范。案例自报，批量组件更新从超过300小时缩短至不足10小时，营销活动上线速度提升超过90%，所有输出上线前均经过验证。
 

@@ -1,6 +1,6 @@
 # Snowflake 借助 Claude 推进企业数据智能
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Snowflake 将 Claude 集成到 Cortex Analyst 和 Cortex AI，使企业用户通过自然语言查询数据，并在既有安全与治理边界内构建应用。当时集成提供 SQL、Python 和 REST API 接口，支持复杂数据库上的文本转 SQL 与对话式分析。官方案例报告，复杂文本转 SQL 任务的内部基准准确率超过 90%，并列举客户探索受治理数据的使用反馈。
 

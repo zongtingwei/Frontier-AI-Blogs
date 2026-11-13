@@ -1,6 +1,6 @@
 # Elation Health 借助 Claude 加快病历信息获取
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Elation Health 将电子病历中的 Clinical Insights 切换至 Claude Haiku 4.5，生成由临床人员控制、可追溯至原始记录的就诊前及诊中摘要。官方案例报告，首次呈现洞察的中位耗时下降61%，该功能使用量在迁移后翻倍；团队用三天接入内部版本，并在约两周内完成用户推广。工程团队还使用 Claude Code 辅助重构、测试生成和跨仓库修改。
 

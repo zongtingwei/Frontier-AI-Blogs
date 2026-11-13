@@ -1,6 +1,6 @@
 # Quillit 借助 Claude 将定性研究报告撰写时间最多减少80%
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Civicom 的 Quillit 如何用 Claude 辅助定性市场研究，包括访谈摘要、资料问答、转录与视频引用、连续追问及跨访谈概览，让研究者把时间投入细微差异的分析。公司报告研究报告撰写时间最多减少80%，使用 Claude 3.5 Sonnet 后引用准确率由60%至70%提高到89%至98%；AI 访谈主持和自动生成 PowerPoint 当时仍在探索中。
 

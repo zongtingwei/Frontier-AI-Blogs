@@ -1,6 +1,6 @@
 # Vapi 借助 Claude 将自然语言转为可部署的语音代理
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Vapi 用 Claude 和 Agent SDK 构建 Composer，让用户通过自然语言配置、测试及调试语音代理，并对修改状态的操作设置批准或拒绝环节。五名工程师用两个半月将原型推进至正式开放，系统按需检索百余工具，减少上下文负担。企业报告，使用 Composer 的用户达到十分钟通话量的可能性为其他用户的两倍，达到一百分钟的可能性接近三倍。
 

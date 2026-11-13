@@ -1,6 +1,6 @@
 # Augment 借助 Google Cloud 上的 Claude 理解复杂代码库
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Augment 将 Google Cloud 上的 Claude 与其他五至六个模型结合，为企业代码库提供问答、变更影响分析、代码复用、文档生成和关联修改提示。其方案强调理解百万行代码中的依赖关系，并结合访问验证与云端基础设施保护客户数据。公司报告熟悉代码所需时间从数周缩短至一两天，另有客户将原估四至八个月的项目在两周内完成。
 

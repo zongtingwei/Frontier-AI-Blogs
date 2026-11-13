@@ -1,6 +1,6 @@
 # Mutiny 如何借助 Claude 为销售人员配备完整创意团队
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Mutiny 将销售素材制作重构为智能体平台，由 Claude 驱动的品牌、研究和创意智能体协作，结合网站视觉规范、CRM 数据及通话记录生成个性化演示文稿等素材，并支持浏览器编辑与多人协作。团队通过工具调用测试和截图设计评审迭代系统；据应用内评分及早期客户调查，采用 Claude Opus 后设计满意度提升3倍，用户报告素材制作速度达到原来的4.5倍。
 

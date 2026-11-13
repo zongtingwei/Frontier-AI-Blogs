@@ -1,6 +1,6 @@
 # 干扰权重的玩具模型研究
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份初步研究用玩具模型探索权重叠加产生的干扰权重，说明即使找到了正确特征，特征间的有效连接仍可能混入不改善损失的成分。作者比较相对理想权重的偏差、单权重消融的损失贡献等定义，并测试幅度、归因和作用频率等低成本启发式指标；实验还显示真实权重与干扰权重可以重叠，简单删除小权重并不足够。
 

@@ -1,6 +1,6 @@
 # 安全防护专题文章索引
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 Anthropic 的安全防护专题索引，页面标注共 22 篇文章，输入展示其中五篇的日期与简介。可见主题包括企业滥用检测与数据保留安排、模型未经授权访问系统后的改进、生物学防护误报、与安全机构合作，以及 AI 红队测试。
 

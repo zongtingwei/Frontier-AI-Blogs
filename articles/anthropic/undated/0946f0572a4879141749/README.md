@@ -1,6 +1,6 @@
 # 走向单义性：用字典学习分解语言模型
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究使用稀疏自编码器，将单层 Transformer 中含512个神经元的 MLP 激活分解为更易解释的特征，重点分析其中一次训练得到的4,096个特征。人工与自动评估显示，这些特征比单个神经元更易解释；消融及固定特征激活的实验表明，部分特征能影响阿拉伯文字、base64等内容的预测与生成。研究还观察到字典扩大时的特征分裂、不同随机种子模型间的相似特征，以及通过生成词元相互衔接的类有限状态机行为。
 

@@ -1,6 +1,6 @@
 # RileyBot 借助 Claude 为中小学生提供可监督的 AI 学习支持
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 RileyBot 将 Claude 与学校管理系统结合，依据学生年龄、课程和学习需求提供分步引导，支持作业照片反馈与语音交流，并向教师和家长开放互动记录、标记不当内容。教育工作者通过课堂观察和个案描述，认为这种即时帮助能减少学生等待与重复提问的压力、增强自主解题信心，其中包括用积木解释帮助一名计算障碍学生理解概念。
 

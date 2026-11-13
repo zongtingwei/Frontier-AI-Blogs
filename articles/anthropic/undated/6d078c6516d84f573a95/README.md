@@ -1,6 +1,6 @@
 # 欧莱雅借助 Claude 推进对话式数据分析
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍欧莱雅以 Claude 编排多个专用智能体，将员工自然语言问题转化为数据查询、计算结果和可视化，并结合身份及访问控制连接内部数据平台。系统把计算、产品主数据和地理主数据交给相应智能体，减少逐个问题制作定制仪表板的需求。正文报告对话分析准确率从此前方案的 90% 提升至 99%，并介绍了多模型内部 AI 平台的使用规模及 Claude Code 的早期开发者试用。
 

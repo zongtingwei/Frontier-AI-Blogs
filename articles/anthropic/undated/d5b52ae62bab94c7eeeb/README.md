@@ -1,6 +1,6 @@
 # 国际救援委员会借助 Claude 将分散卫生数据转化为决策信息
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍国际救援委员会在布基纳法索试点使用 Claude 制作可离线运行的 HTML 仪表板，让工作人员在本地拖入机构汇总 Excel 数据，查看核心卫生指标，无须改变原有采集流程。受访试点用户均自报效率提高，其中一半每月节省至少四小时。仪表板还帮助团队发现未成年人性传播感染就诊增加、产检与分娩服务数据差距及呼吸道感染高峰，推动现场调查与资源规划。
 

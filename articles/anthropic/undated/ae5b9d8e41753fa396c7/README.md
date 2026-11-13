@@ -1,6 +1,6 @@
 # Pendo 借助 Claude Managed Agents 衔接快速开发与产品质量反馈
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 Pendo 的 Novus 如何结合点击、会话回放和漏斗数据检查客户代码，并由 Claude Managed Agents 生成修复建议及拉取请求，缩短上线后的用户反馈循环。受访者称，自建基础设施尝试约三个月后，采用托管会话、共享记忆和沙箱使其约三天进入生产；系统还处理逾150种工具的选择与调用，并在产品经理逐项审核的内部评估中取得超过90%的成功率。
 

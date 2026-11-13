@@ -1,6 +1,6 @@
 # 零售企业 AI 转型指南
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇指南介绍页指出，零售企业面临利润空间狭窄、顾客体验标准提高及个性化即时服务需求。Anthropic 基于与零售企业合作的经验，提出先建立利益相关方共识和治理基础，再开展可快速产生价值的试点，最后扩大有效做法并建设组织能力。
 

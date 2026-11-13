@@ -1,6 +1,6 @@
 # micro1 用 Claude 扩展技术招聘面试
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 micro1 用 Claude 进行动态技术对话、生成面试报告，并支持跨时区全天候评估，企业称每日开展超过3,000场 AI 面试。案例中，Deel 后续人工面试通过率从10%升至50%，招聘成本下降超过80%；Legal Soft 则在维持每月10,000次筛选的同时，将面试团队从33人缩至12人。
 

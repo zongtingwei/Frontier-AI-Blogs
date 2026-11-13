@@ -1,6 +1,6 @@
 # Anthropic 政策文章索引
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 Anthropic 政策新闻目录，页面标示共有51篇文章，摘录涵盖独立评估者访问、使用政策、开放权重模型立场、数据中心责任及 AI 治理等主题。所列条目还涉及公共事务捐款、区域销售限制、隐私条款和政府关系声明，提供标题、日期与部分简述。
 

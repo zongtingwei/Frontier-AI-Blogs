@@ -1,6 +1,6 @@
 # DALL·E 2：从自然语言生成图像
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 DALL·E 2 根据文字描述生成原创图像与艺术作品，并组合概念、属性和风格的能力。官方报告其分辨率较前代提升至四倍；评估者在描述匹配度和照片真实感上偏好该模型的比例分别为71.7%和88.8%。文章还回顾了从有限预览到2022年7月测试版的分阶段开放，以及训练数据过滤、内容审核和滥用监测等安全措施。
 

@@ -1,6 +1,6 @@
 # JetBrains 通过 Amazon Bedrock 将 Claude 融入开发工具
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 JetBrains 通过 Amazon Bedrock 将 Claude 接入 IDE 功能与多模型编码智能体 Junie，用于文档生成、重构及复杂开发任务。内部基准报告，相较一个未具名模型，文档生成指标提高 19%，以语法正确性衡量的重构成功表现提高 59%。Junie 的流程包括接受任务、探索项目、提交计划供开发者审阅，再实施和测试代码，以兼顾自主执行与开发者控制。
 

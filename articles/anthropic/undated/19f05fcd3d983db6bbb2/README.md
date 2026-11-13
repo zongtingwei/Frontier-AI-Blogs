@@ -1,6 +1,6 @@
 # Solvely.ai 借助 Claude 提供个性化学习辅导
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Solvely.ai 将 Claude 用于逐步解题、互动可视化、学习资料生成、写作研究支持和个性化备考，当时平台服务超过120个国家的五百多万学生。团队称 Sonnet 3.7 将互动内容生成时间从分钟级缩短至秒级，并报告结对编程及产品研究效率提升。文中以学生成绩改善和使用反馈说明潜在学习价值，同时描述了更高的平台参与度。
 

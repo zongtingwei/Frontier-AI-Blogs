@@ -1,6 +1,6 @@
 # 电路研究进展：2025年4月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇更新通过归因图分析 Haiku 的一次失败越狱，发现模型也会拒绝采用相似拼写形式的无害检测问题；干预实验支持拒绝开头与主题共同推动后续错误措辞的解释，但未找到最初拒绝的根因。文章还展示数据分布过窄如何误导特征命名，报告十个最密集激活的 CLT 特征中六个具有看似合理的解释，并提供机制可解释性研究的技能培养建议。
 

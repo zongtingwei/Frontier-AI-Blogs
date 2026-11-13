@@ -1,6 +1,6 @@
 # 视障兄弟如何借助 ChatGPT 出行并运营非营利组织
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章讲述患有 Stargardt 病的 Bradford 与 Bryan Manning 如何使用 ChatGPT 辅助生活，并运营非营利服装公司 Two Blind Brothers。他们通过语音和摄像头理解菜单、账单、接口及周围环境，也用它分析表格、筛选邮件和处理筹款数据。案例还介绍了为 Thrive Blind 制作演示材料等用途，体现将视觉信息转为可听取、可操作内容的无障碍价值。
 

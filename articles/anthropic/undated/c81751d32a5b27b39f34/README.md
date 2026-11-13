@@ -1,6 +1,6 @@
 # ChatPlace 用 Claude 为独立创作者提供 AI 营销团队
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 ChatPlace 以分层 Claude 模型支持 Instagram 创作者：Virale 在单次对话中完成选题研究、脚本与素材生产及发布，AI Agent 则处理私信、线索筛选和销售跟进。公司报告内容智能体推出后两个月用户增长翻倍，活跃创作者自述每周节省十五至二十小时、收入增长 15% 至 40%。系统还积累受众互动和内容表现作为后续上下文，当时短视频生成仍属下一步计划。
 

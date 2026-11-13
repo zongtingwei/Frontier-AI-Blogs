@@ -1,6 +1,6 @@
 # Law&Company 借助 Claude 改进韩国法律服务
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Law&Company 将 Claude 接入法律助手 SuperLawyer，通过检索增强生成（RAG）和函数调用支持法律检索、文书起草、判例摘要与合规检查。案例报告称，产品上线180天吸引6,000名用户，律师工作效率提高至1.7倍；用户调查也显示多数受访者节省了时间。公司还通过法律出版内容合作和引用适当性评估改善回答可靠性。
 

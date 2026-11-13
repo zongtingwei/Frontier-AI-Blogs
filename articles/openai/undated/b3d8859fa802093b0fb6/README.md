@@ -1,6 +1,6 @@
 # DALL·E 3：图像生成与创作控制
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 DALL·E 3 对文本细节和复杂要求的理解改进，并展示相同提示下与 DALL·E 2 的图像比较。其当时与 ChatGPT 整合，可将用户构想扩展为详细提示，并通过对话调整生成图像。文章还介绍针对具名公众人物和在世艺术家风格请求的拒绝设计、创作者退出未来模型训练的选项，以及仍处内部试验阶段的图像来源分类器。
 

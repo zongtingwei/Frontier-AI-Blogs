@@ -39,6 +39,9 @@ def article_link(row, page):
 
 def write_article_index(page, title, rows, navigation):
     page.parent.mkdir(parents=True, exist_ok=True)
+    counterpart = page.relative_to(ROOT).as_posix().replace('indexes/zh/', 'indexes/en/')
+    if counterpart != page.relative_to(ROOT).as_posix() and (ROOT / counterpart).is_file():
+        navigation += f' · [English]({posixpath.relpath(counterpart, page.parent.relative_to(ROOT).as_posix())})'
     groups = {}
     for row in sorted(rows, key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True):
         year = (row.get('published_at') or '')[:4] or '未标注日期'
@@ -57,6 +60,9 @@ def write_article_index(page, title, rows, navigation):
 
 def write_year_index(page, title, rows, navigation):
     page.parent.mkdir(parents=True, exist_ok=True)
+    counterpart = page.relative_to(ROOT).as_posix().replace('indexes/zh/', 'indexes/en/')
+    if counterpart != page.relative_to(ROOT).as_posix() and (ROOT / counterpart).is_file():
+        navigation += f' · [English]({posixpath.relpath(counterpart, page.parent.relative_to(ROOT).as_posix())})'
     ordered = sorted(rows, key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True)
     sections = [
         ('llm', '🧠 大模型技术与能力'),
@@ -109,7 +115,8 @@ def write_reading_indexes(rows):
         (folder / 'by-year').mkdir(exist_ok=True)
         (folder / 'by-year/README.md').write_text('\n'.join(year_lines) + '\n')
         page = folder / 'README.md'
-        lines = [f'# {label} 文章索引', '', '[返回仓库首页](../../../README.md)', '',
+        english_link = f' · [English](../../en/{publisher}/README.md)' if (ROOT / f'indexes/en/{publisher}/README.md').is_file() else ''
+        lines = [f'# {label} 文章索引', '', '[返回仓库首页](../../../README.md)' + english_link, '',
                  f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部文章](all.md)**', '',
                  '## 按专题浏览', '', '| 专题 | 文章数 |', '|---|---:|']
         for topic in ('llm', 'productivity', 'life-sciences'):
@@ -305,6 +312,7 @@ def generate(batch, index, stop, timeout):
 
 
 def report():
+    from archive.english_summaries import current as english_current
     (ROOT / 'indexes').mkdir(exist_ok=True)
     records = read_json(ROOT / 'state/catalog.json', {})
     rows, pending = [], []
@@ -323,7 +331,8 @@ def report():
             body = re.sub(r'(?m)^(?:\*\*)?(?:证据与限制|证据限制)：(?:\*\*)?', '### 证据与限制\n\n', body)
             reader_path.write_text(heading + '\n\n' +
                 f'[{PUBLISHER_LABELS[r["publisher"]]} 文章索引]({index}/README.md) · '
-                f'[按年份浏览]({index}/by-year/{year}.md) · [原文存档](original.md)\n\n' +
+                f'[按年份浏览]({index}/by-year/{year}.md) · [原文存档](original.md)' +
+                (' · [English summary](README.en.md)' if english_current(r, ROOT) else '') + '\n\n' +
                 (f'发布日期：{r["published_at"]}\n\n' if r.get('published_at') else '') + body.strip() + '\n')
             rows.append(dict(article_id=r['id'], publisher=r['publisher'], title_zh=title,
                              original_title=r['title'], published_at=r.get('published_at'),

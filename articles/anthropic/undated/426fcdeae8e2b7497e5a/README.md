@@ -1,6 +1,6 @@
 # 扩展单义性：从 Claude 3 Sonnet 提取可解释特征
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究将稀疏自编码器扩展到 Claude 3 Sonnet 的中间层残差流，训练约百万、四百万和三千四百万特征的字典，并用缩放规律指导计算资源分配。结果发现跨语言、跨模态及代码语义等抽象特征，抽样自动评估显示其平均可解释性高于单个神经元。特征干预能够改变输出，归因与消融案例也揭示部分中间计算，但这些结果尚未证明特征可用于可靠保障模型安全。
 

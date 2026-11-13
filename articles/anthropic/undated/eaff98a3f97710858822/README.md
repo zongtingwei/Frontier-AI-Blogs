@@ -1,6 +1,6 @@
 # AI 将把经济带向何种未来？
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍将职业拆分为任务组合的美国经济情景模型，允许读者设定 AI 能力、采用、自主性、生产率及就业调整假设，查看对应的 2030 年结果。模型展示温和、显著和极端三种情景：经济增长可能伴随知识工作者工资停滞、转岗增加及劳动收入份额下降。极端情景中的高速增长和失业上升是条件性模拟，旨在讨论收益分配，并非确定预言。
 

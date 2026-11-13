@@ -1,6 +1,6 @@
 # Intuit 借助 Claude 为数百万 TurboTax 用户解释联邦税务结果
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Intuit 通过 Amazon Bedrock 将 Claude 接入 TurboTax 的 Intuit Assist，结合自有税务知识引擎，在联邦报税复核环节解释计算结果。公司报告，2024年相关体验服务了数百万用户，相比此前非 Claude 体验获得更高的帮助性评分，成功完成联邦报税的转化率也有所提高。文中还强调双方合作优化输出质量及应对报税高峰需求。
 

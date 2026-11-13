@@ -1,6 +1,6 @@
 # WRTN 借助 Claude 在亚洲发展互动叙事与 AI 陪伴
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍面向韩国和日本的 AI 聚合平台 WRTN，如何以娱乐、陪伴和生产力三类服务降低普通用户的使用门槛。Claude 被用于互动故事角色、带有边界的陪伴对话及文字润色，团队看重其韩语表达、意图理解和提示遵循表现。企业报告平台拥有450万月活跃用户，并希望通过本地化服务进一步拓展亚洲市场。
 

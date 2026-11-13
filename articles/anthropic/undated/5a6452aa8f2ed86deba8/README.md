@@ -1,6 +1,6 @@
 # Wordsmith 借助 Claude 将数日法务处理缩短为数分钟
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Wordsmith 以 Claude 为合同起草和审查核心，并通过 AWS Bedrock 管理数据处理及地域限制。公司称其覆盖40类用例的法律评测得分比替代模型约高30%，平台可在4至5分钟内依据300项检查要求处理400页合同材料，而类似人工分析需三至四天。公司还报告起草功能升级后用户使用频次翻倍，Claude Code 带来20%至30%的开发速度提升。
 

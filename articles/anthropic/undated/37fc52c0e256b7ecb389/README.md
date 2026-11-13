@@ -1,6 +1,6 @@
 # 电路研究更新：2025年8月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章用 Claude Haiku 3.5 的单个归因图研究角色提示如何改变回答：要求扮演学龄前儿童时，模型对27的平方根表示不知道，而默认角色能正确作答。研究提出从儿童概念到角色扮演、再到“不知道”的局部电路，并通过特征干预观察行为变化；题目难度相关特征也参与调节，模型在同一角色下仍会回答25的平方根。
 

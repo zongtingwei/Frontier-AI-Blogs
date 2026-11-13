@@ -1,6 +1,6 @@
 # Money Forward 用 Claude Code 建设 AI 原生工程组织
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Money Forward 通过小规模试用、公开交流频道和培训推广 Claude Code，用于跨仓库开发、PR 审查、新人环境配置及运维工具。企业报告超过八成工程师采用，早期使用者调查显示平均每周节省七小时；一个 API 项目的端点实现从两天缩至五小时，新人配置从一周缩至一天。案例还包括单名工程师三个月构建 MCP Server，以及事故调查和 Kubernetes 修复工具。
 

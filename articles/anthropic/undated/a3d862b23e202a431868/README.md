@@ -1,6 +1,6 @@
 # 蒙哥马利县食物银行用 Claude 扩大小团队的服务能力
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍蒙哥马利县食物银行将 Claude 用于采购比价、配送排班、公益机构财务对标、捐赠者沟通及数据整理，以减少非食品业务占用的人力。机构报告，在分析班次与配送需求后，司机和仓库人员每两周加班从99小时降至11小时；一家合作机构改为通过食物银行采购后食品支出降低40%。另据员工自述，一份原需一周整理的月度报表缩短至30秒。
 

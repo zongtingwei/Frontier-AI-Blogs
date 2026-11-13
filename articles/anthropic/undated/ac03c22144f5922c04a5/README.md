@@ -1,6 +1,6 @@
 # Anthropic Residency：面向资深技术人才的研究驻留计划开放申请
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍面向资深技术人才转向 AI 研究的带薪 Residency，期限为六周、三个月或六个月，不要求已有机器学习经验、博士学位或论文。计划提供导师、学习时间及专用算力预算，研究涉及对齐、可解释性、对抗鲁棒性和训练基础设施等方向。该轮申请截止日期为2026年11月22日，报酬按年化35万至50万美元计算，优先旧金山办公，也允许部分远程参与。
 

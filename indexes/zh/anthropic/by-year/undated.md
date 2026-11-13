@@ -2,7 +2,7 @@
 
 <a id="top"></a>
 
-[Anthropic 文章索引](../README.md) · [全部文章](../all.md)
+[Anthropic 文章索引](../README.md) · [全部文章](../all.md) · [English](../../../en/anthropic/by-year/undated.md)
 
 **391 篇文章** · 中文摘要与原文链接
 

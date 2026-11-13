@@ -1,6 +1,6 @@
 # Ramp 如何利用 Claude Code 加速工程开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Ramp 将 Claude Code 接入测试框架、文档生成、并行开发和工单流程，并通过 MCP 连接可观测性系统，汇集事故日志与错误信息。公司报告30天内采用超过100万行 AI 建议代码，工程团队周活跃使用比例约为50%；事故响应工具的早期观察则提示，初步排查耗时可能最多减少80%，其他团队也尝试通过自然语言查询 Snowflake 数据。
 

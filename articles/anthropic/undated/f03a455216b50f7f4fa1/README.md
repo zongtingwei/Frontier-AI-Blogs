@@ -1,6 +1,6 @@
 # Softmax 线性单元：通过架构设计改善神经元可解释性
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究提出 SoLU 激活函数，并在其后加入 LayerNorm，使所测 Transformer 的损失与下游表现大致保持基线水平。随机盲评中，一至四十层模型里可被快速提出合理解释的 MLP 神经元比例由约 35% 升至 60%，但六十四层模型的增益明显减弱。研究还发现 LayerNorm 可能恢复被压低的分布式特征，说明更多神经元容易理解并不意味着消除了特征叠加。
 

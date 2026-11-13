@@ -1,6 +1,6 @@
 # Banner Health 使用 Claude 平台减轻医生行政负担
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 Banner Health 基于 Claude Sonnet 4.5 和 AWS 构建 BannerWise，为员工提供文档分析、内容生成及知识检索，并帮助肿瘤科整理患者病史。团队称从项目批准到可运行概念验证不足30天；用户调查中85%的受访者报告显著节时，同时感受到准确性和流程效率改善。文章还报告试点已处理逾1,400份临床记录，将行政任务减少50%则是面向2029年的目标。
 

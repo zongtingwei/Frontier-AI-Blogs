@@ -1,6 +1,6 @@
 # Lovable 借助 Claude 降低软件创建门槛，标题称提速20倍
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Lovable 让用户通过自然语言讨论需求、规划结构并迭代软件，底层由主代理协调子代理，按任务选择模型。团队将 Claude 的编码与对话能力作为核心，并以应用是否失效或偏离需求评估模型更新。官方报告平台上线一年达到2亿美元年化经常性收入，文中列示当时已达4亿美元，累计创建超过5000万个项目，并展示非技术创始人、救灾团队和企业的应用案例。
 

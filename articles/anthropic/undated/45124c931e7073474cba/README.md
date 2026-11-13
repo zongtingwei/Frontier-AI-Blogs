@@ -1,6 +1,6 @@
 # Juno 借助 Claude 帮助慢性病用户识别症状模式
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 Juno 如何结合语音或文字交流、用户提供的病史和设备数据，利用不同 Claude 模型完成日常对话、工具调用及症状严重程度提取，并整理供医生阅读的摘要。团队自报，更换模型后首次对话转化提升3%至4%，利用大上下文处理入门资料后，次日留存提升10%；两人团队还使用 Claude Code 开发和测试应用。缩短诊断时间是其后续目标。
 

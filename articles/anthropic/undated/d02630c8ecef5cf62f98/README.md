@@ -1,6 +1,6 @@
 # 关于定性研究的思考
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章主张，可解释性研究仍缺乏成熟范式，应将定性观察视为核心证据，避免仅凭未经充分验证的汇总指标判断进展。作者提出“结构信号”：当观察到的复杂模式无法由噪声、测量伪影或其他来源解释时，它可提示研究对象具有真实结构。文章结合科学史与神经网络实例，讨论交互可视化、抽象概念形成及定量研究之间的联系，同时提醒警惕挑选案例和误判结构来源。
 

@@ -1,6 +1,6 @@
 # Panther 通过 Amazon Bedrock 中的 Claude 推出 AI 安全运营功能
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Panther 将 Amazon Bedrock 中的 Claude 接入云安全监测，用于告警关联、自动分诊、查询编写、上下文汇总和规则改进建议。平台按任务复杂度选用 Haiku 或 Claude 3.5 Sonnet，并强调客户 AWS 环境内的数据隔离与访问控制。官方案例报告告警疲劳最多减少70%、告警分诊与响应速度最多提升60%，以减少分析人员的重复劳动。
 

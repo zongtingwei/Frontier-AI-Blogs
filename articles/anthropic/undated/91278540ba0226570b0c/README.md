@@ -1,6 +1,6 @@
 # 电路研究动态：2025年10月可解释性实验
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章汇报两组初步研究：在 Haiku 3.5 至 Sonnet 4.5 的稀疏自编码器中，研究者发现跨自然语言、ASCII 和 SVG 激活的概念特征，部分特征干预还能改变文本图画的表情或部件。另一组实验提出数据点初始化 DPI，用真实激活与随机向量混合初始化字典。最大 SAE 实验中，L0 约下降17%、重建均方误差改善约4%，弱因果 crosscoder 的收益较小。
 

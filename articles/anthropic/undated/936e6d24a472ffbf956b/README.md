@@ -1,6 +1,6 @@
 # Zencoder 借助 Claude Code SDK 提升生产代码开发效率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Zencoder 将 Claude Code SDK 接入编码、单元测试、迁移、文档和端到端测试智能体，结合既有 IDE 体验、工具集成与多仓库索引能力。其方案提供本地 CLI 驱动的 Zero VPC 部署路径，并借助当时的 Opus 4.1 与订阅方案支持复杂代码处理和预算管理。企业报告 AI 代码返工指标约减半，并在生产代码开发中获得两位数百分比的效率提升。
 

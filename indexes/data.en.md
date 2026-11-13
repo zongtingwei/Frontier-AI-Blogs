@@ -4,34 +4,34 @@
 
 JSONL files contain one article per line. For reading online, use the [article indexes](en/all.md).
 
-Summary text and translated titles are in Chinese. Original titles and source URLs are included.
+English titles and summaries, with original titles and source URLs.
 
 | Dataset | Entries | Download |
 | :--- | ---: | :--- |
-| [Article index](#articles) | 2,709 | [Download JSONL](public/articles.jsonl?raw=1) |
-| [OpenAI Chinese summaries](#openai) | 1,487 | [Download JSONL](public/openai.jsonl?raw=1) |
-| [Anthropic Chinese summaries](#anthropic) | 1,222 | [Download JSONL](public/anthropic.jsonl?raw=1) |
+| [Article index](#articles) | 2,709 | [Download JSONL](public/articles.en.jsonl?raw=1) |
+| [OpenAI English summaries](#openai) | 1,487 | [Download JSONL](public/openai.en.jsonl?raw=1) |
+| [Anthropic English summaries](#anthropic) | 1,222 | [Download JSONL](public/anthropic.en.jsonl?raw=1) |
 
 <a id="articles"></a>
 
 ## Article index
 
-Fields: company, title, publication date, topics, source URL, and Chinese reading-page path.
+Fields: company, title, original title, publication date, topics, source URL, and reading-page path.
 
-[Download Article index](public/articles.jsonl?raw=1)
+[Download Article index](public/articles.en.jsonl?raw=1)
 
 <a id="openai"></a>
 
-## OpenAI Chinese summaries
+## OpenAI English summaries
 
-Fields: company, Chinese title, original title, publication date, topics, Chinese reading-page path, source URL, and Chinese summary.
+Fields: company, English title, original title, publication date, topics, reading-page path, source URL, and English summary.
 
-[Download OpenAI Chinese summaries](public/openai.jsonl?raw=1)
+[Download OpenAI English summaries](public/openai.en.jsonl?raw=1)
 
 <a id="anthropic"></a>
 
-## Anthropic Chinese summaries
+## Anthropic English summaries
 
-Fields: company, Chinese title, original title, publication date, topics, Chinese reading-page path, source URL, and Chinese summary.
+Fields: company, English title, original title, publication date, topics, reading-page path, source URL, and English summary.
 
-[Download Anthropic Chinese summaries](public/anthropic.jsonl?raw=1)
+[Download Anthropic English summaries](public/anthropic.en.jsonl?raw=1)

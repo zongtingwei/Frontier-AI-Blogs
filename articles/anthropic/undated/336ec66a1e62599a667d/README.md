@@ -1,6 +1,6 @@
 # LG CNS 借助 Claude 改造运行二十年的企业系统
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 LG CNS 以 Claude Code 和工程编排层推进遗留系统改造，将分析、业务逻辑提取、生成、测试与验证拆成明确任务，并通过文件传递上下文。企业报告，一个建筑项目管理系统在七个月内完成重建上线，成本约为传统方案一半，转换了2913个 API 中的2888个及1340个前端页面；团队强调任务边界、上下文组织与质量检查。
 

@@ -1,6 +1,6 @@
 # Rocket Money 访谈：构建能够修复自身自动化代码的智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍基于 Claude 的短信财务助手 Rowan：请求先经分类器分流给单一职责子智能体，再统一整理回复。团队主张将重复操作固化为脚本，流程因网站变化失效时再由智能体诊断修复，并重新转回程序执行。其质量控制结合结构化输出、确定性评估、请求范围限制和操作结果分类，失败或关键决策交由人工处理。
 

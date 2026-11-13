@@ -1,6 +1,6 @@
 # Supermetrics 让营销人员通过 Claude 对话管理广告活动
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md)
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Supermetrics 通过连接器向 Claude 提供附带来源、时间戳和转换逻辑的标准化营销数据，使用户能在对话中分析广告表现并创建或修改活动，上线前须经人工批准。官方案例报告，连接器推出后活跃用户月均增长250%，一家代理公司的报告制作从10小时缩短至20分钟；该客户称数周验证中未发现幻觉或错误数据。
 

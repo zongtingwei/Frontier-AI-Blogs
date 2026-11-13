@@ -1,6 +1,6 @@
 # 借助 ChatGPT 将野火传感数据转化为预警
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md)
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Ryan Honary 将小学科学项目发展为 SensoRy AI 野火监测系统：太阳能传感器检测热量、烟雾、火焰和烟柱，经网状网络传输数据，ChatGPT 将其转化为预警和问答。案例还展示了消防员通过对讲功能询问火点、蔓延情况及疏散路线的用途。文章称系统已在南加州三个城市部署并在现场发现火情，正朝全州超过100个传感器的规模扩展。
 
