@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-13T06:37:33+00:00",
+  "checked_at": "2026-11-13T06:54:59+00:00",
   "reviewer": "primary Codex assistant",
   "scope": "Selected semantic checks against archived originals, not independent fact verification or a human review of every summary.",
   "articles": [
@@ -85,6 +85,48 @@
       "source_content_hash": "e3d3ac3c977005129c022a2644aa9148b6142ecb527dc94e401e2fcb1025bbbb",
       "summary_path": "articles/openai/2026/a00fc889a2dd293b4204/summary.zh.md",
       "checks": "阅读全文核对十亿周活、250 万企业、模型/算力/收入相互支持的战略叙述及芯片测试口径；更换跨 Markdown 链接的引文。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "d47fffe1fb51fed8b890",
+      "source_content_hash": "6f3b5d938dd1fadb30eb9ca4b2c1b71d15cdf66cc5727c5424daf31ad322e73d",
+      "summary_path": "articles/openai/2025/d47fffe1fb51fed8b890/summary.zh.md",
+      "checks": "核对发布时间 2025-10-22 与正文 Friday 24th October，中文 2025 年 10 月 24 日与来源一致。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "dca7adc62d79fe1cd1f1",
+      "source_content_hash": "b4bdf0bf318d2ff05bdc5b311adbd2277c232e4ce01232d89c8d518b99528f77",
+      "summary_path": "articles/openai/2026/dca7adc62d79fe1cd1f1/summary.zh.md",
+      "checks": "核对发布时间 2026-07-30、正文 starting today / July 30，以及 Luna/Terra 80%/20% 降价。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "058aaf1f9b7b50574069",
+      "source_content_hash": "03992c488061632ee859e60c4ba22d922b7baf21aee3ec8f00f73bba6e18bae8",
+      "summary_path": "articles/openai/2025/058aaf1f9b7b50574069/summary.zh.md",
+      "checks": "核对 Dec. 2022 至 Nov. 2024 的月份缩写翻译；摘要日期一致。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "41dca69d063bd530668b",
+      "source_content_hash": "a1e8dc0f4297b31f291b3bf317b2383c014a0f8786e0521d4d3ae77a0537ef60",
+      "summary_path": "articles/anthropic/undated/41dca69d063bd530668b/summary.zh.md",
+      "checks": "核对英文 Eighty percent 与中文 80%，41% 为内部调查的拉取请求耗时变化。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "31066a8ed5c3a077637d",
+      "source_content_hash": "35f93d57a19154095a0518330bd6a39d74144490993a48680a121d3bc36f9c5a",
+      "summary_path": "articles/openai/2019/31066a8ed5c3a077637d/summary.zh.md",
+      "checks": "核对 774M 参数模型对比，摘要保留英文单位，数值一致。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "cd87be372d4714850b82",
+      "source_content_hash": "539b55f2aa82830af22cbb9f95f2b30a9478d43938976006c1c394cbe57b2a61",
+      "summary_path": "articles/anthropic/undated/cd87be372d4714850b82/summary.zh.md",
+      "checks": "阅读全文核对每天 53 个问题、咨询减少 30%–40%、家电品类扩展和监管核验计划；原引文太短，替换为支持主要数字的连续原文。",
       "result": "selected claims supported by archived source"
     }
   ]

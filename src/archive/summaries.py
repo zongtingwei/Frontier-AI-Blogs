@@ -11,6 +11,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import signal
 import subprocess
 import threading
 import unicodedata
@@ -147,6 +148,10 @@ def cached_result_valid(path, batch):
         return False
 
 
+def access_limited(message):
+    return bool(re.search(r'usage.limit|rate.limit|quota|credit|limit.*reached|try again.*at|not.logged.in|authentication.failed|\b429\b|too many requests', message, re.I))
+
+
 def generate(batch, index, stop, timeout):
     if stop.is_set():
         return {'skipped': True, 'batch': batch}
@@ -182,7 +187,7 @@ def generate(batch, index, stop, timeout):
             message = json.dumps(error_events, ensure_ascii=False)[-2500:]
             result['error'] = f'CLI exit {run.returncode}: {message}'
             diagnostic = message + (folder / 'stderr.log').read_text()[-2500:]
-            if re.search(r'usage.limit|rate.limit|quota|credit|limit.*reached|try again.*at|not.logged.in|authentication.failed', diagnostic, re.I):
+            if access_limited(diagnostic):
                 stop.set(); result['quota_blocked'] = True
         else:
             result['output'] = output
@@ -326,6 +331,9 @@ def main():
     write_json(CACHE / 'manifest.json', manifest)
     print(json.dumps({k:v for k,v in manifest.items() if k!='items'}), flush=True)
     stop = threading.Event(); outcomes = read_json(CACHE / 'outcomes.json', {})
+    # Finish active requests and preserve their output, but do not start queued work.
+    signal.signal(signal.SIGTERM, lambda *_: stop.set())
+    signal.signal(signal.SIGINT, lambda *_: stop.set())
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = [pool.submit(generate, batch, i, stop, args.timeout) for i,batch in enumerate(batches)]
         for future in as_completed(futures):

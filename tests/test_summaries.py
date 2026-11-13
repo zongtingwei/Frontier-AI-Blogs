@@ -63,3 +63,10 @@ def test_saved_summary_fields_round_trip(tmp_path):
                     item['summary'] + '\n\n**阅读价值：**' + item['value'] +
                     '\n\n**证据与限制：**' + item['limitations'] + '\n\n[原文](https://example.com)\n')
     assert read_summary(path) == (header, item)
+
+
+def test_429_stops_queue_without_requiring_quota_wording():
+    from archive.summaries import access_limited
+    assert access_limited('exceeded retry limit, last status: 429 Too Many Requests')
+    assert access_limited('Usage limit reached; try again later')
+    assert not access_limited('CLI timeout after 900 seconds')
