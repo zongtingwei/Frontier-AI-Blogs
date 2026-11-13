@@ -14,61 +14,61 @@
 
 ### Learn from the Blog
 
-收集 OpenAI 与 Anthropic 的官方文章，<br />以中文摘要、原文归档和专题索引，串联 AI 的研究与应用。
+收录 OpenAI 与 Anthropic 的官方文章，<br />提供中文摘要、原文归档和专题索引。
 
 <a href="#read">开始阅读</a> &nbsp; / &nbsp;
-<a href="#topics">专题探索</a> &nbsp; / &nbsp;
+<a href="#topics">按专题浏览</a> &nbsp; / &nbsp;
 <a href="digests/">每日更新</a> &nbsp; / &nbsp;
-<a href="#data">开放数据</a>
+<a href="#data">数据下载</a>
 
 </div>
 
 <br />
 
 <a id="read"></a>
-## 📚 两家来源，两条阅读路径
+## 📚 按公司浏览
 
-先读摘要把握要点，再沿原文深入。选择你关注的来源开始浏览。
+选择公司，查看文章和中文摘要。
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="indexes/zh/openai/README.md"><img src="assets/openai.svg" width="100%" alt="OpenAI" /></a>
-<p>从模型研究到 ChatGPT、Codex 与开发者应用，追踪 OpenAI 的技术与产品演进。</p>
+<p>模型研究、ChatGPT、Codex 与开发者应用。</p>
 <p><strong>1,487 篇文章 · 中文摘要</strong></p>
-<p><a href="indexes/zh/openai/README.md"><strong>进入 OpenAI 阅读馆 →</strong></a></p>
+<p><a href="indexes/zh/openai/README.md"><strong>浏览 OpenAI →</strong></a></p>
 <p><a href="indexes/zh/openai/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/">按年份浏览</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
-<p>从模型能力、对齐与可解释性，到 Claude 的办公、编程与行业应用。</p>
+<p>模型能力、对齐、可解释性与 Claude 应用。</p>
 <p><strong>1,222 篇文章 · 中文摘要</strong></p>
-<p><a href="indexes/zh/anthropic/README.md"><strong>进入 Anthropic 阅读馆 →</strong></a></p>
+<p><a href="indexes/zh/anthropic/README.md"><strong>浏览 Anthropic →</strong></a></p>
 <p><a href="indexes/zh/anthropic/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/">按年份浏览</a></p>
 </td>
 </tr>
 </table>
 
-<p align="right"><sub>收录快照：2026 年 11 月 13 日 · 共 2,709 篇文章及中文摘要</sub></p>
+<p align="right"><sub>截至 2026 年 11 月 13 日 · 共 2,709 篇文章及中文摘要</sub></p>
 
 <a id="topics"></a>
-## 🧭 三个方向，持续探索
+## 🧭 按专题浏览
 
-| 专题 | 关注什么 | OpenAI | Anthropic |
+| 专题 | 内容 | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
 | 🧠 **大模型技术与能力** | 推理、多模态、Agent、评测与可解释性 | [882 →](indexes/zh/openai/llm.md) | [946 →](indexes/zh/anthropic/llm.md) |
 | 💼 **办公与生产力** | 编程、知识工作、工具协作与企业实践 | [854 →](indexes/zh/openai/productivity.md) | [944 →](indexes/zh/anthropic/productivity.md) |
-| 🧬 **生物医药与生命科学** | 生物研究、药物发现、医疗与科学探索 | [163 →](indexes/zh/openai/life-sciences.md) | [174 →](indexes/zh/anthropic/life-sciences.md) |
+| 🧬 **生物医药与生命科学** | 生物研究、药物发现、医疗与科学研究 | [163 →](indexes/zh/openai/life-sciences.md) | [174 →](indexes/zh/anthropic/life-sciences.md) |
 
 <sub>数字为各专题的文章数，一篇文章可属于多个专题。</sub>
 
-## ✨ 每篇文章，不止一个链接
+## ✨ 文章内容
 
-| 速读 | 深读 | 延伸 |
+| 中文摘要 | 原文归档 | 相关资源 |
 | :--- | :--- | :--- |
-| **中文摘要**<br />快速了解文章要点、阅读价值与适用场景。 | **原文归档**<br />保留原始内容与来源链接，方便回看和检索。 | **研究资源**<br />继续探索原文引用的论文、代码与数据集。 |
+| 文章要点、阅读价值与适用场景。 | 原文内容与来源链接。 | 原文引用的论文、代码与数据集链接。 |
 
-## 🌱 每天生长的阅读档案
+## 🌱 更新频率
 
 每天收录新文章、检查近期修订，每周复查历史内容。
 
@@ -85,13 +85,9 @@
 </details>
 
 <a id="data"></a>
-## 🗂️ 把档案接入你的工作流
+## 🗂️ 数据下载
 
-使用 JSONL 数据构建自己的搜索、笔记和研究工具。
+提供 JSONL 格式的文章索引和中文摘要，可用于搜索、笔记和研究工具。
 
 - **[文章总索引](indexes/all.jsonl)** — 标题、来源、日期、专题和归档路径。
 - **[OpenAI 摘要数据](indexes/zh/openai/summaries.jsonl)** / **[Anthropic 摘要数据](indexes/zh/anthropic/summaries.jsonl)** — 中文标题、摘要、专题和原文链接。
-
----
-
-<p align="center"><sub>OpenAI × Anthropic Blog Archive<br />从一次发布，到一条持续演进的线索。</sub></p>

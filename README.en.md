@@ -14,47 +14,47 @@
 
 ### Learn from the Blog
 
-Official articles from OpenAI and Anthropic.<br />Explore AI research and applications through Chinese summaries, archived originals, and topic indexes.
+Official articles from OpenAI and Anthropic,<br />with Chinese summaries, archived originals, and topic indexes.
 
 <a href="#read">Start reading</a> &nbsp; / &nbsp;
-<a href="#topics">Explore topics</a> &nbsp; / &nbsp;
+<a href="#topics">Browse by topic</a> &nbsp; / &nbsp;
 <a href="digests/">Daily updates</a> &nbsp; / &nbsp;
-<a href="#data">Explore the data</a>
+<a href="#data">Download data</a>
 
 </div>
 
 <br />
 
 <a id="read"></a>
-## 📚 Two publishers. Two reading paths.
+## 📚 Browse by company
 
-Start with a Chinese summary, then follow the original for a deeper read. Choose a publisher to begin.
+Choose a company to view articles and Chinese summaries.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="indexes/zh/openai/README.md"><img src="assets/openai.svg" width="100%" alt="OpenAI" /></a>
-<p>Follow OpenAI from model research to ChatGPT, Codex, and developer applications.</p>
+<p>Model research, ChatGPT, Codex, and developer applications.</p>
 <p><strong>1,487 articles · Chinese summaries</strong></p>
-<p><a href="indexes/zh/openai/README.md"><strong>Explore OpenAI →</strong></a></p>
+<p><a href="indexes/zh/openai/README.md"><strong>Browse OpenAI →</strong></a></p>
 <p><a href="indexes/zh/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/">Browse by year</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
-<p>Explore model capabilities, alignment, and interpretability, alongside Claude at work and in code.</p>
+<p>Model capabilities, alignment, interpretability, and Claude applications.</p>
 <p><strong>1,222 articles · Chinese summaries</strong></p>
-<p><a href="indexes/zh/anthropic/README.md"><strong>Explore Anthropic →</strong></a></p>
+<p><a href="indexes/zh/anthropic/README.md"><strong>Browse Anthropic →</strong></a></p>
 <p><a href="indexes/zh/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/">Browse by year</a></p>
 </td>
 </tr>
 </table>
 
-<p align="right"><sub>Archive snapshot: November 13, 2026 · 2,709 articles with Chinese summaries</sub></p>
+<p align="right"><sub>As of November 13, 2026 · 2,709 articles with Chinese summaries</sub></p>
 
 <a id="topics"></a>
-## 🧭 Three themes to explore
+## 🧭 Browse by topic
 
-| Theme | What to explore | OpenAI | Anthropic |
+| Topic | Content | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
 | 🧠 **LLM research & capabilities** | Reasoning, multimodality, agents, evaluations, interpretability | [882 →](indexes/zh/openai/llm.md) | [946 →](indexes/zh/anthropic/llm.md) |
 | 💼 **Work & productivity** | Coding, knowledge work, tool use, enterprise workflows | [854 →](indexes/zh/openai/productivity.md) | [944 →](indexes/zh/anthropic/productivity.md) |
@@ -62,20 +62,20 @@ Start with a Chinese summary, then follow the original for a deeper read. Choose
 
 <sub>Counts are per topic; an article may appear in more than one theme.</sub>
 
-## ✨ More than a bookmark
+## ✨ Article contents
 
-| Understand | Read deeply | Follow the connections |
+| Chinese summaries | Archived originals | Related resources |
 | :--- | :--- | :--- |
-| **Chinese summaries**<br />Get the key ideas, practical relevance, and applications. | **Archived originals**<br />Revisit the original content and follow its source link. | **Research resources**<br />Explore papers, code, and datasets cited in the article. |
+| Key ideas, practical relevance, and applications. | Original content and source links. | Links to papers, code, and datasets cited in the article. |
 
-## 🌱 An archive that keeps growing
+## 🌱 Update schedule
 
 New articles and recent revisions are checked daily; historical content is reviewed weekly.
 
-**[Browse the update log →](digests/)** &nbsp;·&nbsp; [View coverage by source](reports/coverage.md)
+**[Browse the update log →](digests/)** &nbsp;·&nbsp; [View archive coverage](reports/coverage.md)
 
 <details>
-<summary><strong>Explore the sources</strong></summary>
+<summary><strong>Sources</strong></summary>
 
 | Company | Coverage |
 | :--- | :--- |
@@ -85,13 +85,9 @@ New articles and recent revisions are checked daily; historical content is revie
 </details>
 
 <a id="data"></a>
-## 🗂️ Bring the archive into your workflow
+## 🗂️ Download data
 
-Use the JSONL data to build search, note-taking, and research tools.
+Article indexes and Chinese summaries are available as JSONL for search, note-taking, and research tools.
 
 - **[Complete article index](indexes/all.jsonl)** — Titles, sources, dates, topics, and archive paths.
 - **[OpenAI summary data](indexes/zh/openai/summaries.jsonl)** / **[Anthropic summary data](indexes/zh/anthropic/summaries.jsonl)** — Chinese titles and summaries, topics, and original links.
-
----
-
-<p align="center"><sub>OpenAI × Anthropic Blog Archive<br />From individual releases to a continuing story.</sub></p>
