@@ -1,6 +1,6 @@
-# Anthropic / Claude · 生物医药与生命科学
+# Anthropic · 生物医药与生命科学
 
-[Anthropic / Claude 阅读入口](README.md) · [全部文章](all.md)
+[Anthropic 阅读入口](README.md) · [全部文章](all.md)
 
 共 174 篇中文摘要。
 

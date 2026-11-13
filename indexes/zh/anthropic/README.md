@@ -1,4 +1,4 @@
-# Anthropic / Claude 中文阅读索引
+# Anthropic 中文阅读索引
 
 [返回仓库首页](../../../README.md)
 

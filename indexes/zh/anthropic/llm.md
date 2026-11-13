@@ -1,6 +1,6 @@
-# Anthropic / Claude · 大模型技术与能力
+# Anthropic · 大模型技术与能力
 
-[Anthropic / Claude 阅读入口](README.md) · [全部文章](all.md)
+[Anthropic 阅读入口](README.md) · [全部文章](all.md)
 
 共 946 篇中文摘要。
 

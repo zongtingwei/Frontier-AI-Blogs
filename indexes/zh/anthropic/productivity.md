@@ -1,6 +1,6 @@
-# Anthropic / Claude · 办公与生产力
+# Anthropic · 办公与生产力
 
-[Anthropic / Claude 阅读入口](README.md) · [全部文章](all.md)
+[Anthropic 阅读入口](README.md) · [全部文章](all.md)
 
 共 944 篇中文摘要。
 

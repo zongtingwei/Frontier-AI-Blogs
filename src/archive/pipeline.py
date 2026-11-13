@@ -333,22 +333,17 @@ def write_article(rec, body):
 def write_coverage(records):
     """Render reader-facing coverage; diagnostics stay in state and run logs."""
     archived = [r for r in records.values() if r['status'] == 'archived']
-    labels = {
-        'openai': 'OpenAI', 'openai-developers': 'OpenAI Developers',
-        'anthropic': 'Anthropic', 'claude': 'Claude',
-        'claude-developers': 'Claude Developers', 'alignment': 'Alignment Science',
-        'transformer-circuits': 'Transformer Circuits',
-    }
+    labels = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
     lines = ['# 收录概览', '', f'更新：{now()}', '',
-             f'已收录 **{len(archived):,} 篇**官方文章，按来源浏览：', '',
-             '| 来源 | 已收录文章 |', '|---|---:|']
-    for sid in dict.fromkeys([*labels, *(r['source'] for r in archived)]):
-        count = sum(r['source'] == sid for r in archived)
+             f'已收录 **{len(archived):,} 篇**官方文章，按公司浏览：', '',
+             '| 公司 | 已收录文章 |', '|---|---:|']
+    for sid in labels:
+        count = sum(r['publisher'] == sid for r in archived)
         if count:
             lines.append(f'| {labels.get(sid, sid)} | {count:,} |')
     lines += ['', '## 开始阅读', '',
               '- [OpenAI 阅读索引](../indexes/zh/openai/README.md)',
-              '- [Anthropic / Claude 阅读索引](../indexes/zh/anthropic/README.md)',
+              '- [Anthropic 阅读索引](../indexes/zh/anthropic/README.md)',
               '- [更新记录](../digests/)']
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')

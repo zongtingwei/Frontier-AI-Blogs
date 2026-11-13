@@ -24,7 +24,7 @@ from archive.pipeline import ROOT, read_json, write_json, now, summary_current
 CACHE = ROOT / '.cache/summary-backfill'
 FIELDS = ('article_id', 'title_zh', 'summary', 'value', 'limitations', 'source_anchor')
 FOCUS = ('life-sciences', 'llm', 'productivity')
-PUBLISHER_LABELS = {'openai': 'OpenAI', 'anthropic': 'Anthropic / Claude'}
+PUBLISHER_LABELS = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
 TOPIC_LABELS = {'llm': '大模型技术与能力', 'productivity': '办公与生产力',
                 'life-sciences': '生物医药与生命科学', 'all': '全部文章'}
 

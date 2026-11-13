@@ -1,6 +1,6 @@
-# Anthropic / Claude · 未标注日期
+# Anthropic · 未标注日期
 
-[Anthropic / Claude 阅读入口](../README.md) · [全部文章](../all.md)
+[Anthropic 阅读入口](../README.md) · [全部文章](../all.md)
 
 共 391 篇中文摘要。
 

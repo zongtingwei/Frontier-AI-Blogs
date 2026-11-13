@@ -14,7 +14,7 @@
 
 ### 读懂模型进展，发现应用可能。
 
-收集 OpenAI、Anthropic 与 Claude 的官方文章，<br />以中文摘要、原文归档和专题索引，串联 AI 的研究与应用。
+收集 OpenAI 与 Anthropic 的官方文章，<br />以中文摘要、原文归档和专题索引，串联 AI 的研究与应用。
 
 <a href="#read">开始阅读</a> &nbsp; / &nbsp;
 <a href="#topics">专题探索</a> &nbsp; / &nbsp;
@@ -40,10 +40,10 @@
 <p><a href="indexes/zh/openai/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/">按年份浏览</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic / Claude" /></a>
+<a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
 <p>从模型能力、对齐与可解释性，到 Claude 的办公、编程与行业应用。</p>
 <p><strong>1,222 篇文章 · 中文摘要</strong></p>
-<p><a href="indexes/zh/anthropic/README.md"><strong>进入 Claude 阅读馆 →</strong></a></p>
+<p><a href="indexes/zh/anthropic/README.md"><strong>进入 Anthropic 阅读馆 →</strong></a></p>
 <p><a href="indexes/zh/anthropic/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/">按年份浏览</a></p>
 </td>
 </tr>
@@ -54,7 +54,7 @@
 <a id="topics"></a>
 ## 🧭 三个方向，持续探索
 
-| 专题 | 关注什么 | OpenAI | Anthropic / Claude |
+| 专题 | 关注什么 | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
 | 🧠 **大模型技术与能力** | 推理、多模态、Agent、评测与可解释性 | [882 →](indexes/zh/openai/llm.md) | [946 →](indexes/zh/anthropic/llm.md) |
 | 💼 **办公与生产力** | 编程、知识工作、工具协作与企业实践 | [854 →](indexes/zh/openai/productivity.md) | [944 →](indexes/zh/anthropic/productivity.md) |
@@ -77,13 +77,10 @@
 <details>
 <summary><strong>查看收录来源</strong></summary>
 
-| 来源 | 收录内容 |
+| 公司 | 收录内容 |
 | :--- | :--- |
-| **OpenAI** | 官方新闻、研究与工程文章、产品发布、客户案例、工作指南与 Academy 文章 |
-| **OpenAI Developers** | 开发者博客 |
-| **Anthropic** | News · Research · Engineering · Institute · 模型发布 |
-| **Claude / Claude Developers** | 应用指南、客户案例与开发者文章 |
-| **Alignment Science / Transformer Circuits** | 对齐与可解释性研究 |
+| **OpenAI** | 官方新闻、研究与工程文章、产品发布、客户案例、工作指南、Academy 与开发者博客 |
+| **Anthropic** | 官方新闻、研究与工程文章、模型发布；Claude 应用指南、客户案例与开发者文章；Alignment Science 与 Transformer Circuits 研究 |
 
 </details>
 
@@ -93,7 +90,7 @@
 使用 JSONL 数据构建自己的搜索、笔记和研究工具。
 
 - **[文章总索引](indexes/all.jsonl)** — 标题、来源、日期、专题和归档路径。
-- **[OpenAI 摘要数据](indexes/zh/openai/summaries.jsonl)** / **[Claude 摘要数据](indexes/zh/anthropic/summaries.jsonl)** — 中文标题、摘要、专题和原文链接。
+- **[OpenAI 摘要数据](indexes/zh/openai/summaries.jsonl)** / **[Anthropic 摘要数据](indexes/zh/anthropic/summaries.jsonl)** — 中文标题、摘要、专题和原文链接。
 
 ---
 

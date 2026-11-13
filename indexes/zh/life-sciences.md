@@ -5,4 +5,4 @@
 | 来源 | 中文摘要 |
 |---|---:|
 | [OpenAI](openai/life-sciences.md) | 163 篇 |
-| [Anthropic / Claude](anthropic/life-sciences.md) | 174 篇 |
+| [Anthropic](anthropic/life-sciences.md) | 174 篇 |

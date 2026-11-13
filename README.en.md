@@ -14,7 +14,7 @@
 
 ### Follow the research. Discover what comes next.
 
-Official articles from OpenAI, Anthropic, and Claude.<br />Explore AI research and applications through Chinese summaries, archived originals, and topic indexes.
+Official articles from OpenAI and Anthropic.<br />Explore AI research and applications through Chinese summaries, archived originals, and topic indexes.
 
 <a href="#read">Start reading</a> &nbsp; / &nbsp;
 <a href="#topics">Explore topics</a> &nbsp; / &nbsp;
@@ -40,10 +40,10 @@ Start with a Chinese summary, then follow the original for a deeper read. Choose
 <p><a href="indexes/zh/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/">Browse by year</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic / Claude" /></a>
+<a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
 <p>Explore model capabilities, alignment, and interpretability, alongside Claude at work and in code.</p>
 <p><strong>1,222 articles · Chinese summaries</strong></p>
-<p><a href="indexes/zh/anthropic/README.md"><strong>Explore Claude →</strong></a></p>
+<p><a href="indexes/zh/anthropic/README.md"><strong>Explore Anthropic →</strong></a></p>
 <p><a href="indexes/zh/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/">Browse by year</a></p>
 </td>
 </tr>
@@ -54,7 +54,7 @@ Start with a Chinese summary, then follow the original for a deeper read. Choose
 <a id="topics"></a>
 ## 🧭 Three themes to explore
 
-| Theme | What to explore | OpenAI | Anthropic / Claude |
+| Theme | What to explore | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
 | 🧠 **LLM research & capabilities** | Reasoning, multimodality, agents, evaluations, interpretability | [882 →](indexes/zh/openai/llm.md) | [946 →](indexes/zh/anthropic/llm.md) |
 | 💼 **Work & productivity** | Coding, knowledge work, tool use, enterprise workflows | [854 →](indexes/zh/openai/productivity.md) | [944 →](indexes/zh/anthropic/productivity.md) |
@@ -77,13 +77,10 @@ New articles and recent revisions are checked daily; historical content is revie
 <details>
 <summary><strong>Explore the sources</strong></summary>
 
-| Source | Coverage |
+| Company | Coverage |
 | :--- | :--- |
-| **OpenAI** | News, research, engineering, product launches, customer stories, work guides, and Academy articles |
-| **OpenAI Developers** | Developer blog |
-| **Anthropic** | News · Research · Engineering · Institute · Model announcements |
-| **Claude / Claude Developers** | Application guides, customer stories, and developer articles |
-| **Alignment Science / Transformer Circuits** | Alignment and interpretability research |
+| **OpenAI** | News, research, engineering, product launches, customer stories, work guides, Academy, and developer blogs |
+| **Anthropic** | News, research, engineering, and model announcements; Claude guides, customer stories, and developer articles; Alignment Science and Transformer Circuits research |
 
 </details>
 
@@ -93,7 +90,7 @@ New articles and recent revisions are checked daily; historical content is revie
 Use the JSONL data to build search, note-taking, and research tools.
 
 - **[Complete article index](indexes/all.jsonl)** — Titles, sources, dates, topics, and archive paths.
-- **[OpenAI summary data](indexes/zh/openai/summaries.jsonl)** / **[Claude summary data](indexes/zh/anthropic/summaries.jsonl)** — Chinese titles and summaries, topics, and original links.
+- **[OpenAI summary data](indexes/zh/openai/summaries.jsonl)** / **[Anthropic summary data](indexes/zh/anthropic/summaries.jsonl)** — Chinese titles and summaries, topics, and original links.
 
 ---
 

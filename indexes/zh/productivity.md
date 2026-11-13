@@ -5,4 +5,4 @@
 | 来源 | 中文摘要 |
 |---|---:|
 | [OpenAI](openai/productivity.md) | 854 篇 |
-| [Anthropic / Claude](anthropic/productivity.md) | 944 篇 |
+| [Anthropic](anthropic/productivity.md) | 944 篇 |
