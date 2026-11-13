@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "a5b1ece162bcf006815b0a8c252c2d22207e12ff5bb3889d5f88d6ff95cd5a1c",
   "word_count": 857,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Carbon audits that took three to six months meant work completed in January wouldn’t generate revenue until mid-year."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/charm-industrial",
   "last_checked_at": "2026-11-13T05:10:25+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:25+00:00",
   "content_updated_at": "2026-11-13T05:10:25+00:00",
-  "path": "articles/anthropic/undated/a7815a3836bced69225c"
+  "path": "articles/anthropic/undated/a7815a3836bced69225c",
+  "classification_input_hash": "68891bd5c4de67f3f316c711c2b2feccac8927581927b82221dec0b4d12e7a9e"
 }

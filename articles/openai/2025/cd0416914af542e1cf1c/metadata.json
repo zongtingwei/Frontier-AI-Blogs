@@ -25,20 +25,12 @@
   "content_hash": "f1fce67aedf358d4b00cd4132c5aa1d138b0ee6943f16fd26e08c71d66f6f2cc",
   "word_count": 1799,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "o3‑mini has been optimized for STEM reasoning. o3‑mini with medium reasoning effort matches o1’s performance in math, coding, and science, while delivering faster responses."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-o3-mini",
   "last_checked_at": "2026-11-13T05:11:53+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:11:53+00:00",
   "content_updated_at": "2026-11-13T05:11:53+00:00",
   "path": "articles/openai/2025/cd0416914af542e1cf1c",
-  "feed_published_at": "2025-01-31"
+  "feed_published_at": "2025-01-31",
+  "classification_input_hash": "2241b41b3155d3f73d0b22f19fc4feb20c607127d6946f3dcdb4cecf4c19bbd8"
 }

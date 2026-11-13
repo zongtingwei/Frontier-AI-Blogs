@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "He pointed it at the mobile codebase, gave it a clear description of how it would need to look on the web, and provided a way to verify the result.",
+    "productivity": "Now they're running multiple tasks in parallel, firing off work without losing any of the team support that used to be the bottleneck."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/notion",
   "last_checked_at": "2026-11-13T05:07:24+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:24+00:00",
   "content_updated_at": "2026-11-13T05:07:24+00:00",
   "path": "articles/openai/2026/58b581b20ce32e7be40e",
-  "feed_published_at": "2026-06-09"
+  "feed_published_at": "2026-06-09",
+  "classification_input_hash": "79f5d65a38491b91f57973ab9a920307c16fe14d48b14e87c40c898c09405439"
 }

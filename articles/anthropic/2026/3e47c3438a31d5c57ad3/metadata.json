@@ -26,11 +26,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Best practices for upskilling employees with AI that reflects how your organization actually works"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-ai-agents-for-the-enterprise",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
-  "path": "articles/anthropic/2026/3e47c3438a31d5c57ad3"
+  "path": "articles/anthropic/2026/3e47c3438a31d5c57ad3",
+  "classification_input_hash": "a3240f3d11ab13d6fd00feb6fac9b8d820d68f219fc7ee8586880df7859b9de7"
 }

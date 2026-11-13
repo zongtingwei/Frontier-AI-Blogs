@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Learn runs on Claude Haiku 4.5 through the Claude Platform, with quiz questions for Pro subscribers routed to Claude Sonnet 4.6.",
+    "productivity": "turn a student’s own notes into flashcards, quizzes, and summaries."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/notability",
   "last_checked_at": "2026-11-13T05:12:31+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:31+00:00",
   "content_updated_at": "2026-11-13T05:12:31+00:00",
-  "path": "articles/anthropic/undated/de0f3f4a2243c06908d3"
+  "path": "articles/anthropic/undated/de0f3f4a2243c06908d3",
+  "classification_input_hash": "f6b98bf6bfe67a78b42478b1b76c080678c1063b0f15a8ffbc558f4bd4dd0fff"
 }

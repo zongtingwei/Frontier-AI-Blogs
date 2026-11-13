@@ -33,22 +33,12 @@
   "content_hash": "b2ae2296f596854c3a78219dc834afe8fcc4736acac3205972c1a0af88f65a6b",
   "word_count": 22113,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "During reinforcement learning (RL), AI models complete tasks and are rewarded based on their results. They sometimes learn to “cheat” rather than completing these tasks as intended, a phenomenon known as reward hacking."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/reward-seeker",
   "last_checked_at": "2026-11-13T05:16:34+00:00",
   "last_error": null,
@@ -58,5 +48,6 @@
   "content_updated_at": "2026-11-13T05:09:59+00:00",
   "path": "articles/anthropic/undated/9b8561d9322b2262d0fa",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3f112a17a939f83d7775196945b070537f1032e4b8682271bbd5cdaadd88b753"
 }

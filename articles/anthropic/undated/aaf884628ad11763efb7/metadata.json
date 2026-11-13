@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Selected Claude Opus 4.6 as the default model choice in Agent Mode after evaluation showed it was the best-performing model for development and coding tasks",
+    "productivity": "a developer can point Agent Mode at an API endpoint and have it generate a complete workflow: creating a Postman collection, writing tests, updating the OpenAPI spec"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/postman",
   "last_checked_at": "2026-11-13T05:10:33+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:33+00:00",
   "content_updated_at": "2026-11-13T05:10:33+00:00",
-  "path": "articles/anthropic/undated/aaf884628ad11763efb7"
+  "path": "articles/anthropic/undated/aaf884628ad11763efb7",
+  "classification_input_hash": "4f5449a2080abe771f048dbe43caf4842fd9db87e2d69200ae41394b91f6bc88"
 }

@@ -28,16 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "it lets you start, direct, review, and organize work running on your development machines",
+    "productivity": "Completed turns can show a summary of changed files. From there, you can open the diff, inspect individual files, expand or collapse sections, wrap long lines"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
   "last_checked_at": "2026-11-13T05:19:36+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:04:02+00:00",
   "path": "articles/openai/2026/08dd12c2c3824b9acc4f",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fb87dcc5df5d5f0be95034cafc180aa480d0d8603abd29aeb35ddec4a3fd61ba"
 }

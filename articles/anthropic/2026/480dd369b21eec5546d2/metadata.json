@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Security teams need to see how Claude is configured, what it does on company devices, and how data is handled as people work."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
   "last_checked_at": "2026-11-13T05:06:41+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
   "content_updated_at": "2026-11-13T05:06:41+00:00",
-  "path": "articles/anthropic/2026/480dd369b21eec5546d2"
+  "path": "articles/anthropic/2026/480dd369b21eec5546d2",
+  "classification_input_hash": "2622c347debbeff5263a2d534e70d436d4f37b0e77d7309968c2334a2b1470e7"
 }

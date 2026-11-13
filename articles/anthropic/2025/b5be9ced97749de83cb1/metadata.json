@@ -25,25 +25,9 @@
   "language": "en",
   "content_hash": "cb8ac68ee2f35674773dd316fce8a2c5d7b535d1c708ad42a7abec616b10d527",
   "word_count": 263,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
   "last_checked_at": "2026-11-13T05:10:58+00:00",
   "last_error": null,
@@ -51,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:58+00:00",
   "content_updated_at": "2026-11-13T05:10:58+00:00",
-  "path": "articles/anthropic/2025/b5be9ced97749de83cb1"
+  "path": "articles/anthropic/2025/b5be9ced97749de83cb1",
+  "classification_input_hash": "bb04e40338aa56c28cd04ca72eecf3077e48401518deb8f842319eb5c32b75e9"
 }

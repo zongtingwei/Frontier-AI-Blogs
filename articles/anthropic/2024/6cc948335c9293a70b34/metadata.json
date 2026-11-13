@@ -25,19 +25,9 @@
   "language": "en",
   "content_hash": "dba35476c784993eb164bd85e43017a09d9b4fa634e3e8c4cf10c5d98d467dc8",
   "word_count": 268,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
   "last_checked_at": "2026-11-13T05:08:12+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:12+00:00",
   "content_updated_at": "2026-11-13T05:08:12+00:00",
-  "path": "articles/anthropic/2024/6cc948335c9293a70b34"
+  "path": "articles/anthropic/2024/6cc948335c9293a70b34",
+  "classification_input_hash": "4f7cde2644e6d7e4cc96af6d68b41f163657e23eeddafdd812c7c214da006c85"
 }

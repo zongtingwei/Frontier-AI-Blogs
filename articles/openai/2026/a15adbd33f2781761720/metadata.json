@@ -25,20 +25,12 @@
   "content_hash": "b5483c4b815ae573ac42f32e3b74a3fa1e7d49dc556f15da09ddb6556efdaeea",
   "word_count": 1251,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Building on years of work in model training, evaluations and red teaming, and ongoing expert input, we have strengthened how ChatGPT recognizes subtle warning signs across long, high-stakes conversations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-commitment-to-community-safety",
   "last_checked_at": "2026-11-13T05:10:13+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:13+00:00",
   "content_updated_at": "2026-11-13T05:10:13+00:00",
   "path": "articles/openai/2026/a15adbd33f2781761720",
-  "feed_published_at": "2026-04-28"
+  "feed_published_at": "2026-04-28",
+  "classification_input_hash": "3c853ae6463c072cbe33c6f019ea766e9950d198090b5edcd53af4f4951bfcf2"
 }

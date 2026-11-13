@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "8264aaaecd68364c10c1aada8fe1b42908eecdb53c62af1047639dbad39dbde3",
   "word_count": 442,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/higher-limits-spacex",
   "last_checked_at": "2026-11-13T05:13:31+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:31+00:00",
   "content_updated_at": "2026-11-13T05:13:31+00:00",
-  "path": "articles/anthropic/2026/f53c308cf32bbf513c23"
+  "path": "articles/anthropic/2026/f53c308cf32bbf513c23",
+  "classification_input_hash": "1d6b5b79e52190e6a717ba8d593b4b2f527147b3ab9bd9e27cd49637d2e01b6a"
 }

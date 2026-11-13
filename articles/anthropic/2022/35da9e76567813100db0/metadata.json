@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "c274b942a380e02250868447c112a4a793a5f7e2368aec3197893d5725b366d2",
   "word_count": 232,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "these generative models have an unusual combination of predictable loss on a broad training distribution (as embodied in their \"scaling laws\"), and unpredictable specific capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
   "last_checked_at": "2026-11-13T05:05:57+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:57+00:00",
   "content_updated_at": "2026-11-13T05:05:57+00:00",
-  "path": "articles/anthropic/2022/35da9e76567813100db0"
+  "path": "articles/anthropic/2022/35da9e76567813100db0",
+  "classification_input_hash": "c599f54425a1baf87aab5804bffb53167036963c7e8900182064be90564f1b67"
 }

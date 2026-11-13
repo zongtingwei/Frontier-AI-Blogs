@@ -26,7 +26,7 @@
   "word_count": 271,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/conde-nast",
   "last_checked_at": "2026-11-13T05:12:52+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:12:52+00:00",
   "content_updated_at": "2026-11-13T05:12:52+00:00",
   "path": "articles/openai/2024/e5eab8c7beb031d29418",
-  "feed_published_at": "2024-08-20"
+  "feed_published_at": "2024-08-20",
+  "classification_input_hash": "76a7dd7ffa1e18cbcc343dfb11bd7cdcd5bc9573b1baf214223a5cd3d800ef4c"
 }

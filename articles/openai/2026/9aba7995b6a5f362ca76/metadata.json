@@ -31,19 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "GPT‑5.3‑Codex sets a new industry high on SWE-Bench Pro and Terminal-Bench",
+    "productivity": "Its agentic capabilities go beyond software, helping you build whatever you want to build—whether it’s slide decks or analyzing data in sheets."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-3-codex",
   "last_checked_at": "2026-11-13T05:09:59+00:00",
   "last_error": null,
@@ -52,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:09:59+00:00",
   "content_updated_at": "2026-11-13T05:09:59+00:00",
   "path": "articles/openai/2026/9aba7995b6a5f362ca76",
-  "feed_published_at": "2026-02-05"
+  "feed_published_at": "2026-02-05",
+  "classification_input_hash": "3c70603e5a9d790b243db2bd8adb997729026e594a53bed10fd7f3ae3be829c9"
 }

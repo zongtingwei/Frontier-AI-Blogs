@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "you can kick off new agents, send them to the background, and jump in only when Claude needs you.",
+    "productivity": "Scaling the number of concurrent sessions: Dispatch several ideas at once, each optionally paired with a skill, and return to a list of pull requests ready for review."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agent-view-in-claude-code",
   "last_checked_at": "2026-11-13T05:13:39+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:39+00:00",
   "content_updated_at": "2026-11-13T05:13:39+00:00",
-  "path": "articles/anthropic/2026/f97d8f4e601b342b1568"
+  "path": "articles/anthropic/2026/f97d8f4e601b342b1568",
+  "classification_input_hash": "fda5c99e9af49388fbbed8cf0caec3918a4eef542a5cba8926b566f760ea479a"
 }

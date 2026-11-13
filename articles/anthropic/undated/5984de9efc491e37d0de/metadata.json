@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "We selected Claude for its unmatched creativity and reasoning abilities in security rule writing, alert triage, and analysis",
+    "productivity": "Reduce alert fatigue by up to 70% through automated triage"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/panther",
   "last_checked_at": "2026-11-13T05:07:25+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:25+00:00",
   "content_updated_at": "2026-11-13T05:07:25+00:00",
-  "path": "articles/anthropic/undated/5984de9efc491e37d0de"
+  "path": "articles/anthropic/undated/5984de9efc491e37d0de",
+  "classification_input_hash": "f489e449b5595a7e8a8be71438def8067793d5c26a8072c5c28425c7687c4eb2"
 }

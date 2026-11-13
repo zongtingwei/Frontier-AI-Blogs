@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "knowledge work",
-      "collaboration"
-    ]
+    "llm": "They were able to better navigate ambiguity in large context windows, and to make better tool calls when dealing with complex workflows",
+    "productivity": "Deliver 3-5x productivity gains across customers’ go-to-market and support workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lindy",
   "last_checked_at": "2026-11-13T05:03:43+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:43+00:00",
   "content_updated_at": "2026-11-13T05:03:43+00:00",
-  "path": "articles/anthropic/undated/023e6549a80a8d2a0fbf"
+  "path": "articles/anthropic/undated/023e6549a80a8d2a0fbf",
+  "classification_input_hash": "56234fbf2884b9d392dee485fa157f0c268d9ef026ce2d3e6043844aa080f1b3"
 }

@@ -29,22 +29,12 @@
   "content_hash": "4f4fd8383873d88a5b22b21725ebd6296ff1c5bb0400d751f66a894c039fb0df",
   "word_count": 1092,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Our pre-deployment safety evaluations found that Sonnet 5 was overall an improvement on Sonnet 4.6"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-5",
   "last_checked_at": "2026-11-13T05:06:30+00:00",
   "last_error": null,
@@ -52,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:30+00:00",
   "content_updated_at": "2026-11-13T05:06:30+00:00",
-  "path": "articles/anthropic/2026/4307222bc7e5f2e47115"
+  "path": "articles/anthropic/2026/4307222bc7e5f2e47115",
+  "classification_input_hash": "5178605d95a56c2f4493d8322c1f32eb93ca1bf93ef7bd50be4ba544518c99d7"
 }

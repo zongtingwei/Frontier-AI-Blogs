@@ -31,17 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "on BrowseComp, a [benchmark](https://arxiv.org/abs/2504.12516) that tests the ability of agents to browse the web, giving Opus 4.6 the ability to filter its own tool outputs brought accuracy from 45.3% to 61.6%.",
+    "productivity": "three patterns that teams should use when building applications that keep pace with Claude’s evolving intelligence while balancing latency and cost"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
   "last_checked_at": "2026-11-13T05:06:50+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:50+00:00",
   "content_updated_at": "2026-11-13T05:06:50+00:00",
-  "path": "articles/anthropic/2026/4bd4f467e5f14f910cc4"
+  "path": "articles/anthropic/2026/4bd4f467e5f14f910cc4",
+  "classification_input_hash": "9e0ef17a23101323d4e8d04d1ed160eb42df415a6ad2c3a518bfc9a0fdf727b1"
 }

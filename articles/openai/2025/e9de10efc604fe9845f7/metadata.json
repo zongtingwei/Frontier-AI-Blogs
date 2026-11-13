@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "we’re developing new evaluations designed specifically to identify political bias, grounded in everyday use"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/intellectual-freedom-by-design",
   "last_checked_at": "2026-11-13T05:13:02+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:02+00:00",
   "content_updated_at": "2026-11-13T05:13:02+00:00",
   "path": "articles/openai/2025/e9de10efc604fe9845f7",
-  "feed_published_at": "2025-07-15"
+  "feed_published_at": "2025-07-15",
+  "classification_input_hash": "64ea0cec9d901f0113c6777cbb63098cdd9ddd6a91d5db9f552becdf0d71142d"
 }

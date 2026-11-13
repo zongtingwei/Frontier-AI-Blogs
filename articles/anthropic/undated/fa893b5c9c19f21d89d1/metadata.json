@@ -31,19 +31,15 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "apply Zero Trust to agentic deployments while addressing current threat vectors",
+    "productivity": "A security framework for deploying autonomous AI agents in the enterprise."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/zero-trust-for-ai-agents",
   "last_checked_at": "2026-11-13T05:16:16+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:16+00:00",
-  "content_updated_at": "2026-11-13T05:16:16+00:00"
+  "content_updated_at": "2026-11-13T05:16:16+00:00",
+  "classification_input_hash": "fd35622e0281684bafff8fb73855ceb346bed5ee2ab32de7203508f7a76362ba"
 }

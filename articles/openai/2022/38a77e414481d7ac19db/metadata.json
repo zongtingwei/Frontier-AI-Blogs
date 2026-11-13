@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment"
-    ]
+    "llm": "we train a model to predict these human preferences, known as a reward model, and use the reward model’s predictions as a proxy objective"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/measuring-goodharts-law",
   "last_checked_at": "2026-11-13T05:06:05+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:05+00:00",
   "content_updated_at": "2026-11-13T05:06:05+00:00",
   "path": "articles/openai/2022/38a77e414481d7ac19db",
-  "feed_published_at": "2022-04-13"
+  "feed_published_at": "2022-04-13",
+  "classification_input_hash": "d61cf86e4739e98302a4ce74e1b378c1aed7289958c0b9766e96fa33ec5c11b1"
 }

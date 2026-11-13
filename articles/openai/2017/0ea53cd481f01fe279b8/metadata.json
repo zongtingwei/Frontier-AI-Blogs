@@ -28,9 +28,13 @@
   "language": "en-US",
   "content_hash": "27c651664fef76f19cdcc4c1df93202c14a680548cae45ab7f0d31d02c3bf328",
   "word_count": 297,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "images that reliably fool neural network classifiers when viewed from varied scales and perspectives"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/robust-adversarial-inputs",
   "last_checked_at": "2026-11-13T05:04:15+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:04:15+00:00",
   "content_updated_at": "2026-11-13T05:04:15+00:00",
   "path": "articles/openai/2017/0ea53cd481f01fe279b8",
-  "feed_published_at": "2017-07-17"
+  "feed_published_at": "2017-07-17",
+  "classification_input_hash": "df9501e8314024afcaeae5e15f10f72e99971b7dc88e714c0161a030b5558788"
 }

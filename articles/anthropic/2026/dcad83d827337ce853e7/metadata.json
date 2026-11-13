@@ -31,25 +31,12 @@
   "content_hash": "772e15dce104a9fc4a97a0699304c1d70f2346422ab7e9e51880b1c1a677a293",
   "word_count": 1867,
   "tags": [
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "drug development",
-      "protein",
-      "antibody",
-      "life sciences",
-      "clinical",
-      "medicine"
-    ]
+    "life-sciences": "Divergence Labs is developing drugs that would detach the IgE from our immune cells entirely"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/early-progress-drug-development",
   "last_checked_at": "2026-11-13T05:12:24+00:00",
   "last_error": null,
@@ -57,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:24+00:00",
   "content_updated_at": "2026-11-13T05:12:24+00:00",
-  "path": "articles/anthropic/2026/dcad83d827337ce853e7"
+  "path": "articles/anthropic/2026/dcad83d827337ce853e7",
+  "classification_input_hash": "fde29a617af6b4a14dae60248e25a745279042861d5f6fac4cefe0a9fa0ce41d"
 }

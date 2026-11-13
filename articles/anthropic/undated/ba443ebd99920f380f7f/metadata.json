@@ -25,20 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "We run dedicated testing to evaluate each model’s performance across core financial workflows, and we dynamically route tasks to the systems that perform best for a given job.",
+    "productivity": "A user would typically start with some guidance and raw inputs: financials, documents, a banker brief, or other data room materials."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rogo",
   "last_checked_at": "2026-11-13T05:11:08+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:08+00:00",
   "content_updated_at": "2026-11-13T05:11:08+00:00",
-  "path": "articles/anthropic/undated/ba443ebd99920f380f7f"
+  "path": "articles/anthropic/undated/ba443ebd99920f380f7f",
+  "classification_input_hash": "271c99fa5dc4c6e3b0c8c84459103755e63b7ba354331863d61ba28c0a688629"
 }

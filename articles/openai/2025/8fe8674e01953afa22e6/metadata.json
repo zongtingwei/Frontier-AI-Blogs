@@ -27,21 +27,12 @@
   "content_hash": "5610b683f3a39e7fa303e59257c07da55afb9c747f4819f79193629d53ca9124",
   "word_count": 333,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "The OpenAI o model series is trained with large-scale reinforcement learning to reason using chain of thought."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o3-mini-system-card",
   "last_checked_at": "2026-11-13T05:09:33+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:33+00:00",
   "content_updated_at": "2026-11-13T05:09:33+00:00",
   "path": "articles/openai/2025/8fe8674e01953afa22e6",
-  "feed_published_at": "2025-01-31"
+  "feed_published_at": "2025-01-31",
+  "classification_input_hash": "6307fa9ae4a84f76d35b3eb616230343ee8952653a8f2c03fda72c917bd5f0bd"
 }

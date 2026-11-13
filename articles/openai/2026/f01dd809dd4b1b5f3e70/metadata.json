@@ -33,20 +33,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "meeting",
-      "workflow"
-    ]
+    "llm": "A useful Codex prompt names the behavior you want, points to the relevant code or reproduction steps, preserves important constraints, and says how to verify the change.",
+    "productivity": "Use Codex when you want ChatGPT to work with code, a codebase, or developer tools."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://learn.chatgpt.com/docs/prompting",
   "last_checked_at": "2026-11-13T05:17:53+00:00",
   "etag": "W/\"931d14cb78cf0d22fcf584128166defc\"",
   "http_last_modified": "Fri, 13 Nov 2026 05:15:07 GMT",
   "first_archived_at": "2026-11-13T05:17:53+00:00",
-  "content_updated_at": "2026-11-13T05:17:53+00:00"
+  "content_updated_at": "2026-11-13T05:17:53+00:00",
+  "classification_input_hash": "47c821de0ad881d9cd51c738e45e0ae935c82e7a6068eb89c97664b111031f2e"
 }

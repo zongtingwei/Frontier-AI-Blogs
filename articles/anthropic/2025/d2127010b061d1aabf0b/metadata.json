@@ -30,21 +30,12 @@
   "content_hash": "f56a45e4a8bf692d15dfdf73fc236c9035d817899d94aed32dc69c62e87fcc86",
   "word_count": 1713,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We evaluated the \"think\" tool using τ-bench (tau-bench), a comprehensive benchmark designed to test a model’s ability to use tools"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-think-tool",
   "last_checked_at": "2026-11-13T05:12:02+00:00",
   "last_error": null,
@@ -52,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:02+00:00",
   "content_updated_at": "2026-11-13T05:12:02+00:00",
-  "path": "articles/anthropic/2025/d2127010b061d1aabf0b"
+  "path": "articles/anthropic/2025/d2127010b061d1aabf0b",
+  "classification_input_hash": "dff0d8d5ef75e6019d885f0839d53052219374dd27c1c0386fc999b6a1ce7b43"
 }

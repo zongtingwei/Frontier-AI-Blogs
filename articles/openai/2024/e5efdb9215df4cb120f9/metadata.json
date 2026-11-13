@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "8d31895cf90a4dab326a7443a75fb06ecff5f109d610d537252787f67e3ddc8d",
   "word_count": 1151,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "using AI to generate anti-Ukraine social media comments, translations, and website copy across several languages."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger",
   "last_checked_at": "2026-11-13T05:12:53+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:53+00:00",
   "content_updated_at": "2026-11-13T05:12:53+00:00",
   "path": "articles/openai/2024/e5efdb9215df4cb120f9",
-  "feed_published_at": "2024-05-01"
+  "feed_published_at": "2024-05-01",
+  "classification_input_hash": "1ef16184cdaac27e2fa53f6236f3dc527e729fbec6719f6b65f476b942029db8"
 }

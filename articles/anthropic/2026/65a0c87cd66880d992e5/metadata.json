@@ -21,18 +21,12 @@
   "content_hash": "26639c87eed79e3fa55aa035a8fec61d9ce864058056f91ed3d7f348019454ba",
   "word_count": 1201,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "exploit chains, where an attacker links several individually minor weaknesses into a path to something serious, are much harder to trace"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
   "last_checked_at": "2026-11-13T05:07:54+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:54+00:00",
   "content_updated_at": "2026-11-13T05:07:54+00:00",
-  "path": "articles/anthropic/2026/65a0c87cd66880d992e5"
+  "path": "articles/anthropic/2026/65a0c87cd66880d992e5",
+  "classification_input_hash": "32e52f6771cc8e63a6f2fade5cde804e101e3579f0275787a5b8f933e6e2dc69"
 }

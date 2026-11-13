@@ -28,13 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ]
+    "llm": "Do our misalignment monitors have any critical gaps that could lead to loss of control or severe misalignment, for both internal and external deployments?"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/priorities-principles-third-party-assessments",
   "last_checked_at": "2026-11-13T05:07:43+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:43+00:00",
   "content_updated_at": "2026-11-13T05:07:43+00:00",
   "path": "articles/openai/2026/60efaf744a4d6c2c20e9",
-  "feed_published_at": "2026-09-22"
+  "feed_published_at": "2026-09-22",
+  "classification_input_hash": "39b5fbd0e5552f97d3dd229ef404f1cbfa89c4a8471d82b5c1e28b9430363cb7"
 }

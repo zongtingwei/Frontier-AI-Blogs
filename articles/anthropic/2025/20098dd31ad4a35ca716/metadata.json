@@ -28,21 +28,12 @@
   "content_hash": "e36f9cdcbfadf745a8e6ecf58fa5f5370dd19fbe9acca45664f1124be934f475",
   "word_count": 2213,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "meeting",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "teachers reported that AI tools saved them an average of 5.9 hours per week"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
   "last_checked_at": "2026-11-13T05:04:56+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:56+00:00",
   "content_updated_at": "2026-11-13T05:04:56+00:00",
-  "path": "articles/anthropic/2025/20098dd31ad4a35ca716"
+  "path": "articles/anthropic/2025/20098dd31ad4a35ca716",
+  "classification_input_hash": "feeaa61490a21fdca152046c769bbd542dad0be486f2101962b51fa7fc150d22"
 }

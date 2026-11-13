@@ -36,16 +36,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "A skill is a small package of operational knowledge: a `SKILL.md` manifest, plus optional `scripts/`, `references/`, and `assets/`.",
+    "productivity": "Repo-local skills, `AGENTS.md`, and GitHub Actions let us turn recurring engineering work, such as verification, release preparation, integration testing for examples, and PR review, into repeatable workflows."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/skills-agents-sdk",
   "last_checked_at": "2026-11-13T05:19:42+00:00",
   "last_error": null,
@@ -55,5 +49,6 @@
   "content_updated_at": "2026-11-13T05:07:41+00:00",
   "path": "articles/openai/2026/60bd76eabeb25653afd1",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2993f70b705d266cb9783dabc021e5bbe62c2a110854128c96f0dea5b4e8c3c9"
 }

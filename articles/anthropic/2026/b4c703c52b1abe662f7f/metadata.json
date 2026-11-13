@@ -21,21 +21,12 @@
   "content_hash": "dd583ca60e4e1c6df21dde9db89a5648e846d46a45428f99278a0f8daf92c108",
   "word_count": 759,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "enterprise"
-    ]
+    "llm": "Opus 4.6 scores 78.3% on MRCR v2, the highest among frontier models at that context length"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/1m-context-ga",
   "last_checked_at": "2026-11-13T05:10:56+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:56+00:00",
   "content_updated_at": "2026-11-13T05:10:56+00:00",
-  "path": "articles/anthropic/2026/b4c703c52b1abe662f7f"
+  "path": "articles/anthropic/2026/b4c703c52b1abe662f7f",
+  "classification_input_hash": "2d4e9c55db2e1c9f4ec96f06f44d2040ce2889098ce9b313acc751c05c2cb833"
 }

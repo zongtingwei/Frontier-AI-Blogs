@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "GPT‑5.4 Thinking is the latest reasoning model in the GPT‑5 series"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-4-thinking-system-card",
   "last_checked_at": "2026-11-13T05:13:33+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:13:33+00:00",
   "content_updated_at": "2026-11-13T05:13:33+00:00",
   "path": "articles/openai/2026/f59abf9daf09ece401fd",
-  "feed_published_at": "2026-03-05"
+  "feed_published_at": "2026-03-05",
+  "classification_input_hash": "3c43f5d31df67e01e0ed6b556e1a04acc040ece62fa0b211426b1c76632f19d0"
 }

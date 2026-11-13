@@ -22,22 +22,13 @@
   "word_count": 951,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Claude’s reliability in following complex prompts was crucial for diverse use cases, while its emotional intelligence excelled at interpreting user expressions.",
+    "productivity": "One customer is using EVI for immersive coaching simulations, helping managers practice delivering feedback to a defensive direct report."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hume",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
-  "path": "articles/anthropic/undated/74a1133b943fa13ba5aa"
+  "path": "articles/anthropic/undated/74a1133b943fa13ba5aa",
+  "classification_input_hash": "bc0851fd550c63b57ec1be71fa53ea36177df2e31b9f5907a2e895f84c828774"
 }

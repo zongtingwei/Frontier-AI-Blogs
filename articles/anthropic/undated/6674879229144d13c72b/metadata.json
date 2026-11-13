@@ -24,18 +24,12 @@
   "content_hash": "3186f8adec6011a89ba3210ebb7bd820b8b7f6628bd6eec3d43aebfccdb16d38",
   "word_count": 1400,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "We believe that we have identified this common direction: the features in this cluster put almost all of their encoder weight on the small number of transformer neurons"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/feb-update/index.html",
   "last_checked_at": "2026-11-13T05:07:56+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:07:56+00:00",
   "content_updated_at": "2026-11-13T05:07:56+00:00",
   "path": "articles/anthropic/undated/6674879229144d13c72b",
-  "feed_updated_at": "2024-02-23T00:00:00+00:00"
+  "feed_updated_at": "2024-02-23T00:00:00+00:00",
+  "classification_input_hash": "26aac658d6d90886b3fb04a6b48b46a9d7ad4d562b16ff85741e4aabc529147a"
 }

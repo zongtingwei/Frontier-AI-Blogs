@@ -25,16 +25,9 @@
   "language": "en-US",
   "content_hash": "b148c14912901702ac656c6076ded9274a92afa1d5163c49824ae45d630f2e59",
   "word_count": 494,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
   "last_checked_at": "2026-11-13T05:05:10+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:05:10+00:00",
   "content_updated_at": "2026-11-13T05:05:10+00:00",
   "path": "articles/openai/2025/242677b16f274495c21a",
-  "feed_published_at": "2025-10-14"
+  "feed_published_at": "2025-10-14",
+  "classification_input_hash": "38343b9d582033fa9c7e6611361d2d7a78f574fbde6268c24c3fde54d0c49bd8"
 }

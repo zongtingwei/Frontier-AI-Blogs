@@ -25,13 +25,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Claude writes the notes and action items, so no one on the call has to."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-meetings",
   "last_checked_at": "2026-11-13T05:08:36+00:00",
   "last_error": null,
@@ -39,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:36+00:00",
   "content_updated_at": "2026-11-13T05:08:36+00:00",
-  "path": "articles/anthropic/2026/779abe288b1c01daf6b7"
+  "path": "articles/anthropic/2026/779abe288b1c01daf6b7",
+  "classification_input_hash": "f1fd603fc66cdde9041af2a4e8560dbad602e29eb52e5c08a66322efa423a51b"
 }

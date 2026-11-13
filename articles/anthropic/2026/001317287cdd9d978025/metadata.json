@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "ac725b7a8673e360d6ccb82de5382263f646464d08cf1d66224dafee5df3b2aa",
   "word_count": 764,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We have instituted strong safeguards that greatly reduce the likelihood that Fable is misused for tasks related to cybersecurity"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/fable-mythos-access",
   "last_checked_at": "2026-11-13T05:03:23+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:23+00:00",
   "content_updated_at": "2026-11-13T05:03:23+00:00",
-  "path": "articles/anthropic/2026/001317287cdd9d978025"
+  "path": "articles/anthropic/2026/001317287cdd9d978025",
+  "classification_input_hash": "612cc6bd105f54802f018fb82cecc1a3326a45bc98a604f153d707ea904acbc7"
 }

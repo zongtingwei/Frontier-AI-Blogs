@@ -28,24 +28,12 @@
   "content_hash": "65a6e5a74f37519eeb0c1ae7661035bec866b10dda1a1a231340c6c53d81142b",
   "word_count": 1040,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "document",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Claude accelerates critical investment and analysis workflows including due diligence and market research, competitive benchmarking and portfolio deep dives"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-financial-services",
   "last_checked_at": "2026-11-13T05:13:35+00:00",
   "last_error": null,
@@ -53,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:35+00:00",
   "content_updated_at": "2026-11-13T05:13:35+00:00",
-  "path": "articles/anthropic/2025/f8527223e42709522065"
+  "path": "articles/anthropic/2025/f8527223e42709522065",
+  "classification_input_hash": "9a260e3c40f7124be8f395aa448a2cf12a59dab4db81f9c9bf72d32ec08f54f6"
 }

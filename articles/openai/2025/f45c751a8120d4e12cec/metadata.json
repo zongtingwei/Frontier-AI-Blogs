@@ -31,13 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "alignment"
-    ]
+    "llm": "We trained a version of GPT‑5 Thinking to produce confessions, and evaluated it on a number of out-of-distribution stress-test datasets designed to elicit behaviors such as scheming, hacking, violating instructions, and hallucinations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
   "last_checked_at": "2026-11-13T05:13:28+00:00",
   "last_error": null,
@@ -46,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:28+00:00",
   "content_updated_at": "2026-11-13T05:13:28+00:00",
   "path": "articles/openai/2025/f45c751a8120d4e12cec",
-  "feed_published_at": "2025-12-03"
+  "feed_published_at": "2025-12-03",
+  "classification_input_hash": "95f7c0d2928c96585eb1d0a52c5d39dd6693e0a5c5a2229d81b0c4f32666309a"
 }

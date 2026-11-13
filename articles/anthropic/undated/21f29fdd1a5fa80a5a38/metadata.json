@@ -21,14 +21,12 @@
   "content_hash": "9045fc3cef35cc3d46674308c7bd62d4f1718b48c7bb9ea5c5d792545ade9705",
   "word_count": 125,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Alexa+ is able to take advantage of our best in class capabilities, such as our advanced jailbreaking resistance."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/alexa-plus",
   "last_checked_at": "2026-11-13T05:05:03+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:03+00:00",
   "content_updated_at": "2026-11-13T05:05:03+00:00",
-  "path": "articles/anthropic/undated/21f29fdd1a5fa80a5a38"
+  "path": "articles/anthropic/undated/21f29fdd1a5fa80a5a38",
+  "classification_input_hash": "df4ddeaaeb0d66093b3f33b51e663757fedeb1453a23b4a9d2c8a0ab6f14f22c"
 }

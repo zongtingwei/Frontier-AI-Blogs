@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Sub-agents from the SDK handle specific subtasks like research, drafting, and evaluation with isolated context windows.",
+    "productivity": "AirOps 5x’d its revenue and doubled internal productivity, with engineering moving from prototype to production in weeks after adopting the Claude Agent SDK."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/airops",
   "last_checked_at": "2026-11-13T05:12:03+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:03+00:00",
   "content_updated_at": "2026-11-13T05:12:03+00:00",
-  "path": "articles/anthropic/undated/d24c44d00ee0292dba04"
+  "path": "articles/anthropic/undated/d24c44d00ee0292dba04",
+  "classification_input_hash": "42dfcae70951745dddc0de11ec47a9f0b06c6b057453bcbfeb5bda3cdc2e9b3e"
 }

@@ -33,13 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "benchmark"
-    ]
+    "llm": "increasing inference-time compute—giving reasoning models more time and resources to ‘think’—can improve robustness to multiple types of attacks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness",
   "last_checked_at": "2026-11-13T05:13:30+00:00",
   "last_error": null,
@@ -48,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:13:30+00:00",
   "content_updated_at": "2026-11-13T05:13:30+00:00",
   "path": "articles/openai/2025/f4b16ea1ae462d2b5841",
-  "feed_published_at": "2025-01-22"
+  "feed_published_at": "2025-01-22",
+  "classification_input_hash": "4d7c58e181bacc181d1b0bac6aa457af77f48bf23579baf73306a815dd389d93"
 }

@@ -27,20 +27,12 @@
   "content_hash": "173b3467ef6db7299a8c987352a920238ad56bf4ecf4ff603b6f93d056112a4b",
   "word_count": 1044,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Higgsfield routes requests to GPT‑5, where deeper reasoning and multimodal understanding outweigh latency or cost considerations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/higgsfield",
   "last_checked_at": "2026-11-13T05:10:35+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:35+00:00",
   "content_updated_at": "2026-11-13T05:10:35+00:00",
   "path": "articles/openai/2026/aae21d8eeec522a780bc",
-  "feed_published_at": "2026-01-21"
+  "feed_published_at": "2026-01-21",
+  "classification_input_hash": "cda11c99d4c6100994bda42804537e670d6a5e3dbfcaeec5f783d9771d1a16d7"
 }

@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "The deep research model is powered by an early version of OpenAI o3 that is optimized for web browsing."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/deep-research-system-card",
   "last_checked_at": "2026-11-13T05:06:03+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:03+00:00",
   "content_updated_at": "2026-11-13T05:06:03+00:00",
   "path": "articles/openai/2025/386e34a7513e1735a65e",
-  "feed_published_at": "2025-02-25"
+  "feed_published_at": "2025-02-25",
+  "classification_input_hash": "e482cac4bd32c415ad5a2219e90e9f18fc67d04283a9907a0006f27766e41eda"
 }

@@ -24,18 +24,13 @@
   "word_count": 3289,
   "tags": [
     "llm",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "prompt engineering is just modifying the query you pass your LLM. Often it's simply adding information to the query",
+    "productivity": "The art of prompt engineering isn't using every technique available—it's selecting the right combination for your specific need."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-prompt-engineering",
   "last_checked_at": "2026-11-13T05:11:36+00:00",
   "last_error": null,
@@ -43,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:36+00:00",
   "content_updated_at": "2026-11-13T05:11:36+00:00",
-  "path": "articles/anthropic/2025/c5462a0900ecdc48a67c"
+  "path": "articles/anthropic/2025/c5462a0900ecdc48a67c",
+  "classification_input_hash": "09af2401efd6f78b4941b033db410950a17b3eaccae5fb945adfc47528f6da92"
 }

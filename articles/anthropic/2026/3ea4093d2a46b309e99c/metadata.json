@@ -39,15 +39,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "In Claude Managed Agents, an agent is a versioned configuration: a model, a system prompt, and tools.",
+    "productivity": "we built a reference implementation that reads custom sources (e.g., Slack and GitHub repos) on a schedule, tracks what changed since the last run, and posts what you need to know"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/building-effective-agent-automations",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -55,5 +50,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
-  "path": "articles/anthropic/2026/3ea4093d2a46b309e99c"
+  "path": "articles/anthropic/2026/3ea4093d2a46b309e99c",
+  "classification_input_hash": "d7ef94519b76fbf84b1150b8a9d4e65f2d918952031387b44ae0ce23fd3eefb4"
 }

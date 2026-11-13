@@ -26,11 +26,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Claude helps you plan for the key moments of an upcoming lesson, so you're prepared and confident"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
   "last_checked_at": "2026-11-13T05:05:00+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:00+00:00",
   "content_updated_at": "2026-11-13T05:05:00+00:00",
-  "path": "articles/anthropic/2026/20c393d7ea3b1c775993"
+  "path": "articles/anthropic/2026/20c393d7ea3b1c775993",
+  "classification_input_hash": "216a2c89787633006576d6289f67897900ce733d8d1c9b070190f734f8d9d6a1"
 }

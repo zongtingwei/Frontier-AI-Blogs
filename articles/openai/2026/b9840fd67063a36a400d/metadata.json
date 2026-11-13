@@ -29,25 +29,20 @@
   "content_hash": "78c0cc735c69d239581ee9afd6022581789c8eec317bcebebcc52e5b9bf9f588",
   "word_count": 1005,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "the team uses Codex to turn more ideas into software and ChatGPT to simplify daily operations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/gondola",
   "last_checked_at": "2026-11-13T05:17:49+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:49+00:00",
   "content_updated_at": "2026-11-13T05:17:49+00:00",
-  "needs_recheck": true
+  "needs_recheck": true,
+  "classification_input_hash": "54e4bcaf2b0083de730e99bd73a81f828b404e83a77677aa761b5e1ca19e1e4e"
 }

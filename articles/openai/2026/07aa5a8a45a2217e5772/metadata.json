@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "9f8a03d14668bd12d836080328b3407db2dea3bba097958315efa7b8a5e867cc",
   "word_count": 279,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "universal jailbreaks that can defeat our predefined biosafety challenge against OpenAI’s frontier models",
+    "life-sciences": "strengthen our safeguards for advanced AI capabilities in biology"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bio-bug-bounty",
   "last_checked_at": "2026-11-13T05:04:01+00:00",
   "last_error": null,
@@ -35,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:01+00:00",
   "content_updated_at": "2026-11-13T05:04:01+00:00",
   "path": "articles/openai/2026/07aa5a8a45a2217e5772",
-  "feed_published_at": "2026-07-09"
+  "feed_published_at": "2026-07-09",
+  "classification_input_hash": "50221e683807a8f5885b61c519d30c16bde9b86029b8bb4d871dba7df35a2c4a"
 }

@@ -26,18 +26,12 @@
   "content_hash": "fde3de89e9ddedefe31a660fb5405948f4ba3a1efdf8e35076bf812353aba4ad",
   "word_count": 80,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "developing feature-based classifiers, which might be of interest to researchers working actively in this space"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/features-as-classifiers",
   "last_checked_at": "2026-11-13T05:09:10+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:10+00:00",
   "content_updated_at": "2026-11-13T05:09:10+00:00",
-  "path": "articles/anthropic/2024/863a868eba2c8abff4d6"
+  "path": "articles/anthropic/2024/863a868eba2c8abff4d6",
+  "classification_input_hash": "8d0484aca1df06bf796d36fd01e0c87802d3febfca9674beefe47b4474572523"
 }

@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "3a688be5ce51eb7f1ad3e3c75aa96fb5bc68af29f5b5fa30051b0741a961e4c7",
   "word_count": 484,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The network used our models for multiple tasks, primarily generating social media comments that were supportive or critical of tariffs."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
   "last_checked_at": "2026-11-13T05:08:24+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:08:24+00:00",
   "content_updated_at": "2026-11-13T05:08:24+00:00",
   "path": "articles/openai/2025/72abc989ea9f050ec31d",
-  "feed_published_at": "2025-06-01"
+  "feed_published_at": "2025-06-01",
+  "classification_input_hash": "65d793802926136c51ff426bf65cc3a4e43820adcfc921327a7d5c6af7a5056f"
 }

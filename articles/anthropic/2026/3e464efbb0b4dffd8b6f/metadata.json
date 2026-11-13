@@ -29,18 +29,12 @@
   "content_hash": "9bc2c385399f6dc288cf8568308b0bf153481baf6122b2f33cd108fafe95a12a",
   "word_count": 1952,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "We saw half the sycophancy rate in Opus 4.7 compared to Opus 4.6 in relationship guidance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-personal-guidance",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
-  "path": "articles/anthropic/2026/3e464efbb0b4dffd8b6f"
+  "path": "articles/anthropic/2026/3e464efbb0b4dffd8b6f",
+  "classification_input_hash": "cf0a81760b91fe000237d262e9504e4b636dad07ecff0b48e9ec87e0580afe8f"
 }

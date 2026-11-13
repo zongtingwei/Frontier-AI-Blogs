@@ -21,19 +21,12 @@
   "content_hash": "69d039aa1557fc14af43eaa9e1f25d3cd80e711cd2095b3ca9e188b6fb5ad6e9",
   "word_count": 709,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "productivity": "96% reduction in Google Apps Script task processing time, from 24 hours to 1 hour"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/classmethod",
   "last_checked_at": "2026-11-13T05:06:31+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:31+00:00",
   "content_updated_at": "2026-11-13T05:06:31+00:00",
-  "path": "articles/anthropic/undated/43e1e235a69e161978dc"
+  "path": "articles/anthropic/undated/43e1e235a69e161978dc",
+  "classification_input_hash": "2c8051c57cf7d338362b35dcd0c5ed13d4fdb5d79b6c8906b622723f6dd358fb"
 }

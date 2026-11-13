@@ -28,20 +28,12 @@
   "content_hash": "7757c9bfdeb7089e4082bdbd4cd89f959111a3cdcb24a9220687dc1c4fe891d0",
   "word_count": 2861,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
+    "llm": "We commit to demonstrating that the Red Line Capabilities are not present in models, or - if we cannot do so - taking action as if they are"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
   "last_checked_at": "2026-11-13T05:10:27+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:27+00:00",
   "content_updated_at": "2026-11-13T05:10:27+00:00",
-  "path": "articles/anthropic/2024/a8bbfa34e7210ac29401"
+  "path": "articles/anthropic/2024/a8bbfa34e7210ac29401",
+  "classification_input_hash": "4d9ea7eb9426e31b312a115678daa88d65ce3d20795a6090ada05d3be8a3424f"
 }

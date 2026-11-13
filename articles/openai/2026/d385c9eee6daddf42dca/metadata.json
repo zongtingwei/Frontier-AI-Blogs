@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "Using OpenAI’s SDKs and APIs, Choco rapidly integrated capabilities like speech-to-text, embeddings, and function calling into its infrastructure. The team also built a rigorous evaluation framework with ground-truth datasets, continuous monitoring, and A/B testing",
+    "productivity": "Achieves up to 50% reduction in manual order entry, freeing teams for higher-value work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/choco",
   "last_checked_at": "2026-11-13T05:12:06+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:06+00:00",
   "content_updated_at": "2026-11-13T05:12:06+00:00",
   "path": "articles/openai/2026/d385c9eee6daddf42dca",
-  "feed_published_at": "2026-04-27"
+  "feed_published_at": "2026-04-27",
+  "classification_input_hash": "43ff13268b413ac8f9773460e163c8e1930af7d7f58fbfb61133091c98f1799e"
 }

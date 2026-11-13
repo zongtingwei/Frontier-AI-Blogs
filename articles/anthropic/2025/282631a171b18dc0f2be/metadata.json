@@ -21,21 +21,12 @@
   "content_hash": "f2b2d60e4c05340b8201a241bb73e70d6b79a99ad92d73c413fd8ab74301eca2",
   "word_count": 1455,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "turnaround dropped from two to three days down to 24 hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-legal",
   "last_checked_at": "2026-11-13T05:05:18+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:18+00:00",
   "content_updated_at": "2026-11-13T05:05:18+00:00",
-  "path": "articles/anthropic/2025/282631a171b18dc0f2be"
+  "path": "articles/anthropic/2025/282631a171b18dc0f2be",
+  "classification_input_hash": "aabb6c581ff8080605d0fb8219a1002fa29dcd46e7f45e1c2f6680ca2d18bd12"
 }

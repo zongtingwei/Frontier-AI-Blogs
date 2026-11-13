@@ -36,20 +36,14 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "Astra achieves much higher arbitrary code-execution rates than GPT‑5.6 Sol using far fewer output tokens"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/path-to-astra",
   "last_checked_at": "2026-11-13T05:19:18+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:19:18+00:00",
-  "content_updated_at": "2026-11-13T05:19:18+00:00"
+  "content_updated_at": "2026-11-13T05:19:18+00:00",
+  "classification_input_hash": "022c9cfb817b5b29616e4c95f6f3fdc3ad2cd15a3fdf5d5f6ebed08b9e8735ae"
 }

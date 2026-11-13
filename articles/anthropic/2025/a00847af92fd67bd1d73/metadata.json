@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "meeting"
-    ]
+    "productivity": "educators use it most for curriculum development (57%) and are building custom classroom tools with Claude Artifacts—from interactive simulations to grading rubrics"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education",
   "last_checked_at": "2026-11-13T05:10:08+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:08+00:00",
   "content_updated_at": "2026-11-13T05:10:08+00:00",
-  "path": "articles/anthropic/2025/a00847af92fd67bd1d73"
+  "path": "articles/anthropic/2025/a00847af92fd67bd1d73",
+  "classification_input_hash": "49a8e9115463f021b2b0adf95cbc19be2eeb1149508d53d4c1371fe1066a343a"
 }

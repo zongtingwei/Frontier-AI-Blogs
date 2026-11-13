@@ -31,15 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "interpretability",
-      "alignment",
-      "context"
-    ]
+    "llm": "We trained lie detectors on on-policy lies from open-source models, but fine-tuning them didn’t generalize well to out-of-distribution cases."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/lie-detectors",
   "last_checked_at": "2026-11-13T05:16:42+00:00",
   "last_error": null,
@@ -49,5 +43,6 @@
   "content_updated_at": "2026-11-13T05:12:06+00:00",
   "path": "articles/anthropic/2026/d3b10c04e07336bfb31b",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3041d7bbd90bf7aecdff5f01f21f0ffcae60faa1cbaedb8a6b890f7a2ae995b4"
 }

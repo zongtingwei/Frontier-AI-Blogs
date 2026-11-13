@@ -21,26 +21,12 @@
   "content_hash": "f1b557a7b56c2b60e4b3036bf815aee836d5507e59bdeff2152caaf1352aded8",
   "word_count": 673,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "excel",
-      "powerpoint",
-      "presentation",
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Triage an email in Outlook, open the attachment in Word to draft a memo in your team's template, build the supporting analysis in Excel"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
   "last_checked_at": "2026-11-13T05:04:36+00:00",
   "last_error": null,
@@ -48,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:36+00:00",
   "content_updated_at": "2026-11-13T05:04:36+00:00",
-  "path": "articles/anthropic/2026/16d8bcf29f18ae6e739d"
+  "path": "articles/anthropic/2026/16d8bcf29f18ae6e739d",
+  "classification_input_hash": "92ca8dd71c2ec9fcb492349f13f08f6ef1501a31c1900180634d6f4bac3f10f8"
 }

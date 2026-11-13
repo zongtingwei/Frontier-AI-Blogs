@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "the team layered in system prompt injections for user notes, persona-based role guidance, and temperature tuning",
+    "productivity": "it focused on individual productivity, creating a set of AI-powered writing assistants and note-taking tools"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/wrtn",
   "last_checked_at": "2026-11-13T05:07:32+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:32+00:00",
   "content_updated_at": "2026-11-13T05:07:32+00:00",
   "path": "articles/openai/2025/5c375fe818a50015213a",
-  "feed_published_at": "2025-10-02"
+  "feed_published_at": "2025-10-02",
+  "classification_input_hash": "cea53e7a926d175c336aaef3d586b79774b34484894bb5c98ef6e8097b2f0e6c"
 }

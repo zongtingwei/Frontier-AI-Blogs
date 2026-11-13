@@ -25,21 +25,12 @@
   "content_hash": "8a448f9a34aa95c3fbb98e2f1510cf897e24fe8bd8457ed8ad3fadf8dde3c849",
   "word_count": 1341,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "productivity": "The solution operates on a repository of more than 90 million documents and executes more than 2 million tasks per month, with efficiency gains of 20% to 80% in stages of the department’s processes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/itau-generative-ai",
   "last_checked_at": "2026-11-13T05:09:51+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:51+00:00",
   "content_updated_at": "2026-11-13T05:09:51+00:00",
   "path": "articles/openai/2026/9732b2763df5a67ab945",
-  "feed_published_at": "2026-10-16"
+  "feed_published_at": "2026-10-16",
+  "classification_input_hash": "c52605471a78941b126c67784b03aebd54f1277d6423444a288aa07030838698"
 }

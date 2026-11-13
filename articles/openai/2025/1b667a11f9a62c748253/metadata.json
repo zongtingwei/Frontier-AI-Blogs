@@ -27,14 +27,14 @@
   "content_hash": "3533277c1b64be750652d6fdd6f53bb6bbaa1f823e7c5ebcd8bf1ac792fe8605",
   "word_count": 180,
   "tags": [
-    "productivity"
+    "llm",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible",
+    "life-sciences": "To maximize biological risk (biorisk), we curate tasks related to threat creation and train gpt-oss in an RL environment with web browsing."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
   "last_checked_at": "2026-11-13T05:04:48+00:00",
   "last_error": null,
@@ -43,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:04:48+00:00",
   "content_updated_at": "2026-11-13T05:04:48+00:00",
   "path": "articles/openai/2025/1b667a11f9a62c748253",
-  "feed_published_at": "2025-08-05"
+  "feed_published_at": "2025-08-05",
+  "classification_input_hash": "1ecfb622240c94b9ba9591984c4ccc574de816652910a9d5661289f6c158273a"
 }

@@ -23,20 +23,12 @@
   "content_hash": "0f9881cc1983b06534ff125c220a78ea6bfc856288ae94b8abaa7e9d6169c7da",
   "word_count": 490,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Tool execution moves to an environment you configure—your own infrastructure or a managed provider like Cloudflare, Daytona, Modal, or Vercel"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build",
   "last_checked_at": "2026-11-13T05:09:51+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:51+00:00",
   "content_updated_at": "2026-11-13T05:09:51+00:00",
-  "path": "articles/anthropic/2026/9760a485466b9acd2e0e"
+  "path": "articles/anthropic/2026/9760a485466b9acd2e0e",
+  "classification_input_hash": "7923f2c5525aef0b76f3b102b4b758a0dab5247e7eee047328cb9db0be703b24"
 }

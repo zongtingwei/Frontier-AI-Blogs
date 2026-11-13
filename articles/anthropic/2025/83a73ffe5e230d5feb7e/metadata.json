@@ -25,21 +25,9 @@
   "language": "en",
   "content_hash": "c807e3495220d2c3f51c0cbdf0aa920f50c62cc0498e17502c4681404ebfdf51",
   "word_count": 528,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
   "last_checked_at": "2026-11-13T05:09:01+00:00",
   "last_error": null,
@@ -47,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:01+00:00",
   "content_updated_at": "2026-11-13T05:09:01+00:00",
-  "path": "articles/anthropic/2025/83a73ffe5e230d5feb7e"
+  "path": "articles/anthropic/2025/83a73ffe5e230d5feb7e",
+  "classification_input_hash": "70bad0741a8a90db7b147cec9f82396caa30dbc70aaad803afa405f8eb529c74"
 }

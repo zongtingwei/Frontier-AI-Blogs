@@ -26,23 +26,12 @@
   "content_hash": "e2a82d0386528aa7fab3af36fa0827f18c523d2d023038743897b1b000374797",
   "word_count": 1096,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "we have co-developed a classifier—an AI system that automatically categorizes content—that distinguishes between concerning and benign nuclear-related conversations with 96% accuracy in preliminary testing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
-  "path": "articles/anthropic/2025/3f112375e9075e0c6270"
+  "path": "articles/anthropic/2025/3f112375e9075e0c6270",
+  "classification_input_hash": "566a3b99a884b7e8ba0f3a6d77765e6e310681952029d6ae9387e143504bf76a"
 }

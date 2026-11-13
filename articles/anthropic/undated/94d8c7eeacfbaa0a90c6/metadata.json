@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "The proportion of low-quality responses in the Telco fine-tuned model decreased by 68% compared to the base model",
+    "productivity": "Automates routine post-call processing, including summarization, topic classification, to-do list generation, and sentiment analysis"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/skt",
   "last_checked_at": "2026-11-13T05:09:43+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:43+00:00",
   "content_updated_at": "2026-11-13T05:09:43+00:00",
-  "path": "articles/anthropic/undated/94d8c7eeacfbaa0a90c6"
+  "path": "articles/anthropic/undated/94d8c7eeacfbaa0a90c6",
+  "classification_input_hash": "361c4f65bb4b1368fa6b2c54f960001937232b2069e7600edcb324eef4322adb"
 }

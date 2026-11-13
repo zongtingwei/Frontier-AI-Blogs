@@ -22,24 +22,13 @@
   "word_count": 1560,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "The product runs on a mix of Claude models, each doing a different job. Claude Sonnet carries the everyday conversation",
+    "life-sciences": "Users upload their medical history, records, diagnoses, and medications directly into Juno"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/juno",
   "last_checked_at": "2026-11-13T05:06:33+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:33+00:00",
   "content_updated_at": "2026-11-13T05:06:33+00:00",
-  "path": "articles/anthropic/undated/45124c931e7073474cba"
+  "path": "articles/anthropic/undated/45124c931e7073474cba",
+  "classification_input_hash": "ac30fdaf621c3132b648e6c8c8e78a3fa3736e6361620235b0eebd31062919b9"
 }

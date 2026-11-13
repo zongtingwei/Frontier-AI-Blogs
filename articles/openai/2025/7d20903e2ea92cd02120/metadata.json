@@ -24,20 +24,12 @@
   "content_hash": "b0f122dc04ba9b381779bca20d2ee1b8adf8ecda6acb70828e6dd1f6dfb7bdb5",
   "word_count": 861,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "custom GPTs focused on teaching and learning that will save teachers time by removing the administrative tasks from their day"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/estonia-schools-and-chatgpt",
   "last_checked_at": "2026-11-13T05:19:28+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:08:49+00:00",
   "path": "articles/openai/2025/7d20903e2ea92cd02120",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d7ccd873a1c4330fa4c6fee45a45d3256a64cd66498421162a3644bebbd73111"
 }

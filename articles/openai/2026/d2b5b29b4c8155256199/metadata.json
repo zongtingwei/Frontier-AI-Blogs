@@ -30,12 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ]
+    "llm": "Our text watermarking technology, textGrain, adds an invisible statistical signal to the model’s word choices. Our detector looks for that signal"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/eu-text-provenance",
   "last_checked_at": "2026-11-13T05:12:05+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:05+00:00",
   "content_updated_at": "2026-11-13T05:12:05+00:00",
   "path": "articles/openai/2026/d2b5b29b4c8155256199",
-  "feed_published_at": "2026-10-05"
+  "feed_published_at": "2026-10-05",
+  "classification_input_hash": "b2e19d08f3a7d896de896d6234879491d90a9be32ee0dcf07a4935e0dd73d46d"
 }

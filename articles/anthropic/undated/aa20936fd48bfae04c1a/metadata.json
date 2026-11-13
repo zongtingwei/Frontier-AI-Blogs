@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "b8ba40bd234b2c9e991b667798a2f355f244f937d98eff3d5603c7e5dcdaad80",
   "word_count": 103,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "offers customer examples from across the legal industry, and shares tips on how to roll out Claude inside your organization"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/claude-for-the-legal-industry",
   "last_checked_at": "2026-11-13T05:10:30+00:00",
   "last_error": null,
@@ -32,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:30+00:00",
   "content_updated_at": "2026-11-13T05:10:30+00:00",
-  "path": "articles/anthropic/undated/aa20936fd48bfae04c1a"
+  "path": "articles/anthropic/undated/aa20936fd48bfae04c1a",
+  "classification_input_hash": "02d1caebcb12bbc442931963edfada1aeb73de5b632105c316bf40fae08c150b"
 }

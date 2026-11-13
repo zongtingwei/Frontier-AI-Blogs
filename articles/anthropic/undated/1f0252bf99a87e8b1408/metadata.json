@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "A classifier running on Haiku 4.5 reads each incoming request and routes it to a subagent built to do exactly one thing.",
+    "productivity": "Grew monthly code commits 11x, from 11 in December to 128 in July"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rocket-money",
   "last_checked_at": "2026-11-13T05:04:56+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:56+00:00",
   "content_updated_at": "2026-11-13T05:04:56+00:00",
-  "path": "articles/anthropic/undated/1f0252bf99a87e8b1408"
+  "path": "articles/anthropic/undated/1f0252bf99a87e8b1408",
+  "classification_input_hash": "dda6811a9e5df33872bc32d4654cd7417fe33ff3213662ac0b1879cb9cdb32e7"
 }

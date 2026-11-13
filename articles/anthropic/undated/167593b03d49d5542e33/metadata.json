@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "We’ve built a set of multi-agent systems, all backed by Claude through Bedrock, against our B2B marketing and sales funnel: lead validation and enrichment",
+    "productivity": "We did an enterprise rollout of Claude Code before we ever gave anyone access to Chat or Cowork. So many employees were building their own agents"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cox-communications-qa",
   "last_checked_at": "2026-11-13T05:04:33+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:33+00:00",
   "content_updated_at": "2026-11-13T05:04:33+00:00",
-  "path": "articles/anthropic/undated/167593b03d49d5542e33"
+  "path": "articles/anthropic/undated/167593b03d49d5542e33",
+  "classification_input_hash": "2c99e31b5fa2267d51d38c5e4d017832bc4ab8eeb2c6769a8d65e11456f8382a"
 }

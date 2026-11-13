@@ -34,21 +34,12 @@
   "content_hash": "348c575d9bee5b38c124f2593ccea816c1871202d3e935a65042afc96a571543",
   "word_count": 2156,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "benchmark"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "collaboration"
-    ]
+    "llm": "we have seen the development of two new, more challenging academic benchmarks: ExploitBench and ExploitGym"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/exploit-evals",
   "last_checked_at": "2026-11-13T05:04:18+00:00",
   "last_error": null,
@@ -56,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
   "content_updated_at": "2026-11-13T05:04:18+00:00",
-  "path": "articles/anthropic/2026/0fc33b995b409bd33312"
+  "path": "articles/anthropic/2026/0fc33b995b409bd33312",
+  "classification_input_hash": "df93f01519f61edb0fcc95f904cf56d6e804083392829d89a857766708b1fe48"
 }

@@ -26,7 +26,7 @@
   "word_count": 276,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist",
   "last_checked_at": "2026-11-13T05:06:14+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:06:14+00:00",
   "content_updated_at": "2026-11-13T05:06:14+00:00",
   "path": "articles/openai/2024/3c5bc343da81b006a838",
-  "feed_published_at": "2024-05-14"
+  "feed_published_at": "2024-05-14",
+  "classification_input_hash": "8eb7297bf99900796c0ca2dc49c50e2889b8e5e62fd9b8503ee9912c8c54b732"
 }

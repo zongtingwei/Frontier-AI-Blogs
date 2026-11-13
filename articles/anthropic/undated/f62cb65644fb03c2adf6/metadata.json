@@ -25,20 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "workflow",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "For tasks where it’s not just one question and one response, but where you need to call a tool, think, and iterate, the other models get off track after a few iterations",
+    "productivity": "Use cases include intelligent email triage, revenue reconciliation across tools like Stripe and Ramp, multi-source research, deal desk pipelines, and competitor monitoring."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tasklet",
   "last_checked_at": "2026-11-13T05:13:32+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:32+00:00",
   "content_updated_at": "2026-11-13T05:13:32+00:00",
-  "path": "articles/anthropic/undated/f62cb65644fb03c2adf6"
+  "path": "articles/anthropic/undated/f62cb65644fb03c2adf6",
+  "classification_input_hash": "a78c2ed9063fa1d4387cce17997fb9913fd893fe975144c03c424f1852ec1fa8"
 }

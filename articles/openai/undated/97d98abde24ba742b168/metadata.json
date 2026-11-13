@@ -29,11 +29,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Build practical skills with ChatGPT, from your first chat to advanced tools and workflows."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/using-chatgpt",
   "last_checked_at": "2026-11-13T05:15:43+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:43+00:00",
   "content_updated_at": "2026-11-13T05:15:43+00:00",
-  "path": "articles/openai/undated/97d98abde24ba742b168"
+  "path": "articles/openai/undated/97d98abde24ba742b168",
+  "classification_input_hash": "ea41c42b1d8fa81b69b3a480b99a5515c9730c1d1cd4ac4198e1eb21ede58c20"
 }

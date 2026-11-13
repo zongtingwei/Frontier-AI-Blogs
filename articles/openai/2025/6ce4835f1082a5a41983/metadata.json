@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "9e2eb412f25856b5e6faaccb6e4ecbe47ed5527a8cb7322aa78433c559202328",
   "word_count": 703,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/seizing-the-ai-opportunity",
   "last_checked_at": "2026-11-13T05:08:14+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:08:14+00:00",
   "content_updated_at": "2026-11-13T05:08:14+00:00",
   "path": "articles/openai/2025/6ce4835f1082a5a41983",
-  "feed_published_at": "2025-10-27"
+  "feed_published_at": "2025-10-27",
+  "classification_input_hash": "00314f0748c25e992d7c81b67a7af5b3196e880c595b74922786566bf6e07271"
 }

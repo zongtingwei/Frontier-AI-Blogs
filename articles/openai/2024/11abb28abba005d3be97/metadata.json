@@ -24,19 +24,9 @@
   "language": "en-US",
   "content_hash": "0de80405d9586e5126c18cf99d4a38ef46c5c90eb2537f7787f48b55b3a1e077",
   "word_count": 327,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hearst",
   "last_checked_at": "2026-11-13T05:04:25+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:04:25+00:00",
   "content_updated_at": "2026-11-13T05:04:25+00:00",
   "path": "articles/openai/2024/11abb28abba005d3be97",
-  "feed_published_at": "2024-10-08"
+  "feed_published_at": "2024-10-08",
+  "classification_input_hash": "14d77e9afd6b009071cc8b5a24bc75ebc2127b2f27af85abacf4cab01635745c"
 }

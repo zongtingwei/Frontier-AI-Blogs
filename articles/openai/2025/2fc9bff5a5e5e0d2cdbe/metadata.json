@@ -26,7 +26,7 @@
   "word_count": 333,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
   "last_checked_at": "2026-11-13T05:05:40+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:05:40+00:00",
   "content_updated_at": "2026-11-13T05:05:40+00:00",
   "path": "articles/openai/2025/2fc9bff5a5e5e0d2cdbe",
-  "feed_published_at": "2025-09-11"
+  "feed_published_at": "2025-09-11",
+  "classification_input_hash": "abb08fd4c694bc630220082207411f9b8ef6cdcc6a9a794a07017004c8d42a96"
 }

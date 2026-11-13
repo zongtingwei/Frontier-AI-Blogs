@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "f640936e1798d8ed4ca009e64c339e3ec5c2688dcbaf86e41a80b1a051808520",
   "word_count": 224,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The same capabilities that help defenders identify vulnerabilities, automate remediation, and respond faster are also being used by malicious actors to scale attacks, lower barriers to entry, and increase sophistication."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
   "last_checked_at": "2026-11-13T05:04:39+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:04:39+00:00",
   "content_updated_at": "2026-11-13T05:04:39+00:00",
   "path": "articles/openai/2026/180302e63d71fe712432",
-  "feed_published_at": "2026-04-29"
+  "feed_published_at": "2026-04-29",
+  "classification_input_hash": "ecaf1a0becfc55f2a2ad4e6484cec98d6101e6674ad4decc0b0c745a81a110ab"
 }

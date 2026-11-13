@@ -35,21 +35,12 @@
   "content_hash": "412b2ef5c2209d51c99c70c1cb9fec5ddafca1ce6deb6ef67560a28ca69346b7",
   "word_count": 1572,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "post-training",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We propose GRAFT, which instead confines the learning updates from detected hacks to a designated set of parameters that we remove after training."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/graft",
   "last_checked_at": "2026-11-13T05:16:28+00:00",
   "last_error": null,
@@ -59,5 +50,6 @@
   "content_updated_at": "2026-11-13T05:08:24+00:00",
   "path": "articles/anthropic/2026/72929198783211b1d499",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "15b677586791d704fd43896d25408515a09424219a9bb65ed59a04bbfc0e88f8"
 }

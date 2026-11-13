@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "e3be291824d38071d541f7889ee473563c166766ca87908d60569f6f87d7c8be",
   "word_count": 560,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/hard-questions",
   "last_checked_at": "2026-11-13T05:09:27+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:27+00:00",
   "content_updated_at": "2026-11-13T05:09:27+00:00",
-  "path": "articles/anthropic/2026/8dbb2238c30b71eb75bd"
+  "path": "articles/anthropic/2026/8dbb2238c30b71eb75bd",
+  "classification_input_hash": "1721465f6f8fe59c7997ca4ea276865789bf0e9d8c9443503aa9ee8b3d797b88"
 }

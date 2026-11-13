@@ -27,25 +27,13 @@
   "word_count": 1747,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "biomedical",
-      "clinical",
-      "medicine",
-      "biological data"
-    ]
+    "llm": "we’ve built Preparedness evaluations that run during frontier model training to give early and regular snapshots of a model’s capabilities",
+    "life-sciences": "recreate biological threats or assist highly skilled actors in creating bioweapons"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
   "last_checked_at": "2026-11-13T05:13:25+00:00",
   "last_error": null,
@@ -54,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:25+00:00",
   "content_updated_at": "2026-11-13T05:13:25+00:00",
   "path": "articles/openai/2025/f282bcdc97e33a39a20d",
-  "feed_published_at": "2025-06-18"
+  "feed_published_at": "2025-06-18",
+  "classification_input_hash": "8d6e46536a3b7b3bb0983cc61bdbcc7d741477109393dbf256e2e1017dc36b7a"
 }

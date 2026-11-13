@@ -32,18 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "I gave Codex a blank repo, full access, and one job: build a design tool from scratch.",
+    "productivity": "The most important technique was durable project memory. I wrote the spec, plan, constraints, and status in markdown files that Codex could revisit repeatedly."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
   "last_checked_at": "2026-11-13T05:19:46+00:00",
   "last_error": null,
@@ -53,5 +45,6 @@
   "content_updated_at": "2026-11-13T05:09:56+00:00",
   "path": "articles/openai/2026/9a17e7add848af00dc53",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "46a7f5aa5a756807fa45549645ff7cfbe4c85df19dbaefb3c3062be8443a5c12"
 }

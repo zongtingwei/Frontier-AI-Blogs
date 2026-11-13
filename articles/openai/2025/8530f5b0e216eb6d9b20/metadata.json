@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "more accurate physics, sharper realism, synchronized audio, enhanced steerability, and an expanded stylistic range"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-2-system-card",
   "last_checked_at": "2026-11-13T05:09:08+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:08+00:00",
   "content_updated_at": "2026-11-13T05:09:08+00:00",
   "path": "articles/openai/2025/8530f5b0e216eb6d9b20",
-  "feed_published_at": "2025-09-30"
+  "feed_published_at": "2025-09-30",
+  "classification_input_hash": "6217366605b3640bfbda6dacf677254bb4bfe7332c7e132e89670cb52142c397"
 }

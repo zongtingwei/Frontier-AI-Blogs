@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel"
-    ]
+    "productivity": "reducing report writing time from 3-4 hours to under 2 hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/binti",
   "last_checked_at": "2026-11-13T05:06:38+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:38+00:00",
   "content_updated_at": "2026-11-13T05:06:38+00:00",
-  "path": "articles/anthropic/undated/46f190cbe0838de2c8f5"
+  "path": "articles/anthropic/undated/46f190cbe0838de2c8f5",
+  "classification_input_hash": "0f47788b238d22ee8d88640a7cfa04e477de883a801b91a14cc21a1059e93435"
 }

@@ -33,25 +33,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "protein",
-      "genomics",
-      "single-cell",
-      "clinical",
-      "biological data"
-    ]
+    "llm": "On FrontierMath Tier 4, which measures research-level mathematical reasoning, GPT‑5.6 Sol scores 83%, compared with 72.5% for GPT‑5.5",
+    "productivity": "from preparing grant applications to testing hypotheses",
+    "life-sciences": "more than 75 life science skills spanning genetics, genomics, sequencing, single-cell analysis, protein modeling, and drug discovery"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-academic-researchers",
   "last_checked_at": "2026-11-13T05:06:40+00:00",
   "last_error": null,
@@ -60,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:06:40+00:00",
   "content_updated_at": "2026-11-13T05:06:40+00:00",
   "path": "articles/openai/2026/47da73cdc4f72b4cf63e",
-  "feed_published_at": "2026-07-29"
+  "feed_published_at": "2026-07-29",
+  "classification_input_hash": "b955c574323e02f55a9f0bb9f5f39cdb3283a55d99a6d99c32e844fbac911f48"
 }

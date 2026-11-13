@@ -32,20 +32,12 @@
   "content_hash": "a6f0929d00b0e146c90b35ea4f9016454983552c5ed411718097405a8eced6ff",
   "word_count": 2074,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "we have also have found that existing benchmark datasets are often not reflective of the safety and misuse risks we see in practice"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-model-safety-and-misuse",
   "last_checked_at": "2026-11-13T05:06:23+00:00",
   "last_error": null,
@@ -54,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:06:23+00:00",
   "content_updated_at": "2026-11-13T05:06:23+00:00",
   "path": "articles/openai/2022/40010aa33c6bb36164e2",
-  "feed_published_at": "2022-03-03"
+  "feed_published_at": "2022-03-03",
+  "classification_input_hash": "c9f43ca5845bf7b6dda778589c3c5eff1ddc794c8d3f05a21d589fa07606e8ed"
 }

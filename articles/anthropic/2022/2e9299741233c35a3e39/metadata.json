@@ -29,15 +29,20 @@
   "language": "en",
   "content_hash": "227253f8041c09cb88f2d5a2d2dd6a9d6f217755a78d3c455efc409541e81f11",
   "word_count": 63,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "llm": "toy models — small ReLU networks trained on synthetic data with sparse input features — to investigate how and when models represent more features than they have dimensions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/toy-models-of-superposition",
   "last_checked_at": "2026-11-13T05:15:16+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:16+00:00",
-  "content_updated_at": "2026-11-13T05:15:16+00:00"
+  "content_updated_at": "2026-11-13T05:15:16+00:00",
+  "classification_input_hash": "b65cbe154a1c0c6fc7cca32eea8efa790c51ad556bcb4dda8138801a8b5f116a"
 }

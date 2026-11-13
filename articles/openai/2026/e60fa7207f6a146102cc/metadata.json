@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "will also gain access to Codex, ChatGPT Enterprise, and API to explore new ways AI can support their journalism"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/grupo-folha-grupo-uol-partnership",
   "last_checked_at": "2026-11-13T05:12:54+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:54+00:00",
   "content_updated_at": "2026-11-13T05:12:54+00:00",
   "path": "articles/openai/2026/e60fa7207f6a146102cc",
-  "feed_published_at": "2026-05-25"
+  "feed_published_at": "2026-05-25",
+  "classification_input_hash": "5a87db7fab097c66a95ed7b5f0629a3d482e6043b968b053445ff2c540f41f20"
 }

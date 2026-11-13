@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "Sparse Autoencoders—the tools we use to investigate “features”—are trained on the activations of transformers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/engineering-challenges-interpretability",
   "last_checked_at": "2026-11-13T05:10:30+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:30+00:00",
   "content_updated_at": "2026-11-13T05:10:30+00:00",
-  "path": "articles/anthropic/2024/a9fea074a323b6b133bb"
+  "path": "articles/anthropic/2024/a9fea074a323b6b133bb",
+  "classification_input_hash": "18f622f00b249cf7cb8f42f9842932717c4ae7cf74289c57036d0665e88e2dc1"
 }

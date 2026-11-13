@@ -21,9 +21,15 @@
   "language": "en",
   "content_hash": "28dcaa22bd538e8ca73ce50f2a9a45015f7bd6ba801c731d47881a695b37445d",
   "word_count": 640,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Anthropic’s model for complex, open-ended work, to plan how Style Advisor should reason like a stylist",
+    "productivity": "J.Crew’s engineers took that prototype to production."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
   "last_checked_at": "2026-11-13T05:12:31+00:00",
   "last_error": null,
@@ -31,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:31+00:00",
   "content_updated_at": "2026-11-13T05:12:31+00:00",
-  "path": "articles/anthropic/2026/de39c5946a7a9f562120"
+  "path": "articles/anthropic/2026/de39c5946a7a9f562120",
+  "classification_input_hash": "c463fe6ce39b9b1baf54bc3a4008d76406300f360c15c2ecfe28f4bcf85f4664"
 }

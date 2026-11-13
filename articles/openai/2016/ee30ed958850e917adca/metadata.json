@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "d3160f053c84ee0814d219bf0216d4007d72ebe3360963b540e6d3c81dca684e",
   "word_count": 241,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/rl2",
   "last_checked_at": "2026-11-13T05:13:15+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:15+00:00",
   "content_updated_at": "2026-11-13T05:13:15+00:00",
   "path": "articles/openai/2016/ee30ed958850e917adca",
-  "feed_published_at": "2016-11-09"
+  "feed_published_at": "2016-11-09",
+  "classification_input_hash": "57e17550efc8a2aa99493b81d7f929f537505f3ec8f1d4927bd1ef109c2eac6b"
 }

@@ -23,23 +23,12 @@
   "content_hash": "84d7db9cd01e57990599f74041814e832b484cd7046f56987044f7500118cf23",
   "word_count": 800,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "presentation",
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "An equity analyst can ask Claude to analyze earnings, update a financial model, and build a summary slide – all without switching tools."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-plugins-finance",
   "last_checked_at": "2026-11-13T05:10:32+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:32+00:00",
   "content_updated_at": "2026-11-13T05:10:32+00:00",
-  "path": "articles/anthropic/2026/aadbf4bd77543cf196c2"
+  "path": "articles/anthropic/2026/aadbf4bd77543cf196c2",
+  "classification_input_hash": "d3b9d2f6a9e0f80a0b0c82cc95a01b24c54fe4b486269c8bed8bd2cca26d9983"
 }

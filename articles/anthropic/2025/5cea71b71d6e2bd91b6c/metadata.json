@@ -27,16 +27,9 @@
   "language": "en",
   "content_hash": "1ad2918220e50960d94aeca94b8f4ea6b62f5772b0dddb71837ca81ac7fe6ce0",
   "word_count": 371,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/exploring-model-welfare",
   "last_checked_at": "2026-11-13T05:07:32+00:00",
   "last_error": null,
@@ -44,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:32+00:00",
   "content_updated_at": "2026-11-13T05:07:32+00:00",
-  "path": "articles/anthropic/2025/5cea71b71d6e2bd91b6c"
+  "path": "articles/anthropic/2025/5cea71b71d6e2bd91b6c",
+  "classification_input_hash": "bb56c691104553895c7768478f7da432afc85b702de72f98ec44b07af7b453a4"
 }

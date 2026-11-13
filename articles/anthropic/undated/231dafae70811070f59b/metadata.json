@@ -21,18 +21,12 @@
   "content_hash": "d75f18e0e1c3952d3192cf3d6f1c211a79d1b32c607ea1e2e14550836ab6f817",
   "word_count": 709,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "Pattern recognition: Identifying trends and connections across datasets to develop targeted interventions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/panorama",
   "last_checked_at": "2026-11-13T05:05:05+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:05+00:00",
   "content_updated_at": "2026-11-13T05:05:05+00:00",
-  "path": "articles/anthropic/undated/231dafae70811070f59b"
+  "path": "articles/anthropic/undated/231dafae70811070f59b",
+  "classification_input_hash": "c301b8f029b2f936db62c9d1e6ee8ae576a84b70b6ff76c82254374c7664e415"
 }

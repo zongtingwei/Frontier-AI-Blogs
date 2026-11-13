@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "To compare how different models perform on these prompt chains, Semgrep relies on a rigorous evaluation process that ensures they are always using the best LLM across a multitude of security tasks",
+    "productivity": "Suggest one-click code fixes to remediate vulnerabilities, and give developers the context they need to understand and feel confident merging the changes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/semgrep",
   "last_checked_at": "2026-11-13T05:07:45+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:45+00:00",
   "content_updated_at": "2026-11-13T05:07:45+00:00",
-  "path": "articles/anthropic/undated/621a51d04d384ebd1a71"
+  "path": "articles/anthropic/undated/621a51d04d384ebd1a71",
+  "classification_input_hash": "c64a4fadb5d70e1800d4cc878690fe8d69d4f5e52e646df1d87bcf1f1caf2b80"
 }

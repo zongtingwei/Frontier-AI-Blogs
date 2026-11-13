@@ -22,22 +22,13 @@
   "word_count": 1125,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Haiku 4.5 handles the real-time conversation, where speed is critical for maintaining natural back-and-forth. Sonnet and Opus handle feedback, analysis, and scoring",
+    "productivity": "reps who practice three or more scenarios per week close 23% more deals, and new sales hires ramp 40% faster"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/yoodli",
   "last_checked_at": "2026-11-13T05:06:39+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:39+00:00",
   "content_updated_at": "2026-11-13T05:06:39+00:00",
-  "path": "articles/anthropic/undated/4798d2e58f3dd0a5cd69"
+  "path": "articles/anthropic/undated/4798d2e58f3dd0a5cd69",
+  "classification_input_hash": "d31d3cad52ec9522a9dbdd41e24c337fa5dd0dd1f07a8e3c224feb54240f4047"
 }

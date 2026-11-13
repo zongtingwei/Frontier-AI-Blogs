@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Agentic coding shifts AI from autocomplete to autonomous task executor. Traditional coding assistants wait for you to type each line and suggest what comes next.",
+    "productivity": "Agentic coding tools read entire codebases, understand file relationships across directories, execute commands to verify changes work, and iterate until tests pass"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/introduction-to-agentic-coding",
   "last_checked_at": "2026-11-13T05:05:07+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:07+00:00",
   "content_updated_at": "2026-11-13T05:05:07+00:00",
-  "path": "articles/anthropic/2025/238220f49cedc7876435"
+  "path": "articles/anthropic/2025/238220f49cedc7876435",
+  "classification_input_hash": "adde4b972dbc1c63cafb9eaa6b01610c76427fdbf1c72988662b7849eef3593f"
 }

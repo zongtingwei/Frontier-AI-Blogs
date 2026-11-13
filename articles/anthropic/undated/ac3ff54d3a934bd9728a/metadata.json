@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Claude powers some of the reasoning and planning parts of Cascade",
+    "productivity": "nearly half of all new committed code is written by our AI"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/windsurf",
   "last_checked_at": "2026-11-13T05:10:36+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
   "content_updated_at": "2026-11-13T05:10:36+00:00",
-  "path": "articles/anthropic/undated/ac3ff54d3a934bd9728a"
+  "path": "articles/anthropic/undated/ac3ff54d3a934bd9728a",
+  "classification_input_hash": "e10dbb43941fa4b0060d945daabb9481be85868defd8ed6e2727b6dcf91995aa"
 }

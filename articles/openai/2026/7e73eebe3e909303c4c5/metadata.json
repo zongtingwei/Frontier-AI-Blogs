@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "0da6084708b20a4c055bd233921dead17f9af00aa1a6e85824cadc57827491f6",
   "word_count": 397,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Codex, OpenAI and the Fanatics engineering team quickly developed custom recommendation tools to enrich product and catalog data"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/fanatics-streamline-fan-experience",
   "last_checked_at": "2026-11-13T05:08:52+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:52+00:00",
   "content_updated_at": "2026-11-13T05:08:52+00:00",
   "path": "articles/openai/2026/7e73eebe3e909303c4c5",
-  "feed_published_at": "2026-10-26"
+  "feed_published_at": "2026-10-26",
+  "classification_input_hash": "ad160236322eba703a3b5a18ef4d5ddce05823c100437fd70e2ffc8a6e56f3aa"
 }

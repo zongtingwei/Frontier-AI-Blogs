@@ -27,14 +27,12 @@
   "content_hash": "6a729fd44eb41c21d558c173e987d42cd31f66ff40c9a14b42d5c9a64af8da45",
   "word_count": 773,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "the scammers most commonly used ChatGPT to translate messages to and from targets on private messaging apps, including requests to write a reply in “American English” or in the style of a lawyer."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/openai/2026/64025901dc991a1b3005",
-  "feed_published_at": "2026-02-01"
+  "feed_published_at": "2026-02-01",
+  "classification_input_hash": "76f198d0c3f5e4c96e89989a7dc402d065fb503c78f80d88fc8c4b0a8858f6d6"
 }

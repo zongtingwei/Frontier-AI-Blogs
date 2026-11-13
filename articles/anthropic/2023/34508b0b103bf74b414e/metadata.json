@@ -33,15 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "a quantitative case study on two techniques that can improve Claude’s recall over long contexts",
+    "productivity": "Some takeaways you can use for writing your long-context Q&A prompts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/prompting-long-context",
   "last_checked_at": "2026-11-13T05:05:50+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:50+00:00",
   "content_updated_at": "2026-11-13T05:05:50+00:00",
-  "path": "articles/anthropic/2023/34508b0b103bf74b414e"
+  "path": "articles/anthropic/2023/34508b0b103bf74b414e",
+  "classification_input_hash": "1eaa44290f1d549523cb89c9f57d0afba0ada9472ecb244bed9d6049503fd955"
 }

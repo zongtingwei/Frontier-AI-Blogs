@@ -21,21 +21,12 @@
   "content_hash": "d8c69dc0327b2d2e8e362595d911e85bc18d69684120ee26f3b0292aa4d7ffe3",
   "word_count": 1371,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "document",
-      "workflow"
-    ]
+    "productivity": "Reconciles numbers across slides and checks narrative consistency"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
   "last_checked_at": "2026-11-13T05:04:13+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:13+00:00",
   "content_updated_at": "2026-11-13T05:04:13+00:00",
-  "path": "articles/anthropic/2026/0cede79b9ce5e98c09ea"
+  "path": "articles/anthropic/2026/0cede79b9ce5e98c09ea",
+  "classification_input_hash": "69bfa806c8647433d6e63406bda736802cdb867dc37084b5821da739c27fe650"
 }

@@ -33,15 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Fable 5.2 scored 69% on the benchmark, compared with 25% for Fable 5",
+    "productivity": "Claude proceeded to write the device’s specifications, draw clean visual schematics, choose where to place the components on a printed circuit board"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-electronics-design",
   "last_checked_at": "2026-11-13T05:04:11+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:11+00:00",
   "content_updated_at": "2026-11-13T05:04:11+00:00",
-  "path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4"
+  "path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4",
+  "classification_input_hash": "b76f3930d058fc170e85ae1efd7800fc315098e0314ac39c2395e20cf3da0a49"
 }

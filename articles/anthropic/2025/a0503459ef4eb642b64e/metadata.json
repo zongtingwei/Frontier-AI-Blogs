@@ -29,20 +29,12 @@
   "content_hash": "2ced90b4cd31054605e62871f2b6c57813b312942f70774bc1c1fee8dd564900",
   "word_count": 977,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We develop a framework to measure belief depth and use it to evaluate the success of SDF and other knowledge editing techniques"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/believe-it-or-not",
   "last_checked_at": "2026-11-13T05:16:35+00:00",
   "last_error": null,
@@ -52,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:10:09+00:00",
   "path": "articles/anthropic/2025/a0503459ef4eb642b64e",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "33cf10423b4d5c6fe2a13e9861056a02e37d625e456e9db899761d5f5dc2d1fb"
 }

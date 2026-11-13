@@ -24,21 +24,12 @@
   "content_hash": "ac19ae01851c5c281a65f204a5a62b1d158f537913e0077a7dd4bbe0a0a42ff7",
   "word_count": 18545,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "induction heads might constitute the mechanism for the actual majority of all in-context learning in large transformer models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
   "last_checked_at": "2026-11-13T05:05:07+00:00",
   "last_error": null,
@@ -47,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:05:07+00:00",
   "content_updated_at": "2026-11-13T05:05:07+00:00",
   "path": "articles/anthropic/undated/23e5123e7f8f98e2686d",
-  "feed_updated_at": "2022-03-08T00:00:00+00:00"
+  "feed_updated_at": "2022-03-08T00:00:00+00:00",
+  "classification_input_hash": "58a15eef95fd3e806551ca5767790ff49e8c244d7b1d29bca805ac26512f8e2e"
 }

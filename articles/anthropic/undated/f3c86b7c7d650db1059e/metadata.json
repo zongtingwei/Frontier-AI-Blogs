@@ -33,15 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "interpretability",
-      "alignment",
-      "context"
-    ]
+    "llm": "We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/automated-em-search",
   "last_checked_at": "2026-11-13T05:16:47+00:00",
   "last_error": null,
@@ -51,5 +45,6 @@
   "content_updated_at": "2026-11-13T05:13:26+00:00",
   "path": "articles/anthropic/undated/f3c86b7c7d650db1059e",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7dd9a9828414126de703e59ee3346bb78d2e51b82644ea5a4a1be9ad43296338"
 }

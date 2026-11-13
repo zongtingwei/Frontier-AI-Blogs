@@ -34,13 +34,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ]
+    "llm": "we uncover a surprising property of distillation that poses a pitfall for this distill-and-filter strategy. Models can transmit behavioral traits through generated data that appears completely unrelated to those traits."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/subliminal-learning",
   "last_checked_at": "2026-11-13T05:16:26+00:00",
   "last_error": null,
@@ -50,5 +46,6 @@
   "content_updated_at": "2026-11-13T05:07:44+00:00",
   "path": "articles/anthropic/2025/620341b6212c2365ae58",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7d257766a0a58f8775d808791b1a19db291ff67ad8af047d927daf123e75ba6a"
 }

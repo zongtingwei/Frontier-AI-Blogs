@@ -22,26 +22,13 @@
   "word_count": 1478,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "document",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "they decomposed their workflows into a multi-stage pipeline, matching different Claude models to different stages: Opus 4.7 for complex reasoning",
+    "productivity": "Kepler Finance: a research platform for financial services used by analysts to ask questions in plain English and receive instantly verifiable answers."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
   "last_checked_at": "2026-11-13T05:12:35+00:00",
   "last_error": null,
@@ -49,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:35+00:00",
   "content_updated_at": "2026-11-13T05:12:35+00:00",
-  "path": "articles/anthropic/2026/dfa11e5e4ef20d0b14f5"
+  "path": "articles/anthropic/2026/dfa11e5e4ef20d0b14f5",
+  "classification_input_hash": "56d7d137ad92dd11fb81da0619af1bff4ad08111cbc4bc6caa06add255d70463"
 }

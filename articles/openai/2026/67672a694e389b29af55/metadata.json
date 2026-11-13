@@ -33,17 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Amplitude evaluates quality, latency, and cost for each task, then assigns models accordingly.",
+    "productivity": "Wave turns product insights into implementation plans teams can ship to coding agents, including Codex, then measures the impact."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/amplitude",
   "last_checked_at": "2026-11-13T05:15:30+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:30+00:00",
   "content_updated_at": "2026-11-13T05:15:30+00:00",
-  "path": "articles/openai/2026/67672a694e389b29af55"
+  "path": "articles/openai/2026/67672a694e389b29af55",
+  "classification_input_hash": "b4ac397989b6a8206363134c337721ebb5d6e8190451a386d091f26138bb5bbd"
 }

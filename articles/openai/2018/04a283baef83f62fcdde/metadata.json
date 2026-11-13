@@ -31,17 +31,9 @@
   "language": "en-US",
   "content_hash": "4ea88c94b18ee1334e1c38b703fe3b339e7c3328e1ff2e3f4c53cf9de412d87e",
   "word_count": 1641,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/retro-contest-results",
   "last_checked_at": "2026-11-13T05:03:51+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:03:51+00:00",
   "content_updated_at": "2026-11-13T05:03:51+00:00",
   "path": "articles/openai/2018/04a283baef83f62fcdde",
-  "feed_published_at": "2018-06-22"
+  "feed_published_at": "2018-06-22",
+  "classification_input_hash": "0fefa3d60dc35cc298e916a3e9a7b2989220508d43c730e901b81fcbf7b03719"
 }

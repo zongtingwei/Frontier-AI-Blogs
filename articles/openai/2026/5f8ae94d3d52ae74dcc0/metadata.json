@@ -35,21 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "while Codex supports modernization, planning, UI scaffolding, and parallel software-delivery tasks",
+    "productivity": "One engineer used OpenAI models to move through 122 pull requests across 43 projects in a matter of weeks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hp-frontier-partnership",
   "last_checked_at": "2026-11-13T05:17:45+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:45+00:00",
-  "content_updated_at": "2026-11-13T05:17:45+00:00"
+  "content_updated_at": "2026-11-13T05:17:45+00:00",
+  "classification_input_hash": "115f9ead7cc404318cb5ecd0cee1fe764cbe55a72648461d132951ebf8b8e18c"
 }

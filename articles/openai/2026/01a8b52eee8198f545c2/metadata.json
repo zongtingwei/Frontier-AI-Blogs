@@ -26,23 +26,12 @@
   "content_hash": "837937c776ac2e719547304da7b0f4b4a94e3d35ece5a7cb37f3c71b1f4932f4",
   "word_count": 828,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "GPT‑5.5 Instant produced 52.5% fewer hallucinated claims than GPT‑5.3 Instant on high-stakes prompts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-5-instant",
   "last_checked_at": "2026-11-13T05:03:43+00:00",
   "last_error": null,
@@ -51,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:03:43+00:00",
   "content_updated_at": "2026-11-13T05:03:43+00:00",
   "path": "articles/openai/2026/01a8b52eee8198f545c2",
-  "feed_published_at": "2026-05-05"
+  "feed_published_at": "2026-05-05",
+  "classification_input_hash": "ddcac4090a01eab32760cffa31cbbcd4aae2869710ff079d58e8b62af87f4289"
 }

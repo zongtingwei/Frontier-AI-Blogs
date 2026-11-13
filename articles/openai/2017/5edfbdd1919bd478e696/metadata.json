@@ -27,7 +27,7 @@
   "word_count": 147,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prediction-and-control-with-temporal-segment-models",
   "last_checked_at": "2026-11-13T05:07:37+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:07:37+00:00",
   "content_updated_at": "2026-11-13T05:07:37+00:00",
   "path": "articles/openai/2017/5edfbdd1919bd478e696",
-  "feed_published_at": "2017-03-12"
+  "feed_published_at": "2017-03-12",
+  "classification_input_hash": "89c33e13a2d2bd1d2900ea873e0691d17536a7e5e955c3fcd59e89693008e5c6"
 }

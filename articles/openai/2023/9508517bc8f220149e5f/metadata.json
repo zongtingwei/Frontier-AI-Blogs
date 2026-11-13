@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "ChatGPT Enterprise has cut down research time by an average of an hour per day, increasing productivity for people on our team",
+    "llm": "unlimited higher-speed GPT‑4 access, longer context windows for processing longer inputs, advanced data analysis capabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-enterprise",
   "last_checked_at": "2026-11-13T05:09:45+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:45+00:00",
   "content_updated_at": "2026-11-13T05:09:45+00:00",
   "path": "articles/openai/2023/9508517bc8f220149e5f",
-  "feed_published_at": "2023-08-28"
+  "feed_published_at": "2023-08-28",
+  "classification_input_hash": "f23af25e8224f6a34fd64d52b619e4dc3a87988275f63ca390a23305df12d8e9"
 }

@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "By building atop the Claude Agent SDK, JetBrains leverages the same foundational building blocks that make Claude Code effective– context management, file operations, tool calls and code execution",
+    "productivity": "Developers can navigate codebases, execute searches, and apply refactorings without switching contexts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jetbrains-2",
   "last_checked_at": "2026-11-13T05:09:31+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:31+00:00",
   "content_updated_at": "2026-11-13T05:09:31+00:00",
-  "path": "articles/anthropic/undated/8f362bf877cf7018a557"
+  "path": "articles/anthropic/undated/8f362bf877cf7018a557",
+  "classification_input_hash": "ac7fa884db55f2dbfff64f3f1748c5e52b82dd4988997fe9931efd63aab5e239"
 }

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "ff22242f2c990ae72288f1f05f9e7f8618c308a470aa9eb449f757e7ba239e2f",
   "word_count": 549,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the “job applicant” personas appear to have used our models in interviews to generate plausible responses"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
   "last_checked_at": "2026-11-13T05:07:06+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:06+00:00",
   "content_updated_at": "2026-11-13T05:07:06+00:00",
   "path": "articles/openai/2025/52c5279070fe818d4ebc",
-  "feed_published_at": "2025-02-01"
+  "feed_published_at": "2025-02-01",
+  "classification_input_hash": "3a8c0e67e298574b4e406559f4cc165b8eeb09b585b396a8aba50fb92ba394e4"
 }

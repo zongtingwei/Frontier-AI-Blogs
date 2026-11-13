@@ -28,18 +28,12 @@
   "content_hash": "85333d5428c976aac5a2e45a34c379f47266b313b9425f2e17b8a6fb4961dd82",
   "word_count": 292,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We find a strong double descent phenomenon, in which repeated data can lead test loss to increase midway through training"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data",
   "last_checked_at": "2026-11-13T05:10:01+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:01+00:00",
   "content_updated_at": "2026-11-13T05:10:01+00:00",
-  "path": "articles/anthropic/2022/9cedaf08061ba8cfb95f"
+  "path": "articles/anthropic/2022/9cedaf08061ba8cfb95f",
+  "classification_input_hash": "4506e277aa3bb77e592ab3c4a01cf0b4d95edd299f3208c792290d45a5933d91"
 }

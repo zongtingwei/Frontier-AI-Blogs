@@ -30,17 +30,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "workflow"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "productivity": "parallel sub-agents parse the documents, build a spatial index, and assign targeted agents to each discrete correction",
+    "life-sciences": "PostVisit is a suite of tools that explains diagnoses in plain language, analyzes visit notes and AI-scribe transcripts, and surfaces relevant clinical evidence"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
   "last_checked_at": "2026-11-13T05:13:05+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
   "content_updated_at": "2026-11-13T05:13:05+00:00",
-  "path": "articles/anthropic/2026/eaf0c4234436d3bba70f"
+  "path": "articles/anthropic/2026/eaf0c4234436d3bba70f",
+  "classification_input_hash": "3e2d0629b6efd4ce18ed124c14a199580256c7b9ac8884d81d527d44a9a39ab9"
 }

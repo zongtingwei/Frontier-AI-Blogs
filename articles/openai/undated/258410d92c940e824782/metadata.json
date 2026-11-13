@@ -24,23 +24,14 @@
   "content_hash": "34b60d2d3cd588e28a512245f6ed5314b45bf721f3043485bfae51578d362275",
   "word_count": 960,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "productivity": "AI agents that autonomously research markets, analyze signals, and generate outreach strategies in real time",
+    "life-sciences": "Valthos operates AI-driven systems that analyze biological sequences as they emerge, assess risk, and prioritize response paths in hours instead of months"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-builders",
   "last_checked_at": "2026-11-13T05:19:21+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:05:13+00:00",
   "path": "articles/openai/undated/258410d92c940e824782",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3f62c77808dffab2368ad5bb8927a2cf568f9374374e1c04bf02be990bb2bbd0"
 }

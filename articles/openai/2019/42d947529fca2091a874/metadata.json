@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "5f135276941ef810edebba92dd9fc9309aef689b2f3cb14b578588ae3f59b374",
   "word_count": 226,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "medicine"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2019-final-projects",
   "last_checked_at": "2026-11-13T05:06:29+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:06:29+00:00",
   "content_updated_at": "2026-11-13T05:06:29+00:00",
   "path": "articles/openai/2019/42d947529fca2091a874",
-  "feed_published_at": "2019-05-23"
+  "feed_published_at": "2019-05-23",
+  "classification_input_hash": "07d282544f02ef2a3133689f1d341396fb1816488178500848dee0019fe0eeab"
 }

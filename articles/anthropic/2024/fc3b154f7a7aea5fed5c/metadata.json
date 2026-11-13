@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "f5036b94fef60b88c911c93958b4f6605bed37ffbd02d30a98fc8b923ce4e12b",
   "word_count": 676,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "focused on identifying and mitigating universal jailbreak attacks. These are exploits that could allow consistent bypassing of AI safety guardrails"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/model-safety-bug-bounty",
   "last_checked_at": "2026-11-13T05:13:46+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:46+00:00",
   "content_updated_at": "2026-11-13T05:13:46+00:00",
-  "path": "articles/anthropic/2024/fc3b154f7a7aea5fed5c"
+  "path": "articles/anthropic/2024/fc3b154f7a7aea5fed5c",
+  "classification_input_hash": "8de993d42b3f79e5904ab294e24a5c472fff8dfe8de75bf2b4080f90880a38a6"
 }

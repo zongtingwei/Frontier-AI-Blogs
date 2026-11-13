@@ -26,21 +26,12 @@
   "content_hash": "9336d92c2156196fd4f8b37ad4eddfbf7802199bc57c662e52fa83121a742539",
   "word_count": 825,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "Thousands of NAVER engineers are now using Claude Code to diversify their coding tools and maximize coding productivity"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
   "last_checked_at": "2026-11-13T05:06:40+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:40+00:00",
   "content_updated_at": "2026-11-13T05:06:40+00:00",
-  "path": "articles/anthropic/2026/47e96fb85bcbcad48e72"
+  "path": "articles/anthropic/2026/47e96fb85bcbcad48e72",
+  "classification_input_hash": "514fa6059c2cbadecff2a8498dc09c0efeecb06c69e87c8da74fd1f14400b8ef"
 }

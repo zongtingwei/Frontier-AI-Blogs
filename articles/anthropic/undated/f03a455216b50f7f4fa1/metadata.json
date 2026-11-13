@@ -22,22 +22,12 @@
   "content_hash": "0aaf269ef184a6410ca0777367b28e90b64f1b8777cba2fab457b0dd3bf86296",
   "word_count": 11807,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "interpretability",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we report an architectural change which appears to substantially increase the fraction of MLP neurons which appear to be \"interpretable\""
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/solu/index.html",
   "last_checked_at": "2026-11-13T05:13:20+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:20+00:00",
   "content_updated_at": "2026-11-13T05:13:20+00:00",
   "path": "articles/anthropic/undated/f03a455216b50f7f4fa1",
-  "feed_updated_at": "2022-06-27T00:00:00+00:00"
+  "feed_updated_at": "2022-06-27T00:00:00+00:00",
+  "classification_input_hash": "5c7a8795033366d4bd899aa914876bd611e6a3eedb27c55851999863595d3bd6"
 }

@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "Opus 4.7 is among the strongest models available for finding and patching software vulnerabilities",
+    "productivity": "helping teams scan their codebases for vulnerabilities and generate targeted patches"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-security-public-beta",
   "last_checked_at": "2026-11-13T05:10:28+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:28+00:00",
   "content_updated_at": "2026-11-13T05:10:28+00:00",
-  "path": "articles/anthropic/2026/a8d82c5682b0f8f79cf8"
+  "path": "articles/anthropic/2026/a8d82c5682b0f8f79cf8",
+  "classification_input_hash": "9f7121efd0de9323aebebcc824dfab35168ffbf306eeb180500aeb184772eba0"
 }

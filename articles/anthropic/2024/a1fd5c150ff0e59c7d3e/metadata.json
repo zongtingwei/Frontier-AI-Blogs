@@ -26,15 +26,12 @@
   "content_hash": "7e054c0a2d13926886729383dfce09f9a2580dca1671e45f4fc6504f9136fe31",
   "word_count": 334,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "With state-of-the-art vision capabilities and strong performance on industry benchmarks, Haiku is a versatile solution"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-haiku",
   "last_checked_at": "2026-11-13T05:10:15+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:15+00:00",
   "content_updated_at": "2026-11-13T05:10:15+00:00",
-  "path": "articles/anthropic/2024/a1fd5c150ff0e59c7d3e"
+  "path": "articles/anthropic/2024/a1fd5c150ff0e59c7d3e",
+  "classification_input_hash": "3ce653b570ca6b12280063a4e0e4cf1da36af51a21dd608cfc9c4f560f110907"
 }

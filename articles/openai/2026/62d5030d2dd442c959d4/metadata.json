@@ -24,16 +24,9 @@
   "language": "en-US",
   "content_hash": "b6671dc61ad1c2108d0c83a8bc523ad3a70afa32dc65b58ff6eb82a950b71816",
   "word_count": 432,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/continuing-microsoft-partnership",
   "last_checked_at": "2026-11-13T05:07:47+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:07:47+00:00",
   "content_updated_at": "2026-11-13T05:07:47+00:00",
   "path": "articles/openai/2026/62d5030d2dd442c959d4",
-  "feed_published_at": "2026-02-27"
+  "feed_published_at": "2026-02-27",
+  "classification_input_hash": "41e6e5c06929df367cd9f806ea32de6d8d18da603421616585e80f44010ad5db"
 }

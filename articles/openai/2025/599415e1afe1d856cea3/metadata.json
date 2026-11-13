@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Factory is also experimenting with reinforcement fine-tuning o3‑mini for code reranking and auto-injecting lightweight guidance to improve model compliance",
+    "productivity": "Engineers don’t just write code; they spend hours understanding dependencies and verifying system accuracy."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/factory",
   "last_checked_at": "2026-11-13T05:07:26+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:26+00:00",
   "content_updated_at": "2026-11-13T05:07:26+00:00",
   "path": "articles/openai/2025/599415e1afe1d856cea3",
-  "feed_published_at": "2025-03-06"
+  "feed_published_at": "2025-03-06",
+  "classification_input_hash": "6019997be634f8bb3869c8a1787ed08cc848880ec4fcedce85cccd04c20db6c6"
 }

@@ -26,24 +26,12 @@
   "content_hash": "1ae5a5c8175c95067b08b83d5bed27323a5eb89ad8dd13581e02b321604902c5",
   "word_count": 1011,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Claude Code reads chip pinouts and hardware schematics directly, then writes and runs regression tests"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/ust-claude",
   "last_checked_at": "2026-11-13T05:05:08+00:00",
   "last_error": null,
@@ -51,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:08+00:00",
   "content_updated_at": "2026-11-13T05:05:08+00:00",
-  "path": "articles/anthropic/2026/2421a78a2bf886f857d4"
+  "path": "articles/anthropic/2026/2421a78a2bf886f857d4",
+  "classification_input_hash": "77cb28c36a0e29d101c19c05a1845aec3b6bebf5de1f966504362ce233e13cd9"
 }

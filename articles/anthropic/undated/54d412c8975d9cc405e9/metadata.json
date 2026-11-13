@@ -21,20 +21,12 @@
   "content_hash": "015251e1965995394e6158524f6043820897e13e3c424f3f99074c1b5b1005aa",
   "word_count": 1480,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/models",
   "last_checked_at": "2026-11-13T05:19:23+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "content_updated_at": "2026-11-13T05:07:09+00:00",
   "path": "articles/anthropic/undated/54d412c8975d9cc405e9",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6cc3ebc444fd1e4b8694a6bd5d7d3f9bc3c32fa2940e54d2ae2479b0b8b96da6"
 }

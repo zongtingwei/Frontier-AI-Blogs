@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "productivity": "it can facilitate deeper analysis of public data and information; strengthen and personalize user experience; and develop new formats for delivering information"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news",
   "last_checked_at": "2026-11-13T05:04:37+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:37+00:00",
   "content_updated_at": "2026-11-13T05:04:37+00:00",
   "path": "articles/openai/2023/173334adab9e503ad3d9",
-  "feed_published_at": "2023-07-18"
+  "feed_published_at": "2023-07-18",
+  "classification_input_hash": "460552d50ef6f95bcce4f265f1d35c580ae50731cb10b65179d80df660619633"
 }

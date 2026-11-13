@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "81cabd8625b2ea8f212fdbd80f04f7e92a143c159c6c47a7363b308647a2ada2",
   "word_count": 196,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scale-the-benefits-of-ai",
   "last_checked_at": "2026-11-13T05:08:38+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:38+00:00",
   "content_updated_at": "2026-11-13T05:08:38+00:00",
   "path": "articles/openai/2024/78aa3f250918d9048874",
-  "feed_published_at": "2024-10-02"
+  "feed_published_at": "2024-10-02",
+  "classification_input_hash": "ecc2363c72bb4536b4131a2346e785a53f3f709646e9be203ef254d2a586b27c"
 }

@@ -25,22 +25,12 @@
   "content_hash": "d191d15699f93ebaab09b5de902e088ca1070ee76ea1cf57e25b054124d71651",
   "word_count": 378,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "Stateless APIs require building the supporting orchestration layer for agents. The burden is on development teams to figure out how state is stored, how tools are invoked, how errors are handled"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
   "last_checked_at": "2026-11-13T05:06:11+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:11+00:00",
   "content_updated_at": "2026-11-13T05:06:11+00:00",
   "path": "articles/openai/2026/3b4e959bd5949ae25fdc",
-  "feed_published_at": "2026-02-27"
+  "feed_published_at": "2026-02-27",
+  "classification_input_hash": "72197fbdc602af2efe938f6471f99cfa6ebcc0e980c5096971dfbacdf2d8504e"
 }

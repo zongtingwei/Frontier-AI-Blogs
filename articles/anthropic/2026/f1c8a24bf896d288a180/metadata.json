@@ -31,18 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "a compromised or prompt-injected agent introducing a malicious change; supply-chain and dependency poisoning that an agent ingests as trusted input",
+    "productivity": "Our software development processes have changed drastically as well. Claude has evolved from coding assistant to primary creator and reviewer."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
   "last_checked_at": "2026-11-13T05:13:23+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:23+00:00",
   "content_updated_at": "2026-11-13T05:13:23+00:00",
-  "path": "articles/anthropic/2026/f1c8a24bf896d288a180"
+  "path": "articles/anthropic/2026/f1c8a24bf896d288a180",
+  "classification_input_hash": "56cee92bc07e9b882eefb645754eee8f83d8eb4310c0cae5ec1034e18469823f"
 }

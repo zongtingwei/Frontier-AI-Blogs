@@ -32,16 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We ran a detailed series of safety and alignment evaluations on Claude Haiku 4.5.",
+    "productivity": "users of Claude Code will find that Haiku 4.5 makes the coding experience—from multiple-agent projects to rapid prototyping—markedly more responsive"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-haiku-4-5",
   "last_checked_at": "2026-11-13T05:13:01+00:00",
   "last_error": null,
@@ -49,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:01+00:00",
   "content_updated_at": "2026-11-13T05:13:01+00:00",
-  "path": "articles/anthropic/2025/e99bd76836c10fea04c1"
+  "path": "articles/anthropic/2025/e99bd76836c10fea04c1",
+  "classification_input_hash": "b3c62aa6b006c627e956049d2504e52e6fee432fd7400b46e1cc10b811cc899b"
 }

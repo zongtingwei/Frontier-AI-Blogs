@@ -21,18 +21,12 @@
   "content_hash": "cbb614019d92158c6e32ed6671990a6561ee37f96831f116e1425f176a5b80d7",
   "word_count": 1063,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Enabled less-technical users to build custom applications and online stores through natural language prompts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hostinger",
   "last_checked_at": "2026-11-13T05:08:45+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:45+00:00",
   "content_updated_at": "2026-11-13T05:08:45+00:00",
-  "path": "articles/anthropic/undated/7cc483d4bef9162b961d"
+  "path": "articles/anthropic/undated/7cc483d4bef9162b961d",
+  "classification_input_hash": "9b0ad7246af0861356d8635c61c748d3e603dcb845143160368f343c5cac82bd"
 }

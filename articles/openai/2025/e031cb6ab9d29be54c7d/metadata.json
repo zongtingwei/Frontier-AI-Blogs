@@ -25,14 +25,14 @@
   "content_hash": "b9ca18618275df1f5f4c85ac411322ebc37978740da57c77c0779ab88c0bfba4",
   "word_count": 1082,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "Originally developed with GPT‑4, the feature later transitioned to GPT‑4o mini for superior cost-efficiency and reduced latency.",
+    "productivity": "the feature suggests relevant categories, then generates complete titles and descriptions tailored to the product and its category."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mercari",
   "last_checked_at": "2026-11-13T05:12:39+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:39+00:00",
   "content_updated_at": "2026-11-13T05:12:39+00:00",
   "path": "articles/openai/2025/e031cb6ab9d29be54c7d",
-  "feed_published_at": "2025-02-27"
+  "feed_published_at": "2025-02-27",
+  "classification_input_hash": "633e2980e7cc233b0facf93be6503fd991a5bd09e74a8814f5d01bd1304d5d6d"
 }

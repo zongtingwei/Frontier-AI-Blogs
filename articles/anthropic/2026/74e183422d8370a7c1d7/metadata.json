@@ -30,16 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Building some version of evals from the very beginning will make you build that agent faster",
+    "productivity": "Using the Claude Agent SDK was a natural next step for taking the Recon Agent into production."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
   "last_checked_at": "2026-11-13T05:08:31+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:31+00:00",
   "content_updated_at": "2026-11-13T05:08:31+00:00",
-  "path": "articles/anthropic/2026/74e183422d8370a7c1d7"
+  "path": "articles/anthropic/2026/74e183422d8370a7c1d7",
+  "classification_input_hash": "55bce3070d8674d266660b402f208c678a24e46c662d4ee5e970ec65c07ca25f"
 }

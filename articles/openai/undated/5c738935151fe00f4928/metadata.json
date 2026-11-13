@@ -27,7 +27,7 @@
   "word_count": 637,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan",
   "last_checked_at": "2026-11-13T05:07:33+00:00",
   "last_error": "403 Client Error: Forbidden for url: https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan",
@@ -36,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:07:33+00:00",
   "content_updated_at": "2026-11-13T05:07:33+00:00",
   "path": "articles/openai/undated/5c738935151fe00f4928",
-  "date_needs_recheck": true
+  "date_needs_recheck": true,
+  "classification_input_hash": "c324ad9be87878acb74812aab9b77bf966ebaeb8ec8d2597e32840eb8c228eb3"
 }

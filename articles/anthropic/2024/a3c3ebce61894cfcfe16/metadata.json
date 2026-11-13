@@ -27,7 +27,7 @@
   "word_count": 193,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude-to-canada",
   "last_checked_at": "2026-11-13T05:10:18+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:18+00:00",
   "content_updated_at": "2026-11-13T05:10:18+00:00",
-  "path": "articles/anthropic/2024/a3c3ebce61894cfcfe16"
+  "path": "articles/anthropic/2024/a3c3ebce61894cfcfe16",
+  "classification_input_hash": "b6be22f1e23b2c9d7ddf3e43f1ac115d23df88ce409df936013e6d971c2f41ad"
 }

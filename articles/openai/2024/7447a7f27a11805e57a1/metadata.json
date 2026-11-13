@@ -25,22 +25,12 @@
   "content_hash": "7808570a9e2ad147c444fec7926b0cfb5f9ad1ddbfbfc3da78fc33286e85579f",
   "word_count": 1325,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "drug discovery"
-    ]
+    "llm": "When we train language models, we take trillions of words, and ask a computer to come up with an equation that best describes the relationship among the words"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/approach-to-data-and-ai",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
   "path": "articles/openai/2024/7447a7f27a11805e57a1",
-  "feed_published_at": "2024-05-07"
+  "feed_published_at": "2024-05-07",
+  "classification_input_hash": "a4852056287c7c850db3754a322578ddafd596f62633c1cf7f5d00a095b39ea6"
 }

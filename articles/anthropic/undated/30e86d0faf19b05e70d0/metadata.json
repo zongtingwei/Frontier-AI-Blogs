@@ -21,24 +21,12 @@
   "content_hash": "5c423e236a19f886e4add8d89d219fd8e15fe448dd7a99a285771d0033fd6d90",
   "word_count": 1220,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "powerpoint",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Runs overnight autonomous coding sessions through Swarm, League’s internal orchestration tool built on Claude Code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/league",
   "last_checked_at": "2026-11-13T05:05:42+00:00",
   "last_error": null,
@@ -46,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:42+00:00",
   "content_updated_at": "2026-11-13T05:05:42+00:00",
-  "path": "articles/anthropic/undated/30e86d0faf19b05e70d0"
+  "path": "articles/anthropic/undated/30e86d0faf19b05e70d0",
+  "classification_input_hash": "e9c22ac0b9ce96ef0269f9dc59436beb7079b4fa75470fbbd255d8e6167a3f6f"
 }

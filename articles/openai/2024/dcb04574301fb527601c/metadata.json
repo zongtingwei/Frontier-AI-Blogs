@@ -30,13 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning",
-      "alignment"
-    ]
+    "llm": "Rule-Based Rewards (RBRs) as a key component of OpenAI’s safety stack to align model behavior with desired safe behavior"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
   "last_checked_at": "2026-11-13T05:12:26+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:26+00:00",
   "content_updated_at": "2026-11-13T05:12:26+00:00",
   "path": "articles/openai/2024/dcb04574301fb527601c",
-  "feed_published_at": "2024-07-24"
+  "feed_published_at": "2024-07-24",
+  "classification_input_hash": "dd9fccdf42bc9194ab4761c7ed038c0e5bc56efb1087ca6ac3436a554b3c2e94"
 }

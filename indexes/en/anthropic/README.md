@@ -10,9 +10,9 @@
 
 | Topic | Articles |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 946 |
-| [💼 Work & productivity](productivity.md) | 944 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 174 |
+| [🧠 LLM research & capabilities](llm.md) | 808 |
+| [💼 Work & productivity](productivity.md) | 686 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 68 |
 
 ## Browse by year
 

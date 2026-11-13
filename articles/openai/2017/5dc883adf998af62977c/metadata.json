@@ -31,9 +31,13 @@
   "language": "en-US",
   "content_hash": "4a0e6c7891abaea7a8cca47719158fad4c61cd1c020a1831e255b09d43f2969e",
   "word_count": 890,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We first trained a multiplicative LSTM with 4,096 units on a corpus of 82 million Amazon reviews to predict the next character"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unsupervised-sentiment-neuron",
   "last_checked_at": "2026-11-13T05:07:35+00:00",
   "last_error": null,
@@ -42,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:07:35+00:00",
   "content_updated_at": "2026-11-13T05:07:35+00:00",
   "path": "articles/openai/2017/5dc883adf998af62977c",
-  "feed_published_at": "2017-04-06"
+  "feed_published_at": "2017-04-06",
+  "classification_input_hash": "bf192a425aa2c7e48b8b1ae27be55f8d8e541f658282e8e7bdc89759e0e97a4c"
 }

@@ -25,14 +25,12 @@
   "content_hash": "30d79b228001a6c30ced2ffb541775ef46add6fe06c94378ef07a44c20529f58",
   "word_count": 1162,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "presentation"
-    ]
+    "llm": "Images 2.5 produces more natural lighting and richer textures, is better at preserving the subjects in your reference photos"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-images-2-5",
   "last_checked_at": "2026-11-13T05:04:55+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:55+00:00",
   "content_updated_at": "2026-11-13T05:04:55+00:00",
   "path": "articles/openai/2026/1dcea8b0f8acab144d94",
-  "feed_published_at": "2026-09-08"
+  "feed_published_at": "2026-09-08",
+  "classification_input_hash": "c211c3744d23534aae9559956de1915ca3264e1664d71f6bf59edba34474978d"
 }

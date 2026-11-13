@@ -21,23 +21,12 @@
   "content_hash": "8951eb969180c062c93def9ef0a4b62bdc1a51263ebf33aad34d3bb8039f12da",
   "word_count": 1514,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "workflow"
-    ]
+    "productivity": "agents handle the production work—drafting, summarizing, monitoring, preparing—and pass the results to a person. The person reviews, decides, and redirects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams",
   "last_checked_at": "2026-11-13T05:09:22+00:00",
   "last_error": null,
@@ -45,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:22+00:00",
   "content_updated_at": "2026-11-13T05:09:22+00:00",
-  "path": "articles/anthropic/2026/8b2f413578311e9011b4"
+  "path": "articles/anthropic/2026/8b2f413578311e9011b4",
+  "classification_input_hash": "8fc4d55a40e602b8b1deb1737fc1f67ae53c32f172201d138653de467c977c5c"
 }

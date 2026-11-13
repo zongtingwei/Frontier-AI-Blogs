@@ -21,20 +21,12 @@
   "content_hash": "40bfdfde3d4590c1dd26fc540e47b530bde60098a473c904fcaf45e39098d116",
   "word_count": 1676,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ]
+    "productivity": "What used to take 30 minutes per ad now takes 30 seconds"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
   "last_checked_at": "2026-11-13T05:05:42+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:42+00:00",
   "content_updated_at": "2026-11-13T05:05:42+00:00",
-  "path": "articles/anthropic/2026/30e9873130080ed43018"
+  "path": "articles/anthropic/2026/30e9873130080ed43018",
+  "classification_input_hash": "17fcee2fba69fc8118e4cce2dbc1825f0998bdad977169f5c6660d702f414067"
 }

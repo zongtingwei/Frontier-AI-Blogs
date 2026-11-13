@@ -31,12 +31,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "powerpoint",
-      "document"
-    ]
+    "productivity": "helping people recognize how the product fits the work they need to do"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/ads/customers/flipsnack",
   "last_checked_at": "2026-11-13T05:15:16+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:16+00:00",
   "content_updated_at": "2026-11-13T05:15:16+00:00",
-  "path": "articles/openai/2026/2d1d326185a62641bed0"
+  "path": "articles/openai/2026/2d1d326185a62641bed0",
+  "classification_input_hash": "52eee945b963ce0ca0c77c5b6631b3d31d076edfcbc377d47585350de8cd3ca4"
 }

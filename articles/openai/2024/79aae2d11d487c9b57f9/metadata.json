@@ -26,14 +26,12 @@
   "content_hash": "b2fd4627a5a440f64e6c9308af774188aaebddcc035c924dd7d6d31f624c2496",
   "word_count": 1366,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "we repeatedly observed cases where our models refused to generate the text or images that the actors asked for"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
   "last_checked_at": "2026-11-13T05:08:42+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:42+00:00",
   "content_updated_at": "2026-11-13T05:08:42+00:00",
   "path": "articles/openai/2024/79aae2d11d487c9b57f9",
-  "feed_published_at": "2024-05-30"
+  "feed_published_at": "2024-05-30",
+  "classification_input_hash": "eccb9a6af5c88cd10acb4bca2086d9aa1bcc3ebc75fefe88bcb18ffdaebf89f4"
 }

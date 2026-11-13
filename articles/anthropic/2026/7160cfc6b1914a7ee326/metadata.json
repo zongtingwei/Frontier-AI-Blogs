@@ -30,19 +30,12 @@
   "content_hash": "8f80ad38886b0706a713556bc5f04f2a373fe00aee84887bf4df9e8569a14ba0",
   "word_count": 6119,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Anthropic’s Frontier Red Team developed new evaluations to measure AI capabilities in tactical intelligence targeting (like finding where people are based on fragmentary information)"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
   "last_checked_at": "2026-11-13T05:08:21+00:00",
   "last_error": null,
@@ -50,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:21+00:00",
   "content_updated_at": "2026-11-13T05:08:21+00:00",
-  "path": "articles/anthropic/2026/7160cfc6b1914a7ee326"
+  "path": "articles/anthropic/2026/7160cfc6b1914a7ee326",
+  "classification_input_hash": "46bfbb1c3a6a5aef589d02930e80b628849c041e2a19af922ee0cd51b1d67d66"
 }

@@ -21,19 +21,12 @@
   "content_hash": "8e87826e85fe00f2c3c45c4c9dd9a96cd98fc496dd94b117715d28b76bd425fb",
   "word_count": 809,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "productivity": "The system consists of three layers of AI agents"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/aes",
   "last_checked_at": "2026-11-13T05:07:04+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:04+00:00",
   "content_updated_at": "2026-11-13T05:07:04+00:00",
-  "path": "articles/anthropic/undated/524357cda9301d90aad8"
+  "path": "articles/anthropic/undated/524357cda9301d90aad8",
+  "classification_input_hash": "46977b523e3745e2551a41aa8c049e8c9423e60f305cf6f2b8bf61367da02062"
 }

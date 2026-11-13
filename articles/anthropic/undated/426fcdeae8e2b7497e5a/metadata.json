@@ -25,13 +25,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context",
-      "multimodal"
-    ]
+    "llm": "we're pleased to report extracting high-quality features from Claude 3 Sonnet"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
   "last_checked_at": "2026-11-13T05:06:32+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:06:32+00:00",
   "content_updated_at": "2026-11-13T05:06:32+00:00",
   "path": "articles/anthropic/undated/426fcdeae8e2b7497e5a",
-  "feed_updated_at": "2024-05-21T00:00:00+00:00"
+  "feed_updated_at": "2024-05-21T00:00:00+00:00",
+  "classification_input_hash": "3b98ffbab8e347fe122f15779f33607f584773d1f661c9999818599fcd03bd8d"
 }

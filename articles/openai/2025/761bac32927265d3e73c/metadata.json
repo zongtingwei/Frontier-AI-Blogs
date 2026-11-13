@@ -29,18 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "Sub-agents are powered by a range of models, selected by an internal benchmark suite that scores each model on key capabilities and traits.",
+    "productivity": "help accounting firms automate repetitive tasks like reconciliations, journal entries, and financial summaries while giving accountants full visibility"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/basis",
   "last_checked_at": "2026-11-13T05:08:33+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:33+00:00",
   "content_updated_at": "2026-11-13T05:08:33+00:00",
   "path": "articles/openai/2025/761bac32927265d3e73c",
-  "feed_published_at": "2025-08-12"
+  "feed_published_at": "2025-08-12",
+  "classification_input_hash": "fe329ce76b39b70b4ae6958f3f0568e8e71edf46370c1bd0f20ea0099be9047e"
 }

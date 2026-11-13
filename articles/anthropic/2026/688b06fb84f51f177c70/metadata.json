@@ -30,19 +30,12 @@
   "content_hash": "99268a9eb691e17df470298c9735300788a354f65d6a4009777cd64972afaf4c",
   "word_count": 1158,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Open-weights models—it does not matter whether they come from China or anywhere else—do potentially present a higher risk than closed models, because it is very difficult to apply guardrails to them or monitor their usage"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/position-open-weights-models",
   "last_checked_at": "2026-11-13T05:08:01+00:00",
   "last_error": null,
@@ -50,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:01+00:00",
   "content_updated_at": "2026-11-13T05:08:01+00:00",
-  "path": "articles/anthropic/2026/688b06fb84f51f177c70"
+  "path": "articles/anthropic/2026/688b06fb84f51f177c70",
+  "classification_input_hash": "0a568f6180cad53d67c99fab5ae160ff912e5e22e4530e46b52ab3856e2a8084"
 }

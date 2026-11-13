@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "adversarial distillation: the systematic and unauthorized use of one model’s outputs or reasoning to help train, reproduce, or improve another model"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
   "last_checked_at": "2026-11-13T05:09:34+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:34+00:00",
   "content_updated_at": "2026-11-13T05:09:34+00:00",
   "path": "articles/openai/2026/90249c2a3882c6d31b88",
-  "feed_published_at": "2026-09-30"
+  "feed_published_at": "2026-09-30",
+  "classification_input_hash": "ee08af9ef72967dafd3cf2562a62e4095afb065cf0d5748863e771db28cad6ee"
 }

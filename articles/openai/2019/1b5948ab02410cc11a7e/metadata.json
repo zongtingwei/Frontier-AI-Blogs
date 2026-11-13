@@ -37,12 +37,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ]
+    "llm": "GPT‑2 is a large transformer-based language model with 1.5 billion parameters, trained on a dataset of 8 million web pages."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/better-language-models",
   "last_checked_at": "2026-11-13T05:04:48+00:00",
   "last_error": null,
@@ -51,5 +48,6 @@
   "first_archived_at": "2026-11-13T05:04:48+00:00",
   "content_updated_at": "2026-11-13T05:04:48+00:00",
   "path": "articles/openai/2019/1b5948ab02410cc11a7e",
-  "feed_published_at": "2019-02-14"
+  "feed_published_at": "2019-02-14",
+  "classification_input_hash": "dc6dcc075dad85fcebc63700e752477780456a8d8d5736da0571e3062efe6908"
 }

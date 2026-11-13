@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "PNNL developed a “scaffold” for Claude to automate and accelerate this process of adversary emulation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/critical-infrastructure-defense",
   "last_checked_at": "2026-11-13T05:11:33+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:33+00:00",
   "content_updated_at": "2026-11-13T05:11:33+00:00",
-  "path": "articles/anthropic/2026/c4386c9e2b4614c0f8eb"
+  "path": "articles/anthropic/2026/c4386c9e2b4614c0f8eb",
+  "classification_input_hash": "218583b08bc08744aa9d3958ee8b2aa3a6f0903164e5d59afe8c7be53300c0b5"
 }

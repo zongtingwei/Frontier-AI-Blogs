@@ -21,21 +21,12 @@
   "content_hash": "15f1da719f796dffea1071c9fdad9635a919cb4250fb325e123749eb343838c0",
   "word_count": 761,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "They use Claude 3.5 Haiku for real-time code completion and Claude 3.5 Sonnet in IDE code chat for complex tasks like architectural explanation and complex code generation."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/palo-alto-networks",
   "last_checked_at": "2026-11-13T05:03:45+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:45+00:00",
   "content_updated_at": "2026-11-13T05:03:45+00:00",
-  "path": "articles/anthropic/undated/031e7f69b785ecec7030"
+  "path": "articles/anthropic/undated/031e7f69b785ecec7030",
+  "classification_input_hash": "b8f12e31fa65d4edf0e4c353420d144b03a091352d9f8af2db917badd68638f3"
 }

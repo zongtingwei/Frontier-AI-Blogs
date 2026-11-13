@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "Frontier labs like OpenAI are in a unique position to pursue alignment research that depends on access to frontier models and significant compute"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-independent-research-ai-alignment",
   "last_checked_at": "2026-11-13T05:12:12+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:12+00:00",
   "content_updated_at": "2026-11-13T05:12:12+00:00",
   "path": "articles/openai/2026/d56ac300fb09f6b04fc9",
-  "feed_published_at": "2026-02-19"
+  "feed_published_at": "2026-02-19",
+  "classification_input_hash": "f8e54faa07fa342c59028a67484642320088483322e6dd913176b1e8ae391a02"
 }

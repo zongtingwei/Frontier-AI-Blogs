@@ -34,11 +34,12 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
   "last_checked_at": "2026-11-13T05:17:42+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:42+00:00",
-  "content_updated_at": "2026-11-13T05:17:42+00:00"
+  "content_updated_at": "2026-11-13T05:17:42+00:00",
+  "classification_input_hash": "8df0d6509db95cd94559db0671acd11549040a6f94a528920617b9bd0bd5c178"
 }

@@ -30,26 +30,13 @@
   "word_count": 3319,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "post-training",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "a structured process for probing AI systems and products for the identification of harmful capabilities, outputs, or infrastructural threats",
+    "life-sciences": "assessing GPT‑4’s ability to meaningfully increase malicious actors’ access to dangerous information about biological threat creation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/response-to-nist-executive-order-on-ai",
   "last_checked_at": "2026-11-13T05:19:24+00:00",
   "last_error": null,
@@ -59,5 +46,6 @@
   "content_updated_at": "2026-11-13T05:06:55+00:00",
   "path": "articles/openai/2024/4d4b527252b505dd91fb",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0b6e6f62c7832ad23510395616b322a1ce8cdbf2a192e07127812753b1775939"
 }

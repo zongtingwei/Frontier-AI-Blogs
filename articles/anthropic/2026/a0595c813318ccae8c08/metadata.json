@@ -26,19 +26,9 @@
   "language": "en",
   "content_hash": "3d7f29a13d05845cc1bb9ceb5da1ecda13a4eac7f02db057c838cb8c05dc8d26",
   "word_count": 439,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "life-sciences": [
-      "biomedical"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/public-benefit-fund",
   "last_checked_at": "2026-11-13T05:10:09+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:09+00:00",
   "content_updated_at": "2026-11-13T05:10:09+00:00",
-  "path": "articles/anthropic/2026/a0595c813318ccae8c08"
+  "path": "articles/anthropic/2026/a0595c813318ccae8c08",
+  "classification_input_hash": "80027af16de57ce0092fb7626d2b971b5d7ea84954220d61e20285cb16add510"
 }

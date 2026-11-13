@@ -25,15 +25,14 @@
   "content_hash": "7659326bc6f690b9bbd0923f64b0bf7074f30e7a6b03f21f9b1b072a3f4aedfb",
   "word_count": 1091,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ]
+    "llm": "Every new OpenAI model—whether used for Fin Voice, powered by the Realtime API, or for Fin Tasks, powered by GPT‑4.1—is put through structured offline tests and live A/B trials",
+    "productivity": "Automating complex workflows like refunds, account changes, and subscription updates with Fin Tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/intercom",
   "last_checked_at": "2026-11-13T05:04:22+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:22+00:00",
   "content_updated_at": "2026-11-13T05:04:22+00:00",
   "path": "articles/openai/2025/107199a2fa92c8066bfe",
-  "feed_published_at": "2025-07-30"
+  "feed_published_at": "2025-07-30",
+  "classification_input_hash": "201a5239d7d7ff780b6aea2a5b1ac17e2d0d2e4c1c77376944198c3c3fb0e2db"
 }

@@ -25,20 +25,12 @@
   "content_hash": "9a2c852a3de6651e542f9f1c1052ff19e16d0b5c772f8bc4d8427d92635fe9d5",
   "word_count": 1566,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Safety cases should cover three aspects of the technical stack: alignment training, containment, and monitoring."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
   "last_checked_at": "2026-11-13T05:05:39+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:39+00:00",
   "content_updated_at": "2026-11-13T05:05:39+00:00",
   "path": "articles/openai/2026/2fc54b690d7b20a2e143",
-  "feed_published_at": "2026-09-28"
+  "feed_published_at": "2026-09-28",
+  "classification_input_hash": "1c047cc65bc5ca53af930a01cbe65abe8be78a7a8a541ac1b597511f96790dbc"
 }

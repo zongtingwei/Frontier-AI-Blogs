@@ -45,11 +45,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "Markets with stronger models were more efficient."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-swap",
   "last_checked_at": "2026-11-13T05:11:35+00:00",
   "last_error": null,
@@ -57,5 +55,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:35+00:00",
   "content_updated_at": "2026-11-13T05:11:35+00:00",
-  "path": "articles/anthropic/2026/c4f6b71acc4936ffd81d"
+  "path": "articles/anthropic/2026/c4f6b71acc4936ffd81d",
+  "classification_input_hash": "b179817c9818c910f42501c7855f64eedce37ae28589984f17f7d2346caa6785"
 }

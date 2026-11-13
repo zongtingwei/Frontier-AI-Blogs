@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "To balance reasoning depth, speed, and cost, Pollo AI uses GPT‑5.6 for routing and GPT‑6 Astra for more challenging work, such as developing a narrative or planning scene revisions.",
+    "productivity": "Pollo Agent interprets the user’s rough ideas and visual references, and then develops storylines, scene flows, and scripts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/pollo-ai",
   "last_checked_at": "2026-11-13T05:09:08+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:08+00:00",
   "content_updated_at": "2026-11-13T05:09:08+00:00",
   "path": "articles/openai/2026/855092fba1df7e8a668b",
-  "feed_published_at": "2026-10-08"
+  "feed_published_at": "2026-10-08",
+  "classification_input_hash": "193abd93345d2db9d42a9df19d70f29f51eeade62fefa51053c04a166ceb010d"
 }

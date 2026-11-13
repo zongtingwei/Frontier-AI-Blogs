@@ -30,16 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "the Claude Agent SDK, the same underlying harness that powers Claude Code. Developers get the full power of Claude Code directly in Xcode—including subagents, background tasks, and plugins",
+    "productivity": "Claude can now work autonomously on much more sophisticated, long-running coding tasks inside Xcode"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/apple-xcode-claude-agent-sdk",
   "last_checked_at": "2026-11-13T05:07:35+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:35+00:00",
   "content_updated_at": "2026-11-13T05:07:35+00:00",
-  "path": "articles/anthropic/2026/5eb893081b000593ce34"
+  "path": "articles/anthropic/2026/5eb893081b000593ce34",
+  "classification_input_hash": "b7fe42a6bebe34d0bfcd2abb1572e71107ce4fe1887f8c5e3369bc1d8e7b4a66"
 }

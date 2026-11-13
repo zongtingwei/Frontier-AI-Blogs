@@ -25,14 +25,14 @@
   "content_hash": "88962acc9a58f1332b9fc659f95f904e0fabde76bf1c97c56d69e6678769a07f",
   "word_count": 887,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "The harness also helps developers unlock more of a frontier model’s capability by aligning execution with the way those models perform best.",
+    "productivity": "developers can give an agent a controlled workspace, explicit instructions, and the tools it needs to inspect evidence"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
   "last_checked_at": "2026-11-13T05:04:56+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:56+00:00",
   "content_updated_at": "2026-11-13T05:04:56+00:00",
   "path": "articles/openai/2026/1ecdad90bfb46efdc460",
-  "feed_published_at": "2026-04-15"
+  "feed_published_at": "2026-04-15",
+  "classification_input_hash": "a83cb519fe38bcea28f40eaa5b3a3db4f6436262c804028e827b910485f4568e"
 }

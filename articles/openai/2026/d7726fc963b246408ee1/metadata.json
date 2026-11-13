@@ -26,20 +26,12 @@
   "content_hash": "801e44d7defedda6f36fe153ce6c68dde98cc7cc6ce1e7d9ae53071bfbd00001",
   "word_count": 1367,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "isolate trusted deterministic logic from un-trusted LLM execution"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
   "last_checked_at": "2026-11-13T05:19:49+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:12:14+00:00",
   "path": "articles/openai/2026/d7726fc963b246408ee1",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6db3d763da8c2952a7f70544c8af98648289be9506e03f7e6f6fd73ba073308a"
 }

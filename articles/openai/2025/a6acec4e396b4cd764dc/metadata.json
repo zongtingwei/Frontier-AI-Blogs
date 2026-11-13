@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "cb1e34073b88b0b30729618fdece9dea00b192a9f2380493d8c6bd16a5490a5e",
   "word_count": 893,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "These activities map to LLM ATT&CK categories including LLM-Optimized Payload Crafting, LLM-Enhanced Anomaly-Detection Evasion"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-phishing-and-scripting-support",
   "last_checked_at": "2026-11-13T05:10:24+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:24+00:00",
   "content_updated_at": "2026-11-13T05:10:24+00:00",
   "path": "articles/openai/2025/a6acec4e396b4cd764dc",
-  "feed_published_at": "2025-10-01"
+  "feed_published_at": "2025-10-01",
+  "classification_input_hash": "362d7260939684139be72fad3cc07e946f48aca09ded31fed3cd1727f2f13d55"
 }

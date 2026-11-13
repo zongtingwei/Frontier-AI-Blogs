@@ -29,13 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ]
+    "llm": "Models also need to understand human intentions and values, so they can exercise good judgment in situations their instructions don’t explicitly address"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/updated-model-spec",
   "last_checked_at": "2026-11-13T05:09:42+00:00",
   "last_error": null,
@@ -44,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:42+00:00",
   "content_updated_at": "2026-11-13T05:09:42+00:00",
   "path": "articles/openai/2026/9349f418e7bc7ab45091",
-  "feed_published_at": "2026-10-29"
+  "feed_published_at": "2026-10-29",
+  "classification_input_hash": "e5569f158e72c8ec68dfc23bddcc7bb1fb3cae406abf217eac6266078b2b6948"
 }

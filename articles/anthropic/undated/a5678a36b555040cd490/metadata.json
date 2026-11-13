@@ -24,21 +24,12 @@
   "content_hash": "348f76dc93f85a83aec9b95f6692335d1d200d35e5248b1e81cfe64963f4dd03",
   "word_count": 1941,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "attention plays a crucial role. We find \"harm detection\" key features interact with \"refusal\" query features to decrease attention scores over the correct answer"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/november-update/index.html",
   "last_checked_at": "2026-11-13T05:10:21+00:00",
   "last_error": null,
@@ -47,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:10:21+00:00",
   "content_updated_at": "2026-11-13T05:10:21+00:00",
   "path": "articles/anthropic/undated/a5678a36b555040cd490",
-  "feed_updated_at": "2025-11-26T00:00:00+00:00"
+  "feed_updated_at": "2025-11-26T00:00:00+00:00",
+  "classification_input_hash": "6203c1a7f602aa7e900c4ded5af1d8ba5a277315a12bd987ea5ce49b1cd5b212"
 }

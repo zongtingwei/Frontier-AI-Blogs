@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Claude Code autonomously works through multi-step debugging workflows reading error traces, analyzing code across files, running diagnostic tests, and implementing fixes",
+    "productivity": "Turn debugging from detective work into systematic problem-solving. Analyze errors, trace root causes, and implement fixes faster."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/fix-software-bugs-faster-with-claude",
   "last_checked_at": "2026-11-13T05:06:35+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:35+00:00",
   "content_updated_at": "2026-11-13T05:06:35+00:00",
-  "path": "articles/anthropic/2025/459f1ec0b0e370be6f20"
+  "path": "articles/anthropic/2025/459f1ec0b0e370be6f20",
+  "classification_input_hash": "227fd8c52bd37ef8e81ef31fd361bddb8e396affb41728c0244302fcd34a74c9"
 }

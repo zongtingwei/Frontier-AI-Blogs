@@ -29,13 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ]
+    "llm": "what many people working inside and outside of AI don’t fully appreciate is how difficult it is to build robust and reliable model evaluations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-ai-systems",
   "last_checked_at": "2026-11-13T05:08:44+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:44+00:00",
   "content_updated_at": "2026-11-13T05:08:44+00:00",
-  "path": "articles/anthropic/2023/7c2cc3d7e8ae53dcce00"
+  "path": "articles/anthropic/2023/7c2cc3d7e8ae53dcce00",
+  "classification_input_hash": "df025d985ccd40a8b2672568bad898d7487908a050a17866d9584f72023f0fbf"
 }

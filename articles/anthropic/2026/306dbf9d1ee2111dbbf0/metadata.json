@@ -31,20 +31,12 @@
   "content_hash": "8d481e073b56a8a4793c6b34b5d54f01a03c26673101b4bc02fdd0bdb88b9295",
   "word_count": 2190,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "pretraining",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Gradient Routed Auxiliary Modules (GRAM), a method for isolating dangerous knowledge to specific modules within a language model"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/modular-pretraining",
   "last_checked_at": "2026-11-13T05:16:22+00:00",
   "last_error": null,
@@ -54,5 +46,6 @@
   "content_updated_at": "2026-11-13T05:05:41+00:00",
   "path": "articles/anthropic/2026/306dbf9d1ee2111dbbf0",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "251395ba66e57a19d4d782406d782efebbb754dd657afdf918931aff69c48f16"
 }

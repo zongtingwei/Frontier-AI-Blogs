@@ -26,20 +26,12 @@
   "content_hash": "2009df9d8527e9c8dcd498466abd417626bebf7187a55d5e70f9ab478acb11a4",
   "word_count": 1135,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "We expanded our training methods to help the model make thoughtful decisions about content, layout, visuals, and interaction."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-for-everyone",
   "last_checked_at": "2026-11-13T05:10:12+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:12+00:00",
   "content_updated_at": "2026-11-13T05:10:12+00:00",
   "path": "articles/openai/2026/a097ef0d441a7216b7cd",
-  "feed_published_at": "2026-10-07"
+  "feed_published_at": "2026-10-07",
+  "classification_input_hash": "931dfd2ab921958f2f6001e22ed98acb9e9a4565ee55441aa712273f1d2d5114"
 }

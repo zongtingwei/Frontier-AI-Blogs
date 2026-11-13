@@ -26,17 +26,12 @@
   "content_hash": "6fc12cbf572327330b4aa629cee71a7e73b2826a3df727fa03880aedeadff081",
   "word_count": 674,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "the US and UK institutes conducted their first joint evaluation of Claude 3.5 Sonnet, demonstrating how international organizations can advance the science of AI evaluation together"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/opening-our-tokyo-office",
   "last_checked_at": "2026-11-13T05:05:16+00:00",
   "last_error": null,
@@ -44,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:16+00:00",
   "content_updated_at": "2026-11-13T05:05:16+00:00",
-  "path": "articles/anthropic/2025/27a5c853589b704d00dc"
+  "path": "articles/anthropic/2025/27a5c853589b704d00dc",
+  "classification_input_hash": "3b09f90792f2d0b1c6255885a7419753c80f526c923437374504d350faf294a9"
 }

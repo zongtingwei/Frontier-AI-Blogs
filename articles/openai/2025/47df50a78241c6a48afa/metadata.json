@@ -25,15 +25,12 @@
   "content_hash": "6bc4bfc2feafb7853ff0de170641c250c42522c238ddfba876b223da107e923a",
   "word_count": 1392,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
+    "productivity": "We started with AI for simple tasks like copy refinement, then expanded into AI-assisted creative production, SEO, and real-time media optimization."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chime-vineet-mehra",
   "last_checked_at": "2026-11-13T05:06:40+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:40+00:00",
   "content_updated_at": "2026-11-13T05:06:40+00:00",
   "path": "articles/openai/2025/47df50a78241c6a48afa",
-  "feed_published_at": "2025-11-05"
+  "feed_published_at": "2025-11-05",
+  "classification_input_hash": "449ea28fb79843f61e6a72955f29587b42f9bcec0d8729597ec36a467604ada0"
 }

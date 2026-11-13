@@ -43,19 +43,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Models are now capable of handling complex, long-running tasks end to end and developers are now orchestrating multiple agents across projects",
+    "productivity": "we’ve been using Automations to handle the repetitive but important tasks, like daily issue triage, finding and summarizing CI failures"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-codex-app",
   "last_checked_at": "2026-11-13T05:04:32+00:00",
   "last_error": null,
@@ -64,5 +55,6 @@
   "first_archived_at": "2026-11-13T05:04:32+00:00",
   "content_updated_at": "2026-11-13T05:04:32+00:00",
   "path": "articles/openai/2026/15823ae5556ea01d28f4",
-  "feed_published_at": "2026-02-02"
+  "feed_published_at": "2026-02-02",
+  "classification_input_hash": "0c093880b1cbac9c8274741a97300f59b127cb8437770aa72417aa3f3cd38877"
 }

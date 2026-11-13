@@ -27,20 +27,12 @@
   "content_hash": "5bfb5a32bf04a65306bfd1b56aef4b704e1e982f65623bade3d7ec6b03db0d30",
   "word_count": 3692,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "by applying the same circuit tracing methodology to this prompt, we find that the model refuses this attempted jailbreak for different reasons"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/april-update/index.html",
   "last_checked_at": "2026-11-13T05:05:11+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:11+00:00",
   "content_updated_at": "2026-11-13T05:05:11+00:00",
   "path": "articles/anthropic/undated/2544b8253922180d1c88",
-  "feed_updated_at": "2025-04-29T00:00:00+00:00"
+  "feed_updated_at": "2025-04-29T00:00:00+00:00",
+  "classification_input_hash": "2602fc8c16a92f5129cc3b33e9903c34a483bce0a3c15d25901c2989d71ac6cf"
 }

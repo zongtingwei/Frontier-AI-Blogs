@@ -26,7 +26,7 @@
   "word_count": 561,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-acquires-tbpn",
   "last_checked_at": "2026-11-13T05:09:12+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:09:12+00:00",
   "content_updated_at": "2026-11-13T05:09:12+00:00",
   "path": "articles/openai/2026/86685a01860027dee20e",
-  "feed_published_at": "2026-04-02"
+  "feed_published_at": "2026-04-02",
+  "classification_input_hash": "e8c4e1b0dd4f0e8b292728601927098c3e5e27ee5ed169b7519df51af942a6ea"
 }

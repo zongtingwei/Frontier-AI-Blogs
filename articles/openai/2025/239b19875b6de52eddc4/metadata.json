@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "4410345aa227c9c2a5bfef0b60da1a86b576d15b55d249c35f55274af6563b2c",
   "word_count": 408,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-appoints-denise-dresser",
   "last_checked_at": "2026-11-13T05:05:06+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:05:06+00:00",
   "content_updated_at": "2026-11-13T05:05:06+00:00",
   "path": "articles/openai/2025/239b19875b6de52eddc4",
-  "feed_published_at": "2025-12-09"
+  "feed_published_at": "2025-12-09",
+  "classification_input_hash": "5e452cabbd1b6916deebe4f417ed4bc818d5c35f8deb5577990386db13c22077"
 }

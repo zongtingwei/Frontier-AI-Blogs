@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "36782a9459e5438e275fe038f0e3c8fe1f5a6e30bcb4a22a9a05ad75cbf1c535",
   "word_count": 251,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Workspaces are unique environments that enable you to organize resources, streamline access controls, and set custom spend and rate limits"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/workspaces",
   "last_checked_at": "2026-11-13T05:09:27+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:27+00:00",
   "content_updated_at": "2026-11-13T05:09:27+00:00",
-  "path": "articles/anthropic/2024/8d5ceec6e82caf9061ac"
+  "path": "articles/anthropic/2024/8d5ceec6e82caf9061ac",
+  "classification_input_hash": "9fa079d33e128daccba6fb4a0ac0e95d57f1c9003219594f984f4c54e615963e"
 }

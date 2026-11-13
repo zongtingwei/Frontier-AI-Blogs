@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Claude Code builds an artifact using the full context of your session, including your codebase, your connectors, and the conversation itself.",
+    "productivity": "including PR walkthroughs, system explainers, dashboards, and release checklists"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/artifacts-in-claude-code",
   "last_checked_at": "2026-11-13T05:09:46+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:46+00:00",
   "content_updated_at": "2026-11-13T05:09:46+00:00",
-  "path": "articles/anthropic/2026/95c2a6227805c802619b"
+  "path": "articles/anthropic/2026/95c2a6227805c802619b",
+  "classification_input_hash": "8d168fb3f30f6ccca6ed92a3242e9dedd4bf6502c8c5140b44133b2ca4d9f0da"
 }

@@ -32,20 +32,12 @@
   "content_hash": "61e393eee0d12d528468ab94bd86fd51662b7b3cf3170c10619bd1cecbb84c40",
   "word_count": 2618,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "post-training",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "unsupervised elicitation and easy-to-hard generalization techniques, which aim to steer models on tasks which are beyond human supervision"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/challenges-hopes",
   "last_checked_at": "2026-11-13T05:16:28+00:00",
   "last_error": null,
@@ -55,5 +47,6 @@
   "content_updated_at": "2026-11-13T05:08:34+00:00",
   "path": "articles/anthropic/2026/770888ccbd426c4863cf",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dfa67169fe36b1a399cb0d8dc41c0ea86e5303ed9d270a0c605a754e7d081588"
 }

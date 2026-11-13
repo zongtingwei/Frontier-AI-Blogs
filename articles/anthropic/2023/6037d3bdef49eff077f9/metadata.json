@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ]
+    "llm": "In a transformer language model, we decompose a layer with 512 neurons into more than 4000 features"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
   "last_checked_at": "2026-11-13T05:07:40+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:40+00:00",
   "content_updated_at": "2026-11-13T05:07:40+00:00",
-  "path": "articles/anthropic/2023/6037d3bdef49eff077f9"
+  "path": "articles/anthropic/2023/6037d3bdef49eff077f9",
+  "classification_input_hash": "8ee4f4c65e237f3737b5298aab765d310f6e56fc35f98417e8e4792c47de0f9d"
 }

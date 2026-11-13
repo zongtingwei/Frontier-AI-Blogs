@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Testing found that on Terminal-Bench 2.1, GPT‑5.6 Terra completed successful tasks in Kiro at roughly 82% cost reduction.",
+    "productivity": "Complete complex, multi-step coding tasks with greater consistency."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6-in-kiro",
   "last_checked_at": "2026-11-13T05:10:37+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:37+00:00",
   "content_updated_at": "2026-11-13T05:10:37+00:00",
   "path": "articles/openai/2026/abd52c9f1dde403ea312",
-  "feed_published_at": "2026-08-24"
+  "feed_published_at": "2026-08-24",
+  "classification_input_hash": "199fa1152b09c64935160e966d09ed84b13906b2da44cf1d3a667b56f8a09fcd"
 }

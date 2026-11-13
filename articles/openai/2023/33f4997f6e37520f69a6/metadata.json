@@ -25,15 +25,12 @@
   "content_hash": "59c99361a2263e60aec972bfea46fb87c5cb057f9a4c743f2c0b545775babd3b",
   "word_count": 358,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "Azure’s unique architecture design has been crucial in delivering best-in-class performance and scale for our AI training and inference workloads."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-and-microsoft-extend-partnership",
   "last_checked_at": "2026-11-13T05:05:51+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:51+00:00",
   "content_updated_at": "2026-11-13T05:05:51+00:00",
   "path": "articles/openai/2023/33f4997f6e37520f69a6",
-  "feed_published_at": "2023-01-23"
+  "feed_published_at": "2023-01-23",
+  "classification_input_hash": "b16cf7b6635f93096a2bfb0bcb1becb7dd6d39e9807698d87b83ed2ce6350631"
 }

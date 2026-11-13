@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "ba91c8de9a9a174d137db27d07bdb207d630bb6520e9a11b7c0803bd46c5e01d",
   "word_count": 332,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude can create custom charts, diagrams and other visualizations in-line in its responses—and then tweak and modify its creations as the conversation develops."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-builds-visuals",
   "last_checked_at": "2026-11-13T05:07:00+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:00+00:00",
   "content_updated_at": "2026-11-13T05:07:00+00:00",
-  "path": "articles/anthropic/2026/515c737a11c1b66472f8"
+  "path": "articles/anthropic/2026/515c737a11c1b66472f8",
+  "classification_input_hash": "ac25d7326149841b7115dd4b9e534770a1ca98a9670c91705db3aad5bbac6061"
 }

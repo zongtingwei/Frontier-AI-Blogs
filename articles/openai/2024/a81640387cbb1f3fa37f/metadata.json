@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "d09889fa825047b87839cd8bd33bbc55b5ffa85a05e835fdd9dbe87ff545a714",
   "word_count": 501,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We banned a set of ChatGPT accounts that originated in Rwanda and generated partisan tweets ahead of the country’s elections."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-rwandan-election-content",
   "last_checked_at": "2026-11-13T05:10:26+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:26+00:00",
   "content_updated_at": "2026-11-13T05:10:26+00:00",
   "path": "articles/openai/2024/a81640387cbb1f3fa37f",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "3df6bab36647dc1a9cfc3e2fd780fe4c6ccd79b57aff3b0f363a107d96ededd5"
 }

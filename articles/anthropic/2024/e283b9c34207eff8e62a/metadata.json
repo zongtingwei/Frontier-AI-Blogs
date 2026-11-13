@@ -33,17 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "It provides a universal, open standard for connecting AI systems with data sources",
+    "productivity": "enabling AI agents to better retrieve relevant information to further understand the context around a coding task"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/model-context-protocol",
   "last_checked_at": "2026-11-13T05:12:43+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:43+00:00",
   "content_updated_at": "2026-11-13T05:12:43+00:00",
-  "path": "articles/anthropic/2024/e283b9c34207eff8e62a"
+  "path": "articles/anthropic/2024/e283b9c34207eff8e62a",
+  "classification_input_hash": "e63f5aefe9d9954a663196cdb22703f3e025858f3f17f65876c8fcca7e67d104"
 }

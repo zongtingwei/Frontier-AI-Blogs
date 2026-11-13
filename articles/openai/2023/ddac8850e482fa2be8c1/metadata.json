@@ -26,15 +26,14 @@
   "content_hash": "265b0a1f7d7aba8f3800d125502be6a7f3ca31569b7134bf2d77d163b65dd943",
   "word_count": 842,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "pretraining"
-    ]
+    "llm": "Our classifier is a language model fine-tuned on a dataset of pairs of human-written text and AI-written text on the same topic.",
+    "productivity": "We are engaging with educators in the United States to learn what they are seeing in their classrooms"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
   "last_checked_at": "2026-11-13T05:12:31+00:00",
   "last_error": null,
@@ -43,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:12:31+00:00",
   "content_updated_at": "2026-11-13T05:12:31+00:00",
   "path": "articles/openai/2023/ddac8850e482fa2be8c1",
-  "feed_published_at": "2023-01-31"
+  "feed_published_at": "2023-01-31",
+  "classification_input_hash": "b4b789a1d122b2f6806a466f2b62035c343f21e1ec8d24bdaf2bcf9ef3ea67fe"
 }

@@ -31,12 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training"
-    ]
+    "llm": "safe-completion is a new safety-training approach to maximize model helpfulness within safety constraints"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-safe-completions",
   "last_checked_at": "2026-11-13T05:10:41+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:41+00:00",
   "content_updated_at": "2026-11-13T05:10:41+00:00",
   "path": "articles/openai/2025/aec54e92a7f337565410",
-  "feed_published_at": "2025-08-07"
+  "feed_published_at": "2025-08-07",
+  "classification_input_hash": "e6731582b40e9f5863851be055f2bb63d9fa1eda02f682226c827ea310aa43ff"
 }

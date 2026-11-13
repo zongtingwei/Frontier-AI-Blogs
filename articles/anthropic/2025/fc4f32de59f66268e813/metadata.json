@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "5d884f63e3752a15fc7eabdb5d171504fb8e7193aded6f5641a4de6cc12e2828",
   "word_count": 492,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we're challenging researchers to find universal jailbreaks in safety classifiers that we haven't yet deployed publicly"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/testing-our-safety-defenses-with-a-new-bug-bounty-program",
   "last_checked_at": "2026-11-13T05:13:45+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:45+00:00",
   "content_updated_at": "2026-11-13T05:13:45+00:00",
-  "path": "articles/anthropic/2025/fc4f32de59f66268e813"
+  "path": "articles/anthropic/2025/fc4f32de59f66268e813",
+  "classification_input_hash": "89c6dcdf13134f4693273256129cadcd622d4cd89ec740027954365efe942b23"
 }

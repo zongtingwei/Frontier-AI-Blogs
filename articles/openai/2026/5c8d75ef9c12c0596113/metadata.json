@@ -26,18 +26,12 @@
   "content_hash": "eeddd08a547f852ec9439f513edc49e6afe63257dd1c74ac6fb7cdc91c2a17b4",
   "word_count": 858,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "access to ChatGPT and training in causal reasoning improved student work in complementary ways"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
   "last_checked_at": "2026-11-13T05:07:33+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:33+00:00",
   "content_updated_at": "2026-11-13T05:07:33+00:00",
   "path": "articles/openai/2026/5c8d75ef9c12c0596113",
-  "feed_published_at": "2026-08-27"
+  "feed_published_at": "2026-08-27",
+  "classification_input_hash": "876067ece63c34b0faa2440a0dbaaa2c8b9e6ede8acf7c966d9527dbc343db26"
 }

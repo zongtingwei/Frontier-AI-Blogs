@@ -21,22 +21,12 @@
   "content_hash": "9d513bae8456e989d3a032e8c58c1beec3b35209f71adc21d413ef1c89991768",
   "word_count": 814,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "projects that previously required three-person teams working two months are now completed by business users in 1-2 hours."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/spring-new",
   "last_checked_at": "2026-11-13T05:12:37+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:37+00:00",
   "content_updated_at": "2026-11-13T05:12:37+00:00",
-  "path": "articles/anthropic/undated/e0024d83d44e6d437758"
+  "path": "articles/anthropic/undated/e0024d83d44e6d437758",
+  "classification_input_hash": "7c1118dfbaf045d88f92c5fef750924cfdf8b461ad093254dceaadfb9b1c3001"
 }

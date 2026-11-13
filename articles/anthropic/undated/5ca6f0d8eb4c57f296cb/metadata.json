@@ -21,18 +21,12 @@
   "content_hash": "9218f8f3b981afeec942dbc241314f6a9fdaba13e6a85b8dbc7b370b94217623",
   "word_count": 1092,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "streamlining lesson planning, providing personalized student feedback, and creating engaging content for students"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/magicschool",
   "last_checked_at": "2026-11-13T05:07:31+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:31+00:00",
   "content_updated_at": "2026-11-13T05:07:31+00:00",
-  "path": "articles/anthropic/undated/5ca6f0d8eb4c57f296cb"
+  "path": "articles/anthropic/undated/5ca6f0d8eb4c57f296cb",
+  "classification_input_hash": "657eccca7ba434030cc965397f772e90e5e304a7cdbd776c8163d246cbd1693c"
 }

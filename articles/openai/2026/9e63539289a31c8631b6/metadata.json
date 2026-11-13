@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "OpenAI models like GPT‑6 Astra and GPT‑6 Sol power the platform’s AI, with tasks routing to different models based on the reasoning required and cost",
+    "productivity": "On average, it takes us 3 to 6 weeks to build one connector. With Codex, we were able to build it within 4 days"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
   "last_checked_at": "2026-11-13T05:10:05+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:05+00:00",
   "content_updated_at": "2026-11-13T05:10:05+00:00",
   "path": "articles/openai/2026/9e63539289a31c8631b6",
-  "feed_published_at": "2026-10-16"
+  "feed_published_at": "2026-10-16",
+  "classification_input_hash": "56213c9c73ab9b6c2ba401ab4b3d1b71fbcac11745644e43b887426219d2b509"
 }

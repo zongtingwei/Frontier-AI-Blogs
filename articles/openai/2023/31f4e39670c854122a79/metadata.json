@@ -27,22 +27,12 @@
   "content_hash": "222160685a06bbb82feafcdc211c9bc2ea5862ea5fdf39f7c41556aefc578873",
   "word_count": 1173,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "investigate how large language models might be misused for disinformation purposes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/forecasting-misuse",
   "last_checked_at": "2026-11-13T05:05:45+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:45+00:00",
   "content_updated_at": "2026-11-13T05:05:45+00:00",
   "path": "articles/openai/2023/31f4e39670c854122a79",
-  "feed_published_at": "2023-01-11"
+  "feed_published_at": "2023-01-11",
+  "classification_input_hash": "64fe699a53f8b42d064643fcb5722eeb047ef5902668cb19d2bbeaa050c78d59"
 }

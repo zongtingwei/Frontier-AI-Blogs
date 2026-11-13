@@ -28,16 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "each skill comes with a name and description that are loaded into the model’s context so it knows when to use them",
+    "productivity": "skills, `AGENTS.md`, and your task prompts are all shaping how the model gets work done"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
   "last_checked_at": "2026-11-13T05:19:50+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:12:20+00:00",
   "path": "articles/openai/2026/dae8a87d79470879817e",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c6b83d83e36452816cfc422fd0bed6e1ba9f17a430c7c264537dc090fe28119c"
 }

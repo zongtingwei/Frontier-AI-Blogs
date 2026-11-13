@@ -25,15 +25,14 @@
   "content_hash": "f7a332646b3a1be1563bd3714a0da930d4e5966513a543cb45bfe591e432cca1",
   "word_count": 296,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ]
+    "llm": "Sol helps analyze changes as developers work. In Deep Scan, it supports broader investigation across repositories, including dependencies and how components interact",
+    "productivity": "These findings feed into the pull-request workflows developers already use to review and improve their code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
   "last_checked_at": "2026-11-13T05:08:50+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:50+00:00",
   "content_updated_at": "2026-11-13T05:08:50+00:00",
   "path": "articles/openai/2026/7d972df501d01ba1f64a",
-  "feed_published_at": "2026-10-26"
+  "feed_published_at": "2026-10-26",
+  "classification_input_hash": "26cad3cbbaaea764f1992702d848fcc7334f04eb00db92286bc6f6cfd73f2799"
 }

@@ -26,15 +26,12 @@
   "content_hash": "5b4e2bce8aff8971ffae5a17c499f87d0358a2d71abf25d6831e1ddc943735e9",
   "word_count": 307,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "Claude 3 Haiku and Claude 3 Sonnet are now generally available on Google Cloud’s Vertex AI platform. Enterprises can use our state-of-the-art models that optimize intelligence, speed, and cost"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/google-vertex-general-availability",
   "last_checked_at": "2026-11-13T05:04:31+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:31+00:00",
   "content_updated_at": "2026-11-13T05:04:31+00:00",
-  "path": "articles/anthropic/2024/157eb4b7fa60eb238382"
+  "path": "articles/anthropic/2024/157eb4b7fa60eb238382",
+  "classification_input_hash": "ba1cb9862bfe7ec15928ae1a35545b8df3f297c774e17097879d047e91c39794"
 }

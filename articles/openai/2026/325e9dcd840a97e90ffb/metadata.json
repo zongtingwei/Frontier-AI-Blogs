@@ -25,14 +25,14 @@
   "content_hash": "efac176d6023e0da0ae449612142fd2d6d77983c53c80f5239b7e4b1876ba8e3",
   "word_count": 440,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "The team also saw improvements in spatial reasoning, recreating reference images, responsive UI inside Unity, and game feel.",
+    "productivity": "It connects directly to engines such as Unity and Godot so AI models can edit scenes, play and test games, validate changes, and work in parallel"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/playco-game-prototyping-with-astra",
   "last_checked_at": "2026-11-13T05:05:45+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:45+00:00",
   "content_updated_at": "2026-11-13T05:05:45+00:00",
   "path": "articles/openai/2026/325e9dcd840a97e90ffb",
-  "feed_published_at": "2026-09-03"
+  "feed_published_at": "2026-09-03",
+  "classification_input_hash": "93c5f3f86bd9a514e60fcb81b71a84e4178f2361c314ec5d75e685522fb6d1be"
 }

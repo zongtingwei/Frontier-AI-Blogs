@@ -26,14 +26,12 @@
   "content_hash": "8c67b5665b7c5390068c43e61fd33c5c8811964a7d2d2b3f03988725da3dbd57",
   "word_count": 912,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "The framework is grounded in science-driven measures, iterative deployment, and continuous tracking across four key areas"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openai-at-the-paris-ai-action-summit",
   "last_checked_at": "2026-11-13T05:19:27+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:08:46+00:00",
   "path": "articles/openai/2025/7c4d18eb3d7bbc1078e5",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b1618dababd4459b3bde0d8280d129f19a1a8a05b01bb5e9222828bfa5aee30a"
 }

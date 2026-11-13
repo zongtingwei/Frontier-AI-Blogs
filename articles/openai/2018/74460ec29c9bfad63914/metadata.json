@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "755cf35ed230105ca88179203351a5195092dcbdda2f90e37b11efafe959629d",
   "word_count": 708,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a ‘student’ neural network is given randomly selected input examples of concepts and is trained from those examples using traditional supervised learning methods to guess the correct concept labels"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/interpretable-machine-learning-through-teaching",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
   "path": "articles/openai/2018/74460ec29c9bfad63914",
-  "feed_published_at": "2018-02-15"
+  "feed_published_at": "2018-02-15",
+  "classification_input_hash": "4f9104fcfefa043842ba0e2464d6629ac3e5ebbd4a00b78dda1b352b0cd2b343"
 }

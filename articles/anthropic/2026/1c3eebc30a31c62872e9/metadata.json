@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Conductor uses the Claude Agent SDK as a general-purpose harness to gather context, use tools, write and run code, and adapt based on the results.",
+    "productivity": "Conductor is measured on how well it builds agents. To that end, Cresta runs Conductor through a set of build tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
   "last_checked_at": "2026-11-13T05:04:49+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:49+00:00",
   "content_updated_at": "2026-11-13T05:04:49+00:00",
-  "path": "articles/anthropic/2026/1c3eebc30a31c62872e9"
+  "path": "articles/anthropic/2026/1c3eebc30a31c62872e9",
+  "classification_input_hash": "4620dce584bc3ed7e48e884efe9aa2d21956d35886eac646790a56b20f8eb540"
 }

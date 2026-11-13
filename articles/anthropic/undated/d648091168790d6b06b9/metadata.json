@@ -21,20 +21,12 @@
   "content_hash": "c45a6c892291b7d14de36c3ba5dc1a0690e958fa0d383e84422057e9598a5467",
   "word_count": 1457,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "Our development lifecycle is now spec-driven rather than waterfall, and that shift has come directly from how our engineers work with Claude day to day."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/quantium-qa",
   "last_checked_at": "2026-11-13T05:12:13+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:13+00:00",
   "content_updated_at": "2026-11-13T05:12:13+00:00",
-  "path": "articles/anthropic/undated/d648091168790d6b06b9"
+  "path": "articles/anthropic/undated/d648091168790d6b06b9",
+  "classification_input_hash": "c0a95f534f205736fdd6f2aeb72900a73c69c8493b5a018b3d7722cd8585e195"
 }

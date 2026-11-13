@@ -39,15 +39,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Claude found bottlenecks, built benchmarks, shipped improvements, and watched every deploy. We steered by setting goals, making tradeoffs, and approving every change.",
+    "productivity": "we made the core user experience of claude.ai and the Claude desktop app about 3x faster in a two-week sprint"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/how-we-made-claude-ai-faster",
   "last_checked_at": "2026-11-13T05:05:27+00:00",
   "last_error": null,
@@ -55,5 +50,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:27+00:00",
   "content_updated_at": "2026-11-13T05:05:27+00:00",
-  "path": "articles/anthropic/2026/2bccfcbede8845ca6d35"
+  "path": "articles/anthropic/2026/2bccfcbede8845ca6d35",
+  "classification_input_hash": "905863d5914d7f587740e40077046021c24105800a67166122561eb54abe4fa6"
 }

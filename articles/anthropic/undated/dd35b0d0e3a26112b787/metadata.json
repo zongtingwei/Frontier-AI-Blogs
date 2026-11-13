@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "ca95c6bab98f57dbefd7f4ba3e5769e3f2927fb4ea70ea86509560d6bcb77171",
   "word_count": 86,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "an application for every digital step of life science, built to run next to the scientist's data",
+    "productivity": "goes deep on deploying Claude Science inside a research organization, with customer examples, a rollout roadmap"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/claude-science-product-guide",
   "last_checked_at": "2026-11-13T05:12:26+00:00",
   "last_error": null,
@@ -32,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:26+00:00",
   "content_updated_at": "2026-11-13T05:12:26+00:00",
-  "path": "articles/anthropic/undated/dd35b0d0e3a26112b787"
+  "path": "articles/anthropic/undated/dd35b0d0e3a26112b787",
+  "classification_input_hash": "11b2ad2c6ba8a160498d9be150ce312fae1f5a684a31ed2a8ec0212c6a31b0b8"
 }

@@ -294,13 +294,16 @@ def fetch_article(record, client, topics):
             data['date_source'] = rec.get('date_source') if data['published_at'] else None
         content_hash = hashlib.sha256(body.encode()).hexdigest()
         event = 'new' if not rec.get('content_hash') else ('updated' if rec['content_hash'] != content_hash else 'unchanged')
-        tags, evidence = classify(data['title'], data['description'], body, topics)
-        rec.update(data, content_hash=content_hash, word_count=len(body.split()), tags=tags,
+        rec.update(data, content_hash=content_hash, word_count=len(body.split()),
                    extractor_version=2,
                    content_quality='reference_page' if reference_page else ('short_page' if len(body.split()) < 150 else 'extracted'),
-                   tag_evidence=evidence, classification_method='keyword_rules_v1', status='archived',
+                   status='archived',
                    final_url=canonical(r.url), last_checked_at=now(), last_error=None,
                    etag=r.headers.get('ETag'), http_last_modified=r.headers.get('Last-Modified'))
+        from archive.classification import METHOD, signature
+        if rec.get('classification_method') != METHOD or rec.get('classification_input_hash') != signature(rec):
+            rec.update(tags=[], tag_evidence={}, classification_method='pending_semantic_review')
+            rec.pop('classification_input_hash', None)
         rec.setdefault('first_archived_at', now())
         if event != 'unchanged':
             rec['content_updated_at'] = now()

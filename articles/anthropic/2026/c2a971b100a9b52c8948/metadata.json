@@ -26,21 +26,12 @@
   "content_hash": "960f731587430694e06d2b98ccc69021df3a63a2e3c59e799c8a038aae51d65f",
   "word_count": 1450,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "To evaluate these capabilities, we develop a suite of three conceptual reasoning benchmarks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/conceptual-reasoning-index",
   "last_checked_at": "2026-11-13T05:16:40+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:11:27+00:00",
   "path": "articles/anthropic/2026/c2a971b100a9b52c8948",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "777eb28cdd5158ac829ec1a3a25a65ff19711163b4b876701b66f64877da9281"
 }

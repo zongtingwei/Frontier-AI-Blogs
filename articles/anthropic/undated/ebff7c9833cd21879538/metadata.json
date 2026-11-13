@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "excel",
-      "enterprise"
-    ]
+    "llm": "Claude is uniquely skilled at understanding and following intricate, multi-step processes with high accuracy",
+    "productivity": "Rather than giving instructions for a refund, the agent checks your eligibility, processes the refund through the payment system"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/decagon",
   "last_checked_at": "2026-11-13T05:13:09+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:09+00:00",
   "content_updated_at": "2026-11-13T05:13:09+00:00",
-  "path": "articles/anthropic/undated/ebff7c9833cd21879538"
+  "path": "articles/anthropic/undated/ebff7c9833cd21879538",
+  "classification_input_hash": "bdefe5d2ee5a320872fef5c8989622d4c2b588ac884b6ed48033b0bde36c15aa"
 }

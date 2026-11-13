@@ -21,19 +21,12 @@
   "content_hash": "7ca1a6f4d81f85b1a3899d0c2ce4667bb3d9c694db863611be5b9e154a30bece",
   "word_count": 1286,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Conversational expense submission: Their new spender experience makes expense management nearly invisible to employees."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/brex",
   "last_checked_at": "2026-11-13T05:06:38+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:38+00:00",
   "content_updated_at": "2026-11-13T05:06:38+00:00",
-  "path": "articles/anthropic/undated/4651356deb61652d87ff"
+  "path": "articles/anthropic/undated/4651356deb61652d87ff",
+  "classification_input_hash": "415e87823bfece1c022fcbffb1b7b032c8b9f7d2d4efdd44eca329186ad24823"
 }

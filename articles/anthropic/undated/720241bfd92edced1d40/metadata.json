@@ -21,15 +21,14 @@
   "content_hash": "0122b3a1844e583a59fa7d80a619674ac06ebc7499e0de0202e72a8a38a9dab9",
   "word_count": 908,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ]
+    "llm": "While other large language models could engage in general conversations, they lacked Claude’s nuanced understanding of Latin American cultures, dialects, and commerce norms.",
+    "productivity": "Integrating Claude into our platform was quick, required minimal prompt engineering and had high-quality outputs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/zapia",
   "last_checked_at": "2026-11-13T05:08:23+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
   "content_updated_at": "2026-11-13T05:08:23+00:00",
-  "path": "articles/anthropic/undated/720241bfd92edced1d40"
+  "path": "articles/anthropic/undated/720241bfd92edced1d40",
+  "classification_input_hash": "6758104f6556b56e846f8708b019093ad1a70edabfd6a78826b9f835d99105e5"
 }

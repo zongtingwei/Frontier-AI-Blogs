@@ -28,12 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning"
-    ]
+    "llm": "human testers give GPT‑4 a prompt, and four possible completions are generated. Testers then select the best answer from the four responses and edit it to create an ideal completion."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/government-of-iceland",
   "last_checked_at": "2026-11-13T05:12:56+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:56+00:00",
   "content_updated_at": "2026-11-13T05:12:56+00:00",
   "path": "articles/openai/2023/e65ca58f6b4be3a5f87a",
-  "feed_published_at": "2023-03-14"
+  "feed_published_at": "2023-03-14",
+  "classification_input_hash": "c45ef62945842fd81234c11558bbf07765767d90f21d499a64b0dea24261cb48"
 }

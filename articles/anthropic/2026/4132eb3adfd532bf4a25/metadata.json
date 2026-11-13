@@ -26,18 +26,14 @@
   "content_hash": "d27c6cdca6bff763a5bdb83988643cb401c4eaa6fe29ddf331a15749812c93cb",
   "word_count": 417,
   "tags": [
-    "llm",
-    "productivity"
+    "productivity",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "2,000 Claude Pro licenses for educators across Rwanda, AI literacy training for public servants",
+    "life-sciences": "its plan to eliminate cervical cancer and its ongoing eﬀorts to reduce malaria and maternal mortality"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-rwanda-mou",
   "last_checked_at": "2026-11-13T05:06:23+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:23+00:00",
   "content_updated_at": "2026-11-13T05:06:23+00:00",
-  "path": "articles/anthropic/2026/4132eb3adfd532bf4a25"
+  "path": "articles/anthropic/2026/4132eb3adfd532bf4a25",
+  "classification_input_hash": "976f5a251302e1c8be8d6cc5823bea2d6aaeac5063bede7a3d99aa452c175d15"
 }

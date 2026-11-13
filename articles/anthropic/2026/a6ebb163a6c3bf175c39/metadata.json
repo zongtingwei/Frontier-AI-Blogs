@@ -37,24 +37,13 @@
   "word_count": 4007,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "We evaluate the composition of tasks, human-AI collaboration, and success rates.",
+    "productivity": "On coding tasks, every major occupation succeeds––accomplishes what the person set out to do, with verifiable evidence like passing tests or committed work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-expertise",
   "last_checked_at": "2026-11-13T05:10:24+00:00",
   "last_error": null,
@@ -62,5 +51,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:24+00:00",
   "content_updated_at": "2026-11-13T05:10:24+00:00",
-  "path": "articles/anthropic/2026/a6ebb163a6c3bf175c39"
+  "path": "articles/anthropic/2026/a6ebb163a6c3bf175c39",
+  "classification_input_hash": "fc8f112fd45b48b9b46417019c6bb33169fe5c207b795c3fcd030ba84f249bc8"
 }

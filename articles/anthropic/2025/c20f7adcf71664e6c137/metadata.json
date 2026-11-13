@@ -27,15 +27,9 @@
   "language": "en",
   "content_hash": "d7723916c4025e431f1a7995d12bf715d3fae0d1d29c0f56cf16a498b8cf2377",
   "word_count": 606,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/paris-ai-summit",
   "last_checked_at": "2026-11-13T05:11:26+00:00",
   "last_error": null,
@@ -43,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:26+00:00",
   "content_updated_at": "2026-11-13T05:11:26+00:00",
-  "path": "articles/anthropic/2025/c20f7adcf71664e6c137"
+  "path": "articles/anthropic/2025/c20f7adcf71664e6c137",
+  "classification_input_hash": "bc1f9273383ff9bc4f2db9b7710244b9f186fdd89095949b919ed8729036ec9b"
 }

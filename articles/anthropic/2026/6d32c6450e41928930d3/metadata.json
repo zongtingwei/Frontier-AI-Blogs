@@ -27,27 +27,13 @@
   "word_count": 3448,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "llm": "The current Claude lineup has four generally available models: Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2.",
+    "productivity": "Move further down to Haiku 5.5 for the simplest high-volume work, such as classification, routing, and extraction."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
   "last_checked_at": "2026-11-13T05:08:14+00:00",
   "last_error": null,
@@ -55,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
   "content_updated_at": "2026-11-13T05:08:14+00:00",
-  "path": "articles/anthropic/2026/6d32c6450e41928930d3"
+  "path": "articles/anthropic/2026/6d32c6450e41928930d3",
+  "classification_input_hash": "6b8120aa96ee2e69cf9d075940a6ba235709a6fd4509f52eeb8554ffd0ae9279"
 }

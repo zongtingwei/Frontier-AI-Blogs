@@ -25,15 +25,14 @@
   "content_hash": "57716b5900799562237fe1c16e976d1bb6b8ff9dc12918290cc7167f80a6a41e",
   "word_count": 1103,
   "tags": [
+    "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "protein",
-      "medicine"
-    ]
+    "llm": "He uploaded the results into the model and asked it to analyze the data.",
+    "life-sciences": "how does glucose affect the way T cells develop and specialize? T cells are immune cells that help the body fight viruses, kill cancerous cells"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-immunology-mystery",
   "last_checked_at": "2026-11-13T05:03:57+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:03:57+00:00",
   "content_updated_at": "2026-11-13T05:03:57+00:00",
   "path": "articles/openai/2026/072c0c3973379946c848",
-  "feed_published_at": "2026-06-23"
+  "feed_published_at": "2026-06-23",
+  "classification_input_hash": "2ff49ed2bc2ea470bd2bc3cc31d8354fe37ac1852131f85cdfd5ebf38a2a387d"
 }

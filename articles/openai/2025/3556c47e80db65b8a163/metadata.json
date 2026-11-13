@@ -25,19 +25,12 @@
   "content_hash": "498a22dc6f057d6c99ecf5678c40dd21b0f7021e8ed5902ba906f94259496e8c",
   "word_count": 1570,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "presentation"
-    ]
+    "llm": "Our computer use model expects a single image of the screen as input. But some UI elements, like `<select>` dropdowns, render outside the tab’s bounds in separate windows."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-chatgpt-atlas",
   "last_checked_at": "2026-11-13T05:05:57+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:57+00:00",
   "content_updated_at": "2026-11-13T05:05:57+00:00",
   "path": "articles/openai/2025/3556c47e80db65b8a163",
-  "feed_published_at": "2025-10-30"
+  "feed_published_at": "2025-10-30",
+  "classification_input_hash": "62980bb71411bdfff5069116f037822af25523be12be792592023ab6b5a43d3a"
 }

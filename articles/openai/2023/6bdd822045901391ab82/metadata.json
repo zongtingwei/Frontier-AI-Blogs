@@ -26,7 +26,7 @@
   "word_count": 322,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-london",
   "last_checked_at": "2026-11-13T05:08:11+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:11+00:00",
   "content_updated_at": "2026-11-13T05:08:11+00:00",
   "path": "articles/openai/2023/6bdd822045901391ab82",
-  "feed_published_at": "2023-06-28"
+  "feed_published_at": "2023-06-28",
+  "classification_input_hash": "b0858a80da772e5fdf6ae3b39fef6b796ec7013c93ad46f3690e9cb1d8729382"
 }

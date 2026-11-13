@@ -30,21 +30,12 @@
   "content_hash": "22a03fe166a8e51f68780e55bdc744eb60e5e570fa9ca8a119d14e106f779ef1",
   "word_count": 1575,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "The monitor logs and analyzes the agents’ chains of thought and actions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
   "last_checked_at": "2026-11-13T05:10:57+00:00",
   "last_error": null,
@@ -53,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:10:57+00:00",
   "content_updated_at": "2026-11-13T05:10:57+00:00",
   "path": "articles/openai/2026/b4b340379768876cac65",
-  "feed_published_at": "2026-03-19"
+  "feed_published_at": "2026-03-19",
+  "classification_input_hash": "f78246dd265ff66c9e77d7d835ee187859c452e34e97ddbc0145f48d1b283e93"
 }

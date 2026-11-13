@@ -28,13 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "multimodal"
-    ]
+    "llm": "Mechanistic interpretability starts by studying the \"microscopic\" scale of neural networks: features, parameters, circuits."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
   "last_checked_at": "2026-11-13T05:05:55+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:55+00:00",
   "content_updated_at": "2026-11-13T05:05:55+00:00",
   "path": "articles/anthropic/undated/354a4b2d32fc245ec26b",
-  "feed_updated_at": "2023-05-24T00:00:00+00:00"
+  "feed_updated_at": "2023-05-24T00:00:00+00:00",
+  "classification_input_hash": "67dfa0320219b08bdf58d2214148270de4c39dce4559178733d7d2d4c4417753"
 }

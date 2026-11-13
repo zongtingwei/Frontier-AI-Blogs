@@ -31,16 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "With the JetBrains MCP, Codex can ask the IDE for extra context",
+    "productivity": "Codex gets rapid, precise feedback on whether its changes actually work, reducing the number of feedback cycles."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
   "last_checked_at": "2026-11-13T05:19:45+00:00",
   "last_error": null,
@@ -50,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:09:10+00:00",
   "path": "articles/openai/2026/85f8010b21cce0026ef9",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d042f4e959f0785e7557011161033bfb23c42b7a5d6a84de3c0bb7e819a534c8"
 }

@@ -22,21 +22,15 @@
   "word_count": 1156,
   "tags": [
     "llm",
+    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "two-phase extraction pipeline. In the first phase, Claude Haiku 3.5 and Sonnet 4 extracted relevant information from medical documentation",
+    "life-sciences": "Extracting these answers is called clinical data abstraction, and it is painstaking work. Trained abstractors spend, on average, one hour per case",
+    "productivity": "Annual time savings reached between 3,667 and 6,050 hours, with Inter-rater Reliability consistently at 99%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/carta-healthcare",
   "last_checked_at": "2026-11-13T05:04:17+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:17+00:00",
   "content_updated_at": "2026-11-13T05:04:17+00:00",
-  "path": "articles/anthropic/undated/0f2e374c9d10a36cf931"
+  "path": "articles/anthropic/undated/0f2e374c9d10a36cf931",
+  "classification_input_hash": "a694c7acb554378fa894642613beb53c401e2bcbe5e331609b162d9e1913a627"
 }

@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Our bank-grade compliant tools are built and certified using Claude models, passing some of the most challenging model governance evaluations in the industry",
+    "productivity": "compliance analysts at every institution spend hours conducting open-source research on businesses and individuals"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/parcha",
   "last_checked_at": "2026-11-13T05:04:54+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:54+00:00",
   "content_updated_at": "2026-11-13T05:04:54+00:00",
-  "path": "articles/anthropic/undated/1e7731daa375fb73b48b"
+  "path": "articles/anthropic/undated/1e7731daa375fb73b48b",
+  "classification_input_hash": "32f8ea447d57265b18edee8c1b00d2892671562872bafa15408ba15c5acc45f3"
 }

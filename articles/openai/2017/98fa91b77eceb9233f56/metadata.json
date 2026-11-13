@@ -27,20 +27,9 @@
   "language": "en-US",
   "content_hash": "d6fd054a7614444658009f1649b0f1dcdd48871ec2f9a3474855be541d976c50",
   "word_count": 898,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-from-human-preferences",
   "last_checked_at": "2026-11-13T05:09:54+00:00",
   "last_error": null,
@@ -49,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:09:54+00:00",
   "content_updated_at": "2026-11-13T05:09:54+00:00",
   "path": "articles/openai/2017/98fa91b77eceb9233f56",
-  "feed_published_at": "2017-06-13"
+  "feed_published_at": "2017-06-13",
+  "classification_input_hash": "5c35e7420f39c098722a4e6f6da60c04ca81628dbbea2c6fd444c3c888aebaaa"
 }

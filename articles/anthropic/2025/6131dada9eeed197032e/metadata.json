@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "607a1428584c35db201c3e80f2cd91c67d0bb206d91324299ef4f2090fe23eca",
   "word_count": 451,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report",
   "last_checked_at": "2026-11-13T05:07:42+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:42+00:00",
   "content_updated_at": "2026-11-13T05:07:42+00:00",
-  "path": "articles/anthropic/2025/6131dada9eeed197032e"
+  "path": "articles/anthropic/2025/6131dada9eeed197032e",
+  "classification_input_hash": "364c6726448b7fb30f3e82ee7aae5f773704928160a87bbefc3768d9e6532c85"
 }

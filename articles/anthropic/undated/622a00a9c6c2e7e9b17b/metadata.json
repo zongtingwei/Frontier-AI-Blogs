@@ -21,25 +21,12 @@
   "content_hash": "eb9a5b1a9efaf95683a29cce81d5423bdf59deae3f8e1bae60d261df60cbc3af",
   "word_count": 1060,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "presentation",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "Analysts use it to write SQL queries and automate routine data processing tasks, while technical teams use it for quality assurance."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/ig-group",
   "last_checked_at": "2026-11-13T05:07:46+00:00",
   "last_error": null,
@@ -47,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:46+00:00",
   "content_updated_at": "2026-11-13T05:07:46+00:00",
-  "path": "articles/anthropic/undated/622a00a9c6c2e7e9b17b"
+  "path": "articles/anthropic/undated/622a00a9c6c2e7e9b17b",
+  "classification_input_hash": "654ec5e602e93d7c5486bff94dd2349244fb28ea54878b714e03bbbb1f9835e6"
 }

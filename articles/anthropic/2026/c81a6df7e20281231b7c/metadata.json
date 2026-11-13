@@ -41,15 +41,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "a new way of working emerged: rather than getting involved with every detail, we can specify the high-level objective and set a team of agents loose to work autonomously",
+    "productivity": "agent-driven development can compress months or even years of researcher work into days"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/long-running-claude",
   "last_checked_at": "2026-11-13T05:11:41+00:00",
   "last_error": null,
@@ -57,5 +52,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:41+00:00",
   "content_updated_at": "2026-11-13T05:11:41+00:00",
-  "path": "articles/anthropic/2026/c81a6df7e20281231b7c"
+  "path": "articles/anthropic/2026/c81a6df7e20281231b7c",
+  "classification_input_hash": "102ae3372085f2acf89306922377ec2a6e1e91cd75d76c111b1bf7c4d01619b0"
 }

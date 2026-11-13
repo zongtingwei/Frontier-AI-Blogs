@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "7f53b1175bdc18651f694bd1711329bccd6c555e113b4a40b4641bfd473e45b6",
   "word_count": 1339,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "93% applied the advice Ask Aya gave them and 25% negotiated an increase in their pay"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/national-domestic-workers-alliance",
   "last_checked_at": "2026-11-13T05:09:38+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:38+00:00",
   "content_updated_at": "2026-11-13T05:09:38+00:00",
-  "path": "articles/anthropic/undated/92c9f9fb3530c6e0a490"
+  "path": "articles/anthropic/undated/92c9f9fb3530c6e0a490",
+  "classification_input_hash": "47a9ade377ca8170a59068b74e4239351b0c4e016139821fb78a85dd12a51d66"
 }

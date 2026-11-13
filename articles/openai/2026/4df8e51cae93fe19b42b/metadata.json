@@ -24,19 +24,9 @@
   "language": "en-US",
   "content_hash": "de0814fd64e805c1ad5c3b859c63c38526228b91e6f1b9c1bfbcc4e8c850d2bb",
   "word_count": 600,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws",
   "last_checked_at": "2026-11-13T05:06:56+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:06:56+00:00",
   "content_updated_at": "2026-11-13T05:06:56+00:00",
   "path": "articles/openai/2026/4df8e51cae93fe19b42b",
-  "feed_published_at": "2026-06-01"
+  "feed_published_at": "2026-06-01",
+  "classification_input_hash": "b043d96682e6d9c7e040d9f4bc88834ebac834200cffb2ddf6398db1f78e6b4e"
 }

@@ -28,19 +28,12 @@
   "content_hash": "1840065d4ace4866d7d8e19315120fc5b86f32d503046decd7a53d4f697f1298",
   "word_count": 909,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "our process for tracking and preparing for advanced AI capabilities that could introduce new risks of severe harm"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/updating-our-preparedness-framework",
   "last_checked_at": "2026-11-13T05:04:34+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:04:34+00:00",
   "content_updated_at": "2026-11-13T05:04:34+00:00",
   "path": "articles/openai/2025/159d28217d0612a47ef7",
-  "feed_published_at": "2025-04-15"
+  "feed_published_at": "2025-04-15",
+  "classification_input_hash": "ea246c9778e483642b6444493516de13c2956726e2cce885a9446a6d4294a94f"
 }

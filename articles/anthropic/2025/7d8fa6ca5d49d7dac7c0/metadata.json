@@ -27,22 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "We realized we couldn't just build a better API–we needed to help establish the patterns and principles that would let the ecosystem mature",
+    "productivity": "I use Opus 4.1 to do research and planning. Sonnet 4.5 has been absolutely killer in terms of being able to then go and implement these plans that I create in Markdown"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-companies-with-claude-code",
   "last_checked_at": "2026-11-13T05:08:49+00:00",
   "last_error": null,
@@ -50,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:49+00:00",
   "content_updated_at": "2026-11-13T05:08:49+00:00",
-  "path": "articles/anthropic/2025/7d8fa6ca5d49d7dac7c0"
+  "path": "articles/anthropic/2025/7d8fa6ca5d49d7dac7c0",
+  "classification_input_hash": "fb004a63f92576709a880d3d8e6e829a70e66b71a51f1213ea9ef196e02cfeb6"
 }

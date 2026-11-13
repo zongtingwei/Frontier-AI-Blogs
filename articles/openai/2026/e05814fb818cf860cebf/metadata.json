@@ -23,9 +23,15 @@
   "language": "en",
   "content_hash": "9189395aecb424db262b064f14bc30abff0df5c0bd801596c05d433aa9866294",
   "word_count": 3135,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Astra has become very good at translating what I have in mind into gameplay and art direction. I’ve been using it in Codex to build Void Explorer",
+    "productivity": "The loop was to reproduce a problem, inspect screenshots and state, trace the relevant code, make a change, and rerun the check."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/how-to-build-games-with-astra",
   "last_checked_at": "2026-11-13T05:19:50+00:00",
   "last_error": null,
@@ -35,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:12:38+00:00",
   "path": "articles/openai/2026/e05814fb818cf860cebf",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "37ea5db2aff956e2724449ebe1742a95335fac070f934d1f85879bddcd5e245b"
 }

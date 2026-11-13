@@ -35,20 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Codex can now operate your computer alongside you, work with more of the tools and apps you use everyday, generate images, remember your preferences",
+    "productivity": "deeper support for developer workflows, like reviewing PRs, viewing multiple files & terminals, connecting to remote devboxes via SSH"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-for-almost-everything",
   "last_checked_at": "2026-11-13T05:15:08+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:08+00:00",
-  "content_updated_at": "2026-11-13T05:15:08+00:00"
+  "content_updated_at": "2026-11-13T05:15:08+00:00",
+  "classification_input_hash": "3d9b42f2e6eafe1826eeefecbeb61ca2a1c29cb585ba6b2fc67a8dd3fdf835f1"
 }

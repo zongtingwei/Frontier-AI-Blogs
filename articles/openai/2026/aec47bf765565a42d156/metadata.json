@@ -25,14 +25,12 @@
   "content_hash": "9d2b589e053538ed483690f19a2775bff89a9c7dfee7d4dba31c18de69b425ae",
   "word_count": 708,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
+    "llm": "the system tested, its tool access and evaluation harness, the methods used to elicit capabilities, the resources available, and the checks performed to validate the results"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-build-shared-standards-for-advanced-ai",
   "last_checked_at": "2026-11-13T05:10:41+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:41+00:00",
   "content_updated_at": "2026-11-13T05:10:41+00:00",
   "path": "articles/openai/2026/aec47bf765565a42d156",
-  "feed_published_at": "2026-06-23"
+  "feed_published_at": "2026-06-23",
+  "classification_input_hash": "3eada25ae57a2a8779d8a31c94acc9187029cf32bc6db0488d9b67efb633a5e9"
 }

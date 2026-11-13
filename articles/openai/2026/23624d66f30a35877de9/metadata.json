@@ -27,14 +27,12 @@
   "content_hash": "3ccdceccaa763d86ee6397ebabd748d99155d9f7f7475723133505a3bf4784c5",
   "word_count": 478,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "provided access to GPT‑5.4‑Cyber to the U.S. Center for AI Standards and Innovation (CAISI) and the UK AI Security Institute (UK AISI) so that they can conduct evaluations focused on the model’s cyber capabilities and safeguards"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-cyber-defense-ecosystem",
   "last_checked_at": "2026-11-13T05:05:06+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:06+00:00",
   "content_updated_at": "2026-11-13T05:05:06+00:00",
   "path": "articles/openai/2026/23624d66f30a35877de9",
-  "feed_published_at": "2026-04-16"
+  "feed_published_at": "2026-04-16",
+  "classification_input_hash": "2ec4dad6b06a510a2d246e296ed417a3937a5a925154d8422d24c6808b0dc378"
 }

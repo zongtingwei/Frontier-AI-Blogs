@@ -28,19 +28,12 @@
   "content_hash": "03ea3005fe60bdfa750e448e42df913d48b2828dcf0c94cd11af1881878b55c5",
   "word_count": 2026,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "the proportion of usage in several occupational categories has increased modestly, including coding, education and the sciences"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
   "last_checked_at": "2026-11-13T05:11:17+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:17+00:00",
   "content_updated_at": "2026-11-13T05:11:17+00:00",
-  "path": "articles/anthropic/2025/bd647c68a11953f3de3e"
+  "path": "articles/anthropic/2025/bd647c68a11953f3de3e",
+  "classification_input_hash": "f97f154137fadad874332cb8640f80144f464992f543d1efce87c6bc1091d732"
 }

@@ -28,18 +28,12 @@
   "content_hash": "58abeb8debc79eeb26f780fd9d95ddc33c9b409cebfd746f1b6d1eef8e964115",
   "word_count": 882,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "rigorous capability and safety evaluations targeted at critical risks from advanced AI, such as deception and autonomy"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/charting-a-path-to-ai-accountability",
   "last_checked_at": "2026-11-13T05:13:41+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:41+00:00",
   "content_updated_at": "2026-11-13T05:13:41+00:00",
-  "path": "articles/anthropic/2023/fa8a476757126bcd48f0"
+  "path": "articles/anthropic/2023/fa8a476757126bcd48f0",
+  "classification_input_hash": "330cb45c178d39acd1ea9c3e11709c2c7fce2c453a33041baa4ea2f53a0ebcfb"
 }

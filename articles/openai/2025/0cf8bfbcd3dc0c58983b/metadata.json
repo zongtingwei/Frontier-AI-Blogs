@@ -28,15 +28,20 @@
   "page_published_at": "2025-08-07",
   "content_hash": "a5adad4eb27b2bfcf42dfb6351221d7ad451fa0cacdc91aec1cfb97391c0212e",
   "word_count": 61,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "llm": "GPT‑5: Creative Writing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-creative-writing",
   "last_checked_at": "2026-11-13T05:17:37+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:37+00:00",
-  "content_updated_at": "2026-11-13T05:17:37+00:00"
+  "content_updated_at": "2026-11-13T05:17:37+00:00",
+  "classification_input_hash": "19ac7b1e775f574af2c985fe979a77a8a1940d9084d628ac1690c95902769be4"
 }

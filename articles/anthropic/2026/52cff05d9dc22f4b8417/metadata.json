@@ -21,23 +21,12 @@
   "content_hash": "cbad31ab5d00ce2962cad3d8bcc6d37d59115e31bd429fe73a7f53e749c508b8",
   "word_count": 1857,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "meeting",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "I use Claude Design every day for what you’d call bread-and-butter design work: wireframing early ideas"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
   "last_checked_at": "2026-11-13T05:07:05+00:00",
   "last_error": null,
@@ -45,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:05+00:00",
   "content_updated_at": "2026-11-13T05:07:05+00:00",
-  "path": "articles/anthropic/2026/52cff05d9dc22f4b8417"
+  "path": "articles/anthropic/2026/52cff05d9dc22f4b8417",
+  "classification_input_hash": "25cdfdf7558c2ef9f74ad230294c05e70137a171512b0514d7962b84b1306ff4"
 }

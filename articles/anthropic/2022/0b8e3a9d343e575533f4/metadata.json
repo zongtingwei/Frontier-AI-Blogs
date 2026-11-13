@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "ac2de92e918d2009567920afbd21c3bce106f27c524af8f4dd1a66734175f971",
   "word_count": 175,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we replace the activation function with a softmax linear unit (which we term SoLU)"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/softmax-linear-units",
   "last_checked_at": "2026-11-13T05:04:09+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:09+00:00",
   "content_updated_at": "2026-11-13T05:04:09+00:00",
-  "path": "articles/anthropic/2022/0b8e3a9d343e575533f4"
+  "path": "articles/anthropic/2022/0b8e3a9d343e575533f4",
+  "classification_input_hash": "92689a135fef35790279efc68ec7f7f7ff2cf945ef7692135d6f6edf714b30ff"
 }

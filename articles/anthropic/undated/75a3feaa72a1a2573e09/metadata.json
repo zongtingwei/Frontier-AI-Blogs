@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "The ability to effectively reason over a maximally-utilized context window remains a significant challenge, and Claude performs really well at upper token thresholds",
+    "productivity": "Harvey helps law firms and Fortune 500 enterprises revolutionize their approach to contract analysis, due diligence, and litigation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/harvey",
   "last_checked_at": "2026-11-13T05:08:33+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:33+00:00",
   "content_updated_at": "2026-11-13T05:08:33+00:00",
-  "path": "articles/anthropic/undated/75a3feaa72a1a2573e09"
+  "path": "articles/anthropic/undated/75a3feaa72a1a2573e09",
+  "classification_input_hash": "c5703f271a09f1110dbbffe6be1276431b02134556aaeb390f189f2bd75c16ad"
 }

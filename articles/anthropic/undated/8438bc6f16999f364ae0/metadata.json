@@ -21,16 +21,12 @@
   "content_hash": "70a6565ebdf1d0c892e109a44084d7e51a1da4c6d4e460f30db38d7d78e23553",
   "word_count": 665,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "productivity": "The flexibility to automate almost 80% of tasks within customer support and operations functions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gradient-labs",
   "last_checked_at": "2026-11-13T05:09:03+00:00",
   "last_error": null,
@@ -38,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:03+00:00",
   "content_updated_at": "2026-11-13T05:09:03+00:00",
-  "path": "articles/anthropic/undated/8438bc6f16999f364ae0"
+  "path": "articles/anthropic/undated/8438bc6f16999f364ae0",
+  "classification_input_hash": "65c0c5b8c3cd77a64540c1a0b5e04e0d2c3d5822ba26d51dedef6bf3e8024f9c"
 }

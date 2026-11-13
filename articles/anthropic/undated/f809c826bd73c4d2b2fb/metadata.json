@@ -25,20 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "AI Teammates uses a multi-agent architecture, and we use different models to accomplish different takes.",
+    "productivity": "The Launch Planner AI Teammate takes on that coordination layer by living inside the workflow. It monitors progress across workstreams, flags dependencies, reports on status"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/asana-qa",
   "last_checked_at": "2026-11-13T05:13:36+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:36+00:00",
   "content_updated_at": "2026-11-13T05:13:36+00:00",
-  "path": "articles/anthropic/undated/f809c826bd73c4d2b2fb"
+  "path": "articles/anthropic/undated/f809c826bd73c4d2b2fb",
+  "classification_input_hash": "ce50f2583e9ec57329ca1bfd2c582b621a2213bc79ef5b97b7cc01be542ad899"
 }

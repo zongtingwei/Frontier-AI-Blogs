@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "AI can already draft contracts, summarize evidence, prepare financial analysis, write code, and create lesson materials"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/modeling-ai-jobs-transition",
   "last_checked_at": "2026-11-13T05:13:23+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:13:23+00:00",
   "content_updated_at": "2026-11-13T05:13:23+00:00",
   "path": "articles/openai/2026/f1840e69e1e61deca6b2",
-  "feed_published_at": "2026-04-25"
+  "feed_published_at": "2026-04-25",
+  "classification_input_hash": "179e36f25155f55d8f9f4d017c90e04d8c51826fec3bd187e7930cf97331aea3"
 }

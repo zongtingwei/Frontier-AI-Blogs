@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Every offering above runs on the same underlying Opus capability: reasoning about code, understanding which exposures translate into real-word risk, and sustaining long agentic workflows.",
+    "productivity": "Offensive testing means attacking your own systems the way an adversary would, so you find the exploitable paths first."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
   "last_checked_at": "2026-11-13T05:08:04+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:04+00:00",
   "content_updated_at": "2026-11-13T05:08:04+00:00",
-  "path": "articles/anthropic/2026/69e1bde608c687d4c63a"
+  "path": "articles/anthropic/2026/69e1bde608c687d4c63a",
+  "classification_input_hash": "a6c1e3b5eb262fd1a7707be0615e30fefd8ad55aa54dad86c5ececc2bf84aa14"
 }

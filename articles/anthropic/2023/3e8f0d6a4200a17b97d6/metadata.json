@@ -26,20 +26,12 @@
   "content_hash": "f79b6755e8177db892e303f3ec1edfb766b4d0713f412d856a871dcbbfba1b18",
   "word_count": 189,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "The first product integration of Claude will occur in the Zoom Contact Center portfolio, where Claude will help improve the end-user experience and enable superior contact center agent performance."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/zoom-partnership-and-investment",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
-  "path": "articles/anthropic/2023/3e8f0d6a4200a17b97d6"
+  "path": "articles/anthropic/2023/3e8f0d6a4200a17b97d6",
+  "classification_input_hash": "dde51dc8e868ac7919ef24f21322082c02a578d713778c75a0f56d42c09bbcd2"
 }

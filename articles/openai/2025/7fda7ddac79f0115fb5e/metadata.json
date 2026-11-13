@@ -26,19 +26,12 @@
   "content_hash": "2fa48185f45727af3c1f9878829f5111e20a4b1e9496c6d500b8bf26055a3864",
   "word_count": 191,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-2-codex-system-card",
   "last_checked_at": "2026-11-13T05:08:57+00:00",
   "last_error": null,
@@ -47,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:57+00:00",
   "content_updated_at": "2026-11-13T05:08:57+00:00",
   "path": "articles/openai/2025/7fda7ddac79f0115fb5e",
-  "feed_published_at": "2025-12-18"
+  "feed_published_at": "2025-12-18",
+  "classification_input_hash": "f0552915313d7f865922422691c9663720f83f0fe66f9cb9f695ac99a9e0d83a"
 }

@@ -31,20 +31,12 @@
   "content_hash": "c9a69e78cf810377fe143802c43c37033e6bad4aa4f675d1e115b5ceeee3c28d",
   "word_count": 1281,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "we commend the administration's prioritization of supporting research into AI interpretability, AI control systems, and adversarial robustness"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
   "last_checked_at": "2026-11-13T05:06:08+00:00",
   "last_error": null,
@@ -52,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:08+00:00",
   "content_updated_at": "2026-11-13T05:06:08+00:00",
-  "path": "articles/anthropic/2025/39f4bfd16f2b39010cd5"
+  "path": "articles/anthropic/2025/39f4bfd16f2b39010cd5",
+  "classification_input_hash": "3fd52c4ecb198e7cbf314ecf5808cc4973f582b9104e711c754a9e573449d1b4"
 }

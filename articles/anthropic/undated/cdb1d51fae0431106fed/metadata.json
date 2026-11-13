@@ -23,23 +23,12 @@
   "content_hash": "853fd1531a467b301494981b04c27340dfc295284af7ff571b94cd1ddf43d8e2",
   "word_count": 1106,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "llm": "Claude Haiku 5.5 shows major improvements across almost all of our alignment evaluations relative to Haiku 4.5."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-haiku-5-5",
   "last_checked_at": "2026-11-13T05:16:39+00:00",
   "last_error": null,
@@ -49,5 +38,6 @@
   "content_updated_at": "2026-11-13T05:11:54+00:00",
   "path": "articles/anthropic/undated/cdb1d51fae0431106fed",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cffe527ee32a163b3766cc843dbab863ef002f23a7b80f193fb5b1b6149c2623"
 }

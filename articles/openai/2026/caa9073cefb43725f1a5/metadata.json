@@ -25,19 +25,9 @@
   "language": "en-US",
   "content_hash": "964d6c9d0503b79e2c86fbc395e54618287f9fdf684db6d02ccfb28fccadb5ba",
   "word_count": 195,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
   "last_checked_at": "2026-11-13T05:11:47+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:11:47+00:00",
   "content_updated_at": "2026-11-13T05:11:47+00:00",
   "path": "articles/openai/2026/caa9073cefb43725f1a5",
-  "feed_published_at": "2026-11-09"
+  "feed_published_at": "2026-11-09",
+  "classification_input_hash": "641c59db2f33d7417ca615334f55259f80f836b05ddec57fd7d5e13531f17dcb"
 }

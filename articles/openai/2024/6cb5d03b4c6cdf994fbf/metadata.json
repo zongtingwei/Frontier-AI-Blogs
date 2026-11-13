@@ -30,13 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "benchmark",
-      "context"
-    ]
+    "llm": "The Preparedness Framework defines how we evaluate our AI models’ capability levels in several high-risk domains, including cybersecurity, autonomous operation, individualized persuasion, and CBRN"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openai-s-comment-to-the-ntia-on-open-model-weights",
   "last_checked_at": "2026-11-13T05:19:26+00:00",
   "last_error": null,
@@ -46,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:08:14+00:00",
   "path": "articles/openai/2024/6cb5d03b4c6cdf994fbf",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1df6dd2cbf569cee618eff284dc3a2bebe3f3a8f1f02a8fcb5ed9413f98757c4"
 }

@@ -28,19 +28,12 @@
   "content_hash": "82608b64edf60e52ea03a55ad56ad917107f0e9e879ad1c34efd6673cbbdadf9",
   "word_count": 1159,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "llm": "Preliminary results show significant improvements in model adherence to the Model Spec compared to our best system last May."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sharing-the-latest-model-spec",
   "last_checked_at": "2026-11-13T05:03:47+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:03:47+00:00",
   "content_updated_at": "2026-11-13T05:03:47+00:00",
   "path": "articles/openai/2025/0385347048a6505fbd6c",
-  "feed_published_at": "2025-02-12"
+  "feed_published_at": "2025-02-12",
+  "classification_input_hash": "8573073fde9dde776aebb64e2d2ca7f4265894d08758d60b9ccfd59f0646ba50"
 }

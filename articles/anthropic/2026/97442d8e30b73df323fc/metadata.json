@@ -21,19 +21,12 @@
   "content_hash": "463ecf6acaf7d40809fe7578f97bac69f81424c31a564116fecffe99865c3838",
   "word_count": 2191,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "It helps teams set up Claude responsibly with their organization's context and policies, supports fundraising from research through reporting, and takes on the operational work that stretches small teams."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
   "last_checked_at": "2026-11-13T05:09:50+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:50+00:00",
   "content_updated_at": "2026-11-13T05:09:50+00:00",
-  "path": "articles/anthropic/2026/97442d8e30b73df323fc"
+  "path": "articles/anthropic/2026/97442d8e30b73df323fc",
+  "classification_input_hash": "bdf24832a945f92a35ce41251ae0c08b4f431883ba0a016aa6fdeb1795d64237"
 }

@@ -21,19 +21,12 @@
   "content_hash": "a15dca6ad524227cf8231a574d1a56075aac059f6ed12616ea2f94aab2623aaa",
   "word_count": 1509,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "processing datasets and running statistical analysis in real time, and turning messy source material into program evidence summaries"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/prosper-global-qa",
   "last_checked_at": "2026-11-13T05:10:01+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:01+00:00",
   "content_updated_at": "2026-11-13T05:10:01+00:00",
-  "path": "articles/anthropic/undated/9cfc2a86a467b1702896"
+  "path": "articles/anthropic/undated/9cfc2a86a467b1702896",
+  "classification_input_hash": "4a480eb82a3773e08fafe7a8301685b4dbbd348591c1d1093eea2ca1f5c4f7c2"
 }

@@ -23,14 +23,12 @@
   "content_hash": "bec41ece2c298397b98ff07b1ea30540961c1e5b951ca3aa52c57e822c13161c",
   "word_count": 353,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Individual reps can save time every day when they hand over call prep to Claude"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
   "last_checked_at": "2026-11-13T05:06:29+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:29+00:00",
   "content_updated_at": "2026-11-13T05:06:29+00:00",
-  "path": "articles/anthropic/2026/42de56bbcaf5981087bf"
+  "path": "articles/anthropic/2026/42de56bbcaf5981087bf",
+  "classification_input_hash": "0dae1f358a9f90429a56b40d070fcf278e593d8148ab8fb12460c11175c8ca0b"
 }

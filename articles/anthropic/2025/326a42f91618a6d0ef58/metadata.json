@@ -30,20 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "an \"agent\" refers to the combination of an AI model and the software scaffolding around it",
+    "productivity": "it tests how the model can resolve GitHub issues from popular open-source Python repositories"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/swe-bench-sonnet",
   "last_checked_at": "2026-11-13T05:05:45+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:45+00:00",
   "content_updated_at": "2026-11-13T05:05:45+00:00",
-  "path": "articles/anthropic/2025/326a42f91618a6d0ef58"
+  "path": "articles/anthropic/2025/326a42f91618a6d0ef58",
+  "classification_input_hash": "47e6748c0c72301ac37014320af68b848251f5fca0af579001313729b1b930c6"
 }

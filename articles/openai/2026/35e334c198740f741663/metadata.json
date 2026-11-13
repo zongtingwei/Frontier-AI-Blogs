@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing",
+    "productivity": "it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interpreting technical drawings to filling out forms"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-6-1-terra",
   "last_checked_at": "2026-11-13T05:05:58+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:58+00:00",
   "content_updated_at": "2026-11-13T05:05:58+00:00",
   "path": "articles/openai/2026/35e334c198740f741663",
-  "feed_published_at": "2026-10-26"
+  "feed_published_at": "2026-10-26",
+  "classification_input_hash": "d20fc6adc82cca01ee3c6fee31f9f0a374bcd8a5c5f78764aa16b8f26453926f"
 }

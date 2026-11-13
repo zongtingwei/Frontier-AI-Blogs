@@ -30,14 +30,12 @@
   "content_hash": "14e64918cb8bcff8d2735bbf976283fddd271104fe2f328fc8ac170cb65a525d",
   "word_count": 1875,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "a new initiative to fund evaluations developed by third-party organizations that can effectively measure advanced capabilities in AI models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations",
   "last_checked_at": "2026-11-13T05:10:54+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:54+00:00",
   "content_updated_at": "2026-11-13T05:10:54+00:00",
-  "path": "articles/anthropic/2024/b452070c7a90e2aa1ea2"
+  "path": "articles/anthropic/2024/b452070c7a90e2aa1ea2",
+  "classification_input_hash": "44bb5ef3b9fdeb34ab63b5ea1b907369d3d7201c6ac9642b0a023fccbe7bc060"
 }

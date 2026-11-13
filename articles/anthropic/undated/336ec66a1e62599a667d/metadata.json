@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "The team evaluated planning capability, to-do sequencing, tool-calling behavior, and what happened when a model hit an error.",
+    "productivity": "Adopted Claude Code as the standard development approach across the 200-engineer Build Center"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lg-cns",
   "last_checked_at": "2026-11-13T05:05:48+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:48+00:00",
   "content_updated_at": "2026-11-13T05:05:48+00:00",
-  "path": "articles/anthropic/undated/336ec66a1e62599a667d"
+  "path": "articles/anthropic/undated/336ec66a1e62599a667d",
+  "classification_input_hash": "0727ff4a7d8fdefc58e54a6356d88a90059780be799b06d5228af57c109bc057"
 }

@@ -29,20 +29,21 @@
   "content_hash": "5de0610a35e420748d12b4aa1db4ca2b6dab7bdbdaf181b7096515c7b24ce9d3",
   "word_count": 476,
   "tags": [
+    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "collaborate with Stack Overflow to improve model performance for developers who use their products",
+    "productivity": "OpenAI will also surface validated technical knowledge from Stack Overflow directly in ChatGPT, giving users easy access to trusted, attributed, accurate, and highly technical knowledge and code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/api-partnership-with-stack-overflow",
   "last_checked_at": "2026-11-13T05:16:17+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:17+00:00",
-  "content_updated_at": "2026-11-13T05:16:17+00:00"
+  "content_updated_at": "2026-11-13T05:16:17+00:00",
+  "classification_input_hash": "e84d967da7e3168b3cfed6fb873ff7b80950d15ac3c810462ce0ddae69f0950b"
 }

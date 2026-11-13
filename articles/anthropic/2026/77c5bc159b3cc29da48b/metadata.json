@@ -27,17 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "It contains the harnesses, patterns, and guardrails an engineering team needs to get a commerce agent running in days, with reference implementations of a shopping agent and a merchant agent",
+    "productivity": "Track inventory and proactively flag problems, like an item about to sell out before a promotion starts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-commerce-agents",
   "last_checked_at": "2026-11-13T05:08:37+00:00",
   "last_error": null,
@@ -45,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:37+00:00",
   "content_updated_at": "2026-11-13T05:08:37+00:00",
-  "path": "articles/anthropic/2026/77c5bc159b3cc29da48b"
+  "path": "articles/anthropic/2026/77c5bc159b3cc29da48b",
+  "classification_input_hash": "1575adca7ba42105387197c3d5d27dd5668a10dca2e66b934646c84bb51f97aa"
 }

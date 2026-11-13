@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "Scientists from multiple laboratories will explore Claude’s capabilities across a range of scientific tasks—from problem understanding and literature search to hypothesis generation, experiment planning, code generation, and result analysis."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam",
   "last_checked_at": "2026-11-13T05:12:57+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:57+00:00",
   "content_updated_at": "2026-11-13T05:12:57+00:00",
-  "path": "articles/anthropic/2025/e88ccf3c8afff595e9dc"
+  "path": "articles/anthropic/2025/e88ccf3c8afff595e9dc",
+  "classification_input_hash": "eec397d9ce21a457ba7ebacc1d15b4c65937ccd8cd09de63a6c2d77cb9b8bb40"
 }

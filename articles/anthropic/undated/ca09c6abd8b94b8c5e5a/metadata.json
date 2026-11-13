@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "According to JetBrains’ internal benchmarks, Claude outperforms a popular frontier LLM with:\n\n- 19% better documentation generation",
+    "productivity": "Junie automatically writes, runs, and corrects tests, streamlining the most tedious part of development."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jetbrains",
   "last_checked_at": "2026-11-13T05:11:45+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:45+00:00",
   "content_updated_at": "2026-11-13T05:11:45+00:00",
-  "path": "articles/anthropic/undated/ca09c6abd8b94b8c5e5a"
+  "path": "articles/anthropic/undated/ca09c6abd8b94b8c5e5a",
+  "classification_input_hash": "dff8d442497bd2425b1350176828b40152cd9fa24c217d7126c9602cb19497a1"
 }

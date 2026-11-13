@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "42a77fb14e13db28601dba671ab43428d4cca36131d082f652dc55bcf1b376e1",
   "word_count": 447,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "After fine-tuning with anonymized member data and proprietary WHOOP algorithms, GPT‑4 was able to deliver extremely personalized, relevant, and conversational responses based on a person’s data."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/whoop",
   "last_checked_at": "2026-11-13T05:09:49+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:49+00:00",
   "content_updated_at": "2026-11-13T05:09:49+00:00",
   "path": "articles/openai/2024/965bed2ad7ccccf87cd9",
-  "feed_published_at": "2024-01-04"
+  "feed_published_at": "2024-01-04",
+  "classification_input_hash": "b5be377fd38e2c7af4a9878af1ead355dcdfdfa69f4d60462de72e4ec63a3d35"
 }

@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning"
-    ]
+    "llm": "CriticGPT, a model based on GPT‑4, writes critiques of ChatGPT responses to help human trainers spot mistakes during RLHF"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
   "last_checked_at": "2026-11-13T05:07:19+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:19+00:00",
   "content_updated_at": "2026-11-13T05:07:19+00:00",
   "path": "articles/openai/2024/575cb0a6069ca3a88e32",
-  "feed_published_at": "2024-06-27"
+  "feed_published_at": "2024-06-27",
+  "classification_input_hash": "95500ef94c4d2e24afe144e2cc93a0542929274a476d79af612353bd6a23a524"
 }

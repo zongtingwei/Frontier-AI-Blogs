@@ -27,16 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "This guide covers how to build, test, and distribute them—whether for standalone workflows or MCP-enhanced integrations.",
+    "productivity": "Skills let you teach Claude your workflows once and apply them consistently."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude",
   "last_checked_at": "2026-11-13T05:10:06+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:06+00:00",
   "content_updated_at": "2026-11-13T05:10:06+00:00",
-  "path": "articles/anthropic/2026/9eeee0717f6ab23ec4b2"
+  "path": "articles/anthropic/2026/9eeee0717f6ab23ec4b2",
+  "classification_input_hash": "a3e2d8734902e4578fa32758163521bab17964b1c8f7735b7c90ef8c35b5d305"
 }

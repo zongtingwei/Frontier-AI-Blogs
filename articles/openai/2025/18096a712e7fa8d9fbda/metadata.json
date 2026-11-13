@@ -26,7 +26,7 @@
   "word_count": 377,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/norad-holiday-collaboration",
   "last_checked_at": "2026-11-13T05:04:39+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:04:39+00:00",
   "content_updated_at": "2026-11-13T05:04:39+00:00",
   "path": "articles/openai/2025/18096a712e7fa8d9fbda",
-  "feed_published_at": "2025-12-01"
+  "feed_published_at": "2025-12-01",
+  "classification_input_hash": "1eb8b7e83cbaba4d62f64d6e3d975837505f7934dd27d81bed3c653739bfb683"
 }

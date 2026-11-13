@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "11c72ef04fe99bd8ef14dec3d76585c8dba38317318f74e017267f25328f893a",
   "word_count": 773,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "At creation, guardrails seek to block unsafe content before it’s made—including sexual material, terrorist propaganda, and self-harm promotion—by checking both prompts and outputs across multiple video frames and audio transcripts"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/creating-with-sora-safely",
   "last_checked_at": "2026-11-13T05:09:10+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:10+00:00",
   "content_updated_at": "2026-11-13T05:09:10+00:00",
   "path": "articles/openai/2026/85771c0fe867964da36e",
-  "feed_published_at": "2026-03-23"
+  "feed_published_at": "2026-03-23",
+  "classification_input_hash": "af8f4dd34d78ebfc404587e10f4d18c13a7a11335a63a51b44634550d339377b"
 }

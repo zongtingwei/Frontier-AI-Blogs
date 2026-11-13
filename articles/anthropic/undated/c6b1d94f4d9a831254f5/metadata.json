@@ -21,27 +21,14 @@
   "content_hash": "0bc2a4cb0fbd8cd24a8fbfc17c9b451e27ef0c9d65e230bb13445afe149263f4",
   "word_count": 1136,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "Built BannerWise, an enterprise AI platform now available to 55,000+ employees",
+    "life-sciences": "For oncology chart preparation specifically, BannerWise helps physicians and medical scribes synthesize patient records into comprehensive documentation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/banner-health",
   "last_checked_at": "2026-11-13T05:11:38+00:00",
   "last_error": null,
@@ -49,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:38+00:00",
   "content_updated_at": "2026-11-13T05:11:38+00:00",
-  "path": "articles/anthropic/undated/c6b1d94f4d9a831254f5"
+  "path": "articles/anthropic/undated/c6b1d94f4d9a831254f5",
+  "classification_input_hash": "c102e2da5e58ccf40becd9e04674c3f97844409fcbdeba676c3247c40eb94ed9"
 }

@@ -28,21 +28,12 @@
   "content_hash": "e6b7fa63b34dc2ced0f47b71d39eba9647f15f5a4bb4f06583470e48eb6b2c32",
   "word_count": 3368,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "context",
-      "recursive self-improvement"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we measure the extent to which Claude can make accurate predictions about feature activations using our feature visualization tools"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/august-update/index.html",
   "last_checked_at": "2026-11-13T05:08:16+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:08:16+00:00",
   "content_updated_at": "2026-11-13T05:08:16+00:00",
   "path": "articles/anthropic/undated/6e4d7f671e0f7a009d20",
-  "feed_updated_at": "2024-09-06T00:00:00+00:00"
+  "feed_updated_at": "2024-09-06T00:00:00+00:00",
+  "classification_input_hash": "7497bc41c5377f74494694632cba69af1a6ab89c829ec03a9f4829fc24b4927a"
 }

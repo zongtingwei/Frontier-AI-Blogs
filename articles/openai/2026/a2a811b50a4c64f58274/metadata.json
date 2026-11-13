@@ -26,18 +26,12 @@
   "content_hash": "bc0478b0d4ca42115df2f47964e389df8e913a38439c43c4076871169fe08be5",
   "word_count": 2453,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "MRC has been used to train multiple OpenAI models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mrc-supercomputer-networking",
   "last_checked_at": "2026-11-13T05:10:17+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:17+00:00",
   "content_updated_at": "2026-11-13T05:10:17+00:00",
   "path": "articles/openai/2026/a2a811b50a4c64f58274",
-  "feed_published_at": "2026-05-05"
+  "feed_published_at": "2026-05-05",
+  "classification_input_hash": "2294426afed9340142e5cee20880460c7822edec63b9eda4130c044f32f1e42a"
 }

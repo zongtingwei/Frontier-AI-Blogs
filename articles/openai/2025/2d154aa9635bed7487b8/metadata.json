@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "c1b27e1c6bef17d44fd4c3fa1b130abf4526c3a3d782985291bb6330ae7f210c",
   "word_count": 279,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "medicine"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities",
   "last_checked_at": "2026-11-13T05:05:31+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:05:31+00:00",
   "content_updated_at": "2026-11-13T05:05:31+00:00",
   "path": "articles/openai/2025/2d154aa9635bed7487b8",
-  "feed_published_at": "2025-05-06"
+  "feed_published_at": "2025-05-06",
+  "classification_input_hash": "bf88f476239d2055e5a8912fc7291210fdb670deab9e1ff8867adcf248c14b8f"
 }

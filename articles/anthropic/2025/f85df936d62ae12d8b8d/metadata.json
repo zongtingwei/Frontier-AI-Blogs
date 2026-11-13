@@ -27,15 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "effective sandboxing requires *both* filesystem and network isolation. Without network isolation, a compromised agent could exfiltrate sensitive files",
+    "productivity": "Claude writes, tests, and debugs code alongside you, navigating your codebase, editing multiple files, and running commands"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous",
   "last_checked_at": "2026-11-13T05:13:38+00:00",
   "last_error": null,
@@ -43,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:38+00:00",
   "content_updated_at": "2026-11-13T05:13:38+00:00",
-  "path": "articles/anthropic/2025/f85df936d62ae12d8b8d"
+  "path": "articles/anthropic/2025/f85df936d62ae12d8b8d",
+  "classification_input_hash": "52f1ad5dd7390d4070278b3676c89c05e32c4a9b51b8bef984187d5368870f91"
 }

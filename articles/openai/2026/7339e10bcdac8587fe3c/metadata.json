@@ -28,13 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context",
-      "multimodal"
-    ]
+    "llm": "Tolan rebuilds its context window from scratch each turn. Each context reconstruction pulls in a summary of recent messages, a persona card, vector-retrieved memories, tone guidance, and real-time app signals."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/tolan",
   "last_checked_at": "2026-11-13T05:08:25+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:25+00:00",
   "content_updated_at": "2026-11-13T05:08:25+00:00",
   "path": "articles/openai/2026/7339e10bcdac8587fe3c",
-  "feed_published_at": "2026-01-07"
+  "feed_published_at": "2026-01-07",
+  "classification_input_hash": "45862b31b9e656df49570256397d32e3ffc8b55502b0b2958c86e30cfb5dbf12"
 }

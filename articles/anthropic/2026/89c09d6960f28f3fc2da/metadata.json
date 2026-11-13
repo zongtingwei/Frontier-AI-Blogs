@@ -26,20 +26,12 @@
   "content_hash": "478781d3dc90f7f1a6887128855da7701dc483fdb734688b21a391cc740db0ae",
   "word_count": 586,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Teams will use Claude Code to write, test, and debug code, helping developers move faster from design to production."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-infosys",
   "last_checked_at": "2026-11-13T05:09:17+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:17+00:00",
   "content_updated_at": "2026-11-13T05:09:17+00:00",
-  "path": "articles/anthropic/2026/89c09d6960f28f3fc2da"
+  "path": "articles/anthropic/2026/89c09d6960f28f3fc2da",
+  "classification_input_hash": "975a6e3f875369676a9604cd7d325f37a49d572e97032078ac691ad20b7de8e3"
 }

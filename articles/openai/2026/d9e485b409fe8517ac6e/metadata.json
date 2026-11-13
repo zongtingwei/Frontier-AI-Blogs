@@ -28,14 +28,12 @@
   "content_hash": "3c33ae9c45bad722d787160685a35dcffb9bbe3c88db3cf6600d984972b7d2ea",
   "word_count": 5419,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We recently banned two IO—one from Russia and one from Iran—that used our models in combination with more traditional techniques"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
   "last_checked_at": "2026-11-13T05:12:20+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:12:20+00:00",
   "content_updated_at": "2026-11-13T05:12:20+00:00",
   "path": "articles/openai/2026/d9e485b409fe8517ac6e",
-  "feed_published_at": "2026-10-08"
+  "feed_published_at": "2026-10-08",
+  "classification_input_hash": "230c8472e51d9579debb59ec4e544c2b019899a3ee212d3d5e26660ddf06a42e"
 }

@@ -21,20 +21,12 @@
   "content_hash": "23de5a4470450f7349392cd68b1e9874c98627a506fb19f7f008042fb4d2d33e",
   "word_count": 691,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Claude helps you prepare for meetings by pulling relevant Slack discussions, gathering project updates from multiple channels, or finding action items buried in team conversations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-and-slack",
   "last_checked_at": "2026-11-13T05:09:43+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:43+00:00",
   "content_updated_at": "2026-11-13T05:09:43+00:00",
-  "path": "articles/anthropic/2025/947e4458c3632c9de61b"
+  "path": "articles/anthropic/2025/947e4458c3632c9de61b",
+  "classification_input_hash": "4414cdfde22ff45f99ad9f68766723cf9ecf7d79aef661e519b1910cf0f75eb4"
 }

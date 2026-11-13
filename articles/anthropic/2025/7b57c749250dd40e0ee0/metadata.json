@@ -26,29 +26,12 @@
   "content_hash": "835fc4c627e87add1f285a7e1c80c57df9bb4575300297ef193ed5fae14c53b0",
   "word_count": 766,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "productivity": "Salesforce engineers can build, fix, and ship projects faster while maintaining full transparency and control"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/salesforce-anthropic-expanded-partnership",
   "last_checked_at": "2026-11-13T05:08:42+00:00",
   "last_error": null,
@@ -56,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:42+00:00",
   "content_updated_at": "2026-11-13T05:08:42+00:00",
-  "path": "articles/anthropic/2025/7b57c749250dd40e0ee0"
+  "path": "articles/anthropic/2025/7b57c749250dd40e0ee0",
+  "classification_input_hash": "37fa7b47ecdfb674ddb67e5c9e87970222d6ffad37542e1c8827697238c349f6"
 }

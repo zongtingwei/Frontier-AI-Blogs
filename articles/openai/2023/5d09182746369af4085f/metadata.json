@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "4f73256b8032fd0ca27f564ad3b171e881345346c993e5ca86c222c06f1885f8",
   "word_count": 577,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We are working to develop methods for quantifying the cybersecurity capabilities of AI models, in order to better understand and improve their effectiveness."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-cybersecurity-grant-program",
   "last_checked_at": "2026-11-13T05:07:34+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:34+00:00",
   "content_updated_at": "2026-11-13T05:07:34+00:00",
   "path": "articles/openai/2023/5d09182746369af4085f",
-  "feed_published_at": "2023-06-01"
+  "feed_published_at": "2023-06-01",
+  "classification_input_hash": "4f8a5c140b1989fc987637f69af9a62b08ec2aa2fcfb2154d4cc785959751ff1"
 }

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "78cd43fb616647f909adb6a94d656d04333340e6c083f00dbb4592f263588dc0",
   "word_count": 329,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Using Codex, engineers investigated findings, reproduced vulnerabilities in isolated environments and prepared patches for review."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
   "last_checked_at": "2026-11-13T05:04:13+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:13+00:00",
   "content_updated_at": "2026-11-13T05:04:13+00:00",
   "path": "articles/openai/2026/0d297090385ad5a72451",
-  "feed_published_at": "2026-11-02"
+  "feed_published_at": "2026-11-02",
+  "classification_input_hash": "c61ef97f1e0a729c7e955895e8dc52a03f36488f05970fe6d55df41f709e1250"
 }

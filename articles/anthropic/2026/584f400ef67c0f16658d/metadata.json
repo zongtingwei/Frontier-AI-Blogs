@@ -34,23 +34,12 @@
   "content_hash": "27414d8e64343804249cf974e201823bcdd17426c97c6c0b803319902fa853af",
   "word_count": 2785,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "We red-team production blocking monitors (Auto Mode in Claude Code, Guardian in OpenAI’s Codex) with an adversarial agent"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode",
   "last_checked_at": "2026-11-13T05:16:25+00:00",
   "last_error": null,
@@ -60,5 +49,6 @@
   "content_updated_at": "2026-11-13T05:07:21+00:00",
   "path": "articles/anthropic/2026/584f400ef67c0f16658d",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "530f1d30b94732109f021cb9816bf041af37a62093c4f3331c79ba512624a342"
 }

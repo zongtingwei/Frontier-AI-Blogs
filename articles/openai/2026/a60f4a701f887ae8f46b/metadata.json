@@ -25,18 +25,12 @@
   "content_hash": "ef13537294dd53ab0be1ee42503dc65c719db653685b7407a9e1d5c6c3e12eac",
   "word_count": 419,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "shows how to use AI to plan lessons, create activities and assessments, and prepare communications"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
   "last_checked_at": "2026-11-13T05:10:23+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:23+00:00",
   "content_updated_at": "2026-11-13T05:10:23+00:00",
   "path": "articles/openai/2026/a60f4a701f887ae8f46b",
-  "feed_published_at": "2026-10-15"
+  "feed_published_at": "2026-10-15",
+  "classification_input_hash": "267b5470cd9eacf49e9fbbda3622ac7cd389d16e992aaf1080374b41d412a3a5"
 }

@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "Claude’s capabilities in code generation, multi-file reasoning, tool use, and agentic workflows made it the choice for production-quality mobile app development",
+    "productivity": "Vibecode runs Claude Code programmatically under-the-hood, which serves as the complete engine behind Vibecode’s app-building experience"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vibecode",
   "last_checked_at": "2026-11-13T05:08:10+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:10+00:00",
   "content_updated_at": "2026-11-13T05:08:10+00:00",
-  "path": "articles/anthropic/undated/6bfeda54e9a62ecf0a59"
+  "path": "articles/anthropic/undated/6bfeda54e9a62ecf0a59",
+  "classification_input_hash": "3b0641f7833aa6fe42192ba8fbb4afd20404fe20c9a38ea685d6f935f055a33f"
 }

@@ -25,16 +25,12 @@
   "content_hash": "5bd8586f6f88b3e3596a3d306bcfca77f23c360890ee0eb44d7889f66f42e287",
   "word_count": 1234,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "post-training",
-      "agent",
-      "context"
-    ]
+    "productivity": "\"We built an entire PRD and a Notion board with around 50 tickets, one for each specific task,\" Austin says."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
   "last_checked_at": "2026-11-13T05:04:24+00:00",
   "last_error": null,
@@ -42,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:24+00:00",
   "content_updated_at": "2026-11-13T05:04:24+00:00",
-  "path": "articles/anthropic/2026/11d72999a576c5f40960"
+  "path": "articles/anthropic/2026/11d72999a576c5f40960",
+  "classification_input_hash": "b9b9ed36b05175aa75ae5c7559a4554f98eb79bb04569db588ad71913544f5d0"
 }

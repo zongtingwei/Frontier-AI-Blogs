@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "Built a comprehensive Retrieval-Augmented Generation (RAG) architecture for tax and legal analysis",
+    "productivity": "For tax professionals, this means understanding multiple perspectives on complex issues. For lawyers, it means having deeper insights for contract negotiations and legal strategy."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/thomson-reuters",
   "last_checked_at": "2026-11-13T05:13:45+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:45+00:00",
   "content_updated_at": "2026-11-13T05:13:45+00:00",
-  "path": "articles/anthropic/undated/fbefbaef59416a717aed"
+  "path": "articles/anthropic/undated/fbefbaef59416a717aed",
+  "classification_input_hash": "7ecc1eb67e021b3d3ef573b7bfe0eed5579b81292477335c53cb86123f6a1ffa"
 }

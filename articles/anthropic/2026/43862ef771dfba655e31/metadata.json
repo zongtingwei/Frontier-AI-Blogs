@@ -52,19 +52,12 @@
   "content_hash": "8c00ff2050a11820224c212aba75162950ca07f3024a55d8ac14a10d2b31be9e",
   "word_count": 4538,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "FlashProve is a system for provable inference of large Mixture-of-Experts (MoE) language models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/provable-inference",
   "last_checked_at": "2026-11-13T05:06:30+00:00",
   "last_error": null,
@@ -72,5 +65,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:30+00:00",
   "content_updated_at": "2026-11-13T05:06:30+00:00",
-  "path": "articles/anthropic/2026/43862ef771dfba655e31"
+  "path": "articles/anthropic/2026/43862ef771dfba655e31",
+  "classification_input_hash": "9cee74edcdd9ae1e5ef7249409c7f70585259651b4310be25c4648dc319a14f8"
 }

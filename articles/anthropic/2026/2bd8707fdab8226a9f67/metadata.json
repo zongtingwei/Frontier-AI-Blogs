@@ -27,16 +27,14 @@
   "content_hash": "74c09ed3a7877d01d02d6404f8a3b17eeec10f0b9e45cfc3e86ddad2801de0db",
   "word_count": 1326,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "we ran Claude Opus 5.5 through CyScenarioBench—an evaluation that measures whether models can plan and execute multi-stage cyber operations under realistic constraints",
+    "productivity": "security operations center and incident response tasks, reverse-engineering malware, and analyzing and validating vulnerabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/cyber-verification-program",
   "last_checked_at": "2026-11-13T05:05:27+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:27+00:00",
   "content_updated_at": "2026-11-13T05:05:27+00:00",
-  "path": "articles/anthropic/2026/2bd8707fdab8226a9f67"
+  "path": "articles/anthropic/2026/2bd8707fdab8226a9f67",
+  "classification_input_hash": "c21bc3070ea8879a72f4d6d7dce3fdaeb13d51c6f4f896f58940d11eee2ffeb8"
 }

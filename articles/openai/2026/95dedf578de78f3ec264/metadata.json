@@ -28,25 +28,16 @@
   "page_published_at": "2026-10-21",
   "content_hash": "d81afa33d00d25eba978bc7dc4f57517673ff31ebf384ef16199ddb4fea4209a",
   "word_count": 384,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-models-google-cloud",
   "last_checked_at": "2026-11-13T05:15:42+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:42+00:00",
-  "content_updated_at": "2026-11-13T05:15:42+00:00"
+  "content_updated_at": "2026-11-13T05:15:42+00:00",
+  "classification_input_hash": "d07c8a47401c25b20aabcf1a01e233b9120f63f241b802520e23a4fa2dc9ac63"
 }

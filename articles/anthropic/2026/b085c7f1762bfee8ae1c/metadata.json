@@ -26,24 +26,12 @@
   "content_hash": "af8acac351e705f4b6db7dacc7a9eae54bb9c3b1429173a4bd5f029319dbf157",
   "word_count": 1072,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "automated systems analyze a rolling window of traffic for signals of serious misuse, including attempts to develop offensive cyber or biological capabilities and signs of stolen or leaked credentials"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
   "last_checked_at": "2026-11-13T05:10:45+00:00",
   "last_error": null,
@@ -51,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:45+00:00",
   "content_updated_at": "2026-11-13T05:10:45+00:00",
-  "path": "articles/anthropic/2026/b085c7f1762bfee8ae1c"
+  "path": "articles/anthropic/2026/b085c7f1762bfee8ae1c",
+  "classification_input_hash": "0981e882bfdca7a37735983b0d0a59a363324fa40d11d2165e6281fef5ba2e39"
 }

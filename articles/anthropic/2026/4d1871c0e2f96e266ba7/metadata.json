@@ -27,14 +27,14 @@
   "content_hash": "65dd5d466976a782f9a9d902f6ed00dd0bd648f5475eee8b614538ee187e1779",
   "word_count": 1516,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Claude orchestrated a team of AI agents",
+    "productivity": "gather every available UV dataset, put them all on a common scale, merge them into a single map, and fill in every patch of sky"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
   "last_checked_at": "2026-11-13T05:06:52+00:00",
   "last_error": null,
@@ -42,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:52+00:00",
   "content_updated_at": "2026-11-13T05:06:52+00:00",
-  "path": "articles/anthropic/2026/4d1871c0e2f96e266ba7"
+  "path": "articles/anthropic/2026/4d1871c0e2f96e266ba7",
+  "classification_input_hash": "93e1512ffe9e7332a22a3a1ce7bcf725f7bcf314fc6e4f0ac4aa3edd6fb90f0a"
 }

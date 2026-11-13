@@ -37,26 +37,12 @@
   "content_hash": "c827ba80c3c72b2feece7285b751fdeb8d67bb7c3f72b1c8d07dd50322e85907",
   "word_count": 2833,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "pretraining",
-      "post-training",
-      "reinforcement learning",
-      "benchmark",
-      "alignment",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "GPT‑4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4-research",
   "last_checked_at": "2026-11-13T05:05:49+00:00",
   "last_error": null,
@@ -65,5 +51,6 @@
   "first_archived_at": "2026-11-13T05:05:49+00:00",
   "content_updated_at": "2026-11-13T05:05:49+00:00",
   "path": "articles/openai/2023/3375c5d27d9b2838217a",
-  "feed_published_at": "2023-03-14"
+  "feed_published_at": "2023-03-14",
+  "classification_input_hash": "463078a69df24694b97a3611e5527979c8bf9a95676150d2ddcddb24f7c4d203"
 }

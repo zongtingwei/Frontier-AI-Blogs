@@ -25,21 +25,12 @@
   "content_hash": "85b93d41c4cd44c74ef7e35aa5c88d55dd693c72f0646acf84776b84a27c15ae",
   "word_count": 452,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "productivity": "It’s about protecting a dev’s flow, reducing repetitive work, and letting engineers focus on design, architecture, and judgment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/jetbrains-2025",
   "last_checked_at": "2026-11-13T05:07:39+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:39+00:00",
   "content_updated_at": "2026-11-13T05:07:39+00:00",
   "path": "articles/openai/2025/5f5dea04ed5fc342196e",
-  "feed_published_at": "2025-11-25"
+  "feed_published_at": "2025-11-25",
+  "classification_input_hash": "2889463f77e60ef81a085c0ac3ad9994bd52cac67249655cbb98b53128e5cb21"
 }

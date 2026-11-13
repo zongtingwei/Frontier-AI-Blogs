@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Starting today, all paying API customers have access to GPT‑4."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4-api-general-availability",
   "last_checked_at": "2026-11-13T05:12:47+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:47+00:00",
   "content_updated_at": "2026-11-13T05:12:47+00:00",
   "path": "articles/openai/2024/e348e92308b875980759",
-  "feed_published_at": "2024-04-24"
+  "feed_published_at": "2024-04-24",
+  "classification_input_hash": "b1e490477c8bd6851209e5e831e34a5b1cfebd753e0ac06dadf61a0d19fd0c0b"
 }

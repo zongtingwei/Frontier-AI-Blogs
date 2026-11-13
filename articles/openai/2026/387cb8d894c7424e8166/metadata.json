@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Our goal with Codex is to move beyond AI that simply generates code and toward systems that can participate in the entire development workflow",
+    "productivity": "uv simplifies dependency and environment management\n- Ruff provides extremely fast linting and formatting"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-to-acquire-astral",
   "last_checked_at": "2026-11-13T05:06:04+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:04+00:00",
   "content_updated_at": "2026-11-13T05:06:04+00:00",
   "path": "articles/openai/2026/387cb8d894c7424e8166",
-  "feed_published_at": "2026-03-19"
+  "feed_published_at": "2026-03-19",
+  "classification_input_hash": "ef52cccb09617d7430585d06a62eee0eee3b657348013a80b0d6b4a03352b900"
 }

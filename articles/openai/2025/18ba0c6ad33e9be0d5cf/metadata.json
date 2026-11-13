@@ -29,15 +29,20 @@
   "page_published_at": "2025-12-11",
   "content_hash": "ff0b48526d45f4dba1c19bf4001efe75fe42b0a7e88fdedd318d1a71a2e81fb7",
   "word_count": 60,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "llm": "GPT‑5.2 is the latest model family in the GPT‑5 series"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
   "last_checked_at": "2026-11-13T05:15:05+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:05+00:00",
-  "content_updated_at": "2026-11-13T05:15:05+00:00"
+  "content_updated_at": "2026-11-13T05:15:05+00:00",
+  "classification_input_hash": "a8d8a8c7fd7dda8fdc85cc517c8839349472ee3726113516195119ce980ff0fd"
 }

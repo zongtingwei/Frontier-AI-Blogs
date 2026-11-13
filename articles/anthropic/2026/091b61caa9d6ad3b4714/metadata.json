@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "91e0ae619a40715649723988ec59e79362cc98d225213b30708e25caadb93c2d",
   "word_count": 1130,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
   "last_checked_at": "2026-11-13T05:04:02+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:02+00:00",
   "content_updated_at": "2026-11-13T05:04:02+00:00",
-  "path": "articles/anthropic/2026/091b61caa9d6ad3b4714"
+  "path": "articles/anthropic/2026/091b61caa9d6ad3b4714",
+  "classification_input_hash": "8eaaad30ef4c655bf1631dfe2f61e5bd84fe8ec5c6d06d91a5f774bcea8e8bdd"
 }

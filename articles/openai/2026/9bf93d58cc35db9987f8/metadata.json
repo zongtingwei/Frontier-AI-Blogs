@@ -35,18 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "GPT‑6 Astra discovered that the agent cached its fixed instructions and tool definitions, but not the growing history of page text and screenshots",
+    "productivity": "The best-performing policy allowed screenshots to accumulate to 20 before cutting back to the most recent one."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/asana-browser-agent",
   "last_checked_at": "2026-11-13T05:17:48+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:48+00:00",
-  "content_updated_at": "2026-11-13T05:17:48+00:00"
+  "content_updated_at": "2026-11-13T05:17:48+00:00",
+  "classification_input_hash": "afb963210f989b06aa2e5c83eb5a6f04494ca48f74f6b181a65f6f7220b264c9"
 }

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "63eab7f31e5c4656f9a53c393b57a82a237a77ac199e6bdafd4d5b7809c778b4",
   "word_count": 712,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We banned a cluster of ChatGPT accounts that were generating short comments and long-form articles about the Ghanaian presidential election"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
   "last_checked_at": "2026-11-13T05:07:14+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:14+00:00",
   "content_updated_at": "2026-11-13T05:07:14+00:00",
   "path": "articles/openai/2025/560b5e96bf118dab52dc",
-  "feed_published_at": "2025-02-01"
+  "feed_published_at": "2025-02-01",
+  "classification_input_hash": "6ce3adeaa123271eadaa70c7c563c5e96898fac98a55f3ed5c3260cc7780e06e"
 }

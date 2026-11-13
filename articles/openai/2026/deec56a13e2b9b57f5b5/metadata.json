@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ]
+    "llm": "Its voice model is full-duplex, which means it can listen and speak at the same time. That eliminates the need for a separate detector"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
   "last_checked_at": "2026-11-13T05:12:34+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:34+00:00",
   "content_updated_at": "2026-11-13T05:12:34+00:00",
   "path": "articles/openai/2026/deec56a13e2b9b57f5b5",
-  "feed_published_at": "2026-08-03"
+  "feed_published_at": "2026-08-03",
+  "classification_input_hash": "71fc09226c8e8634df16c8ca62ad14e663c7d10e6970f7b0316640fbbab34955"
 }

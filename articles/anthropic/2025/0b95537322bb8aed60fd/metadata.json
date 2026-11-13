@@ -26,19 +26,12 @@
   "content_hash": "1fe65bac9de3a0db6691cc6b719b369a886b91cf653c4c1ddd6ccc62e6fe1619",
   "word_count": 1154,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "You’ll also help future Claude models improve at skills like coding, analysis, and reasoning"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
   "last_checked_at": "2026-11-13T05:04:09+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:09+00:00",
   "content_updated_at": "2026-11-13T05:04:09+00:00",
-  "path": "articles/anthropic/2025/0b95537322bb8aed60fd"
+  "path": "articles/anthropic/2025/0b95537322bb8aed60fd",
+  "classification_input_hash": "674fdd403692fbce7670fd177f60746e738d0fda9008e5b64804db51ae1f4e27"
 }

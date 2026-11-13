@@ -28,24 +28,12 @@
   "content_hash": "d9a3f72e6cf49a5d86c6be040e478baff56115952a9b42ac97ae453717e3c439",
   "word_count": 6871,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "Petri successfully elicited a broad set of misaligned behaviors including autonomous deception, oversight subversion, whistleblowing, and cooperation with human misuse"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/petri",
   "last_checked_at": "2026-11-13T05:16:47+00:00",
   "last_error": null,
@@ -55,5 +43,6 @@
   "content_updated_at": "2026-11-13T05:13:48+00:00",
   "path": "articles/anthropic/2025/fdf79b14e258280c0a44",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "adb6e8dde3ab39a64ac65d94435f058ceab8c4d681b35bcc70eea3d1c8271eb2"
 }

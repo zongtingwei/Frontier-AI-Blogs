@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Developers can now use Apple’s Foundation Models framework to hand off to Claude when a request calls for multi-step reasoning, code generation, and more",
+    "productivity": "A study app can define a term on-device, then hand off to Claude when the student follows up"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-foundation-models",
   "last_checked_at": "2026-11-13T05:10:25+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:25+00:00",
   "content_updated_at": "2026-11-13T05:10:25+00:00",
-  "path": "articles/anthropic/2026/a77fbeed543590db549a"
+  "path": "articles/anthropic/2026/a77fbeed543590db549a",
+  "classification_input_hash": "2c612a9f8b0be578e928d5a1c4e8bbfa3972be190c63b75c52dc588a6d355a39"
 }

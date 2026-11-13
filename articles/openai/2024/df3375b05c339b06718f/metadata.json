@@ -27,17 +27,16 @@
   "content_hash": "9905353895896e35fc728175434db9ddd5a109246567fdc22059dc754fd50b46",
   "word_count": 1070,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ]
+    "llm": "Ada’s AI Agent uses a multi-agent configuration, with a central planning agent and a collection of subagents, all powered by OpenAI’s API.",
+    "productivity": "this metric has a massive downstream impact on ROI, including full time equivalent (FTE) savings, customer satisfaction, retention, and new signups."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/ada",
   "last_checked_at": "2026-11-13T05:16:08+00:00",
   "last_error": null,
@@ -45,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:08+00:00",
   "content_updated_at": "2026-11-13T05:16:08+00:00",
-  "path": "articles/openai/2024/df3375b05c339b06718f"
+  "path": "articles/openai/2024/df3375b05c339b06718f",
+  "classification_input_hash": "412f203909ad07a841e03aa44c821042016d033f129ed416954ab84c732fbfd4"
 }

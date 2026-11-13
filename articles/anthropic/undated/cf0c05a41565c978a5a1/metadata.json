@@ -21,20 +21,12 @@
   "content_hash": "3695d7bd890fa4ee31cdefaf6c8d06e77bf0ee6d5eaef3efa5e5d2692029f613",
   "word_count": 597,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "collaboration"
-    ]
+    "productivity": "Their meeting processing pipelines transform conversations into clear, actionable outcomes, while agentic search capabilities help teams find specific information across their entire meeting history."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/circleback",
   "last_checked_at": "2026-11-13T05:11:56+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:56+00:00",
   "content_updated_at": "2026-11-13T05:11:56+00:00",
-  "path": "articles/anthropic/undated/cf0c05a41565c978a5a1"
+  "path": "articles/anthropic/undated/cf0c05a41565c978a5a1",
+  "classification_input_hash": "9e6dbbbd4db1c40a73abf35d22e2e18cd44b3dead02f7de19e1f75c0287c46d6"
 }

@@ -25,21 +25,12 @@
   "content_hash": "440084b48d5dbdcadcd896dcb6bd4aa5c0fba4ff7fa904ef6e8ecb9d5a5018d5",
   "word_count": 1831,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "CUA is trained to interact with graphical user interfaces (GUIs)—the buttons, menus, and text fields people see on a screen"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-operator",
   "last_checked_at": "2026-11-13T05:13:20+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:20+00:00",
   "content_updated_at": "2026-11-13T05:13:20+00:00",
   "path": "articles/openai/2025/f0584842138a52158f51",
-  "feed_published_at": "2025-01-23"
+  "feed_published_at": "2025-01-23",
+  "classification_input_hash": "1eae9e4e3822e400970618d34dd6d8c455c4edcc99b0df9ea4965c85eaf58057"
 }

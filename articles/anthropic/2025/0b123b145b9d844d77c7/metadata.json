@@ -28,16 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow"
-    ]
+    "llm": "Slash commands, agents, MCP servers, and hooks are all extension points you can use to customize your experience with Claude Code.",
+    "productivity": "Plugins help you standardize Claude Code environments around a set of shared best practices."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-plugins",
   "last_checked_at": "2026-11-13T05:04:08+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:08+00:00",
   "content_updated_at": "2026-11-13T05:04:08+00:00",
-  "path": "articles/anthropic/2025/0b123b145b9d844d77c7"
+  "path": "articles/anthropic/2025/0b123b145b9d844d77c7",
+  "classification_input_hash": "ad294faceccc9cb6f530e141e1984e0f02aaed6704f9b036988c48efb0b41f79"
 }

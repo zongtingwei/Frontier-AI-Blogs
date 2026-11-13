@@ -26,17 +26,12 @@
   "content_hash": "c05ecaf7d135660f8849815aa5e3d6ef319678b70dd06377cfbb94f5357373f8",
   "word_count": 544,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Claude Code represents a new era of agentic coding, fundamentally changing how teams build software"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone",
   "last_checked_at": "2026-11-13T05:10:41+00:00",
   "last_error": null,
@@ -44,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:41+00:00",
   "content_updated_at": "2026-11-13T05:10:41+00:00",
-  "path": "articles/anthropic/2025/af173630d9ccc1b04830"
+  "path": "articles/anthropic/2025/af173630d9ccc1b04830",
+  "classification_input_hash": "162bb6feb0518a2dfd83880d6116d43efc5c1fb019ce73ea0fc917ba3171d3d3"
 }

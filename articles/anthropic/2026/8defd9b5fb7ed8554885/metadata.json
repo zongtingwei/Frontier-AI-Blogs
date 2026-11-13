@@ -30,22 +30,12 @@
   "content_hash": "e27f530ad4f866c5f0d24db512702f4adea133a5643970d1bd8a3647cbc4096d",
   "word_count": 1206,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "post-training",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "we articulate a theory—drawing on ideas discussed by many others—that might help explain why modern AI training tends to create human-like AIs. We call it the *persona selection model*."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/persona-selection-model",
   "last_checked_at": "2026-11-13T05:09:28+00:00",
   "last_error": null,
@@ -53,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:28+00:00",
   "content_updated_at": "2026-11-13T05:09:28+00:00",
-  "path": "articles/anthropic/2026/8defd9b5fb7ed8554885"
+  "path": "articles/anthropic/2026/8defd9b5fb7ed8554885",
+  "classification_input_hash": "889cda47a1a8efcbaf80ece9786c6fe2ce048c02a917bc0239bd7af000b428ea"
 }

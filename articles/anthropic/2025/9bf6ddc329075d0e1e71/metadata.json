@@ -37,13 +37,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "context"
-    ]
+    "llm": "Our [new research](https://transformer-circuits.pub/2025/introspection/index.html) provides evidence for some degree of introspective awareness in our current Claude models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/introspection",
   "last_checked_at": "2026-11-13T05:10:00+00:00",
   "last_error": null,
@@ -51,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:00+00:00",
   "content_updated_at": "2026-11-13T05:10:00+00:00",
-  "path": "articles/anthropic/2025/9bf6ddc329075d0e1e71"
+  "path": "articles/anthropic/2025/9bf6ddc329075d0e1e71",
+  "classification_input_hash": "15d883ce4575c4db03a2dc7f879a39e9d2590d3548471d57c9f92255961134c4"
 }

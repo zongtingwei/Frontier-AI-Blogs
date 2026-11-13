@@ -23,11 +23,15 @@
   "language": "en-US",
   "content_hash": "b0db990ba4864a02b59b745818be3b7ce17a6ba2735f4f91f6ae2b26b151bd9f",
   "word_count": 154,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "Training to support learning, teaching, and campus-wide integration with ChatGPT and Codex."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-for-education",
   "last_checked_at": "2026-11-13T05:15:39+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:39+00:00",
   "content_updated_at": "2026-11-13T05:15:39+00:00",
-  "path": "articles/openai/undated/88f88d7d69fda281830b"
+  "path": "articles/openai/undated/88f88d7d69fda281830b",
+  "classification_input_hash": "852e33cea5fe939f77227260fa3d17fec40548bf54560dcf9b5c78f8277f9725"
 }

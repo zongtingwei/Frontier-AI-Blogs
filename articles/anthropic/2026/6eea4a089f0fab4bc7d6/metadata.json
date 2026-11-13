@@ -35,17 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Claude Tag kicks off a dynamic workflow with an orchestration agent that spins up executor subagents to investigate each dependency and source of truth",
+    "productivity": "Claude Tag has been the on-call first responder for CI/CD failures at Anthropic"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/ai-ci-cd-on-call",
   "last_checked_at": "2026-11-13T05:08:18+00:00",
   "last_error": null,
@@ -53,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:18+00:00",
   "content_updated_at": "2026-11-13T05:08:18+00:00",
-  "path": "articles/anthropic/2026/6eea4a089f0fab4bc7d6"
+  "path": "articles/anthropic/2026/6eea4a089f0fab4bc7d6",
+  "classification_input_hash": "56f60bae4bf980dcbc087b3f0e9582e4cb80022c6dbca1b11f447a3bb5f02772"
 }

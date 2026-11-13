@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "60964a9aeb37ba8829b7cf04698d01fa3e43061cde4a43f946406d7e643083b3",
   "word_count": 664,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words. Access is read-only"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
   "last_checked_at": "2026-11-13T05:05:12+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:12+00:00",
   "content_updated_at": "2026-11-13T05:05:12+00:00",
-  "path": "articles/anthropic/2026/259ab2eb05b0186eda5b"
+  "path": "articles/anthropic/2026/259ab2eb05b0186eda5b",
+  "classification_input_hash": "9a90aa80c02d645267241ccfb1407e7957b90e0dadb36870b3f207376f03c2b0"
 }

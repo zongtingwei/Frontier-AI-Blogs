@@ -32,22 +32,12 @@
   "content_hash": "72ec16886a4ce4bdcb22853ffbac3fe6173d4420fd16bb39ff1779b94677c732",
   "word_count": 2206,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We investigate blind spots in frontier monitoring systems, and build a benchmark of evasive transcripts exploiting these blind spots."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/sleight-bench",
   "last_checked_at": "2026-11-13T05:16:36+00:00",
   "last_error": null,
@@ -57,5 +47,6 @@
   "content_updated_at": "2026-11-13T05:10:18+00:00",
   "path": "articles/anthropic/2026/a3a0525aaecaa6a90ffe",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c0c464a08aa39ca7b72d724ec9643259eaf289dfa776b7cd049410f1b798779b"
 }

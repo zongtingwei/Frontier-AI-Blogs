@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "dd5b00bc86d21253adc105d5697064ba3d162d0068dd728ad4f01586f88ff963",
   "word_count": 163,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/on-first-order-meta-learning-algorithms",
   "last_checked_at": "2026-11-13T05:12:10+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:12:10+00:00",
   "content_updated_at": "2026-11-13T05:12:10+00:00",
   "path": "articles/openai/2018/d505c1fa06f78e8b2754",
-  "feed_published_at": "2018-03-08"
+  "feed_published_at": "2018-03-08",
+  "classification_input_hash": "67ae6c7e22d83aa193a6e7ba8698b7b288bbc2eef355f0dda1c2fed50724bfa9"
 }

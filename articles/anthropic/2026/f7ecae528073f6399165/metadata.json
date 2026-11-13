@@ -38,23 +38,12 @@
   "content_hash": "b21b20b1163e5f80cd962c84f3ff725a2e9e550e61bab68b2d5f73f0707d3f52",
   "word_count": 2699,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "a new agentic framework which automatically mitigates safety failures in Large Language Models (LLMs) with minimal human intervention"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/automated-alignment-agent",
   "last_checked_at": "2026-11-13T05:16:46+00:00",
   "last_error": null,
@@ -64,5 +53,6 @@
   "content_updated_at": "2026-11-13T05:13:36+00:00",
   "path": "articles/anthropic/2026/f7ecae528073f6399165",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6ca4646359b998ecbba5ae5af37063985cca553a58139008893acaf3cff2d5d7"
 }

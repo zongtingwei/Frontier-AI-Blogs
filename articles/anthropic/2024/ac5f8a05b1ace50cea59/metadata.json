@@ -33,12 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment"
-    ]
+    "llm": "we set up a series of training environments (we called it a \"curriculum\") where each environment involved some opportunity to cheat the system"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/reward-tampering",
   "last_checked_at": "2026-11-13T05:10:36+00:00",
   "last_error": null,
@@ -46,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
   "content_updated_at": "2026-11-13T05:10:36+00:00",
-  "path": "articles/anthropic/2024/ac5f8a05b1ace50cea59"
+  "path": "articles/anthropic/2024/ac5f8a05b1ace50cea59",
+  "classification_input_hash": "6078735eac781419d54df864823eb907fdd5c58bbb4fdf9189794bcaaed9c435"
 }

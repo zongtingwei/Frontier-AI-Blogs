@@ -30,12 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
+    "productivity": "launching a new SME AI Accelerator in partnership with Booking.com to help 20,000 SMEs from across the economy boost their productivity and grow their businesses with AI"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
   "last_checked_at": "2026-11-13T05:13:04+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:04+00:00",
   "content_updated_at": "2026-11-13T05:13:04+00:00",
   "path": "articles/openai/2026/ea4e4e11d85eb5d77d8c",
-  "feed_published_at": "2026-01-28"
+  "feed_published_at": "2026-01-28",
+  "classification_input_hash": "6c3156f77f01ffe7634f161c9997336fdee571cb1463b4af2aa9034e1bf24c91"
 }

@@ -28,25 +28,12 @@
   "content_hash": "241a14d509d4545e242cf023109e39bc9514179268da3b7f6a609af29124d735",
   "word_count": 2840,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "pretraining",
-      "post-training",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "we analyzed the internal mechanisms of Claude Sonnet 4.5 and found emotion-related representations that shape its behavior"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/emotion-concepts-function",
   "last_checked_at": "2026-11-13T05:05:36+00:00",
   "last_error": null,
@@ -54,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:36+00:00",
   "content_updated_at": "2026-11-13T05:05:36+00:00",
-  "path": "articles/anthropic/2026/2f22c4fbcfb394f6f2e3"
+  "path": "articles/anthropic/2026/2f22c4fbcfb394f6f2e3",
+  "classification_input_hash": "bc7cd453cdb3c7d3513abe1daa5e96577aa1c88df06ed0f4b84ed3fefbdcd971"
 }

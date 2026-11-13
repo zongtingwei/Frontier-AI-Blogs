@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "3760ff95aa5dbd2e1228b955c566d6d8ee8d0fb142a03cecf8de0976f71bdb9a",
   "word_count": 391,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/supporting-nonprofit-and-community-innovation",
   "last_checked_at": "2026-11-13T05:10:44+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:10:44+00:00",
   "content_updated_at": "2026-11-13T05:10:44+00:00",
   "path": "articles/openai/2025/b024ba06f95182ba9c19",
-  "feed_published_at": "2025-08-28"
+  "feed_published_at": "2025-08-28",
+  "classification_input_hash": "865c6a22f8cfac8da8f3c49c4719bf88ab7b56877e25cd6d8b40c7bda8c5d5cb"
 }

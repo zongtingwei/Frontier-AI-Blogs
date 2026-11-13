@@ -37,20 +37,12 @@
   "content_hash": "343e819f2c0df45eaf7fc768ab01fb006dccba4e7c4c32131ac5c6ec9676d843",
   "word_count": 1582,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added. We demonstrate this effect in small models fine-tuned on datasets we constructed."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
   "last_checked_at": "2026-11-13T05:16:38+00:00",
   "last_error": null,
@@ -60,5 +52,6 @@
   "content_updated_at": "2026-11-13T05:10:27+00:00",
   "path": "articles/anthropic/2026/a91f693ccfefbc443422",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c4db38ed57a13c19e6a80d8154b134c64d4141a3165102f9e36773a9a355fcaf"
 }

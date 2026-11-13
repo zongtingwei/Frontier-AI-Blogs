@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "35b778595ef7c32b5859ab6937ec82ea274d1e06b6ad0bee5a817add3301a841",
   "word_count": 650,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
   "last_checked_at": "2026-11-13T05:08:05+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:05+00:00",
   "content_updated_at": "2026-11-13T05:08:05+00:00",
   "path": "articles/openai/2026/69e481323262afa1b521",
-  "feed_published_at": "2026-07-21"
+  "feed_published_at": "2026-07-21",
+  "classification_input_hash": "ab8c213ae5fa86d3d89961831401e761b20f6e1463e7e1bbc272212114afdddf"
 }

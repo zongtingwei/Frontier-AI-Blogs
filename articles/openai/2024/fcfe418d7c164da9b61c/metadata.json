@@ -30,33 +30,19 @@
   "content_hash": "17c019eee5743f2fb3a53724b1055140e532a305950818b5172fdc1a8f2e5027",
   "word_count": 904,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "We've developed a new series of AI models designed to spend more time thinking before they respond. They can reason through complex tasks and solve harder problems than previous models in science, coding, and math."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-o1-preview",
   "last_checked_at": "2026-11-13T05:16:20+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:20+00:00",
-  "content_updated_at": "2026-11-13T05:16:20+00:00"
+  "content_updated_at": "2026-11-13T05:16:20+00:00",
+  "classification_input_hash": "73873f957f5a693071caefc2e82ea91299866eff0488ca5546e31156f2ceb1b9"
 }

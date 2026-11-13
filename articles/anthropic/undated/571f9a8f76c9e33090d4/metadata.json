@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "Claude’s 200k context window dramatically improved Otter’s ability to process long meeting transcripts",
+    "productivity": "Otter automatically analyzes sales calls according to established methodologies and syncs insights directly to CRMs like Salesforce and HubSpot"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/otter",
   "last_checked_at": "2026-11-13T05:07:17+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:17+00:00",
   "content_updated_at": "2026-11-13T05:07:17+00:00",
-  "path": "articles/anthropic/undated/571f9a8f76c9e33090d4"
+  "path": "articles/anthropic/undated/571f9a8f76c9e33090d4",
+  "classification_input_hash": "9758324b5507a6f138aa720ea03c8f55f7cc06b212167f6a4c8555c71fb3f898"
 }

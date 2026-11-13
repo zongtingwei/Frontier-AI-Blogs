@@ -22,24 +22,13 @@
   "word_count": 1607,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "They ran the same questions through five models and scored each on accuracy, empathy, tone, and recommendations.",
+    "life-sciences": "Every answer grounded in 3,200 pages of medically reviewed content, with helpline and partner fallbacks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/epilepsy-foundation",
   "last_checked_at": "2026-11-13T05:06:37+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:37+00:00",
   "content_updated_at": "2026-11-13T05:06:37+00:00",
-  "path": "articles/anthropic/undated/462b77b0bcbc2ab50c3d"
+  "path": "articles/anthropic/undated/462b77b0bcbc2ab50c3d",
+  "classification_input_hash": "2748e7e5582bbd0d3cca905ac227874480132b66cbde8de6ee9767374db6bd64"
 }

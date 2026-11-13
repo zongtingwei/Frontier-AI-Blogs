@@ -26,23 +26,12 @@
   "content_hash": "7465ecb96d46ccd322686ca677736d50d8b7822afa35ab8c5af266d358a77fc6",
   "word_count": 1659,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "recursive self-improvement"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "Making continued AI progress safe and beneficial will require both advances in alignment research and shared standards to guide development across labs and countries."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-standards-next-phase-ai",
   "last_checked_at": "2026-11-13T05:04:22+00:00",
   "last_error": null,
@@ -51,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:04:22+00:00",
   "content_updated_at": "2026-11-13T05:04:22+00:00",
   "path": "articles/openai/2026/10538c022345675d1abd",
-  "feed_published_at": "2026-09-21"
+  "feed_published_at": "2026-09-21",
+  "classification_input_hash": "823cd0dc8f240a484692d2642c31c3ec25ecf13219ac6d27c90acc1e8d79e172"
 }

@@ -26,20 +26,12 @@
   "content_hash": "e214de3284b91a618279e98f3f0de8d9766740d64fcf589bceb00a129344c54c",
   "word_count": 1425,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We used GPT‑4o (re-purposed via a simple prompt) as a monitor for a frontier reasoning model as it trains"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chain-of-thought-monitoring",
   "last_checked_at": "2026-11-13T05:07:47+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:47+00:00",
   "content_updated_at": "2026-11-13T05:07:47+00:00",
   "path": "articles/openai/2025/62125fff56fe4d11f6b2",
-  "feed_published_at": "2025-03-10"
+  "feed_published_at": "2025-03-10",
+  "classification_input_hash": "129f9ca36a38a453d9c7487cbe8c99fb90c1ad08d773006bb36631f70c4bdadb"
 }

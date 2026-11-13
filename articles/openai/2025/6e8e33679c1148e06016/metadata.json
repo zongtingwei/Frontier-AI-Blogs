@@ -25,19 +25,12 @@
   "content_hash": "ebaa1295b570c5e35aa5313ce54bfdbe8be86e11437e6d132a23eb2fd10849ae",
   "word_count": 1191,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "ChatGPT Enterprise helps the Spurs save 1,800 staff hours a month and deepen global fan engagement."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/san-antonio-spurs",
   "last_checked_at": "2026-11-13T05:08:18+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:18+00:00",
   "content_updated_at": "2026-11-13T05:08:18+00:00",
   "path": "articles/openai/2025/6e8e33679c1148e06016",
-  "feed_published_at": "2025-05-07"
+  "feed_published_at": "2025-05-07",
+  "classification_input_hash": "bfda4ce7592addfca3d0b46e1f2ce2c9664b18013fb8443719ae57ed70e248c7"
 }

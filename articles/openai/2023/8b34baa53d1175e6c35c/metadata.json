@@ -33,17 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
+    "llm": "large-scale statistical prediction machines – when a model is given a person’s request, it tries to predict a likely response",
+    "productivity": "Morgan Stanley is using GPT‑4 to power an internal-facing chatbot that performs a comprehensive search of wealth management content"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate",
   "last_checked_at": "2026-11-13T05:19:30+00:00",
   "last_error": null,
@@ -53,5 +46,6 @@
   "content_updated_at": "2026-11-13T05:09:24+00:00",
   "path": "articles/openai/2023/8b34baa53d1175e6c35c",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "14e1b7e11797470f1dfa18385596f0304936308079a220828f3fd4a161950898"
 }

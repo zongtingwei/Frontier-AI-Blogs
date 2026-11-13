@@ -26,19 +26,12 @@
   "content_hash": "d392e0d5c37398f8bdef79e43a0998d3b695710f7503687d4799e7156abc7dd0",
   "word_count": 2604,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "phase two used Claude Sonnet 4.0 and later Sonnet 4.5"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-vend-2",
   "last_checked_at": "2026-11-13T05:08:15+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:15+00:00",
   "content_updated_at": "2026-11-13T05:08:15+00:00",
-  "path": "articles/anthropic/2025/6d9cb3eac49029e539b8"
+  "path": "articles/anthropic/2025/6d9cb3eac49029e539b8",
+  "classification_input_hash": "5098581b76bad9a1a0f320a957d486fe3f6645865c42e5f32b34f2bcf195b060"
 }

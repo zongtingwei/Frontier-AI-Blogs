@@ -41,16 +41,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Agentic coding platforms like Claude Code and Codex can take a research idea and a dataset, write and run an analysis, interpret the output, and iterate autonomously.",
+    "productivity": "Coding agent users are starting more projects, posting more working papers, submitting more grants, and possibly sending out more conference submissions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
   "last_checked_at": "2026-11-13T05:13:19+00:00",
   "last_error": null,
@@ -58,5 +52,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:19+00:00",
   "content_updated_at": "2026-11-13T05:13:19+00:00",
-  "path": "articles/anthropic/2026/efe2b5110c7bf124752b"
+  "path": "articles/anthropic/2026/efe2b5110c7bf124752b",
+  "classification_input_hash": "2fdd7fa360b1afb12180add77ed00e4a41ae70759be75fde33bf13a2ca4633e7"
 }

@@ -29,23 +29,12 @@
   "content_hash": "066f1bad60137d539283dc112395d5a6344a4d9c343ad9a79a06f1f1585d60bb",
   "word_count": 1616,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "post-training",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We propose model spec midtraining (MSM), a method for shaping how models generalize from alignment fine-tuning (AFT)."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/msm",
   "last_checked_at": "2026-11-13T05:16:21+00:00",
   "last_error": null,
@@ -55,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:05:19+00:00",
   "path": "articles/anthropic/2026/28d21751be2cd5658c37",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0c3a718d754688069d7a35ab17837181a00a89ef8df8b4b32d1a02d2cbb9573c"
 }

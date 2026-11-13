@@ -24,24 +24,9 @@
   "language": "en-US",
   "content_hash": "00318b30599886c686993487eb86492101ab1f93d4509de3ae24660848c50e84",
   "word_count": 1492,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
   "last_checked_at": "2026-11-13T05:06:22+00:00",
   "last_error": null,
@@ -50,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:06:22+00:00",
   "content_updated_at": "2026-11-13T05:06:22+00:00",
   "path": "articles/openai/2026/3ff02964da6b7f4fea83",
-  "feed_published_at": "2026-08-17"
+  "feed_published_at": "2026-08-17",
+  "classification_input_hash": "b643963abac6d2aeb69803c6458bd85705e133b0891671b7f77e61928e19059e"
 }

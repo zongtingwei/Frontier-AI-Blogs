@@ -30,11 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "improved instruction following and an adaptive reasoning capability that lets it decide when to think before responding"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
   "last_checked_at": "2026-11-13T05:11:44+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:11:44+00:00",
   "content_updated_at": "2026-11-13T05:11:44+00:00",
   "path": "articles/openai/2025/c8672ece69756dddd23a",
-  "feed_published_at": "2025-11-12"
+  "feed_published_at": "2025-11-12",
+  "classification_input_hash": "61de07a8e380392fc9477a92b530270d30af60e4a2034965a4ce70f4f985f3e1"
 }

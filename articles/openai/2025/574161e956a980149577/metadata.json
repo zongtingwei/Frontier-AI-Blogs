@@ -29,31 +29,19 @@
   "content_hash": "936607408b74f7ea367a3333c07f7934018b2a880e3c81959912c40dd9e16f29",
   "word_count": 637,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "Philips is intentionally moving employees along a curve: Toy → Tool → Transformation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/philips",
   "last_checked_at": "2026-11-13T05:15:24+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:24+00:00",
-  "content_updated_at": "2026-11-13T05:15:24+00:00"
+  "content_updated_at": "2026-11-13T05:15:24+00:00",
+  "classification_input_hash": "3e5911d3f6f8e99954a3e0f3b6497e08647dd010f8a3426d3a37be372f6a2ed5"
 }

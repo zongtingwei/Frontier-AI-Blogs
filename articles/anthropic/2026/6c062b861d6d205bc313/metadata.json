@@ -26,15 +26,9 @@
   "language": "en",
   "content_hash": "ca55eab96cbb90b7a1f88f37ca93291bbe6d839306c4879fd33d4b51983b5170",
   "word_count": 367,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/genesis-mission-commitment",
   "last_checked_at": "2026-11-13T05:08:11+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:11+00:00",
   "content_updated_at": "2026-11-13T05:08:11+00:00",
-  "path": "articles/anthropic/2026/6c062b861d6d205bc313"
+  "path": "articles/anthropic/2026/6c062b861d6d205bc313",
+  "classification_input_hash": "f293509b76a5d82a422d5a8facfd666fa7d7dd68b68202bb813a2d2227cd871a"
 }

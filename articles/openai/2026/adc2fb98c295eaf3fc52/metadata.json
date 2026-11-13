@@ -29,18 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "It needs a way to understand a task, maintain context over time, inspect relevant information, call tools, expose progress, handle failures, request human approval",
+    "productivity": "an engineering workflow, an operations dashboard, a security investigation, a customer-support console"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/codex-as-a-platform",
   "last_checked_at": "2026-11-13T05:19:46+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:10:39+00:00",
   "path": "articles/openai/2026/adc2fb98c295eaf3fc52",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f04caab2ea5ca6dd277ba88428cb223b38b1146608550dd686ffa7b737446cf6"
 }

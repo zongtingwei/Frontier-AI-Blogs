@@ -21,20 +21,9 @@
   "language": "en",
   "content_hash": "0ffb55d1e7af51cfb3aac858f6e18035c313aa4b6718c1893e6aeee69445a60a",
   "word_count": 296,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/partnerships",
   "last_checked_at": "2026-11-13T05:19:30+00:00",
   "last_error": null,
@@ -44,5 +33,6 @@
   "content_updated_at": "2026-11-13T05:11:55+00:00",
   "path": "articles/anthropic/undated/ce196ca9fba47cb74cfc",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "eaaa74890de73e24226a6922b0863e6598fd24459af8f31c338e8d4cea26ddaa"
 }

@@ -27,17 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "meeting",
-      "workflow"
-    ]
+    "llm": "we described how AI models are rapidly reducing the required resources, time, and skill required to find and exploit vulnerabilities in software.",
+    "productivity": "we offer security recommendations and practical tips based on what our security teams and researchers have observed and learned from using frontier AI models to secure real codebases and systems."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense",
   "last_checked_at": "2026-11-13T05:10:42+00:00",
   "last_error": null,
@@ -45,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:42+00:00",
   "content_updated_at": "2026-11-13T05:10:42+00:00",
-  "path": "articles/anthropic/2026/afd2d1340446eeb32619"
+  "path": "articles/anthropic/2026/afd2d1340446eeb32619",
+  "classification_input_hash": "7d5f2fbb329ae2af0ae2a79dad36474ae1482cc979c92e96c5eb11e2f4baa9c4"
 }

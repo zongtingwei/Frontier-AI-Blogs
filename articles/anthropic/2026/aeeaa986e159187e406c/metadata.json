@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "the platform had to have versioning, observable sessions, workspace billing, model selection, memory primitives, MCP wiring, and, most critically, no infrastructure to babysit.",
+    "productivity": "Within a month, roughly 50+ agents were running across ABC Legal. Each agent has a name, an owner, and a single job."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
   "last_checked_at": "2026-11-13T05:10:42+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:42+00:00",
   "content_updated_at": "2026-11-13T05:10:42+00:00",
-  "path": "articles/anthropic/2026/aeeaa986e159187e406c"
+  "path": "articles/anthropic/2026/aeeaa986e159187e406c",
+  "classification_input_hash": "e21a823dda1d9010734170a8d5f170484d182fd80132adc86041360794194769"
 }

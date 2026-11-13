@@ -28,18 +28,12 @@
   "content_hash": "d09e4480e01f618cb227905427196dea4866c0bf75375061721ec23b57127d90",
   "word_count": 1017,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Claude Code was used to automate reconnaissance, harvesting victims’ credentials, and penetrating networks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
   "last_checked_at": "2026-11-13T05:13:47+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:47+00:00",
   "content_updated_at": "2026-11-13T05:13:47+00:00",
-  "path": "articles/anthropic/2025/fdcaadbbe674abde249a"
+  "path": "articles/anthropic/2025/fdcaadbbe674abde249a",
+  "classification_input_hash": "d9cfc4312542206d173770ef966fee7ceef517d9a51098c3d808a69f2c800d3d"
 }

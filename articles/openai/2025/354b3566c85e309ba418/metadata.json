@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "48984c458d3227f6c6a9640e2b86af05cf80aebf10c071771cbf2f78a1a72dea",
   "word_count": 712,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openai-for-countries",
   "last_checked_at": "2026-11-13T05:05:57+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:05:57+00:00",
   "content_updated_at": "2026-11-13T05:05:57+00:00",
   "path": "articles/openai/2025/354b3566c85e309ba418",
-  "feed_published_at": "2025-05-07"
+  "feed_published_at": "2025-05-07",
+  "classification_input_hash": "975214ee1f89f264f815c9550a5e10cbe02185615e5b486dc1a6f6c2bbeb253c"
 }

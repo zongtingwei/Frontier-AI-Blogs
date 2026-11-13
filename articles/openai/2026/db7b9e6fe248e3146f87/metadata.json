@@ -25,14 +25,12 @@
   "content_hash": "8da46dd9968a36a36d7bf8ce0770015c2339fb211efdaced6ad93261b6d54e7f",
   "word_count": 778,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "The talent acquisition team used ChatGPT Work to build a talent market intelligence tool that takes a job description, researches comparable roles, benchmarks compensation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/oracle",
   "last_checked_at": "2026-11-13T05:12:22+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:22+00:00",
   "content_updated_at": "2026-11-13T05:12:22+00:00",
   "path": "articles/openai/2026/db7b9e6fe248e3146f87",
-  "feed_published_at": "2026-10-08"
+  "feed_published_at": "2026-10-08",
+  "classification_input_hash": "546d8089de77bba05e81dc677924500bc0d79dc7cc318b246248fd2074cb88cb"
 }

@@ -29,25 +29,19 @@
   "content_hash": "077d0a4bb8e7c50aac3df7618b62fe0447edaa32f027e8f8eb4b7a31cb66b5d9",
   "word_count": 940,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "collaboration"
-    ]
+    "llm": "sets out how we identify, evaluate, and manage serious risks from advanced AI systems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-responsible-ai-across-europe",
   "last_checked_at": "2026-11-13T05:17:52+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:52+00:00",
-  "content_updated_at": "2026-11-13T05:17:52+00:00"
+  "content_updated_at": "2026-11-13T05:17:52+00:00",
+  "classification_input_hash": "809763fa83f9eba4ed2cad63ad14c653b81cfec8ac110b9bdd5ccea1e151be6a"
 }

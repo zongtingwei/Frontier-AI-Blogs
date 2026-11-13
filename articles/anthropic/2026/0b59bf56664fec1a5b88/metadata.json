@@ -32,14 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ]
+    "llm": "Prompt caching saves that state (the key–value, or KV, cache): when a request starts with the same prefix, Claude reads it back instead of recomputing it."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
   "last_checked_at": "2026-11-13T05:04:09+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:09+00:00",
   "content_updated_at": "2026-11-13T05:04:09+00:00",
-  "path": "articles/anthropic/2026/0b59bf56664fec1a5b88"
+  "path": "articles/anthropic/2026/0b59bf56664fec1a5b88",
+  "classification_input_hash": "2a51c89616e7385b689ca230642215b0678dd4546dfd8e685d36d699d2ba453e"
 }

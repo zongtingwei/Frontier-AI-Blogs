@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "specialized agents review the agreement in parallel for such things as market deviations and risk allocation, interactions between clauses, and ambiguities",
+    "productivity": "Agreement Analyzer integrates Sullivan & Cromwell’s workflows, curated firm precedents, negotiating playbooks and ChatGPT Enterprise."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sullivan-cromwell",
   "last_checked_at": "2026-11-13T05:09:45+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:45+00:00",
   "content_updated_at": "2026-11-13T05:09:45+00:00",
   "path": "articles/openai/2026/94eadcab22c41e356a1d",
-  "feed_published_at": "2026-10-15"
+  "feed_published_at": "2026-10-15",
+  "classification_input_hash": "0dddc8f8b675a500976444e1aa7df64188d3f715c6db7e77bcb65e831b4c1ce5"
 }

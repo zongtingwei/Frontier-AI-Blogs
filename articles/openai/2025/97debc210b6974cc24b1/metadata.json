@@ -28,14 +28,14 @@
   "content_hash": "cbc439f12abfd8033d328341919319568a4d8e4233523950f08a2a1f2d415470",
   "word_count": 657,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Developers can use the Apps SDK—now in beta—to build chat-native experiences that bring context and action directly into ChatGPT.",
+    "productivity": "Apps extend ChatGPT conversations by bringing in new context and letting users take actions like order groceries, turn an outline into a slide deck, or search for an apartment."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
   "last_checked_at": "2026-11-13T05:09:52+00:00",
   "last_error": null,
@@ -44,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:09:52+00:00",
   "content_updated_at": "2026-11-13T05:09:52+00:00",
   "path": "articles/openai/2025/97debc210b6974cc24b1",
-  "feed_published_at": "2025-12-17"
+  "feed_published_at": "2025-12-17",
+  "classification_input_hash": "5e4d582e0c4448121e3f835ccede5f02f465f9f02a72db88d590002b35c1535d"
 }

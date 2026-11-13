@@ -25,17 +25,9 @@
   "language": "en",
   "content_hash": "6f684190111cbd7d912e8ace772e351448ded9a252e05267ce44ab1bddb5eca8",
   "word_count": 462,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "life sciences",
-      "healthcare",
-      "medicine"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/narasimhan-board",
   "last_checked_at": "2026-11-13T05:12:17+00:00",
   "last_error": null,
@@ -43,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:17+00:00",
   "content_updated_at": "2026-11-13T05:12:17+00:00",
-  "path": "articles/anthropic/2026/d97dfad68cf12bf44732"
+  "path": "articles/anthropic/2026/d97dfad68cf12bf44732",
+  "classification_input_hash": "aaa84412affa2b28a9d86d3db2150f9208fa55a27dbbc92c7fc5af266ea33304"
 }

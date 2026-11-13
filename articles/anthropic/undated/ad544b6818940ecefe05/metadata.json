@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "c86da360c7edf3884fb861f28f79ed9e07ef3a4d3c8cc965009f912dc711fce4",
   "word_count": 100,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A skill is a set of instructions - packaged as a simple folder - that teaches Claude how to handle specific tasks or workflows",
+    "productivity": "This guide covers everything you need to know to build effective skills - from planning and structure to testing and distribution."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude",
   "last_checked_at": "2026-11-13T05:10:38+00:00",
   "last_error": null,
@@ -32,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:38+00:00",
   "content_updated_at": "2026-11-13T05:10:38+00:00",
-  "path": "articles/anthropic/undated/ad544b6818940ecefe05"
+  "path": "articles/anthropic/undated/ad544b6818940ecefe05",
+  "classification_input_hash": "d673bcc3e180501f2c5ffd3d8bacc5bc5555c1f5473b8d7bc3609f02995cd0d2"
 }

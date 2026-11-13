@@ -35,23 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "presentation",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "the platform orchestrates nine specialized large language models and more than 80 integrated tools, dynamically assigning each task to the best-suited component",
+    "productivity": "Super Agent, a no-code, customizable AI agent that helps users automate real-world tasks like making a phone call, generating a presentation, or turning a recipe into a short video"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/genspark",
   "last_checked_at": "2026-11-13T05:16:11+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:11+00:00",
-  "content_updated_at": "2026-11-13T05:16:11+00:00"
+  "content_updated_at": "2026-11-13T05:16:11+00:00",
+  "classification_input_hash": "c9f46315e1428ed56044d909b22e6e816d12b55026b6e84321a4cc8dff87cc2f"
 }

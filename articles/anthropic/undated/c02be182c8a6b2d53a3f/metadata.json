@@ -21,19 +21,12 @@
   "content_hash": "acd6e68fe4e860f3ca29990d615a34df073528e645b9af9503ed695d0a695cb8",
   "word_count": 768,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow"
-    ]
+    "productivity": "Sales managers can now track team performance across up to 30 meetings at once, identify areas for improvement, and provide data-driven coaching"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tldv",
   "last_checked_at": "2026-11-13T05:11:23+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:23+00:00",
   "content_updated_at": "2026-11-13T05:11:23+00:00",
-  "path": "articles/anthropic/undated/c02be182c8a6b2d53a3f"
+  "path": "articles/anthropic/undated/c02be182c8a6b2d53a3f",
+  "classification_input_hash": "6ce89a477d2eab87405c4c5f5be7eeb005679635abec0a7ff8050b08f465c885"
 }

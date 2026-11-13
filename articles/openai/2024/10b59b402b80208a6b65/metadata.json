@@ -30,19 +30,12 @@
   "content_hash": "ee87bb2a00e509a6d0ada95353fdc1413e75c42f5d8e262f69e184ddf0245373",
   "word_count": 2712,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "a benchmark for evaluating large language models’ (LLMs’) abilities to solve real-world software issues sourced from GitHub"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-swe-bench-verified",
   "last_checked_at": "2026-11-13T05:04:24+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:04:24+00:00",
   "content_updated_at": "2026-11-13T05:04:24+00:00",
   "path": "articles/openai/2024/10b59b402b80208a6b65",
-  "feed_published_at": "2024-08-13"
+  "feed_published_at": "2024-08-13",
+  "classification_input_hash": "96a3ff75a85e515f0654ab4292f53dd0ecc69460e4a214deca2c5982edbcde8b"
 }

@@ -29,14 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "workflow",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "Knowledge workers primarily use Codex to create reports, spreadsheets, presentations, contracts, and other work products"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-for-knowledge-work",
   "last_checked_at": "2026-11-13T05:06:38+00:00",
   "last_error": null,
@@ -45,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:38+00:00",
   "content_updated_at": "2026-11-13T05:06:38+00:00",
   "path": "articles/openai/2026/473eced4d0d7fe183ce0",
-  "feed_published_at": "2026-06-02"
+  "feed_published_at": "2026-06-02",
+  "classification_input_hash": "1ff3c64947098e83865a3dd866fd3075a470948be4df29d85436b53eab201f50"
 }

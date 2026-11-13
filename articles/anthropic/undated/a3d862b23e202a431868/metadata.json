@@ -24,13 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "workflow"
-    ]
+    "productivity": "Cut a monthly reporting spreadsheet from a week of work to 30 seconds with Claude Fable and Claude in Excel"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/montgomery-county-food-bank",
   "last_checked_at": "2026-11-13T05:10:19+00:00",
   "last_error": null,
@@ -38,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:19+00:00",
   "content_updated_at": "2026-11-13T05:10:19+00:00",
-  "path": "articles/anthropic/undated/a3d862b23e202a431868"
+  "path": "articles/anthropic/undated/a3d862b23e202a431868",
+  "classification_input_hash": "aea1f36737987c17aea6eacc68385ec4cedc0aea70ca7a27802f5f3fe9f2975e"
 }

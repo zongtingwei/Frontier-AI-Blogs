@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "8b61d0819e4c861961d1a9ff9a995e92404b58d73348a0848a5afc2050ca0cd2",
   "word_count": 287,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/leadership-team-update",
   "last_checked_at": "2026-11-13T05:06:33+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:06:33+00:00",
   "content_updated_at": "2026-11-13T05:06:33+00:00",
   "path": "articles/openai/2022/451df5c415975b33778c",
-  "feed_published_at": "2022-05-05"
+  "feed_published_at": "2022-05-05",
+  "classification_input_hash": "e33176c4c02c93858f4c7858c81f06cc0387ea8834ef7a186a39792e876b0faa"
 }

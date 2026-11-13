@@ -21,20 +21,12 @@
   "content_hash": "ae9705a3a798de1a21797d7f32a049bf1be114b6488b49af24b799d84eed82cb",
   "word_count": 1557,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "coding"
-    ]
+    "productivity": "he used Claude Code to rewrite the app in Swift, from scratch, in a few hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks",
   "last_checked_at": "2026-11-13T05:11:55+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:55+00:00",
   "content_updated_at": "2026-11-13T05:11:55+00:00",
-  "path": "articles/anthropic/2026/ce59d19e0f032d287e20"
+  "path": "articles/anthropic/2026/ce59d19e0f032d287e20",
+  "classification_input_hash": "28506818f14400bde832c3a096cf8f0209c436da0e20932df8f41152e75623f7"
 }

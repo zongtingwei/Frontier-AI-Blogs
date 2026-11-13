@@ -22,14 +22,14 @@
   "content_hash": "ef7a2c7aa6ca4184714e15651d6f791082056cdbafbb1492aa1d93d05cd2df36",
   "word_count": 695,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "agent security starts with architecture, and why we designed Managed Agents around four principles",
+    "productivity": "agents have become more capable and are taking on more critical work, like fixing broken builds, testing releases, triaging alerts, and working through your bug backlog."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
   "last_checked_at": "2026-11-13T05:11:32+00:00",
   "last_error": null,
@@ -37,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:32+00:00",
   "content_updated_at": "2026-11-13T05:11:32+00:00",
-  "path": "articles/anthropic/2026/c3d1bbdfab443c537394"
+  "path": "articles/anthropic/2026/c3d1bbdfab443c537394",
+  "classification_input_hash": "304ad3a592f92f878f41fd6ca5f15dcc4f3778e51b95bf39db6c1735db04235b"
 }

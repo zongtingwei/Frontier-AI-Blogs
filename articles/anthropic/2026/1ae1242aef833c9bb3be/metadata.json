@@ -29,21 +29,12 @@
   "content_hash": "8afc7479c6289b4173ed41487cde66eafbf43b66d530670dc64560f5b521ee6e",
   "word_count": 2251,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "post-training",
-      "alignment"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "map out how their neural activity defines a “persona space,” and situate the Assistant persona within that space"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/assistant-axis",
   "last_checked_at": "2026-11-13T05:04:45+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:45+00:00",
   "content_updated_at": "2026-11-13T05:04:45+00:00",
-  "path": "articles/anthropic/2026/1ae1242aef833c9bb3be"
+  "path": "articles/anthropic/2026/1ae1242aef833c9bb3be",
+  "classification_input_hash": "c264e3bf7eb4b5aee4f539dfcdb9167972ff5dd7a39be20ea4fdf247a885deda"
 }

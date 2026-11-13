@@ -26,20 +26,19 @@
   "content_hash": "bc36ed3732cf9d740f970730941b98496a04b04779d4efd36335b3ea0fd7df02",
   "word_count": 47,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "OpenAI’s Marketing team uses ChatGPT Work to develop stronger ideas"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work",
   "last_checked_at": "2026-11-13T05:17:48+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:48+00:00",
-  "content_updated_at": "2026-11-13T05:17:48+00:00"
+  "content_updated_at": "2026-11-13T05:17:48+00:00",
+  "classification_input_hash": "b14d812d1fdd0dfba6b01e306120db433667a25b1fbac0426bb370c74d4d820c"
 }

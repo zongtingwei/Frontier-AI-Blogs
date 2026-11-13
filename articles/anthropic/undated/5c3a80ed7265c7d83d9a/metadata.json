@@ -21,14 +21,14 @@
   "content_hash": "742d98e61b01c3b9afaa229c0578da2de1bb1d8773dab24cf2528d0fd8f0d100",
   "word_count": 1522,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "A CARM colleague ran 20 real feedback cases through Claude, graded against the team’s standard guidance, then compared the results to the original human grades. Claude agreed about 75% of the time.",
+    "productivity": "feedback analysis that used to take up to a week now takes about an hour"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/prosper-global",
   "last_checked_at": "2026-11-13T05:07:31+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:31+00:00",
   "content_updated_at": "2026-11-13T05:07:31+00:00",
-  "path": "articles/anthropic/undated/5c3a80ed7265c7d83d9a"
+  "path": "articles/anthropic/undated/5c3a80ed7265c7d83d9a",
+  "classification_input_hash": "f076f47a9f38fae66389d2f89d73662b3c7c9554320fa596151600463dff2b2b"
 }

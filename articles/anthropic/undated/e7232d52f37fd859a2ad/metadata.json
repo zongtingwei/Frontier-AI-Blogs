@@ -27,28 +27,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "protein",
-      "genomics",
-      "life sciences",
-      "healthcare",
-      "molecular"
-    ]
+    "llm": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1.",
+    "productivity": "world’s most advanced models for coding and knowledge work",
+    "life-sciences": "Mythos 5.1 proved able to design very high-affinity binders."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
   "last_checked_at": "2026-11-13T05:19:32+00:00",
   "last_error": null,
@@ -58,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:12:55+00:00",
   "path": "articles/anthropic/undated/e7232d52f37fd859a2ad",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3c2e33b09ff7c07b70da95bc099c38edbad93e1024289d8570e9ea3483c7d398"
 }

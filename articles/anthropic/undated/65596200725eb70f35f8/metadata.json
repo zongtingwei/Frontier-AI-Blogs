@@ -21,22 +21,12 @@
   "content_hash": "93cc94033e5d630828dd329759f463ea08cf70d00f50d68411918349c99ce5b6",
   "word_count": 1511,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "meeting",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "When a new lead comes in, it scores a fit rating, creates the deal in HubSpot, pulls contact info, and posts a summary to Slack."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/blank-metal-qa",
   "last_checked_at": "2026-11-13T05:07:53+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:53+00:00",
   "content_updated_at": "2026-11-13T05:07:53+00:00",
-  "path": "articles/anthropic/undated/65596200725eb70f35f8"
+  "path": "articles/anthropic/undated/65596200725eb70f35f8",
+  "classification_input_hash": "da51b8dcf0716a9102ef3db928d3f07029547c87aae10e2dae0b9c8f93d1b507"
 }

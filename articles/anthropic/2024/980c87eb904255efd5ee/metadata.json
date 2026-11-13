@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "203c751497f8afdccff58d5f34e8861af788ffce982cbc868720567a791d5fa3",
   "word_count": 480,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document",
-      "coding"
-    ],
-    "life-sciences": [
-      "drug discovery"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/expanding-access-to-claude-for-government",
   "last_checked_at": "2026-11-13T05:09:51+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:51+00:00",
   "content_updated_at": "2026-11-13T05:09:51+00:00",
-  "path": "articles/anthropic/2024/980c87eb904255efd5ee"
+  "path": "articles/anthropic/2024/980c87eb904255efd5ee",
+  "classification_input_hash": "205f3d54cdc3b76de1d5edb769c2b035585003a253e0a748914b9d151d79f5d9"
 }

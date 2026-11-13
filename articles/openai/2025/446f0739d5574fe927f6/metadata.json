@@ -25,20 +25,12 @@
   "content_hash": "e0a5de0aa31f2d7935718a72916d81870eb690fc5d6826fe64e6a4807739e81f",
   "word_count": 838,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Target will continue relying on ChatGPT Enterprise—built to work safely with its proprietary data—to move faster, cut through busywork, and give teams more room to be creative."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/target-partnership",
   "last_checked_at": "2026-11-13T05:06:32+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:32+00:00",
   "content_updated_at": "2026-11-13T05:06:32+00:00",
   "path": "articles/openai/2025/446f0739d5574fe927f6",
-  "feed_published_at": "2025-11-19"
+  "feed_published_at": "2025-11-19",
+  "classification_input_hash": "8572726d073085acc81c67648bd37f5c6b63ac0be7c0088a4215503f18fc4922"
 }

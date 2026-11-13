@@ -29,18 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "document",
-      "meeting",
-      "coding"
-    ]
+    "llm": "Opus 5.5 already thinks before every reply",
+    "productivity": "Give the whole task in one message. Name the finish line, like âthe tests passâ or âevery endpoint is migrated.â"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
   "last_checked_at": "2026-11-13T05:09:42+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:42+00:00",
   "content_updated_at": "2026-11-13T05:09:42+00:00",
-  "path": "articles/anthropic/2026/9461f7b3268afc679df1"
+  "path": "articles/anthropic/2026/9461f7b3268afc679df1",
+  "classification_input_hash": "04fef22bdebcdeec5b49778e910bdc98a448e395d7e02aa0f87663fe52ea8f8f"
 }

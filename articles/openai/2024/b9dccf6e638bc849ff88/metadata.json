@@ -27,14 +27,12 @@
   "content_hash": "be0fa5174d8f7455b4d3fc6db5405fa5a5ad87e9206e34e1915eaad147b9d700",
   "word_count": 916,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "using the same infrastructure to try to answer questions and complete scripting and vulnerability research tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
   "last_checked_at": "2026-11-13T05:11:08+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:11:08+00:00",
   "content_updated_at": "2026-11-13T05:11:08+00:00",
   "path": "articles/openai/2024/b9dccf6e638bc849ff88",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "f3556649e8770df5ebe70186819b63cdc664b993d67ed0add326f548c529358f"
 }

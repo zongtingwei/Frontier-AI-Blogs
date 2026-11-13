@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "641137f9312977843d2abc079c12e002a679b96850486ec1e98b2f74608ac21f",
   "word_count": 206,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "more than 20 major announcements across ChatGPT, Codex, our models, and entirely new forms of working with AI"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/devday-2026-recap",
   "last_checked_at": "2026-11-13T05:07:43+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:43+00:00",
   "content_updated_at": "2026-11-13T05:07:43+00:00",
   "path": "articles/openai/2026/6071f63e21f6425413eb",
-  "feed_published_at": "2026-09-29"
+  "feed_published_at": "2026-09-29",
+  "classification_input_hash": "4f5c87a25a23e3806747b2c3c844ee6fc2066c07a150b51f237082ad5a02b79f"
 }

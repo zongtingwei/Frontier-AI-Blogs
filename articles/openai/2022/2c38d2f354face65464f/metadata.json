@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "7d1eb4d896f2f0e2dfb385328f5a9d473311df623aefc437faa54ccbd8bef0c6",
   "word_count": 171,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a prior that generates a CLIP image embedding given a text caption, and a decoder that generates an image conditioned on the image embedding"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hierarchical-text-conditional-image-generation-with-clip-latents",
   "last_checked_at": "2026-11-13T05:05:27+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:05:27+00:00",
   "content_updated_at": "2026-11-13T05:05:27+00:00",
   "path": "articles/openai/2022/2c38d2f354face65464f",
-  "feed_published_at": "2022-04-13"
+  "feed_published_at": "2022-04-13",
+  "classification_input_hash": "c24ffa19246e1794531ef02d2d626884c7839e9f752ac9f5ab5398c1111a15d9"
 }

@@ -36,16 +36,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Build and refine the agentic workflow: the custom Claude Code dynamic workflow that distributes the modernization across many smaller parallel subagent workstreams that produce the changes.",
+    "productivity": "For example, every change to a critical banking system must go through change management, review, and approval."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
   "last_checked_at": "2026-11-13T05:10:02+00:00",
   "last_error": null,
@@ -53,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:02+00:00",
   "content_updated_at": "2026-11-13T05:10:02+00:00",
-  "path": "articles/anthropic/2026/9d1a27ac9ae26cbd5dfd"
+  "path": "articles/anthropic/2026/9d1a27ac9ae26cbd5dfd",
+  "classification_input_hash": "0f5ea70e583b5ed91519ad50c751141acbf8b2ab26bccefe067fe76955ac04c5"
 }

@@ -26,21 +26,12 @@
   "content_hash": "8a29f483503afb493b270355a09c3a989aa6055d84ee2e8d46e03f5569462894",
   "word_count": 2606,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "meeting",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Claude reconciles your books against every place money moves: sales settlements, card spend, and payroll"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
   "last_checked_at": "2026-11-13T05:12:40+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:40+00:00",
   "content_updated_at": "2026-11-13T05:12:40+00:00",
-  "path": "articles/anthropic/2026/e0e2d5ce9e918331a6f1"
+  "path": "articles/anthropic/2026/e0e2d5ce9e918331a6f1",
+  "classification_input_hash": "5fe27e0ecfb0d016b6a31a70ab0e44d0c27af037189dbb5d46f71b047e053305"
 }

@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ]
+    "llm": "the Nerdy personality reward showed a clear tendency to score outputs to the same problem with “goblin” or “gremlin” higher than outputs without"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/where-the-goblins-came-from",
   "last_checked_at": "2026-11-13T05:09:25+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:25+00:00",
   "content_updated_at": "2026-11-13T05:09:25+00:00",
   "path": "articles/openai/2026/8b7276cd935e31848cb5",
-  "feed_published_at": "2026-04-29"
+  "feed_published_at": "2026-04-29",
+  "classification_input_hash": "ff995069739035716951a4dbc1e9e13aa1566713b7fd180fefd13f2d2d9112cf"
 }

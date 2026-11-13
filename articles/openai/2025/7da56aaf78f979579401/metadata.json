@@ -26,15 +26,9 @@
   "language": "en-US",
   "content_hash": "0f006f62804a03c348f14e0a7d65cf1f649e76c147aef3231992c7f43f702172",
   "word_count": 1027,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openais-economic-blueprint",
   "last_checked_at": "2026-11-13T05:19:28+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "content_updated_at": "2026-11-13T05:08:51+00:00",
   "path": "articles/openai/2025/7da56aaf78f979579401",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d45dfd08ce6807bbc1626081401b9a1c2c1f22589d7d2c5ee19a7a21428a14e8"
 }

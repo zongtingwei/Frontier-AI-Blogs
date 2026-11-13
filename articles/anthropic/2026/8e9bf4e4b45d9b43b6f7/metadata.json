@@ -38,14 +38,12 @@
   "content_hash": "8c50cdf925c43c736c13a89504fddf4f529bb6b998c626dfdc7512e65d596e68",
   "word_count": 5515,
   "tags": [
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "Labs in China have remained close by exploiting loopholes in US export control policies, and by carrying out large-scale distillation attacks that harvest the innovations of US models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/2028-ai-leadership",
   "last_checked_at": "2026-11-13T05:09:29+00:00",
   "last_error": null,
@@ -53,5 +51,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:29+00:00",
   "content_updated_at": "2026-11-13T05:09:29+00:00",
-  "path": "articles/anthropic/2026/8e9bf4e4b45d9b43b6f7"
+  "path": "articles/anthropic/2026/8e9bf4e4b45d9b43b6f7",
+  "classification_input_hash": "bd5c25a42e3817a3caa1154ac18e7805cd47308f737692c0c4ec4e7f987d605a"
 }

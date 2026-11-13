@@ -26,9 +26,15 @@
   "language": "en-US",
   "content_hash": "7798918bf44cbf70d500210858152bcea8929047e480036684fc0ba1ed8d9d89",
   "word_count": 965,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an analysis of more than 800,000 messages from U.S. ChatGPT users",
+    "productivity": "16.8% of work-related messages and 43.5% of occupation-specific messages are about tasks associated with another occupation."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
   "last_checked_at": "2026-11-13T05:12:23+00:00",
   "last_error": null,
@@ -37,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:12:23+00:00",
   "content_updated_at": "2026-11-13T05:12:23+00:00",
   "path": "articles/openai/2026/db9d0913513df69e6eee",
-  "feed_published_at": "2026-07-27"
+  "feed_published_at": "2026-07-27",
+  "classification_input_hash": "48b481e828454e216612273886efe619c063c33b1f61d5fd8d5e478ded0f5efa"
 }

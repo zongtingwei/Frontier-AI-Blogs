@@ -21,18 +21,12 @@
   "content_hash": "b86f810103fc3e3983e1c41abb012d88bd24796045f3d754a0b69e5cb5157aff",
   "word_count": 961,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Ramp has developed extensions to Claude Code that streamline the development-test loop by connecting Claude Code to their testing frameworks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/ramp",
   "last_checked_at": "2026-11-13T05:10:41+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:41+00:00",
   "content_updated_at": "2026-11-13T05:10:41+00:00",
-  "path": "articles/anthropic/undated/aebe4f8c6530e2214e49"
+  "path": "articles/anthropic/undated/aebe4f8c6530e2214e49",
+  "classification_input_hash": "99de201acefcfc1a132f007da12d11a9fdaf41c70f57292194906e2c0e878211"
 }

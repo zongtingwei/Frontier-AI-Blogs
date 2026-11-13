@@ -26,19 +26,12 @@
   "content_hash": "713593ad7b4675444bdcc390fec36726721fcaed976e8857caf9b207554ba3f6",
   "word_count": 212,
   "tags": [
-    "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "medicine"
-    ]
+    "life-sciences": "societies can detect threats sooner, develop countermeasures more rapidly, and respond to crises with greater confidence and coordination"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/biodefense-in-the-intelligence-age",
   "last_checked_at": "2026-11-13T05:05:46+00:00",
   "last_error": null,
@@ -47,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:05:46+00:00",
   "content_updated_at": "2026-11-13T05:05:46+00:00",
   "path": "articles/openai/2026/32a436ff121f8d99546b",
-  "feed_published_at": "2026-06-04"
+  "feed_published_at": "2026-06-04",
+  "classification_input_hash": "87572e60b40d827e514d2b0bcc3a8f93f7005d2d427d49ff886a95f5f51d8b1b"
 }

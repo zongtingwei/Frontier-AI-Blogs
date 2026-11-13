@@ -21,19 +21,12 @@
   "content_hash": "4b1c4161f7721487c9db8ffc3d3fc2c0a09e1f323cbf6ef810ee4c2ec13751f8",
   "word_count": 791,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "Authentication runs through AWS IAM, audit logging through CloudTrail, and billing through a single AWS invoice that fully retires against existing commitments"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-platform-on-aws",
   "last_checked_at": "2026-11-13T05:10:55+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:55+00:00",
   "content_updated_at": "2026-11-13T05:10:55+00:00",
-  "path": "articles/anthropic/2026/b4a4c8e7cb1e602d14ff"
+  "path": "articles/anthropic/2026/b4a4c8e7cb1e602d14ff",
+  "classification_input_hash": "778f0b620b554e470e92147cb7ef7c698da5d199b2a14c8ebab3ccaeabc42dff"
 }

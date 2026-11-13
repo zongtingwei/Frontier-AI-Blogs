@@ -25,19 +25,12 @@
   "content_hash": "a810ea7335198ff0cae81af984d270cf11a5620ca093cdf81f5e521c06007f21",
   "word_count": 976,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Image understanding is powered by multimodal GPT‑3.5 and GPT‑4. These models apply their language reasoning skills to a wide range of images"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
   "last_checked_at": "2026-11-13T05:13:39+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:39+00:00",
   "content_updated_at": "2026-11-13T05:13:39+00:00",
   "path": "articles/openai/2023/f951bda6a0f47540544d",
-  "feed_published_at": "2023-09-25"
+  "feed_published_at": "2023-09-25",
+  "classification_input_hash": "99546872feccd590e16e8ed9db5f7a188246692c9db2fb7f0182313dda83e6ae"
 }

@@ -25,21 +25,12 @@
   "content_hash": "76fd8217121f539dd4113612d8aec280103217c1a4d67426fff83e891a1035eb",
   "word_count": 1122,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "The data analytics plugin helps analysts and business teams answer questions with data. They can explore product and business data, explain why key metrics changed, and create reports and dashboards"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-for-every-role-tool-workflow",
   "last_checked_at": "2026-11-13T05:10:45+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:45+00:00",
   "content_updated_at": "2026-11-13T05:10:45+00:00",
   "path": "articles/openai/2026/b040c6a9760044cef0af",
-  "feed_published_at": "2026-06-02"
+  "feed_published_at": "2026-06-02",
+  "classification_input_hash": "47bf235b60f8def9883ad05fc9374cbade04184d2569ed263e123f5486248c0e"
 }

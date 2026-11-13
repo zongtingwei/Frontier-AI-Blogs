@@ -22,24 +22,13 @@
   "word_count": 2950,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "A multi-agent system is an architecture where multiple LLM instances run with separate conversation contexts, coordinated through code",
+    "productivity": "While single-agent systems handle most enterprise workflows effectively, multi-agent architectures can unlock additional value for your organization"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
   "last_checked_at": "2026-11-13T05:10:31+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:31+00:00",
   "content_updated_at": "2026-11-13T05:10:31+00:00",
-  "path": "articles/anthropic/2026/aa49f74f78ef1018611c"
+  "path": "articles/anthropic/2026/aa49f74f78ef1018611c",
+  "classification_input_hash": "9b07498c7081699cc24f941f3b35adc342a75c0075aa298d2d58dd163cea2dd6"
 }

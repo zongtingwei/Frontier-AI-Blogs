@@ -30,15 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Around 50 agents worked autonomously and in parallel to scan the systems for security vulnerabilities",
+    "productivity": "Claude rebuilt it in a more modern and maintainable language"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
   "last_checked_at": "2026-11-13T05:05:50+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:50+00:00",
   "content_updated_at": "2026-11-13T05:05:50+00:00",
-  "path": "articles/anthropic/2026/33ff9177ca69de68580e"
+  "path": "articles/anthropic/2026/33ff9177ca69de68580e",
+  "classification_input_hash": "f2775ebfc4963f378288b61f3efee5bc163941fa6af98a29a6c50ab90aade279"
 }

@@ -35,9 +35,13 @@
   "language": "en-US",
   "content_hash": "402338779a5cb0ddc1de84f37908a4f89072ae8d918b1ac97808da10c5890033",
   "word_count": 854,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Generative modeling is the task of observing data, such as images or text, and learning to model the underlying data distribution."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/energy-based-models",
   "last_checked_at": "2026-11-13T05:10:15+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "first_archived_at": "2026-11-13T05:10:15+00:00",
   "content_updated_at": "2026-11-13T05:10:15+00:00",
   "path": "articles/openai/2019/a193572aa133c67f2d29",
-  "feed_published_at": "2019-03-21"
+  "feed_published_at": "2019-03-21",
+  "classification_input_hash": "8238bbac7692793ec20b7b6fbd9bbb345054a4ad3adfb3b7db9bdbd4798a24db"
 }

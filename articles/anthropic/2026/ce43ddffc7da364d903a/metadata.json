@@ -41,19 +41,9 @@
   "language": "en",
   "content_hash": "1f6d8ad043a604efff65057e1a316deadb78e82a1c6e104a9704fce555315df9",
   "word_count": 10281,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/what-work-can-robots-do",
   "last_checked_at": "2026-11-13T05:11:56+00:00",
   "last_error": null,
@@ -61,5 +51,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:56+00:00",
   "content_updated_at": "2026-11-13T05:11:56+00:00",
-  "path": "articles/anthropic/2026/ce43ddffc7da364d903a"
+  "path": "articles/anthropic/2026/ce43ddffc7da364d903a",
+  "classification_input_hash": "360bf6bf97e2d6e40c041f9ecfa50d8523654d971a9d7b42e22a6d33b88f8d2a"
 }

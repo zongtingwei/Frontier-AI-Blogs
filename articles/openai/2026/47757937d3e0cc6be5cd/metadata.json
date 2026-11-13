@@ -24,14 +24,14 @@
   "content_hash": "aec1266c3480729f2c4aa597741a7816ab5bd4ceb2b7395bb5d76f5fbbf1c3a5",
   "word_count": 1561,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "GPT-Live-1 keeps the conversation open, listens while it speaks, lets me interrupt it, and decides when a request needs something beyond the conversation itself.",
+    "productivity": "Codex found that our app was sending the model updating the display only the latest request. We changed the handoff to include the recent conversation and earlier results."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/bringing-my-led-display-to-life",
   "last_checked_at": "2026-11-13T05:19:40+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:06:39+00:00",
   "path": "articles/openai/2026/47757937d3e0cc6be5cd",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c70c6cbab946a0eb4c9165cd1bbf94b64f9d886d8b2d112ed5eaccfcf83ac936"
 }

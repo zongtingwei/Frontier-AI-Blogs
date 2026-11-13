@@ -21,20 +21,12 @@
   "content_hash": "ec9ee2d6865ef294b1920ae5a4ff42b328d9870e376ebcd3919b389d1c45249e",
   "word_count": 970,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "productivity": "API endpoint implementation dropped from 2 days to 5 hours. Claude Code generated approximately 80% of the implementation code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/money-forward",
   "last_checked_at": "2026-11-13T05:11:58+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:58+00:00",
   "content_updated_at": "2026-11-13T05:11:58+00:00",
-  "path": "articles/anthropic/undated/cff7ca2d61fdd3ba6d37"
+  "path": "articles/anthropic/undated/cff7ca2d61fdd3ba6d37",
+  "classification_input_hash": "8bdb8f74ce4dfa90f2ca4e0291e8cc44e09636635f96e114086c210d0c0a102c"
 }

@@ -26,14 +26,12 @@
   "content_hash": "b6fdea0d987ce3c8542edfb69c624ef39b58d102bcc9497fa2399774eb7db1ab",
   "word_count": 205,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "we share case studies from the past quarter and how we’re detecting and disrupting malicious use of our models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
   "last_checked_at": "2026-11-13T05:04:56+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:04:56+00:00",
   "content_updated_at": "2026-11-13T05:04:56+00:00",
   "path": "articles/openai/2025/1ee19958e991279907de",
-  "feed_published_at": "2025-10-07"
+  "feed_published_at": "2025-10-07",
+  "classification_input_hash": "37f69d91fabf38bcbfd028e3a1fd54f404b9b738b59b7e5ccb013ea9c6e744dd"
 }

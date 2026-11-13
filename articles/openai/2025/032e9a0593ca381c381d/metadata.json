@@ -30,11 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Commonwealth of Pennsylvania employees using ChatGPT saved an average of about 95 minutes per day on routine tasks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce",
   "last_checked_at": "2026-11-13T05:03:46+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:03:46+00:00",
   "content_updated_at": "2026-11-13T05:03:46+00:00",
   "path": "articles/openai/2025/032e9a0593ca381c381d",
-  "feed_published_at": "2025-08-06"
+  "feed_published_at": "2025-08-06",
+  "classification_input_hash": "e93c32baee14dd4676d77b6bfb5df111f6dc6103bf133c0b85af6f97173b8cf6"
 }

@@ -26,11 +26,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/deploying-ai-from-pilot-to-production",
   "last_checked_at": "2026-11-13T05:07:36+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:36+00:00",
   "content_updated_at": "2026-11-13T05:07:36+00:00",
-  "path": "articles/anthropic/2026/5f1d085231f9c399b54e"
+  "path": "articles/anthropic/2026/5f1d085231f9c399b54e",
+  "classification_input_hash": "6fead57313f7ceb0b15257b4e3087cda1a21836539af34b7b068f4003c150c89"
 }

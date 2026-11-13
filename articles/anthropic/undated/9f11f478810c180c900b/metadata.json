@@ -22,19 +22,12 @@
   "content_hash": "2b7fc486d7c6b697fefd2e7bdad65d5ea66bb8da330c59054554946e910adef7",
   "word_count": 2737,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "Mechanistic faithfulness is the concern that when we replace model components with sparse approximations (such as transcoders), those replacements might implement different mechanisms"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
   "last_checked_at": "2026-11-13T05:10:08+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:10:08+00:00",
   "content_updated_at": "2026-11-13T05:10:08+00:00",
   "path": "articles/anthropic/undated/9f11f478810c180c900b",
-  "feed_updated_at": "2025-08-07T00:00:00+00:00"
+  "feed_updated_at": "2025-08-07T00:00:00+00:00",
+  "classification_input_hash": "5d04826c99abfeed780111e9ebbb0710164e423e1c20a67dc0b8853d7d15150f"
 }

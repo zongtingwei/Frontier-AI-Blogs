@@ -25,20 +25,12 @@
   "content_hash": "270f2676b836d8cbfa0e80aaca1a67766e2c3d2f930c4465bc7752136afab407",
   "word_count": 2158,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We generate over 300,000 user queries that trade-off value-based principles in model specifications"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/stress-testing-model-specs",
   "last_checked_at": "2026-11-13T05:16:44+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "content_updated_at": "2026-11-13T05:13:10+00:00",
   "path": "articles/anthropic/2025/ecc92e0fdf9c5acfb110",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bc5aa6692fe2c55b2ccf9851e6465cf73093b9108f44afc9d10cdd2d3b9c6295"
 }

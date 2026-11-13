@@ -20,20 +20,9 @@
   "language": "en",
   "content_hash": "81d6bad9f7c844c718650c63cee6f20a8da261eb15b29ccceaa7280f5d4d1d9c",
   "word_count": 462,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-in-microsoft-foundry",
   "last_checked_at": "2026-11-13T05:13:17+00:00",
   "last_error": null,
@@ -41,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:17+00:00",
   "content_updated_at": "2026-11-13T05:13:17+00:00",
-  "path": "articles/anthropic/2026/eee7257805ab59864fbd"
+  "path": "articles/anthropic/2026/eee7257805ab59864fbd",
+  "classification_input_hash": "b8994802ac4279e9c16fdffc9fd4ac9ca5e49fa3cd677957f3bab35f3239f5e5"
 }

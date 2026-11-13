@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "Cerebras builds purpose-built AI systems to accelerate long outputs from AI models. Its unique speed comes from putting massive compute, memory, and bandwidth together on a single giant chip"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cerebras-partnership",
   "last_checked_at": "2026-11-13T05:12:21+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:21+00:00",
   "content_updated_at": "2026-11-13T05:12:21+00:00",
   "path": "articles/openai/2026/dab2a335b9a73af05c46",
-  "feed_published_at": "2026-01-14"
+  "feed_published_at": "2026-01-14",
+  "classification_input_hash": "cd147b6abfc4b50e86e9e158ccb5a4c43420a8197f9beb87f9423996db9a71db"
 }

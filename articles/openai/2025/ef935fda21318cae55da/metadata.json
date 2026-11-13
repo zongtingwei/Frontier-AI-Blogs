@@ -30,27 +30,19 @@
   "content_hash": "d33959cb85daf6eabaacd1df44bfdfd2625a4b50eb501b545cb9ea3985764477",
   "word_count": 1098,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "multimodal"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we’ve integrated a reinforcement learning (RL)-heavy paradigm, pushing transcription accuracy to state-of-the-art levels"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-our-next-generation-audio-models",
   "last_checked_at": "2026-11-13T05:16:15+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:15+00:00",
-  "content_updated_at": "2026-11-13T05:16:15+00:00"
+  "content_updated_at": "2026-11-13T05:16:15+00:00",
+  "classification_input_hash": "5312f85ce4fad17aa0f6ab015de53de57a054759ab3a5d12ebf197a23f18e14b"
 }

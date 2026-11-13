@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "3695bb0c92df7a0797f4b628ea6a61e3e0b4b06e72cddcac4d7156fbb7f41977",
   "word_count": 786,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We banned a set of ChatGPT accounts that were generating long-form web articles and short comments in English and Spanish."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
   "last_checked_at": "2026-11-13T05:13:06+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:06+00:00",
   "content_updated_at": "2026-11-13T05:13:06+00:00",
   "path": "articles/openai/2024/ead8650957364083f48f",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "c1b7b4312ec9f17919a8bf754873f3c79ae8d241e17f8bb54aa7887ae05a41b0"
 }

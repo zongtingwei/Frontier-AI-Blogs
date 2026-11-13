@@ -32,15 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "Bloom generates targeted evaluation suites for arbitrary behavioral traits"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/bloom",
   "last_checked_at": "2026-11-13T05:06:20+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:20+00:00",
   "content_updated_at": "2026-11-13T05:06:20+00:00",
-  "path": "articles/anthropic/2025/3fcefcb9d9b6349159c1"
+  "path": "articles/anthropic/2025/3fcefcb9d9b6349159c1",
+  "classification_input_hash": "b5ca5127f2387d7de1da3259f5d828ce507e4508c442bfee9139f7231c8d9848"
 }

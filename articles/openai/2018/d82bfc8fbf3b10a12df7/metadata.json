@@ -42,17 +42,9 @@
   "language": "en-US",
   "content_hash": "f4fb898e8b0f569c3a53945130fa42469eb3b81f56beefee192230b32e6158bb",
   "word_count": 1617,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "context"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ingredients-for-robotics-research",
   "last_checked_at": "2026-11-13T05:12:16+00:00",
   "last_error": null,
@@ -61,5 +53,6 @@
   "first_archived_at": "2026-11-13T05:12:16+00:00",
   "content_updated_at": "2026-11-13T05:12:16+00:00",
   "path": "articles/openai/2018/d82bfc8fbf3b10a12df7",
-  "feed_published_at": "2018-02-26"
+  "feed_published_at": "2018-02-26",
+  "classification_input_hash": "f1dafe5767bbb34f551aa30caaac50f517a6f90e1450a37163885f0b3c723326"
 }

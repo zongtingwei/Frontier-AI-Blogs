@@ -24,13 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Artifacts turn anyone into an app creator—no coding needed. Just tell Claude your idea to instantly create shareable apps, tools, and games."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/build-artifacts",
   "last_checked_at": "2026-11-13T05:07:39+00:00",
   "last_error": null,
@@ -38,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:39+00:00",
   "content_updated_at": "2026-11-13T05:07:39+00:00",
-  "path": "articles/anthropic/2025/5f7f2521c2ab0c2de83d"
+  "path": "articles/anthropic/2025/5f7f2521c2ab0c2de83d",
+  "classification_input_hash": "e97c84c36b5844e901b6dd74c0bea42f7accbf8eca9211d25a847fb38b553064"
 }

@@ -27,16 +27,14 @@
   "content_hash": "845734e05e04ec50575f6183c76d20b641c2242cb021d53e5eeafb9d8aba8722",
   "word_count": 1825,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "This process includes adversarial testing with frontier models to look for ways around the patch and related variants of the vulnerability.",
+    "productivity": "AI can help engineers understand existing code, prepare changes, and develop tests, while maintainers and security experts verify that those changes preserve the behavior"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
   "last_checked_at": "2026-11-13T05:12:32+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:12:32+00:00",
   "content_updated_at": "2026-11-13T05:12:32+00:00",
   "path": "articles/openai/2026/de9db6f384cbc7887755",
-  "feed_published_at": "2026-10-21"
+  "feed_published_at": "2026-10-21",
+  "classification_input_hash": "cf379be64bbcb994b313dbdb17bf9ab84560c34be34022507eef26ad804b53ce"
 }

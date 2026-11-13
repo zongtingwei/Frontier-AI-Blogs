@@ -28,22 +28,12 @@
   "content_hash": "04b78e4328b6ddcc91d4aef6072af34792b1c0d4900c22fea7bf74839a8ccdea",
   "word_count": 1421,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Opus, our most intelligent model, outperforms its peers on most of the common evaluation benchmarks for AI systems, including undergraduate level expert knowledge (MMLU)"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-family",
   "last_checked_at": "2026-11-13T05:10:16+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:16+00:00",
   "content_updated_at": "2026-11-13T05:10:16+00:00",
-  "path": "articles/anthropic/2024/a2cf0d0271acb097a20a"
+  "path": "articles/anthropic/2024/a2cf0d0271acb097a20a",
+  "classification_input_hash": "afbf47ceba38726593689f08de73dbc80b2b0c5e9ed97c52647545e110f35495"
 }

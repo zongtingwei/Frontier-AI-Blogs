@@ -21,22 +21,12 @@
   "content_hash": "6d01d705dc0d4d9f1156e72a84e15503892f1068a918346c56ee53eca56cbcc1",
   "word_count": 1114,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "meeting"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "A scheduled skill pulls opportunity records and submitted commits from Salesforce's Forecast tab, token spend from BigQuery, and notes from a handful of internal documents."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book",
   "last_checked_at": "2026-11-13T05:07:11+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:11+00:00",
   "content_updated_at": "2026-11-13T05:07:11+00:00",
-  "path": "articles/anthropic/2026/55d7ad4658e912f083dc"
+  "path": "articles/anthropic/2026/55d7ad4658e912f083dc",
+  "classification_input_hash": "849a1bd1dfee271e18f8504bfc8d87d1ca1d8eb1a45c796424ef356b3712a757"
 }

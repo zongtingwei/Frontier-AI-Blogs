@@ -21,16 +21,14 @@
   "content_hash": "180f2552c092d528d80f8130aabb4b26bd04dbd830c374114d0e62e3e4f15f5a",
   "word_count": 708,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "An image passes through Claude’s Vision model with the click of one small, magnificent button and brings back a lot of information",
+    "productivity": "Metadata generation time has been reduced by 90%, while the accuracy and detail of image descriptions have significantly increased"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wedia-group",
   "last_checked_at": "2026-11-13T05:04:39+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:39+00:00",
   "content_updated_at": "2026-11-13T05:04:39+00:00",
-  "path": "articles/anthropic/undated/18987f82a415cf4ad867"
+  "path": "articles/anthropic/undated/18987f82a415cf4ad867",
+  "classification_input_hash": "c455ceb366fe86d61df643ad4489f1af496c3b2e0f54cd891bf363f901537808"
 }

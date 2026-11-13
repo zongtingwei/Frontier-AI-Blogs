@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "over 100 CodePath students piloted Claude Code to contribute to open-source projects like GitLab, Puter, and Dokploy"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-codepath-partnership",
   "last_checked_at": "2026-11-13T05:07:10+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:10+00:00",
   "content_updated_at": "2026-11-13T05:07:10+00:00",
-  "path": "articles/anthropic/2026/55cc348bcfa4f00c26cd"
+  "path": "articles/anthropic/2026/55cc348bcfa4f00c26cd",
+  "classification_input_hash": "f05435aa4f37f97032695967d22768c2d657f8dcb798c1af7f6d242327b3fd2a"
 }

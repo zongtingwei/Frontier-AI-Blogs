@@ -22,21 +22,12 @@
   "content_hash": "62c5c9bfc93ee8b2e0de7a8060a8125dce6cba03161c7e94003b1236cd8cd139",
   "word_count": 1905,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "Our primary motivation for working on mechanistic interpretability is that we believe it may ultimately contribute to the safety of AI systems."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/july-update/index.html",
   "last_checked_at": "2026-11-13T05:06:36+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:06:36+00:00",
   "content_updated_at": "2026-11-13T05:06:36+00:00",
   "path": "articles/anthropic/undated/4602dbc069544ed8331e",
-  "feed_updated_at": "2023-07-18T00:00:00+00:00"
+  "feed_updated_at": "2023-07-18T00:00:00+00:00",
+  "classification_input_hash": "916e88b42b0798f288ada9a5d18824be7c5730ada49d3f246f2b88c7178ae687"
 }

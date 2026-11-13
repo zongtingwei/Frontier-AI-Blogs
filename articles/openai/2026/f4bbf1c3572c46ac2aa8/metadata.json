@@ -25,24 +25,12 @@
   "content_hash": "7348e63ac44c285592effcbf22fd59db6b1e6e928270daa46718ccbcd2672b55",
   "word_count": 788,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "teams can call OpenAI models directly from SQL to analyze any kind of data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/snowflake-partnership",
   "last_checked_at": "2026-11-13T05:13:30+00:00",
   "last_error": null,
@@ -51,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:30+00:00",
   "content_updated_at": "2026-11-13T05:13:30+00:00",
   "path": "articles/openai/2026/f4bbf1c3572c46ac2aa8",
-  "feed_published_at": "2026-02-02"
+  "feed_published_at": "2026-02-02",
+  "classification_input_hash": "cf402474fd6040f86a12dd63c6449cd3185eb73d1eed67372d62b6af287af0c0"
 }

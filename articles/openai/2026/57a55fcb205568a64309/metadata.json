@@ -26,21 +26,12 @@
   "content_hash": "ee7c9b73d9eb2463d8ff0cc6752ece4afe811f5fe70054d4a66f74b5199d30d5",
   "word_count": 1140,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Codex helped reduce build times by about 20%, save 1,500+ engineering hours per month, and increase defect-resolution throughput by 10-15x."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-b2b-signals",
   "last_checked_at": "2026-11-13T05:07:20+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:20+00:00",
   "content_updated_at": "2026-11-13T05:07:20+00:00",
   "path": "articles/openai/2026/57a55fcb205568a64309",
-  "feed_published_at": "2026-05-06"
+  "feed_published_at": "2026-05-06",
+  "classification_input_hash": "edaf4c42d23bb60c5847141a2dd531aae9b4e5badee7b431e0bd0cf854bee2e1"
 }

@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "Top performance in internal benchmarks using Claude 3.5 Sonnet",
+    "productivity": "50% reduction in review times for complex Japanese business documents containing specialized terminology"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/nri",
   "last_checked_at": "2026-11-13T05:05:01+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:01+00:00",
   "content_updated_at": "2026-11-13T05:05:01+00:00",
-  "path": "articles/anthropic/undated/216095db046c25db93f3"
+  "path": "articles/anthropic/undated/216095db046c25db93f3",
+  "classification_input_hash": "a7cdb6148c65b5bcb7b3a7b7b47561907a4a1f83fb2a0e6a47baa17f27f4acbc"
 }

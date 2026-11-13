@@ -30,17 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "we used an early version of the GPT‑5.1‑Codex model – the same version that any developer or business can use today",
+    "productivity": "For a project that we estimate was 85% written by Codex, a carefully planned foundation avoided costly backtracking"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/shipping-sora-for-android-with-codex",
   "last_checked_at": "2026-11-13T05:13:07+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:07+00:00",
   "content_updated_at": "2026-11-13T05:13:07+00:00",
   "path": "articles/openai/2025/eafd28afa8a69fbca252",
-  "feed_published_at": "2025-12-12"
+  "feed_published_at": "2025-12-12",
+  "classification_input_hash": "a4e30584c3ccb6ddeb8e3b703ffa2b447097d3d22ae413e736783fc93aade4b1"
 }

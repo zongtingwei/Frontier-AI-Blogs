@@ -28,21 +28,12 @@
   "content_hash": "56302b1ebf5f88b641028c4f52236f4e2b7e2043c28e5889c31f0d2b5538b820",
   "word_count": 1627,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "`o1‑2024‑12‑17` sets new state-of-the-art results on several benchmarks, improving cost-efficiency and performance."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o1-and-new-tools-for-developers",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
   "path": "articles/openai/2024/3df36fe0bf52bd72762c",
-  "feed_published_at": "2024-12-17"
+  "feed_published_at": "2024-12-17",
+  "classification_input_hash": "7356c1acad68346f14c00209f1afae0d5d757fe8f0ebb61ebc439ff7b9ae7467"
 }

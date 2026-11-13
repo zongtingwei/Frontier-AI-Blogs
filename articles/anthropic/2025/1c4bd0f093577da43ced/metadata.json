@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "has reduced customer service resolution time by 87%, handling thousands of daily customer inquiries while seamlessly transitioning complex cases to human specialists"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/lyft-announcement",
   "last_checked_at": "2026-11-13T05:04:50+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:50+00:00",
   "content_updated_at": "2026-11-13T05:04:50+00:00",
-  "path": "articles/anthropic/2025/1c4bd0f093577da43ced"
+  "path": "articles/anthropic/2025/1c4bd0f093577da43ced",
+  "classification_input_hash": "427847e7f8129917731e313e713a86da5a3cb17cbdf70c5ced66f31cf8a23bc1"
 }

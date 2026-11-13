@@ -26,22 +26,12 @@
   "content_hash": "6090987fca721b7db9d7471ef7e7246a5b92616058fecdbe27df2a566cb95978",
   "word_count": 937,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "We use reinforcement learning to build prompt injection robustness directly into Claude's capabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/prompt-injection-defenses",
   "last_checked_at": "2026-11-13T05:10:34+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:34+00:00",
   "content_updated_at": "2026-11-13T05:10:34+00:00",
-  "path": "articles/anthropic/2025/ab3a958fbe3fa298b66f"
+  "path": "articles/anthropic/2025/ab3a958fbe3fa298b66f",
+  "classification_input_hash": "d7293276e5b26b79b33bdc9b558d761427996d1af76b6bcda5a5306c117bbdff"
 }

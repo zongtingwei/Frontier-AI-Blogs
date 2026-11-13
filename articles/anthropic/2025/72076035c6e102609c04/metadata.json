@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "This ability is intended for use in rare, extreme cases of persistently harmful or abusive user interactions. This feature was developed primarily as part of our exploratory work on potential AI welfare"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/end-subset-conversations",
   "last_checked_at": "2026-11-13T05:08:23+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
   "content_updated_at": "2026-11-13T05:08:23+00:00",
-  "path": "articles/anthropic/2025/72076035c6e102609c04"
+  "path": "articles/anthropic/2025/72076035c6e102609c04",
+  "classification_input_hash": "3f4b152781e435d5dd3338d2406106ef0bdcb8410f65d01fbeeb0e765a355c79"
 }

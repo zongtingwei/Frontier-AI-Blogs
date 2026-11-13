@@ -24,16 +24,14 @@
   "content_hash": "1e64122a8ca0bbddc13b247b6766cb7c9b3f77fdea5826af6fdf38d840fd0ef4",
   "word_count": 654,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "GPT‑4o, our flagship model, excelling in text interpretation, summarization, coding, image interpretation, and mathematics.",
+    "productivity": "reduce the time spent on routine tasks—– such as analyzing project requirements and other elements of their work—– by approximately 105 minutes per day"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/introducing-chatgpt-gov",
   "last_checked_at": "2026-11-13T05:19:20+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:05:08+00:00",
   "path": "articles/openai/2025/2408e54e6a33cfc27720",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e0891e6384259580fd4dbead788f55cd93d91552f75aa82f49890a4e8ad302cc"
 }

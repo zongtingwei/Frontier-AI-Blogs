@@ -27,15 +27,9 @@
   "language": "en-US",
   "content_hash": "741e79e343833455d173ddaf47ac207e96d6de288678aec5be7648a7179be6fd",
   "word_count": 361,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/meta-learning-for-wrestling",
   "last_checked_at": "2026-11-13T05:08:11+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:08:11+00:00",
   "content_updated_at": "2026-11-13T05:08:11+00:00",
   "path": "articles/openai/2017/6b89bea3012e9afe8184",
-  "feed_published_at": "2017-10-11"
+  "feed_published_at": "2017-10-11",
+  "classification_input_hash": "2cf8a9343425810ef1d0e89c4f77bdab3c0de93b8c2a07ac2f25edfb8840f746"
 }

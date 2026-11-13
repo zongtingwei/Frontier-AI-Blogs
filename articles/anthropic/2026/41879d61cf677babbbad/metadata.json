@@ -35,19 +35,12 @@
   "content_hash": "932d70fdb058623c7bde58a5658b152ce1ee2abbc326dbfca580db18988a142e",
   "word_count": 6124,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "productivity": "Work conversations most often produce documents and reports (20%), followed by explanations (9%), email drafts (7%), and analyses and summaries (6%)."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
   "last_checked_at": "2026-11-13T05:06:25+00:00",
   "last_error": null,
@@ -55,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:25+00:00",
   "content_updated_at": "2026-11-13T05:06:25+00:00",
-  "path": "articles/anthropic/2026/41879d61cf677babbbad"
+  "path": "articles/anthropic/2026/41879d61cf677babbbad",
+  "classification_input_hash": "bc0384aae2c7eb818d151d8d3e6ee09124d4709e32379edf09f9463b11876f19"
 }

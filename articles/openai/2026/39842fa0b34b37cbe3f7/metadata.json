@@ -25,18 +25,14 @@
   "content_hash": "baa07d2144e87de7218316be21851596771d9e52dd253da9a79e8fd7d9ec211c",
   "word_count": 1008,
   "tags": [
+    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "drug discovery",
-      "protein",
-      "life sciences",
-      "clinical",
-      "medicine"
-    ]
+    "productivity": "Codex and ChatGPT help bridge those gaps, allowing biologists to build programs and programmers to tackle biological problems.",
+    "life-sciences": "His lab explores the genomes of living and extinct organisms for candidate molecules."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
   "last_checked_at": "2026-11-13T05:06:08+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:08+00:00",
   "content_updated_at": "2026-11-13T05:06:08+00:00",
   "path": "articles/openai/2026/39842fa0b34b37cbe3f7",
-  "feed_published_at": "2026-09-10"
+  "feed_published_at": "2026-09-10",
+  "classification_input_hash": "f16227cb834c86d403f12832325e6972ee2b471ed4219f3a7b621d5c69bce828"
 }

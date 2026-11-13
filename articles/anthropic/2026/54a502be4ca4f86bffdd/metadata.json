@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "A lead agent can delegate to specialist subagents working in parallel on a shared filesystem, each with its own model, prompt, and tools.",
+    "productivity": "From prompting and model selection to architecting skills and scaling AI-native engineering teams"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/code-w-claude-sf-2026-sf",
   "last_checked_at": "2026-11-13T05:07:09+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:09+00:00",
   "content_updated_at": "2026-11-13T05:07:09+00:00",
-  "path": "articles/anthropic/2026/54a502be4ca4f86bffdd"
+  "path": "articles/anthropic/2026/54a502be4ca4f86bffdd",
+  "classification_input_hash": "9e219d0ced9ba6a82314a82cff16ba1fb488f318cf06f7fad85e3168eda39ae7"
 }

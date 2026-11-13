@@ -26,15 +26,14 @@
   "content_hash": "1d3d08a5e3581458390ec21f7174ad35f372fcab619d4e6b61a626bec3276118",
   "word_count": 1640,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "security research using our most cyber-capable models with expert human review to not only identify vulnerabilities, but help patch them",
+    "productivity": "AI-assisted workflows for deduplication, triage, and patching that projects can run with this support"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/patch-the-planet",
   "last_checked_at": "2026-11-13T05:05:59+00:00",
   "last_error": null,
@@ -43,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:05:59+00:00",
   "content_updated_at": "2026-11-13T05:05:59+00:00",
   "path": "articles/openai/2026/3696e67c2c9e8aaad24a",
-  "feed_published_at": "2026-06-22"
+  "feed_published_at": "2026-06-22",
+  "classification_input_hash": "87fcda2bfac26c74a5448b56b6352739b053c96ba9c2ca6baada1f96447432ec"
 }

@@ -30,12 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "alignment"
-    ]
+    "llm": "GPT‑6 Cyber delivers major gains on key cybersecurity benchmarks over GPT‑5.6 Cyber, including a 51% relative improvement on ExploitGym"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-6-cyber",
   "last_checked_at": "2026-11-13T05:04:31+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:31+00:00",
   "content_updated_at": "2026-11-13T05:04:31+00:00",
   "path": "articles/openai/2026/14e90e72d3401ddf817f",
-  "feed_published_at": "2026-11-05"
+  "feed_published_at": "2026-11-05",
+  "classification_input_hash": "345c4bed9eeba727fbb4af89326a8b30a99b147afb38a6e717c242dbf3f3e341"
 }

@@ -25,16 +25,14 @@
   "content_hash": "6b69f3fd5bac5ebce5882f2bfe6a8da285f46b96393f6cbc52e222a8db7a6f00",
   "word_count": 927,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "As the product matured, Praktika moved beyond a single-model architecture into a multi-agent system designed to mirror how real tutors adapt lessons in real time.",
+    "productivity": "It’s a language learning app designed to help people build real-world fluency through daily conversations, with personalized AI tutors who guide them through interactive, goal-based lessons."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/praktika",
   "last_checked_at": "2026-11-13T05:10:56+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:56+00:00",
   "content_updated_at": "2026-11-13T05:10:56+00:00",
   "path": "articles/openai/2026/b447a90ef28095434607",
-  "feed_published_at": "2026-01-22"
+  "feed_published_at": "2026-01-22",
+  "classification_input_hash": "441a3b134c65eed0d3510ab762516df9c9895de08fec6e6cc4ed08fe850b1f31"
 }

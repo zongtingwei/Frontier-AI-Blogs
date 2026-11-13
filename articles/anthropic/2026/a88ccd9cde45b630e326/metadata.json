@@ -45,17 +45,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "current LLMs are at the G2 level. I think they reached the G1 level around August 2025, when GPT-5 could do the coursework for basically any course we offer at Harvard.",
+    "productivity": "it accelerated my own research tenfold. That’s game-changing!"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/vibe-physics",
   "last_checked_at": "2026-11-13T05:10:26+00:00",
   "last_error": null,
@@ -63,5 +56,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:26+00:00",
   "content_updated_at": "2026-11-13T05:10:26+00:00",
-  "path": "articles/anthropic/2026/a88ccd9cde45b630e326"
+  "path": "articles/anthropic/2026/a88ccd9cde45b630e326",
+  "classification_input_hash": "786c4668cedb32c72a9b7dfc048ac3e210808fd020b60b94417472d20c751cc9"
 }

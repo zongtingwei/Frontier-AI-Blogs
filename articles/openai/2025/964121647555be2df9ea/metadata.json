@@ -37,20 +37,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "reinforcement learning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "GPT‑5 is state-of-the-art (SOTA) across key coding benchmarks, scoring 74.9% on SWE-bench Verified",
+    "productivity": "It excels at producing high-quality code and handling tasks such as fixing bugs, editing code, and answering questions about complex codebases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-for-developers",
   "last_checked_at": "2026-11-13T05:09:48+00:00",
   "last_error": null,
@@ -59,5 +49,6 @@
   "first_archived_at": "2026-11-13T05:09:48+00:00",
   "content_updated_at": "2026-11-13T05:09:48+00:00",
   "path": "articles/openai/2025/964121647555be2df9ea",
-  "feed_published_at": "2025-08-07"
+  "feed_published_at": "2025-08-07",
+  "classification_input_hash": "06435da20faf83fbd066dc20930ff6eddb9f20c4a8346ab2c5a3aacbc0e6e70e"
 }

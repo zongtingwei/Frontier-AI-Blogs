@@ -27,14 +27,12 @@
   "content_hash": "b1bc61abb4aff686f25302c595853b0b8bef7aa4c7c69f070b596e41b2135793",
   "word_count": 900,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "This network primarily used our models to translate short comments, consistent with chats between a scammer and their victims, between Urdu and English."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
   "last_checked_at": "2026-11-13T05:07:17+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:17+00:00",
   "content_updated_at": "2026-11-13T05:07:17+00:00",
   "path": "articles/openai/2025/56dab6d870990a94905f",
-  "feed_published_at": "2025-02-01"
+  "feed_published_at": "2025-02-01",
+  "classification_input_hash": "72ae1f3777f3409e2d7052cd2c29974481027f38c99d73973075992f7887a872"
 }

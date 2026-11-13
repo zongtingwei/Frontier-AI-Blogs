@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "cd26f56ccfa738a088d8857f5430cfbe946316dc30e4eae3cc2297946c1ec1d1",
   "word_count": 382,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
   "last_checked_at": "2026-11-13T05:10:47+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:47+00:00",
   "content_updated_at": "2026-11-13T05:10:47+00:00",
-  "path": "articles/anthropic/2024/b0da081d86bf805d8952"
+  "path": "articles/anthropic/2024/b0da081d86bf805d8952",
+  "classification_input_hash": "6ba375f97047e0fd6b9f8f297f54ddc04e6a61f3c00d3d78cfc7e17b5c7f8e2d"
 }

@@ -30,16 +30,9 @@
   "language": "en-US",
   "content_hash": "4a596385d38bc061f989728067827768bf256b6a44e8f3d2ee22aaf692bc8fe5",
   "word_count": 815,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/better-exploration-with-parameter-noise",
   "last_checked_at": "2026-11-13T05:09:48+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:48+00:00",
   "content_updated_at": "2026-11-13T05:09:48+00:00",
   "path": "articles/openai/2017/96322b294d065cf6a4d9",
-  "feed_published_at": "2017-07-27"
+  "feed_published_at": "2017-07-27",
+  "classification_input_hash": "c06df0168b3ba5f3941fd7659bb0df5bc42fcaf91c56e859b96d3809511913e7"
 }

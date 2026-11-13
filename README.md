@@ -56,11 +56,11 @@
 
 | 专题 | 内容 | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
-| 🧠 **大模型技术与能力** | 推理、多模态、Agent、评测与可解释性 | [882 →](indexes/zh/openai/llm.md) | [946 →](indexes/zh/anthropic/llm.md) |
-| 💼 **办公与生产力** | 编程、知识工作、工具协作与企业实践 | [854 →](indexes/zh/openai/productivity.md) | [944 →](indexes/zh/anthropic/productivity.md) |
-| 🧬 **生物医药与生命科学** | 生物研究、药物发现、医疗与科学研究 | [163 →](indexes/zh/openai/life-sciences.md) | [174 →](indexes/zh/anthropic/life-sciences.md) |
+| 🧠 **大模型技术与能力** | 推理、多模态、Agent、评测与可解释性 | [801 →](indexes/zh/openai/llm.md) | [808 →](indexes/zh/anthropic/llm.md) |
+| 💼 **办公与生产力** | 编程、知识工作、工具协作与企业实践 | [622 →](indexes/zh/openai/productivity.md) | [686 →](indexes/zh/anthropic/productivity.md) |
+| 🧬 **生物医药与生命科学** | 生物研究、药物发现、医疗与照护应用 | [69 →](indexes/zh/openai/life-sciences.md) | [68 →](indexes/zh/anthropic/life-sciences.md) |
 
-<sub>数字为各专题的文章数，一篇文章可属于多个专题。</sub>
+<sub>按文章的实质内容归类。数字为各专题的文章数，一篇文章可属于多个专题。</sub>
 
 ## ✨ 文章内容
 

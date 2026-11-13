@@ -21,20 +21,12 @@
   "content_hash": "7616fc1a5480c048289c7934b0c609db0a66d2c201202f9e60aa6e4121d51778",
   "word_count": 951,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "For interview processing, the team uploads transcripts from otter.ai to dedicated Claude projects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/audience-strategies",
   "last_checked_at": "2026-11-13T05:10:24+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:24+00:00",
   "content_updated_at": "2026-11-13T05:10:24+00:00",
-  "path": "articles/anthropic/undated/a716a718a11f821c3e1e"
+  "path": "articles/anthropic/undated/a716a718a11f821c3e1e",
+  "classification_input_hash": "16a5193e28490d4e7ea2c07204c6cefa01dd8c4179563cb1f6c9bd71a1ade7c8"
 }

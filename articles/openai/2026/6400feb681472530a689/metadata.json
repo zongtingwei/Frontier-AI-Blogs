@@ -28,26 +28,13 @@
   "word_count": 2060,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "life sciences",
-      "clinical"
-    ]
+    "llm": "Over six months, performance on the key evals rose from around 60% to 80% and then 90%+, reaching the levels needed for production.",
+    "productivity": "Tax AI processed 7,000 tax returns and increased throughput by about 50%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/forward-deployed-engineering-means",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -56,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/openai/2026/6400feb681472530a689",
-  "feed_published_at": "2026-10-22"
+  "feed_published_at": "2026-10-22",
+  "classification_input_hash": "fa895fe57eaef4034cc26d14b68aec7b849a0db7eef0245ecd2a346d94fefd47"
 }

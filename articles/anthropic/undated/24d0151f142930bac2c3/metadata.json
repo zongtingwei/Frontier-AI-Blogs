@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "collaborated with Humach to develop a Custom Language Model (CLM) framework for Humach-specific and customer-specific interactions",
+    "productivity": "15-20% increase in operational efficiency through optimized Custom Language Model responses"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/humach",
   "last_checked_at": "2026-11-13T05:05:10+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:10+00:00",
   "content_updated_at": "2026-11-13T05:05:10+00:00",
-  "path": "articles/anthropic/undated/24d0151f142930bac2c3"
+  "path": "articles/anthropic/undated/24d0151f142930bac2c3",
+  "classification_input_hash": "d09bccc573cd2be8db67fea5eeea2a197d1e15d6c4c0ba55bbf9bc03db93c863"
 }

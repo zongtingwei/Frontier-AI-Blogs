@@ -30,25 +30,12 @@
   "content_hash": "afc8dd805e6f5290a11f1709afdc2fc4fb457ed54dfa16f5a209bd2b70784369",
   "word_count": 2062,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "productivity": "Today, usage is concentrated in software development and technical writing tasks. Over one-third of occupations (roughly 36%) see AI use in at least a quarter of their associated tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
   "last_checked_at": "2026-11-13T05:09:59+00:00",
   "last_error": null,
@@ -56,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:59+00:00",
   "content_updated_at": "2026-11-13T05:09:59+00:00",
-  "path": "articles/anthropic/2025/9bab7650498e41740749"
+  "path": "articles/anthropic/2025/9bab7650498e41740749",
+  "classification_input_hash": "2d9ebb9b452db5ec30b7a513505279df78b99d0c8a05ed90481c4f9b0c3faa80"
 }

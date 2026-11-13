@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "ae261747c5ef10e40f9606bd332eeacc0ce6af0c3eeb9e3ddd4dc89e8be8fee4",
   "word_count": 385,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
   "last_checked_at": "2026-11-13T05:11:53+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:53+00:00",
   "content_updated_at": "2026-11-13T05:11:53+00:00",
-  "path": "articles/anthropic/2026/cd97e33f2d57807ac4d7"
+  "path": "articles/anthropic/2026/cd97e33f2d57807ac4d7",
+  "classification_input_hash": "c7eb584312355a7944625afa03e83209d53eec9412eb5689fbe0a80af095abe8"
 }

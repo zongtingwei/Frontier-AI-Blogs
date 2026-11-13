@@ -27,16 +27,16 @@
   "content_hash": "809d19dcbee3199644d87118e9dcaf4f052d3f22c04aeab71626f8e016ad9efa",
   "word_count": 1350,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Codex works best when it’s given structure, context, and room to iterate",
+    "productivity": "Teams are using it to accelerate a range of engineering tasks, from understanding complex systems and refactoring large codebases to shipping new features"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/how-openai-uses-codex",
   "last_checked_at": "2026-11-13T05:15:57+00:00",
   "last_error": null,
@@ -44,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:57+00:00",
   "content_updated_at": "2026-11-13T05:15:57+00:00",
-  "path": "articles/openai/2026/b291f7d18d82aa558aa5"
+  "path": "articles/openai/2026/b291f7d18d82aa558aa5",
+  "classification_input_hash": "d5eb9bfd41c65eeb0b01f64327e50d4fef462f77a406acd1d9347ff6244668c4"
 }

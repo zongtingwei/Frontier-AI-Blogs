@@ -26,18 +26,12 @@
   "content_hash": "9564bbaee282f12b0a88170eee59cda3d8815b207ff6aa944df31d1d38705b1d",
   "word_count": 623,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "models that can work autonomously for hours or even days to accomplish complex tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/trusted-access-for-cyber",
   "last_checked_at": "2026-11-13T05:12:01+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:01+00:00",
   "content_updated_at": "2026-11-13T05:12:01+00:00",
   "path": "articles/openai/2026/d12899870b4cc2cc4871",
-  "feed_published_at": "2026-02-05"
+  "feed_published_at": "2026-02-05",
+  "classification_input_hash": "6708a54fa44b7bcf1c6a41c4cf0311ae46155f4164f378e28dc418895d90f63f"
 }

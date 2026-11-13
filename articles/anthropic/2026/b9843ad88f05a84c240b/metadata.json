@@ -21,15 +21,14 @@
   "content_hash": "cf174b5d3f8fb6f6e7472928bffe5c2e2cbf17863372a301677e5d71db62d0e7",
   "word_count": 855,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "Claude Managed Agents (beta) (opens in new tab) to power long-running agents, without managing infrastructure",
+    "productivity": "Code execution (opens in new tab) to run Python code, create visualizations, and analyze data within an API call"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
   "last_checked_at": "2026-11-13T05:11:06+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:06+00:00",
   "content_updated_at": "2026-11-13T05:11:06+00:00",
-  "path": "articles/anthropic/2026/b9843ad88f05a84c240b"
+  "path": "articles/anthropic/2026/b9843ad88f05a84c240b",
+  "classification_input_hash": "8e33a0db0ba2f1c2ed01a3643607278ba829417e5e643158f7f0f2668d949aab"
 }

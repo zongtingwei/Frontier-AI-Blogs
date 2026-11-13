@@ -21,14 +21,12 @@
   "content_hash": "1eedf7cefec13aceee6c597e02510276356161febb2271d17d7a9d4be095b377",
   "word_count": 738,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "AIR - AI Recruiter: Powered by Claude 3.5 Sonnet, this tool conducts initial screening interviews, saving recruiters time"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/braintrust",
   "last_checked_at": "2026-11-13T05:12:02+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:02+00:00",
   "content_updated_at": "2026-11-13T05:12:02+00:00",
-  "path": "articles/anthropic/undated/d224114b5a068305f491"
+  "path": "articles/anthropic/undated/d224114b5a068305f491",
+  "classification_input_hash": "789af8a2a9c65ad0a395187250596cb03428941ca48fb7fa783f49192ec1caa8"
 }

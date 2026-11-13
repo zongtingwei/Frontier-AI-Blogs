@@ -30,14 +30,12 @@
   "content_hash": "ba0d68dd60d32baac7319d6962e9e6e4d5d8de1f4510b53e1ac0ccf62f6f784c",
   "word_count": 1174,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "real-time classifier guards, trained on synthetic data representing harmful and harmless CBRN-related prompts and completions, monitor model inputs and outputs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/activating-asl3-protections",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
-  "path": "articles/anthropic/2025/7512ddb574f822497a71"
+  "path": "articles/anthropic/2025/7512ddb574f822497a71",
+  "classification_input_hash": "1247dc5c95de1bbbadb2c8edc269e052441cb030ed15a1997399953ff5862462"
 }

@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "We’ll teach 1,000 fellows how to use Claude well, match them with nonprofits across America, and pay them to spend a year—full-time, in-person—helping host organizations to advance their missions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-corps",
   "last_checked_at": "2026-11-13T05:08:25+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:25+00:00",
   "content_updated_at": "2026-11-13T05:08:25+00:00",
-  "path": "articles/anthropic/2026/72c805579f21b6e81058"
+  "path": "articles/anthropic/2026/72c805579f21b6e81058",
+  "classification_input_hash": "28679873b5b20a09cb947009a822c5fbd7bd8979fdf1ca67f5b1af972a8f4ed1"
 }

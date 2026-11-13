@@ -31,14 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "post-training",
-      "reinforcement learning",
-      "alignment",
-      "context"
-    ]
+    "llm": "We introduce a new unsupervised algorithm for eliciting skills from pretrained language models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/unsupervised-elicitation",
   "last_checked_at": "2026-11-13T05:16:44+00:00",
   "last_error": null,
@@ -48,5 +43,6 @@
   "content_updated_at": "2026-11-13T05:13:01+00:00",
   "path": "articles/anthropic/undated/e9dd1299e96b817842af",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "571d8e756bf387c397acb7a07cad8a10418d05f9835bea553dd3db51032bd6ce"
 }

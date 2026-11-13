@@ -21,21 +21,12 @@
   "content_hash": "121b7dafb4d034841b5ccfb413d9e8a0dd6024807a481aee9463b9d9e88a77a4",
   "word_count": 879,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "employees save more than 20% of their time weekly on AI-assisted tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/nbim",
   "last_checked_at": "2026-11-13T05:10:13+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:13+00:00",
   "content_updated_at": "2026-11-13T05:10:13+00:00",
-  "path": "articles/anthropic/undated/a15b2bd2be15700ac9ec"
+  "path": "articles/anthropic/undated/a15b2bd2be15700ac9ec",
+  "classification_input_hash": "ee39aee2fceb4c6e9c8aa09d5325e8cc3e92db45a85e52659919f31dcd1dccf0"
 }

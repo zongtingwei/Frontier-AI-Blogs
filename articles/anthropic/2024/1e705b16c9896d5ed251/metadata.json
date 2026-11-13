@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ]
+    "llm": "Conduct red teaming, incorporating structured, scalable, and consistent stress testing of our models for AIG-CSAM and CSEM."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/child-safety-principles",
   "last_checked_at": "2026-11-13T05:04:54+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:54+00:00",
   "content_updated_at": "2026-11-13T05:04:54+00:00",
-  "path": "articles/anthropic/2024/1e705b16c9896d5ed251"
+  "path": "articles/anthropic/2024/1e705b16c9896d5ed251",
+  "classification_input_hash": "ca30f852d5bda366dcfbaa7f4a79dc07f9fef4ac837e174461d4888e0876f980"
 }

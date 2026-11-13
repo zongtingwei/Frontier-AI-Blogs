@@ -26,20 +26,12 @@
   "content_hash": "355676d777593f7cb65ec373c70f610f88a4b210c873b5df9b9aa4e33cb5a485",
   "word_count": 1362,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "These labs used a technique called “distillation,” which involves training a less capable model on the outputs of a stronger one."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
   "last_checked_at": "2026-11-13T05:12:06+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:06+00:00",
   "content_updated_at": "2026-11-13T05:12:06+00:00",
-  "path": "articles/anthropic/2026/d3d38ded1c6032b4580b"
+  "path": "articles/anthropic/2026/d3d38ded1c6032b4580b",
+  "classification_input_hash": "a2eaa065793f16d22694c33c765cca02b730f5a3a914b70913036206a95221d8"
 }

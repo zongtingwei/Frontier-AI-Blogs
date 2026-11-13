@@ -25,14 +25,14 @@
   "content_hash": "9fc86156c549f17ee2099f130fbb93271f71b4ea4ef90d5cb1540bfb014d4c51",
   "word_count": 875,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "one model helped determine how to answer a question, while another acted as a validator—an LLM as judge—with a competing objective",
+    "productivity": "Using the OpenAI API, JioStar built a conversational video and cricket-stat discovery assistant into JioHotstar."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/jiostar-vijay-seshadri",
   "last_checked_at": "2026-11-13T05:07:15+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:15+00:00",
   "content_updated_at": "2026-11-13T05:07:15+00:00",
   "path": "articles/openai/2026/55ff14dc4213127df72a",
-  "feed_published_at": "2026-11-11"
+  "feed_published_at": "2026-11-11",
+  "classification_input_hash": "7eb61c951a0e14ab7a29b6cbb970823d249756d56f12682eb2a2efc792e3faca"
 }

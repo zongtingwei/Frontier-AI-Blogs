@@ -26,21 +26,12 @@
   "content_hash": "479748f4270cd7e9ca762742e37ec68383cc6240c0b1bffb6355706469feda77",
   "word_count": 1122,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "assignments that use AI and mirror real professional work, such as analyzing a market, designing a product concept, evaluating a policy trade-off, or building a simple agent workflow"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-education-opportunity",
   "last_checked_at": "2026-11-13T05:07:15+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:15+00:00",
   "content_updated_at": "2026-11-13T05:07:15+00:00",
   "path": "articles/openai/2026/565dea8b571b3338dbec",
-  "feed_published_at": "2026-03-05"
+  "feed_published_at": "2026-03-05",
+  "classification_input_hash": "e3339af6c71b08a2f97af6861009d3e24311584c4a728ed40649a04a1adfc77e"
 }

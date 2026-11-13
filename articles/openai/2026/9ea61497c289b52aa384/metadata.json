@@ -25,21 +25,12 @@
   "content_hash": "489c1e5e640e936d3dc6994af15571e92b7c076432672500470058aff058b084",
   "word_count": 877,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "help customers define strategy, integrate systems, redesign workflows, and scale deployment globally"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-alliance-partners",
   "last_checked_at": "2026-11-13T05:10:06+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:06+00:00",
   "content_updated_at": "2026-11-13T05:10:06+00:00",
   "path": "articles/openai/2026/9ea61497c289b52aa384",
-  "feed_published_at": "2026-02-23"
+  "feed_published_at": "2026-02-23",
+  "classification_input_hash": "eadf13c3f98461732fb87155c01ce4d9d3113795a4b72b1c754cb1ba3a0d1bd1"
 }

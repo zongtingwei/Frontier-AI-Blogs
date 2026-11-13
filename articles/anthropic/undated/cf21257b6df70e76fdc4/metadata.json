@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "We ran tests and evaluations across all major foundation models, which revealed that Claude performed best at the summarization and creative analysis subtasks",
+    "productivity": "Teams upload scripts to ScriptSense to produce comprehensive script coverage on everything from scene summaries to character breakdowns"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jumpcut",
   "last_checked_at": "2026-11-13T05:11:57+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:57+00:00",
   "content_updated_at": "2026-11-13T05:11:57+00:00",
-  "path": "articles/anthropic/undated/cf21257b6df70e76fdc4"
+  "path": "articles/anthropic/undated/cf21257b6df70e76fdc4",
+  "classification_input_hash": "00caa58e359551b84d8eb33bcfb8c1c9bc950a1d77ea7afdc4f5a72e59fe783b"
 }

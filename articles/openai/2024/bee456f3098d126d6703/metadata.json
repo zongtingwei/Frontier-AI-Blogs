@@ -25,20 +25,14 @@
   "content_hash": "e921a7a0983f9811fe91b23503374326a5d71149dc2e1bb8954fbb184191b1c5",
   "word_count": 1258,
   "tags": [
-    "productivity",
+    "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "OpenAI engineers guided Color to use retrieval-augmented generation (RAG) instead of model fine-tuning to increase output quality",
+    "life-sciences": "uses GPT‑4o to identify missing diagnostics and create tailored workup plans, enabling healthcare providers to make evidence-based decisions about cancer screening and treatment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/color-health",
   "last_checked_at": "2026-11-13T05:11:21+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:11:21+00:00",
   "content_updated_at": "2026-11-13T05:11:21+00:00",
   "path": "articles/openai/2024/bee456f3098d126d6703",
-  "feed_published_at": "2024-06-17"
+  "feed_published_at": "2024-06-17",
+  "classification_input_hash": "85a078ad0969d2a7fe472a6abc3260f10f3e0111a7d1922e3fab20b9111e5d17"
 }

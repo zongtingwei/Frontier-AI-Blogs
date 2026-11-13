@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Third Moment evaluates models across optimization, machine learning systems, and quantitative research. It tests frontier releases at their highest reasoning settings",
+    "productivity": "The team uses Codex to find and address problems in the research environment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/third-moment-research",
   "last_checked_at": "2026-11-13T05:10:27+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:27+00:00",
   "content_updated_at": "2026-11-13T05:10:27+00:00",
   "path": "articles/openai/2026/a8b8c31de898145e14c8",
-  "feed_published_at": "2026-10-14"
+  "feed_published_at": "2026-10-14",
+  "classification_input_hash": "7dff290e63c80758844eebb035042594e4c11d932b8e384bfb15fdfbbcc70cda"
 }

@@ -34,18 +34,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "we define **loops as agents repeating cycles of work until a stop condition is met**",
+    "productivity": "Pick one task where you’re the bottleneck and ask which piece you could hand off"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/getting-started-with-loops",
   "last_checked_at": "2026-11-13T05:12:00+00:00",
   "last_error": null,
@@ -53,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:00+00:00",
   "content_updated_at": "2026-11-13T05:12:00+00:00",
-  "path": "articles/anthropic/2026/d0bdb0a44331be9cadef"
+  "path": "articles/anthropic/2026/d0bdb0a44331be9cadef",
+  "classification_input_hash": "f7f47b09b414efa574e18f18e225eea9210ea16da4d07eff8195c8c5c9d8edb2"
 }

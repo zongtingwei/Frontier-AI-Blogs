@@ -26,18 +26,12 @@
   "content_hash": "13eeb9c7351ecc6cbc10dbffd1aecb43b4165117368d1ca1c767fbe49427eaa6",
   "word_count": 142,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "What are the technical capabilities and limitations of large language models? 2) What are the societal effects of widespread use of large language models?"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models",
   "last_checked_at": "2026-11-13T05:06:39+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:39+00:00",
   "content_updated_at": "2026-11-13T05:06:39+00:00",
   "path": "articles/openai/2021/4748993efd3bf170e1c5",
-  "feed_published_at": "2021-02-04"
+  "feed_published_at": "2021-02-04",
+  "classification_input_hash": "b09b104facf0dc3cb6ed40a154969cf6da9174ab8d9731983032cdef6d94967b"
 }

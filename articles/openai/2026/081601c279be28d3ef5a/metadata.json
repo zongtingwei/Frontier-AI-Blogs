@@ -26,21 +26,12 @@
   "content_hash": "79d4331361a328d87bf9c5d44b41815069525c340064ca28fe896c4c618b6bdf",
   "word_count": 1694,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "trained GPT‑5.6‑Cyber, available through Daybreak Red access, to further reduce refusals and improve performance on certain tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
   "last_checked_at": "2026-11-13T05:04:00+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:04:00+00:00",
   "content_updated_at": "2026-11-13T05:04:00+00:00",
   "path": "articles/openai/2026/081601c279be28d3ef5a",
-  "feed_published_at": "2026-08-10"
+  "feed_published_at": "2026-08-10",
+  "classification_input_hash": "54d12587d323b0448fb657961a9fa15643e92c6f3db08c5c2d158b1ebac7e911"
 }

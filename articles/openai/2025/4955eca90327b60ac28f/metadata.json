@@ -27,16 +27,14 @@
   "content_hash": "64d4bea8bbe0d9aeb7b980216705249b4dc849c0fe9ac04f751071de45bf2f90",
   "word_count": 853,
   "tags": [
-    "llm"
+    "llm",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ]
+    "llm": "Our reasoning models—like GPT‑5‑thinking and o3—are built to spend more time thinking for longer and reasoning through context before answering.",
+    "life-sciences": "more than 90 physicians across 30 countries—including psychiatrists, pediatricians, and general practitioners—have already contributed to our research on how our models should behave in mental health contexts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
   "last_checked_at": "2026-11-13T05:06:45+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:06:45+00:00",
   "content_updated_at": "2026-11-13T05:06:45+00:00",
   "path": "articles/openai/2025/4955eca90327b60ac28f",
-  "feed_published_at": "2025-09-02"
+  "feed_published_at": "2025-09-02",
+  "classification_input_hash": "4ec403728cbc93168cc35502537a7030d34a1ef4ca37f82e214bbf915f01d229"
 }

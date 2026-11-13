@@ -49,13 +49,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment"
-    ]
+    "llm": "a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced the proof without the scaffolding provided by Prove2Me or steering from a researcher"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
   "last_checked_at": "2026-11-13T05:05:45+00:00",
   "last_error": null,
@@ -63,5 +59,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:45+00:00",
   "content_updated_at": "2026-11-13T05:05:45+00:00",
-  "path": "articles/anthropic/2026/329d2b046e0b85f79ce8"
+  "path": "articles/anthropic/2026/329d2b046e0b85f79ce8",
+  "classification_input_hash": "0a7ae704da2c9c75ac01977b8cd9a3e511f22992f536ad467f1f5a4af95617cc"
 }

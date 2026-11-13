@@ -39,18 +39,12 @@
   "content_hash": "b30e8b2cc102401b08aec4a6a45ebe1fc0f5d07b5d4ec170ceb4c38892db6427",
   "word_count": 3039,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "Features produced by sparse autoencoders (SAEs) offer an alternative to behavior-specific dataset curation."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/march-update/index.html",
   "last_checked_at": "2026-11-13T05:10:00+00:00",
   "last_error": null,
@@ -59,5 +53,6 @@
   "first_archived_at": "2026-11-13T05:10:00+00:00",
   "content_updated_at": "2026-11-13T05:10:00+00:00",
   "path": "articles/anthropic/undated/9c142e72650b33ba7861",
-  "feed_updated_at": "2024-03-21T00:00:00+00:00"
+  "feed_updated_at": "2024-03-21T00:00:00+00:00",
+  "classification_input_hash": "dae01169cf42e5e6ade28574c2556fbf7ffac0ece77d2376acee7e408dcae41c"
 }

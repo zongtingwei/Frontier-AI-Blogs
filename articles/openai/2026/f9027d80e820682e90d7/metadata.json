@@ -25,16 +25,14 @@
   "content_hash": "e4fa9797c0560b5d59a5adab99eafa94c1b5851d97ec471ea0225a2ea89a7188",
   "word_count": 624,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "With the GPT‑6 family, we launched an improved prompt caching system that delivers higher cache hit rates by default.",
+    "productivity": "Explicit cache breakpoints let you choose which prompt prefixes to reuse."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
   "last_checked_at": "2026-11-13T05:13:39+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:39+00:00",
   "content_updated_at": "2026-11-13T05:13:39+00:00",
   "path": "articles/openai/2026/f9027d80e820682e90d7",
-  "feed_published_at": "2026-09-22"
+  "feed_published_at": "2026-09-22",
+  "classification_input_hash": "19e9a13f255c85eaf37e9f6ba7ff8835f5d3035b4771571c9a5398a1823ed05a"
 }

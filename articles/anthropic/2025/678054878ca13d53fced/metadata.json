@@ -33,15 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "As AI agents become more capable, developers are increasingly asking them to take on complex tasks requiring work that spans hours, or even days. However, getting agents to make consistent progress across multiple context windows remains an open problem.",
+    "productivity": "an **initializer agent** that sets up the environment on the first run, and a **coding agent** that is tasked with making incremental progress in every session"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
   "last_checked_at": "2026-11-13T05:07:59+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
   "content_updated_at": "2026-11-13T05:07:59+00:00",
-  "path": "articles/anthropic/2025/678054878ca13d53fced"
+  "path": "articles/anthropic/2025/678054878ca13d53fced",
+  "classification_input_hash": "16a2b48f8853e9f064a2474927549fac4254422c457de7c6a451cbcc06df8cb5"
 }

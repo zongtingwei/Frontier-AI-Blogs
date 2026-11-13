@@ -34,19 +34,14 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "presentation",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "our engineering team uses tools like Cursor, which helps them code more efficiently, while our finance team uses a different set of tools."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/canva-cam-adams",
   "last_checked_at": "2026-11-13T05:15:45+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:45+00:00",
-  "content_updated_at": "2026-11-13T05:15:45+00:00"
+  "content_updated_at": "2026-11-13T05:15:45+00:00",
+  "classification_input_hash": "7a19cb9c200b50e81d40725dae7565d6cc3219d2be8f927d14c72094f2ca6978"
 }

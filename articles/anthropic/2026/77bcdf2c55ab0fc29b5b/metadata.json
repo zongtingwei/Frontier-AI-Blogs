@@ -33,14 +33,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "productivity": "**Workflows:** Practical guides for researchers who want to use AI in their own work across various domains in the natural and formal sciences.",
+    "life-sciences": "[Claude for Life Sciences](https://www.anthropic.com/news/claude-for-life-sciences) is dedicated to making Claude useful for life sciences researchers and R&D teams, with partnerships across research institutions, pharma, and biotech."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/introducing-anthropic-science",
   "last_checked_at": "2026-11-13T05:08:35+00:00",
   "last_error": null,
@@ -48,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:35+00:00",
   "content_updated_at": "2026-11-13T05:08:35+00:00",
-  "path": "articles/anthropic/2026/77bcdf2c55ab0fc29b5b"
+  "path": "articles/anthropic/2026/77bcdf2c55ab0fc29b5b",
+  "classification_input_hash": "d0d6a4aefaaa1368926680b8ab2a8761e531b2e4efcb4af2e080020f1bc424b8"
 }

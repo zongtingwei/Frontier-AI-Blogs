@@ -46,16 +46,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "Without skills, Claude’s ability to answer analytics questions accurately didn’t exceed 21% on our evals. Adding skills gets these numbers consistently above 95% in aggregate",
+    "productivity": "At Anthropic, 95% of business analytics queries are automated via Claude, with \\~95% accuracy in aggregate."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude",
   "last_checked_at": "2026-11-13T05:08:23+00:00",
   "last_error": null,
@@ -63,5 +57,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
   "content_updated_at": "2026-11-13T05:08:23+00:00",
-  "path": "articles/anthropic/2026/719e755aacd17c33dd41"
+  "path": "articles/anthropic/2026/719e755aacd17c33dd41",
+  "classification_input_hash": "94dc2e64ad5df67873c267decd71a3b9b3e2d02ad39849c942a2fb3895e21a3d"
 }

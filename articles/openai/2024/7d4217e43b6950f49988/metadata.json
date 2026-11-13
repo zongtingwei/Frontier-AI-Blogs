@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "pretraining",
-      "post-training",
-      "alignment"
-    ]
+    "llm": "We trained strong language models to produce text that is easy for weak language models to verify and found that this training also made the text easier for humans to evaluate."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prover-verifier-games-improve-legibility",
   "last_checked_at": "2026-11-13T05:08:49+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:49+00:00",
   "content_updated_at": "2026-11-13T05:08:49+00:00",
   "path": "articles/openai/2024/7d4217e43b6950f49988",
-  "feed_published_at": "2024-07-17"
+  "feed_published_at": "2024-07-17",
+  "classification_input_hash": "a63cbcda9189c2f16c222c27f4bccddd0b6bde6d85e389ad58cc1822e53caa3d"
 }

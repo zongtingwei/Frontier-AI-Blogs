@@ -30,29 +30,13 @@
   "word_count": 1628,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "llm": "it achieves the highest score on the agentic coding evaluation Terminal-Bench 2.0",
+    "productivity": "Claude in Excel handles long-running and harder tasks with improved performance, and can plan before acting, ingest unstructured data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-6",
   "last_checked_at": "2026-11-13T05:08:10+00:00",
   "last_error": null,
@@ -60,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:10+00:00",
   "content_updated_at": "2026-11-13T05:08:10+00:00",
-  "path": "articles/anthropic/2026/6c20810f6d90adf92db3"
+  "path": "articles/anthropic/2026/6c20810f6d90adf92db3",
+  "classification_input_hash": "0f9d899d6d2b3fa23aac838f153c9acaa7e2e0bf24a1f738e78254baffcee471"
 }

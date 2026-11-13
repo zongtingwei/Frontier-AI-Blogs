@@ -24,20 +24,14 @@
   "content_hash": "4605b7bb896a3cc8ca4cfd7349a7d277782ea52f74b2558e6a021d4a9b883ebc",
   "word_count": 52,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "assess AI agent risk, set limits on access and actions, and plan for monitoring and response"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/agent-security-enterprise",
   "last_checked_at": "2026-11-13T05:15:41+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:41+00:00",
   "content_updated_at": "2026-11-13T05:15:41+00:00",
-  "path": "articles/openai/undated/8b8ed54d911296c1c0a2"
+  "path": "articles/openai/undated/8b8ed54d911296c1c0a2",
+  "classification_input_hash": "467431a5e98ae3274eea3df52fe3ccf6d3412b1bfad3cd0c170082ec7382d088"
 }

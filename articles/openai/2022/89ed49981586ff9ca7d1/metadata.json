@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "reinforcement learning",
-      "benchmark"
-    ]
+    "llm": "The prover uses a language model to find proofs of formal statements. Each time we find a new proof, we use it as new training data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/formal-math",
   "last_checked_at": "2026-11-13T05:09:19+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:19+00:00",
   "content_updated_at": "2026-11-13T05:09:19+00:00",
   "path": "articles/openai/2022/89ed49981586ff9ca7d1",
-  "feed_published_at": "2022-02-02"
+  "feed_published_at": "2022-02-02",
+  "classification_input_hash": "28c7cb97819dffe1d7fe08f13e7ee21b85bd3610039dbb619dbcafc6280e8fc6"
 }

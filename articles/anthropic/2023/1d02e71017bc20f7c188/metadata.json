@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "8433e97bf5309ff551d480ff1780dc609b3b5203397ac6d25346f2da791cf0ee",
   "word_count": 912,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "such as developing evaluations of model capability and safety characteristics, expanding the Secure Software Development Framework to incorporate secure development practices for frontier models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/policy-recap-q4-2023",
   "last_checked_at": "2026-11-13T05:04:51+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:51+00:00",
   "content_updated_at": "2026-11-13T05:04:51+00:00",
-  "path": "articles/anthropic/2023/1d02e71017bc20f7c188"
+  "path": "articles/anthropic/2023/1d02e71017bc20f7c188",
+  "classification_input_hash": "e1c4b9935fd66c5db0faf340f7ee347390cebe7e18c0649b680f44146b192c81"
 }

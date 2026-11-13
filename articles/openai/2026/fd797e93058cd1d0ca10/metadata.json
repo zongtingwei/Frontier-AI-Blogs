@@ -42,19 +42,12 @@
   "content_hash": "3c9b28204dfe2975bac24b95425569efd953f0160b17c92f597f4212cbe7dc6e",
   "word_count": 1347,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "careful optimizer tuning and quantization work to new modeling ideas and test-time training"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/what-parameter-golf-taught-us",
   "last_checked_at": "2026-11-13T05:13:48+00:00",
   "last_error": null,
@@ -63,5 +56,6 @@
   "first_archived_at": "2026-11-13T05:13:48+00:00",
   "content_updated_at": "2026-11-13T05:13:48+00:00",
   "path": "articles/openai/2026/fd797e93058cd1d0ca10",
-  "feed_published_at": "2026-05-12"
+  "feed_published_at": "2026-05-12",
+  "classification_input_hash": "e67585969b0e3b7080b7c8965d68cded95a46c1764c06edca284f01ba7c08f83"
 }

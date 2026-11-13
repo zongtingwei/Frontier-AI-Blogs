@@ -27,20 +27,9 @@
   "language": "en",
   "content_hash": "a9493ae50dcea9f7a699328643adbcc23ec34bd2e1754cd295549af58b9b2dec",
   "word_count": 2766,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "recursive self-improvement"
-    ],
-    "productivity": [
-      "productivity",
-      "knowledge work"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/econ-scenarios",
   "last_checked_at": "2026-11-13T05:19:33+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:13:05+00:00",
   "path": "articles/anthropic/undated/eaff98a3f97710858822",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "84aa76f4e5da1d7ecb96a9f5f7ac4d2a9b2e5d9efc942ee79de6c20578346bf2"
 }

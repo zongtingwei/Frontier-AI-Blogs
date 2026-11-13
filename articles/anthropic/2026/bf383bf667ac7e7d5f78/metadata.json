@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ]
+    "llm": "When we released Opus 3 in March 2024, it was our most aligned model to date"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/deprecation-updates-opus-3",
   "last_checked_at": "2026-11-13T05:11:20+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:20+00:00",
   "content_updated_at": "2026-11-13T05:11:20+00:00",
-  "path": "articles/anthropic/2026/bf383bf667ac7e7d5f78"
+  "path": "articles/anthropic/2026/bf383bf667ac7e7d5f78",
+  "classification_input_hash": "e58e6423127ea46311280f8a2d73f30d866f541305e7a2701927d939636aa0ff"
 }

@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "9a833b3aa77bfdb4c4f735b73fdc447fe6a343e4d007667a4a6e451beb03f6d0",
   "word_count": 402,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
   "last_checked_at": "2026-11-13T05:05:28+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:28+00:00",
   "content_updated_at": "2026-11-13T05:05:28+00:00",
-  "path": "articles/anthropic/2026/2c7edba2551d0d4a52bf"
+  "path": "articles/anthropic/2026/2c7edba2551d0d4a52bf",
+  "classification_input_hash": "abd3aa18c287548bd25735845d78290d0cab490051474f9fedace9ef020db198"
 }

@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "knowledge work"
-    ]
+    "llm": "All of our meta-prompting in Hebbia is done using Sonnet",
+    "productivity": "running 700 rows is actually not that different than running 10"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hebbia",
   "last_checked_at": "2026-11-13T05:07:57+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:57+00:00",
   "content_updated_at": "2026-11-13T05:07:57+00:00",
-  "path": "articles/anthropic/undated/66de084b6e67de778776"
+  "path": "articles/anthropic/undated/66de084b6e67de778776",
+  "classification_input_hash": "705180453157478a986d5af718ba1d20587568662e7740590609b485a45ff4fd"
 }

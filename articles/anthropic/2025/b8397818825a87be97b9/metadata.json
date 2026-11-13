@@ -31,16 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "The Model Context Protocol (MCP) can empower LLM agents with potentially hundreds of tools to solve real-world tasks.",
+    "productivity": "most of the advice in this post came from repeatedly optimizing our internal tool implementations with Claude Code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/writing-tools-for-agents",
   "last_checked_at": "2026-11-13T05:11:03+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:03+00:00",
   "content_updated_at": "2026-11-13T05:11:03+00:00",
-  "path": "articles/anthropic/2025/b8397818825a87be97b9"
+  "path": "articles/anthropic/2025/b8397818825a87be97b9",
+  "classification_input_hash": "a5796d948482f33fdd91ecd2520958a9f1a14b3dd608632d20d7e8f0fffb4938"
 }

@@ -22,24 +22,13 @@
   "word_count": 1505,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "Models are assessed on their ability to accurately extract structured clinical information from complex source data, minimize failure modes such as hallucinations",
+    "life-sciences": "as many as a third of patients with heart failure have opportunities for improved optimization in guideline directed medical therapy"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/qualified-health",
   "last_checked_at": "2026-11-13T05:04:15+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:15+00:00",
   "content_updated_at": "2026-11-13T05:04:15+00:00",
-  "path": "articles/anthropic/undated/0e7381a83084546478f2"
+  "path": "articles/anthropic/undated/0e7381a83084546478f2",
+  "classification_input_hash": "8b078767cf9b1cf3b5d7f30508229521ad77cff71536bc3393e88bcaa05f8d33"
 }

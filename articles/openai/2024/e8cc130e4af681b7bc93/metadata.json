@@ -31,18 +31,14 @@
   "content_hash": "fbc6a777911e77a95f4a4740e0fd4d5c4db54c5d9d3beb5bdd1189ee37291ea2",
   "word_count": 8657,
   "tags": [
-    "llm"
+    "llm",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "alignment",
-      "context",
-      "multimodal"
-    ]
+    "llm": "GPT‑4o is an autoregressive omni model, which accepts as input any combination of text, audio, image, and video and generates any combination of text, audio, and image outputs.",
+    "life-sciences": "To better characterize the clinical knowledge of GPT‑4o, we ran 22 text-based evaluations based on 11 datasets, shown in the table below."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4o-system-card",
   "last_checked_at": "2026-11-13T05:13:01+00:00",
   "last_error": null,
@@ -51,5 +47,6 @@
   "first_archived_at": "2026-11-13T05:13:01+00:00",
   "content_updated_at": "2026-11-13T05:13:01+00:00",
   "path": "articles/openai/2024/e8cc130e4af681b7bc93",
-  "feed_published_at": "2024-08-08"
+  "feed_published_at": "2024-08-08",
+  "classification_input_hash": "f1ea7501cc14c98354f87727ee1cc3cd621877a4c2996e6b8344c916bdec76d7"
 }

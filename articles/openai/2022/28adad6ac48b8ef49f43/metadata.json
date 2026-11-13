@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "e752abbeee6bf9586a68f1c6689a28b8498da5edcb82b503b3b7b9dd828920ab",
   "word_count": 187,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "generates a single synthetic view using a text-to-image diffusion model, and then produces a 3D point cloud using a second diffusion model"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/point-e",
   "last_checked_at": "2026-11-13T05:05:21+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:05:21+00:00",
   "content_updated_at": "2026-11-13T05:05:21+00:00",
   "path": "articles/openai/2022/28adad6ac48b8ef49f43",
-  "feed_published_at": "2022-12-16"
+  "feed_published_at": "2022-12-16",
+  "classification_input_hash": "76f0d9dc843f8ae443807ff64e6e9133e4756c4421b8e538419ab03ec976e2e3"
 }

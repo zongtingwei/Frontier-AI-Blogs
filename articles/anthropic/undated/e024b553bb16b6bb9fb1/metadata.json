@@ -24,26 +24,12 @@
   "content_hash": "f3859846c0eae3548e792402e756923a1093c2a30da2c7abeb83bf33d428d139",
   "word_count": 21816,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "pretraining",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We introduce Natural Language Autoencoders (NLAs), an unsupervised method for generating natural language explanations of LLM activations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/nla/index.html",
   "last_checked_at": "2026-11-13T05:12:37+00:00",
   "last_error": null,
@@ -52,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:12:37+00:00",
   "content_updated_at": "2026-11-13T05:12:37+00:00",
   "path": "articles/anthropic/undated/e024b553bb16b6bb9fb1",
-  "feed_updated_at": "2026-05-07T00:00:00+00:00"
+  "feed_updated_at": "2026-05-07T00:00:00+00:00",
+  "classification_input_hash": "65dfdbcd0cd8836a8867101815e5e213ba7b2be58dfd1c5cdb19e6030f50dd87"
 }

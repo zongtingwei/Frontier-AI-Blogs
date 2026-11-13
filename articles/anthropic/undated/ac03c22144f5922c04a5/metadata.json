@@ -37,25 +37,12 @@
   "content_hash": "edc9f981d674330552be3aa37c84b17cf1b69c6fe90f25d547d0436dee5cfa2d",
   "word_count": 1061,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "excel",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "biomedical"
-    ]
+    "llm": "Model Internals and Interpretability: Advancing our understanding of the internal workings of large language models to enable more targeted interventions and safety measures."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/anthropic-residency",
   "last_checked_at": "2026-11-13T05:16:38+00:00",
   "last_error": null,
@@ -65,5 +52,6 @@
   "content_updated_at": "2026-11-13T05:10:35+00:00",
   "path": "articles/anthropic/undated/ac03c22144f5922c04a5",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fd24866bd93f7ab0c6cb28d14d21e22d4daf2dc9498b940ca0caedf704312ffd"
 }

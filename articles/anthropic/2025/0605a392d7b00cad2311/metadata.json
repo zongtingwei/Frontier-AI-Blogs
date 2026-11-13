@@ -21,14 +21,14 @@
   "content_hash": "7e08dfa5c0c38d9de1ca00c97dfe300684b1deec1e7a1066cf72bda30e7ae113",
   "word_count": 323,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "memory, voice, file creation, and more. Together, they add up to something bigger: Claude as a thinking partner.",
+    "productivity": "draft messages, create calendar invites, or make plans using your location"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/your-thinking-partner",
   "last_checked_at": "2026-11-13T05:03:53+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:53+00:00",
   "content_updated_at": "2026-11-13T05:03:53+00:00",
-  "path": "articles/anthropic/2025/0605a392d7b00cad2311"
+  "path": "articles/anthropic/2025/0605a392d7b00cad2311",
+  "classification_input_hash": "f63aabda076166e0cadef67b4c4bf88c37e4ff9f5a7808ea49783b12a83d2320"
 }

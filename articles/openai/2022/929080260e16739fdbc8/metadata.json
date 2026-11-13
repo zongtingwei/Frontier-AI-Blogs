@@ -24,9 +24,15 @@
   "language": "en-US",
   "content_hash": "5fff7a75f90122dedb457d62751dbdb1692ee06602e912053194be4b19af98bc",
   "word_count": 475,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "DALL·E’s flexibility allows users to create and edit original images ranging from the artistic to the photorealistic.",
+    "productivity": "which helps users create professional quality social media posts, invitations, digital postcards, graphics, and more."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-api-now-available-in-public-beta",
   "last_checked_at": "2026-11-13T05:09:39+00:00",
   "last_error": null,
@@ -35,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:39+00:00",
   "content_updated_at": "2026-11-13T05:09:39+00:00",
   "path": "articles/openai/2022/929080260e16739fdbc8",
-  "feed_published_at": "2022-11-03"
+  "feed_published_at": "2022-11-03",
+  "classification_input_hash": "c83e49b9352e66034d38dae3d64de31ee613e0877f6b2b349b81185db27b27aa"
 }

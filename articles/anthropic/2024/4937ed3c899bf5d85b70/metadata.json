@@ -21,18 +21,12 @@
   "content_hash": "05342630d7648766076e8d857e71648a9444802438adff374549e4a18a7ab85d",
   "word_count": 212,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "analyzing contracts while traveling or conducting market research to prepare for a meeting"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/android-app",
   "last_checked_at": "2026-11-13T05:06:43+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:43+00:00",
   "content_updated_at": "2026-11-13T05:06:43+00:00",
-  "path": "articles/anthropic/2024/4937ed3c899bf5d85b70"
+  "path": "articles/anthropic/2024/4937ed3c899bf5d85b70",
+  "classification_input_hash": "a43a034ce687df2f0e05758dc79f4f7b036b2b8520bd5c6f7562b79412df15fd"
 }

@@ -29,14 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ]
+    "llm": "Anthropic and OpenAI agreed to evaluate each other's public models using in-house misalignment-related evaluations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/openai-findings",
   "last_checked_at": "2026-11-13T05:16:41+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:11:50+00:00",
   "path": "articles/anthropic/2025/cc11c3d17afdd315ba23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dccba80549552e5c4fdc582c8faf5c435d787b7e03741c8bd880c538f2ff5439"
 }

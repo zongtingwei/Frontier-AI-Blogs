@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "enterprise"
-    ]
+    "llm": "MCP Apps is a new extension to MCP that lets any MCP server deliver interactive connectors with a rich user interface within any supporting AI product",
+    "productivity": "Build and update project timelines in Asana. Draft, edit and send Slack messages in a formatted preview. Visualize ideas as diagrams in Figma"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/interactive-tools-in-claude",
   "last_checked_at": "2026-11-13T05:04:35+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:35+00:00",
   "content_updated_at": "2026-11-13T05:04:35+00:00",
-  "path": "articles/anthropic/2026/167d4bc5a0b229dac568"
+  "path": "articles/anthropic/2026/167d4bc5a0b229dac568",
+  "classification_input_hash": "b3dc9ddea4ab13c0fe2fe36ca30f97e60b8aa739527b3edd6b59056dc60c9845"
 }

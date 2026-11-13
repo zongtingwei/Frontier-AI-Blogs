@@ -22,23 +22,13 @@
   "word_count": 1405,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "EvenUp selected Claude, with Opus 4.8 handling the deepest reasoning. The choice came down to two capabilities: consistency and long-context performance.",
+    "productivity": "Drafting that once took 8 to 15 hours of skilled work now returns as finished drafts in about 30 minutes, a 99% decrease."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/evenup",
   "last_checked_at": "2026-11-13T05:10:48+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:48+00:00",
   "content_updated_at": "2026-11-13T05:10:48+00:00",
-  "path": "articles/anthropic/undated/b1314711892268eb531e"
+  "path": "articles/anthropic/undated/b1314711892268eb531e",
+  "classification_input_hash": "7e3736eb0b1b91f143d045f0c9a50ce39ed0eeb8f35c29a18ac4e20d026e4864"
 }

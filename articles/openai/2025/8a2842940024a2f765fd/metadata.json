@@ -25,19 +25,12 @@
   "content_hash": "848865bd9da41444895f93dab47d4cb6488986ec20a4605ff33aa5920671a59b",
   "word_count": 868,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "So we built “Parliament AI.” It could recognize the faces of over 90 MPs, transcribe speeches, generate searchable summaries—all of which helped our journalists cover Parliament more efficiently."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cna-walter-fernandez",
   "last_checked_at": "2026-11-13T05:09:21+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:21+00:00",
   "content_updated_at": "2026-11-13T05:09:21+00:00",
   "path": "articles/openai/2025/8a2842940024a2f765fd",
-  "feed_published_at": "2025-09-22"
+  "feed_published_at": "2025-09-22",
+  "classification_input_hash": "827bb8265f9d8b5a57ca521949d6982d5c29bfc25f1498663d6e436bc2391ab4"
 }

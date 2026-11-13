@@ -30,15 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "the Decisions API focuses Luna’s intelligence on questions with bounded answers, helping applications and agents make near real-time decisions from text, images, and structured inputs",
+    "productivity": "Our Personal Finance team is using it to categorize transaction descriptions, while our Communications team is using Decisions to classify coverage"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/decisions-api",
   "last_checked_at": "2026-11-13T05:09:17+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:09:17+00:00",
   "content_updated_at": "2026-11-13T05:09:17+00:00",
   "path": "articles/openai/2026/891b7e0bbf66f86d27b7",
-  "feed_published_at": "2026-10-22"
+  "feed_published_at": "2026-10-22",
+  "classification_input_hash": "abef2b71bbb1a4c96015ad79e5b8745b58c290cdcf37e5aef4dcee615ae4abfb"
 }

@@ -30,21 +30,12 @@
   "content_hash": "3fa4238b78772613299974e9808141241aa7113c1458503a7886a66dff61e69a",
   "word_count": 1921,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "we began with nine copies of Claude Opus 4.6, and gave each one a few extra tools"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/automated-alignment-researchers",
   "last_checked_at": "2026-11-13T05:09:52+00:00",
   "last_error": null,
@@ -52,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:52+00:00",
   "content_updated_at": "2026-11-13T05:09:52+00:00",
-  "path": "articles/anthropic/2026/98ad0ce59b1168158baa"
+  "path": "articles/anthropic/2026/98ad0ce59b1168158baa",
+  "classification_input_hash": "e67555361bf5ef74c2dd2393defd57b44cb8eac2e5976ed5a3f3bd84cfebcf29"
 }

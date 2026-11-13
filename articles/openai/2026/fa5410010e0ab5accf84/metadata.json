@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Our agent is powered by GPT‑5.2 and is designed to reason over OpenAI’s data platform",
+    "productivity": "Our data agent lets employees go from question to insight in minutes, not days"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/inside-our-in-house-data-agent",
   "last_checked_at": "2026-11-13T05:13:43+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:43+00:00",
   "content_updated_at": "2026-11-13T05:13:43+00:00",
   "path": "articles/openai/2026/fa5410010e0ab5accf84",
-  "feed_published_at": "2026-01-29"
+  "feed_published_at": "2026-01-29",
+  "classification_input_hash": "fd832b0a394b0fe1dc2796b46640f03219940643b765e0b0ab1f15e56b2dd0d4"
 }

@@ -25,20 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "Leveraging Cowork's file system access and sub-agents has been key in helping me keep the JSON file up to date.",
+    "productivity": "A multi-week project with multiple teams involved is now typically reduced down to a few hours."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hubspot-qa",
   "last_checked_at": "2026-11-13T05:12:16+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
   "content_updated_at": "2026-11-13T05:12:16+00:00",
-  "path": "articles/anthropic/undated/d8d0678b736c3a7b8e0e"
+  "path": "articles/anthropic/undated/d8d0678b736c3a7b8e0e",
+  "classification_input_hash": "0a15c4bcb1c1d2053df8ac68c7e1e7ede44321aedc7f709252dc8c218ab74dfe"
 }

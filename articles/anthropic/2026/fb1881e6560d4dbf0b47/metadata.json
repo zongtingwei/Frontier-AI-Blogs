@@ -21,20 +21,12 @@
   "content_hash": "8ca76ac1d0ca9d5b25ec6094fac8a2ef5d1c5068cb1d4f3b5badb49ba8c4cea9",
   "word_count": 1474,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow"
-    ]
+    "productivity": "the entire process, which used to take up to two days of work, takes up to two hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
   "last_checked_at": "2026-11-13T05:13:44+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:44+00:00",
   "content_updated_at": "2026-11-13T05:13:44+00:00",
-  "path": "articles/anthropic/2026/fb1881e6560d4dbf0b47"
+  "path": "articles/anthropic/2026/fb1881e6560d4dbf0b47",
+  "classification_input_hash": "2c04a6a4631a329b1801736f3ed6f6a94f51963b7231af4440b5a8f86ef0201d"
 }

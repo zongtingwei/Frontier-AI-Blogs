@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ]
+    "llm": "focused on AI alignment techniques that allow AI systems to better handle adversarial conversations, follow precise instructions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-series-c",
   "last_checked_at": "2026-11-13T05:11:23+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:23+00:00",
   "content_updated_at": "2026-11-13T05:11:23+00:00",
-  "path": "articles/anthropic/2023/bfe69ae9f1411da18abd"
+  "path": "articles/anthropic/2023/bfe69ae9f1411da18abd",
+  "classification_input_hash": "5a032712c5ec3cc19daa6b08028a2764c9846377bfbf290713a21312934ff810"
 }

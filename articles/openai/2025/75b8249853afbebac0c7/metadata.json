@@ -26,11 +26,15 @@
   "page_published_at": null,
   "content_hash": "ca88773a5e5ef96b8795f3dd6dc99976a11f1c5db5b77d8296cac4354f51ca85",
   "word_count": 22,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "reference_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "reason through complex tasks and help automate multi-step workflows"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
   "last_checked_at": "2026-11-13T05:15:34+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:34+00:00",
   "content_updated_at": "2026-11-13T05:15:34+00:00",
-  "path": "articles/openai/2025/75b8249853afbebac0c7"
+  "path": "articles/openai/2025/75b8249853afbebac0c7",
+  "classification_input_hash": "ba3d7ef5ac724d80bb11105052a1143bae27d80a492d292173989197e1ddcc89"
 }

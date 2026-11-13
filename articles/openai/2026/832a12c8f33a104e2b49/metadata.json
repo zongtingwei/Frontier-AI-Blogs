@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "0d125121072d27a899651b419bd28a55e2fcadfc959fe8cd44bda72f71e6546b",
   "word_count": 335,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Teachers divide their attention among dozens of students while also managing administrative work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-never-stops",
   "last_checked_at": "2026-11-13T05:09:01+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:01+00:00",
   "content_updated_at": "2026-11-13T05:09:01+00:00",
   "path": "articles/openai/2026/832a12c8f33a104e2b49",
-  "feed_published_at": "2026-08-26"
+  "feed_published_at": "2026-08-26",
+  "classification_input_hash": "d1ca76c3ef6062afe9510da110c837a262ff0aaf082055487379e7102f41a07f"
 }

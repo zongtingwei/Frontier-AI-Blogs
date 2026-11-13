@@ -35,22 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "presentation",
-      "document",
-      "workflow",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "GPT‑5.2 sets a new state of the art across many benchmarks, including GDPval, where it outperforms industry professionals at well-specified knowledge work tasks spanning 44 occupations.",
+    "productivity": "better at creating spreadsheets, building presentations, writing code, perceiving images, understanding long contexts, using tools, and handling complex, multi-step projects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-2",
   "last_checked_at": "2026-11-13T05:04:24+00:00",
   "last_error": null,
@@ -59,5 +47,6 @@
   "first_archived_at": "2026-11-13T05:04:24+00:00",
   "content_updated_at": "2026-11-13T05:04:24+00:00",
   "path": "articles/openai/2025/10ab1c39be1497734c70",
-  "feed_published_at": "2025-12-11"
+  "feed_published_at": "2025-12-11",
+  "classification_input_hash": "1e135eed6d8b6d708fa66aba2ceb9dcc962147de93aef8acd273b25d7b9a3d50"
 }

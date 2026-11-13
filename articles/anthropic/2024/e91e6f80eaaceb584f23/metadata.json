@@ -32,17 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Claude 3.5 Sonnet solved 64% of problems, outperforming Claude 3 Opus which solved 38%",
+    "productivity": "When a user asks Claude to generate content like code snippets, text documents, or website designs, these Artifacts appear in a dedicated window alongside their conversation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
   "last_checked_at": "2026-11-13T05:12:58+00:00",
   "last_error": null,
@@ -50,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:58+00:00",
   "content_updated_at": "2026-11-13T05:12:58+00:00",
-  "path": "articles/anthropic/2024/e91e6f80eaaceb584f23"
+  "path": "articles/anthropic/2024/e91e6f80eaaceb584f23",
+  "classification_input_hash": "a29c489fb12567bc6fe50ad325519570af8d86b46b9abfbef2c709ccd5e8b54b"
 }

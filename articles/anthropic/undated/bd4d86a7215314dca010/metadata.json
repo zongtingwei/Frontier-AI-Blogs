@@ -21,20 +21,12 @@
   "content_hash": "21652fecf814d5af147177cb5a2104db4805c97821302b4d3198c4b56f6c31eb",
   "word_count": 1193,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "500+ engineers using Claude Code ship 3x more code and merge 31% more pull requests than peers on the same teams"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/smartsheet",
   "last_checked_at": "2026-11-13T05:11:18+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:18+00:00",
   "content_updated_at": "2026-11-13T05:11:18+00:00",
-  "path": "articles/anthropic/undated/bd4d86a7215314dca010"
+  "path": "articles/anthropic/undated/bd4d86a7215314dca010",
+  "classification_input_hash": "27473fe30316e4f5c31a730803940c697dd6d2a7a75fbfb866c71abb5c4892ae"
 }

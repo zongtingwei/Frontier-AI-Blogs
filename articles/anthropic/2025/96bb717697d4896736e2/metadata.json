@@ -26,22 +26,12 @@
   "content_hash": "c41ba7ee69b3e82e5f0bbe5648292ca7c7bede65403f589e5ba1f304c8d40320",
   "word_count": 866,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "powerpoint",
-      "enterprise"
-    ]
+    "productivity": "Claude can discuss how a spreadsheet works, modify it while preserving its structure and formula dependencies, debug and fix cell formulas, populate templates with new data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
   "last_checked_at": "2026-11-13T05:09:48+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:48+00:00",
   "content_updated_at": "2026-11-13T05:09:48+00:00",
-  "path": "articles/anthropic/2025/96bb717697d4896736e2"
+  "path": "articles/anthropic/2025/96bb717697d4896736e2",
+  "classification_input_hash": "9ac05e5e7cddb527c8c999ebc1aa3ad535f39fbec1839e0248d10a1935fff12b"
 }

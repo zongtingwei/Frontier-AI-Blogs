@@ -26,22 +26,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "Claude also performed well at following complex instructions, essential for supporting physician decision-making while analyzing large amounts of clinical data.",
+    "productivity": "A small engineering group had Claude wired into internal builds in three days, using existing chart-search and Clinical Insights infrastructure.",
+    "life-sciences": "review dense, longitudinal patient charts—stitching together notes, labs, vitals, medications, and problem lists to reconstruct a patient’s health story"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/elation-health",
   "last_checked_at": "2026-11-13T05:07:35+00:00",
   "last_error": null,
@@ -49,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:35+00:00",
   "content_updated_at": "2026-11-13T05:07:35+00:00",
-  "path": "articles/anthropic/undated/5e5eae4e6ca4537acb6f"
+  "path": "articles/anthropic/undated/5e5eae4e6ca4537acb6f",
+  "classification_input_hash": "5353e0b01efef55a2c5651e0d7d38aea173e7a2eb28e81cc7a72719657f2f6dc"
 }

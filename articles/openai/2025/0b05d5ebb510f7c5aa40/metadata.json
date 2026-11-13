@@ -26,23 +26,13 @@
   "word_count": 943,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "Early evaluations confirmed the bet: GPT‑5 outperformed GPT‑4.1, Sonnet 4, and Gemini 2.5 Pro on tool-calling accuracy and planning stability.",
+    "productivity": "the platform searches, reads, and synthesizes peer-reviewed literature across more than 220 million papers. Its newest capability, Scholar Agent, is a multi-agent system built on GPT‑5 and the Responses API."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/consensus",
   "last_checked_at": "2026-11-13T05:04:08+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:08+00:00",
   "content_updated_at": "2026-11-13T05:04:08+00:00",
   "path": "articles/openai/2025/0b05d5ebb510f7c5aa40",
-  "feed_published_at": "2025-10-23"
+  "feed_published_at": "2025-10-23",
+  "classification_input_hash": "3c249507eedf6c2e467f70fc2d8b9f320c98f59bd548b64c3b69f1f5921cea37"
 }

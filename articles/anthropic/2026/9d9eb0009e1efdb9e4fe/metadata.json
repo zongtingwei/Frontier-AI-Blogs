@@ -21,16 +21,14 @@
   "content_hash": "4bbc885e486b43c3a20c1038f912cedb616fda3cf8b4d5fcc8297a6db6963145",
   "word_count": 848,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ]
+    "llm": "Cognition grades models on Frontier Code, a benchmark it built because existing ones kept rewarding code that passed tests but wouldn't survive a real codebase.",
+    "productivity": "Devin takes on the work engineers never quite get to: codebase migrations, the backlog of bugs, the features that keep slipping."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night",
   "last_checked_at": "2026-11-13T05:10:03+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:03+00:00",
   "content_updated_at": "2026-11-13T05:10:03+00:00",
-  "path": "articles/anthropic/2026/9d9eb0009e1efdb9e4fe"
+  "path": "articles/anthropic/2026/9d9eb0009e1efdb9e4fe",
+  "classification_input_hash": "1d4be91fd752ac61566ddd9a5e97910bb4e5964d123209247fbf71c81196b8ff"
 }

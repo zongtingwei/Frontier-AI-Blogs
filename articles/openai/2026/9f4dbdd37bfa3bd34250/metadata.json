@@ -36,20 +36,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "GPT‑5.5 Instant now performs at a level comparable to our frontier Thinking models",
+    "life-sciences": "These evaluations use realistic health conversations and physician-written rubrics to assess qualities like accuracy, safety, communication"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
   "last_checked_at": "2026-11-13T05:15:47+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:47+00:00",
-  "content_updated_at": "2026-11-13T05:15:47+00:00"
+  "content_updated_at": "2026-11-13T05:15:47+00:00",
+  "classification_input_hash": "d01fadf533c1dbe23e74124c6d7fce775d9fac144b591075bc6fbe87b71ddfae"
 }

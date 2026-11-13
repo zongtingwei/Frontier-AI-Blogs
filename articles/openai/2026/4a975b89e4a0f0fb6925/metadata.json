@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "Codex can enhance not only developer productivity through tasks such as writing, reviewing, and debugging code, but also the productivity of non-technical teams"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
   "last_checked_at": "2026-11-13T05:06:49+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:49+00:00",
   "content_updated_at": "2026-11-13T05:06:49+00:00",
   "path": "articles/openai/2026/4a975b89e4a0f0fb6925",
-  "feed_published_at": "2026-06-21"
+  "feed_published_at": "2026-06-21",
+  "classification_input_hash": "13235f62752ad8f17a788cfc80803cebbf4a803d120ecd7dfd087aec9a63540a"
 }

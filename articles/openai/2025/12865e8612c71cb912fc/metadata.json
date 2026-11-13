@@ -37,23 +37,12 @@
   "content_hash": "091f42b69c23b0c833256635b0e5e25743cfe46b6e2aa578a94e9bc9faa86890",
   "word_count": 2216,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "reinforcement learning",
-      "alignment",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "gpt-oss-120b and gpt-oss-20b—two state-of-the-art open-weight language models that deliver strong real-world performance at low cost"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-oss",
   "last_checked_at": "2026-11-13T05:04:27+00:00",
   "last_error": null,
@@ -62,5 +51,6 @@
   "first_archived_at": "2026-11-13T05:04:27+00:00",
   "content_updated_at": "2026-11-13T05:04:27+00:00",
   "path": "articles/openai/2025/12865e8612c71cb912fc",
-  "feed_published_at": "2025-08-05"
+  "feed_published_at": "2025-08-05",
+  "classification_input_hash": "48d330eea2cd6cb932f8dd3037f0a6e084a979d9fc50e5406c1ce16229042ec3"
 }

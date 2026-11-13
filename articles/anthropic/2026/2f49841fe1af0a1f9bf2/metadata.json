@@ -28,21 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "document",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Skills are folders containing instructions, scripts, and resources that Claude discovers and loads dynamically when relevant to a task.",
+    "productivity": "knowing which tool to reach for—and when—can transform how you work with Claude."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/skills-explained",
   "last_checked_at": "2026-11-13T05:05:37+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:37+00:00",
   "content_updated_at": "2026-11-13T05:05:37+00:00",
-  "path": "articles/anthropic/2026/2f49841fe1af0a1f9bf2"
+  "path": "articles/anthropic/2026/2f49841fe1af0a1f9bf2",
+  "classification_input_hash": "dd9cd5445b80cf80d1f3717e43c18fb9b93e9ba7ef02b9614678848496b28566"
 }

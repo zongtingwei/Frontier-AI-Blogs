@@ -24,21 +24,12 @@
   "content_hash": "075273c3fb6cb31356539531f51ff8b3329e67f55c3820794b0f20ccea5b3503",
   "word_count": 2699,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "presentation",
-      "workflow"
-    ]
+    "llm": "your ChatGPT app is a toolkit the model reaches for when the user runs into a specific type of problem"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/what-makes-a-great-chatgpt-app",
   "last_checked_at": "2026-11-13T05:19:38+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:04:12+00:00",
   "path": "articles/openai/2025/0c9cecf5cc316bf862cb",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "39e21bcd094068df82562c306506c82c57177906269e25cb333b578d011c769e"
 }

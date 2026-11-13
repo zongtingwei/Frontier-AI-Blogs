@@ -27,14 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "We train probes to scan those results for potential prompt injections. When a probe detects a likely attack, Claude is warned to treat the content with suspicion",
+    "productivity": "It can view the page you’re on and take actions like reading and typing text, clicking links, navigating between pages, and filling out forms"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
   "last_checked_at": "2026-11-13T05:08:37+00:00",
   "last_error": null,
@@ -42,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:37+00:00",
   "content_updated_at": "2026-11-13T05:08:37+00:00",
-  "path": "articles/anthropic/2026/78fb2d687aacc1781776"
+  "path": "articles/anthropic/2026/78fb2d687aacc1781776",
+  "classification_input_hash": "8948fd5c689e3c23a2a5af7d0205a1e87ccab11798a7cf28bb0aae6a2d190158"
 }

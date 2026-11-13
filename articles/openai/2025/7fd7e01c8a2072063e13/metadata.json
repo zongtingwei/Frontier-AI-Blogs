@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "554197e1e3e7254e0ae25f52619433a4dba89e957cd1e34f643af2d3e1217b44",
   "word_count": 750,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the operator appears to have generated their articles using our models, but then to have rephrased them before publication. When we analyzed the semantic similarity between the two texts using our models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
   "last_checked_at": "2026-11-13T05:08:57+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:08:57+00:00",
   "content_updated_at": "2026-11-13T05:08:57+00:00",
   "path": "articles/openai/2025/7fd7e01c8a2072063e13",
-  "feed_published_at": "2025-02-01"
+  "feed_published_at": "2025-02-01",
+  "classification_input_hash": "f4f6ebb70603f375111319a1da6dc3567a3e6affadd8e095214adcf1f19e4916"
 }

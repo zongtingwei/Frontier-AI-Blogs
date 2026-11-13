@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "cce6af62f3e1ddfa7db75b42ee1484e541e0c3d969ffe3e51f0de6056249c1ff",
   "word_count": 1308,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We use Claude to pull all of the qualitative signals out of an application and quantify them so it can feed the model."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pacific-community-ventures-qa",
   "last_checked_at": "2026-11-13T05:13:17+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:17+00:00",
   "content_updated_at": "2026-11-13T05:13:17+00:00",
-  "path": "articles/anthropic/undated/ef2e1b81228e3a5af1fd"
+  "path": "articles/anthropic/undated/ef2e1b81228e3a5af1fd",
+  "classification_input_hash": "2f776338f7e819467d8ab26d08c63e6e4b7300e7e01d1bf7584af01c8b2004bd"
 }

@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Scale’s data connectors will allow customers to import proprietary data sources like databases, Confluence, Google Drive and Outlook to work with Claude at scale"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/partnering-with-scale",
   "last_checked_at": "2026-11-13T05:07:24+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:24+00:00",
   "content_updated_at": "2026-11-13T05:07:24+00:00",
-  "path": "articles/anthropic/2023/59560683a7b289ef5bef"
+  "path": "articles/anthropic/2023/59560683a7b289ef5bef",
+  "classification_input_hash": "43bb25f2ad5bd0a1b22e8ade10417e0b6c2ee042924897c749e8486854bffa86"
 }

@@ -26,19 +26,12 @@
   "content_hash": "c363a29c5efa209788391ef1f45627f3445ccc53273b7c27f7e4fa4e8da4f1fa",
   "word_count": 693,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "From writing proposals to analyzing complex documents like 10-Ks, teams use Claude to enhance and scale their expert services."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/projects",
   "last_checked_at": "2026-11-13T05:08:24+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:24+00:00",
   "content_updated_at": "2026-11-13T05:08:24+00:00",
-  "path": "articles/anthropic/2024/723a8ef242e9b4783132"
+  "path": "articles/anthropic/2024/723a8ef242e9b4783132",
+  "classification_input_hash": "c91bc89301541a27c54472b7bb64a89cd20d3aee2102ad78fe2c4ca6773c9214"
 }

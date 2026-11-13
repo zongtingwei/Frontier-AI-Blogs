@@ -28,15 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "The [agent loop](https://www.anthropic.com/engineering/managed-agents) that handles orchestration, context management, and error recovery stays on Anthropic’s infrastructure, while tool execution moves to your own configured environment.",
+    "productivity": "Internal databases, private APIs, knowledge bases, and ticketing systems become tools your agents can call."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-managed-agents-updates",
   "last_checked_at": "2026-11-13T05:05:34+00:00",
   "last_error": null,
@@ -44,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:34+00:00",
   "content_updated_at": "2026-11-13T05:05:34+00:00",
-  "path": "articles/anthropic/2026/2e22760a99b9b288b63c"
+  "path": "articles/anthropic/2026/2e22760a99b9b288b63c",
+  "classification_input_hash": "d7703e10746081a9d6f30b37a0959e1ccc295eb2ba5a3263946c446b1c54af2f"
 }

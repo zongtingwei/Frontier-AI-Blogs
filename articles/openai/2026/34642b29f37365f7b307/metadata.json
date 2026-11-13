@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "1a8437df2b4638ab19c556a0c87a09ddcf09dc78512929c698b708ca355b6447",
   "word_count": 1133,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We banned a ChatGPT account that was generating long-form articles and social media content about geopolitics in Africa."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
   "last_checked_at": "2026-11-13T05:05:52+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:05:52+00:00",
   "content_updated_at": "2026-11-13T05:05:52+00:00",
   "path": "articles/openai/2026/34642b29f37365f7b307",
-  "feed_published_at": "2026-02-01"
+  "feed_published_at": "2026-02-01",
+  "classification_input_hash": "962f75e7a0fc5bdc9fcd98d0092cb6562eda4bdc6340e3faaedd1183fec1f74a"
 }

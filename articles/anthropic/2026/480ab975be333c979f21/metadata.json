@@ -32,23 +32,12 @@
   "content_hash": "a7f67853f1e9bfea5b55bd0322a03757c7b90f8ce04e9a17bc22a0e6247325f0",
   "word_count": 2124,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent",
-      "benchmark",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "AuditBench, a benchmark of 56 language models with implanted hidden behaviors"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/auditbench",
   "last_checked_at": "2026-11-13T05:16:24+00:00",
   "last_error": null,
@@ -58,5 +47,6 @@
   "content_updated_at": "2026-11-13T05:06:40+00:00",
   "path": "articles/anthropic/2026/480ab975be333c979f21",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f17c153ba8982e739adb3a2b0d987ee18a481af71bef3ef1c62ee0257a738a8d"
 }

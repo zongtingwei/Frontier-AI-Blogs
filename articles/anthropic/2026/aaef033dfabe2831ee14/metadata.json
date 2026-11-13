@@ -28,18 +28,12 @@
   "content_hash": "6c9ea7d6006d5f757427f2126b477974ab3ad84d6912bdf8e450455cbb93b0f5",
   "word_count": 3128,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we train our safety classifiers to discern between four categories of cybersecurity use, from the most clearly potentially dangerous to the most clearly potentially benign."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
   "last_checked_at": "2026-11-13T05:10:33+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:33+00:00",
   "content_updated_at": "2026-11-13T05:10:33+00:00",
-  "path": "articles/anthropic/2026/aaef033dfabe2831ee14"
+  "path": "articles/anthropic/2026/aaef033dfabe2831ee14",
+  "classification_input_hash": "ae087108db214fc26b5121db2a730ec634b0655b07b8fdbadb15b95fa22fb353"
 }

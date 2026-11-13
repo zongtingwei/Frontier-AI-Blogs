@@ -25,17 +25,9 @@
   "language": "en-US",
   "content_hash": "ccf77779ae029585fa8178e9695bf41d7c0996fb911e492ea0f6ba2816da460a",
   "word_count": 1395,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
   "last_checked_at": "2026-11-13T05:13:15+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:15+00:00",
   "content_updated_at": "2026-11-13T05:13:15+00:00",
   "path": "articles/openai/2019/ee157763b4c2695e1f99",
-  "feed_published_at": "2019-04-15"
+  "feed_published_at": "2019-04-15",
+  "classification_input_hash": "c9a3226e978afd317dbc9ee9a855a444dbcd2ebf7752a329978dbd0ab7a7a2f7"
 }

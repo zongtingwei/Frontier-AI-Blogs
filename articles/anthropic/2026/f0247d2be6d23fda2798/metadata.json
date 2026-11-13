@@ -34,20 +34,12 @@
   "content_hash": "835b5b6c4b855b15d76f4c35216eaec9c1cef2ba68fd7a3afe737ed288f2efa8",
   "word_count": 4341,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "In this post, we share how we’ve come to think about agent memory and walk through several evaluations we’ve used to explore agent memory"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/components-of-agent-memory",
   "last_checked_at": "2026-11-13T05:13:20+00:00",
   "last_error": null,
@@ -55,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:20+00:00",
   "content_updated_at": "2026-11-13T05:13:20+00:00",
-  "path": "articles/anthropic/2026/f0247d2be6d23fda2798"
+  "path": "articles/anthropic/2026/f0247d2be6d23fda2798",
+  "classification_input_hash": "801985585d4149ef388e04f66724b03d8580e2454af99fc5e60c5cba747aaf2a"
 }

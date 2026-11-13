@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning"
-    ]
+    "llm": "GPT‑Live is built on a full-duplex architecture, meaning it can listen and speak at the same time."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-live",
   "last_checked_at": "2026-11-13T05:06:21+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:21+00:00",
   "content_updated_at": "2026-11-13T05:06:21+00:00",
   "path": "articles/openai/2026/3fb14968493dc68260e4",
-  "feed_published_at": "2026-07-08"
+  "feed_published_at": "2026-07-08",
+  "classification_input_hash": "7dd27461c8a1db95de44e93d59e07e18b571ddad9c3cabcf75647b0f14cc2212"
 }

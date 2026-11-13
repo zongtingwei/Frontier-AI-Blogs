@@ -28,19 +28,12 @@
   "content_hash": "3075ad6a5efec54063e2d2ad42b5fcae2f7ba8086185544a63cbc6bdc0fed17f",
   "word_count": 151,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We apply preference modeling and reinforcement learning from human feedback (RLHF) to finetune language models to act as helpful and harmless assistants"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
   "last_checked_at": "2026-11-13T05:03:42+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:42+00:00",
   "content_updated_at": "2026-11-13T05:03:42+00:00",
-  "path": "articles/anthropic/2022/01919702dd963f27f9f6"
+  "path": "articles/anthropic/2022/01919702dd963f27f9f6",
+  "classification_input_hash": "b35b44782fd938317fa81b40423b062a6012799cc048477d04f48bd5f7957272"
 }

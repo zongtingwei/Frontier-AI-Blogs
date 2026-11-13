@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "The team has also built custom MCP connectors for their monitoring systems",
+    "productivity": "Claude Code migrated the 50,000-line Python library into an 18,413-line Go codebase in roughly 20 hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wiz",
   "last_checked_at": "2026-11-13T05:07:17+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:17+00:00",
   "content_updated_at": "2026-11-13T05:07:17+00:00",
-  "path": "articles/anthropic/undated/574c45e55a3d4421e5c2"
+  "path": "articles/anthropic/undated/574c45e55a3d4421e5c2",
+  "classification_input_hash": "5dbb8960b1d78253ad9c8cb4f7e8c37c393c03182377d8303bfd0ed729865e5a"
 }

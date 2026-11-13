@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "25660405c284f0114c2ec565fa448e5d75969d4953b54336abb7fb2398d9ff8f",
   "word_count": 1716,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "tools for documenting hours, understanding pay, preparing for hard conversations, contracts, benefits navigation"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/national-domestic-workers-alliance-qa",
   "last_checked_at": "2026-11-13T05:08:35+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:35+00:00",
   "content_updated_at": "2026-11-13T05:08:35+00:00",
-  "path": "articles/anthropic/undated/778215ee4968f6f955a5"
+  "path": "articles/anthropic/undated/778215ee4968f6f955a5",
+  "classification_input_hash": "7fb311ea4099b32b76257b2d6cbe0095be9790f361f0f57ae334238b2aa7a57e"
 }

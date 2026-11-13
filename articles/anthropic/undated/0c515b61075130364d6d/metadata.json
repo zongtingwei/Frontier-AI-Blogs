@@ -27,11 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Our method is centered on “QK attributions,” which describe attention head scores as a bilinear function of feature activations on the respective query and key positions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
   "last_checked_at": "2026-11-13T05:04:12+00:00",
   "last_error": null,
@@ -40,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:04:12+00:00",
   "content_updated_at": "2026-11-13T05:04:12+00:00",
   "path": "articles/anthropic/undated/0c515b61075130364d6d",
-  "feed_updated_at": "2025-07-31T00:00:00+00:00"
+  "feed_updated_at": "2025-07-31T00:00:00+00:00",
+  "classification_input_hash": "6db127313ef09563fe3f6a549a63d35fac5fafe7b125b20e6ee28c33dce6d3d8"
 }

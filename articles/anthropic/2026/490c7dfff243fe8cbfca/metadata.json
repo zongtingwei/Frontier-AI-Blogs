@@ -34,16 +34,14 @@
   "content_hash": "cb4ed680df604b195c74d2022e05531ad651086df606268f48819dad2a26b5e1",
   "word_count": 4093,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "For example, among paying Claude.ai users, Opus is used 4 percentage points more than average for coding tasks and 7 percentage points less than average for tutoring-related tasks.",
+    "productivity": "Coding remains the most common use on our platforms, with tasks associated with Computer and Mathematical occupations accounting for 35% of conversations on Claude.ai"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-march-2026-report",
   "last_checked_at": "2026-11-13T05:06:43+00:00",
   "last_error": null,
@@ -51,5 +49,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:43+00:00",
   "content_updated_at": "2026-11-13T05:06:43+00:00",
-  "path": "articles/anthropic/2026/490c7dfff243fe8cbfca"
+  "path": "articles/anthropic/2026/490c7dfff243fe8cbfca",
+  "classification_input_hash": "12648f56e81af59b06b41c9b5c898ce68543245157ef86b5bf70cb9b27077f15"
 }

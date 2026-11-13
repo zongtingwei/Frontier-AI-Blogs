@@ -28,30 +28,13 @@
   "word_count": 1714,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "presentation",
-      "document",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "single-cell",
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "Skills are organized collections of files that package domain expertise - workflows, best practices, scripts - in a format agents can access and apply.",
+    "productivity": "Product managers, analysts, and domain experts are already building skills to codify their workflows."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work",
   "last_checked_at": "2026-11-13T05:11:16+00:00",
   "last_error": null,
@@ -59,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:16+00:00",
   "content_updated_at": "2026-11-13T05:11:16+00:00",
-  "path": "articles/anthropic/2026/bc7efce6f8f89dbae998"
+  "path": "articles/anthropic/2026/bc7efce6f8f89dbae998",
+  "classification_input_hash": "d7bf32f6b2409425fbbee764bff0e768e5b52a59a32927a3f8037f3189b2bcec"
 }

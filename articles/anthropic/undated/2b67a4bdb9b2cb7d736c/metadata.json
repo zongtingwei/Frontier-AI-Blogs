@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "meeting",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "we have built four or five homegrown MCP servers",
+    "productivity": "We went from maybe 105 attendee confirmations to over 400 in one day."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cyera-qa",
   "last_checked_at": "2026-11-13T05:05:26+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:26+00:00",
   "content_updated_at": "2026-11-13T05:05:26+00:00",
-  "path": "articles/anthropic/undated/2b67a4bdb9b2cb7d736c"
+  "path": "articles/anthropic/undated/2b67a4bdb9b2cb7d736c",
+  "classification_input_hash": "81237217641832ef200666c318d84743c2e1098fc2f9651d4024ca5ef80df3fb"
 }

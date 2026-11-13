@@ -21,23 +21,14 @@
   "content_hash": "f163bcb1759a4788dd016416121778bfab4d2b0f6436a47d98d6951be58d6a6e",
   "word_count": 954,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "biological data"
-    ]
+    "productivity": "Saves scientists up to 2 weeks spent transforming complex data with Data Entry Assistant",
+    "life-sciences": "Benchling, a leading R&D platform for biotech, uses Claude in Amazon Bedrock to embed AI agents directly into scientific workflows, automating tedious tasks and accelerating innovation for researchers working with complex biological data."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/benchling",
   "last_checked_at": "2026-11-13T05:12:31+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:31+00:00",
   "content_updated_at": "2026-11-13T05:12:31+00:00",
-  "path": "articles/anthropic/undated/de477e1864b23b9cf46c"
+  "path": "articles/anthropic/undated/de477e1864b23b9cf46c",
+  "classification_input_hash": "b4721b207d3fa43ad7c54c470f5f9dca4e11f74a42ed124606056d5efbe1dd4b"
 }

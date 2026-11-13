@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "4ae8a6966852a956b8b38ea31f8b052548ce581f3f2436b6cd834c7e2d80a5da",
   "word_count": 582,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "drug discovery"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/donation-public-first-action",
   "last_checked_at": "2026-11-13T05:10:03+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:03+00:00",
   "content_updated_at": "2026-11-13T05:10:03+00:00",
-  "path": "articles/anthropic/2026/9d9e4fbe80b29906125a"
+  "path": "articles/anthropic/2026/9d9e4fbe80b29906125a",
+  "classification_input_hash": "560bfc7666274c510b795e662bd58eb4d75065072a5ae6abad0e396443fd063d"
 }

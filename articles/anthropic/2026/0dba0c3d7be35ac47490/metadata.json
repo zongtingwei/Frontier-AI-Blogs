@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "productivity": "Designers can turn static mockups into easily-shareable interactive prototypes to gather feedback and user-test, without code review or PRs."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
   "last_checked_at": "2026-11-13T05:04:14+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:14+00:00",
   "content_updated_at": "2026-11-13T05:04:14+00:00",
-  "path": "articles/anthropic/2026/0dba0c3d7be35ac47490"
+  "path": "articles/anthropic/2026/0dba0c3d7be35ac47490",
+  "classification_input_hash": "c2021e9e1bed89993cdad0a20e0c1415079f9f994d195337f7116f70b9ce3d29"
 }

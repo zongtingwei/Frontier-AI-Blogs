@@ -27,7 +27,7 @@
   "word_count": 444,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/investing-in-energy-to-secure-america-s-ai-future",
   "last_checked_at": "2026-11-13T05:05:58+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:58+00:00",
   "content_updated_at": "2026-11-13T05:05:58+00:00",
-  "path": "articles/anthropic/2025/37716689380cabf000ba"
+  "path": "articles/anthropic/2025/37716689380cabf000ba",
+  "classification_input_hash": "16591c3a602c24c961b6afd27ebe0368118eb18fb2913910ce7575bff02b8b34"
 }

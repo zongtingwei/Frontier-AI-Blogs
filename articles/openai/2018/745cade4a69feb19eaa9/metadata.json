@@ -45,9 +45,13 @@
   "language": "en-US",
   "content_hash": "9f56fecf14670e41b9606d10332295347dbc23de922903ff69a5ea18b1bcefd5",
   "word_count": 1580,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We introduce *Glow*, a reversible generative model which uses invertible 1x1 convolutions."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/glow",
   "last_checked_at": "2026-11-13T05:08:31+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
   "first_archived_at": "2026-11-13T05:08:31+00:00",
   "content_updated_at": "2026-11-13T05:08:31+00:00",
   "path": "articles/openai/2018/745cade4a69feb19eaa9",
-  "feed_published_at": "2018-07-09"
+  "feed_published_at": "2018-07-09",
+  "classification_input_hash": "31a9c36777daf9772cada5d26f0f8faef153f7d3e6b489fb9ebd037209a028ed"
 }

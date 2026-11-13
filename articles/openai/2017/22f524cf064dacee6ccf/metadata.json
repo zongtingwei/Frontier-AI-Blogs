@@ -27,21 +27,9 @@
   "language": "en-US",
   "content_hash": "45890d944ef8d30d126b128ae8dfe6f0f080a63f320b4dcd33ef5da85e56e01b",
   "word_count": 815,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-model-other-minds",
   "last_checked_at": "2026-11-13T05:05:05+00:00",
   "last_error": null,
@@ -50,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:05:05+00:00",
   "content_updated_at": "2026-11-13T05:05:05+00:00",
   "path": "articles/openai/2017/22f524cf064dacee6ccf",
-  "feed_published_at": "2017-09-14"
+  "feed_published_at": "2017-09-14",
+  "classification_input_hash": "0b2ba96f0a7cca5ba8e0be87cdb91659cc49d7bc5d891be541fc4aba022f8e49"
 }

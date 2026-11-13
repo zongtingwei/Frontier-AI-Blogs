@@ -24,22 +24,12 @@
   "content_hash": "fe5d2fdff4c97a3d663989ae167a3c47a5aaac2c9f5e64417ab9d55eadcf3dc5",
   "word_count": 2632,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "productivity": "As organizations delegate more work to Claude Code, spend grows with it, and platform teams need a way to both control costs and understand impact."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
   "last_checked_at": "2026-11-13T05:05:40+00:00",
   "last_error": null,
@@ -47,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:40+00:00",
   "content_updated_at": "2026-11-13T05:05:40+00:00",
-  "path": "articles/anthropic/2026/3043e32bee1c77986969"
+  "path": "articles/anthropic/2026/3043e32bee1c77986969",
+  "classification_input_hash": "4911645b8c43d1a7157d75d33f8858447a748609dafdc996ffd5c2b9fe23cbfb"
 }

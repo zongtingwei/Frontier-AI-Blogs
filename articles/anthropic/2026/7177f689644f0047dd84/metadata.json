@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Base44 runs each new Claude model through evals across different app types, measuring latency, cost, and build errors.",
+    "productivity": "So the team pointed it at a task they had previously reserved only for the most senior engineers: rebuilding the Base44 system prompt."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work",
   "last_checked_at": "2026-11-13T05:08:22+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:22+00:00",
   "content_updated_at": "2026-11-13T05:08:22+00:00",
-  "path": "articles/anthropic/2026/7177f689644f0047dd84"
+  "path": "articles/anthropic/2026/7177f689644f0047dd84",
+  "classification_input_hash": "b05819c145cb461820ae845009e68d352695627e887c098a1589aa8fb97d9c27"
 }

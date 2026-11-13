@@ -34,7 +34,7 @@
   "word_count": 782,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reptile",
   "last_checked_at": "2026-11-13T05:03:53+00:00",
   "last_error": null,
@@ -43,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:03:53+00:00",
   "content_updated_at": "2026-11-13T05:03:53+00:00",
   "path": "articles/openai/2018/056a847a80e17ec37be6",
-  "feed_published_at": "2018-03-07"
+  "feed_published_at": "2018-03-07",
+  "classification_input_hash": "9f42317de2473b9f76b37503f828cde57aa3b882178d73e0f1943cd7f7f2bb63"
 }

@@ -29,20 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "GPT‑5.5 reduced errors by 46% compared to GPT‑5.4 and became the first model to surpass 50% accuracy on OfficeQA Pro.",
+    "productivity": "OfficeQA Pro evaluates how models handle parsing, retrieval, and grounded reasoning across workflows involving scanned PDFs, legacy files, and long-context documents"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/databricks",
   "last_checked_at": "2026-11-13T05:12:48+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:48+00:00",
   "content_updated_at": "2026-11-13T05:12:48+00:00",
   "path": "articles/openai/2026/e46d28eec38083e80815",
-  "feed_published_at": "2026-05-15"
+  "feed_published_at": "2026-05-15",
+  "classification_input_hash": "06ff4634ea13820ae7bfa94b85e8c7b945f45c97dc5177a5d171f8ab37144e75"
 }

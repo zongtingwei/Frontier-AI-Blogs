@@ -23,19 +23,12 @@
   "content_hash": "7eddae56e8249fd6a0b921e5e72347323d9acc0946dfd332efb8b8706616bf51",
   "word_count": 285,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint"
-    ]
+    "productivity": "firms are running Claude in research, deal work, underwriting, claims, model reviews, and month-end close"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
-  "path": "articles/anthropic/2026/63ec523791218d9dd860"
+  "path": "articles/anthropic/2026/63ec523791218d9dd860",
+  "classification_input_hash": "ed4151888676729788c094cfdc70b993736b50f93885a7afc77e014eb54db870"
 }

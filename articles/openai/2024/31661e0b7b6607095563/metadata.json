@@ -28,14 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "post-training",
-      "context"
-    ]
+    "llm": "Assisted fine-tuning is a collaborative effort with our technical teams to leverage techniques beyond the fine-tuning API, such as additional hyperparameters and various parameter efficient fine-tuning (PEFT) methods"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
   "last_checked_at": "2026-11-13T05:05:44+00:00",
   "last_error": null,
@@ -44,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:44+00:00",
   "content_updated_at": "2026-11-13T05:05:44+00:00",
   "path": "articles/openai/2024/31661e0b7b6607095563",
-  "feed_published_at": "2024-04-04"
+  "feed_published_at": "2024-04-04",
+  "classification_input_hash": "c6460790f27300923af1cdfaa2ab888d6122417e8f6a0eaa904a1438af0e2ed5"
 }

@@ -26,15 +26,14 @@
   "content_hash": "ac47aef1d5b5da3d585af4e26fed6a17626952be1e57445f1e20e0d592ddf327",
   "word_count": 225,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "You'll learn about our product roadmap, Claude Code, MCP, development methodologies, AI agent implementation strategies, and tool use patterns",
+    "productivity": "You'll learn about our product roadmap, Claude Code, MCP, development methodologies, AI agent implementation strategies, and tool use patterns"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/Introducing-code-with-claude",
   "last_checked_at": "2026-11-13T05:11:58+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:58+00:00",
   "content_updated_at": "2026-11-13T05:11:58+00:00",
-  "path": "articles/anthropic/2025/d01b0129e222fd112df5"
+  "path": "articles/anthropic/2025/d01b0129e222fd112df5",
+  "classification_input_hash": "6fc888144d372ba4d4070abf0b595da412cf5c89b980f68cf365731cb81a5680"
 }

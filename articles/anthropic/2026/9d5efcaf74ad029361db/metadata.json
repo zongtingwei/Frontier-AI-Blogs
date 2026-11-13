@@ -34,22 +34,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "coding"
-    ],
-    "life-sciences": [
-      "protein",
-      "life sciences",
-      "biomedical",
-      "healthcare",
-      "molecular"
-    ]
+    "llm": "Opus 4.5 showing significant improvements in figure interpretation, computational biology, and protein understanding benchmarks",
+    "productivity": "making it easier and more cost-effective to understand which experiments to run",
+    "life-sciences": "knock out thousands of different genes across tens of millions of human cells"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/accelerating-scientific-research",
   "last_checked_at": "2026-11-13T05:10:02+00:00",
   "last_error": null,
@@ -57,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:02+00:00",
   "content_updated_at": "2026-11-13T05:10:02+00:00",
-  "path": "articles/anthropic/2026/9d5efcaf74ad029361db"
+  "path": "articles/anthropic/2026/9d5efcaf74ad029361db",
+  "classification_input_hash": "f3e2f6c04404d93be05fadd9e346d0d475d7ea75d270859bf05e93eabb7b7396"
 }

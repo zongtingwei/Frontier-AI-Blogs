@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ]
+    "llm": "We generate 154 datasets and discover new cases of inverse scaling where LMs get worse with size. Larger LMs repeat back a dialog user's preferred answer (\"sycophancy\")"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
   "last_checked_at": "2026-11-13T05:13:37+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:37+00:00",
   "content_updated_at": "2026-11-13T05:13:37+00:00",
-  "path": "articles/anthropic/2022/f9030497897883cc5c18"
+  "path": "articles/anthropic/2022/f9030497897883cc5c18",
+  "classification_input_hash": "f101b7a38a09c03a6a66f673727a5f049610700e5a8a2ca7e08b27ef284a52c3"
 }

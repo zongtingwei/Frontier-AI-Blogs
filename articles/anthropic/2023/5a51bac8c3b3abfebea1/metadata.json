@@ -28,15 +28,12 @@
   "content_hash": "ea52871ca9268860d3ae74f32b100e76ff8858e5d80a3dbd461fbbbc217d1310",
   "word_count": 985,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "This pattern should be applied to all systems involved in the development, training, hosting, and deployment of frontier AI models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/frontier-model-security",
   "last_checked_at": "2026-11-13T05:07:25+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:25+00:00",
   "content_updated_at": "2026-11-13T05:07:25+00:00",
-  "path": "articles/anthropic/2023/5a51bac8c3b3abfebea1"
+  "path": "articles/anthropic/2023/5a51bac8c3b3abfebea1",
+  "classification_input_hash": "84c5ae8524075d49251388dd84644fb430d6e7c5ccf6c5a52a6621429949c790"
 }

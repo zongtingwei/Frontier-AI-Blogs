@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "7d901894b28f80e23e647d0e7ccf5dde21dc69baf97a5795e48bbb7a023d00f3",
   "word_count": 269,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/mike-krieger-joins-anthropic",
   "last_checked_at": "2026-11-13T05:09:39+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:39+00:00",
   "content_updated_at": "2026-11-13T05:09:39+00:00",
-  "path": "articles/anthropic/2024/9305d93df78fa3791502"
+  "path": "articles/anthropic/2024/9305d93df78fa3791502",
+  "classification_input_hash": "24c2829052a3d3f99cfe64a2041876b20d8e7352b7617642a7a38999e576cf48"
 }

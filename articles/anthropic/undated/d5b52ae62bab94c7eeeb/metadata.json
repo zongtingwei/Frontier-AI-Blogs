@@ -25,19 +25,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "presentation",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "One program user now prepares analysis and slides for senior management in under 30 minutes, work that previously took a full day.",
+    "life-sciences": "Offline HTML dashboards covering more than 15 core health and reproductive health indicators"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/irc",
   "last_checked_at": "2026-11-13T05:12:11+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:11+00:00",
   "content_updated_at": "2026-11-13T05:12:11+00:00",
-  "path": "articles/anthropic/undated/d5b52ae62bab94c7eeeb"
+  "path": "articles/anthropic/undated/d5b52ae62bab94c7eeeb",
+  "classification_input_hash": "e291142fbe1500c9fc853a0079b0797b3cd6038786eb4ea64555b1d9988f0316"
 }

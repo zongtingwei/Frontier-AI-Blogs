@@ -30,16 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "curating higher-quality, more representative training data in 10 of the most widely spoken languages throughout India",
+    "productivity": "Air India is using Claude Code to help developers ship custom software faster and at lower cost"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
   "last_checked_at": "2026-11-13T05:06:34+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:34+00:00",
   "content_updated_at": "2026-11-13T05:06:34+00:00",
-  "path": "articles/anthropic/2026/459cc69c004bf274d3cb"
+  "path": "articles/anthropic/2026/459cc69c004bf274d3cb",
+  "classification_input_hash": "01ca6c9487551510d5e8049e86bf1d0fe5105a00937873eabc261db9778889b8"
 }

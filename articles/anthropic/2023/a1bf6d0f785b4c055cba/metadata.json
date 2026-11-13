@@ -20,22 +20,9 @@
   "language": "en",
   "content_hash": "4f30177b8af012b2821931e2dfffd97798fa52dd475f283624c966b1cf85a6ac",
   "word_count": 508,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-2-amazon-bedrock",
   "last_checked_at": "2026-11-13T05:10:14+00:00",
   "last_error": null,
@@ -43,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:14+00:00",
   "content_updated_at": "2026-11-13T05:10:14+00:00",
-  "path": "articles/anthropic/2023/a1bf6d0f785b4c055cba"
+  "path": "articles/anthropic/2023/a1bf6d0f785b4c055cba",
+  "classification_input_hash": "ff55ea4f6fa97f0b5d76ef8746fd3a29acfc75778a14d8fa8adb6098b641ddc2"
 }

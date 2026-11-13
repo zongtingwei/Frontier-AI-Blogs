@@ -34,16 +34,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "Fable and Opus 4.8 are particularly good at delegating, directing, and verifying parallel workstreams with subagents",
+    "productivity": "A million lines of code were produced in less than two weeks, with 100% of Bun's existing test suite passing in CI before merge"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/ai-code-migration",
   "last_checked_at": "2026-11-13T05:11:03+00:00",
   "last_error": null,
@@ -51,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:03+00:00",
   "content_updated_at": "2026-11-13T05:11:03+00:00",
-  "path": "articles/anthropic/2026/b71fcb6a0f8678ed7ee7"
+  "path": "articles/anthropic/2026/b71fcb6a0f8678ed7ee7",
+  "classification_input_hash": "e4e4333c77c8ede1ae05d91466dd36a574bf277583f4c8fc6d32ba4636e272cb"
 }

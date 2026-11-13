@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document"
-    ]
+    "productivity": "Responding to lengthy filings from the tax office used to take up to three days, but now can be done in a few hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/steuerrecht",
   "last_checked_at": "2026-11-13T05:08:58+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:58+00:00",
   "content_updated_at": "2026-11-13T05:08:58+00:00",
   "path": "articles/openai/2025/80128a657db24a50d953",
-  "feed_published_at": "2025-10-27"
+  "feed_published_at": "2025-10-27",
+  "classification_input_hash": "50515853e32da2b535c28c2c8cee4b203b3ab958fae842e0a13e63596d564bb8"
 }

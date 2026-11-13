@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "incorporating ChatGPT as a key pillar of their solution to provide translation services faster, more accurately, and more equitably"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/state-of-minnesota",
   "last_checked_at": "2026-11-13T05:04:12+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:12+00:00",
   "content_updated_at": "2026-11-13T05:04:12+00:00",
   "path": "articles/openai/2024/0c531abf3bf62e69511c",
-  "feed_published_at": "2024-09-26"
+  "feed_published_at": "2024-09-26",
+  "classification_input_hash": "9d991a2752dfba4e29e54ea211f33ed87203f639c3abeaa15b3a850a97b4623c"
 }

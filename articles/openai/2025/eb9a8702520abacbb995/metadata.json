@@ -28,15 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "meeting",
-      "workflow",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "HYGH now ships about two usable MVP software products every week-when it used to take 1-2 months-a pace that was impossible before ChatGPT Business."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hygh",
   "last_checked_at": "2026-11-13T05:13:09+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:09+00:00",
   "content_updated_at": "2026-11-13T05:13:09+00:00",
   "path": "articles/openai/2025/eb9a8702520abacbb995",
-  "feed_published_at": "2025-10-10"
+  "feed_published_at": "2025-10-10",
+  "classification_input_hash": "f7682189f02533b2ceb67a3c370a71d3c2a054943d9e1818eabd616a731552b9"
 }

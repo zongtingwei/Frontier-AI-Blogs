@@ -25,18 +25,12 @@
   "content_hash": "0a8a82b7ef193206cc1842bc9c9756bf977fb666e1bb64822d006ba6ace10552",
   "word_count": 796,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "a multi-layered approach that combines different signals, product safeguards, and collaboration across the wider ecosystem"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
   "last_checked_at": "2026-11-13T05:12:06+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:06+00:00",
   "content_updated_at": "2026-11-13T05:12:06+00:00",
   "path": "articles/openai/2026/d38f7a49e86de9da6ce8",
-  "feed_published_at": "2026-06-11"
+  "feed_published_at": "2026-06-11",
+  "classification_input_hash": "66ecdda5d307b85ba1434237328fb338694f89b014fc211646007cb0198476e8"
 }

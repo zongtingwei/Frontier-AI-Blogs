@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "SeekAI leverages RAG to provide answers to employee inquiries by referencing internal workspaces and in-house documentation databases."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ly-corporation",
   "last_checked_at": "2026-11-13T05:13:05+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:05+00:00",
   "content_updated_at": "2026-11-13T05:13:05+00:00",
   "path": "articles/openai/2025/ea9377b7c4790f055095",
-  "feed_published_at": "2025-03-12"
+  "feed_published_at": "2025-03-12",
+  "classification_input_hash": "61851a83f12247ef46d1482056e8b977209805784f60f53846be9530fc52aad9"
 }

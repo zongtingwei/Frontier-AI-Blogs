@@ -27,24 +27,13 @@
   "word_count": 1052,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work",
+    "productivity": "from writing and debugging code to understanding documents and executing multi-step business workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-6-1-sol",
   "last_checked_at": "2026-11-13T05:12:14+00:00",
   "last_error": null,
@@ -53,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:12:14+00:00",
   "content_updated_at": "2026-11-13T05:12:14+00:00",
   "path": "articles/openai/2026/d6b9f5e651b1891e950e",
-  "feed_published_at": "2026-09-29"
+  "feed_published_at": "2026-09-29",
+  "classification_input_hash": "66cfa2702e04e6b3d934ee52fcd70f89c8606b2b624771f7e9366b1ae7607aea"
 }

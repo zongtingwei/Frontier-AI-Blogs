@@ -31,14 +31,12 @@
   "content_hash": "8bec246e63ae1f9d2a001967c203cac211a526b48e74adea4b65671deb1fc845",
   "word_count": 4041,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "They tried to use our model to plan a covert influence operation (IO) targeting the Japanese prime minister. Our model refused to assist in such planning."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
   "last_checked_at": "2026-11-13T05:06:45+00:00",
   "last_error": null,
@@ -47,5 +45,6 @@
   "first_archived_at": "2026-11-13T05:06:45+00:00",
   "content_updated_at": "2026-11-13T05:06:45+00:00",
   "path": "articles/openai/2026/492428c498227f52f4a2",
-  "feed_published_at": "2026-02-01"
+  "feed_published_at": "2026-02-01",
+  "classification_input_hash": "c86624d3425fd4c45f44c78ebb4863eeb9a244d46101329911c82878bfe7d579"
 }

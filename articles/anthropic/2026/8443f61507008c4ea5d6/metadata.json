@@ -39,13 +39,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "alignment"
-    ]
+    "llm": "We propose a red-teaming framework to evaluate training interventions against threats from scheming AIs, such as sandbagging on difficult-to-grade tasks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/diffuse-ai-control",
   "last_checked_at": "2026-11-13T05:16:30+00:00",
   "last_error": null,
@@ -55,5 +51,6 @@
   "content_updated_at": "2026-11-13T05:09:03+00:00",
   "path": "articles/anthropic/2026/8443f61507008c4ea5d6",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e8bc64d4634833d9b3037b1191cddab70f349e05775753fff7d534325bcc67c0"
 }

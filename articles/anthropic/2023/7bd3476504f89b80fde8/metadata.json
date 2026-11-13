@@ -26,19 +26,12 @@
   "content_hash": "b89cf3373919ee33f22e953d9a5b37e6644ef8b7404f10d7ab849b9492be9f78",
   "word_count": 314,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Use cases involving Claude span knowledge management, market research, fraud detection, demand forecasting, report generation, business analysis and more."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-bcg",
   "last_checked_at": "2026-11-13T05:08:43+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:43+00:00",
   "content_updated_at": "2026-11-13T05:08:43+00:00",
-  "path": "articles/anthropic/2023/7bd3476504f89b80fde8"
+  "path": "articles/anthropic/2023/7bd3476504f89b80fde8",
+  "classification_input_hash": "53422549ed995e7776a5338641d9723668717114a69d96ef023daceb8c20cf54"
 }

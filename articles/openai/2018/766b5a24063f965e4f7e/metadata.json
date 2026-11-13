@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "a38ab568de5a17c2b9fda3a7de5fded4bb6e063b663c43f99be8ff7dcb27a653",
   "word_count": 191,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/plan-online-learn-offline",
   "last_checked_at": "2026-11-13T05:08:34+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:08:34+00:00",
   "content_updated_at": "2026-11-13T05:08:34+00:00",
   "path": "articles/openai/2018/766b5a24063f965e4f7e",
-  "feed_published_at": "2018-11-05"
+  "feed_published_at": "2018-11-05",
+  "classification_input_hash": "fd9c8c50e81598af58aee1fffdca68481a99dda3c82a0a167322067fe2510986"
 }

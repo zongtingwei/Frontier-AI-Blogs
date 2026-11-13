@@ -29,20 +29,12 @@
   "content_hash": "96ea49bebcf1141debe7d5cf5e5d6e0f6dfa744ef2330579e117b462f7427ac7",
   "word_count": 543,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "MCP as a universal, open standard for connecting AI applications to external systems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
   "last_checked_at": "2026-11-13T05:13:37+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:37+00:00",
   "content_updated_at": "2026-11-13T05:13:37+00:00",
-  "path": "articles/anthropic/2025/f8e84c3236afe2df0c78"
+  "path": "articles/anthropic/2025/f8e84c3236afe2df0c78",
+  "classification_input_hash": "ac8774deb0558b3b73a6f7cba34dc4086d9e67d8ccb35bb27dd1f06984508835"
 }

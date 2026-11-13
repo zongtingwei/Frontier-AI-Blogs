@@ -29,7 +29,7 @@
   "word_count": 813,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/statement-department-of-war",
   "last_checked_at": "2026-11-13T05:04:53+00:00",
   "last_error": null,
@@ -37,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:53+00:00",
   "content_updated_at": "2026-11-13T05:04:53+00:00",
-  "path": "articles/anthropic/2026/1dfaa948d064af05dcf1"
+  "path": "articles/anthropic/2026/1dfaa948d064af05dcf1",
+  "classification_input_hash": "7fe9027226445c4a442874a32c92e7fe6eb2db012ecf485104ca9a09725f8aac"
 }

@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "GPT‑5 series models brought a level of reasoning consistency that earlier models lacked, especially on tasks like syllable counting and constraint tracking.",
+    "productivity": "In the first 30 days after rollout, exports of translated videos with dubbing increased 15%, and duration adherence improved by 13 to 43 percentage points"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/descript",
   "last_checked_at": "2026-11-13T05:09:14+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:14+00:00",
   "content_updated_at": "2026-11-13T05:09:14+00:00",
   "path": "articles/openai/2026/878b3b60e9d012151268",
-  "feed_published_at": "2026-03-06"
+  "feed_published_at": "2026-03-06",
+  "classification_input_hash": "d46f0984894a5969e874d98132a96874094c35cee52ea65bf00c257107a50f31"
 }

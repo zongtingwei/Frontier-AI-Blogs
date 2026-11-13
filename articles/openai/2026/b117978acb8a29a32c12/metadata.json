@@ -26,23 +26,12 @@
   "content_hash": "5a725ccb432ffb4352d7d200f1df2a49141a6625f66829086299f4bdca447433",
   "word_count": 1006,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
   "last_checked_at": "2026-11-13T05:10:50+00:00",
   "last_error": null,
@@ -51,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:50+00:00",
   "content_updated_at": "2026-11-13T05:10:50+00:00",
   "path": "articles/openai/2026/b117978acb8a29a32c12",
-  "feed_published_at": "2026-02-13"
+  "feed_published_at": "2026-02-13",
+  "classification_input_hash": "d2c511ee3af3df75ddfe071aec428688b8cbf64b22086158167f2f60a7a45081"
 }

@@ -28,19 +28,12 @@
   "content_hash": "d4c6d5f879ba4de511e501944055e101e814b8abc3813266140f9162259995fc",
   "word_count": 1363,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "They did so by jailbreaking it, effectively tricking it to bypass its guardrails."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/disrupting-AI-espionage",
   "last_checked_at": "2026-11-13T05:06:50+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:50+00:00",
   "content_updated_at": "2026-11-13T05:06:50+00:00",
-  "path": "articles/anthropic/2025/4ba107b71a0707f9baeb"
+  "path": "articles/anthropic/2025/4ba107b71a0707f9baeb",
+  "classification_input_hash": "b11d3f72c33d7ee0e1ac95ae641840fc11ad49b7c9524b066cd4b60361d05eaf"
 }

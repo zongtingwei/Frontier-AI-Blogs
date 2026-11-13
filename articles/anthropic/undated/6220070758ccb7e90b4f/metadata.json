@@ -21,14 +21,14 @@
   "content_hash": "0e0e3662e5c3e08cbb266e82fecbae3e0a201b26b37f8bb4ad18a50aa808c13e",
   "word_count": 1020,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "A competitor model might come to the same conclusion, but it might take four or five planning turns to get there",
+    "productivity": "Raised automated resolution by up to 10% while cutting human handle times by up to 80% for customers running custom agents"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/zendesk",
   "last_checked_at": "2026-11-13T05:07:46+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:46+00:00",
   "content_updated_at": "2026-11-13T05:07:46+00:00",
-  "path": "articles/anthropic/undated/6220070758ccb7e90b4f"
+  "path": "articles/anthropic/undated/6220070758ccb7e90b4f",
+  "classification_input_hash": "8f637c504cc8fddd672513836dacfd06e1a98c77033aa5f934b2ab446b40f1e3"
 }

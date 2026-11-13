@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We cache about 70% of our prompt, mostly examples that drive good outcomes for our users.",
+    "productivity": "working on business plans, finding sales prospects, designing home renovations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cove",
   "last_checked_at": "2026-11-13T05:03:52+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:52+00:00",
   "content_updated_at": "2026-11-13T05:03:52+00:00",
-  "path": "articles/anthropic/undated/05db6fa465718617e413"
+  "path": "articles/anthropic/undated/05db6fa465718617e413",
+  "classification_input_hash": "dce61a27b3fa6da5d1e46c9f22c44c24f575f080a513d9334f7763e7ff1095a2"
 }

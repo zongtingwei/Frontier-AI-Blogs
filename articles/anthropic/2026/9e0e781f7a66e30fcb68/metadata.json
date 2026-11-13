@@ -35,16 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Dynamic workflows execute a javascript file with a few special functions that help spawn and coordinate subagents",
+    "productivity": "The key is to break down the task into a series of steps that need to be operated on for example callsites, failing tests, modules, etc."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
   "last_checked_at": "2026-11-13T05:10:04+00:00",
   "last_error": null,
@@ -52,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:04+00:00",
   "content_updated_at": "2026-11-13T05:10:04+00:00",
-  "path": "articles/anthropic/2026/9e0e781f7a66e30fcb68"
+  "path": "articles/anthropic/2026/9e0e781f7a66e30fcb68",
+  "classification_input_hash": "885d6c3a1fd5edd6f587098bb283812ec85e6ca9032819324770a0d53b37151f"
 }

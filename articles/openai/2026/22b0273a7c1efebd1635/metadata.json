@@ -25,16 +25,14 @@
   "content_hash": "bac4756e15248d50158a7f9fc629f73ce7c375fa1d68f59587fc76bcd666fefa",
   "word_count": 2854,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ]
+    "llm": "At its core, a skill is an [organized collection of prompts and instructions](https://developers.openai.com/codex/build-skills) for an LLM.",
+    "productivity": "This post walks through a clear pattern for doing that with Codex, starting from defining success, then adding deterministic checks and rubric-based grading so improvements (and regressions) are clear."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/eval-skills",
   "last_checked_at": "2026-11-13T05:19:38+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:05:04+00:00",
   "path": "articles/openai/2026/22b0273a7c1efebd1635",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a70d4041feeed1f586954eb1173b014a5a9d1d921f8ba40b8246c2ced6ee7c02"
 }

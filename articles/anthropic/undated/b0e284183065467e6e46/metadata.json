@@ -22,22 +22,12 @@
   "content_hash": "608203d59805b13caf148966315833a3c545197da8a7163d1683f2a63823ec28",
   "word_count": 2004,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "AI models have reached a level of coding capability where they can surpass all but the most skilled humans at finding and exploiting software vulnerabilities."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/glasswing",
   "last_checked_at": "2026-11-13T05:19:28+00:00",
   "last_error": null,
@@ -47,5 +37,6 @@
   "content_updated_at": "2026-11-13T05:10:47+00:00",
   "path": "articles/anthropic/undated/b0e284183065467e6e46",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8764f9e64aac4c7c397dc03a4cbb3537ae1b2e8f2c74c6f6ebe19008d9a2a240"
 }

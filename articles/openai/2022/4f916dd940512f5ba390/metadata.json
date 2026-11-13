@@ -27,14 +27,12 @@
   "content_hash": "d033c7b19b09c66f7c4d80e8fad4f6439cfb01722b70eedadf557e17af8368de",
   "word_count": 351,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
+    "llm": "free access to GPT‑based classifiers that detect undesired content"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-and-improved-content-moderation-tooling",
   "last_checked_at": "2026-11-13T05:07:00+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:00+00:00",
   "content_updated_at": "2026-11-13T05:07:00+00:00",
   "path": "articles/openai/2022/4f916dd940512f5ba390",
-  "feed_published_at": "2022-08-10"
+  "feed_published_at": "2022-08-10",
+  "classification_input_hash": "a0c6720202886a00007aafbb8e79a04017a83f502633b15ce8eac9b0f10cf181"
 }

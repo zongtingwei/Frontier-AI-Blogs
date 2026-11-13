@@ -37,11 +37,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "the amount of compute used in the largest AI training runs has been increasing exponentially with a 3.4-month doubling time"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-and-compute",
   "last_checked_at": "2026-11-13T05:08:06+00:00",
   "last_error": null,
@@ -50,5 +48,6 @@
   "first_archived_at": "2026-11-13T05:08:06+00:00",
   "content_updated_at": "2026-11-13T05:08:06+00:00",
   "path": "articles/openai/2018/6a0c4b2b4d23d83f7b37",
-  "feed_published_at": "2018-05-16"
+  "feed_published_at": "2018-05-16",
+  "classification_input_hash": "21f67dd1885332be5afed4c1fd4907fcc596439ad248159ad2638f7884392f06"
 }

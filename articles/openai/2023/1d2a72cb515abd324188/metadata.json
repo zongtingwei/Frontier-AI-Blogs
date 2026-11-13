@@ -25,14 +25,14 @@
   "content_hash": "2345f8a9b110fca858b70af56c5dac543e43e9e602796437c283c79f381fd7ea",
   "word_count": 476,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "What really piqued our interest was GPT-4’s ability to carefully follow instructions. We could use it to make minimal modifications to text, rather than completely rewriting it",
+    "productivity": "AI Assist™ empowers users to automate legal review by identifying and redlining irregularities in contracts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ironclad",
   "last_checked_at": "2026-11-13T05:04:53+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:53+00:00",
   "content_updated_at": "2026-11-13T05:04:53+00:00",
   "path": "articles/openai/2023/1d2a72cb515abd324188",
-  "feed_published_at": "2023-10-11"
+  "feed_published_at": "2023-10-11",
+  "classification_input_hash": "9adf6802dfbf37a313be8e71fa1ae6a69bd8a53e2cbcca183223a4bfd2544df1"
 }

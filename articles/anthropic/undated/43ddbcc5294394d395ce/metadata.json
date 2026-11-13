@@ -30,20 +30,12 @@
   "content_hash": "75e4a9b2169ce2e5db535ea5dcc9be110f0fdc46a2c98cb4a9a4b322a94521da",
   "word_count": 13426,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "When prompted, current models can sandbag ML experiments and research decisions without being detected by zero-shot prompted monitors."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/automated-researchers-sandbag",
   "last_checked_at": "2026-11-13T05:16:23+00:00",
   "last_error": null,
@@ -53,5 +45,6 @@
   "content_updated_at": "2026-11-13T05:06:31+00:00",
   "path": "articles/anthropic/undated/43ddbcc5294394d395ce",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "25580efdb1ead17a4a55e04e42b476e0b976ed12d3f0cedc3573a5484b999a9a"
 }

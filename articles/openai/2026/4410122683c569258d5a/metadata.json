@@ -25,21 +25,12 @@
   "content_hash": "3b71e62b2f7fbd82b2b0c5c904c4f1e3c7bd6af7a4cffdd6789d75e5a6c6520e",
   "word_count": 1572,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Analytics in the ChatGPT Admin Console bring together usage and cost data, task insights, and outcome metrics across ChatGPT Work and Codex."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
   "last_checked_at": "2026-11-13T05:06:32+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:32+00:00",
   "content_updated_at": "2026-11-13T05:06:32+00:00",
   "path": "articles/openai/2026/4410122683c569258d5a",
-  "feed_published_at": "2026-09-16"
+  "feed_published_at": "2026-09-16",
+  "classification_input_hash": "daa3342ca7df808bf11e5f97d31f8697b51af86becfbdc846b0ebc1d31cd4792"
 }

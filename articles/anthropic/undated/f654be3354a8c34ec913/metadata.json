@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "We provide Claude with our security objectives and key considerations. We don't dictate every step of the analysis process.",
+    "productivity": "Reduces development time for critical code from 40 hours to under 5 minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/trellix",
   "last_checked_at": "2026-11-13T05:13:34+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:34+00:00",
   "content_updated_at": "2026-11-13T05:13:34+00:00",
-  "path": "articles/anthropic/undated/f654be3354a8c34ec913"
+  "path": "articles/anthropic/undated/f654be3354a8c34ec913",
+  "classification_input_hash": "727325c50be70870eefc311ffa381978b53ffc3a3497621f953ef4c14d0721cd"
 }

@@ -22,18 +22,12 @@
   "content_hash": "5f2fcce982faaff63e8cc5ee3f55dec7c0d32e7159e3113fc658251dd7f2248f",
   "word_count": 2041,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "decomposing representations into independent components is necessary to escape the curse of dimensionality and understand neural networks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
   "last_checked_at": "2026-11-13T05:06:36+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:06:36+00:00",
   "content_updated_at": "2026-11-13T05:06:36+00:00",
   "path": "articles/anthropic/undated/45de0d66138eb0c41e14",
-  "feed_updated_at": "2023-05-04T00:00:00+00:00"
+  "feed_updated_at": "2023-05-04T00:00:00+00:00",
+  "classification_input_hash": "286c57e908b59b563d98bd560c36a43302e8f3ccc9a76ab54a3477db72226e6f"
 }

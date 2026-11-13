@@ -29,33 +29,13 @@
   "word_count": 2894,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "document",
-      "meeting",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "protein",
-      "genomics",
-      "single-cell",
-      "life sciences",
-      "molecular"
-    ]
+    "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering",
+    "life-sciences": "Using Mythos 5, our internal protein design experts accelerated aspects of the drug design process by around 10 times"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
   "last_checked_at": "2026-11-13T05:12:41+00:00",
   "last_error": null,
@@ -63,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:41+00:00",
   "content_updated_at": "2026-11-13T05:12:41+00:00",
-  "path": "articles/anthropic/2026/e11fcea9cd94bb207930"
+  "path": "articles/anthropic/2026/e11fcea9cd94bb207930",
+  "classification_input_hash": "8445f4b7a7976a31a0311034de9de4cdf82c95b8218f990ffec64a6c270bb52c"
 }

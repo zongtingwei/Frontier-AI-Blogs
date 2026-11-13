@@ -35,27 +35,14 @@
   "content_hash": "5c7e12cae0c92c885a3a4b851a6346bfb84451eefdd8c242ce0496a4bad115dc",
   "word_count": 1538,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "document",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "Claude Tag lives in its internal tooling, and helps non-technical teams set up and maintain custom internal applications.",
+    "life-sciences": "Medallion automates provider credentialing, licensing, and payer enrollment for healthcare organizations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
   "last_checked_at": "2026-11-13T05:05:22+00:00",
   "last_error": null,
@@ -63,5 +50,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:22+00:00",
   "content_updated_at": "2026-11-13T05:05:22+00:00",
-  "path": "articles/anthropic/2026/29741e0c3c539d6a2765"
+  "path": "articles/anthropic/2026/29741e0c3c539d6a2765",
+  "classification_input_hash": "1c1bb761052a8827b5ba6e2661f0f52d52d7b2e0133a029810ddceff0621ba23"
 }

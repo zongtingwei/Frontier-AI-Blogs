@@ -33,19 +33,12 @@
   "content_hash": "ad717b8cf7ea401961fdfd0ca49379733328c5218d56014a019fb54a5a98bef1",
   "word_count": 1191,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We’re releasing the 774 million parameter GPT‑2 language model after the release of our small 124M model in February"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-2-6-month-follow-up",
   "last_checked_at": "2026-11-13T05:10:40+00:00",
   "last_error": null,
@@ -54,5 +47,6 @@
   "first_archived_at": "2026-11-13T05:10:40+00:00",
   "content_updated_at": "2026-11-13T05:10:40+00:00",
   "path": "articles/openai/2019/aec2fcecd95ebb499e08",
-  "feed_published_at": "2019-08-20"
+  "feed_published_at": "2019-08-20",
+  "classification_input_hash": "da75edafcdca60c11bd99376c599f5862d4d99eda18ed39c5b40aa3d44dd780b"
 }

@@ -22,7 +22,7 @@
   "word_count": 191,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/code-with-claude-san-francisco-london-tokyo",
   "last_checked_at": "2026-11-13T05:05:04+00:00",
   "last_error": null,
@@ -30,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:04+00:00",
   "content_updated_at": "2026-11-13T05:05:04+00:00",
-  "path": "articles/anthropic/2026/223881fde2c378059651"
+  "path": "articles/anthropic/2026/223881fde2c378059651",
+  "classification_input_hash": "1ee389cb25b45760a3c26d9de1d59633e3597ed6534376c5ee42b29802b6e9ec"
 }

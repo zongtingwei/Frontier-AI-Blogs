@@ -23,14 +23,14 @@
   "content_hash": "988a8c259093e297718c9916621383f9dc6eadbe2df9f48dd6165a07db52880f",
   "word_count": 92,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "agentic coding tools like Claude Code have become table stakes for engineers, serving as a force multiplier for organizations of all sizes",
+    "productivity": "How do you scale agentic coding tools from a handful of early adopters to an entire engineering organization?"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization",
   "last_checked_at": "2026-11-13T05:08:12+00:00",
   "last_error": null,
@@ -38,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:12+00:00",
   "content_updated_at": "2026-11-13T05:08:12+00:00",
-  "path": "articles/anthropic/undated/6c81f4720bb610cbcfa8"
+  "path": "articles/anthropic/undated/6c81f4720bb610cbcfa8",
+  "classification_input_hash": "f005500ef2c4ebda7beb6d0125763ac0ebfa29d954f32ab697fc68e4a1321a65"
 }

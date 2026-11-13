@@ -36,16 +36,9 @@
   "language": "en-US",
   "content_hash": "15b8758c80558a44ba352e0f10b1258edbad22d7a6c2dff6370a08c0809a784e",
   "word_count": 2866,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evolution-strategies",
   "last_checked_at": "2026-11-13T05:12:13+00:00",
   "last_error": null,
@@ -54,5 +47,6 @@
   "first_archived_at": "2026-11-13T05:12:13+00:00",
   "content_updated_at": "2026-11-13T05:12:13+00:00",
   "path": "articles/openai/2017/d5d36adbb328c2b54918",
-  "feed_published_at": "2017-03-24"
+  "feed_published_at": "2017-03-24",
+  "classification_input_hash": "ae98b3ecb49d39cab3137c324d1b36b0f71eb9b8baa5eee04f18f1357aca8169"
 }

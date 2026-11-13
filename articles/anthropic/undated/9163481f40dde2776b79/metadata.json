@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "The Super Agent that launched in early 2025 is model-agnostic by design, with different frontier models doing different jobs. Claude plays two central roles.",
+    "productivity": "Creates AI slides, spreadsheets, and documents driven by Claude’s coding capability"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/genspark",
   "last_checked_at": "2026-11-13T05:09:35+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:35+00:00",
   "content_updated_at": "2026-11-13T05:09:35+00:00",
-  "path": "articles/anthropic/undated/9163481f40dde2776b79"
+  "path": "articles/anthropic/undated/9163481f40dde2776b79",
+  "classification_input_hash": "7cdd5a948f59aeddc36a3004f4ea855d85a7d743391c8228c2a29c6bffc36f77"
 }

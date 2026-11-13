@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "25e492730d3241b8161011aaaec7c1aab7effab6588fbefed37732b26fb8a197",
   "word_count": 286,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "pretraining"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
   "last_checked_at": "2026-11-13T05:04:54+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:54+00:00",
   "content_updated_at": "2026-11-13T05:04:54+00:00",
-  "path": "articles/anthropic/2025/1e1f2389348ed1246dff"
+  "path": "articles/anthropic/2025/1e1f2389348ed1246dff",
+  "classification_input_hash": "c2f6dc78f4c029c2d8954a14c7e0d4018441c5410dcb86178d149180a2fa89a5"
 }

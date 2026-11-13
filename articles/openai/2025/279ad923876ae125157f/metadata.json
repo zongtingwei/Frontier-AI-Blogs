@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "Using AI, we’re writing and testing code faster, shipping features more quickly, and improving customer experience at speed."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/virgin-atlantic-oliver-byers",
   "last_checked_at": "2026-11-13T05:05:18+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:18+00:00",
   "content_updated_at": "2026-11-13T05:05:18+00:00",
   "path": "articles/openai/2025/279ad923876ae125157f",
-  "feed_published_at": "2025-12-08"
+  "feed_published_at": "2025-12-08",
+  "classification_input_hash": "c2dfd5dccc115c4c0b99da190149dcc508c1eb13e1292a32f4e9fd5e50802fc6"
 }

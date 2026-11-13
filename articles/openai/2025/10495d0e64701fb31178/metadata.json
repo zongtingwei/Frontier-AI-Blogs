@@ -26,11 +26,15 @@
   "page_published_at": null,
   "content_hash": "3fb5d6745e54a0080617634998d78f7124d970d9cb5eea2818e4a8427e0276ec",
   "word_count": 44,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "Watch how OpenAI uses ChatGPT Atlas at work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work",
   "last_checked_at": "2026-11-13T05:15:03+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:03+00:00",
   "content_updated_at": "2026-11-13T05:15:03+00:00",
-  "path": "articles/openai/2025/10495d0e64701fb31178"
+  "path": "articles/openai/2025/10495d0e64701fb31178",
+  "classification_input_hash": "5d1e411e1cba2df8ba5445ac3685dd6c993de75db9e2f1e50ccd1e5739c9b709"
 }

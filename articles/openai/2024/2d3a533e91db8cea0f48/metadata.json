@@ -25,21 +25,12 @@
   "content_hash": "ceb01ee9d9a8340e5af1e1f335249c80907d298c85478af9daae566817b21f77",
   "word_count": 1638,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "post-training"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hello-gpt-4o",
   "last_checked_at": "2026-11-13T05:05:32+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:32+00:00",
   "content_updated_at": "2026-11-13T05:05:32+00:00",
   "path": "articles/openai/2024/2d3a533e91db8cea0f48",
-  "feed_published_at": "2024-05-13"
+  "feed_published_at": "2024-05-13",
+  "classification_input_hash": "a30fb259cec013dd50304a6ac2f9d0225b8e6ef6b030480e95820e01ce80049f"
 }

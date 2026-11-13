@@ -21,23 +21,12 @@
   "content_hash": "3fc86428ca1b25254170408cc11e7e3386e13bd964087587d65b5ebe7fda39d8",
   "word_count": 871,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Sales teams built custom workflows using Claude to monitor media sources and industry announcements for leads, saving dozens of hours weekly."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/chronograph",
   "last_checked_at": "2026-11-13T05:07:52+00:00",
   "last_error": null,
@@ -45,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:52+00:00",
   "content_updated_at": "2026-11-13T05:07:52+00:00",
-  "path": "articles/anthropic/undated/650b7d6e4724deda4028"
+  "path": "articles/anthropic/undated/650b7d6e4724deda4028",
+  "classification_input_hash": "901ad3c193fe9ed3d8c7b7a65056c38dd60f7771d217c50ba39dcab51ec7f04d"
 }

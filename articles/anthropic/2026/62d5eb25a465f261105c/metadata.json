@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "94bc70ce6a9e4e7a79b1a931a898a8840b486744584734d33f52cbe1cd0a7e15",
   "word_count": 304,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "on OSWorld, a widely-used evaluation for AI computer use, our Sonnet models went from under 15% in late 2024, when we first released computer use, to 72.5% today."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/acquires-vercept",
   "last_checked_at": "2026-11-13T05:07:47+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:47+00:00",
   "content_updated_at": "2026-11-13T05:07:47+00:00",
-  "path": "articles/anthropic/2026/62d5eb25a465f261105c"
+  "path": "articles/anthropic/2026/62d5eb25a465f261105c",
+  "classification_input_hash": "84b26f8961174361f1a8d548d1d444c9df1e248850f7ebafd750250538a3cf31"
 }

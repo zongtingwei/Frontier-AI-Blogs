@@ -32,20 +32,12 @@
   "content_hash": "0cbdb6b491cc54b1930166e5aaeb7295f8cce1e0327be93c504e41cc10471d12",
   "word_count": 1612,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we encourage researchers to report the SEM, derived from the Central Limit Theorem, alongside each calculated eval score"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
   "last_checked_at": "2026-11-13T05:07:34+00:00",
   "last_error": null,
@@ -53,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:34+00:00",
   "content_updated_at": "2026-11-13T05:07:34+00:00",
-  "path": "articles/anthropic/2024/5e4f29b9b8d279315e72"
+  "path": "articles/anthropic/2024/5e4f29b9b8d279315e72",
+  "classification_input_hash": "d069417614b8880b8ead43cbfcbbe43ccec08beff83789f953bc26109574471d"
 }

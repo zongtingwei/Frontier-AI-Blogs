@@ -25,20 +25,12 @@
   "content_hash": "2ce086bf97b3d74c18880971b3a0ef2522385531ead623a472f08d8978822cf6",
   "word_count": 1043,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow"
-    ]
+    "productivity": "1Password has integrated Codex across the software delivery lifecycle to compress the time between planning and production"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/1password",
   "last_checked_at": "2026-11-13T05:10:15+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:15+00:00",
   "content_updated_at": "2026-11-13T05:10:15+00:00",
   "path": "articles/openai/2026/a1b72811dd254b5043b5",
-  "feed_published_at": "2026-09-08"
+  "feed_published_at": "2026-09-08",
+  "classification_input_hash": "757ee9f4d561e7d2b9bab21fe838d129afefaf3c7ad8e36e3c1e6180ae75d08b"
 }

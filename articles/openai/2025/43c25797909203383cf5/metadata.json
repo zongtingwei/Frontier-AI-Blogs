@@ -31,20 +31,19 @@
   "content_hash": "c8319dd8eb6e908838ac5c764549ff4fc3a7e9805d3e0ca9d38b9577ed7c4d46",
   "word_count": 677,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Representative examples of these activities can be mapped to the LLM ATT&CK framework as follows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
   "last_checked_at": "2026-11-13T05:17:44+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:44+00:00",
-  "content_updated_at": "2026-11-13T05:17:44+00:00"
+  "content_updated_at": "2026-11-13T05:17:44+00:00",
+  "classification_input_hash": "bb7e5d71923eda14b8707273a4a967234eb084d8b9e2a8f6e5dc5bbeedb8922b"
 }

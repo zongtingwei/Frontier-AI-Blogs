@@ -22,14 +22,12 @@
   "content_hash": "dd1ca0780dc7a4dd5d5510455f25016c16a726cbb4928e4d6732ea370e5b56f7",
   "word_count": 134,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "discussing our early stage thinking on trying to reverse engineer neural networks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2021/videos/index.html",
   "last_checked_at": "2026-11-13T05:10:29+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:10:29+00:00",
   "content_updated_at": "2026-11-13T05:10:29+00:00",
   "path": "articles/anthropic/undated/a9b37835b4e7626bdfb4",
-  "feed_updated_at": "2021-12-17T00:00:00+00:00"
+  "feed_updated_at": "2021-12-17T00:00:00+00:00",
+  "classification_input_hash": "b15b26db55d4cfa8c1e3941725405d16e7f6a08c0fd7b703ccfb1c2b7b586c10"
 }

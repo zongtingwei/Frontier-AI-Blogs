@@ -21,21 +21,12 @@
   "content_hash": "07a1184f61183aeb57395babc93b07e493d4feafd9c103d279a98e48583e5c37",
   "word_count": 505,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Teams work with Claude.ai, Claude Cowork, Claude Code, Claude for Excel, and Claude for Microsoft 365 to build and test complex models, conduct research, pressure-test inputs and assumptions, and explore multiple business scenarios."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
   "last_checked_at": "2026-11-13T05:10:53+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:53+00:00",
   "content_updated_at": "2026-11-13T05:10:53+00:00",
-  "path": "articles/anthropic/2026/b364b2d41e306462b8ad"
+  "path": "articles/anthropic/2026/b364b2d41e306462b8ad",
+  "classification_input_hash": "b773ac2d64fa535a22ad2abef4cb0403177eefeeb4ca782bf6d864c61c2dbdbf"
 }

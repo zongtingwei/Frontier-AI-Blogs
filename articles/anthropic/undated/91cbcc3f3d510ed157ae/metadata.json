@@ -21,20 +21,12 @@
   "content_hash": "27c62af7d46376a0ae9c5898bc10300d2765754fae7c21a7a3a628f2760f0f02",
   "word_count": 1153,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "productivity": "Generates over 75% of code committed to Satispay’s repositories each month"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/satispay",
   "last_checked_at": "2026-11-13T05:09:36+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:36+00:00",
   "content_updated_at": "2026-11-13T05:09:36+00:00",
-  "path": "articles/anthropic/undated/91cbcc3f3d510ed157ae"
+  "path": "articles/anthropic/undated/91cbcc3f3d510ed157ae",
+  "classification_input_hash": "4d5212799ff3ae6628a8240a2b85a597ba6983b3e2e62f5a0793ab9c21416cfe"
 }

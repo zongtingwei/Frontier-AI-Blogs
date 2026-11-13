@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "excel",
-      "presentation",
-      "meeting"
-    ]
+    "llm": "The model’s parallel tool calling lets Crunched gather context from multiple workbook locations simultaneously, while its extended context window allows the system to process more information at once",
+    "productivity": "Customers report over 50% time savings on Excel modeling tasks with Claude Sonnet 4.5"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/crunched",
   "last_checked_at": "2026-11-13T05:08:21+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:21+00:00",
   "content_updated_at": "2026-11-13T05:08:21+00:00",
-  "path": "articles/anthropic/undated/714fc4c6827bb4c4dcc8"
+  "path": "articles/anthropic/undated/714fc4c6827bb4c4dcc8",
+  "classification_input_hash": "719630d8083fcabd42c8029c3e5caf9f63bc0a6b096d060cffe70319e2834e6e"
 }

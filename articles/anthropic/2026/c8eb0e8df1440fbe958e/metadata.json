@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "We ran internal red-teaming, third-party red-teaming and prompt-injection evaluations, a controlled study with 1,053 paid testers",
+    "productivity": "Among Teams & Enterprise adopters, auto mode users ship about 25% more PRs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
   "last_checked_at": "2026-11-13T05:11:44+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:44+00:00",
   "content_updated_at": "2026-11-13T05:11:44+00:00",
-  "path": "articles/anthropic/2026/c8eb0e8df1440fbe958e"
+  "path": "articles/anthropic/2026/c8eb0e8df1440fbe958e",
+  "classification_input_hash": "0ad632b570125f4b080fb511e097fe68deeb53dafd2b3102c50d4e4c7d424da4"
 }

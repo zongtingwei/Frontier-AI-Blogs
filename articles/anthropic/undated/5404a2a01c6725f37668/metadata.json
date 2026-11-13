@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "90%+ prompt cache efficiency in production, meaning context is reused rather than reprocessed across workflows.",
+    "productivity": "identifies and resolves CI/CD-related maintenance issues with minimal human intervention."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/circleci",
   "last_checked_at": "2026-11-13T05:07:08+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:08+00:00",
   "content_updated_at": "2026-11-13T05:07:08+00:00",
-  "path": "articles/anthropic/undated/5404a2a01c6725f37668"
+  "path": "articles/anthropic/undated/5404a2a01c6725f37668",
+  "classification_input_hash": "fb65b5f29067e824a6df8a872a279c173989d7ef165d3353e7cb2f80de098734"
 }

@@ -35,21 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow"
-    ]
+    "llm": "It leverages an LLM to manage workflow execution and make decisions",
+    "productivity": "frameworks for identifying promising use cases, clear patterns for designing agent logic and orchestration"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents",
   "last_checked_at": "2026-11-13T05:17:47+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:47+00:00",
-  "content_updated_at": "2026-11-13T05:17:47+00:00"
+  "content_updated_at": "2026-11-13T05:17:47+00:00",
+  "classification_input_hash": "8cc42c851bf59439484e5901e2712173b0ad267a98f1305f7dc790db81474314"
 }

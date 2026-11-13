@@ -24,14 +24,14 @@
   "content_hash": "ec2e802e01d37f61a66a5bb209cce7f7707406a6af1739db5fc105df9a2b56e7",
   "word_count": 768,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "A mod can rewrite a prompt, add new UI, replace a built-in feature, or add entirely new functionality.",
+    "productivity": "You can also use Claude Code to mod Claude Code. Ask Claude to create a mod, and it can write the TypeScript, install it, and hot reload it in your session."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-mods",
   "last_checked_at": "2026-11-13T05:11:19+00:00",
   "last_error": null,
@@ -39,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:19+00:00",
   "content_updated_at": "2026-11-13T05:11:19+00:00",
-  "path": "articles/anthropic/2026/bded8ab9ae7c95b440d5"
+  "path": "articles/anthropic/2026/bded8ab9ae7c95b440d5",
+  "classification_input_hash": "45e34d6cd0d48c6a7521fcd694ebc819aee6b0a06eb1acb3ed25ffd2302c7fa5"
 }

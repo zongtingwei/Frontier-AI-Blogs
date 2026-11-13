@@ -21,19 +21,9 @@
   "language": "en",
   "content_hash": "99714e470142a32925322bc6e177097a0ce2acc2a7ebc33141235900108ac1ce",
   "word_count": 212,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/features",
   "last_checked_at": "2026-11-13T05:19:24+00:00",
   "last_error": null,
@@ -43,5 +33,6 @@
   "content_updated_at": "2026-11-13T05:08:22+00:00",
   "path": "articles/anthropic/undated/71c778fc837a506c9836",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "958d5a12fa1493ae5b11d076922cdc3d770c0e7c4d8e2e6d7b750a97dc0ee7b8"
 }

@@ -28,7 +28,7 @@
   "word_count": 608,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
   "last_checked_at": "2026-11-13T05:05:11+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:11+00:00",
   "content_updated_at": "2026-11-13T05:05:11+00:00",
-  "path": "articles/anthropic/2026/252684366be4bd9dc11d"
+  "path": "articles/anthropic/2026/252684366be4bd9dc11d",
+  "classification_input_hash": "bb6d2db840cf809756bb68ef963ac5f37b5e75237a7281ead29b7e621907dd26"
 }

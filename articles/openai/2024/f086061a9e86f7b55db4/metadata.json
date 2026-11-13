@@ -25,14 +25,12 @@
   "content_hash": "9e60dd397498329872c48ec9dbd3a8973c15957e08c8c009c13c4c721f4869d6",
   "word_count": 761,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Model distillation involves fine-tuning smaller, cost-efficient models using outputs from more capable models, allowing them to match the performance of advanced models on specific tasks at a much lower cost."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/api-model-distillation",
   "last_checked_at": "2026-11-13T05:13:21+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:21+00:00",
   "content_updated_at": "2026-11-13T05:13:21+00:00",
   "path": "articles/openai/2024/f086061a9e86f7b55db4",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "fcf4cd78529bdd49e5857fe75b3162d45fea740a837bfe69c6ce3d4884bc2f6f"
 }

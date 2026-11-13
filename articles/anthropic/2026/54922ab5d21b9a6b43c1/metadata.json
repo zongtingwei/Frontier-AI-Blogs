@@ -27,15 +27,14 @@
   "content_hash": "d757149efa50d09cebdf28822dd7d609fdf5b2b8d8b7127104f549f43b1c543d",
   "word_count": 2153,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ]
+    "llm": "The model's job is to take that array and predict which token comes next.",
+    "productivity": "Claude Code gives you two settings that appear to \"make the answer better\": the model setting and the effort level."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
   "last_checked_at": "2026-11-13T05:07:09+00:00",
   "last_error": null,
@@ -43,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:09+00:00",
   "content_updated_at": "2026-11-13T05:07:09+00:00",
-  "path": "articles/anthropic/2026/54922ab5d21b9a6b43c1"
+  "path": "articles/anthropic/2026/54922ab5d21b9a6b43c1",
+  "classification_input_hash": "7c8603aac0bb6ce636743608f01dea752963f6d12ae12dd5ede18dbd4f4d4ed4"
 }

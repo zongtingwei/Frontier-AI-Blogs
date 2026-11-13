@@ -21,14 +21,12 @@
   "content_hash": "0fe20c2d5313032e820d37d2dcb3eee17efb2ab535466285eaf7eeec84a0ddbd",
   "word_count": 339,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Turn Figma files into production-ready code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/connectors-directory",
   "last_checked_at": "2026-11-13T05:06:23+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:23+00:00",
   "content_updated_at": "2026-11-13T05:06:23+00:00",
-  "path": "articles/anthropic/2025/4116afc2905520763a66"
+  "path": "articles/anthropic/2025/4116afc2905520763a66",
+  "classification_input_hash": "c0bdb1668cd6333cc5552d233f13622cc340776d7edc45accb7abae38018f534"
 }

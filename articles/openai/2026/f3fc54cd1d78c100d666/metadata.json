@@ -31,11 +31,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "knowledge work"
-    ]
+    "productivity": "Clients were seeking freelancers to apply AI in tasks including chatbot development, video production, marketing automation, and application integration."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-effect-on-freelance-work",
   "last_checked_at": "2026-11-13T05:13:28+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:28+00:00",
   "content_updated_at": "2026-11-13T05:13:28+00:00",
   "path": "articles/openai/2026/f3fc54cd1d78c100d666",
-  "feed_published_at": "2026-11-10"
+  "feed_published_at": "2026-11-10",
+  "classification_input_hash": "b2fe057c0f0b0e4de38868a0bf569b574aa709505e646260004940dc6ca13a87"
 }

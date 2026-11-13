@@ -25,16 +25,14 @@
   "content_hash": "0af0bd5eec3b873bfe9d5d58563acea21a09b4ebe4ac0b824f36e03c6e04d2cc",
   "word_count": 902,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Focused GPTs avoid overloading models and curb hallucinations",
+    "productivity": "the engineering team has created over 85 custom GPTs to support specific use cases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paf",
   "last_checked_at": "2026-11-13T05:04:26+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:26+00:00",
   "content_updated_at": "2026-11-13T05:04:26+00:00",
   "path": "articles/openai/2024/11f49bce2d7cc12592b2",
-  "feed_published_at": "2024-06-18"
+  "feed_published_at": "2024-06-18",
+  "classification_input_hash": "b9f751657129962b9f10406d946911f4d9bf5193fd0da32993306388f72699af"
 }

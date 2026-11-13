@@ -36,25 +36,12 @@
   "content_hash": "eba8e4cfb0113b83557820894c6961f4ed6606eeb45a4b9a6fd84e6cf525847f",
   "word_count": 1574,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "reinforcement learning",
-      "benchmark",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Our method, Natural Language Autoencoders (NLAs), converts an activation into natural-language text we can read directly."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/natural-language-autoencoders",
   "last_checked_at": "2026-11-13T05:05:26+00:00",
   "last_error": null,
@@ -62,5 +49,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:26+00:00",
   "content_updated_at": "2026-11-13T05:05:26+00:00",
-  "path": "articles/anthropic/2026/2bbe148f9157c8493acc"
+  "path": "articles/anthropic/2026/2bbe148f9157c8493acc",
+  "classification_input_hash": "fc838086ece4ef7d29409339d837d2b0009989787ab4c350cb4e300ef29c950e"
 }

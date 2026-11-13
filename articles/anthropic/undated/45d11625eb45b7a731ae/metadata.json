@@ -22,22 +22,12 @@
   "content_hash": "9c386b07a42bf32ba15150d433430df9d551b91f7763256ea8f1bf6c0e28cc22",
   "word_count": 3531,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "presents a novel approach to \"model diffing\" with dictionary learning that reveals how the features of a transformer change from finetuning"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/model-diffing/index.html",
   "last_checked_at": "2026-11-13T05:06:35+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:06:35+00:00",
   "content_updated_at": "2026-11-13T05:06:35+00:00",
   "path": "articles/anthropic/undated/45d11625eb45b7a731ae",
-  "feed_updated_at": "2024-12-11T00:00:00+00:00"
+  "feed_updated_at": "2024-12-11T00:00:00+00:00",
+  "classification_input_hash": "55237340fde923f0cd0f3d31c7c56dc828121e41c53be0f7c23bcad542bf94fc"
 }

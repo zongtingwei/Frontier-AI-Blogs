@@ -25,19 +25,12 @@
   "content_hash": "be5e152853781e2632e654b2c93f49bcba1cdffdcea47ed0fe4449e5d5ae34ed",
   "word_count": 592,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "It connects to your company data, investigates what changed, and builds interactive dashboards you can share."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/put-data-to-work",
   "last_checked_at": "2026-11-13T05:08:08+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:08+00:00",
   "content_updated_at": "2026-11-13T05:08:08+00:00",
   "path": "articles/openai/2026/6a886414536a09e3da65",
-  "feed_published_at": "2026-09-10"
+  "feed_published_at": "2026-09-10",
+  "classification_input_hash": "078978dc29c38e110a378e37f4d3aae68d476c6a3cebc34dc3ead7f7e3a3fe1d"
 }

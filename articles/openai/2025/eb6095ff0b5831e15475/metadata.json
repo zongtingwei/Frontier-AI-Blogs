@@ -28,19 +28,12 @@
   "content_hash": "4e0967883328401cc73d0fc8ea7f0f7eb0c0121329cdefda44c465b644be9538",
   "word_count": 399,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "GPT‑5 is a unified system with a smart and fast model that answers most questions, a deeper reasoning model for harder problems, and a real-time router"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card",
   "last_checked_at": "2026-11-13T05:13:07+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:07+00:00",
   "content_updated_at": "2026-11-13T05:13:07+00:00",
   "path": "articles/openai/2025/eb6095ff0b5831e15475",
-  "feed_published_at": "2025-08-07"
+  "feed_published_at": "2025-08-07",
+  "classification_input_hash": "ec0f2d40786bb4f3f8bbdb0318fb78d68550f550d9c55746e5313336545878f0"
 }

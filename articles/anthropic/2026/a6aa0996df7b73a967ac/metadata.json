@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "61521e4c5bfb2827db7b457c81aebb26a5c47b68d8046c6e9ed1f5c16f944cc2",
   "word_count": 778,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent",
-      "recursive self-improvement"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/the-anthropic-institute",
   "last_checked_at": "2026-11-13T05:10:23+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:23+00:00",
   "content_updated_at": "2026-11-13T05:10:23+00:00",
-  "path": "articles/anthropic/2026/a6aa0996df7b73a967ac"
+  "path": "articles/anthropic/2026/a6aa0996df7b73a967ac",
+  "classification_input_hash": "464548628ea658f4de32bf95092a34fc06ab9f0ccef80014174226dea58adc4a"
 }

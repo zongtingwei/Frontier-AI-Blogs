@@ -30,11 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Developers can now describe functions to `gpt-4-0613` and `gpt-3.5-turbo-0613`, and have the model intelligently choose to output a JSON object containing arguments to call those functions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/function-calling-and-other-api-updates",
   "last_checked_at": "2026-11-13T05:08:09+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:09+00:00",
   "content_updated_at": "2026-11-13T05:08:09+00:00",
   "path": "articles/openai/2023/6b76b870b4ae29afc95d",
-  "feed_published_at": "2023-06-13"
+  "feed_published_at": "2023-06-13",
+  "classification_input_hash": "47d63bd90cb91566aa4486a2277ec11546d20d091582acc37e767be107aad482"
 }

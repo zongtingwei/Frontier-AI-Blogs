@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Other models struggled orchestrating complicated tool calls, or produced output that required significant human rework",
+    "productivity": "Skills let us build repeatable workflows, like generating a branded safety report or drafting a site escalation, that anyone on the team can trigger in seconds"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/presien",
   "last_checked_at": "2026-11-13T05:05:24+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:24+00:00",
   "content_updated_at": "2026-11-13T05:05:24+00:00",
-  "path": "articles/anthropic/undated/2ae46e4a8d64f0c9c50a"
+  "path": "articles/anthropic/undated/2ae46e4a8d64f0c9c50a",
+  "classification_input_hash": "3709e7e373485856447bbb4fef2807581a8c994ca409b16daf16df0a3f3d2433"
 }

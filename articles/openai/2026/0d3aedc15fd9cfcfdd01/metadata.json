@@ -25,16 +25,16 @@
   "content_hash": "fabea7eb0ba77d135897393b1adfc25e4cd61756e6dd9945e73763fbc2726bad",
   "word_count": 5164,
   "tags": [
-    "llm"
+    "llm",
+    "productivity",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "Unlike cascaded voice systems that pass speech through separate transcription, language, and speech generation models, GPT-Live listens and speaks simultaneously",
+    "productivity": "We’ll take a look at the prompts, workflows and feedback that shape their products, with practical ideas other developers can test in their own applications.",
+    "life-sciences": "We’re building Juno, a personal health assistant for people living with chronic conditions like long COVID, POTS and EDS."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/pushing-voice-agents-further",
   "last_checked_at": "2026-11-13T05:19:36+00:00",
   "last_error": null,
@@ -44,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:04:13+00:00",
   "path": "articles/openai/2026/0d3aedc15fd9cfcfdd01",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6daa39f49eab34e917e108fae1c4e1a27a85fb9d426cbbab3e691da4e79b0a33"
 }

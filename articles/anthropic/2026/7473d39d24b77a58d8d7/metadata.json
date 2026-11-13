@@ -35,17 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "coding"
-    ]
+    "llm": "agents would operate within this same model. They would have defined roles, be assigned tasks, read and write messages",
+    "productivity": "an agent picks it up. If approved guidance exists, the agent replies with source links"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -53,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
-  "path": "articles/anthropic/2026/7473d39d24b77a58d8d7"
+  "path": "articles/anthropic/2026/7473d39d24b77a58d8d7",
+  "classification_input_hash": "488a1ed830eda8ee22a631d58ba27b4889ca448e9520eac569fddf7db8b3dccb"
 }

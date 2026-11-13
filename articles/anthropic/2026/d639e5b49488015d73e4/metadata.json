@@ -26,22 +26,12 @@
   "content_hash": "111e2bcfa81322aa84a47f314961122d506ebfad40e4427c63cbef19a0caa4ec",
   "word_count": 1641,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "The jobs monday has mapped for agents range from IT ticket triage and knowledge-base upkeep to candidate sourcing and interview scheduling"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
   "last_checked_at": "2026-11-13T05:12:12+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:12+00:00",
   "content_updated_at": "2026-11-13T05:12:12+00:00",
-  "path": "articles/anthropic/2026/d639e5b49488015d73e4"
+  "path": "articles/anthropic/2026/d639e5b49488015d73e4",
+  "classification_input_hash": "116a722eeab0e89f802c0be49a4d8d5f98fe74db002591ae40bd2999e3f777a0"
 }

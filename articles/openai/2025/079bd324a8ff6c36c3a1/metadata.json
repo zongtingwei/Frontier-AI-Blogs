@@ -24,17 +24,9 @@
   "language": "en-US",
   "content_hash": "e232a1874987e41c3253babb945e479611929e24b17d49972f0120e030eb6d70",
   "word_count": 290,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mattels-iconic-brands",
   "last_checked_at": "2026-11-13T05:03:59+00:00",
   "last_error": null,
@@ -43,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:03:59+00:00",
   "content_updated_at": "2026-11-13T05:03:59+00:00",
   "path": "articles/openai/2025/079bd324a8ff6c36c3a1",
-  "feed_published_at": "2025-06-12"
+  "feed_published_at": "2025-06-12",
+  "classification_input_hash": "554cf9e1d4b112ca44eb675eca65213e5176e793970b2213b1cf7f0b88bcbaa4"
 }

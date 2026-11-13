@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Base44 built a multi-model platform, giving users the choice of which AI to use for app generation.",
+    "productivity": "Product managers ship tools without waiting for engineering backlogs. Marketers create campaign dashboards themselves."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/base44",
   "last_checked_at": "2026-11-13T05:07:51+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:51+00:00",
   "content_updated_at": "2026-11-13T05:07:51+00:00",
-  "path": "articles/anthropic/undated/6440f339242b45ca928f"
+  "path": "articles/anthropic/undated/6440f339242b45ca928f",
+  "classification_input_hash": "093e6243659a0b0e800ffbe0c819d3e4bd1bfea588f06b7caf9e21d0688ff94b"
 }

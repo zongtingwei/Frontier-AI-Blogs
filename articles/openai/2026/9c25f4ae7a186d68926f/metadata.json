@@ -26,21 +26,12 @@
   "content_hash": "848a58c9555012a3bc37659c3e0b1cb10de589d61fb8633179903a0801961687",
   "word_count": 1387,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "a two-week pause in reinforcement learning (RL) training on our latest models intended for deployment while we further hardened and red-teamed our research environments"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
   "last_checked_at": "2026-11-13T05:10:02+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:02+00:00",
   "content_updated_at": "2026-11-13T05:10:02+00:00",
   "path": "articles/openai/2026/9c25f4ae7a186d68926f",
-  "feed_published_at": "2026-08-18"
+  "feed_published_at": "2026-08-18",
+  "classification_input_hash": "bf3b41668e4fb090e96bae85918c1a65d908e709ac3e67e1f9271e41bfbc8ffb"
 }

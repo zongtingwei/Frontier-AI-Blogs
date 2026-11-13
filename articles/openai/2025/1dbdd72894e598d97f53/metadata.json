@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "The team evaluated OpenAI o3 against other open-source models. o3 stood out for its two- to three-turn reasoning",
+    "productivity": "it detects high-signal events from publicly available sources, like new hires or stack changes and uses multi-agent workflows to surface strategic insights"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unify",
   "last_checked_at": "2026-11-13T05:04:54+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:54+00:00",
   "content_updated_at": "2026-11-13T05:04:54+00:00",
   "path": "articles/openai/2025/1dbdd72894e598d97f53",
-  "feed_published_at": "2025-06-24"
+  "feed_published_at": "2025-06-24",
+  "classification_input_hash": "8d5ced38808d6e7a5c68ac34d562b48ff644eadb30927e6aa99a180441ee0b38"
 }

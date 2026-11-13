@@ -30,13 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ]
+    "llm": "Here, we identify a few examples of behavioral tendencies in current frontier models and show how they can produce unexpected systemic failures, in hopes of starting a conversation about mitigating these risks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/multiagent-systems",
   "last_checked_at": "2026-11-13T05:13:36+00:00",
   "last_error": null,
@@ -44,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:36+00:00",
   "content_updated_at": "2026-11-13T05:13:36+00:00",
-  "path": "articles/anthropic/2026/f87e14ef06b6e708ed2e"
+  "path": "articles/anthropic/2026/f87e14ef06b6e708ed2e",
+  "classification_input_hash": "ac58a7873bea31d4364ddc371917baa8f525a8f72f8125eb8fbe1ff4ea1b3f37"
 }

@@ -30,17 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Claude evaluates skill descriptions against your request to determine relevance. This isn't keyword matching—Claude understands semantic relationships.",
+    "productivity": "Ready to build with Skills? Here's how to start"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
   "last_checked_at": "2026-11-13T05:06:32+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:32+00:00",
   "content_updated_at": "2026-11-13T05:06:32+00:00",
-  "path": "articles/anthropic/2025/441c60b2d154befcfa01"
+  "path": "articles/anthropic/2025/441c60b2d154befcfa01",
+  "classification_input_hash": "0bc5f08e41f3981944ce3ea2c1aecfa7b160657f84292490a8642c37f4d4d69b"
 }

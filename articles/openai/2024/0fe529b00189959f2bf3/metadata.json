@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Rox uses smaller models like GPT‑4o mini to unify fragmented data from various warehouses",
+    "productivity": "Reps are reclaiming time previously spent on administrative tasks, allowing them to focus on higher-value client interactions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/rox",
   "last_checked_at": "2026-11-13T05:04:20+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:20+00:00",
   "content_updated_at": "2026-11-13T05:04:20+00:00",
   "path": "articles/openai/2024/0fe529b00189959f2bf3",
-  "feed_published_at": "2024-11-19"
+  "feed_published_at": "2024-11-19",
+  "classification_input_hash": "eb8d4d668e6b7bf6727e4455f41ed7d260d18586343778efc9d7b7deae7a9c18"
 }

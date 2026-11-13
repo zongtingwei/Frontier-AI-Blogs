@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "llm": "Our researchers developed synthetic training tasks around representative workflows and used reinforcement learning to help the models improve through practice and feedback.",
+    "productivity": "tasks like setting up nondisclosure agreements, creating procurement approval processes, and updating a reusable legal clause so that it reflects the jurisdiction a requester selects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
   "last_checked_at": "2026-11-13T05:13:32+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:32+00:00",
   "content_updated_at": "2026-11-13T05:13:32+00:00",
   "path": "articles/openai/2026/f57eff9c23a4454b476b",
-  "feed_published_at": "2026-10-06"
+  "feed_published_at": "2026-10-06",
+  "classification_input_hash": "8dbd63ce27f27d6820a94f1afa026e6a9d7f2778b06d04d2c47c650af44fe32f"
 }

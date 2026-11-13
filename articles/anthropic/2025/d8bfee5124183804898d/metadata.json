@@ -32,12 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ]
+    "llm": "a new set of more complex evaluations from a suite called SHADE (Subtle Harmful Agent Detection & Evaluation) Arena"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/shade-arena-sabotage-monitoring",
   "last_checked_at": "2026-11-13T05:12:16+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
   "content_updated_at": "2026-11-13T05:12:16+00:00",
-  "path": "articles/anthropic/2025/d8bfee5124183804898d"
+  "path": "articles/anthropic/2025/d8bfee5124183804898d",
+  "classification_input_hash": "9b9c88ebb04f0c81241d6d18559d6960f85cb1c7c7178ce025cd6e70de94c5d9"
 }

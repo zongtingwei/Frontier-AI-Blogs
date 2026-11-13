@@ -30,16 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow"
-    ]
+    "llm": "Few-shot prompting\nIt’s helpful to give Claude realistic and specific examples of the inputs and ideal outputs you’re hoping to see.",
+    "productivity": "we sent in an Anthropic prompt engineer to partner with the company’s subject matter experts on improving Claude’s responses."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
   "last_checked_at": "2026-11-13T05:12:08+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:08+00:00",
   "content_updated_at": "2026-11-13T05:12:08+00:00",
-  "path": "articles/anthropic/2024/d481cd87ba49c2ba4153"
+  "path": "articles/anthropic/2024/d481cd87ba49c2ba4153",
+  "classification_input_hash": "dd7e8a4b83a8ed3f979b227c94615b3441d8b7ebcc75b87f2d883d21644d8411"
 }

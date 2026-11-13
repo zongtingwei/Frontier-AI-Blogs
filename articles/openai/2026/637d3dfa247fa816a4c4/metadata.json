@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "teams are exploring new ways to streamline work, improve decision-making and identify practices that can scale across the organization"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/albertsons-reimagining-retail",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/openai/2026/637d3dfa247fa816a4c4",
-  "feed_published_at": "2026-10-01"
+  "feed_published_at": "2026-10-01",
+  "classification_input_hash": "f230f5d758435dd328b147d0bcb7c796f1a6b412db5d3d9234318f2e52f3aeaf"
 }

@@ -29,18 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Skill-creator now helps you write evals, run benchmarks, and keep your skills working as models evolve",
+    "productivity": "They know their workflows but don't have the tools to tell whether a skill still works with a new model, triggers when it should"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
   "last_checked_at": "2026-11-13T05:04:25+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:25+00:00",
   "content_updated_at": "2026-11-13T05:04:25+00:00",
-  "path": "articles/anthropic/2026/1210658ba3a307691a81"
+  "path": "articles/anthropic/2026/1210658ba3a307691a81",
+  "classification_input_hash": "9cd9c31fea414e0cc96d7d76797073e77659d0df7d5df1c5b42cc8bd244b2b00"
 }

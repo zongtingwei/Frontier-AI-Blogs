@@ -1,7 +1,8 @@
 {
-  "finished_at": "2026-11-13T11:27:26+00:00",
+  "finished_at": "2026-11-13T11:47:13+00:00",
   "articles": 2709,
   "chinese_pending": 0,
   "english_pending": 0,
-  "review_pending": 0
+  "review_pending": 0,
+  "classification_pending": 0
 }

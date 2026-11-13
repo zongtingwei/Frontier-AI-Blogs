@@ -31,12 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ]
+    "llm": "The new model, `text-embedding-ada-002`, replaces five separate models for text search, text similarity, and code search, and outperforms our previous most capable model, Davinci"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-and-improved-embedding-model",
   "last_checked_at": "2026-11-13T05:10:31+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:31+00:00",
   "content_updated_at": "2026-11-13T05:10:31+00:00",
   "path": "articles/openai/2022/aa0466963d7a78244dec",
-  "feed_published_at": "2022-12-15"
+  "feed_published_at": "2022-12-15",
+  "classification_input_hash": "5edf14fc52a4b49549d5cda3dcbec7da58a5b643436c90915c7968685dfc5600"
 }

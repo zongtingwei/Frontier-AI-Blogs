@@ -27,18 +27,12 @@
   "content_hash": "7b6d5af52de6d34764a21e2da415c3f905184b0afbbd52d4efa8b650a120e704",
   "word_count": 422,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-oss-model-card",
   "last_checked_at": "2026-11-13T05:04:50+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:50+00:00",
   "content_updated_at": "2026-11-13T05:04:50+00:00",
   "path": "articles/openai/2025/1c46fdf17c79a2f2fd2b",
-  "feed_published_at": "2025-08-05"
+  "feed_published_at": "2025-08-05",
+  "classification_input_hash": "e04ef728f7e891c59916cd03cb47ac523bbbf623ea1fbba371f04eb0f756e80c"
 }

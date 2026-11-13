@@ -28,27 +28,13 @@
   "word_count": 3724,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "llm": "achieving state-of-the-art results across coding, knowledge work, cybersecurity, and science while outperforming previous and competing frontier models with fewer tokens",
+    "productivity": "It takes messy context from your documents and everyday workflows like Slack, Notion, Microsoft 365, and Google Drive, and converts it into expert-level, shareable artifacts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6",
   "last_checked_at": "2026-11-13T05:12:44+00:00",
   "last_error": null,
@@ -57,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:12:44+00:00",
   "content_updated_at": "2026-11-13T05:12:44+00:00",
   "path": "articles/openai/2026/e19fbb75eb44457e4dbe",
-  "feed_published_at": "2026-07-09"
+  "feed_published_at": "2026-07-09",
+  "classification_input_hash": "915fddd9dac79dee3fe493021fbd98134d6c96e1006fb897a0502b4f37d18c59"
 }

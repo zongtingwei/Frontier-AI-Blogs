@@ -28,26 +28,12 @@
   "content_hash": "e7c64bca4bc611bffd7fdb24030a2c38829adaa9aaef76437d9ceaa7cafbf5d5",
   "word_count": 1506,
   "tags": [
-    "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug development",
-      "genomics",
-      "clinical",
-      "biological data"
-    ]
+    "life-sciences": "a focused call for applications centered specifically on rare genetic diseases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/rare-disease-research-grants",
   "last_checked_at": "2026-11-13T05:06:23+00:00",
   "last_error": null,
@@ -55,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:23+00:00",
   "content_updated_at": "2026-11-13T05:06:23+00:00",
-  "path": "articles/anthropic/2026/413ef8ab41769726c3ea"
+  "path": "articles/anthropic/2026/413ef8ab41769726c3ea",
+  "classification_input_hash": "6f1f1ae56eee07f7a89f7b95ed9da48b3e7504771c88ed5d58afb7fef80c32bd"
 }

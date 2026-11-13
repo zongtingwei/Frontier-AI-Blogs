@@ -25,16 +25,14 @@
   "content_hash": "4f8f76bc824653b9f861d570c03c0f3e4400efe4cfe601ca554d85b6bfed3032",
   "word_count": 530,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "GPT‑5.6 Luna combines the capability, price performance, and reliable inference at scale needed to make Free Mode available to millions of users.",
+    "productivity": "users can get fast, accurate answers, suggestions, feedback, and analysis in seconds without consuming usage."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/replit",
   "last_checked_at": "2026-11-13T05:05:37+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:37+00:00",
   "content_updated_at": "2026-11-13T05:05:37+00:00",
   "path": "articles/openai/2026/2f00013902a29bc1e23d",
-  "feed_published_at": "2026-08-19"
+  "feed_published_at": "2026-08-19",
+  "classification_input_hash": "ee580212ab8619790e91c6685619a92ad0d62880983776bd5cb9c3fe91da3fad"
 }

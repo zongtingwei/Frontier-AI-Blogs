@@ -26,14 +26,12 @@
   "content_hash": "f1008fd61f8b35f2ccab97b23645c84dca5d25bb18932575bcbf91470a24500d",
   "word_count": 682,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Your report gives you a summary of your Claude activity across each dimension, with examples of how you tend to collaborate with Claude"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/reflect-with-claude",
   "last_checked_at": "2026-11-13T05:09:48+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:48+00:00",
   "content_updated_at": "2026-11-13T05:09:48+00:00",
-  "path": "articles/anthropic/2026/96abb90589873af87cb1"
+  "path": "articles/anthropic/2026/96abb90589873af87cb1",
+  "classification_input_hash": "ec8eb8fb825dd25b380121efe647a4f81b75a4110f62a2d6f9213c6a2471751e"
 }

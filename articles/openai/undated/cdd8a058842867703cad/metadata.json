@@ -29,11 +29,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Practical ways to apply ChatGPT across roles and industries."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-for-work",
   "last_checked_at": "2026-11-13T05:16:03+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:03+00:00",
   "content_updated_at": "2026-11-13T05:16:03+00:00",
-  "path": "articles/openai/undated/cdd8a058842867703cad"
+  "path": "articles/openai/undated/cdd8a058842867703cad",
+  "classification_input_hash": "4fa99d7c154a8c3fd0d9a50900c2d833d38e58c9bd434e46553aa46f9ac2c901"
 }

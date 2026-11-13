@@ -26,27 +26,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "drug development",
-      "protein",
-      "genomics",
-      "life sciences",
-      "biomedical",
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "Our team is working with Anthropic, as well as researchers and engineers at the Murdoch Children’s Research Institute and the Victorian Clinical Genetics Service, on building a multi-agent approach",
+    "productivity": "Claude Code has completely transformed the way that I work as a scientist and as a leader. I’ve used it to build new data visualization portals",
+    "life-sciences": "We’re using Claude to accelerate the way we can take those findings, identify and inform experiments, and design new treatments for the targets we’ve discovered."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/garvan-institute-qa",
   "last_checked_at": "2026-11-13T05:04:22+00:00",
   "last_error": null,
@@ -54,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:22+00:00",
   "content_updated_at": "2026-11-13T05:04:22+00:00",
-  "path": "articles/anthropic/undated/110e43e794d37a5f7dd4"
+  "path": "articles/anthropic/undated/110e43e794d37a5f7dd4",
+  "classification_input_hash": "a2ce728133bfd894ab56e8d8394182590c821c2e8e93a5f1de6bc2072b43b793"
 }

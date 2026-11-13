@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "with new information on the work activities people bring to ChatGPT—from preparing instructional materials and developing marketing content to programming and analyzing business data."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-expanding-world-of-work",
   "last_checked_at": "2026-11-13T05:05:17+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:05:17+00:00",
   "content_updated_at": "2026-11-13T05:05:17+00:00",
   "path": "articles/openai/2026/27334100e818b98514ff",
-  "feed_published_at": "2026-10-26"
+  "feed_published_at": "2026-10-26",
+  "classification_input_hash": "b537da2efc1115941ffad6fef352c8e12b50ab2b3b511c2a87519026d3bbd54d"
 }

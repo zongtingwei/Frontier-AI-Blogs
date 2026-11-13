@@ -31,15 +31,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "coding-related tasks are especially common in California (the state with the third-highest AUI overall), and finance-related tasks are especially common in New York"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-geography",
   "last_checked_at": "2026-11-13T05:06:56+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:56+00:00",
   "content_updated_at": "2026-11-13T05:06:56+00:00",
-  "path": "articles/anthropic/2025/4eb52a51fe3e0f9ebb16"
+  "path": "articles/anthropic/2025/4eb52a51fe3e0f9ebb16",
+  "classification_input_hash": "0ed65f26533af6de665147cccbd4741619f97785d63a2d1aef21b7b5ded85fff"
 }

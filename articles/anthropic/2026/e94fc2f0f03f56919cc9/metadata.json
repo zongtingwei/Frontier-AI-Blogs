@@ -38,12 +38,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ]
+    "llm": "Claude produced the first end-to-end, computer-checked proof of FLT. Along the way, it wrote 13 million lines of Lean"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
   "last_checked_at": "2026-11-13T05:13:01+00:00",
   "last_error": null,
@@ -51,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:01+00:00",
   "content_updated_at": "2026-11-13T05:13:01+00:00",
-  "path": "articles/anthropic/2026/e94fc2f0f03f56919cc9"
+  "path": "articles/anthropic/2026/e94fc2f0f03f56919cc9",
+  "classification_input_hash": "dc3aea208e697d2ab24791547ff3e667b77bc0303678c06dcd727ec59520332f"
 }

@@ -21,20 +21,12 @@
   "content_hash": "cb4dda688fdb943bb1b5bbf8a8d28d58a558ca96c1433ee14ff9bf02e9f34744",
   "word_count": 865,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Processes 400-page contract bundles with 300-point compliance checks in 4-5 minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wordsmith",
   "last_checked_at": "2026-11-13T05:07:26+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:26+00:00",
   "content_updated_at": "2026-11-13T05:07:26+00:00",
-  "path": "articles/anthropic/undated/5a6452aa8f2ed86deba8"
+  "path": "articles/anthropic/undated/5a6452aa8f2ed86deba8",
+  "classification_input_hash": "61f789ae5ecb498b12a754f6b19e5b5523d9df2978e6b8230fb72df307fcd64c"
 }

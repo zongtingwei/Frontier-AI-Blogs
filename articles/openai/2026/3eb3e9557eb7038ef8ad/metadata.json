@@ -25,16 +25,9 @@
   "language": "en-US",
   "content_hash": "ef9c56cfb7aa168ef2b5148637a2a5c116409de7df8320d72586d375deb561bc",
   "word_count": 615,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
   "path": "articles/openai/2026/3eb3e9557eb7038ef8ad",
-  "feed_published_at": "2026-09-09"
+  "feed_published_at": "2026-09-09",
+  "classification_input_hash": "fb23b8518871cf02943170a1cb1f3223ebb17f63de50483ff297d96f450f1708"
 }

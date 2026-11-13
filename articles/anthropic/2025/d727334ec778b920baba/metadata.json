@@ -30,18 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Claude Sonnet 4.5, Haiku 4.5, and Opus 4.1 models are now available in public preview in Microsoft Foundry, where Azure customers can build production applications and enterprise agents.",
+    "productivity": "You can now use Claude to generate formulas, analyze data, identify errors, and iterate on solutions within an Excel spreadsheet."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-in-microsoft-foundry",
   "last_checked_at": "2026-11-13T05:12:14+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:14+00:00",
   "content_updated_at": "2026-11-13T05:12:14+00:00",
-  "path": "articles/anthropic/2025/d727334ec778b920baba"
+  "path": "articles/anthropic/2025/d727334ec778b920baba",
+  "classification_input_hash": "be9aebce0857a69737603dfe9d147716eec1709880cd77d19085b5f8a26b41b0"
 }

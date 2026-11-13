@@ -25,19 +25,12 @@
   "content_hash": "2519f52d54e3ac142e763a260796e1e493bbf9a08e12271b5027cb267493d574",
   "word_count": 783,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "Thea is used for support agents, summarizing multi-format conversations (text, voice, Hinglish) and suggesting next steps"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cred-swamy-seetharaman",
   "last_checked_at": "2026-11-13T05:12:59+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:59+00:00",
   "content_updated_at": "2026-11-13T05:12:59+00:00",
   "path": "articles/openai/2025/e85b035cf95c4f9d0796",
-  "feed_published_at": "2025-11-05"
+  "feed_published_at": "2025-11-05",
+  "classification_input_hash": "ee76c9982fd759f60717a2d6f6d01fba501e04a60e9e3ff223f3e31aafd14e1b"
 }

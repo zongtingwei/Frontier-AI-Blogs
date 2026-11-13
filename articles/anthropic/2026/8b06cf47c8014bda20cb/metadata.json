@@ -21,18 +21,12 @@
   "content_hash": "9987b6271b2f2217cf59255273b8990cb9c96878ab31d90edd2d460f3a7d7a50",
   "word_count": 206,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Developers can now monitor their connectors' performance across Claude products and submit connectors to the directory in-app."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/observability-for-developers-building-connectors",
   "last_checked_at": "2026-11-13T05:09:22+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:22+00:00",
   "content_updated_at": "2026-11-13T05:09:22+00:00",
-  "path": "articles/anthropic/2026/8b06cf47c8014bda20cb"
+  "path": "articles/anthropic/2026/8b06cf47c8014bda20cb",
+  "classification_input_hash": "9aee3bd920f7ab684c8568deb0005724cf4f8541b31c783def8ba2940a3a278a"
 }

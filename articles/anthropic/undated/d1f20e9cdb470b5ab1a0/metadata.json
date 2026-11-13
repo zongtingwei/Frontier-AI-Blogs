@@ -24,12 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "collaboration"
-    ]
+    "productivity": "AI-powered grading that halves reviewing time"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pensive",
   "last_checked_at": "2026-11-13T05:12:01+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:01+00:00",
   "content_updated_at": "2026-11-13T05:12:01+00:00",
-  "path": "articles/anthropic/undated/d1f20e9cdb470b5ab1a0"
+  "path": "articles/anthropic/undated/d1f20e9cdb470b5ab1a0",
+  "classification_input_hash": "bb73d2a94c1f951267bb1367941e2ed2c8389b274de8448b5effb4f23d7a6087"
 }

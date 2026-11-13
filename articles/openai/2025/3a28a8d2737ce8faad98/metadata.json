@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "OpenAI technology also underpins multiple tools in ‘Humphrey’, Whitehall’s AI assistant that aims to speed up the civil service by relieving admin burden"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
   "last_checked_at": "2026-11-13T05:06:09+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:09+00:00",
   "content_updated_at": "2026-11-13T05:06:09+00:00",
   "path": "articles/openai/2025/3a28a8d2737ce8faad98",
-  "feed_published_at": "2025-07-21"
+  "feed_published_at": "2025-07-21",
+  "classification_input_hash": "743aed5354f917787835e919323951c69cdfcce5c76e14b7d17f93679a99ce2c"
 }

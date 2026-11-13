@@ -31,15 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "We’ve found that some of the best assistance Codex provides is through explaining pull requests",
+    "productivity": "how we use OpenAI’s Codex to accelerate documentation, translate content across mediums, and even measure how complete our docs are"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/codex-for-documentation-dagster",
   "last_checked_at": "2026-11-13T05:19:50+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:13:50+00:00",
   "path": "articles/openai/2025/fefe754b3888a34e2c85",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4e3890c0e17c78d9394e69fd09f74e71bfc737fc034b9d16b2083f3e9ea35a9d"
 }

@@ -29,20 +29,12 @@
   "content_hash": "ce571a240c9c5e4e1f7d854cc7fa7ef7540e5b6cc85fb026ff7271f397916701",
   "word_count": 446,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We train LLM alignment auditors with reinforcement learning. In our training environment, the policy investigates target models with hidden behaviors planted in their system prompt."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/training-alignment-auditors",
   "last_checked_at": "2026-11-13T05:16:23+00:00",
   "last_error": null,
@@ -52,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:06:16+00:00",
   "path": "articles/anthropic/2026/3df5208b8223e74b40d9",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dada1af3e001ea3078cc2e06d5e303779e61aec83e4f8d987b234439b627f3bf"
 }

@@ -25,9 +25,15 @@
   "language": "en-US",
   "content_hash": "1d356374bb7282432d67485ff0d6b4702019b401dafd46f86e48e9790a03e3a2",
   "word_count": 721,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Developers can now fine-tune GPT‑3 on their own data, creating a custom version tailored to their application.",
+    "productivity": "Viable is able to transform massive amounts of unstructured data into readable natural language reports, highlighting top customer complaints, compliments, requests, and questions."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/customizing-gpt-3",
   "last_checked_at": "2026-11-13T05:12:57+00:00",
   "last_error": null,
@@ -36,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:12:57+00:00",
   "content_updated_at": "2026-11-13T05:12:57+00:00",
   "path": "articles/openai/2021/e6c9dffd1960774fbf2b",
-  "feed_published_at": "2021-12-14"
+  "feed_published_at": "2021-12-14",
+  "classification_input_hash": "2d7dad1ce3bf9cf6418297702d57a70f759f2696dbe418fa9401ae59910cdccc"
 }

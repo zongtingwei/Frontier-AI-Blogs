@@ -28,7 +28,7 @@
   "word_count": 290,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/roadshow-launch",
   "last_checked_at": "2026-11-13T05:09:04+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:04+00:00",
   "content_updated_at": "2026-11-13T05:09:04+00:00",
-  "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be"
+  "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
+  "classification_input_hash": "2e8b31189a4339a0d6b7e347ac9b60d636477f642599bed30b8f4cc2822d75f8"
 }

@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "We chose Claude for its superior understanding of complex technical queries and safe handling of sensitive data. Its ability to understand and generate executable code set it apart from other LLMs.",
+    "productivity": "Reduces pull request cycles by 89%"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bito",
   "last_checked_at": "2026-11-13T05:10:39+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:39+00:00",
   "content_updated_at": "2026-11-13T05:10:39+00:00",
-  "path": "articles/anthropic/undated/add96b07db001d000e95"
+  "path": "articles/anthropic/undated/add96b07db001d000e95",
+  "classification_input_hash": "5f6c9dfbb18f731fb3411fc5a32ef01e1bcd15febd69fd826f5fdf7ca22f1cff"
 }

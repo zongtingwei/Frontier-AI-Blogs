@@ -26,21 +26,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "drug development",
-      "clinical",
-      "medicine",
-      "molecular"
-    ]
+    "llm": "The platform combines retrieval-augmented generation ([RAG](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects)) with domain expert-approved text",
+    "productivity": "even non-technical team members can prototype ideas",
+    "life-sciences": "The pinnacle of this process is the clinical study report (CSR), which summarizes drug trial results in a document that can be up to 300 pages long."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/novo-nordisk",
   "last_checked_at": "2026-11-13T05:04:18+00:00",
   "last_error": null,
@@ -48,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
   "content_updated_at": "2026-11-13T05:04:18+00:00",
-  "path": "articles/anthropic/undated/0fb8e92fcf6705afb5d7"
+  "path": "articles/anthropic/undated/0fb8e92fcf6705afb5d7",
+  "classification_input_hash": "4545f0402e642597d5f6e50d0c2faa23c4ab6979c6264e544898fe617027880e"
 }

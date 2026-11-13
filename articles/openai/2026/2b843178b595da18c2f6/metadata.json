@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "Workspace Agents can make those workflows repeatable for teams across the tools they already use, while Skills and Connectors help agents follow approved processes",
+    "productivity": "Agents can help monitor payments and exceptions, review contracts or invoices against policy, update forecasts as business conditions change"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-pwc-finance-collaboration",
   "last_checked_at": "2026-11-13T05:05:27+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:27+00:00",
   "content_updated_at": "2026-11-13T05:05:27+00:00",
   "path": "articles/openai/2026/2b843178b595da18c2f6",
-  "feed_published_at": "2026-05-04"
+  "feed_published_at": "2026-05-04",
+  "classification_input_hash": "55fc0b3d4e9859007736e0384aaa252d37c16da31a4f0709373413fe46a169f1"
 }

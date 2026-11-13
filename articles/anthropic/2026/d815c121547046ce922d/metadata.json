@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "CodeRabbit matches each model tier to task complexity to optimize for cost and latency.",
+    "productivity": "The output is a collaborative product requirements document (PRD): a plan created with full context, validated by stakeholders across the team"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
   "last_checked_at": "2026-11-13T05:12:16+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
   "content_updated_at": "2026-11-13T05:12:16+00:00",
-  "path": "articles/anthropic/2026/d815c121547046ce922d"
+  "path": "articles/anthropic/2026/d815c121547046ce922d",
+  "classification_input_hash": "05615508acfd10124c01ce14a25ce98cea1cadba7404de3907c84d15a755ee73"
 }

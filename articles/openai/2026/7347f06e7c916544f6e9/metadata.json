@@ -25,20 +25,12 @@
   "content_hash": "77f5efb5c04bf83382da4e09c896828e3285c864c7359d124dfdac83952444fc",
   "word_count": 1384,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Tax professionals use ChatGPT Enterprise to process information faster, improve work quality, and create more capacity for advisory work and client service."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hsp-gruppe",
   "last_checked_at": "2026-11-13T05:08:26+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:26+00:00",
   "content_updated_at": "2026-11-13T05:08:26+00:00",
   "path": "articles/openai/2026/7347f06e7c916544f6e9",
-  "feed_published_at": "2026-08-07"
+  "feed_published_at": "2026-08-07",
+  "classification_input_hash": "f0cbeccaf052c3ec387e0512a00c484c1efe20172564388c5dde3a460c3fa8d5"
 }

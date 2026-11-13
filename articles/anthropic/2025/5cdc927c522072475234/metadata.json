@@ -30,17 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools",
+    "productivity": "We analyzed the 500,000 total Claude interactions (split between Claude Code and Claude.ai"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/impact-software-development",
   "last_checked_at": "2026-11-13T05:07:32+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:32+00:00",
   "content_updated_at": "2026-11-13T05:07:32+00:00",
-  "path": "articles/anthropic/2025/5cdc927c522072475234"
+  "path": "articles/anthropic/2025/5cdc927c522072475234",
+  "classification_input_hash": "526d321b9b4b890755819b4df739498362bc61b7a6566094dfd77dc4b27ce7e0"
 }

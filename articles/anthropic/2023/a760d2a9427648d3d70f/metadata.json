@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "55dca44e6c7d5f137a1eac9af4ae3c1e41c58e1a2a00bf5eed4d8e2ec55c8c34",
   "word_count": 1026,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the ability to accurately describe and quantify the capabilities and risks of AI systems"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist",
   "last_checked_at": "2026-11-13T05:10:24+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:24+00:00",
   "content_updated_at": "2026-11-13T05:10:24+00:00",
-  "path": "articles/anthropic/2023/a760d2a9427648d3d70f"
+  "path": "articles/anthropic/2023/a760d2a9427648d3d70f",
+  "classification_input_hash": "be79d061f90edc5ea113771c462940968564d7e467418e0fee8ab338532d401d"
 }

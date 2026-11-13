@@ -25,19 +25,12 @@
   "content_hash": "038bfdc04169ecfc1d5497218b26fcc9279b57f16777ccb3fa4ef68a171d9429",
   "word_count": 565,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "security teams also need to distinguish malicious interference from an agent pursuing a legitimate goal in an unintended way"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cisco-cyber",
   "last_checked_at": "2026-11-13T05:05:55+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:55+00:00",
   "content_updated_at": "2026-11-13T05:05:55+00:00",
   "path": "articles/openai/2026/34e7d62615202d0de65f",
-  "feed_published_at": "2026-11-03"
+  "feed_published_at": "2026-11-03",
+  "classification_input_hash": "88dd9be4812a98c8d8cef81f65d7fb3a01a39833ecba97f0d215d6078e547184"
 }

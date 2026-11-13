@@ -35,12 +35,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "multimodal"
-    ]
+    "llm": "focusing on increasing the reliability of large-scale AI models, developing the techniques and tools to make them more interpretable, and building ways to more tightly integrate human feedback"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
   "last_checked_at": "2026-11-13T05:11:24+00:00",
   "last_error": null,
@@ -48,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:24+00:00",
   "content_updated_at": "2026-11-13T05:11:24+00:00",
-  "path": "articles/anthropic/2021/c050aa0c7cd8f1bc0da2"
+  "path": "articles/anthropic/2021/c050aa0c7cd8f1bc0da2",
+  "classification_input_hash": "f63a2454102abddbf06ac7fe1b73f3f2967cfb0232594a5673abd4a62c46b3f0"
 }

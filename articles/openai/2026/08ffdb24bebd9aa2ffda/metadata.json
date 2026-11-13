@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ]
+    "llm": "this model has now resolved more than 100 long-standing open problems across most areas of mathematics"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
   "last_checked_at": "2026-11-13T05:04:05+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:05+00:00",
   "content_updated_at": "2026-11-13T05:04:05+00:00",
   "path": "articles/openai/2026/08ffdb24bebd9aa2ffda",
-  "feed_published_at": "2026-09-21"
+  "feed_published_at": "2026-09-21",
+  "classification_input_hash": "6760cf945be80deb29b3de72a45b81d77756373f46a67d3b8d640dd7250d2f9f"
 }

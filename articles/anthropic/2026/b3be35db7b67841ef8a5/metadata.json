@@ -26,23 +26,12 @@
   "content_hash": "5d86c488436a0ec3c5cb5d0bed4386eb3b4f5804a0d61ca35c00d82984c882b5",
   "word_count": 793,
   "tags": [
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "genomics",
-      "life sciences",
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "life-sciences": "The Garvan Institute of Medical Research will use Claude to accelerate genomic discovery in two major research projects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/australia-MOU",
   "last_checked_at": "2026-11-13T05:10:53+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:53+00:00",
   "content_updated_at": "2026-11-13T05:10:53+00:00",
-  "path": "articles/anthropic/2026/b3be35db7b67841ef8a5"
+  "path": "articles/anthropic/2026/b3be35db7b67841ef8a5",
+  "classification_input_hash": "60090c84a4b4173ded29266ca34e0b4f4e832cdad6dfee2ba6e2b05c8516aca5"
 }

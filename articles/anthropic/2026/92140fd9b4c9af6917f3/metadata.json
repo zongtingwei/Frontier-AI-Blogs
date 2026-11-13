@@ -27,12 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "In our [testing](https://www.anthropic.com/engineering/advanced-tool-use), tool search tends to cut tool-definition tokens by 85%+ while maintaining high selection accuracy."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp",
   "last_checked_at": "2026-11-13T05:09:37+00:00",
   "last_error": null,
@@ -40,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:37+00:00",
   "content_updated_at": "2026-11-13T05:09:37+00:00",
-  "path": "articles/anthropic/2026/92140fd9b4c9af6917f3"
+  "path": "articles/anthropic/2026/92140fd9b4c9af6917f3",
+  "classification_input_hash": "8e33761e8c58cc56c415fbbf10af041c49a15851e40f9232c37b167de4caf603"
 }

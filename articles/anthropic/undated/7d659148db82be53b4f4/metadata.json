@@ -21,19 +21,12 @@
   "content_hash": "d49c559afc41b6a7522d17538cbe7ac09a3459a6b3386f800ee48e83e0f09619",
   "word_count": 1009,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "60-70% reduction in marking time for digital quizzes and assessments"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/dolly",
   "last_checked_at": "2026-11-13T05:08:48+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:48+00:00",
   "content_updated_at": "2026-11-13T05:08:48+00:00",
-  "path": "articles/anthropic/undated/7d659148db82be53b4f4"
+  "path": "articles/anthropic/undated/7d659148db82be53b4f4",
+  "classification_input_hash": "2be893f96f05ca8fe264ec1e51c05d316f816ac34fb7920441d9c1ce79141e7a"
 }

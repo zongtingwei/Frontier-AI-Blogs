@@ -32,17 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "Aardvark does not rely on traditional program analysis techniques like fuzzing or software composition analysis. Instead, it uses LLM-powered reasoning and tool-use to understand code behavior",
+    "productivity": "Aardvark works alongside engineers, integrating with GitHub, Codex, and existing workflows to deliver clear, actionable insights without slowing development"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-aardvark",
   "last_checked_at": "2026-11-13T05:13:51+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:13:51+00:00",
   "content_updated_at": "2026-11-13T05:13:51+00:00",
   "path": "articles/openai/2025/fed198f10f4df35b5cc4",
-  "feed_published_at": "2025-10-30"
+  "feed_published_at": "2025-10-30",
+  "classification_input_hash": "19084f603ca3e9777b6cfb9f68e1b2df3a86b9d7969686f3de20c4a2ace857c8"
 }

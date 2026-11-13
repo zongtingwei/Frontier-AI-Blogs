@@ -27,7 +27,7 @@
   "word_count": 240,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-sparse-neural-networks-through-l0-regularization",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/openai/2017/6427559453119304b5e3",
-  "feed_published_at": "2017-12-04"
+  "feed_published_at": "2017-12-04",
+  "classification_input_hash": "8c45e1ca655ed8741fd60a5640bbcf05bdb228b04155d05ebc9c93f78248804e"
 }

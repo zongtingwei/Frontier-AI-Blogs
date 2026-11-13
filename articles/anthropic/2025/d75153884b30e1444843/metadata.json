@@ -27,19 +27,9 @@
   "language": "en",
   "content_hash": "0af82ff1032ccbc3aad1680eec3008e7e68e574f27d70bd419abf2b2348b0b16",
   "word_count": 845,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/build-ai-in-america",
   "last_checked_at": "2026-11-13T05:12:15+00:00",
   "last_error": null,
@@ -47,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:15+00:00",
   "content_updated_at": "2026-11-13T05:12:15+00:00",
-  "path": "articles/anthropic/2025/d75153884b30e1444843"
+  "path": "articles/anthropic/2025/d75153884b30e1444843",
+  "classification_input_hash": "32b098c11a3ab4553b414aa054bbe8c88080f70745eaee4ab047c3d4e6b621d1"
 }

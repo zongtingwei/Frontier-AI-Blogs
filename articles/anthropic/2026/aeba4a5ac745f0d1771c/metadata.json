@@ -29,20 +29,12 @@
   "content_hash": "cf14961f0cf3fc78b73480ab23506053b26bd0bfbca3a041ba12790b714055ee",
   "word_count": 3481,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Auto mode uses two layers of defense: one for what Claude reads, one for what Claude does."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-auto-mode",
   "last_checked_at": "2026-11-13T05:10:40+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
   "content_updated_at": "2026-11-13T05:10:40+00:00",
-  "path": "articles/anthropic/2026/aeba4a5ac745f0d1771c"
+  "path": "articles/anthropic/2026/aeba4a5ac745f0d1771c",
+  "classification_input_hash": "0b6176beed8398db6b09fc70221e7265c609d3eb8dcc57ed36d3fe598fad6a71"
 }

@@ -25,18 +25,12 @@
   "content_hash": "e27db06e2b252f3d2b6a7b6a446afa7a51e0d1b435972e8795655a577e8bc1e5",
   "word_count": 924,
   "tags": [
-    "llm",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Weekly sessions will cover product design, engineering, automated testing, evaluation, responsible AI, privacy and security, cost management, growth, and fundraising."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
   "last_checked_at": "2026-11-13T05:11:50+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:11:50+00:00",
   "content_updated_at": "2026-11-13T05:11:50+00:00",
   "path": "articles/openai/2026/cb1db0d5c74b6e9eeb89",
-  "feed_published_at": "2026-08-28"
+  "feed_published_at": "2026-08-28",
+  "classification_input_hash": "3e4dd218286abb8e1dcf6418314acae98da65c2e6e5e64748dc5b3511d26e647"
 }

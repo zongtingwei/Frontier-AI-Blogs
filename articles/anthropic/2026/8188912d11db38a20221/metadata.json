@@ -21,21 +21,12 @@
   "content_hash": "9a04002be522b333d822e7c2e921b26306d30f837e1b10dc78f6fd014d866a34",
   "word_count": 1176,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Admins authorize a connector once, users inherit access through the IdP groups and roles they already have, and the connector is there the first time someone opens Claude."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/enterprise-managed-auth",
   "last_checked_at": "2026-11-13T05:08:59+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:59+00:00",
   "content_updated_at": "2026-11-13T05:08:59+00:00",
-  "path": "articles/anthropic/2026/8188912d11db38a20221"
+  "path": "articles/anthropic/2026/8188912d11db38a20221",
+  "classification_input_hash": "56c7ed04cb4dabd93be2b901898e3a767e25327878488f465bd0ea103331bcca"
 }

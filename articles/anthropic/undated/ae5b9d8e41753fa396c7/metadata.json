@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "excel",
-      "workflow",
-      "coding"
-    ]
+    "llm": "The sub-agent architecture lets us define agents in plain language.",
+    "productivity": "All of our engineers are on Claude Code. But it goes well beyond engineering."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pendo-qa",
   "last_checked_at": "2026-11-13T05:10:40+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
   "content_updated_at": "2026-11-13T05:10:40+00:00",
-  "path": "articles/anthropic/undated/ae5b9d8e41753fa396c7"
+  "path": "articles/anthropic/undated/ae5b9d8e41753fa396c7",
+  "classification_input_hash": "ea1e49efb040eda76211ec22b151146649cac565665944df2db30048ec858107"
 }

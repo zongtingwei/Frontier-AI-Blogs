@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "o4-mini and o3: use reasoning-heavy capabilities to power tasks like multi-line bugs and code refactors or architecture issues across files",
+    "productivity": "25-50% faster pull request cycles"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/coderabbit",
   "last_checked_at": "2026-11-13T05:04:37+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:37+00:00",
   "content_updated_at": "2026-11-13T05:04:37+00:00",
   "path": "articles/openai/2025/175f05b6e283a13cdb74",
-  "feed_published_at": "2025-05-22"
+  "feed_published_at": "2025-05-22",
+  "classification_input_hash": "2f080a5f33b3398e5d93b5535b1e6da542eade266beb8c27d71bbd441c57758f"
 }

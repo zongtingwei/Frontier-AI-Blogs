@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "simple triage runs on lighter tiers, while a hundred-page claim gets routed to a frontier model",
+    "productivity": "Document intelligence reads and structures what comes in: a document lands, and Claude classifies its type in under a second."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/dxc",
   "last_checked_at": "2026-11-13T05:08:50+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:50+00:00",
   "content_updated_at": "2026-11-13T05:08:50+00:00",
-  "path": "articles/anthropic/undated/7e3bc4021aef0b668771"
+  "path": "articles/anthropic/undated/7e3bc4021aef0b668771",
+  "classification_input_hash": "c10f47a050a989531439b9b6a28a9da5c266630116c301c47e552f09b9cd99a7"
 }

@@ -22,21 +22,12 @@
   "content_hash": "3751f2252c6a0e06ca8aa2cae24b3a75cdcd0828c4b07313b9861598996453a9",
   "word_count": 11940,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "pretraining",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "we investigate the mechanisms that enable Claude 3.5 Haiku to perform a natural perceptual task"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
   "last_checked_at": "2026-11-13T05:08:31+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:08:31+00:00",
   "content_updated_at": "2026-11-13T05:08:31+00:00",
   "path": "articles/anthropic/undated/736f483632754f879776",
-  "feed_updated_at": "2025-10-21T00:00:00+00:00"
+  "feed_updated_at": "2025-10-21T00:00:00+00:00",
+  "classification_input_hash": "fd41a3b297fa4281a9796a90305c4bc67c1794fd5215395219a561ed76d8cea1"
 }

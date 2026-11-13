@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Multiple application-specific integrations overwhelm context windows, open source connectors don’t meet security requirements",
+    "productivity": "deal preparation time dropped from 3-4 hours to 45 minutes for comprehensive customer syntheses including analysis, strategy, dashboards, and demo videos"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/workato",
   "last_checked_at": "2026-11-13T05:11:20+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:20+00:00",
   "content_updated_at": "2026-11-13T05:11:20+00:00",
-  "path": "articles/anthropic/undated/bebdc907b9335ae668a0"
+  "path": "articles/anthropic/undated/bebdc907b9335ae668a0",
+  "classification_input_hash": "38b862a3e7275585534768f60d040b21d8cbb8c38b9c418ecbe08f2991a33db3"
 }

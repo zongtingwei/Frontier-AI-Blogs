@@ -26,19 +26,12 @@
   "content_hash": "a1f9a7b9200322dbc51dcc0237f279d1f21b25b85c731c34335bca60c1400220",
   "word_count": 1379,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "benchmark"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We’ve analyzed how ChatGPT responds to users based on their name"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
   "last_checked_at": "2026-11-13T05:05:56+00:00",
   "last_error": null,
@@ -47,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:05:56+00:00",
   "content_updated_at": "2026-11-13T05:05:56+00:00",
   "path": "articles/openai/2024/35471ebc68944b7ee0c6",
-  "feed_published_at": "2024-10-15"
+  "feed_published_at": "2024-10-15",
+  "classification_input_hash": "69d0f74e0ede6af905f27541259ee2c0734a51e313dee12b5a4b474ac5e62b5b"
 }

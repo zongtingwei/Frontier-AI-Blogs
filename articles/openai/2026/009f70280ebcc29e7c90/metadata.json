@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "knowledge work",
-      "collaboration"
-    ]
+    "llm": "Its technology provides secure, persistent environments where agents can access the tools, systems, and context they need to make progress over time",
+    "productivity": "More than 5 million people use Codex each week to research, analyze, build, and automate their work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-to-acquire-ona",
   "last_checked_at": "2026-11-13T05:03:27+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:03:27+00:00",
   "content_updated_at": "2026-11-13T05:03:27+00:00",
   "path": "articles/openai/2026/009f70280ebcc29e7c90",
-  "feed_published_at": "2026-06-11"
+  "feed_published_at": "2026-06-11",
+  "classification_input_hash": "603e0a9cbbcfe608e3ef88dcb86efa10743289a39f0b0556b5dba49c662dccab"
 }

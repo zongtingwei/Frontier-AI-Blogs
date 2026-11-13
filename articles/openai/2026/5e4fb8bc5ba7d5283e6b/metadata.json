@@ -30,12 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "advanced tasks like data analysis, Connectors, and Codex"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
   "last_checked_at": "2026-11-13T05:07:37+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:37+00:00",
   "content_updated_at": "2026-11-13T05:07:37+00:00",
   "path": "articles/openai/2026/5e4fb8bc5ba7d5283e6b",
-  "feed_published_at": "2026-01-21"
+  "feed_published_at": "2026-01-21",
+  "classification_input_hash": "8e2722b28cb5f13fe2e8dfc50c001e5930d997f999dc44acaed8db424502f0cc"
 }

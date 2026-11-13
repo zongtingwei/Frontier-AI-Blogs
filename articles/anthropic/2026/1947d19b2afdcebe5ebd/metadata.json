@@ -23,19 +23,12 @@
   "content_hash": "418b5bcf5a430f2e75d38a4342f0192f3251f72bee2b1673f1fa88d872ccec71",
   "word_count": 479,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-plugins",
   "last_checked_at": "2026-11-13T05:04:42+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:42+00:00",
   "content_updated_at": "2026-11-13T05:04:42+00:00",
-  "path": "articles/anthropic/2026/1947d19b2afdcebe5ebd"
+  "path": "articles/anthropic/2026/1947d19b2afdcebe5ebd",
+  "classification_input_hash": "32c02a6ace970bc33a9e125d9cd2dc24743c570b9d565c009e24bd63f68868ad"
 }

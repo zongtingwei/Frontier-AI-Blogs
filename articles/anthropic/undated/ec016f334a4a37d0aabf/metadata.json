@@ -22,24 +22,13 @@
   "word_count": 1199,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "The team integrated all three Claude models (Haiku, Sonnet, and Opus), selecting the right one for each task based on complexity and latency requirements.",
+    "productivity": "90% of post-call administrative work automated with near-human accuracy"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/attention",
   "last_checked_at": "2026-11-13T05:13:08+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:08+00:00",
   "content_updated_at": "2026-11-13T05:13:08+00:00",
-  "path": "articles/anthropic/undated/ec016f334a4a37d0aabf"
+  "path": "articles/anthropic/undated/ec016f334a4a37d0aabf",
+  "classification_input_hash": "0d7203a80d23e76645a9b3e1011158eab616f736a0bdce646fbae8555b674f11"
 }

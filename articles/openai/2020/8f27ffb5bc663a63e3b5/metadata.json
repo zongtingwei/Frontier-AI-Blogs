@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning"
-    ]
+    "llm": "we train GPT‑3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-models-are-few-shot-learners",
   "last_checked_at": "2026-11-13T05:09:31+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:31+00:00",
   "content_updated_at": "2026-11-13T05:09:31+00:00",
   "path": "articles/openai/2020/8f27ffb5bc663a63e3b5",
-  "feed_published_at": "2020-05-28"
+  "feed_published_at": "2020-05-28",
+  "classification_input_hash": "71460f1687eb430b61a1255b55c1623e569f87382937341998d202dbebf3b086"
 }

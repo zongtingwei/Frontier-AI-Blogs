@@ -27,17 +27,9 @@
   "language": "en-US",
   "content_hash": "86a34a0fe61b60129e73fc0f8488a8364fd44a3e5fe6d7155aab61be16a51790",
   "word_count": 647,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/procgen-minerl-competitions",
   "last_checked_at": "2026-11-13T05:06:20+00:00",
   "last_error": null,
@@ -46,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:06:20+00:00",
   "content_updated_at": "2026-11-13T05:06:20+00:00",
   "path": "articles/openai/2020/3f1dba1af6d2533548b5",
-  "feed_published_at": "2020-06-20"
+  "feed_published_at": "2020-06-20",
+  "classification_input_hash": "f517f808957bf90c9c31f07d4507741781ecff3f9bd55339920bdd1ccf68801c"
 }

@@ -26,11 +26,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "presentation"
-    ]
+    "productivity": "students learn the latest AI tools, start projects, and share what they create along the way"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/student-collective",
   "last_checked_at": "2026-11-13T05:07:37+00:00",
   "last_error": null,
@@ -39,5 +37,6 @@
   "first_archived_at": "2026-11-13T05:07:37+00:00",
   "content_updated_at": "2026-11-13T05:07:37+00:00",
   "path": "articles/openai/2026/5d49356f591b1f7d8cdd",
-  "feed_published_at": "2026-05-11"
+  "feed_published_at": "2026-05-11",
+  "classification_input_hash": "0feaaaecf71546e9a5131650b24dd0d3a7d369c60e0e05fe5aab7f94d31dedf4"
 }

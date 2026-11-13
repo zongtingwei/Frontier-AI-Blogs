@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "With the stop hook, the team can keep an agent running across a long workflow, pass feedback back in, and change the agent’s trajectory mid-run.",
+    "productivity": "design system agent that lets PMs and designers generate production-ready, on-brand prototypes without writing code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bolt",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
-  "path": "articles/anthropic/undated/63d5b4aa76197c11f7c7"
+  "path": "articles/anthropic/undated/63d5b4aa76197c11f7c7",
+  "classification_input_hash": "78a56f0a83df9ea72c731bcc7e80678af981bdac6e6a7ac1c4729e645ab4d0f4"
 }

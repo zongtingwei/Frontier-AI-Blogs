@@ -38,15 +38,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent"
-    ],
-    "life-sciences": [
-      "wet-lab"
-    ]
+    "llm": "we are developing methodologies to empirically evaluate these types of risks",
+    "life-sciences": "the risk that a large language model (LLM) could aid someone in creating a biological threat"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
   "last_checked_at": "2026-11-13T05:07:56+00:00",
   "last_error": null,
@@ -55,5 +50,6 @@
   "first_archived_at": "2026-11-13T05:07:56+00:00",
   "content_updated_at": "2026-11-13T05:07:56+00:00",
   "path": "articles/openai/2024/65ffab8a128a67b3a12f",
-  "feed_published_at": "2024-01-31"
+  "feed_published_at": "2024-01-31",
+  "classification_input_hash": "67898da4af1bfbcca97bfc5a98d447a801106b5f327d1079730ca2343042081e"
 }

@@ -23,14 +23,14 @@
   "content_hash": "8773d1ec311a2e2f93ceb4bddd9973d5254556217fe9759bdd05518d6d500844",
   "word_count": 677,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "leveraged Claude’s financial “recipes” API framework for rapid deployment",
+    "productivity": "automate complex accounting tasks, enhance data analysis through chat-based queries, streamline bank reconciliation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/campfire",
   "last_checked_at": "2026-11-13T05:03:55+00:00",
   "last_error": null,
@@ -38,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:55+00:00",
   "content_updated_at": "2026-11-13T05:03:55+00:00",
-  "path": "articles/anthropic/undated/06296c12eb4e8785ba15"
+  "path": "articles/anthropic/undated/06296c12eb4e8785ba15",
+  "classification_input_hash": "7b15ece07bb216868c9b29134b6355b2df118b70f1766e60cedc9ad4e621b8f8"
 }

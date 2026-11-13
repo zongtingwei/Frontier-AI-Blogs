@@ -27,21 +27,12 @@
   "content_hash": "161d8b4e724cdb6ad6227fe899e165d70e6628beeb6f2176376fde9b0d303a37",
   "word_count": 11335,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "post-training",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "we have significantly updated our safety training using methods discussed in this post as well as a number of more prosaic improvements to our training data, RL environments and training rewards"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/teaching-claude-why",
   "last_checked_at": "2026-11-13T05:16:32+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:09:25+00:00",
   "path": "articles/anthropic/2026/8c9814261eb64ba22842",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "991646467788b85249d69e9194a581ab4a6d7fafe8aa403ffb4cd5daa120c58d"
 }

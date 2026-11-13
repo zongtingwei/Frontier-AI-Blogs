@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "individual coordinates in the residual stream should have no special significance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
   "last_checked_at": "2026-11-13T05:06:30+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:30+00:00",
   "content_updated_at": "2026-11-13T05:06:30+00:00",
-  "path": "articles/anthropic/2023/437bd0f997e53e3f8d49"
+  "path": "articles/anthropic/2023/437bd0f997e53e3f8d49",
+  "classification_input_hash": "a333fefda25777c638849a167bcf236065a1911bf2040723f38c7e6a3b3b5ce7"
 }

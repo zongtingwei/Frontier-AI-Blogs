@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "The API caches the longest prefix of a prompt that has been previously computed, starting at 1,024 tokens and increasing in 128-token increments.",
+    "productivity": "allowing developers to reduce costs and latency. By reusing recently seen input tokens, developers can get a 50% discount and faster prompt processing times."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/api-prompt-caching",
   "last_checked_at": "2026-11-13T05:13:10+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:10+00:00",
   "content_updated_at": "2026-11-13T05:13:10+00:00",
   "path": "articles/openai/2024/ec05e05a8071c87a9f4f",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "55471bfa5eaff84605e89e588ba869e156f615d5b879ffa52030009f9e4a73ee"
 }

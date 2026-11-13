@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "We study whether language models can evaluate the validity of their own claims and predict which questions they will be able to answer correctly."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/language-models-mostly-know-what-they-know",
   "last_checked_at": "2026-11-13T05:07:58+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:58+00:00",
   "content_updated_at": "2026-11-13T05:07:58+00:00",
-  "path": "articles/anthropic/2022/670397a4d6a661381461"
+  "path": "articles/anthropic/2022/670397a4d6a661381461",
+  "classification_input_hash": "ad1da1087ca30af8eb1beb65413bdfa37e28310db2ae83e6d69b983fac8b589b"
 }

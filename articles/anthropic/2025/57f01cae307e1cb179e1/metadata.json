@@ -33,20 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Opus 4.5 is state-of-the-art on tests of real-world software engineering",
+    "productivity": "Plan Mode now builds more precise plans and executes more thoroughly—Claude asks clarifying questions upfront, then builds a user-editable plan.md file"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
   "last_checked_at": "2026-11-13T05:07:20+00:00",
   "last_error": null,
@@ -54,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:20+00:00",
   "content_updated_at": "2026-11-13T05:07:20+00:00",
-  "path": "articles/anthropic/2025/57f01cae307e1cb179e1"
+  "path": "articles/anthropic/2025/57f01cae307e1cb179e1",
+  "classification_input_hash": "52d3df739d3b62ca1e3e50e3982c5e880e92f1f0aa23f3dd12f16fbf3991cb47"
 }

@@ -28,12 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining"
-    ]
+    "llm": "training it to use paraphrased versions of the scratchpads does not degrade performance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/distill-paraphrases",
   "last_checked_at": "2026-11-13T05:16:26+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "content_updated_at": "2026-11-13T05:07:28+00:00",
   "path": "articles/anthropic/undated/5b887db0974bdb3b63df",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dfd6f3e0093bc3e972661836f1d4228a84f2c8ac36c6454e2531273de899cb70"
 }

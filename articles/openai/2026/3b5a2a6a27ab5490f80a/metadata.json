@@ -30,21 +30,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "Anima uses in-context learning to adapt model decisions to each practice. This approach requires models that can follow instructions consistently.",
+    "productivity": "Documents helps teams process incoming clinical information. Scribe drafts notes and follow-up communications for clinicians to review.",
+    "life-sciences": "A multi-stage pipeline then matches each document to the correct patient, identifies the appropriate clinical codes, and suggests the next action for clinic staff to review."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/anima",
   "last_checked_at": "2026-11-13T05:06:11+00:00",
   "last_error": null,
@@ -53,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:06:11+00:00",
   "content_updated_at": "2026-11-13T05:06:11+00:00",
   "path": "articles/openai/2026/3b5a2a6a27ab5490f80a",
-  "feed_published_at": "2026-10-23"
+  "feed_published_at": "2026-10-23",
+  "classification_input_hash": "9da1ff277b34b93da684ce4a8e848617ca089158c6fde150c22dba308964932e"
 }

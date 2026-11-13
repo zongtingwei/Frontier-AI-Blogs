@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "interpretability",
-      "context"
-    ]
+    "llm": "we use them to find 16 million features in GPT‑4"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/extracting-concepts-from-gpt-4",
   "last_checked_at": "2026-11-13T05:12:12+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:12+00:00",
   "content_updated_at": "2026-11-13T05:12:12+00:00",
   "path": "articles/openai/2024/d58703e87ddb8978e609",
-  "feed_published_at": "2024-06-06"
+  "feed_published_at": "2024-06-06",
+  "classification_input_hash": "5f8192e8d675ec046481d16715b01029c5027ef9b671dc967be04d566d71b983"
 }

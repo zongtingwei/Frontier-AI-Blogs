@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Accenture will use OpenAI’s AgentKit to help clients rapidly design, test and deploy custom AI agents that automate workflows, augment decision-making and accelerate reinvention."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accenture-partnership",
   "last_checked_at": "2026-11-13T05:04:33+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:33+00:00",
   "content_updated_at": "2026-11-13T05:04:33+00:00",
   "path": "articles/openai/2025/15fd84c7f858b563ac1c",
-  "feed_published_at": "2025-12-01"
+  "feed_published_at": "2025-12-01",
+  "classification_input_hash": "20d2475bcbb206aa44652a6344a7965c57426003a84267a05593a01585c8decd"
 }

@@ -21,23 +21,12 @@
   "content_hash": "6249a11e14a30af3c1e2eb676873da506bda982b4f340d73f5a0a983ed733248",
   "word_count": 656,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting"
-    ]
+    "productivity": "Claude handles the entire process of translating documentation, analyzing claims, and recommending decisions on complex cases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/n26",
   "last_checked_at": "2026-11-13T05:07:26+00:00",
   "last_error": null,
@@ -45,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:26+00:00",
   "content_updated_at": "2026-11-13T05:07:26+00:00",
-  "path": "articles/anthropic/undated/5a339299b1547a4e62b9"
+  "path": "articles/anthropic/undated/5a339299b1547a4e62b9",
+  "classification_input_hash": "06e787f476e4ced04b4e74137028d877dbbdaa7e745fa841241b877a05b267ea"
 }

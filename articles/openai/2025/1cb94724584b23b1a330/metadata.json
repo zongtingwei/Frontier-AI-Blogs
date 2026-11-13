@@ -31,25 +31,13 @@
   "word_count": 4371,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "protein"
-    ]
+    "llm": "GPT‑4.1 scores 54.6% on SWE-bench Verified, improving by 21.4%abs over GPT‑4o",
+    "productivity": "This reflects improvements in model ability to explore a code repository, finish a task, and produce code that both runs and passes tests."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4-1",
   "last_checked_at": "2026-11-13T05:04:53+00:00",
   "last_error": null,
@@ -58,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:04:53+00:00",
   "content_updated_at": "2026-11-13T05:04:53+00:00",
   "path": "articles/openai/2025/1cb94724584b23b1a330",
-  "feed_published_at": "2025-04-14"
+  "feed_published_at": "2025-04-14",
+  "classification_input_hash": "70254f2a387ee67e5b46a521c5c5e773b86dd5714df2b9dc8d204e7fa1bce05b"
 }

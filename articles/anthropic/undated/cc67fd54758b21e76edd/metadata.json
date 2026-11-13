@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
+    "productivity": "65% reduction in time spent on manual writing tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/armanino",
   "last_checked_at": "2026-11-13T05:11:50+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:50+00:00",
   "content_updated_at": "2026-11-13T05:11:50+00:00",
-  "path": "articles/anthropic/undated/cc67fd54758b21e76edd"
+  "path": "articles/anthropic/undated/cc67fd54758b21e76edd",
+  "classification_input_hash": "3cd645d1bfe96de05da3d118d2b10a88d2e3b5a9b144f992e83a9b838be19a5d"
 }

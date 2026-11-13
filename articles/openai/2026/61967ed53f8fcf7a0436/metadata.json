@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "supporting areas like early-stage product creation to demand planning, inventory optimization, and consumer engagement"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/pvh-future-of-fashion",
   "last_checked_at": "2026-11-13T05:07:45+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:45+00:00",
   "content_updated_at": "2026-11-13T05:07:45+00:00",
   "path": "articles/openai/2026/61967ed53f8fcf7a0436",
-  "feed_published_at": "2026-01-27"
+  "feed_published_at": "2026-01-27",
+  "classification_input_hash": "9d97f5b962b2a56cdd137e66bb46dc99b91132bdfc95f434f8ae6ae0ff575227"
 }

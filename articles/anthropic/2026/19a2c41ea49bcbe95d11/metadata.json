@@ -31,15 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "First, during prefill, the model reads your request and context: the system prompt, your `CLAUDE.md`, your message, and everything that's been added to the conversation since",
+    "productivity": "- **Run `/clear` between tasks.** This prevents prior irrelevant context from being sent back to the model, which can reduce token usage."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
   "last_checked_at": "2026-11-13T05:04:43+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:43+00:00",
   "content_updated_at": "2026-11-13T05:04:43+00:00",
-  "path": "articles/anthropic/2026/19a2c41ea49bcbe95d11"
+  "path": "articles/anthropic/2026/19a2c41ea49bcbe95d11",
+  "classification_input_hash": "705d81ec5c919dee36d6d0ffe3c79dcc2f9d067226bbbfe277ed4160e369012a"
 }

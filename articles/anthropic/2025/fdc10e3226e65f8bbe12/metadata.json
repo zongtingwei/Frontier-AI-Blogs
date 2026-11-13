@@ -35,21 +35,12 @@
   "content_hash": "7c0fa738837cb85f6f7c356c62b77b155a587af76c58aabb793cd24f3dfa7f83",
   "word_count": 2943,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "interpretability",
-      "alignment"
-    ],
-    "life-sciences": [
-      "genomics"
-    ]
+    "llm": "we look inside Claude 3.5 Haiku, performing deep studies of simple tasks representative of ten crucial model behaviors"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
   "last_checked_at": "2026-11-13T05:13:47+00:00",
   "last_error": null,
@@ -57,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:47+00:00",
   "content_updated_at": "2026-11-13T05:13:47+00:00",
-  "path": "articles/anthropic/2025/fdc10e3226e65f8bbe12"
+  "path": "articles/anthropic/2025/fdc10e3226e65f8bbe12",
+  "classification_input_hash": "1dff843669818f80f62022c9861b8b8e255d9809e5c848d90dcf460e859a7547"
 }

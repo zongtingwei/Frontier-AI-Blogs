@@ -27,13 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ]
+    "llm": "“sandbagging” is a live phenomenon that can be noticed, explored, and investigated with the models of today"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/wont-vs-cant",
   "last_checked_at": "2026-11-13T05:16:29+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:08:35+00:00",
   "path": "articles/anthropic/undated/77472f60bf698d3615c7",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4d458f6d701bd79f3d03df8e78ef2ecfc8044ee21a90d49d482134035571ddc2"
 }

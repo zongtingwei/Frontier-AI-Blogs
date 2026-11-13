@@ -25,18 +25,12 @@
   "content_hash": "e6ff6b1cc2a363279e52850786a0c7e61ec64f07864515f199e378fb40843db9",
   "word_count": 561,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Track usage and credit trends over time"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-enterprise-spend-controls",
   "last_checked_at": "2026-11-13T05:06:33+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:33+00:00",
   "content_updated_at": "2026-11-13T05:06:33+00:00",
   "path": "articles/openai/2026/450d5ccfb1602dc277cd",
-  "feed_published_at": "2026-06-18"
+  "feed_published_at": "2026-06-18",
+  "classification_input_hash": "4c8f357d04b7c4f98a88bc4642cf9ddd4499a16a786547edf5150f323522d1bc"
 }

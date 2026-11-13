@@ -28,19 +28,12 @@
   "content_hash": "8f1c95e96abd87c36e96af18702fb93a62888c29db21f9d9d361c0ad5f4234a1",
   "word_count": 3144,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "llm": "After reviewing 141,006 evaluation runs where Claude could have obtained internet access, we identified three incidents in which a model accessed the internet from within or while interacting with the evaluation environment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
   "last_checked_at": "2026-11-13T05:09:24+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:24+00:00",
   "content_updated_at": "2026-11-13T05:09:24+00:00",
-  "path": "articles/anthropic/2026/8b96329aed14643e23bf"
+  "path": "articles/anthropic/2026/8b96329aed14643e23bf",
+  "classification_input_hash": "86284a1bc4cc9172907c119a0c135d25bcd442e2239f9bb87b145ff63bcbceae"
 }

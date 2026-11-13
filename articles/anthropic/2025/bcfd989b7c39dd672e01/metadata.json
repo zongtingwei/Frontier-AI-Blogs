@@ -21,18 +21,12 @@
   "content_hash": "406a0a38d827b0eeeb5dbc855cbde331c5df976408b5827d85126e95b6d068fe",
   "word_count": 362,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "you can now tag Claude in Slack to automatically spin up a Claude Code session using the surrounding context"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-and-slack",
   "last_checked_at": "2026-11-13T05:11:17+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:17+00:00",
   "content_updated_at": "2026-11-13T05:11:17+00:00",
-  "path": "articles/anthropic/2025/bcfd989b7c39dd672e01"
+  "path": "articles/anthropic/2025/bcfd989b7c39dd672e01",
+  "classification_input_hash": "76338a28123c8c34f8e66d1abe5fee02689f9cb260312fae4accfbf94b419e0f"
 }

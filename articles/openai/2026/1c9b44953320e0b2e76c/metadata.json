@@ -32,29 +32,20 @@
   "word_count": 1236,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "protein",
-      "life sciences"
-    ]
+    "llm": "GPT‑Rosalind, our frontier reasoning model built for life sciences research",
+    "life-sciences": "epidemiological modeling, early detection, screening, preparedness, non-pharmaceutical interventions (NPIs) and other public-health-relevant capabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
   "last_checked_at": "2026-11-13T05:15:06+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:06+00:00",
-  "content_updated_at": "2026-11-13T05:15:06+00:00"
+  "content_updated_at": "2026-11-13T05:15:06+00:00",
+  "classification_input_hash": "c8a41539e67c183a7f9149ee76212ab8b4d67d2d1d400169c37f405aaa25fd7a"
 }

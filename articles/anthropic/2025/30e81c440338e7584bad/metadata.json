@@ -29,21 +29,12 @@
   "content_hash": "b8b49501c6a3cc41ef73686b9eaa679cbdb6306db133eaab217841cdbe778f4d",
   "word_count": 363,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "generate *attribution graphs*, which (partially) reveal the steps a model took internally to decide on a particular output"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/open-source-circuit-tracing",
   "last_checked_at": "2026-11-13T05:05:41+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:41+00:00",
   "content_updated_at": "2026-11-13T05:05:41+00:00",
-  "path": "articles/anthropic/2025/30e81c440338e7584bad"
+  "path": "articles/anthropic/2025/30e81c440338e7584bad",
+  "classification_input_hash": "f2a32ee253a819da9fdf856397ff0aff017b274e9c7d04287cd11840c246537a"
 }

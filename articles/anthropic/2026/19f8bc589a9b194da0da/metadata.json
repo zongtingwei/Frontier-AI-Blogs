@@ -22,14 +22,14 @@
   "content_hash": "e0950d6dc14dc06cd1c499b94ca8edc7b9a20582f8c51e28f0777a0dcfa917cb",
   "word_count": 666,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Interactive connectors run on MCP Apps, the open extension to the Model Context Protocol (opens in new tab) that lets an MCP server bring its own interface into AI applications.",
+    "productivity": "Open a Confluence page beside your chat, ask Claude to write and edit, and review its changes live on the page."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
   "last_checked_at": "2026-11-13T05:04:43+00:00",
   "last_error": null,
@@ -37,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:43+00:00",
   "content_updated_at": "2026-11-13T05:04:43+00:00",
-  "path": "articles/anthropic/2026/19f8bc589a9b194da0da"
+  "path": "articles/anthropic/2026/19f8bc589a9b194da0da",
+  "classification_input_hash": "1d38f096ae3d6a43c7d83c808045ca7abb50c16d7ce7c63ce75aa35a268d5beb"
 }

@@ -28,31 +28,16 @@
   "page_published_at": "2024-11-15",
   "content_hash": "d86955329d0aa04740ea60ae6c5d2fc61947e84cf42d657dd456dd24dc24e441",
   "word_count": 1146,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-en-france",
   "last_checked_at": "2026-11-13T05:16:14+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:14+00:00",
-  "content_updated_at": "2026-11-13T05:16:14+00:00"
+  "content_updated_at": "2026-11-13T05:16:14+00:00",
+  "classification_input_hash": "4adfbec237d761bee86ea1c55541cb48cea639bc743302df7a64dd7cf865cb28"
 }

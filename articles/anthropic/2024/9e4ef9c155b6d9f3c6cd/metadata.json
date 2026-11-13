@@ -33,16 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "coding"
-    ]
+    "llm": "Claude 3.5 Sonnet is the first frontier AI model to offer computer use in public beta.",
+    "productivity": "The updated Claude 3.5 Sonnet shows wide-ranging improvements on industry benchmarks, with particularly strong gains in agentic coding and tool use tasks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
   "last_checked_at": "2026-11-13T05:10:05+00:00",
   "last_error": null,
@@ -50,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:05+00:00",
   "content_updated_at": "2026-11-13T05:10:05+00:00",
-  "path": "articles/anthropic/2024/9e4ef9c155b6d9f3c6cd"
+  "path": "articles/anthropic/2024/9e4ef9c155b6d9f3c6cd",
+  "classification_input_hash": "7d324e33e8f107b1b8b8b0a3d8d1d609a1dc5dd521f95f791c3da37229de3bf6"
 }

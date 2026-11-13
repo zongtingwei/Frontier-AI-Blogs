@@ -26,23 +26,12 @@
   "content_hash": "e678a1baca52ef9ca022b05bf8779221b85d2506406d5deef7944444b2a972bb",
   "word_count": 1027,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "The offering puts Claude Code, which now holds over half\\* of the AI coding market, at the center of the enterprise software development lifecycle"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-accenture-partnership",
   "last_checked_at": "2026-11-13T05:12:10+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:10+00:00",
   "content_updated_at": "2026-11-13T05:12:10+00:00",
-  "path": "articles/anthropic/2025/d5a641533b4cdebe2d4d"
+  "path": "articles/anthropic/2025/d5a641533b4cdebe2d4d",
+  "classification_input_hash": "8e4aa2fd229d4274a59be144dc6ca6995c542c4248cadb6f142575b90bfbc639"
 }

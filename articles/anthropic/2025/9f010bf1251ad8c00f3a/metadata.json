@@ -29,15 +29,12 @@
   "content_hash": "0fb5d619edbbdef6c329ec01e11a58ad9864768731ca84b3d01fb7e32cc18af6",
   "word_count": 903,
   "tags": [
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "drug discovery",
-      "healthcare"
-    ]
+    "llm": "Require covered frontier model developers to have a Secure Development Framework that lays out how they will assess and mitigate unreasonable risk in a model"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
   "last_checked_at": "2026-11-13T05:10:06+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:06+00:00",
   "content_updated_at": "2026-11-13T05:10:06+00:00",
-  "path": "articles/anthropic/2025/9f010bf1251ad8c00f3a"
+  "path": "articles/anthropic/2025/9f010bf1251ad8c00f3a",
+  "classification_input_hash": "739e661139be9bbd931fed61e59459c2f46827ea1b198519e37fa3541c0ddd90"
 }

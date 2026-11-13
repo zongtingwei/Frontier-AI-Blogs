@@ -30,31 +30,19 @@
   "content_hash": "c67a9bcf4e5107a92ef4ea8c5b724bb0ae1d6f26ea0b68f55da95b55ddb44d59",
   "word_count": 1445,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "GPT‑Realtime‑2 is built for live voice interactions where the model keeps the conversation moving while it reasons through a request, calls tools, handles corrections or interruptions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
   "last_checked_at": "2026-11-13T05:17:42+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:42+00:00",
-  "content_updated_at": "2026-11-13T05:17:42+00:00"
+  "content_updated_at": "2026-11-13T05:17:42+00:00",
+  "classification_input_hash": "c73b95d03c04f976f9da9524c4dd122e5c3ed919af651373b9613978f9d3dcd5"
 }

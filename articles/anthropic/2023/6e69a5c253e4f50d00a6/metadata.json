@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ]
+    "llm": "Our present research aims to create a foundation for mechanistic interpretability research. In particular, we're focused on trying to resolve the challenge of superposition."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/interpretability-dreams",
   "last_checked_at": "2026-11-13T05:08:17+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:17+00:00",
   "content_updated_at": "2026-11-13T05:08:17+00:00",
-  "path": "articles/anthropic/2023/6e69a5c253e4f50d00a6"
+  "path": "articles/anthropic/2023/6e69a5c253e4f50d00a6",
+  "classification_input_hash": "6bc1e652a4033eb319bf005e1201bdbec44afb1ee4f2e397d16c4ecf9a3fd901"
 }

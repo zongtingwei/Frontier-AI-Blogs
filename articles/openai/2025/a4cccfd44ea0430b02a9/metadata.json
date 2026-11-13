@@ -25,19 +25,12 @@
   "content_hash": "686521bc99b50d9363fce393dd7405ee09eb85615587693e96d52747af19772f",
   "word_count": 902,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "in customer support, AI provides conversational summaries, automates investigations, provides empathetic next-best responses, and translates complex policies into actionable routines for resolutions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/uber-enables-outstanding-experiences",
   "last_checked_at": "2026-11-13T05:10:20+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:20+00:00",
   "content_updated_at": "2026-11-13T05:10:20+00:00",
   "path": "articles/openai/2025/a4cccfd44ea0430b02a9",
-  "feed_published_at": "2025-02-20"
+  "feed_published_at": "2025-02-20",
+  "classification_input_hash": "b2f5f8231cd8126e2b90650b28847afb0d94668e81fe6854b87fbdb9f7153982"
 }

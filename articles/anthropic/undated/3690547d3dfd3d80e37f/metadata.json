@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "It provided the secure agent runtime, sandboxing, and lifecycle management that Sentry would have otherwise spent months building.",
+    "productivity": "That agent plans a solution, implements the code change, and creates a pull request. The developer’s job shifts from writing the fix to reviewing it."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/sentry",
   "last_checked_at": "2026-11-13T05:05:57+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:57+00:00",
   "content_updated_at": "2026-11-13T05:05:57+00:00",
-  "path": "articles/anthropic/undated/3690547d3dfd3d80e37f"
+  "path": "articles/anthropic/undated/3690547d3dfd3d80e37f",
+  "classification_input_hash": "7b4e9d8c354f458b7145987ad729adbed29bb8dbfe8e2a49ebd5ed5688f0af00"
 }

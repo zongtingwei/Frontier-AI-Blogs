@@ -27,20 +27,12 @@
   "content_hash": "fece080d57c33c3af66696dda87a7ce572775eaf194cb6b4b3caf2a4d551ab75",
   "word_count": 4203,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Newer models made consistent profits where simple algorithmic strategies lost money. The average earnings tripled from Claude Opus 4.6"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
   "last_checked_at": "2026-11-13T05:09:26+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:26+00:00",
   "content_updated_at": "2026-11-13T05:09:26+00:00",
-  "path": "articles/anthropic/2026/8ce7eabf07520571d561"
+  "path": "articles/anthropic/2026/8ce7eabf07520571d561",
+  "classification_input_hash": "0de045cb59d3c7d290694bff385db4a256646eef910961764e22a09f36c025ae"
 }

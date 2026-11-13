@@ -27,22 +27,14 @@
   "content_hash": "cb678620ac4667be19127f8e02e388aa4ebc628e4a7c38145708e9eb10b35507",
   "word_count": 766,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow"
-    ]
+    "productivity": "Operations relies on repeatable processes: weekly updates, handoffs, escalations, and SOPs. ChatGPT helps standardize formats so work is easier to run and easier to review."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/operations",
   "last_checked_at": "2026-11-13T05:16:16+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:16+00:00",
   "content_updated_at": "2026-11-13T05:16:16+00:00",
-  "path": "articles/openai/2026/f27e81386276dea887e6"
+  "path": "articles/openai/2026/f27e81386276dea887e6",
+  "classification_input_hash": "9a98cb39e89f46717033b7d393c92cb31c3a65f65da686c8c4ebadd4a49b18d7"
 }

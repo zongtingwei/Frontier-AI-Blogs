@@ -24,19 +24,12 @@
   "content_hash": "9380eff29d3a55c783a5584de175ab2a93f546adb5dfea8778725056061280cb",
   "word_count": 5870,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "We introduce HeadVis, an interactive tool for investigating attention heads in large language models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/headvis/index.html",
   "last_checked_at": "2026-11-13T05:08:58+00:00",
   "last_error": null,
@@ -45,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:08:58+00:00",
   "content_updated_at": "2026-11-13T05:08:58+00:00",
   "path": "articles/anthropic/undated/813d4035b2a5d4a3f556",
-  "feed_updated_at": "2026-05-04T00:00:00+00:00"
+  "feed_updated_at": "2026-05-04T00:00:00+00:00",
+  "classification_input_hash": "9055a60ca58c2790858611f9dd9dc31a1be07598ec4ea5bce48f503323ec2af6"
 }

@@ -25,20 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "alignment",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "meeting",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "The team scored outputs across multiple axes: brand alignment, typography, color usage, imagery, layout",
+    "productivity": "personalized pitch decks, deal rooms, and business cases, generated in the customer’s own brand"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/mutiny",
   "last_checked_at": "2026-11-13T05:12:39+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:39+00:00",
   "content_updated_at": "2026-11-13T05:12:39+00:00",
-  "path": "articles/anthropic/undated/e0730a06528dfa5a2d8c"
+  "path": "articles/anthropic/undated/e0730a06528dfa5a2d8c",
+  "classification_input_hash": "af264fb535c0590894d1ce5e328d6bc4ec37c6ced9524a9308ac9cb6f057303c"
 }

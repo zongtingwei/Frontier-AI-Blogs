@@ -27,16 +27,14 @@
   "content_hash": "b36d5c84fbcd814aff2582ef21924ee99593b8cf2a592b299046cc52d16a8faf",
   "word_count": 24,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "reference_page",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "See how ChatGPT can support strategic planning by analyzing context, generating options, and turning decisions into next steps."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/strategic-planning-with-chatgpt",
   "last_checked_at": "2026-11-13T05:15:56+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:56+00:00",
   "content_updated_at": "2026-11-13T05:15:56+00:00",
-  "path": "articles/openai/2025/afbf3bfda829c0175e53"
+  "path": "articles/openai/2025/afbf3bfda829c0175e53",
+  "classification_input_hash": "80ead938de3a51bc8635d16c21f1dbff5e91d422a085f055a0c07f99e0362ee1"
 }

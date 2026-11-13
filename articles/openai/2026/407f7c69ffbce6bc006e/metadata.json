@@ -30,12 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ]
+    "llm": "The final formula, Eq. (39) in the preprint, was first conjectured by GPT‑5.2 Pro."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-result-theoretical-physics",
   "last_checked_at": "2026-11-13T05:06:24+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:24+00:00",
   "content_updated_at": "2026-11-13T05:06:24+00:00",
   "path": "articles/openai/2026/407f7c69ffbce6bc006e",
-  "feed_published_at": "2026-02-13"
+  "feed_published_at": "2026-02-13",
+  "classification_input_hash": "bb96552938adbb87d4218319866aac597261a64c68d544393aac12067b87deed"
 }

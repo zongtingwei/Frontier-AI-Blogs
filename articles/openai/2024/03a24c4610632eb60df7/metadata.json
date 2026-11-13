@@ -25,22 +25,12 @@
   "content_hash": "b79e7a2698b7a8ad362d3b3136210d5f268a6f157f183c8898ebde16a00073d8",
   "word_count": 875,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "Engineers have used ChatGPT Enterprise to fix bugs, write documentation, architect new APIs, and more."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/match-group",
   "last_checked_at": "2026-11-13T05:03:48+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:03:48+00:00",
   "content_updated_at": "2026-11-13T05:03:48+00:00",
   "path": "articles/openai/2024/03a24c4610632eb60df7",
-  "feed_published_at": "2024-03-06"
+  "feed_published_at": "2024-03-06",
+  "classification_input_hash": "3da125ea668f438de4830615cb4ce672f584bbec70490f88882b6153ee80e534"
 }

@@ -33,13 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ]
+    "llm": "GLM-5.3 has strong capabilities for autonomously building end-to-end cyber exploits. But GLM-5.3 is unlike other frontier models in that it has been released without meaningful safeguards to limit misuse."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
   "last_checked_at": "2026-11-13T05:13:38+00:00",
   "last_error": null,
@@ -47,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:38+00:00",
   "content_updated_at": "2026-11-13T05:13:38+00:00",
-  "path": "articles/anthropic/2026/f98597eae81f4380fdcc"
+  "path": "articles/anthropic/2026/f98597eae81f4380fdcc",
+  "classification_input_hash": "71e10e02ddda8b9ef66b2163b41f1b34fa9bcc0056b575bbe27f1688eabf052c"
 }

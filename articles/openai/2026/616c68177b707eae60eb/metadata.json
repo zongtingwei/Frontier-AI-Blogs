@@ -26,23 +26,12 @@
   "content_hash": "459554c9003e4fa00e1fc486d0f5ee6e41085e04c04e4577aebb6c40611507cf",
   "word_count": 1581,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "productivity": "Students, educators and IT teams are putting AI to work in clinical simulations, robot-assisted teacher training and student projects that build pathways into industry."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/australian-universities-ai-native-graduates",
   "last_checked_at": "2026-11-13T05:07:44+00:00",
   "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/australian-universities-ai-native-graduates",
@@ -52,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:07:44+00:00",
   "path": "articles/openai/2026/616c68177b707eae60eb",
   "feed_published_at": "2026-11-05",
-  "needs_recheck": true
+  "needs_recheck": true,
+  "classification_input_hash": "8bec675ed6516a259193b72c8d926081222fe45775b8ef0389dcc8c76e9f091f"
 }

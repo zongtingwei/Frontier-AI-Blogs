@@ -22,27 +22,13 @@
   "word_count": 1019,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "drug development",
-      "molecular"
-    ]
+    "llm": "FutureHouse has quantified this advantage through controlled studies, demonstrating that removing the agentic step “statistically significantly decreases the output accuracy of questions”",
+    "life-sciences": "It connects with chemistry databases to support molecular prediction and synthesis, while incorporating safety tools to ensure molecules are both non-toxic and feasible to produce."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/futurehouse",
   "last_checked_at": "2026-11-13T05:06:32+00:00",
   "last_error": null,
@@ -50,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:32+00:00",
   "content_updated_at": "2026-11-13T05:06:32+00:00",
-  "path": "articles/anthropic/undated/44dcca8b38a44a01a431"
+  "path": "articles/anthropic/undated/44dcca8b38a44a01a431",
+  "classification_input_hash": "0171392cd2403ac067b8ad2a980a40aa2ea19e2add835707d760feb2b2bb8b39"
 }

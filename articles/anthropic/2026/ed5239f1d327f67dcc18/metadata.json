@@ -30,16 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "In [Claude Code](https://claude.com/product/claude-code), a verification loop is an iterative process where Claude checks and attempts to fix the work",
+    "productivity": "so every session applies the same checks automatically instead of relying on a human to remember them"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills",
   "last_checked_at": "2026-11-13T05:13:12+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:12+00:00",
   "content_updated_at": "2026-11-13T05:13:12+00:00",
-  "path": "articles/anthropic/2026/ed5239f1d327f67dcc18"
+  "path": "articles/anthropic/2026/ed5239f1d327f67dcc18",
+  "classification_input_hash": "ae9e1eea182ec3447114094ff253bcc003086a25920f46291c86284e0e8e6f05"
 }

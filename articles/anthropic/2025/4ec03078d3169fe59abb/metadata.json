@@ -35,19 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Claude Opus 4 is our most powerful model yet and the best coding model in the world, leading on SWE-bench (72.5%) and Terminal-bench (43.2%).",
+    "productivity": "Claude Code, now generally available, brings the power of Claude to more of your development workflow—in the terminal, your favorite IDEs, and running in the background with the Claude Code SDK."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-4",
   "last_checked_at": "2026-11-13T05:06:57+00:00",
   "last_error": null,
@@ -55,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:57+00:00",
   "content_updated_at": "2026-11-13T05:06:57+00:00",
-  "path": "articles/anthropic/2025/4ec03078d3169fe59abb"
+  "path": "articles/anthropic/2025/4ec03078d3169fe59abb",
+  "classification_input_hash": "7b2804c0768dfe5467a1c5226444ba3249fc87e032f628b5cb744b569dd4ab99"
 }

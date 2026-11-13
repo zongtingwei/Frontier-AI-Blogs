@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ]
+    "llm": "We investigate the prevalence of sycophancy in RLHF-trained models and whether human preference judgments are responsible."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
   "last_checked_at": "2026-11-13T05:08:07+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:07+00:00",
   "content_updated_at": "2026-11-13T05:08:07+00:00",
-  "path": "articles/anthropic/2023/6aca063a1249c289c129"
+  "path": "articles/anthropic/2023/6aca063a1249c289c129",
+  "classification_input_hash": "cd98b714d0f91cc343c3411b6c3cad1631c2c78270fc75ca9bda9d2b6f54761d"
 }

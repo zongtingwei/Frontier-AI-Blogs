@@ -33,11 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ]
+    "llm": "systematically vary the demographic information in each prompt. Applying this methodology reveals patterns of both positive and negative discrimination in the Claude 2.0 model"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions",
   "last_checked_at": "2026-11-13T05:07:27+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:27+00:00",
   "content_updated_at": "2026-11-13T05:07:27+00:00",
-  "path": "articles/anthropic/2023/5a89de0ea6554ddf66de"
+  "path": "articles/anthropic/2023/5a89de0ea6554ddf66de",
+  "classification_input_hash": "05c3764363d9bfefd5b1b62d8d2b129d000068c1f890611c06826231e6a419f8"
 }

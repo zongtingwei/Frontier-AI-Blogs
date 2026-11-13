@@ -50,14 +50,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "alignment",
-      "context"
-    ]
+    "llm": "We train LLMs to accept LLM neural activations as inputs and answer arbitrary questions about them in natural language."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/activation-oracles",
   "last_checked_at": "2026-11-13T05:16:31+00:00",
   "last_error": null,
@@ -67,5 +62,6 @@
   "content_updated_at": "2026-11-13T05:09:18+00:00",
   "path": "articles/anthropic/2025/89f0a910005aad21eadb",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "123e07f93e122db4fedbbb7202dd53aae99f650c4fe8a7f8b98836622b8b1500"
 }

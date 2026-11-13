@@ -25,18 +25,12 @@
   "content_hash": "293d165b7749694925b7eea8cfc0b29f766705cc3a1490bda960c51cc6ccbd03",
   "word_count": 832,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "With Codex, Chad started by giving the system project context: the brand and its products, some guidelines, and the client’s goals."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-collaborator-creative-team",
   "last_checked_at": "2026-11-13T05:06:45+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:45+00:00",
   "content_updated_at": "2026-11-13T05:06:45+00:00",
   "path": "articles/openai/2026/49857bbbb2f8af4d0586",
-  "feed_published_at": "2026-07-16"
+  "feed_published_at": "2026-07-16",
+  "classification_input_hash": "5a2f63ce02e0d2c3716012e0bfeb151dcb98e6db98ad08d1ca0efe9d311694f3"
 }

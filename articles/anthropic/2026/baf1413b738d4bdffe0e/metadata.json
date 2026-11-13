@@ -33,14 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "METR's benchmark suggests that Claude Sonnet 4.5 (the model in our own analysis) achieves 50% success rates on tasks of 2 hours.",
+    "productivity": "the widespread adoption of AI could increase US labor productivity growth by 1.8 percentage points per year over the next ten years"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-primitives",
   "last_checked_at": "2026-11-13T05:11:09+00:00",
   "last_error": null,
@@ -48,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:09+00:00",
   "content_updated_at": "2026-11-13T05:11:09+00:00",
-  "path": "articles/anthropic/2026/baf1413b738d4bdffe0e"
+  "path": "articles/anthropic/2026/baf1413b738d4bdffe0e",
+  "classification_input_hash": "4e035c7b08ceeac0b8e161e59e10a72a83875f4d05cdf34cafd30032c4904702"
 }

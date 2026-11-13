@@ -25,22 +25,12 @@
   "content_hash": "247749bb4d8148b2b2707bc2b1674a3211fdb3ae6e930ee0d962bbad2c7509d5",
   "word_count": 1258,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We decompose the errors of frontier reasoning models into bias (systematic) and variance (incoherent) components and find that, as tasks get harder and reasoning gets longer, model failures become increasingly dominated by incoherence rather than systematic misalignment."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/hot-mess-of-ai",
   "last_checked_at": "2026-11-13T05:16:45+00:00",
   "last_error": null,
@@ -50,5 +40,6 @@
   "content_updated_at": "2026-11-13T05:13:21+00:00",
   "path": "articles/anthropic/undated/f1361d3c6ec6c88c2248",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "21957dfdf0f7997d8a0ef1dd97690ace1166e8e7bd598e6fc82b8b3632b9240a"
 }

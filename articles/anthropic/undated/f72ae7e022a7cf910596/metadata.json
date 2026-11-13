@@ -22,23 +22,13 @@
   "word_count": 821,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "In a recent A/B test comparing Claude 3.5 Sonnet with GPT-4o, Claude achieved a higher AI suggestion acceptance rate",
+    "productivity": "Provides customers with 80% cost savings compared to traditional translation methods"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lokalise",
   "last_checked_at": "2026-11-13T05:13:34+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:34+00:00",
   "content_updated_at": "2026-11-13T05:13:34+00:00",
-  "path": "articles/anthropic/undated/f72ae7e022a7cf910596"
+  "path": "articles/anthropic/undated/f72ae7e022a7cf910596",
+  "classification_input_hash": "d3c2fc836832ea6c6defe04013e219668b694a44005cd45e2c89c33e744cbd0e"
 }

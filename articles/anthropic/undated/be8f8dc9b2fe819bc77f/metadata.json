@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "With the near-perfect recall accuracy of Claude 3 Opus, Cody gives developers even better results because it can understand large amounts of code context without missing key information.",
+    "productivity": "It has features like inline completions, codebase-aware chat, inline editing, and tools that alleviate some of the day-to-day burdens that developers experience."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/sourcegraph",
   "last_checked_at": "2026-11-13T05:11:19+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:19+00:00",
   "content_updated_at": "2026-11-13T05:11:19+00:00",
-  "path": "articles/anthropic/undated/be8f8dc9b2fe819bc77f"
+  "path": "articles/anthropic/undated/be8f8dc9b2fe819bc77f",
+  "classification_input_hash": "4891296cd66342542673d7ad2b9393d441efa8496ec74c9b1b20c103a5f17181"
 }

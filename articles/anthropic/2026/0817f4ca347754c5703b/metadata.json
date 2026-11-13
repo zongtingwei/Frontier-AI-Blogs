@@ -31,16 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "On March 4, we changed Claude Code's default reasoning effort from `high` to `medium` to reduce the very long latency",
+    "productivity": "In combination with other prompt changes, it hurt coding quality and was reverted on April 20."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/april-23-postmortem",
   "last_checked_at": "2026-11-13T05:03:59+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:59+00:00",
   "content_updated_at": "2026-11-13T05:03:59+00:00",
-  "path": "articles/anthropic/2026/0817f4ca347754c5703b"
+  "path": "articles/anthropic/2026/0817f4ca347754c5703b",
+  "classification_input_hash": "0e9cfc07e7ee16b6a6c99a7f5037e58c74d11fdc8fe326c0f7c4a5441f2fa7e5"
 }

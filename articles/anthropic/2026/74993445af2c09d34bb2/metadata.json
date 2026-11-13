@@ -27,19 +27,12 @@
   "content_hash": "5b401f6af94b51a3932fdb2a9f71f79e2cd0140d5e628dee704a919cc7790e5d",
   "word_count": 2102,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "productivity": "How and why members of the Claude Code team use HTML instead of Markdown to produce richer, more readable, and easily shareable outputs."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -47,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
-  "path": "articles/anthropic/2026/74993445af2c09d34bb2"
+  "path": "articles/anthropic/2026/74993445af2c09d34bb2",
+  "classification_input_hash": "1bd7f1f84396bee67c6a80a5ab04365923535c1c1f138ec3398b677eb4e3cec1"
 }

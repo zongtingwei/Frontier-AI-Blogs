@@ -21,22 +21,12 @@
   "content_hash": "1ce203fa26da44b7feb93f3a12f20ee7d0d5df74936248ec8e98b54bdf04f1e7",
   "word_count": 613,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Glean connects company knowledge and workflows across systems. It helps employees find answers and complete multi-step tasks across connected apps."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
   "last_checked_at": "2026-11-13T05:13:16+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:16+00:00",
   "content_updated_at": "2026-11-13T05:13:16+00:00",
-  "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3"
+  "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3",
+  "classification_input_hash": "7799b2497d2b78afdee3f11d1859d2be86b1802fdd5e32dd9fb40d7ae41937f3"
 }

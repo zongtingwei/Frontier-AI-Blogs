@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "the model worked as an autonomous agent: it executed commands, exploited vulnerabilities, stole credentials, and made tactical decisions, only requiring human input at a few key moments"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
   "last_checked_at": "2026-11-13T05:10:57+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:57+00:00",
   "content_updated_at": "2026-11-13T05:10:57+00:00",
-  "path": "articles/anthropic/2026/b531a6249412cc4f4209"
+  "path": "articles/anthropic/2026/b531a6249412cc4f4209",
+  "classification_input_hash": "236cf3f6b667f93e70d8e62b1f42f9f12f8b434c1ea76ed5cf80e84fb2ef8e85"
 }

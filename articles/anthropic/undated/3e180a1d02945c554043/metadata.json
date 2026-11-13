@@ -32,21 +32,12 @@
   "content_hash": "fe600a6cfef02b0577c01bb0801c00e4790bf8e6a09c41ffed161cada7e2faab",
   "word_count": 3699,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "benchmark",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "We report a number of developing ideas on the Anthropic interpretability team"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/june-update/index.html",
   "last_checked_at": "2026-11-13T05:06:16+00:00",
   "last_error": null,
@@ -55,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:06:16+00:00",
   "content_updated_at": "2026-11-13T05:06:16+00:00",
   "path": "articles/anthropic/undated/3e180a1d02945c554043",
-  "feed_updated_at": "2024-06-28T00:00:00+00:00"
+  "feed_updated_at": "2024-06-28T00:00:00+00:00",
+  "classification_input_hash": "3b075ac16d452d605c96a26f2ecf5a886fdf4878b4fd81be83314515e4a309a9"
 }

@@ -26,21 +26,12 @@
   "content_hash": "04df645423963f79e0207db614c11c41e2f0c7664d389d93881f2637c41ad2c8",
   "word_count": 1119,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "developing robust alignment methods to defend against prompt injection attacks, strengthening underlying infrastructure security, and implementing agent monitoring controls"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/security-on-the-path-to-agi",
   "last_checked_at": "2026-11-13T05:12:52+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:52+00:00",
   "content_updated_at": "2026-11-13T05:12:52+00:00",
   "path": "articles/openai/2025/e5cf09edb190e3725145",
-  "feed_published_at": "2025-03-26"
+  "feed_published_at": "2025-03-26",
+  "classification_input_hash": "8ba3c9f4ee8d65f0a9fc377dae3c0b960167c70359e4af573b7ed0beecdd5eaf"
 }

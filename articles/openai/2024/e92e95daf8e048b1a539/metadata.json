@@ -31,13 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "benchmark"
-    ]
+    "llm": "A factuality benchmark called SimpleQA that measures the ability for language models to answer short, fact-seeking questions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-simpleqa",
   "last_checked_at": "2026-11-13T05:13:01+00:00",
   "last_error": null,
@@ -46,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:01+00:00",
   "content_updated_at": "2026-11-13T05:13:01+00:00",
   "path": "articles/openai/2024/e92e95daf8e048b1a539",
-  "feed_published_at": "2024-10-30"
+  "feed_published_at": "2024-10-30",
+  "classification_input_hash": "f804d87b0d6f10e7d3202f2d72ea8f890e8fbd7d6f5e33c601c339f8fcfc0f4f"
 }

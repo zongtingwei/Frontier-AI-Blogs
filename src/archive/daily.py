@@ -74,9 +74,10 @@ def restore_completed(previous, work):
         except (OSError, ValueError, KeyError, yaml.YAMLError):
             continue
     # Preserve unresolved findings across retries; stale fingerprints are ignored.
-    cache = previous / '.cache/english-review'
-    if cache.is_dir():
-        shutil.copytree(cache, work / '.cache/english-review', dirs_exist_ok=True)
+    for name in ('english-review', 'classification'):
+        cache = previous / '.cache' / name
+        if cache.is_dir():
+            shutil.copytree(cache, work / '.cache' / name, dirs_exist_ok=True)
 
 
 def record_briefing(root, payload):
@@ -104,6 +105,9 @@ def record_briefing(root, payload):
             raise ValueError('Selected article changed; refresh the briefing')
         if not review.reviewed(rec, root):
             raise ValueError('Selected article is missing a current reviewed bilingual summary')
+        from archive.classification import ready
+        if not ready(rec, read_json(root / 'state/classifications.json', {}).get(rec['id'], {}), root):
+            raise ValueError('Selected article is missing a current reviewed topic classification')
     date = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y-%m-%d')
     folder = root / 'digests/curated' / publisher
     folder.mkdir(parents=True, exist_ok=True)

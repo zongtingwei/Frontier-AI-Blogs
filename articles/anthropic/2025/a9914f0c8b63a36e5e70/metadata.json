@@ -37,16 +37,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Claude Code is intentionally low-level and unopinionated, providing close to raw model access without forcing specific workflows.",
+    "productivity": "This post outlines general patterns that have proven effective, both for Anthropic's internal teams and for external engineers using Claude Code across various codebases, languages, and environments."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-best-practices",
   "last_checked_at": "2026-11-13T05:10:29+00:00",
   "last_error": null,
@@ -54,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:29+00:00",
   "content_updated_at": "2026-11-13T05:10:29+00:00",
-  "path": "articles/anthropic/2025/a9914f0c8b63a36e5e70"
+  "path": "articles/anthropic/2025/a9914f0c8b63a36e5e70",
+  "classification_input_hash": "a8d5f9add0d014e50450523f3b65ee84910a82fe159ca039d454e71a6c01613b"
 }

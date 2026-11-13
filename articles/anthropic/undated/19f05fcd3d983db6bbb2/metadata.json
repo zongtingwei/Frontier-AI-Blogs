@@ -21,20 +21,12 @@
   "content_hash": "784600e11edd50eeb8bee1c438a50682c5995d27fa92b41e01908787336483a1",
   "word_count": 994,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "productivity",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "Solvely leverages Claude to create study guides, flashcards, and quizzes, gamifying learning experiences"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/solvely",
   "last_checked_at": "2026-11-13T05:04:45+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:45+00:00",
   "content_updated_at": "2026-11-13T05:04:45+00:00",
-  "path": "articles/anthropic/undated/19f05fcd3d983db6bbb2"
+  "path": "articles/anthropic/undated/19f05fcd3d983db6bbb2",
+  "classification_input_hash": "50c4fcad313062d87aa5d7f387d0181b235a1800caca2370d661051d3cbcfa28"
 }

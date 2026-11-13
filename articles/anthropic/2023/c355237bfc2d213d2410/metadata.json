@@ -26,19 +26,12 @@
   "content_hash": "329ac7e0b9a1fbd304c655f70888268e7c4aa145bd3849294710d963de45b803",
   "word_count": 793,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "we decompose a layer with 512 neurons into more than 4000 features which separately represent things like DNA sequences, legal language, HTTP requests"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/decomposing-language-models-into-understandable-components",
   "last_checked_at": "2026-11-13T05:11:30+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:30+00:00",
   "content_updated_at": "2026-11-13T05:11:30+00:00",
-  "path": "articles/anthropic/2023/c355237bfc2d213d2410"
+  "path": "articles/anthropic/2023/c355237bfc2d213d2410",
+  "classification_input_hash": "040bb2f70977f171430255d3579c1510e7ffd7fdb488829a9eb95feafeb44566"
 }

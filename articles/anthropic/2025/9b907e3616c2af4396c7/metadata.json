@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "c9243a30e27313b34d393eada4f78bf54707ba021e4d33dbeabe16b6278686db",
   "word_count": 284,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Methodologies for model evaluation and safety testing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-anthropic-transparency-hub",
   "last_checked_at": "2026-11-13T05:09:59+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:59+00:00",
   "content_updated_at": "2026-11-13T05:09:59+00:00",
-  "path": "articles/anthropic/2025/9b907e3616c2af4396c7"
+  "path": "articles/anthropic/2025/9b907e3616c2af4396c7",
+  "classification_input_hash": "2a0f8398a4cdc007a8371c23e7f3d3d82559864c374af01784b26240e3ef16c3"
 }

@@ -21,20 +21,12 @@
   "content_hash": "487c86ea153f25649e4f751027d47778160b4de509d8e132990f60916f47ef98",
   "word_count": 1173,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "powerpoint",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Use /design-sync to pull in your design system, so everything you build in Claude Design starts from your existing components."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work",
   "last_checked_at": "2026-11-13T05:12:56+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:56+00:00",
   "content_updated_at": "2026-11-13T05:12:56+00:00",
-  "path": "articles/anthropic/2026/e7991bf0b3d104e75a0d"
+  "path": "articles/anthropic/2026/e7991bf0b3d104e75a0d",
+  "classification_input_hash": "09ee2731aa89cd42a5e32e9f3e1d31ec47ee8d99e192c74c50c1920fc8bee26e"
 }

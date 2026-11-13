@@ -25,21 +25,12 @@
   "content_hash": "465d4789a5c80e2817d0cb3be3cd5bd202f679441c39bdc96ec1bbab0218e878",
   "word_count": 814,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "protein",
-      "life sciences",
-      "clinical"
-    ]
+    "productivity": "The automation reduces internal workload by more than 600 hours annually and delivers key documents, like certifications and quality policies, effortlessly to our customers."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/promega",
   "last_checked_at": "2026-11-13T05:08:17+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:17+00:00",
   "content_updated_at": "2026-11-13T05:08:17+00:00",
   "path": "articles/openai/2024/6e38de98e5aa78fff977",
-  "feed_published_at": "2024-10-31"
+  "feed_published_at": "2024-10-31",
+  "classification_input_hash": "3c9038ed9bc96187ac82ecda13a0413b95722a4b787dc9c36c28237696f5d727"
 }

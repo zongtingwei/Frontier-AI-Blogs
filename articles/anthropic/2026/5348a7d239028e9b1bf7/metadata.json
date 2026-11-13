@@ -30,19 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "The assessment also showed Opus 4.8 to have rates of misaligned behavior (such as deception or cooperation with misuse) that are substantially lower than Opus 4.7",
+    "productivity": "carry out codebase-scale migrations across hundreds of thousands of lines of code from kickoff to merge, with the existing test suite as its bar"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-8",
   "last_checked_at": "2026-11-13T05:07:05+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:05+00:00",
   "content_updated_at": "2026-11-13T05:07:05+00:00",
-  "path": "articles/anthropic/2026/5348a7d239028e9b1bf7"
+  "path": "articles/anthropic/2026/5348a7d239028e9b1bf7",
+  "classification_input_hash": "b8217da0f7a33bff6c2daa5a07eea0b9ab62f8e2e19b2ded0aca2c4190a7a24e"
 }

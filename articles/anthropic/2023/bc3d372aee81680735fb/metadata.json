@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "40c7922e5513c97c7f5f7c452c16022d4814491b99a8bd86191970449138f9b8",
   "word_count": 164,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Anthropic will leverage Google Cloud's cutting-edge GPU and TPU clusters to train, scale, and deploy its AI systems."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-partners-with-google-cloud",
   "last_checked_at": "2026-11-13T05:11:14+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:14+00:00",
   "content_updated_at": "2026-11-13T05:11:14+00:00",
-  "path": "articles/anthropic/2023/bc3d372aee81680735fb"
+  "path": "articles/anthropic/2023/bc3d372aee81680735fb",
+  "classification_input_hash": "dcc08e3bd44d9ed9d7843a10a6bd090ab8679677c51b1cbf553a5c233f3d5e3c"
 }

@@ -25,21 +25,12 @@
   "content_hash": "427c8ab216fb74d71b2a0b7a91066be9a61be2313ccd2c326fa3df428c96f5ff",
   "word_count": 1535,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "Draft updates, synthesize documents, or follow guidelines and templates"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/more-ways-to-work-with-your-team",
   "last_checked_at": "2026-11-13T05:10:30+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:30+00:00",
   "content_updated_at": "2026-11-13T05:10:30+00:00",
   "path": "articles/openai/2025/a96d956a5e60f370b93d",
-  "feed_published_at": "2025-09-25"
+  "feed_published_at": "2025-09-25",
+  "classification_input_hash": "f0c4773b8e0317c223f07d825275a2a1ac5beb63efffca6b9f982dc64d78039f"
 }

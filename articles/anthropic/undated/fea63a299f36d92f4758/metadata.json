@@ -26,20 +26,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "Claude Opus 4.5 powers the coaching agent’s reasoning, Claude Sonnet detects escalation scenarios in the safety subagent, and Claude Haiku runs the automated evaluations as an LLM judge",
+    "productivity": "reduces onboarding time from 30 to 60 minutes into a 10-minute guided conversation",
+    "life-sciences": "the safety subagent checks the input and conversation history for clinical risk"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wondr-health",
   "last_checked_at": "2026-11-13T05:13:50+00:00",
   "last_error": null,
@@ -47,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:50+00:00",
   "content_updated_at": "2026-11-13T05:13:50+00:00",
-  "path": "articles/anthropic/undated/fea63a299f36d92f4758"
+  "path": "articles/anthropic/undated/fea63a299f36d92f4758",
+  "classification_input_hash": "1a660375f6b12ad84bf4d9217147e419eb1d4fc313fd043d3f359d0b5846fc5e"
 }

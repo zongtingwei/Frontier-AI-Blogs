@@ -29,18 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "OpenAI models power the reasoning, planning, and tool selection behind both Computer and Operator.",
+    "productivity": "DevRev’s sales engineers also use GPT‑6 Astra to create demos for the company’s booths at international conferences."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/devrev-enterprise-self-service",
   "last_checked_at": "2026-11-13T05:09:53+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:53+00:00",
   "content_updated_at": "2026-11-13T05:09:53+00:00",
   "path": "articles/openai/2026/981785a01550309d0739",
-  "feed_published_at": "2026-11-04"
+  "feed_published_at": "2026-11-04",
+  "classification_input_hash": "d95cef07adb552618a2994c38ef1cb866678e8c38e97e57401ec4e19de3b7f92"
 }

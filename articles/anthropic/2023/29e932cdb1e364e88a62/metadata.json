@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "f45d1c5b47f41add8c995dd721b19a53b2ead77e782c132455c3cf1b7382db0c",
   "word_count": 170,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "replacing human feedback with feedback from AI models conditioned only on a list of written principles"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
   "last_checked_at": "2026-11-13T05:05:22+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:22+00:00",
   "content_updated_at": "2026-11-13T05:05:22+00:00",
-  "path": "articles/anthropic/2023/29e932cdb1e364e88a62"
+  "path": "articles/anthropic/2023/29e932cdb1e364e88a62",
+  "classification_input_hash": "515beab191e8961ff0910f50ea788d82c7fecdb98dafe1cca4ecc2b13b14f996"
 }

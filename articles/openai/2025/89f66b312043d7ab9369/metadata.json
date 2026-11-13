@@ -25,18 +25,12 @@
   "content_hash": "318105f5b04bd3f45a57c9090e8fa47b97dc5aedcc6c9787e984eb41a39e0b69",
   "word_count": 1393,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "AI-powered tools can instantly analyze all that data, offering precise diagnostics, parts lists, and repair instructions, making dealers’ jobs much easier."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/john-deere-justin-rose",
   "last_checked_at": "2026-11-13T05:09:21+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:21+00:00",
   "content_updated_at": "2026-11-13T05:09:21+00:00",
   "path": "articles/openai/2025/89f66b312043d7ab9369",
-  "feed_published_at": "2025-05-06"
+  "feed_published_at": "2025-05-06",
+  "classification_input_hash": "348ca942b781c21e2ddd3d78e882cc642e6c7a59092c0d39156b6cb046af5909"
 }

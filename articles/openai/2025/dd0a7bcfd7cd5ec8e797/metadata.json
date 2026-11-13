@@ -26,18 +26,12 @@
   "content_hash": "5f518288de08868c906aa52ac9e0c0f297997a627d52479f24934ab23b9bf1bf",
   "word_count": 1351,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "reducing the prevalence of non-ideal model responses in mental health emergencies by more than 25% compared to 4o"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-people-when-they-need-it-most",
   "last_checked_at": "2026-11-13T05:12:27+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:27+00:00",
   "content_updated_at": "2026-11-13T05:12:27+00:00",
   "path": "articles/openai/2025/dd0a7bcfd7cd5ec8e797",
-  "feed_published_at": "2025-08-26"
+  "feed_published_at": "2025-08-26",
+  "classification_input_hash": "4d98a208ecd7e96942485ef8a3dfee9f854bc84be11e1b699a1a4ffc2942bb4d"
 }

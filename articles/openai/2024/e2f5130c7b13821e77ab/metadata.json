@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "78df4081334f16dc04725c25e44d460489194bcc291d8a1741ba8e6e2d78be6b",
   "word_count": 434,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The content that this operation generated consisted of short comments in English and Vietnamese, suitable for being filed as a social media report."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report",
   "last_checked_at": "2026-11-13T05:12:47+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:47+00:00",
   "content_updated_at": "2026-11-13T05:12:47+00:00",
   "path": "articles/openai/2024/e2f5130c7b13821e77ab",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "8de3497aec7ba5f5e4529cc739ecd4e2958c942de6ac53c37349da883309e2a9"
 }

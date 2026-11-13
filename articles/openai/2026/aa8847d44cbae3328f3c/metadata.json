@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "The Eval Agent checks each output against a 54-criterion rubric.",
+    "productivity": "one private equity firm that reported $2.4 million in annualized savings from automated due diligence and investment memo workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/terminal-x",
   "last_checked_at": "2026-11-13T05:10:33+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:33+00:00",
   "content_updated_at": "2026-11-13T05:10:33+00:00",
   "path": "articles/openai/2026/aa8847d44cbae3328f3c",
-  "feed_published_at": "2026-10-20"
+  "feed_published_at": "2026-10-20",
+  "classification_input_hash": "3f9806860e05f36f6d8a193bc74abfe0e2c81f35046122da36aad96c957d8f75"
 }

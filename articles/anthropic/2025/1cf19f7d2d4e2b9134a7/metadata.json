@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "3d05fd3c0930d3c6349062ceb6d4e06be215d1eadbccd6555db487114421f706",
   "word_count": 450,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations",
   "last_checked_at": "2026-11-13T05:04:51+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:51+00:00",
   "content_updated_at": "2026-11-13T05:04:51+00:00",
-  "path": "articles/anthropic/2025/1cf19f7d2d4e2b9134a7"
+  "path": "articles/anthropic/2025/1cf19f7d2d4e2b9134a7",
+  "classification_input_hash": "1d67bae285a00bd90062ae030e99c98894a79f115f6464b5f70102bb11966338"
 }

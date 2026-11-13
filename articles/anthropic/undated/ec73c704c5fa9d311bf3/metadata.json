@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel"
-    ]
+    "productivity": "micro1 uses Claude to conduct thousands of AI-powered technical interviews daily, helping companies evaluate global talent"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/micro1",
   "last_checked_at": "2026-11-13T05:13:10+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:10+00:00",
   "content_updated_at": "2026-11-13T05:13:10+00:00",
-  "path": "articles/anthropic/undated/ec73c704c5fa9d311bf3"
+  "path": "articles/anthropic/undated/ec73c704c5fa9d311bf3",
+  "classification_input_hash": "d7371f3b3562a0c21faf49677ee37bddff1bf556d7f8af01d1f80d772a2474df"
 }

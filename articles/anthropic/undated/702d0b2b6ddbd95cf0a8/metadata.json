@@ -21,16 +21,14 @@
   "content_hash": "06ae6f3c9310eaeca24e27b0059c4d3f80bf9cd3d54f1872bc132fcab228bc44",
   "word_count": 763,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context",
-      "multimodal"
-    ]
+    "llm": "Resolve uses Claude’s multimodal capabilities to analyze thousands of equipment images, correlate sensor readings, and connect patterns across visual inspections and operational data",
+    "productivity": "The team used Anthropic’s Agent SDK to develop agentic capabilities that can coordinate across multiple field service workflows, from initial diagnostics to parts ordering and final verification."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/ifs",
   "last_checked_at": "2026-11-13T05:08:20+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:20+00:00",
   "content_updated_at": "2026-11-13T05:08:20+00:00",
-  "path": "articles/anthropic/undated/702d0b2b6ddbd95cf0a8"
+  "path": "articles/anthropic/undated/702d0b2b6ddbd95cf0a8",
+  "classification_input_hash": "0ec7a4fe0be12d31ef76e5856c614b68b1a0de722070906d983e222d090af5d7"
 }

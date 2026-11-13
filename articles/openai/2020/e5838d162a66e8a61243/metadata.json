@@ -50,12 +50,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning"
-    ]
+    "llm": "We then fine-tune a language model with reinforcement learning (RL) to produce summaries that score highly according to that reward model."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-summarize-with-human-feedback",
   "last_checked_at": "2026-11-13T05:12:51+00:00",
   "last_error": null,
@@ -64,5 +61,6 @@
   "first_archived_at": "2026-11-13T05:12:51+00:00",
   "content_updated_at": "2026-11-13T05:12:51+00:00",
   "path": "articles/openai/2020/e5838d162a66e8a61243",
-  "feed_published_at": "2020-09-04"
+  "feed_published_at": "2020-09-04",
+  "classification_input_hash": "9f6d40d87a1e083ad4c07038306f932d6e8094b5960064e873394c2bb6a029b0"
 }

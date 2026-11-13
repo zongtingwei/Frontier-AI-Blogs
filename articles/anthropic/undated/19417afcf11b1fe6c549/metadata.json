@@ -22,29 +22,13 @@
   "word_count": 723,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "genomics",
-      "single-cell",
-      "wet-lab",
-      "biomedical",
-      "clinical"
-    ]
+    "llm": "After extensive evaluation of AI models, the Biomni team chose Claude for its unique combination of scientific capabilities.",
+    "life-sciences": "Completes wearable bioinformatics analysis in 35 minutes versus 3 weeks for human experts (800x faster)"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/biomni",
   "last_checked_at": "2026-11-13T05:04:40+00:00",
   "last_error": null,
@@ -52,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:40+00:00",
   "content_updated_at": "2026-11-13T05:04:40+00:00",
-  "path": "articles/anthropic/undated/19417afcf11b1fe6c549"
+  "path": "articles/anthropic/undated/19417afcf11b1fe6c549",
+  "classification_input_hash": "b71f24df4ac2715edc931604a02d4c7ef3b396af2557ae89b8321e0082ac6db8"
 }

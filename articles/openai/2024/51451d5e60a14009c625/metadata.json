@@ -25,18 +25,12 @@
   "content_hash": "67c89827226a54e7ef3df62088f750471ab8ed1fba02dfc24a31366b7e4a9928",
   "word_count": 697,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "Based on GPT‑4o, the new model supports both text and image inputs and is more accurate than our previous model, especially in non-English languages."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model",
   "last_checked_at": "2026-11-13T05:07:02+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:02+00:00",
   "content_updated_at": "2026-11-13T05:07:02+00:00",
   "path": "articles/openai/2024/51451d5e60a14009c625",
-  "feed_published_at": "2024-09-26"
+  "feed_published_at": "2024-09-26",
+  "classification_input_hash": "0f214d6bd0a40e7671df4b7b8c763b6f738b5a03550343f061cb6c51c111ecf1"
 }

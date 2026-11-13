@@ -25,20 +25,12 @@
   "content_hash": "122050bae723a428a6e75d0b77857e193e19b21329cf2c01fe78bba757893cb8",
   "word_count": 4592,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "we found significant evidence of attention superposition, and additionally of cross-layer attention representations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/attention-update/index.html",
   "last_checked_at": "2026-11-13T05:05:42+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:42+00:00",
   "content_updated_at": "2026-11-13T05:05:42+00:00",
   "path": "articles/anthropic/undated/3147b65856918b6810de",
-  "feed_updated_at": "2025-04-28T00:00:00+00:00"
+  "feed_updated_at": "2025-04-28T00:00:00+00:00",
+  "classification_input_hash": "c3ab669fe0849b395b0271ceafa0b90d60a5cab6e6394e60b67198e65b36bb4d"
 }

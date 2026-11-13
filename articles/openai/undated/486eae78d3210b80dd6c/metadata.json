@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "d50152380aefcda61bc4454eb3e20737efa24e9fb0c81a3b9cf870e46266019a",
   "word_count": 2997,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Sora is a diffusion model, which generates a video by starting off with one that looks like static noise and gradually transforms it by removing the noise over many steps."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora",
   "last_checked_at": "2026-11-13T05:19:24+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "content_updated_at": "2026-11-13T05:06:42+00:00",
   "path": "articles/openai/undated/486eae78d3210b80dd6c",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8031d136c800ca77b6c819f8bb8e4fc3cd09730c3857080025b92f05a0d021d7"
 }

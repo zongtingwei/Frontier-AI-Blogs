@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "933cf29f219c0ef11769c89176f2ee78771547e3e8af0a078f670641eeacd300",
   "word_count": 614,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can adjust variables, manipulate formulas, and instantly see how those changes affect graphs and outcomes—turning abstract equations into something they can experiment with directly."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
   "last_checked_at": "2026-11-13T05:04:21+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:21+00:00",
   "content_updated_at": "2026-11-13T05:04:21+00:00",
   "path": "articles/openai/2026/101605e3044aa24dfa0a",
-  "feed_published_at": "2026-03-10"
+  "feed_published_at": "2026-03-10",
+  "classification_input_hash": "2c376f9fa9c7cde82b1954d5d2612b06a187b86d2c6379be45a12ec6f1e3bc4c"
 }

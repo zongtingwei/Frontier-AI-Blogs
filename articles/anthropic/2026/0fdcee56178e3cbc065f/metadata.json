@@ -31,17 +31,14 @@
   "content_hash": "660e95388f314495626951144414dc3634888017c33ffa4bb3f00e1375137614",
   "word_count": 2184,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "using AI assistance led to a statistically significant decrease in mastery. On a quiz that covered concepts they'd used just a few minutes before, participants in the AI group scored 17% lower",
+    "productivity": "the way we interact with AI while trying to be efficient affects how much we learn. Given time constraints and organizational pressures, junior developers or other professionals may rely on AI"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
   "last_checked_at": "2026-11-13T05:04:18+00:00",
   "last_error": null,
@@ -49,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
   "content_updated_at": "2026-11-13T05:04:18+00:00",
-  "path": "articles/anthropic/2026/0fdcee56178e3cbc065f"
+  "path": "articles/anthropic/2026/0fdcee56178e3cbc065f",
+  "classification_input_hash": "4db1df06916ba1470f61b9ea79db1740069abf0f962c4041961b4cfd5c7c464d"
 }

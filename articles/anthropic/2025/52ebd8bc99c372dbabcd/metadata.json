@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "faf02dcf1cc66186f1549353b320ff701e511988433bf7e5b246a113408da45a",
   "word_count": 374,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-partners-with-the-university-of-chicago-s-becker-friedman-institute-on-ai-economic",
   "last_checked_at": "2026-11-13T05:07:05+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:05+00:00",
   "content_updated_at": "2026-11-13T05:07:05+00:00",
-  "path": "articles/anthropic/2025/52ebd8bc99c372dbabcd"
+  "path": "articles/anthropic/2025/52ebd8bc99c372dbabcd",
+  "classification_input_hash": "1315d7f07fe13018efd71cb83cb4bb70154cfced1972d83a0c1d30fb4a6e187a"
 }

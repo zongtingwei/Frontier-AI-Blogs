@@ -28,18 +28,12 @@
   "content_hash": "c624b4c3c0f03e4bd1d993dfa43d0135999d56ce2282eacc9a726c36d333bbdd",
   "word_count": 2494,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "we and our approximately 50 partners have used Claude Mythos Preview to find more than ten thousand high- or critical-severity vulnerabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/glasswing-initial-update",
   "last_checked_at": "2026-11-13T05:06:34+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:34+00:00",
   "content_updated_at": "2026-11-13T05:06:34+00:00",
-  "path": "articles/anthropic/2026/456f45e3b460b1c90fdf"
+  "path": "articles/anthropic/2026/456f45e3b460b1c90fdf",
+  "classification_input_hash": "0ef08eebc7f920864e8964d41d55e46c4e94abe7b22ae9fcd7c2e285c42e5bbc"
 }

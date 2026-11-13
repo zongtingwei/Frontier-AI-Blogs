@@ -21,20 +21,12 @@
   "content_hash": "cd044544897b43fd2b6d925c140bfacef4c99c41d1406ff181ae687916c55d27",
   "word_count": 367,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "With message threads, agents send only what’s new since the last turn, which reduces time to first token (TTFT)."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/message-threads",
   "last_checked_at": "2026-11-13T05:10:52+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
   "content_updated_at": "2026-11-13T05:10:52+00:00",
-  "path": "articles/anthropic/2026/b22d8c99fffc95fe1ddb"
+  "path": "articles/anthropic/2026/b22d8c99fffc95fe1ddb",
+  "classification_input_hash": "d2fe2f38ff625c47ee8a7f711a3be41a932f755c7f554027cca6f47174f376d6"
 }

@@ -21,21 +21,12 @@
   "content_hash": "5b30bd2e43bb4ff97709757d9785ca60adeb0e8d3e6d4480d51ff43539b72a1d",
   "word_count": 749,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "RFP responses: The sales team uses Claude to quickly generate and customize responses to RFPs, saving significant time on repetitive tasks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gitlab-enterprise",
   "last_checked_at": "2026-11-13T05:11:30+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:30+00:00",
   "content_updated_at": "2026-11-13T05:11:30+00:00",
-  "path": "articles/anthropic/undated/c34349bf9dd972d621e3"
+  "path": "articles/anthropic/undated/c34349bf9dd972d621e3",
+  "classification_input_hash": "678a9b709e74cb693783c91e923e48ed2a2121a313a0892bdaa4d414dd8aa61d"
 }

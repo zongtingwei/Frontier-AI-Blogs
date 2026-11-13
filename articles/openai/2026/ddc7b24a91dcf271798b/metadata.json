@@ -34,17 +34,14 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Tutors spend less time on administrative work. And both gain a richer understanding of progress over time."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/preply",
   "last_checked_at": "2026-11-13T05:16:07+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:07+00:00",
-  "content_updated_at": "2026-11-13T05:16:07+00:00"
+  "content_updated_at": "2026-11-13T05:16:07+00:00",
+  "classification_input_hash": "8c304713bdcf06b8e40aaa8abe3a316194d500b19087fdb23f79b94469f12db9"
 }

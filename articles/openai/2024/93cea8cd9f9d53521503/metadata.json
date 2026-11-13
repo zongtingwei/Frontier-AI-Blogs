@@ -25,15 +25,14 @@
   "content_hash": "c30bf69b7ca98c847f835b529fd8882a5ae46d8fe2a176a257f854cc3923147c",
   "word_count": 1018,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "To evaluate GPT‑4’s performance against their experts, Morgan Stanley ran **summarization evals** to test how effectively the model condensed vast amounts of intellectual capital and process-driven content into concise summaries.",
+    "productivity": "Debrief turns Zoom recordings, with client consent, into actionable outputs like client notes, which are automatically integrated into CRM systems, and draft follow-ups"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/morgan-stanley",
   "last_checked_at": "2026-11-13T05:09:43+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:43+00:00",
   "content_updated_at": "2026-11-13T05:09:43+00:00",
   "path": "articles/openai/2024/93cea8cd9f9d53521503",
-  "feed_published_at": "2024-12-04"
+  "feed_published_at": "2024-12-04",
+  "classification_input_hash": "a8bd7ce8d6ef9bdc48d17b0d5cbcf986b19e8f536acc7a760a99bcba682dcdbc"
 }

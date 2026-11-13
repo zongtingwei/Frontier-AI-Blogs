@@ -25,19 +25,12 @@
   "content_hash": "b5641dad27b549b72ab8c8f0ec5691335b8d53769bccd7e9eba6edcb04a6a3fa",
   "word_count": 719,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "Admins can also use the Admin plugin to automate recurring checks and high-volume requests—without custom engineering."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-admin-plugin",
   "last_checked_at": "2026-11-13T05:05:51+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:51+00:00",
   "content_updated_at": "2026-11-13T05:05:51+00:00",
   "path": "articles/openai/2026/33eae878317d27dcc038",
-  "feed_published_at": "2026-08-25"
+  "feed_published_at": "2026-08-25",
+  "classification_input_hash": "9122010437fa77eec2c1f4c6bc0912e901c402549fed10089d23a12c41283532"
 }

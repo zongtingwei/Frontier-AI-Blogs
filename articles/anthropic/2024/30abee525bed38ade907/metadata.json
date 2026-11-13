@@ -29,22 +29,12 @@
   "content_hash": "dbed50fb017788a8976c405c9b2a8ca1a79109be7ca2f75d326e0aa65fef8627",
   "word_count": 2567,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "interpretability"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "On the SWE-bench software engineering task, models have improved from being able to solve 1.96% of a test set of real-world coding problems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
   "last_checked_at": "2026-11-13T05:05:41+00:00",
   "last_error": null,
@@ -52,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:41+00:00",
   "content_updated_at": "2026-11-13T05:05:41+00:00",
-  "path": "articles/anthropic/2024/30abee525bed38ade907"
+  "path": "articles/anthropic/2024/30abee525bed38ade907",
+  "classification_input_hash": "0922b4be3e4e09d8b821a1274eebc0f114c51c2c0d3c75bb362994fd14aacccb"
 }

@@ -30,15 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "reinforcement learning",
-      "agent",
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "We’ve built a system that lets us oversee and intervene in actions AI agents take on Anthropic’s systems."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
   "last_checked_at": "2026-11-13T05:19:16+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:03:48+00:00",
   "path": "articles/anthropic/undated/044e6af5229b55736c8e",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "054066b538fcfdc438b7e7711ac22135ab55e00ce634acfd8ea9dca4bf184737"
 }

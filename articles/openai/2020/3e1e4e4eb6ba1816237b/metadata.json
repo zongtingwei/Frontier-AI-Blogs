@@ -52,9 +52,13 @@
   "language": "en-US",
   "content_hash": "3fd0dd66c241ab6fad96ca0e2a8e0fb4b0da103f4df1fd098bee2563e937385a",
   "word_count": 1562,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the Transformer surpassed seq2seq performance on English to French translation on WMT’14 with 61x less training compute 3 years later."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-and-efficiency",
   "last_checked_at": "2026-11-13T05:06:19+00:00",
   "last_error": null,
@@ -63,5 +67,6 @@
   "first_archived_at": "2026-11-13T05:06:19+00:00",
   "content_updated_at": "2026-11-13T05:06:19+00:00",
   "path": "articles/openai/2020/3e1e4e4eb6ba1816237b",
-  "feed_published_at": "2020-05-05"
+  "feed_published_at": "2020-05-05",
+  "classification_input_hash": "b5b2e05e7895a8de0909f2b3cc6a521df9eb2b4937373fec8e6b4fd668a534c1"
 }

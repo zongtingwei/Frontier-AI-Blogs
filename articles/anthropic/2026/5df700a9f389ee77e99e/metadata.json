@@ -26,18 +26,12 @@
   "content_hash": "86031585cff6f80ef8bca9b882ab89612f4a661571a0755df2ca6e2ee9f80189",
   "word_count": 877,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Building an AI agent to help clients adjust to changing tax regulations used to take weeks and required teams to switch between multiple tools and chat windows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-kpmg",
   "last_checked_at": "2026-11-13T05:07:34+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:34+00:00",
   "content_updated_at": "2026-11-13T05:07:34+00:00",
-  "path": "articles/anthropic/2026/5df700a9f389ee77e99e"
+  "path": "articles/anthropic/2026/5df700a9f389ee77e99e",
+  "classification_input_hash": "11a8987560583bff6d21506731320a44193a341269cb562c0fb3accb9732bbea"
 }

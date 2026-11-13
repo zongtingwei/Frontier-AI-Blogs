@@ -21,21 +21,12 @@
   "content_hash": "5c676d48925e249f211084d057bb3addc7c7da7f39464c413384f44c55dcf645",
   "word_count": 1577,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "coding"
-    ]
+    "productivity": "Claude handles all the style and linting, PR feedback requests, catching bugs and fixing them before a full commit, and adding tests."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
   "last_checked_at": "2026-11-13T05:13:25+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:25+00:00",
   "content_updated_at": "2026-11-13T05:13:25+00:00",
-  "path": "articles/anthropic/2026/f377704d6f1d2d269f43"
+  "path": "articles/anthropic/2026/f377704d6f1d2d269f43",
+  "classification_input_hash": "a1d8b26f4b55dfcb65725074835abefeb4134e2f9b2a74cdfcba885bc3eb7718"
 }

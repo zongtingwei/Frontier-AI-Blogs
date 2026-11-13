@@ -25,14 +25,12 @@
   "content_hash": "ea09a63baebd5ee73f3cf8d0b2b9472e953d682101caafe4e799ced890d42105",
   "word_count": 372,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "collaborate on AI safety research, exploring ways to evaluate increasingly capable AI systems, identify potential vulnerabilities and strengthen safeguards"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
   "last_checked_at": "2026-11-13T05:04:44+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:44+00:00",
   "content_updated_at": "2026-11-13T05:04:44+00:00",
   "path": "articles/openai/2026/1a543055a02f9816518c",
-  "feed_published_at": "2026-10-23"
+  "feed_published_at": "2026-10-23",
+  "classification_input_hash": "9c3e4d71195b41f4388fd4f6cafd948a1b15923c7f7433cac2b0c044e9e0ffb6"
 }

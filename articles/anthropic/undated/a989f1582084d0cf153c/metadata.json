@@ -37,29 +37,13 @@
   "word_count": 4602,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "protein",
-      "life sciences",
-      "biomedical"
-    ]
+    "llm": "FrontierCode measures whether a model's code changes would be merged by the maintainers of open-source repositories.",
+    "life-sciences": "Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid's structure."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
   "last_checked_at": "2026-11-13T05:16:35+00:00",
   "last_error": null,
@@ -69,5 +53,6 @@
   "content_updated_at": "2026-11-13T05:10:29+00:00",
   "path": "articles/anthropic/undated/a989f1582084d0cf153c",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ca4f12b52c45e5da27c27ba0d1a24dd2e445f0827a72c7fce49f6bf7378361d2"
 }

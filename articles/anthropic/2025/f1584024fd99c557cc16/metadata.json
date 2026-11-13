@@ -28,24 +28,14 @@
   "content_hash": "fdb50b951469b0aa2ab0eddc6543ef910421c58cb4a97807fcc9e80c818a7038",
   "word_count": 895,
   "tags": [
-    "llm",
+    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "genomics",
-      "single-cell",
-      "life sciences",
-      "biomedical",
-      "clinical"
-    ]
+    "life-sciences": "This skill performs quality control and filtering on single-cell RNA sequencing data",
+    "productivity": "Claude can draft and review regulatory submissions, and compile compliance data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-life-sciences",
   "last_checked_at": "2026-11-13T05:13:22+00:00",
   "last_error": null,
@@ -53,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:22+00:00",
   "content_updated_at": "2026-11-13T05:13:22+00:00",
-  "path": "articles/anthropic/2025/f1584024fd99c557cc16"
+  "path": "articles/anthropic/2025/f1584024fd99c557cc16",
+  "classification_input_hash": "6f1351cc46c3ca67bb1048f1b23eb7dd8952d5dcd0ccc268b79e4c4615490140"
 }

@@ -26,20 +26,14 @@
   "content_hash": "ec95e555a5e61cc9f376a840b9d37a190e9587455ef916ee83dd42d5600c8bc5",
   "word_count": 691,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "People working with conversations, notes, and transcriptions may want a place to organize that material and find it again"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/ads/customers/evernote",
   "last_checked_at": "2026-11-13T05:15:05+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:05+00:00",
   "content_updated_at": "2026-11-13T05:15:05+00:00",
-  "path": "articles/openai/2026/16681fd606d5f6994d06"
+  "path": "articles/openai/2026/16681fd606d5f6994d06",
+  "classification_input_hash": "0720588d7ec8f2cf346e585ec722c83ddb844c159f3a153708f6e43a55043acb"
 }

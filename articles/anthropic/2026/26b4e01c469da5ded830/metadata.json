@@ -27,15 +27,9 @@
   "language": "en",
   "content_hash": "4bb3288b8ec1ded7b929e4b3e2549ab30509ec1cae4c78dda91b566d40256035",
   "word_count": 1702,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
   "last_checked_at": "2026-11-13T05:05:14+00:00",
   "last_error": null,
@@ -43,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:14+00:00",
   "content_updated_at": "2026-11-13T05:05:14+00:00",
-  "path": "articles/anthropic/2026/26b4e01c469da5ded830"
+  "path": "articles/anthropic/2026/26b4e01c469da5ded830",
+  "classification_input_hash": "843249d71c9fe840d7e6604a5d1b3ee7168b50dc70aa5fff0f18a358c9555306"
 }

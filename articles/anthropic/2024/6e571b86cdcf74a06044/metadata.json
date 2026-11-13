@@ -26,15 +26,12 @@
   "content_hash": "c474c2d061f16c01dff61e3e521d29b410aa47cfd3528978b249e7fe86704180",
   "word_count": 515,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "we’re writing low-level kernels that allow us to directly interface with the Trainium silicon, and contributing to the AWS Neuron software stack to strengthen Trainium"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-amazon-trainium",
   "last_checked_at": "2026-11-13T05:08:16+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:16+00:00",
   "content_updated_at": "2026-11-13T05:08:16+00:00",
-  "path": "articles/anthropic/2024/6e571b86cdcf74a06044"
+  "path": "articles/anthropic/2024/6e571b86cdcf74a06044",
+  "classification_input_hash": "671b52fba516a12cc7e449be5c8bae8b66c130615f8fe93f77bb0f511c1b8ec4"
 }

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "502e234551f27820e16a851d6c9853e37409e347006f476894e0bcb446032955",
   "word_count": 527,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "SentinelOne uses these capabilities to reverse engineer malware, examining software to understand how it behaves. Faster analysis gives its researchers more capacity to investigate additional samples."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sentinelone",
   "last_checked_at": "2026-11-13T05:03:25+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:03:25+00:00",
   "content_updated_at": "2026-11-13T05:03:25+00:00",
   "path": "articles/openai/2026/004cd593adabcd24c97d",
-  "feed_published_at": "2026-10-14"
+  "feed_published_at": "2026-10-14",
+  "classification_input_hash": "92b17427b08be07262888e9ce14b452b17bce8c3a1bc013752d5e1cc8627d8f8"
 }

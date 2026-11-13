@@ -25,18 +25,12 @@
   "content_hash": "b4b75ad7c0a6508a0aab26b8cc6bb752a8ec4537dcca47a2acfc43c4269c5a90",
   "word_count": 996,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "One example is VendorID GPT, which automates vendor identification and contract summarization, saving us around 18 hours of monthly work."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
   "last_checked_at": "2026-11-13T05:04:06+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:06+00:00",
   "content_updated_at": "2026-11-13T05:04:06+00:00",
   "path": "articles/openai/2025/09a0a965634f1ce6d17a",
-  "feed_published_at": "2025-02-13"
+  "feed_published_at": "2025-02-13",
+  "classification_input_hash": "8594578497dfb4cc45f98e9704b5aced38ffcaa9490b52df9a49176038e7aab7"
 }

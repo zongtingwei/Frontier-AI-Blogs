@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "Bubble built an internal evaluation suite to benchmark each model upgrade. When they moved to Sonnet 4.6, it matched the output quality of larger models at lower cost and faster response times.",
+    "productivity": "Adopted Claude Code across the majority of the engineering team, with all new hires now onboarded to it on day one"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bubble",
   "last_checked_at": "2026-11-13T05:07:52+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:52+00:00",
   "content_updated_at": "2026-11-13T05:07:52+00:00",
-  "path": "articles/anthropic/undated/647d41ade032e2c40d68"
+  "path": "articles/anthropic/undated/647d41ade032e2c40d68",
+  "classification_input_hash": "e1e86ae36f2ee6e45a483e60d39fd7f540e7e08ff56ec5070e450d1879f85673"
 }

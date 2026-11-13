@@ -34,13 +34,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document",
-      "coding"
-    ]
+    "productivity": "“It used to take months to make the website I \\[made\\] in 4-5 days”"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/81k-economics",
   "last_checked_at": "2026-11-13T05:13:22+00:00",
   "last_error": null,
@@ -48,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:22+00:00",
   "content_updated_at": "2026-11-13T05:13:22+00:00",
-  "path": "articles/anthropic/2026/f1a4cfc83ebc31da0e54"
+  "path": "articles/anthropic/2026/f1a4cfc83ebc31da0e54",
+  "classification_input_hash": "b112c34aa8d4f953de28d356b460e0a0647505a714d43ab36f1a26779e37f55d"
 }

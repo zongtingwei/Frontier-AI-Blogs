@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "more than 9 in 10 educators report higher productivity, saving around 5 hours per week"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-next-phase-of-education-for-countries",
   "last_checked_at": "2026-11-13T05:10:34+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:34+00:00",
   "content_updated_at": "2026-11-13T05:10:34+00:00",
   "path": "articles/openai/2026/aada05358e561891bf00",
-  "feed_published_at": "2026-05-20"
+  "feed_published_at": "2026-05-20",
+  "classification_input_hash": "01a3ddfa72531554d1bc0dd07561bcf7c1952857472ca5df23fe2d7f86701d94"
 }

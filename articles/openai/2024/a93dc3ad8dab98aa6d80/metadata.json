@@ -28,18 +28,12 @@
   "content_hash": "233c32bb037571d5c06da5d5f9f27218b2cebf6305e6c673cf8017fc878999e4",
   "word_count": 1414,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ],
-    "productivity": [
-      "excel"
-    ]
+    "llm": "automated red teaming can complement this by helping brainstorm and generate examples and attacks at larger scale"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-red-teaming-with-people-and-ai",
   "last_checked_at": "2026-11-13T05:10:29+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:29+00:00",
   "content_updated_at": "2026-11-13T05:10:29+00:00",
   "path": "articles/openai/2024/a93dc3ad8dab98aa6d80",
-  "feed_published_at": "2024-11-21"
+  "feed_published_at": "2024-11-21",
+  "classification_input_hash": "2cf44319068d1c09946741fc0e744960bf8eb9f7f85a30270b98a87f04103be9"
 }

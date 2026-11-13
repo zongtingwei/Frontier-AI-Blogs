@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "We evaluate a range of frontier models from Anthropic, OpenAI, and Alibaba on these environments."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/worse-together",
   "last_checked_at": "2026-11-13T05:16:21+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:05:07+00:00",
   "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9cbd156a3b7959929ce7c7041ef56ac05f94441d9727482f9578048ffba05fae"
 }

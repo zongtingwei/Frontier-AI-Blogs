@@ -26,22 +26,12 @@
   "content_hash": "5737b5eb7afed79e0c86c3a164df4426b81988f41a3e4aa9d15b9c1ea4bff679",
   "word_count": 2206,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "post-training",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "During reinforcement learning, we present the language model with a prompt and ask it to write responses. We then rate its response according to the reward signals, and update the language model"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-on-sycophancy",
   "last_checked_at": "2026-11-13T05:05:54+00:00",
   "last_error": null,
@@ -50,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:05:54+00:00",
   "content_updated_at": "2026-11-13T05:05:54+00:00",
   "path": "articles/openai/2025/34b2cf85390c860c67ed",
-  "feed_published_at": "2025-05-02"
+  "feed_published_at": "2025-05-02",
+  "classification_input_hash": "15bc04e31e15f31874ade9ca1acc6fbe58ffeca74c275bb84bbaff301b436494"
 }

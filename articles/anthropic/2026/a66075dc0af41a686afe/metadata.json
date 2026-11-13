@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "5992050ed185adb3cd6888710978fb456f1ccb37406b38f1b36721280be33b76",
   "word_count": 288,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "open the connectors menu, find the Anthropic Economic Index in the directory, and enable it"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
   "last_checked_at": "2026-11-13T05:10:22+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:22+00:00",
   "content_updated_at": "2026-11-13T05:10:22+00:00",
-  "path": "articles/anthropic/2026/a66075dc0af41a686afe"
+  "path": "articles/anthropic/2026/a66075dc0af41a686afe",
+  "classification_input_hash": "049bd3628c2bbf8ba2cdf3f8b809fddb485178fb092b6e0a5122e4689f4de5c4"
 }

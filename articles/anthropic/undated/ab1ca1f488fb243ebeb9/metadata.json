@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "the team shifted to a tool-based architecture where Claude adds nodes one at a time, connects them, and configures them through discrete function calls",
+    "productivity": "The AI Workflow Builder delivers roughly 80% of a target workflow without manual assembly"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/n8n",
   "last_checked_at": "2026-11-13T05:10:34+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:34+00:00",
   "content_updated_at": "2026-11-13T05:10:34+00:00",
-  "path": "articles/anthropic/undated/ab1ca1f488fb243ebeb9"
+  "path": "articles/anthropic/undated/ab1ca1f488fb243ebeb9",
+  "classification_input_hash": "478cf4ca7f0c7d418014676480d59776f8c59abb3a8ba2fdac4045ccebbf9b14"
 }

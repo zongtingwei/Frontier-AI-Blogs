@@ -32,21 +32,12 @@
   "content_hash": "1c2819eee06ba9fbf39db89b8df3ca36fc8ea0b1e21e2a81af5075df6c921bf9",
   "word_count": 14822,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we investigate whether models can learn to reason about malicious side tasks while making that reasoning appear benign. We find that Sonnet 3.7 can learn to evade either a reasoning monitor"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/subtle-reasoning",
   "last_checked_at": "2026-11-13T05:16:32+00:00",
   "last_error": null,
@@ -56,5 +47,6 @@
   "content_updated_at": "2026-11-13T05:09:24+00:00",
   "path": "articles/anthropic/undated/8b7563214378b8d59887",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a2a7345347ee0dbc863350457d7a2bfacfa9b1192e945e265c868164a6eb00da"
 }

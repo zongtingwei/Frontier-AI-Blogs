@@ -27,14 +27,14 @@
   "content_hash": "79ed59e27f614da17e5152507184d600fc30c7318aa794e5fa381b20b2a73c26",
   "word_count": 463,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ]
+    "llm": "we've trained our models to become much faster, more capable, and more aligned on browser use, computer use, and connectors tasks",
+    "productivity": "finding childcare, accessing government services, creating a budget, preparing for school, modifying recipes, ordering groceries"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lifeval",
   "last_checked_at": "2026-11-13T05:07:27+00:00",
   "last_error": null,
@@ -43,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:07:27+00:00",
   "content_updated_at": "2026-11-13T05:07:27+00:00",
   "path": "articles/openai/2026/5a014341bc3fc0f1d8b6",
-  "feed_published_at": "2026-11-02"
+  "feed_published_at": "2026-11-02",
+  "classification_input_hash": "7da97c5c922b98df1c5b2c273dc3d8cff28ca757534574205cb1b56ce011caeb"
 }

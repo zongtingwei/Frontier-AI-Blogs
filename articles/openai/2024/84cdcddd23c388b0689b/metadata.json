@@ -25,14 +25,12 @@
   "content_hash": "b8e1fca882bcef59848a04c395443e012e1be1a1a443c44e5a5aa9a6bbb570e8",
   "word_count": 874,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "productivity": "Our AI features help customers get through their inbox about twice as fast as before"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/superhuman",
   "last_checked_at": "2026-11-13T05:09:06+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:06+00:00",
   "content_updated_at": "2026-11-13T05:09:06+00:00",
   "path": "articles/openai/2024/84cdcddd23c388b0689b",
-  "feed_published_at": "2024-03-18"
+  "feed_published_at": "2024-03-18",
+  "classification_input_hash": "52926909391b44fac8db426c9efb383582e3e5ede0167e98428d56d43fa2d8d9"
 }

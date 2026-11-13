@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "We have our own set of internal evals that cover all the different parts of software engineering.",
+    "productivity": "we 3.5xed merged PRs per week because there were just so many more tasks you could start to work with that model on."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cognition",
   "last_checked_at": "2026-11-13T05:06:12+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:12+00:00",
   "content_updated_at": "2026-11-13T05:06:12+00:00",
-  "path": "articles/anthropic/undated/3c576bd7a1fee951196f"
+  "path": "articles/anthropic/undated/3c576bd7a1fee951196f",
+  "classification_input_hash": "c329f4ac1cdd16ec2013444253e33a422e293d18e8c4fc17e079c0231cc8bc7a"
 }

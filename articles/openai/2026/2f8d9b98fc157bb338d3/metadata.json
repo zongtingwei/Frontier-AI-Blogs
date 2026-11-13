@@ -25,18 +25,12 @@
   "content_hash": "fac6a61f567fcbdd0817ca00f10b5dd47c91d45a341021772aaab79990c6f4aa",
   "word_count": 811,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "the courses cover how to plan and implement changes across the software development lifecycle while maintaining control over review and quality"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
   "last_checked_at": "2026-11-13T05:05:38+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:38+00:00",
   "content_updated_at": "2026-11-13T05:05:38+00:00",
   "path": "articles/openai/2026/2f8d9b98fc157bb338d3",
-  "feed_published_at": "2026-09-21"
+  "feed_published_at": "2026-09-21",
+  "classification_input_hash": "057d4b6de16bc3f5f7bfc8546919177d3e9f7672dff212bde84053e8477abb34"
 }

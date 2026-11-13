@@ -26,18 +26,12 @@
   "content_hash": "a0dc735102701fc7bd021c7e1a8271686931469ed4187c393da9d2719d0771a4",
   "word_count": 1794,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Opus 4.6 reads and reasons about code the way a human researcher would"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/zero-days",
   "last_checked_at": "2026-11-13T05:06:18+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
   "content_updated_at": "2026-11-13T05:06:18+00:00",
-  "path": "articles/anthropic/2026/3e26c8620dd7a58a8cff"
+  "path": "articles/anthropic/2026/3e26c8620dd7a58a8cff",
+  "classification_input_hash": "8483b5634035082347024f341de52e2e3b7f9b830718e610958a12985fcd6294"
 }

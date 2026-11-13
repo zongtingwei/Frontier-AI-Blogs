@@ -27,21 +27,14 @@
   "content_hash": "481d0d7a969e071117c1a5d24e5428f4cfd4120090291c697e6b5eaccf036566",
   "word_count": 642,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Projects help address this by keeping related materials—chats, files, and instructions—in one place. This creates a more stable working context"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/projects",
   "last_checked_at": "2026-11-13T05:15:27+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:27+00:00",
   "content_updated_at": "2026-11-13T05:15:27+00:00",
-  "path": "articles/openai/2026/6148aa28b40edbcce6af"
+  "path": "articles/openai/2026/6148aa28b40edbcce6af",
+  "classification_input_hash": "66a6c71d81f9fd91fedf42d1afbfba6fccf56671fb1e8df50c72b0e87970bb55"
 }

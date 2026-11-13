@@ -26,18 +26,12 @@
   "content_hash": "3146069047b2534a9e3ba1ac1ba0af9c8de585361698eca15bb816d9f937a7a3",
   "word_count": 1480,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "developing policies, influencing model training, testing for harmful outputs, enforcing policies in real-time, and identifying novel misuses and attacks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/building-safeguards-for-claude",
   "last_checked_at": "2026-11-13T05:07:39+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:39+00:00",
   "content_updated_at": "2026-11-13T05:07:39+00:00",
-  "path": "articles/anthropic/2025/5f8631613d32f6ed22d3"
+  "path": "articles/anthropic/2025/5f8631613d32f6ed22d3",
+  "classification_input_hash": "a139e4c138e5c8fbb3e240f1bab75a1e56ed4e8a340e2f918277271afc9b0a1d"
 }

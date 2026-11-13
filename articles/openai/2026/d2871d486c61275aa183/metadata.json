@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "V7 tests new models against a continuously maintained benchmark suite covering citation accuracy, extraction quality across hundreds of document types, answer correctness, instruction following, latency, cost",
+    "productivity": "V7 Go uses GPT‑5.6 Luna to extract information from millions of files and organize it in the Context Graph"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/v7",
   "last_checked_at": "2026-11-13T05:12:04+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:04+00:00",
   "content_updated_at": "2026-11-13T05:12:04+00:00",
   "path": "articles/openai/2026/d2871d486c61275aa183",
-  "feed_published_at": "2026-09-21"
+  "feed_published_at": "2026-09-21",
+  "classification_input_hash": "f96cf5c55b75b106f86626c05478bdd53d3f82956f2a29e0689637c296e1ff3c"
 }

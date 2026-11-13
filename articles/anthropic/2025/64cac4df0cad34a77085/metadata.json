@@ -26,25 +26,12 @@
   "content_hash": "8dc57837b70112935824e009b38c3f690decf2f16e99d1d185a2939b0c631514",
   "word_count": 1362,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "attackers could trick an agent into ignoring its original instructions, revealing unauthorized information, or performing unintended actions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents",
   "last_checked_at": "2026-11-13T05:07:51+00:00",
   "last_error": null,
@@ -52,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:51+00:00",
   "content_updated_at": "2026-11-13T05:07:51+00:00",
-  "path": "articles/anthropic/2025/64cac4df0cad34a77085"
+  "path": "articles/anthropic/2025/64cac4df0cad34a77085",
+  "classification_input_hash": "e1ab9515f2b15b7f1d80b4d7ee4a003591c00b5db5b0dac9cdf8772273b0801b"
 }

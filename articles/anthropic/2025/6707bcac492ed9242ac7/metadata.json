@@ -23,9 +23,15 @@
   "language": "en",
   "content_hash": "4889b0d2b2eaf25c7168fd97f67e6200349332199f3e9737d5a9b69dde1a2fb8",
   "word_count": 535,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using our GitHub Actions integration and a new /security-review command, developers can easily ask Claude to identify security concerns—and then have it fix them.",
+    "productivity": "This keeps security reviews in your inner development loop, catching issues early when they're easiest to fix."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
   "last_checked_at": "2026-11-13T05:07:58+00:00",
   "last_error": null,
@@ -33,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:58+00:00",
   "content_updated_at": "2026-11-13T05:07:58+00:00",
-  "path": "articles/anthropic/2025/6707bcac492ed9242ac7"
+  "path": "articles/anthropic/2025/6707bcac492ed9242ac7",
+  "classification_input_hash": "a5f1f85510d2d69ce02f572850797969c50d0333a40c3c3e498318aac893b563"
 }

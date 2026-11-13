@@ -24,15 +24,20 @@
   "language": "en",
   "content_hash": "cb6dfb9f9cf5c1d011368ceb7888dff6884dff812270821a80c9147ab9b82353",
   "word_count": 57,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "This guide walks through each product, offers customer examples from across the industry, and tips on how to roll out Claude inside your firm."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/claude-for-the-financial-industry",
   "last_checked_at": "2026-11-13T05:15:18+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:18+00:00",
-  "content_updated_at": "2026-11-13T05:15:18+00:00"
+  "content_updated_at": "2026-11-13T05:15:18+00:00",
+  "classification_input_hash": "8c66b3f20482c91c1c8ebe04d3df40e3923f12b6e7232e934f0506791814fffb"
 }

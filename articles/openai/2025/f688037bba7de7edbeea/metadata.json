@@ -30,13 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ]
+    "llm": "a new benchmark designed to evaluate how well AI models understand and reason about questions that matter in Indian languages"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-indqa",
   "last_checked_at": "2026-11-13T05:13:34+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:34+00:00",
   "content_updated_at": "2026-11-13T05:13:34+00:00",
   "path": "articles/openai/2025/f688037bba7de7edbeea",
-  "feed_published_at": "2025-11-03"
+  "feed_published_at": "2025-11-03",
+  "classification_input_hash": "27bae37ccaf824b90a1e68e07fd7ba74e128dcac22478fe266c8e747739231c7"
 }

@@ -26,26 +26,13 @@
   "word_count": 821,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "wet-lab",
-      "molecular"
-    ]
+    "llm": "Prism is a free workspace for scientific writing and collaboration, with [GPT‑5.2](https://openai.com/index/gpt-5-2-for-science-and-math/)—our most advanced model for mathematical and scientific reasoning—integrated directly into the workflow",
+    "productivity": "It brings drafting, revision, collaboration, and preparation for publication into a single, cloud-based, LaTeX-native workspace."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-prism",
   "last_checked_at": "2026-11-13T05:10:54+00:00",
   "last_error": null,
@@ -54,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:54+00:00",
   "content_updated_at": "2026-11-13T05:10:54+00:00",
   "path": "articles/openai/2026/b3951aad48c9c2d6f497",
-  "feed_published_at": "2026-01-27"
+  "feed_published_at": "2026-01-27",
+  "classification_input_hash": "153efad214032ad9c88269d24b37715dd65eef6d45ba0481d7f9aa2da97c6aa8"
 }

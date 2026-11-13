@@ -27,18 +27,14 @@
   "content_hash": "006659aad589188cdf6af69e2a29057b890dd3bd6b301b98b4649477887a6b58",
   "word_count": 749,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ]
+    "productivity": "It helps you generate options quickly, organize ideas into clearer themes, and turn a rough direction into a plan you can execute."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/brainstorming",
   "last_checked_at": "2026-11-13T05:15:20+00:00",
   "last_error": null,
@@ -46,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:20+00:00",
   "content_updated_at": "2026-11-13T05:15:20+00:00",
-  "path": "articles/openai/2026/3fd5f55a253df7049bda"
+  "path": "articles/openai/2026/3fd5f55a253df7049bda",
+  "classification_input_hash": "fd24aa706c4c2c0880a83a0e02fbb1f2a84f2f5bfda41af33e4d08f165fd3cf3"
 }

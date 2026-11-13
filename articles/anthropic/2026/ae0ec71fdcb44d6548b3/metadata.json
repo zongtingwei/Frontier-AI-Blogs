@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "alignment"
-    ]
+    "llm": "GRAM adds extra neurons to every layer of a standard Transformer"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/off-switch-dual-use",
   "last_checked_at": "2026-11-13T05:10:39+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:39+00:00",
   "content_updated_at": "2026-11-13T05:10:39+00:00",
-  "path": "articles/anthropic/2026/ae0ec71fdcb44d6548b3"
+  "path": "articles/anthropic/2026/ae0ec71fdcb44d6548b3",
+  "classification_input_hash": "2f414d0013e7d0b861806d82124a276cd147921a46186ea040de655dc86e2efc"
 }

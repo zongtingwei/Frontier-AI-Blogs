@@ -29,21 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "excel",
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "Fine-tuning models like GPT‑4o mini and OpenAI’s o1 series through Reinforcement Learning – critical for precedent transaction analysis and other research-intensive tasks – improved entity extraction",
+    "productivity": "Endex’s agents autonomously process financial reports, market data, and firm-specific knowledge to complete tasks including"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/endex",
   "last_checked_at": "2026-11-13T05:08:12+00:00",
   "last_error": null,
@@ -52,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:12+00:00",
   "content_updated_at": "2026-11-13T05:08:12+00:00",
   "path": "articles/openai/2025/6bee37ad1816e7ba8bd7",
-  "feed_published_at": "2025-02-27"
+  "feed_published_at": "2025-02-27",
+  "classification_input_hash": "936151f42bc83457774f6cecb69930fd69191275cc0e0e688f229b50917a6a21"
 }

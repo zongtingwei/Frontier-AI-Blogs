@@ -25,20 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "We use frontier models like Opus 5 and Fable 5.1 where stronger reasoning matters most: designing new agents, navigating messy context, solving workflows we haven’t mapped before",
+    "productivity": "Ramp time on new products, which used to run 3 to 6 months, now averages 1 month of structured roleplay and certification"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/impel",
   "last_checked_at": "2026-11-13T05:12:26+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:26+00:00",
   "content_updated_at": "2026-11-13T05:12:26+00:00",
-  "path": "articles/anthropic/undated/dd47dc56f6de296f7e80"
+  "path": "articles/anthropic/undated/dd47dc56f6de296f7e80",
+  "classification_input_hash": "28db4908ef3ec5e27784d60a06ba39553f2d6c9693a711987ce0f450d8705515"
 }

@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Our agents with memory remember what went wrong in past sessions and avoid repeating those mistakes.",
+    "productivity": "We deploy each specialist agent within a week, managing long-running tasks across engineering, product, sales, marketing, and finance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rakuten-qa",
   "last_checked_at": "2026-11-13T05:13:13+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:13+00:00",
   "content_updated_at": "2026-11-13T05:13:13+00:00",
-  "path": "articles/anthropic/undated/edf1bcb11932fc777050"
+  "path": "articles/anthropic/undated/edf1bcb11932fc777050",
+  "classification_input_hash": "19d8e1b0671b61724137c695a82be4205659252ffd968b89e7199ef1ea2dd8d6"
 }

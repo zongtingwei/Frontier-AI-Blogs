@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "we have built four or five homegrown MCP servers",
+    "productivity": "Gave its legal team a Cowork plugin with 20 playbooks that pre-reviews inbound NDAs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cyera",
   "last_checked_at": "2026-11-13T05:06:58+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:58+00:00",
   "content_updated_at": "2026-11-13T05:06:58+00:00",
-  "path": "articles/anthropic/undated/4f39dc66674f7a460b31"
+  "path": "articles/anthropic/undated/4f39dc66674f7a460b31",
+  "classification_input_hash": "6ccc96b7a801048ff7f68179b781a7587fbde958892be40d46118cda509418e8"
 }

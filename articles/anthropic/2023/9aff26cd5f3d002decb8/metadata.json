@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "4190fa60439477755682306a77fa641515c17d2728e2b314ac181402fb35b906",
   "word_count": 309,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The new [Messages API](https://docs.anthropic.com/claude/reference/messages_post) will help you catch errors early in development, particularly with respect to prompt construction, so that you can get the best output"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/expanded-legal-protections-api-improvements",
   "last_checked_at": "2026-11-13T05:09:57+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:57+00:00",
   "content_updated_at": "2026-11-13T05:09:57+00:00",
-  "path": "articles/anthropic/2023/9aff26cd5f3d002decb8"
+  "path": "articles/anthropic/2023/9aff26cd5f3d002decb8",
+  "classification_input_hash": "d9819c2298e51b8c1f59b665c381cdfdd324a27045002ceb9d62f47ad1421788"
 }

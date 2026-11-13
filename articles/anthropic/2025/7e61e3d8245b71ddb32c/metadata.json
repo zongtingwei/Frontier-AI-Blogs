@@ -33,14 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "These experiments randomly divide participants into two groups—one with access to AI and one without—and measure the difference in task performance between them",
+    "productivity": "One member of Team Claude, however, eventually got a natural language controller working, allowing them to straightforwardly tell the robodog to walk forward"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-fetch-robot-dog",
   "last_checked_at": "2026-11-13T05:08:50+00:00",
   "last_error": null,
@@ -48,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:50+00:00",
   "content_updated_at": "2026-11-13T05:08:50+00:00",
-  "path": "articles/anthropic/2025/7e61e3d8245b71ddb32c"
+  "path": "articles/anthropic/2025/7e61e3d8245b71ddb32c",
+  "classification_input_hash": "5d8db5b9a8bfe19aa38bfbcb4b84c55e2262f4d2b6731a203830f6c71004310a"
 }

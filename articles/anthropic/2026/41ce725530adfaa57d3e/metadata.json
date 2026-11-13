@@ -32,13 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "interpretability",
-      "context"
-    ]
+    "llm": "safeguards that monitor model inputs and outputs to detect and block potentially harmful content"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
   "last_checked_at": "2026-11-13T05:06:26+00:00",
   "last_error": null,
@@ -46,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:26+00:00",
   "content_updated_at": "2026-11-13T05:06:26+00:00",
-  "path": "articles/anthropic/2026/41ce725530adfaa57d3e"
+  "path": "articles/anthropic/2026/41ce725530adfaa57d3e",
+  "classification_input_hash": "d23bd93a3ade641e4859a07bb0a1f4d11e3feae444e42da3fbe6d6be1d8cafa6"
 }

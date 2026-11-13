@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Agentic search avoids those failure modes. There's no embedding pipeline or centralized index to maintain as thousands of engineers commit new code.",
+    "productivity": "This article covers the patterns we've observed that have led to successful adoption of Claude Code at scale."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
   "last_checked_at": "2026-11-13T05:12:54+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:54+00:00",
   "content_updated_at": "2026-11-13T05:12:54+00:00",
-  "path": "articles/anthropic/2026/e6440ed4df51ca0e6448"
+  "path": "articles/anthropic/2026/e6440ed4df51ca0e6448",
+  "classification_input_hash": "7b34e6f8c54349be067d39334e38175036da107834582f49068f11ec7e018405"
 }

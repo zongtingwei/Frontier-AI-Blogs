@@ -25,22 +25,12 @@
   "content_hash": "347dca7c2ad63b3ee7d035a64eebf33ef5ecd60acff21b98ff80dec9381add8c",
   "word_count": 1153,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise",
-      "knowledge work"
-    ]
+    "productivity": "Average time savings of 30 to 50% across knowledge work tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/zenken",
   "last_checked_at": "2026-11-13T05:07:05+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:05+00:00",
   "content_updated_at": "2026-11-13T05:07:05+00:00",
   "path": "articles/openai/2026/5265d72fa2c49c7a5fd9",
-  "feed_published_at": "2026-01-13"
+  "feed_published_at": "2026-01-13",
+  "classification_input_hash": "6739ef45b554dec8036a0173f2acdfc3cc0b3bfb0889e5596f2e08b32470909d"
 }

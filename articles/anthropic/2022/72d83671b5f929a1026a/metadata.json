@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "582d3fe415d818dce03423ce2606588118794272f98297244d5294ba582db242",
   "word_count": 200,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "human participants who interact with an unreliable large-language-model dialog assistant through chat -- a trivial baseline strategy for scalable oversight -- substantially outperform both the model alone"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
   "last_checked_at": "2026-11-13T05:08:25+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:25+00:00",
   "content_updated_at": "2026-11-13T05:08:25+00:00",
-  "path": "articles/anthropic/2022/72d83671b5f929a1026a"
+  "path": "articles/anthropic/2022/72d83671b5f929a1026a",
+  "classification_input_hash": "dbb12792b03433bb1fbac4de75bfcd355b737d7d660a3ab27aada20ffb9577c9"
 }

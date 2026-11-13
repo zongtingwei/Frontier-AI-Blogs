@@ -31,16 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "A persistent goal keeps Codex focused on the task, while automatic approval review can review eligible actions without changing the existing permission boundaries.",
+    "productivity": "- Collect and curate the context around a workflow.\n- Keep the right review and approval boundaries in place."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
   "last_checked_at": "2026-11-13T05:19:41+00:00",
   "last_error": null,
@@ -50,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:07:15+00:00",
   "path": "articles/openai/2026/5653f7b5490c7b84d4aa",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d8d695db1e6f4d4aedef0c7e6c4f9e2d95efb5ee081eb0805712ede0834eaf4e"
 }

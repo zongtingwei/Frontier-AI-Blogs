@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "The team particularly valued Claude’s model family approach. “The flexibility of having Sonnet and Haiku models easily available via API in Amazon Bedrock lets us optimize for latency, cost, and accuracy",
+    "productivity": "More than doubling consumer lead responses and test drive appointments through the VinSolutions CRM platform."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cox-automotive",
   "last_checked_at": "2026-11-13T05:09:00+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:00+00:00",
   "content_updated_at": "2026-11-13T05:09:00+00:00",
-  "path": "articles/anthropic/undated/828f0f4e3985e01a995f"
+  "path": "articles/anthropic/undated/828f0f4e3985e01a995f",
+  "classification_input_hash": "df3effaffada9d62b6b06e5df2d2501aecfc6c0eefd47178a442e165f1d081a3"
 }

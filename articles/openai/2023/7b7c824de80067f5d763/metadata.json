@@ -25,14 +25,12 @@
   "content_hash": "06225039e73b01d12782f74e728c3bba1190d64bbac80c740dd733eb41afcd23",
   "word_count": 347,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "inviting the global community of security researchers, ethical hackers, and technology enthusiasts to help us identify and address vulnerabilities in our systems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bug-bounty-program",
   "last_checked_at": "2026-11-13T05:08:44+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:44+00:00",
   "content_updated_at": "2026-11-13T05:08:44+00:00",
   "path": "articles/openai/2023/7b7c824de80067f5d763",
-  "feed_published_at": "2023-04-11"
+  "feed_published_at": "2023-04-11",
+  "classification_input_hash": "5fdd45187b93de015ad9e1ab8be2a310ddc23d57ffaccc7fb3c0d53492fc6ba3"
 }

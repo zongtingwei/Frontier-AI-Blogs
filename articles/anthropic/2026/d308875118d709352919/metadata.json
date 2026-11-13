@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "There are seven methods for instructing Claude's behavior: CLAUDE.md files, rules, skills, subagents, hooks, output styles, and appending the system prompt.",
+    "productivity": "Build commands, directory layout, monorepo structure, coding conventions, and team norms all fit naturally here."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
   "last_checked_at": "2026-11-13T05:12:05+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:05+00:00",
   "content_updated_at": "2026-11-13T05:12:05+00:00",
-  "path": "articles/anthropic/2026/d308875118d709352919"
+  "path": "articles/anthropic/2026/d308875118d709352919",
+  "classification_input_hash": "383be8ace5f9a00c9e8751161ec95e602932552fe79855ae513c6b085ba3557d"
 }

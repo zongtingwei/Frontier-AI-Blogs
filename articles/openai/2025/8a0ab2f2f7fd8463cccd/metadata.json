@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "565c56583dbeecb8ba6d75ce5e998568c4fac4ec1bac9073d49d1cd4f9b681c4",
   "word_count": 227,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "detect, disrupt, and expose abusive activity including social engineering, cyber espionage, deceptive employment schemes, covert influence operations and scams"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025",
   "last_checked_at": "2026-11-13T05:09:20+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:20+00:00",
   "content_updated_at": "2026-11-13T05:09:20+00:00",
   "path": "articles/openai/2025/8a0ab2f2f7fd8463cccd",
-  "feed_published_at": "2025-06-05"
+  "feed_published_at": "2025-06-05",
+  "classification_input_hash": "a7647300e19f512afa7715d96fadcd00f7c1a45306510bd4c0779bcb87781a85"
 }

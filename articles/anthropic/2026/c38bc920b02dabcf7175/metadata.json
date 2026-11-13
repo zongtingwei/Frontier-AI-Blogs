@@ -27,20 +27,12 @@
   "content_hash": "19dd4e5aa3a51ecf55ed85a8f95ecc44ea8fbfc27290c1559aad79c233b04f37",
   "word_count": 1465,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "workflow"
-    ]
+    "productivity": "I would spend around 5 hours per day manually responding to inbound interest from prospects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale",
   "last_checked_at": "2026-11-13T05:11:31+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:31+00:00",
   "content_updated_at": "2026-11-13T05:11:31+00:00",
-  "path": "articles/anthropic/2026/c38bc920b02dabcf7175"
+  "path": "articles/anthropic/2026/c38bc920b02dabcf7175",
+  "classification_input_hash": "6bb154ea1156914bfaee6327fb6ca289ade994ebde70b2eb12fbd10c78794b03"
 }

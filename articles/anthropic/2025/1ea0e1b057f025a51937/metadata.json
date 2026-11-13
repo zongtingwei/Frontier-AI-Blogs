@@ -27,27 +27,13 @@
   "word_count": 803,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "llm": "deploying AI agents capable of handling complex, multi-step analysis, powered by Claude's advanced reasoning",
+    "productivity": "Claude figures out what data is needed, pulls it from across the company's Snowflake environment, and delivers the answer"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/snowflake-anthropic-expanded-partnership",
   "last_checked_at": "2026-11-13T05:04:55+00:00",
   "last_error": null,
@@ -55,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:55+00:00",
   "content_updated_at": "2026-11-13T05:04:55+00:00",
-  "path": "articles/anthropic/2025/1ea0e1b057f025a51937"
+  "path": "articles/anthropic/2025/1ea0e1b057f025a51937",
+  "classification_input_hash": "24305f3ca5a88a85f6762c7c4af63ea10dbd9622f71f55670bd54f8e649703d9"
 }

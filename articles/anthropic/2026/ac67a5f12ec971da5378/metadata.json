@@ -30,20 +30,14 @@
   "content_hash": "de171444c38d03d8a682a8d774debc97d209a3d2f319e8426d5c8ab8e2542992",
   "word_count": 2381,
   "tags": [
-    "productivity",
+    "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "protein",
-      "antibody"
-    ]
+    "llm": "Over the next 64 hours, an internal research model, operating within Claude Science, worked mainly autonomously",
+    "life-sciences": "Claude’s design campaign produced 17 protein binders that each bind to one of four scorpion neurotoxins"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
   "last_checked_at": "2026-11-13T05:10:36+00:00",
   "last_error": null,
@@ -51,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
   "content_updated_at": "2026-11-13T05:10:36+00:00",
-  "path": "articles/anthropic/2026/ac67a5f12ec971da5378"
+  "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
+  "classification_input_hash": "0b3d64696f82b995eca44a5ccded606481c85609fdc502d1ee0a170f35f34f2b"
 }

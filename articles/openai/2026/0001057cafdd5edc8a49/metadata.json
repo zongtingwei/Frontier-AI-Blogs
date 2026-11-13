@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "5fe1a9cb6c5f0c823f74f0dc7da1dad028bce0675c49746e4e90739ccf29730b",
   "word_count": 923,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "I’ve met students who are building study tools for classmates. Translating mental health resources for underserved communities. Advancing scientific research."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
   "last_checked_at": "2026-11-13T05:03:24+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:03:24+00:00",
   "content_updated_at": "2026-11-13T05:03:24+00:00",
   "path": "articles/openai/2026/0001057cafdd5edc8a49",
-  "feed_published_at": "2026-05-06"
+  "feed_published_at": "2026-05-06",
+  "classification_input_hash": "1c804ed4c672e820eefb93a03ec427ee2404aeff1169d63f9163a6a6037ed884"
 }

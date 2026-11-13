@@ -21,20 +21,12 @@
   "content_hash": "004ac759f3a65f65421d5c7b8beedede71910b263036a2d067cc525437da5853",
   "word_count": 815,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Convert natural language queries to SQL on complex databases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/snowflake",
   "last_checked_at": "2026-11-13T05:12:13+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:13+00:00",
   "content_updated_at": "2026-11-13T05:12:13+00:00",
-  "path": "articles/anthropic/undated/d651e190796b0276e3a2"
+  "path": "articles/anthropic/undated/d651e190796b0276e3a2",
+  "classification_input_hash": "0664594f40a1776f4d6f983937cba5ce12ccde4a184578df4e30dbf7515a3af1"
 }

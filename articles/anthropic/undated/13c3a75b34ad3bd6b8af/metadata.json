@@ -21,20 +21,12 @@
   "content_hash": "f5fcab8958533f41d6d8025f429eb5a96bc34d9f99d2b2f36da94a4c4567e6b1",
   "word_count": 998,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "productivity": "Enables one copywriter to manage 600 pieces of content"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/brand-ai",
   "last_checked_at": "2026-11-13T05:04:30+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:30+00:00",
   "content_updated_at": "2026-11-13T05:04:30+00:00",
-  "path": "articles/anthropic/undated/13c3a75b34ad3bd6b8af"
+  "path": "articles/anthropic/undated/13c3a75b34ad3bd6b8af",
+  "classification_input_hash": "0f4173e9c4ee17e8134b73f0f1411fd885a0ef8f09dd39716d5eebfcd35463c9"
 }

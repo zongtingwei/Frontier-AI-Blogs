@@ -34,15 +34,14 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "GPT‑4 is 82% less likely to respond to requests for disallowed content and 40% more likely to produce factual responses than GPT‑3.5 on our internal evaluations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4",
   "last_checked_at": "2026-11-13T05:15:43+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:43+00:00",
-  "content_updated_at": "2026-11-13T05:15:43+00:00"
+  "content_updated_at": "2026-11-13T05:15:43+00:00",
+  "classification_input_hash": "29cf87dfe60ac2e9f27ad95562fb649133951d562eb72000a9dc72f566d05d75"
 }

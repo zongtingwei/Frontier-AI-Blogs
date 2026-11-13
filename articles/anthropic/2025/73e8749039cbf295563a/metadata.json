@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Agentic systems work differently. They assess tasks dynamically, choose appropriate tools based on context, evaluate results, and adjust strategies when initial approaches fail.",
+    "productivity": "When you use agentic coding, your onboarding drops from weeks to one or two days. When you're new to a codebase, you ask agents to explain system architecture"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
   "last_checked_at": "2026-11-13T05:08:27+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:27+00:00",
   "content_updated_at": "2026-11-13T05:08:27+00:00",
-  "path": "articles/anthropic/2025/73e8749039cbf295563a"
+  "path": "articles/anthropic/2025/73e8749039cbf295563a",
+  "classification_input_hash": "43b6a24228fe0221b2d86efe4fbfb5782bde32d678cac58e9d8211b5643245fe"
 }

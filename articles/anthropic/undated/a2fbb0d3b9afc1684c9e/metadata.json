@@ -22,29 +22,13 @@
   "word_count": 1044,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "document",
-      "workflow",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "With Sonnet 4.5 and Opus 4.5, the platform began planning, executing, adapting, and delivering end-to-end professional workflows.",
+    "productivity": "Fully automated 400 monthly legal memos at a top-tier law firm, reducing 2–3 days of manual work to an overnight process"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/athena",
   "last_checked_at": "2026-11-13T05:10:18+00:00",
   "last_error": null,
@@ -52,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:18+00:00",
   "content_updated_at": "2026-11-13T05:10:18+00:00",
-  "path": "articles/anthropic/undated/a2fbb0d3b9afc1684c9e"
+  "path": "articles/anthropic/undated/a2fbb0d3b9afc1684c9e",
+  "classification_input_hash": "eb7a16b7d81fe9cc0c6ab8f64b3bde2a384c07d74fa84055d4bb0479fb9821dc"
 }

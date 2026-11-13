@@ -20,15 +20,9 @@
   "language": "en",
   "content_hash": "6fe5309b30fbc000ad6970e45af14930bc7a24307d6fff487410a29bf788803e",
   "word_count": 682,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
   "last_checked_at": "2026-11-13T05:07:14+00:00",
   "last_error": null,
@@ -36,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:14+00:00",
   "content_updated_at": "2026-11-13T05:07:14+00:00",
-  "path": "articles/anthropic/2026/565b5fa1fe378b99c964"
+  "path": "articles/anthropic/2026/565b5fa1fe378b99c964",
+  "classification_input_hash": "92fa1297abc089f4359beaae13f005e68e8c5c3b2d181b3ff5d1024e5d1bac81"
 }

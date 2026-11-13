@@ -32,15 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Deterministic simulation runs the actual production code path with seeded fault injection — drops, delays, reordering, crashes — so failures reproduce exactly under the same seed.",
+    "productivity": "All of Datadog engineers use AI coding tools for production code, and Claude Code drives at least two-thirds of that."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
   "last_checked_at": "2026-11-13T05:07:04+00:00",
   "last_error": null,
@@ -48,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:04+00:00",
   "content_updated_at": "2026-11-13T05:07:04+00:00",
-  "path": "articles/anthropic/2026/5249d44c69737ef136b3"
+  "path": "articles/anthropic/2026/5249d44c69737ef136b3",
+  "classification_input_hash": "6a143c4667993dd647672c3d1fdf88b3b741b15c622a2b545f45f1aaa8ccb1b2"
 }

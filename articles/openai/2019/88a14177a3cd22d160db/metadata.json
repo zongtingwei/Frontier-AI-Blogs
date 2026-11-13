@@ -24,19 +24,9 @@
   "language": "en-US",
   "content_hash": "2f6e79f8f039ff2d65eb48d25fb9a1607684e5321f7acb675a42a5c995078e3c",
   "word_count": 960,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-lp",
   "last_checked_at": "2026-11-13T05:09:16+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:09:16+00:00",
   "content_updated_at": "2026-11-13T05:09:16+00:00",
   "path": "articles/openai/2019/88a14177a3cd22d160db",
-  "feed_published_at": "2019-03-11"
+  "feed_published_at": "2019-03-11",
+  "classification_input_hash": "38c12c043eaa2ae58ea061960fb35c21c39beb576e6f3282d1c37df071db33af"
 }

@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "the API processes user-provided source documents (PDF documents and plain text files) by chunking them into sentences. These chunked sentences, along with user-provided context, are then passed to the model",
+    "productivity": "Document summarization: Generate concise summaries of long documents, like case files, with each key point linked back to its original source."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/introducing-citations-api",
   "last_checked_at": "2026-11-13T05:11:02+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:02+00:00",
   "content_updated_at": "2026-11-13T05:11:02+00:00",
-  "path": "articles/anthropic/2025/b6e8652ebc8000a06312"
+  "path": "articles/anthropic/2025/b6e8652ebc8000a06312",
+  "classification_input_hash": "88439ec1ab54a1aa2abe92b453b0dbd08d0d876cb68481cf5924bddfdc5461c3"
 }

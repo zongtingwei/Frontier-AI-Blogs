@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Matrix orchestrates multiple AI agents in parallel, leveraging OpenAI’s o3‑mini, o1, and GPT‑4o all at once",
+    "productivity": "Investment bankers save **30–40 hours per deal** creating marketing materials, prepping for client meetings, and responding to counterparties."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hebbia",
   "last_checked_at": "2026-11-13T05:08:44+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:44+00:00",
   "content_updated_at": "2026-11-13T05:08:44+00:00",
   "path": "articles/openai/2025/7b59156166923ff4f603",
-  "feed_published_at": "2025-03-25"
+  "feed_published_at": "2025-03-25",
+  "classification_input_hash": "b96a121f53e2321055adf1173094dfa668ed31c45d1542ccb89d049b26f9b1f6"
 }

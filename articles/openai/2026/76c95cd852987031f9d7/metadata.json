@@ -25,14 +25,12 @@
   "content_hash": "62068589280fb1f5059efe375bf5580223cd9109e970d0d5c9e9a313e94aac64",
   "word_count": 1143,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "productivity": "Product managers, designers, and commercial teams are increasingly contributing directly to loveholidays’ codebases."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/loveholidays",
   "last_checked_at": "2026-11-13T05:08:34+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:34+00:00",
   "content_updated_at": "2026-11-13T05:08:34+00:00",
   "path": "articles/openai/2026/76c95cd852987031f9d7",
-  "feed_published_at": "2026-08-26"
+  "feed_published_at": "2026-08-26",
+  "classification_input_hash": "f8ad944d9d781fc33241e7e71da84fdb64eccb7e16c62e3fda2882278883b056"
 }

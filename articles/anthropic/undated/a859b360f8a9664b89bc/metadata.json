@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "GC AI uses Claude Sonnet as its primary model for customer-facing workflows for the model’s balance of performance, speed, and cost. Opus is reserved for more complex reasoning tasks.",
+    "productivity": "in-house legal teams reported saving an average of 14 hours per week"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gc-ai",
   "last_checked_at": "2026-11-13T05:10:26+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:26+00:00",
   "content_updated_at": "2026-11-13T05:10:26+00:00",
-  "path": "articles/anthropic/undated/a859b360f8a9664b89bc"
+  "path": "articles/anthropic/undated/a859b360f8a9664b89bc",
+  "classification_input_hash": "f9328c68bbd1f4ed673a209250f96dfceea789a6a030ff016111d8e049eacb54"
 }

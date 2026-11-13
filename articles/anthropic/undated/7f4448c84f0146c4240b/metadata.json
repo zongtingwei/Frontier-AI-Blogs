@@ -27,14 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "architecture patterns from single agents to multi-agent orchestration",
+    "productivity": "a decision framework for matching the right pattern to your use case"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/building-effective-ai-agents",
   "last_checked_at": "2026-11-13T05:08:53+00:00",
   "last_error": null,
@@ -42,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:53+00:00",
   "content_updated_at": "2026-11-13T05:08:53+00:00",
-  "path": "articles/anthropic/undated/7f4448c84f0146c4240b"
+  "path": "articles/anthropic/undated/7f4448c84f0146c4240b",
+  "classification_input_hash": "b2a680ff60f4774a5f85616290e5811ec5301e23e8de26583c1f044ee98c85e6"
 }

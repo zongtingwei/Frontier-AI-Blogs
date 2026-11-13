@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "3420564d2ab43b4d8831d454ac2b64225513efcab937d59002a4e9959b9bdbd4",
   "word_count": 583,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our system will automatically scan activations within the model to detect for such activity",
+    "productivity": "Claude can use your computer on your behalf while you’re away. For example, to create a morning briefing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/dispatch-and-computer-use",
   "last_checked_at": "2026-11-13T05:09:25+00:00",
   "last_error": null,
@@ -30,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:25+00:00",
   "content_updated_at": "2026-11-13T05:09:25+00:00",
-  "path": "articles/anthropic/2026/8c3ca9134d52c3df6634"
+  "path": "articles/anthropic/2026/8c3ca9134d52c3df6634",
+  "classification_input_hash": "328a6e584d16efb8a7ced097c4b5b3895da4db496d2453d0170ff53479f35e7e"
 }

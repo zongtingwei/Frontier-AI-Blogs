@@ -28,15 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "With GPT-5.6 Sol in Codex, I could specify an area to investigate and clear validation criteria, then let the model write static analysis and remove dead code.",
+    "productivity": "we merged more than 1,400 pull requests, deleting over 800k lines of code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family",
   "last_checked_at": "2026-11-13T05:19:46+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:10:39+00:00",
   "path": "articles/openai/2026/ae464193ad63ce6d119d",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9a90b12152f5bbbf8a00950b95c87570ef0d7598d63323f6d31c5976848526f3"
 }

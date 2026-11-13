@@ -21,23 +21,12 @@
   "content_hash": "bcce3c05eede6ffe425b5c141467e481fbcf3e6b46045bf2af81bb0f2558e912",
   "word_count": 567,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "Saved the average user 97 minutes per week through summarization and recap features"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/slack",
   "last_checked_at": "2026-11-13T05:05:06+00:00",
   "last_error": null,
@@ -45,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:06+00:00",
   "content_updated_at": "2026-11-13T05:05:06+00:00",
-  "path": "articles/anthropic/undated/237d666bc7c50e88e729"
+  "path": "articles/anthropic/undated/237d666bc7c50e88e729",
+  "classification_input_hash": "e75d6e76d1e84d231144e19a79290bb7af24a52e8e7ceb38aabadf47a907600c"
 }

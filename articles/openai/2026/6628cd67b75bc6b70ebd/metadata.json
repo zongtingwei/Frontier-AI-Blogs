@@ -27,23 +27,14 @@
   "content_hash": "245299a4b870c2d46add2fcc5576e7394f9dc5875708578d68cfc41eed612af6",
   "word_count": 998,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "document"
-    ]
+    "productivity": "you can quickly explore data, clean up tables, generate simple visualizations, and extract key takeaways in a format that’s easy to share"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/data-analysis",
   "last_checked_at": "2026-11-13T05:15:29+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:29+00:00",
   "content_updated_at": "2026-11-13T05:15:29+00:00",
-  "path": "articles/openai/2026/6628cd67b75bc6b70ebd"
+  "path": "articles/openai/2026/6628cd67b75bc6b70ebd",
+  "classification_input_hash": "58c4ea20c49c10d40751aafac68cba4d556903ff485c98acf7c6f83405351b2c"
 }

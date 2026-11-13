@@ -30,15 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Agents SDK gives us step-level traces and observability by default. We can replay runs, inspect tool calls, and debug root causes instantly.",
+    "productivity": "Reps flag interactions that should become test cases, propose and ship classifiers when they see new patterns"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-support-model",
   "last_checked_at": "2026-11-13T05:03:54+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:03:54+00:00",
   "content_updated_at": "2026-11-13T05:03:54+00:00",
   "path": "articles/openai/2025/05f50cbbba641aba7856",
-  "feed_published_at": "2025-09-29"
+  "feed_published_at": "2025-09-29",
+  "classification_input_hash": "54fb69cdb24aee74fbe4ca4026eb504ec26f1b2989bd6e294cd4ae7ea50ba832"
 }

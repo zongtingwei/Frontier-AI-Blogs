@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "To improve over the faithfulness of CoT reasoning, we have models generate reasoning by decomposing questions into subquestions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning",
   "last_checked_at": "2026-11-13T05:08:34+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:34+00:00",
   "content_updated_at": "2026-11-13T05:08:34+00:00",
-  "path": "articles/anthropic/2023/76aa88e8f675765d5538"
+  "path": "articles/anthropic/2023/76aa88e8f675765d5538",
+  "classification_input_hash": "9b8c1df6e10ba10bef171d9b1241a901d3cc859cff86e0545c294e4720d041e1"
 }

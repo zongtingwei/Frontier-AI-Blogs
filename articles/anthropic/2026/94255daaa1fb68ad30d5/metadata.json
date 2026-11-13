@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Investment professionals ask Cowork to synthesize complex information, which leaves more time for analysis and debate."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
   "last_checked_at": "2026-11-13T05:09:41+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:41+00:00",
   "content_updated_at": "2026-11-13T05:09:41+00:00",
-  "path": "articles/anthropic/2026/94255daaa1fb68ad30d5"
+  "path": "articles/anthropic/2026/94255daaa1fb68ad30d5",
+  "classification_input_hash": "eca816a7d90a7854dbe76186dd4a2a34ed2b265643f3912457cb1a191e1fca25"
 }

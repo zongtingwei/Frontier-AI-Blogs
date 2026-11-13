@@ -21,19 +21,12 @@
   "content_hash": "63ad67c325fe021affee84e558c06ed966f8a4366d7dc63cf8c9c8720d7505dc",
   "word_count": 455,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "every inference request routes through a signed WebSocket connection to a security server. Before the model starts generating, Claude sends the prompt and its surrounding context to your server."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-enterprise-inference-hooks",
   "last_checked_at": "2026-11-13T05:13:34+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:34+00:00",
   "content_updated_at": "2026-11-13T05:13:34+00:00",
-  "path": "articles/anthropic/2026/f67cb7a1fa4d9a80f65c"
+  "path": "articles/anthropic/2026/f67cb7a1fa4d9a80f65c",
+  "classification_input_hash": "55701ab509a75489de73c45bb708e70ffc1147ee9ac201ea99b5f5d40a982f6a"
 }

@@ -25,15 +25,14 @@
   "content_hash": "867bfcb07d7197a6b94cd8f5be0bfe3ed84b695a68e16a87930ec19357852c92",
   "word_count": 884,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "llm": "GPT‑4 achieved a 90% accuracy rate in creating and assessing pedagogical content in Portuguese, compared to 73% from the next-best model",
+    "productivity": "The Teacher Assistant allowed me to optimize my time, saving me hours that I used to spend on tasks such as creating lesson plans"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/arco-education",
   "last_checked_at": "2026-11-13T05:06:34+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:34+00:00",
   "content_updated_at": "2026-11-13T05:06:34+00:00",
   "path": "articles/openai/2024/4531044794d146a42387",
-  "feed_published_at": "2024-09-17"
+  "feed_published_at": "2024-09-17",
+  "classification_input_hash": "86600c47aa5e6387a59a8b8c66d34a07fc81ea349bd8fa65a4b50f55e754c4da"
 }

@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "e994039846bc76531dedc137da940e207d4cdda496735071e1d9f16a0b0d6633",
   "word_count": 602,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
   "last_checked_at": "2026-11-13T05:09:02+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:09:02+00:00",
   "content_updated_at": "2026-11-13T05:09:02+00:00",
   "path": "articles/openai/2026/8393c843a171d72369b2",
-  "feed_published_at": "2026-08-18"
+  "feed_published_at": "2026-08-18",
+  "classification_input_hash": "9462ec142b9e417c547006f074c5ff30c18913ab832cef6280ccf6d1344c6b7f"
 }

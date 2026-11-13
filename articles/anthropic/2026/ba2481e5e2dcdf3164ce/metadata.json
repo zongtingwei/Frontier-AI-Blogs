@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "2b5813a30a797e7ef29c9f6333032364d013e99aec92b68e88d5acd014552db9",
   "word_count": 510,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/enterprise-ai-services-company",
   "last_checked_at": "2026-11-13T05:11:08+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:08+00:00",
   "content_updated_at": "2026-11-13T05:11:08+00:00",
-  "path": "articles/anthropic/2026/ba2481e5e2dcdf3164ce"
+  "path": "articles/anthropic/2026/ba2481e5e2dcdf3164ce",
+  "classification_input_hash": "93a3a33fa48c56c49afbfaac711144dd8976b5ffaf0506b574e47b2eebee94a5"
 }

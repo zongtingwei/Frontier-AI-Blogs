@@ -25,27 +25,16 @@
   "language": "en-US",
   "content_hash": "c1b9b84d1f39db6d60f00f683d2f34e4db4a6b2eaedc19b40278d1faa3692d06",
   "word_count": 1154,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/economic-research-exchange-request-for-proposals",
   "last_checked_at": "2026-11-13T05:15:07+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:07+00:00",
-  "content_updated_at": "2026-11-13T05:15:07+00:00"
+  "content_updated_at": "2026-11-13T05:15:07+00:00",
+  "classification_input_hash": "4261ef2ea6896b0d68c6a7b5d950bbfe51d7c6923bf561f562b10386765fb40a"
 }

@@ -25,14 +25,12 @@
   "content_hash": "4fe65ff411a6a6027a34c18763e63b717ed170e345c02907f42f3c9d3a90e28a",
   "word_count": 278,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "purpose-trained cybersecurity models for authorized vulnerability research, exploit validation, and security testing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
   "last_checked_at": "2026-11-13T05:07:34+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:34+00:00",
   "content_updated_at": "2026-11-13T05:07:34+00:00",
   "path": "articles/openai/2026/5d3aff0aba5d0b8a3f2e",
-  "feed_published_at": "2026-08-11"
+  "feed_published_at": "2026-08-11",
+  "classification_input_hash": "70ca7c9114da322a2edefbc0b0e2b9e90cb982716b301f870f0ed4b980f20a80"
 }

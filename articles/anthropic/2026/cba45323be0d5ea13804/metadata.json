@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Overall, we found that we were overconstraining Claude Code, both through our system prompt and in our CLAUDE.md files and skills.",
+    "productivity": "Keep your CLAUDE.md lightweight and briefly describe what your repo is for, but spend most of the tokens on gotchas inside of the codebase."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
   "last_checked_at": "2026-11-13T05:11:49+00:00",
   "last_error": null,
@@ -45,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:49+00:00",
   "content_updated_at": "2026-11-13T05:11:49+00:00",
-  "path": "articles/anthropic/2026/cba45323be0d5ea13804"
+  "path": "articles/anthropic/2026/cba45323be0d5ea13804",
+  "classification_input_hash": "ab213a34c533eb63a7d6905ce49cb595214bdbd70faa5e498b381eb38b57f5fd"
 }

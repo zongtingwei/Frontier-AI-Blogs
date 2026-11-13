@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "bringing the natively multimodal model that powers this experience in ChatGPT to the API via `gpt-image-1`",
+    "productivity": "help customers create marketing and sales collateral"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/image-generation-api",
   "last_checked_at": "2026-11-13T05:04:21+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:21+00:00",
   "content_updated_at": "2026-11-13T05:04:21+00:00",
   "path": "articles/openai/2025/1017f7b9eef2f56d1ece",
-  "feed_published_at": "2025-04-23"
+  "feed_published_at": "2025-04-23",
+  "classification_input_hash": "4766b09010eca28cd671eb6d9da582a4119ede80a7157fc6d9d5197194ac4588"
 }

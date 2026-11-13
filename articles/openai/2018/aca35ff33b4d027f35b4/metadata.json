@@ -26,7 +26,7 @@
   "word_count": 844,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-fellows-interns-2019",
   "last_checked_at": "2026-11-13T05:10:38+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:10:38+00:00",
   "content_updated_at": "2026-11-13T05:10:38+00:00",
   "path": "articles/openai/2018/aca35ff33b4d027f35b4",
-  "feed_published_at": "2018-10-09"
+  "feed_published_at": "2018-10-09",
+  "classification_input_hash": "196e0c68e5c6daef107663e81781eb07a6192efd96b2b3ef055da1dd84c3df33"
 }

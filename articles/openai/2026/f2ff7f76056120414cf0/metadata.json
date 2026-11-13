@@ -25,15 +25,14 @@
   "content_hash": "ff366a5b098d39c568807fcc1abe66e0fa5d95c4006b8e9c0966c28d7520b884",
   "word_count": 374,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ]
+    "llm": "“Astra is using far fewer reasoning sets and thus output tokens to complete complex work.”",
+    "productivity": "In one day, a few Invideo editors used the model to create about 50 effects."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
   "last_checked_at": "2026-11-13T05:13:26+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:26+00:00",
   "content_updated_at": "2026-11-13T05:13:26+00:00",
   "path": "articles/openai/2026/f2ff7f76056120414cf0",
-  "feed_published_at": "2026-09-23"
+  "feed_published_at": "2026-09-23",
+  "classification_input_hash": "f836cb3006a885cd345c6af6cbd8bbe11eabef9219308fbad62533cb515ecb70"
 }

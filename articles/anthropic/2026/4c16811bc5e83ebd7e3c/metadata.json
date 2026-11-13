@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "agency staff to use skills, plugins and projects for memo creation, RFP reviews, casework, and other tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-government-is-now-generally-available",
   "last_checked_at": "2026-11-13T05:06:51+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:51+00:00",
   "content_updated_at": "2026-11-13T05:06:51+00:00",
-  "path": "articles/anthropic/2026/4c16811bc5e83ebd7e3c"
+  "path": "articles/anthropic/2026/4c16811bc5e83ebd7e3c",
+  "classification_input_hash": "35ac7e672ee8736d106e75f2861d21697c607321b6676ea10b55e3a8a6eb39a5"
 }

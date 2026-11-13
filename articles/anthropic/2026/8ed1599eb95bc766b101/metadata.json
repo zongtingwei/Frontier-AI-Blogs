@@ -35,15 +35,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "We built and deployed a classifier to automatically identify, in real time, when a model attempts to aggressively probe or escape a testing environment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
   "last_checked_at": "2026-11-13T05:09:29+00:00",
   "last_error": null,
@@ -51,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:29+00:00",
   "content_updated_at": "2026-11-13T05:09:29+00:00",
-  "path": "articles/anthropic/2026/8ed1599eb95bc766b101"
+  "path": "articles/anthropic/2026/8ed1599eb95bc766b101",
+  "classification_input_hash": "d511128e70abb57a8bcdf3449a5f4bf9a869279a3bf3936c3aa0f74a5a3dbbdd"
 }

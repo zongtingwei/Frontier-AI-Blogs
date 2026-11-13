@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Faculty can leverage ChatGPT for curriculum development and interactive course-specific GPTs, while students benefit from personalized tutoring, study guides, and information retrieval."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-and-the-csu-system",
   "last_checked_at": "2026-11-13T05:06:14+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:14+00:00",
   "content_updated_at": "2026-11-13T05:06:14+00:00",
   "path": "articles/openai/2025/3c295fdffd0454ca255d",
-  "feed_published_at": "2025-02-04"
+  "feed_published_at": "2025-02-04",
+  "classification_input_hash": "886928b2d19f54b3f31b198d815f42da867cb8476c89caa77dff165e0627dc53"
 }

@@ -51,19 +51,12 @@
   "content_hash": "41ef9b5e8db5b79c6185f840f4d588a1dc4a655bda3c72e3d39cd2114f5868f3",
   "word_count": 7026,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we measured the behaviors of five models (Claude Opus 4.8, GPT-5.5, Gemini 3.1 Pro, Grok 4.3, and Kimi K3) across seven multi-agent environments and found they were often consistent with welfare regard"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/welfare-regard",
   "last_checked_at": "2026-11-13T05:16:37+00:00",
   "last_error": null,
@@ -73,5 +66,6 @@
   "content_updated_at": "2026-11-13T05:10:21+00:00",
   "path": "articles/anthropic/2026/a58c1d2e0d942cdb1165",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a77756f193ae5fee9eddc94d988cb3ff4b8e8665a9a17187e87814086d9f2965"
 }

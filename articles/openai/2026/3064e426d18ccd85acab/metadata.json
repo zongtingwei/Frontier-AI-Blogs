@@ -25,20 +25,12 @@
   "content_hash": "e4520fec54ec6418f09c8b2a58995f40417fba726407ef74b71d50528f417a2c",
   "word_count": 926,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "presentation",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "learn automations and workflows across accounting, marketing, ecommerce, and more."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-small-business-program",
   "last_checked_at": "2026-11-13T05:05:42+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:42+00:00",
   "content_updated_at": "2026-11-13T05:05:42+00:00",
   "path": "articles/openai/2026/3064e426d18ccd85acab",
-  "feed_published_at": "2026-07-21"
+  "feed_published_at": "2026-07-21",
+  "classification_input_hash": "0ca75111ccc4a7567a7f1d1d366ac37b5fe1f7cb5649e8f99ac57b333f3952b6"
 }

@@ -26,23 +26,12 @@
   "content_hash": "9df01f86a4379a42ddff6eae9cd62ae933430a2b467cd234004e5b4c8bee2ac7",
   "word_count": 505,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Generate tailored pitches, analyze call transcripts, create personalized content, and evaluate campaign performance."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/salesforce-partnership",
   "last_checked_at": "2026-11-13T05:08:05+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:05+00:00",
   "content_updated_at": "2026-11-13T05:08:05+00:00",
-  "path": "articles/anthropic/2024/6a6668f0175ad72568ff"
+  "path": "articles/anthropic/2024/6a6668f0175ad72568ff",
+  "classification_input_hash": "c44e8b28323ef0721ec717cb6f0528b7f09f7cb88f091e5918ba5238521c44e1"
 }

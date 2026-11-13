@@ -35,11 +35,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ]
+    "llm": "The model is fine-tuned from GPT‑3 using the same general methods we’ve used previously."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/webgpt",
   "last_checked_at": "2026-11-13T05:11:12+00:00",
   "last_error": null,
@@ -48,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:11:12+00:00",
   "content_updated_at": "2026-11-13T05:11:12+00:00",
   "path": "articles/openai/2021/bb1464aabad937f897db",
-  "feed_published_at": "2021-12-16"
+  "feed_published_at": "2021-12-16",
+  "classification_input_hash": "4096bbd6c92fdf44e802e4022b9eabba1393465061efbafb35db089e647dfd50"
 }

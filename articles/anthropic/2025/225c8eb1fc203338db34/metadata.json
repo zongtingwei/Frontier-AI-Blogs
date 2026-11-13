@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "90a01d191c031feb1627fe1ebd262594dc18a3c1981abdbc54e2283495247971",
   "word_count": 117,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-and-alexa-plus",
   "last_checked_at": "2026-11-13T05:05:03+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:03+00:00",
   "content_updated_at": "2026-11-13T05:05:03+00:00",
-  "path": "articles/anthropic/2025/225c8eb1fc203338db34"
+  "path": "articles/anthropic/2025/225c8eb1fc203338db34",
+  "classification_input_hash": "b76d2cc00a18477aa865ea6f26f55aa3f5d56d7f42aa9e5db1f04dc8e43aac7e"
 }

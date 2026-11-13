@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Use skills via the /v1/skills endpoint",
+    "productivity": "Admins can provision these partner skills across their organization, giving teams immediate access to workflows for tools they already use"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/organization-skills-and-directory",
   "last_checked_at": "2026-11-13T05:10:18+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:18+00:00",
   "content_updated_at": "2026-11-13T05:10:18+00:00",
-  "path": "articles/anthropic/2025/a2d009838dad83a86f18"
+  "path": "articles/anthropic/2025/a2d009838dad83a86f18",
+  "classification_input_hash": "9f9f083b0abe26566c0dba846800c52f940bea7db82db834203cc4f593c5c427"
 }

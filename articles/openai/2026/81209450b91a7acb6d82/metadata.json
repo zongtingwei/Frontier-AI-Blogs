@@ -23,20 +23,14 @@
   "content_hash": "3796a800c868d4db9579e4f9bca265d4adf9adb5aa607b46f0d2a2cf909c1c61",
   "word_count": 781,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "cost per attributed order was approximately 90% lower in the conversion-optimized campaign than in the preceding click-focused campaign"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/ads/customers/vistaprint",
   "last_checked_at": "2026-11-13T05:15:37+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:37+00:00",
   "content_updated_at": "2026-11-13T05:15:37+00:00",
-  "path": "articles/openai/2026/81209450b91a7acb6d82"
+  "path": "articles/openai/2026/81209450b91a7acb6d82",
+  "classification_input_hash": "3870212c030f737d2d3621bf610961a2b93cca6eac7b689fde3be691ffc44ddc"
 }

@@ -36,14 +36,12 @@
   "content_hash": "2ad67c512661e3768869ffc3cdf272cd84ba144ccee6ffbeba125517ca3fc68b",
   "word_count": 3834,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/formal-verification",
   "last_checked_at": "2026-11-13T05:13:33+00:00",
   "last_error": null,
@@ -51,5 +49,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
   "content_updated_at": "2026-11-13T05:13:33+00:00",
-  "path": "articles/anthropic/2026/f6a301346a05e615cdbc"
+  "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
+  "classification_input_hash": "6f5bdc31e1a399cd7215ede9bb33894f00e3a174f9cf56a035fc3a69d7760e78"
 }

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "8b5a5563c7f1b41c14e9e42a5c066705697015084891cf45f78dedff794c6b68",
   "word_count": 1308,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the scammers primarily used our models to generate and translate correspondence, create content for their websites and social media accounts, and conduct basic research"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
   "last_checked_at": "2026-11-13T05:07:27+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:27+00:00",
   "content_updated_at": "2026-11-13T05:07:27+00:00",
   "path": "articles/openai/2025/5a67e1abb891f2e03cc5",
-  "feed_published_at": "2025-10-01"
+  "feed_published_at": "2025-10-01",
+  "classification_input_hash": "72e6f4b70ddcadbd89d105f17e865a16a186b6c466cf09854bfe677e982cb5a6"
 }

@@ -37,21 +37,12 @@
   "content_hash": "293b58f457226c23b081ec76eba312f699c162896c15549553460d4c22fc8e18",
   "word_count": 2635,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "linear detectors with AUROC scores above 99% can be created using generic contrast pairs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
   "last_checked_at": "2026-11-13T05:08:24+00:00",
   "last_error": null,
@@ -59,5 +50,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:24+00:00",
   "content_updated_at": "2026-11-13T05:08:24+00:00",
-  "path": "articles/anthropic/2024/72c1254d07071bf79745"
+  "path": "articles/anthropic/2024/72c1254d07071bf79745",
+  "classification_input_hash": "84be51899461823b16e7bde386011881f71c40ed1f384daeba81abc889c85db1"
 }

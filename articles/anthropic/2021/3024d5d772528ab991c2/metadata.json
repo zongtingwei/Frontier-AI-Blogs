@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "We find that ranked preference modeling performs much better than imitation learning, and often scales more favorably with model size."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment",
   "last_checked_at": "2026-11-13T05:05:38+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:38+00:00",
   "content_updated_at": "2026-11-13T05:05:38+00:00",
-  "path": "articles/anthropic/2021/3024d5d772528ab991c2"
+  "path": "articles/anthropic/2021/3024d5d772528ab991c2",
+  "classification_input_hash": "02352d9221a4f6086a700a37a8d3e56be221c339e10e0df5b04e84ad720c87ee"
 }

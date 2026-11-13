@@ -28,18 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "document",
-      "meeting",
-      "workflow"
-    ]
+    "llm": "an MCP server gives Claude access to your external systems, services, and platforms, while skills provide the context Claude needs to use those connections effectively",
+    "productivity": "Analysts doing comparable company analysis spend hours pulling financial metrics from multiple sources, applying the same valuation methodology, and formatting outputs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers",
   "last_checked_at": "2026-11-13T05:12:42+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
   "content_updated_at": "2026-11-13T05:12:42+00:00",
-  "path": "articles/anthropic/2025/e1b7339769bbfb797c91"
+  "path": "articles/anthropic/2025/e1b7339769bbfb797c91",
+  "classification_input_hash": "e1d643ec419cb5727f31a38f57782762b36f1d0e36687e6a51024569e6d09ceb"
 }

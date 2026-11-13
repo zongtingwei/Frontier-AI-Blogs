@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "474a8a682a23ed2a6ecaf39d64a504483b2199701bba503d888a656d3f4c6e93",
   "word_count": 475,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "drug discovery"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/eu-code-practice",
   "last_checked_at": "2026-11-13T05:12:04+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:04+00:00",
   "content_updated_at": "2026-11-13T05:12:04+00:00",
-  "path": "articles/anthropic/2025/d2d165078e5dd023c5b6"
+  "path": "articles/anthropic/2025/d2d165078e5dd023c5b6",
+  "classification_input_hash": "b05dd60ff9d3cffd6b80fb1e76f860668d0419e0d66549350fb8856d20e45c41"
 }

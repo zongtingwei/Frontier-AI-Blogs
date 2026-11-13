@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "OpenAI’s real-time API and multimodality for audio. For our use case, where we’re building a superhuman AI speaking tutor"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/speak-connor-zwick",
   "last_checked_at": "2026-11-13T05:05:08+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:08+00:00",
   "content_updated_at": "2026-11-13T05:05:08+00:00",
   "path": "articles/openai/2025/23eb001d7d0388920781",
-  "feed_published_at": "2025-04-22"
+  "feed_published_at": "2025-04-22",
+  "classification_input_hash": "e1cfacb683de3c1dfede84d1cdfc494c5e335f7f44786a8ba0ae527bd6c6c385"
 }

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "c0d83b8bb0acff7f5ade387693a76fc2a22d2d355fe8d37b0cb4e96eda42a6f5",
   "word_count": 153,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "explored topics like AI safety, contrastive learning, generative modeling, scaling laws, auto-encoding multi-objective tasks, test time compute, NLP segmentation strategies"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2021-final-projects",
   "last_checked_at": "2026-11-13T05:05:48+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:48+00:00",
   "content_updated_at": "2026-11-13T05:05:48+00:00",
   "path": "articles/openai/2021/332821c365c3be27c349",
-  "feed_published_at": "2021-05-10"
+  "feed_published_at": "2021-05-10",
+  "classification_input_hash": "e08322a0722bc2beeec6de941083b66473653f5611dc259b17aadba1fbd5d0a9"
 }

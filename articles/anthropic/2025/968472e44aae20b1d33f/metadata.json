@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "d39821b2158fcfdcd8cd8ce7c7d2701b5c19607c2bf7d1f8e475972cc18777a7",
   "word_count": 2169,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-policy-responses",
   "last_checked_at": "2026-11-13T05:09:47+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:47+00:00",
   "content_updated_at": "2026-11-13T05:09:47+00:00",
-  "path": "articles/anthropic/2025/968472e44aae20b1d33f"
+  "path": "articles/anthropic/2025/968472e44aae20b1d33f",
+  "classification_input_hash": "9f00fc8990faf6e4c8d9f59607b91956dfaa4da6f0080b502253b5478eeab432"
 }

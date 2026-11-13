@@ -31,20 +31,12 @@
   "content_hash": "4e3988fb78a881f3f3d3d65cc205def994417621ed4a03667bb4783f8bf6dd5d",
   "word_count": 732,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "provides funding and Anthropic mentorship for engineers and researchers to investigate some of Anthropic’s highest priority AI safety research questions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
   "last_checked_at": "2026-11-13T05:16:24+00:00",
   "last_error": null,
@@ -54,5 +46,6 @@
   "content_updated_at": "2026-11-13T05:07:08+00:00",
   "path": "articles/anthropic/undated/546068986a6a1b90bd29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5b7dec91784c9d54c432e684c5b526df0cbcda5536b83cd8469602cb1e55a4c1"
 }

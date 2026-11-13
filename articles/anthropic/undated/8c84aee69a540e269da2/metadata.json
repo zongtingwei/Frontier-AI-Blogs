@@ -21,20 +21,12 @@
   "content_hash": "c949538e32bb5858b5306e576821a214d5fb096464da9db981886c3d07546dda",
   "word_count": 816,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "productivity": [
-      "presentation",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "30% reduction in time spent on routine tasks, freeing teams for higher-value work for customers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/try",
   "last_checked_at": "2026-11-13T05:09:26+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:26+00:00",
   "content_updated_at": "2026-11-13T05:09:26+00:00",
-  "path": "articles/anthropic/undated/8c84aee69a540e269da2"
+  "path": "articles/anthropic/undated/8c84aee69a540e269da2",
+  "classification_input_hash": "47e886ad2c04c6db5359e67da42380c339192d9660cc3b88986c467d597737eb"
 }

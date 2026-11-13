@@ -26,11 +26,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "spreadsheet"
-    ]
+    "productivity": "It's a version of Claude that reads and writes files on your computer, uses your connected work apps, and runs multi-step tasks on your behalf"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/claude-cowork-product-guide",
   "last_checked_at": "2026-11-13T05:09:04+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:04+00:00",
   "content_updated_at": "2026-11-13T05:09:04+00:00",
-  "path": "articles/anthropic/undated/84725ccfd93032acc4cf"
+  "path": "articles/anthropic/undated/84725ccfd93032acc4cf",
+  "classification_input_hash": "425d3bec5feac346f6166d4d7fa385cb9c3e4dba6abcd03dca2158d1a5cf5f9e"
 }

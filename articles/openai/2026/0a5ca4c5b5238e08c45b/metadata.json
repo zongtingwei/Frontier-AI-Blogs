@@ -30,18 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Evaluate models on the work they need to perform. Use evals that reflect real tasks, including edge cases, and define “good enough” before testing.",
+    "productivity": "Enterprise leaders should treat governance as the operating layer that determines which AI work can scale."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
   "last_checked_at": "2026-11-13T05:04:06+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:04:06+00:00",
   "content_updated_at": "2026-11-13T05:04:06+00:00",
   "path": "articles/openai/2026/0a5ca4c5b5238e08c45b",
-  "feed_published_at": "2026-07-14"
+  "feed_published_at": "2026-07-14",
+  "classification_input_hash": "523ff2e3853c2e3647085a1338b26fc65d70b9da110df022789d6369acc5329e"
 }

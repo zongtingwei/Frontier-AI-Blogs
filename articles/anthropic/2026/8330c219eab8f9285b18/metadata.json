@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "10b604baa39ae37c7113b1018f7481c7b8cb4db3a3546916201f3ae6344fdadd",
   "word_count": 855,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "automates repetitive production tasks across pro creative workflows - such as batch image adjustments, layer renaming, and file export"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-creative-work",
   "last_checked_at": "2026-11-13T05:09:01+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:01+00:00",
   "content_updated_at": "2026-11-13T05:09:01+00:00",
-  "path": "articles/anthropic/2026/8330c219eab8f9285b18"
+  "path": "articles/anthropic/2026/8330c219eab8f9285b18",
+  "classification_input_hash": "fc9cb74fd3014423a2fab129d8e9a56f83d3efd640ac402d6071682622d6ccdf"
 }

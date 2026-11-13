@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow"
-    ]
+    "llm": "Eve evaluates model candidates against a proprietary benchmark it calls PlaintiffBench: around 420 test suites run against every model the company uses.",
+    "productivity": "a single case file arrives as anywhere from 2,000 to 100,000 pages of unstructured records, which a paralegal previously analyzed line by line to build a medical chronology."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/eve-legal",
   "last_checked_at": "2026-11-13T05:05:37+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:37+00:00",
   "content_updated_at": "2026-11-13T05:05:37+00:00",
-  "path": "articles/anthropic/undated/2f4b5add3326d300c698"
+  "path": "articles/anthropic/undated/2f4b5add3326d300c698",
+  "classification_input_hash": "5e884229c4be3bcbb25854f76315e05a68c5c805fb9a013497a06c01c4c088b9"
 }

@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Custom eval system built on the OpenAI Evals framework to define and measure answer quality",
+    "productivity": "an intelligent, conversational real-estate assistant"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scout24",
   "last_checked_at": "2026-11-13T05:04:01+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:01+00:00",
   "content_updated_at": "2026-11-13T05:04:01+00:00",
   "path": "articles/openai/2025/083ba9e3ddeadaa08308",
-  "feed_published_at": "2025-12-09"
+  "feed_published_at": "2025-12-09",
+  "classification_input_hash": "8d9485bc9db4648e8a188a3ec0da6ab9da4f839996b2fa3621f1b078c2cdffb5"
 }

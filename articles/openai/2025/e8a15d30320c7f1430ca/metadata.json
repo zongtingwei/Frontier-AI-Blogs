@@ -26,7 +26,7 @@
   "word_count": 490,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/built-to-benefit-everyone",
   "last_checked_at": "2026-11-13T05:13:00+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:13:00+00:00",
   "content_updated_at": "2026-11-13T05:13:00+00:00",
   "path": "articles/openai/2025/e8a15d30320c7f1430ca",
-  "feed_published_at": "2025-10-28"
+  "feed_published_at": "2025-10-28",
+  "classification_input_hash": "971aa4336e9e65b867b352a845011dd36769b7a12673c96cb5f6f9860ef82220"
 }

@@ -22,24 +22,13 @@
   "word_count": 1286,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Claude arrived at an approach matching GEPA, a published prompt-evolution technique nobody had pointed it to",
+    "productivity": "They now have more than 60 automated processes for month-end, quarter-end, and payroll"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/league-qa",
   "last_checked_at": "2026-11-13T05:03:25+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:25+00:00",
   "content_updated_at": "2026-11-13T05:03:25+00:00",
-  "path": "articles/anthropic/undated/009dc49eace7c22cd307"
+  "path": "articles/anthropic/undated/009dc49eace7c22cd307",
+  "classification_input_hash": "93fa1c360365fa18a0dfaaa4d723ee25a8e4b8dcfb1658f0a76d9ccba4b28e2e"
 }

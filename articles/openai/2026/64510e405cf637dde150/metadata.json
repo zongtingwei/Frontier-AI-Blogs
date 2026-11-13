@@ -28,19 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "a new set of agentic primitives that make long-horizon work more practical",
+    "productivity": "Skills reduce prompt spaghetti by moving stable procedures and examples into a reusable bundle."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/skills-shell-tips",
   "last_checked_at": "2026-11-13T05:19:42+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:07:51+00:00",
   "path": "articles/openai/2026/64510e405cf637dde150",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0ef373a09bbc75a86283d570cd2b4da51025d469d717581491eefa12c7a3eb49"
 }

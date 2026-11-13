@@ -27,19 +27,12 @@
   "content_hash": "b4d6b62a7ed119419b66fd6b8062b7107887dde5245026b161b4f70a5198ac36",
   "word_count": 827,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "productivity": "Workers return to tasks outside their occupational boundaries, and these activities become a larger part of their observed AI use over time"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unlocking-new-ways-of-working",
   "last_checked_at": "2026-11-13T05:08:49+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:49+00:00",
   "content_updated_at": "2026-11-13T05:08:49+00:00",
   "path": "articles/openai/2026/7d2872733a614740ea67",
-  "feed_published_at": "2026-09-16"
+  "feed_published_at": "2026-09-16",
+  "classification_input_hash": "33a35c885a013936daaef3bee0f368549763450eaf3c9c7e26ca5c15c80ba020"
 }

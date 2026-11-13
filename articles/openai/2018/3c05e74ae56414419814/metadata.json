@@ -25,15 +25,12 @@
   "content_hash": "a8f994bbc60a8a13bb5c829388fc81037dc00ccd0680d56f010343e8d549b50f",
   "word_count": 333,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
+    "productivity": "Each Fellow will be mentored by an OpenAI researcher and have the chance to work within one of our research teams"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-fellows",
   "last_checked_at": "2026-11-13T05:06:15+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:15+00:00",
   "content_updated_at": "2026-11-13T05:06:15+00:00",
   "path": "articles/openai/2018/3c05e74ae56414419814",
-  "feed_published_at": "2018-05-30"
+  "feed_published_at": "2018-05-30",
+  "classification_input_hash": "864e380efe792e75a1181a68bc71e45137af1f06c70dc035acae226dca73b980"
 }

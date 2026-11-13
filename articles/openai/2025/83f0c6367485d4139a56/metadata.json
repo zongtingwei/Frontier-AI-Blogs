@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "GPT‑5.1 dynamically adapts how much time it spends thinking based on the complexity of the task",
+    "productivity": "The freeform `apply_patch` tool lets GPT‑5.1 create, update, and delete files in a codebase using structured diffs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-for-developers",
   "last_checked_at": "2026-11-13T05:09:04+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:04+00:00",
   "content_updated_at": "2026-11-13T05:09:04+00:00",
   "path": "articles/openai/2025/83f0c6367485d4139a56",
-  "feed_published_at": "2025-11-13"
+  "feed_published_at": "2025-11-13",
+  "classification_input_hash": "a426bbb00a15b028d261a431389296ca4c81ca10bbfa501b58832363091e2d19"
 }

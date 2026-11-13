@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "graded each candidate on factual reliability, instruction-following across long agentic chains, latency and cost per task",
+    "productivity": "The campaign-optimization cycle compressed from 5 to 7 working days to under 24 hours"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jakala",
   "last_checked_at": "2026-11-13T05:06:39+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:39+00:00",
   "content_updated_at": "2026-11-13T05:06:39+00:00",
-  "path": "articles/anthropic/undated/47012693fcef04398ff2"
+  "path": "articles/anthropic/undated/47012693fcef04398ff2",
+  "classification_input_hash": "52e7aebcbc7b986b4146944160287142fc46fc1606aafdab7cf79a37c4c7ea24"
 }

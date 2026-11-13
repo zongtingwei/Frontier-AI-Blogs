@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "meeting"
-    ]
+    "llm": "At runtime, agents access secrets like API keys as environment variables, so they can authenticate CLI tools and other services without hardcoding credentials into prompts or code.",
+    "productivity": "Use it for recurring work like a nightly data sync, a weekly compliance scan, or a daily digest."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents",
   "last_checked_at": "2026-11-13T05:13:11+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:11+00:00",
   "content_updated_at": "2026-11-13T05:13:11+00:00",
-  "path": "articles/anthropic/2026/ecdbe8dbd39277f4022c"
+  "path": "articles/anthropic/2026/ecdbe8dbd39277f4022c",
+  "classification_input_hash": "856d992d541038415c23126407a4dbce0154db60996b0e1b4165cea0cccf5a16"
 }

@@ -26,25 +26,14 @@
   "content_hash": "426b83b318d3d9ac134dfff44708240915d94679df35a64bc51eeb30a861dd9c",
   "word_count": 2651,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "productivity": "Bedirhan built Medkit across four separate Claude Code sessions (voice engine, content generation, 3D game layer, and a core app), keeping each context clean",
+    "life-sciences": "medical students practice diagnosing and treating simulated patients, using the tool to take medical history, order labs, read imaging, diagnose, and prescribe treatment."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
   "last_checked_at": "2026-11-13T05:05:15+00:00",
   "last_error": null,
@@ -52,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:15+00:00",
   "content_updated_at": "2026-11-13T05:05:15+00:00",
-  "path": "articles/anthropic/2026/2759900a2af00962512c"
+  "path": "articles/anthropic/2026/2759900a2af00962512c",
+  "classification_input_hash": "e7cc0e9c7662d48f07ce73dad6ad98ae240387a3d34ca21d7ea95354e6a57053"
 }

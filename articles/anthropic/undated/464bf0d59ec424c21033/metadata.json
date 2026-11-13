@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "When Claude Sonnet 4 arrived, Warp’s team saw a step-change in coding capability.",
+    "productivity": "the agent could take on full software development lifecycle work: writing code, running tests, reviewing diffs, debugging across a codebase."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/warp",
   "last_checked_at": "2026-11-13T05:06:38+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:38+00:00",
   "content_updated_at": "2026-11-13T05:06:38+00:00",
-  "path": "articles/anthropic/undated/464bf0d59ec424c21033"
+  "path": "articles/anthropic/undated/464bf0d59ec424c21033",
+  "classification_input_hash": "2e2fe4877bd4b0963d45d1ae5a662c7d5e8bfe3a77c29747f3510057e026ce31"
 }

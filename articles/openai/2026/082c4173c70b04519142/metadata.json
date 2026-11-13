@@ -24,20 +24,9 @@
   "language": "en-US",
   "content_hash": "24f80c45c44c1459e1565463e4d602978dfed67c6c735eba75855c86fe15f1f2",
   "word_count": 889,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "coding"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
   "last_checked_at": "2026-11-13T05:04:01+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:04:01+00:00",
   "content_updated_at": "2026-11-13T05:04:01+00:00",
   "path": "articles/openai/2026/082c4173c70b04519142",
-  "feed_published_at": "2026-07-22"
+  "feed_published_at": "2026-07-22",
+  "classification_input_hash": "16d3a44651e4e8b661c98e6a9781b35104acca69497d6d86ce1e1465216b5a53"
 }

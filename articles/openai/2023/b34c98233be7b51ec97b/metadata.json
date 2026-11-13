@@ -29,20 +29,12 @@
   "content_hash": "30d574506451e2163f27491f5a7b9b860d101b2b477e33d56fcad20b921191d2",
   "word_count": 1501,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "An initial “pre-training” phase comes first, in which the model learns to predict the next word in a sentence"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-should-ai-systems-behave",
   "last_checked_at": "2026-11-13T05:10:53+00:00",
   "last_error": null,
@@ -51,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:10:53+00:00",
   "content_updated_at": "2026-11-13T05:10:53+00:00",
   "path": "articles/openai/2023/b34c98233be7b51ec97b",
-  "feed_published_at": "2023-02-16"
+  "feed_published_at": "2023-02-16",
+  "classification_input_hash": "d10045f711a210e555af936d9c2563e18057c9e5778af05ffb85ac607bb7f256"
 }

@@ -26,16 +26,12 @@
   "content_hash": "0335f08ebd89d5b2d6b59d568af6c978445a01c58f2cf56514d9ff34fdca3702",
   "word_count": 585,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Over the past year, we've seen rapid advances in agentic capabilities. We've released our own agentic tools like Claude Code and Computer Use"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/usage-policy-update",
   "last_checked_at": "2026-11-13T05:04:46+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:46+00:00",
   "content_updated_at": "2026-11-13T05:04:46+00:00",
-  "path": "articles/anthropic/2025/1b78f0aebe0fadea1377"
+  "path": "articles/anthropic/2025/1b78f0aebe0fadea1377",
+  "classification_input_hash": "d7f101ca24bc48d372192f924ec27e6063ae1ccfdb32d3965c20662ea49e1f80"
 }

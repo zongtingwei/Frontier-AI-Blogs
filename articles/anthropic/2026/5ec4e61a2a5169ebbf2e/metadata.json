@@ -32,11 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "evaluating and red-teaming models, conducting alignment assessments, and testing model safeguards"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
   "last_checked_at": "2026-11-13T05:07:36+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:36+00:00",
   "content_updated_at": "2026-11-13T05:07:36+00:00",
-  "path": "articles/anthropic/2026/5ec4e61a2a5169ebbf2e"
+  "path": "articles/anthropic/2026/5ec4e61a2a5169ebbf2e",
+  "classification_input_hash": "80416a75bf8174910a56ba33a3a80b7a996930f7e91d3ca988b65bfc72801167"
 }

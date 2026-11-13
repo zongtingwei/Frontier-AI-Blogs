@@ -25,20 +25,12 @@
   "content_hash": "4260831e5a5b8c0334aebe80234922ec826e5279a8a48cd1625b095fda09e297",
   "word_count": 1462,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "For reseller support, agents autonomously resolve day-to-day operational requests: sending catalogs, answering questions about payment slips"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/grupo-boticario",
   "last_checked_at": "2026-11-13T05:09:12+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:12+00:00",
   "content_updated_at": "2026-11-13T05:09:12+00:00",
   "path": "articles/openai/2026/86dbfdb5b436c283839e",
-  "feed_published_at": "2026-10-16"
+  "feed_published_at": "2026-10-16",
+  "classification_input_hash": "3781988ff8e3db7537b09d58f67efa969ec2e5f0920798040e77782c53ec8b54"
 }

@@ -25,21 +25,12 @@
   "content_hash": "e43a44ff281d0e28ab28c0c274e7fed783f99c986bfbbcd3a0bd1c9a915e61fe",
   "word_count": 1494,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "using ChatGPT for tasks such as research, drafting, and organizing key points has become standard practice, while humans continue to hold final decision making responsibility. Codex is also helping people move faster in design discussions, code review, and documentation."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cyberagent",
   "last_checked_at": "2026-11-13T05:09:46+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:46+00:00",
   "content_updated_at": "2026-11-13T05:09:46+00:00",
   "path": "articles/openai/2026/95384e9055c3b715bb5c",
-  "feed_published_at": "2026-04-09"
+  "feed_published_at": "2026-04-09",
+  "classification_input_hash": "6a6ceafdc946c5d79a0a7a262bc4b0b8a9e3a2d0702a95f80ee1065f20d701fc"
 }

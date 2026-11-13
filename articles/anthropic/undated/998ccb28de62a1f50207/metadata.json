@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "We see consistently strong performance from Claude 3 models for thoughtful, holistic, and contextualized code generation and other software development-related tasks",
+    "productivity": "features for generative coding, interactive chat, planning summarization, and explaining and remediating software vulnerabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gitlab",
   "last_checked_at": "2026-11-13T05:09:54+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:54+00:00",
   "content_updated_at": "2026-11-13T05:09:54+00:00",
-  "path": "articles/anthropic/undated/998ccb28de62a1f50207"
+  "path": "articles/anthropic/undated/998ccb28de62a1f50207",
+  "classification_input_hash": "5c98b12a4456a2a8cfff41dbe74c70df58ee937a00e95dbf166e526bde82f798"
 }

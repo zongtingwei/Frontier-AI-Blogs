@@ -26,18 +26,12 @@
   "content_hash": "398c3182c9be0cfe964121d233ee2c6debf7d913150a697f6b6315985c125506",
   "word_count": 638,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "DXC is using Claude to help enterprise customers analyze, refactor, and modernize legacy codebases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/dxc-anthropic-alliance",
   "last_checked_at": "2026-11-13T05:11:21+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:21+00:00",
   "content_updated_at": "2026-11-13T05:11:21+00:00",
-  "path": "articles/anthropic/2026/bf5c018b2741ad1d6647"
+  "path": "articles/anthropic/2026/bf5c018b2741ad1d6647",
+  "classification_input_hash": "51dbefc25b73ecc8c51fb5931d10fa75f06294a53545cfcc4bbd640f8d4a6069"
 }

@@ -21,20 +21,12 @@
   "content_hash": "4693d249925e74602897f51519e2df8d82b2fc78b0394843017e80f26ed0fe2b",
   "word_count": 621,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "llm": "Memory is optimized against internal benchmarks for long-running agents that improve across sessions and share what they've learned with each other."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-managed-agents-memory",
   "last_checked_at": "2026-11-13T05:08:32+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:32+00:00",
   "content_updated_at": "2026-11-13T05:08:32+00:00",
-  "path": "articles/anthropic/2026/75487ef850f807dc84af"
+  "path": "articles/anthropic/2026/75487ef850f807dc84af",
+  "classification_input_hash": "7320a72654a47bbf51c698f05e6348002677dfcc9ab1d1c612642caf29726ce9"
 }

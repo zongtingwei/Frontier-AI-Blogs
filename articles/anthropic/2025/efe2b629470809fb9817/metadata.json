@@ -21,22 +21,12 @@
   "content_hash": "aa3280fe5e1508da9664e73632fb913a797ed52f9b248c43245d8818f36a77ac",
   "word_count": 414,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Search and analyze documents across sites and libraries, from project specifications to strategic plans, without manually uploading files to Claude."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/productivity-platforms",
   "last_checked_at": "2026-11-13T05:13:20+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:20+00:00",
   "content_updated_at": "2026-11-13T05:13:20+00:00",
-  "path": "articles/anthropic/2025/efe2b629470809fb9817"
+  "path": "articles/anthropic/2025/efe2b629470809fb9817",
+  "classification_input_hash": "30b31489e0539dbf0e1b969b16630c57767fa30a11f282660369a248f22ab0ca"
 }

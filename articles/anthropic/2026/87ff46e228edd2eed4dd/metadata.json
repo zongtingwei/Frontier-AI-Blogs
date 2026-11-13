@@ -33,23 +33,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "genomics",
-      "life sciences",
-      "biomedical",
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "evaluations of Claude’s agentic performance on detailed simulations of medical and scientific tasks",
+    "productivity": "Speed up reviews of prior authorization requests",
+    "life-sciences": "Drafting clinical trial protocols. Claude can create a draft of a clinical trial protocol that takes FDA and NIH requirements into account"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/healthcare-life-sciences",
   "last_checked_at": "2026-11-13T05:09:12+00:00",
   "last_error": null,
@@ -57,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:12+00:00",
   "content_updated_at": "2026-11-13T05:09:12+00:00",
-  "path": "articles/anthropic/2026/87ff46e228edd2eed4dd"
+  "path": "articles/anthropic/2026/87ff46e228edd2eed4dd",
+  "classification_input_hash": "b847d493bb2e88c5c223778c252829536e2835dd14c33f952be2344ca4380fdc"
 }

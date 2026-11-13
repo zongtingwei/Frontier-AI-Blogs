@@ -21,25 +21,12 @@
   "content_hash": "c6c7dd495457546db5efd232d713b1553a7e9b4fad09149912b6c54701a3096f",
   "word_count": 1054,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Developers use Claude through tools like GitHub Copilot, Cline and Claude Code for software development, while team members across every department create custom AI solutions tailored for their specific needs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/telus",
   "last_checked_at": "2026-11-13T05:08:53+00:00",
   "last_error": null,
@@ -47,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:53+00:00",
   "content_updated_at": "2026-11-13T05:08:53+00:00",
-  "path": "articles/anthropic/undated/7f65c921a8cefe342793"
+  "path": "articles/anthropic/undated/7f65c921a8cefe342793",
+  "classification_input_hash": "94ddc58dd05fc2cb081b5dfc486f12749d989c4e6ea9a8316ddcaf5f6c891b5d"
 }

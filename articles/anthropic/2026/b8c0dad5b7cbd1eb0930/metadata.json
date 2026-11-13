@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ]
+    "llm": "Petri automated-behavioral-auditing tool with new realism mitigations to counter eval-awareness, an expanded seed library with 70 new scenarios, and evaluation results for more recent frontier models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/petri-v2",
   "last_checked_at": "2026-11-13T05:16:39+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:11:04+00:00",
   "path": "articles/anthropic/2026/b8c0dad5b7cbd1eb0930",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9682cd452565de8d2b61194b15b42a3c7b1161ba1c4dfdbdb63bb63db8856ede"
 }

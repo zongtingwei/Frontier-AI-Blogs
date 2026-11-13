@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "6814c40ad7affe759be2023973122ff308a4bc62af9451ef5266e7e9e546943b",
   "word_count": 263,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
   "last_checked_at": "2026-11-13T05:05:42+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:42+00:00",
   "content_updated_at": "2026-11-13T05:05:42+00:00",
-  "path": "articles/anthropic/2025/30f741a6da96462c63df"
+  "path": "articles/anthropic/2025/30f741a6da96462c63df",
+  "classification_input_hash": "f54bb38bd28e42552481e5f5349a954b9cb8b5a3de2962b08738cc88193c7df2"
 }

@@ -26,27 +26,14 @@
   "content_hash": "84d22a1f1ae3e528aff5fbfaca9c0e5a3df03bd5fb05a070c0e6c02bd0af4243",
   "word_count": 831,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "productivity": "Teams use Claude Code to write and review code, debug issues, automate repetitive development tasks, and speed up internal tooling",
+    "life-sciences": "Claude will support tasks like research analysis, claims authorization, and more—all while operating within ServiceNow’s governed platform"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/servicenow-anthropic-claude",
   "last_checked_at": "2026-11-13T05:09:43+00:00",
   "last_error": null,
@@ -54,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:43+00:00",
   "content_updated_at": "2026-11-13T05:09:43+00:00",
-  "path": "articles/anthropic/2026/94f6451e3643ff77788b"
+  "path": "articles/anthropic/2026/94f6451e3643ff77788b",
+  "classification_input_hash": "a077ffa4f8fff56b99252be391b5cb5d2bcf5d7bd3ee9d8fce5899b10c682c77"
 }

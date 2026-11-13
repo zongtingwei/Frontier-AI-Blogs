@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "1facae1f35455319844b80fc89000fabdd53a447e738482ce9f9d23fcb3c0fcc",
   "word_count": 450,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we describe two clusters of ChatGPT accounts likely originating from China that we banned after they used our models in support of apparent covert influence operations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
   "last_checked_at": "2026-11-13T05:05:18+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:05:18+00:00",
   "content_updated_at": "2026-11-13T05:05:18+00:00",
   "path": "articles/openai/2026/27870879434904650fc8",
-  "feed_published_at": "2026-06-10"
+  "feed_published_at": "2026-06-10",
+  "classification_input_hash": "5e1c4f5f99ddba3d8f13892a049da0edd4658c58dc32182c9818b6c31669738e"
 }

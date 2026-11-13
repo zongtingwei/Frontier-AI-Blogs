@@ -21,18 +21,12 @@
   "content_hash": "e1b9423e54906b29bbb7b44e09df0ae2e2c64b834ccdc10013dac2cf3c8c2592",
   "word_count": 489,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Before each tool call runs, a classifier reviews it to check for potentially destructive actions like mass deleting files, sensitive data exfiltration, or malicious code execution."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/auto-mode",
   "last_checked_at": "2026-11-13T05:10:38+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:38+00:00",
   "content_updated_at": "2026-11-13T05:10:38+00:00",
-  "path": "articles/anthropic/2026/ad109819fa129f18ccdc"
+  "path": "articles/anthropic/2026/ad109819fa129f18ccdc",
+  "classification_input_hash": "c50aded551a58fbfe6feb918b95162068510b53d2c9880d36989cc6cca52906d"
 }

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "a71499b097c512bf54cb1b585c52793957e711c6bdf20fa4beeae71037265a69",
   "word_count": 150,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "embedded natively, deep in the architecture of our omnimodal GPT‑4o model"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
   "last_checked_at": "2026-11-13T05:07:05+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:05+00:00",
   "content_updated_at": "2026-11-13T05:07:05+00:00",
   "path": "articles/openai/2025/5223fe491ee43b1cfcb3",
-  "feed_published_at": "2025-03-25"
+  "feed_published_at": "2025-03-25",
+  "classification_input_hash": "0e3f9823d7ba1449bd6498e9870ed3ba0730c9a8048762d3b883fd7aea086447"
 }

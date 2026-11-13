@@ -21,15 +21,12 @@
   "content_hash": "d7f7c1018a02f6220249ee6596dcf06ce7b84388ccf0f6faa6f21c306ed3fbd2",
   "word_count": 538,
   "tags": [
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "productivity": "AI Force is how HCLTech delivers IT support, code remediation, and digital employee services for the enterprises it serves. Claude and Claude Code go into that platform with policy guardrails and exception handling."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
   "last_checked_at": "2026-11-13T05:06:55+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:55+00:00",
   "content_updated_at": "2026-11-13T05:06:55+00:00",
-  "path": "articles/anthropic/2026/4e2150af12a97398f6e5"
+  "path": "articles/anthropic/2026/4e2150af12a97398f6e5",
+  "classification_input_hash": "98f4fce78f6101ff53dfd70f00dd7215a3a3621cfd0df2cdee2a2960f43b92a5"
 }

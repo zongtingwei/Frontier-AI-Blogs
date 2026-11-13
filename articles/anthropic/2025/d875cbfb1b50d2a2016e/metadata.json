@@ -58,14 +58,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "alignment",
-      "context"
-    ]
+    "llm": "We use a suite of testbed settings where models lie—i.e. generate statements they believe to be false—to evaluate honesty and lie detection techniques."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/honesty-elicitation",
   "last_checked_at": "2026-11-13T05:16:42+00:00",
   "last_error": null,
@@ -75,5 +70,6 @@
   "content_updated_at": "2026-11-13T05:12:16+00:00",
   "path": "articles/anthropic/2025/d875cbfb1b50d2a2016e",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9a53fd4ffd17e59b138991f1ac4e93fbebf4e1f89a5fffb95ef3920bc858c27c"
 }

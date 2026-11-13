@@ -21,20 +21,12 @@
   "content_hash": "423500177ed3a9a83f827ebc4b472797e7dfd3080cc4fb57af3d973c9ecb4144",
   "word_count": 916,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "excel",
-      "document",
-      "enterprise"
-    ]
+    "productivity": "IDC's engineers rebuilt the internal data repository its analysts use for research in three weeks instead of an estimated three months"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
   "last_checked_at": "2026-11-13T05:09:05+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:05+00:00",
   "content_updated_at": "2026-11-13T05:09:05+00:00",
-  "path": "articles/anthropic/2026/84b4c4707efe8f21fc46"
+  "path": "articles/anthropic/2026/84b4c4707efe8f21fc46",
+  "classification_input_hash": "b6a60c1347de4bb7daad8a646fda451369bd9611ce73d3cc19859fe334d6546e"
 }

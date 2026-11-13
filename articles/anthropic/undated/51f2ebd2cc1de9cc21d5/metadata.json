@@ -26,18 +26,13 @@
   "word_count": 1465,
   "tags": [
     "llm",
-    "productivity"
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we employed four complementary methods to identify and analyze these heads, including a novel method based on ICA.",
+    "life-sciences": "we were interested in seeing what features we could find in Claude 3 Sonnet that were specific to bioweapons."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/september-update/index.html",
   "last_checked_at": "2026-11-13T05:07:02+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:02+00:00",
   "content_updated_at": "2026-11-13T05:07:02+00:00",
   "path": "articles/anthropic/undated/51f2ebd2cc1de9cc21d5",
-  "feed_updated_at": "2024-10-01T00:00:00+00:00"
+  "feed_updated_at": "2024-10-01T00:00:00+00:00",
+  "classification_input_hash": "2e9a54a4f90bc87e53312b7f4034e479ca8a05a69565e991adbb94122b986a46"
 }

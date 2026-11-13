@@ -27,23 +27,14 @@
   "content_hash": "98a4b66d8ada69783d7d44525cc74f96a03f062fb9f47929e9dfa60c822ff9d6",
   "word_count": 268,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "collaboration"
-    ]
+    "productivity": "a daily brief, weekly update, decision memo, launch kit, financial review, or workflow audit"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
   "last_checked_at": "2026-11-13T05:15:53+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:53+00:00",
   "content_updated_at": "2026-11-13T05:15:53+00:00",
-  "path": "articles/openai/2026/ac90ade86eae5c0db28c"
+  "path": "articles/openai/2026/ac90ade86eae5c0db28c",
+  "classification_input_hash": "b8ed94b3cd9c68fa8aa19642c1b5c6b5f0e550d1ebf3a0e922ac5d3e0295075a"
 }

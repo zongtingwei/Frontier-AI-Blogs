@@ -37,17 +37,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "enterprise"
-    ]
+    "llm": "a single agent with skills consistently has outperformed both the one-prompt-for-everything design and the subagent design on quality",
+    "productivity": "Some agents face the business: they answer questions about sales, run promotions and campaigns, and manage inventory and pricing."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
   "last_checked_at": "2026-11-13T05:06:03+00:00",
   "last_error": null,
@@ -55,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:03+00:00",
   "content_updated_at": "2026-11-13T05:06:03+00:00",
-  "path": "articles/anthropic/2026/3827492c2fe535df9f60"
+  "path": "articles/anthropic/2026/3827492c2fe535df9f60",
+  "classification_input_hash": "3eceffda259a7bd94428bb0c690854c78c3cb27280d37897a3b7a4e664f20e7b"
 }

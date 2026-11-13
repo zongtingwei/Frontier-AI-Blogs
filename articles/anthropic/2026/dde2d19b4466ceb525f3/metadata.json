@@ -21,18 +21,12 @@
   "content_hash": "3806ef231e72fabba261256c345875f7b31ef9e526998ac5f1f797e34bedb20e",
   "word_count": 351,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Security and compliance teams can track user activity, monitor configuration changes, and integrate Claude usage data into their existing compliance infrastructure"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-platform-compliance-api",
   "last_checked_at": "2026-11-13T05:12:30+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:30+00:00",
   "content_updated_at": "2026-11-13T05:12:30+00:00",
-  "path": "articles/anthropic/2026/dde2d19b4466ceb525f3"
+  "path": "articles/anthropic/2026/dde2d19b4466ceb525f3",
+  "classification_input_hash": "ca9b3a1b2e688bb2f1c4cdd03f2b193c24a222c1eb045a501008dbc79ae73270"
 }

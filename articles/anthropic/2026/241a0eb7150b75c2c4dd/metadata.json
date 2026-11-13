@@ -30,11 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "more than 1,500 engineers and technical staff at the Government Technology Agency of Singapore (GovTech Singapore) have adopted Claude Code to modernize government systems and speed up software delivery"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/singapore-office-opening",
   "last_checked_at": "2026-11-13T05:05:07+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:07+00:00",
   "content_updated_at": "2026-11-13T05:05:07+00:00",
-  "path": "articles/anthropic/2026/241a0eb7150b75c2c4dd"
+  "path": "articles/anthropic/2026/241a0eb7150b75c2c4dd",
+  "classification_input_hash": "4682d57d3a0a8754b26ef48491cffba40f2f68d7b107748572bfca72e7eee223"
 }

@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "we started leveraging Haiku 4.5 as an LLM Judge specifically focused on self-harm and mental distress concerns",
+    "productivity": "MagicSchool’s AI-powered platform helps teachers save time by streamlining lesson planning, providing personalized student feedback"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/magicschool-qa",
   "last_checked_at": "2026-11-13T05:06:20+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:20+00:00",
   "content_updated_at": "2026-11-13T05:06:20+00:00",
-  "path": "articles/anthropic/undated/3f74f0c4d15c0fd10bed"
+  "path": "articles/anthropic/undated/3f74f0c4d15c0fd10bed",
+  "classification_input_hash": "926fd063988cb40e5264d70efe768f0e6f5bd20e31f7bb0ca093b4e2c6a18a89"
 }

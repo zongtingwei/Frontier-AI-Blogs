@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "document",
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "We've given Claude access to a private computer environment where it can write code and run programs to produce the files and analyses you need.",
+    "productivity": "Build spreadsheets: Describe what you need—financial models with scenario analysis, project trackers with automated dashboards, or budget templates with variance calculations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/create-files",
   "last_checked_at": "2026-11-13T05:06:54+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:54+00:00",
   "content_updated_at": "2026-11-13T05:06:54+00:00",
-  "path": "articles/anthropic/2025/4d3bb4f4d14cd25d6876"
+  "path": "articles/anthropic/2025/4d3bb4f4d14cd25d6876",
+  "classification_input_hash": "1478aaae7f872b15d2c0ecd260f9879b6d68ae606470f05e825a021b4c9ecd05"
 }

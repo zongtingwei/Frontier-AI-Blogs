@@ -28,20 +28,12 @@
   "content_hash": "9657247418dc2ed5b862b63d413faf5d18a46fa3105db43c48d4e30f00d0953d",
   "word_count": 1630,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "The most novel case of misuse detected was a professional 'influence-as-a-service' operation showcasing a distinct evolution in how certain actors are leveraging LLMs for influence operation campaigns."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
   "last_checked_at": "2026-11-13T05:13:27+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:27+00:00",
   "content_updated_at": "2026-11-13T05:13:27+00:00",
-  "path": "articles/anthropic/2025/f42b1051076dff0e62ba"
+  "path": "articles/anthropic/2025/f42b1051076dff0e62ba",
+  "classification_input_hash": "9064ad764010dc1c2fac684e9b82ef9998e8703a06cc5f1cf54199434f711ef5"
 }

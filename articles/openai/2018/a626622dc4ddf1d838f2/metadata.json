@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "eddcc0dc3fcbaa12f193cacff28500876cce16cec9496a08946afb454b96d01e",
   "word_count": 751,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-international-2018-results",
   "last_checked_at": "2026-11-13T05:10:23+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:10:23+00:00",
   "content_updated_at": "2026-11-13T05:10:23+00:00",
   "path": "articles/openai/2018/a626622dc4ddf1d838f2",
-  "feed_published_at": "2018-08-23"
+  "feed_published_at": "2018-08-23",
+  "classification_input_hash": "f691fafdda34eddaebf8e1d685a2fd8e4953f674a1dc2334bb996181060df3d5"
 }

@@ -26,22 +26,12 @@
   "content_hash": "c882ac086f07f7ff9d038b29f9b4c16f524ddc81926fb2e0d4819703241a6712",
   "word_count": 1135,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "GPT‑5.4 mini significantly improves over GPT‑5 mini across coding, reasoning, multimodal understanding, and tool use, while running more than 2x faster."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
   "last_checked_at": "2026-11-13T05:09:23+00:00",
   "last_error": null,
@@ -50,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:23+00:00",
   "content_updated_at": "2026-11-13T05:09:23+00:00",
   "path": "articles/openai/2026/8afdb503cc5635992639",
-  "feed_published_at": "2026-03-17"
+  "feed_published_at": "2026-03-17",
+  "classification_input_hash": "6494efd183b1665a91e8f631242830f4ce954566ce9db649877c970e04a1db3a"
 }

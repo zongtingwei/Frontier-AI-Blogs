@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Sonnet 4.6 handling sustained development work and Opus 4.7 for sophisticated architectural decisions and complex multi-file refactoring",
+    "productivity": "The agent breaks requirements into tasks, designs database schemas and APIs, implements features across the frontend and backend, integrates third-party services, and tests the result."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/replit",
   "last_checked_at": "2026-11-13T05:11:14+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:14+00:00",
   "content_updated_at": "2026-11-13T05:11:14+00:00",
-  "path": "articles/anthropic/undated/bc15c09121e3101e20d5"
+  "path": "articles/anthropic/undated/bc15c09121e3101e20d5",
+  "classification_input_hash": "12da74e321d1278e7ed13b92ff90afde3d9e21bbc06ff6da3f95dcb1bf8d6aa3"
 }

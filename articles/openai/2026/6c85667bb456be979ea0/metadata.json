@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Wayfair built an AI catalog quality system with OpenAI models to check and label product details, such as color, material, and size.",
+    "productivity": "the supplier support platform can now read incoming requests, fill in missing context, and route tickets to the right team."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/wayfair",
   "last_checked_at": "2026-11-13T05:08:12+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:12+00:00",
   "content_updated_at": "2026-11-13T05:08:12+00:00",
   "path": "articles/openai/2026/6c85667bb456be979ea0",
-  "feed_published_at": "2026-09-25"
+  "feed_published_at": "2026-09-25",
+  "classification_input_hash": "5dd3b04cd76de8e36f3663e4015b9354c421b919bf7557613c9e388290682ab2"
 }

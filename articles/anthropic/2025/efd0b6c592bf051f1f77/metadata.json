@@ -20,19 +20,9 @@
   "language": "en",
   "content_hash": "f1953a10603a2574fc8b8b46d9bc3154609363ef042f5992aab99bd92bfe460d",
   "word_count": 394,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high",
   "last_checked_at": "2026-11-13T05:13:19+00:00",
   "last_error": null,
@@ -40,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:19+00:00",
   "content_updated_at": "2026-11-13T05:13:19+00:00",
-  "path": "articles/anthropic/2025/efd0b6c592bf051f1f77"
+  "path": "articles/anthropic/2025/efd0b6c592bf051f1f77",
+  "classification_input_hash": "6c80f981834668950f7b802596b385bab2c2acbc357ad558766d8112325423ff"
 }

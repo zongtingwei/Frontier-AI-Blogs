@@ -26,19 +26,12 @@
   "content_hash": "af0023a22c0826fbadcc7cd9298fc68f9164a8cfa2d4b99023b87b4a09f9a8c3",
   "word_count": 595,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Process and analyze complex datasets, generate hypotheses, and explore new research directions with an AI assistant that understands scientific context."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
   "last_checked_at": "2026-11-13T05:12:18+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:18+00:00",
   "content_updated_at": "2026-11-13T05:12:18+00:00",
-  "path": "articles/anthropic/2025/da2626b07e4771f55d9f"
+  "path": "articles/anthropic/2025/da2626b07e4771f55d9f",
+  "classification_input_hash": "513fff0cd4c1ae1a59a9d1fb738e8370321349d4b1219a7543c5c8b069232846"
 }

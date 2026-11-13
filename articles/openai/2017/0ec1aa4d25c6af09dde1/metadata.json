@@ -25,16 +25,9 @@
   "language": "en-US",
   "content_hash": "d58d65f9a92e54da936db6eefe6c4a5bb62c2f72b4a7c3aea6a77d4ac0218bac",
   "word_count": 192,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/equivalence-between-policy-gradients-and-soft-q-learning",
   "last_checked_at": "2026-11-13T05:04:16+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:04:16+00:00",
   "content_updated_at": "2026-11-13T05:04:16+00:00",
   "path": "articles/openai/2017/0ec1aa4d25c6af09dde1",
-  "feed_published_at": "2017-04-21"
+  "feed_published_at": "2017-04-21",
+  "classification_input_hash": "f24980116b691b800841f1a4526cb8a61e671fcdda0dad861060681064a6591a"
 }

@@ -25,26 +25,14 @@
   "content_hash": "56e7fc863be94b3520cbad9c5d53fa9c92ed0fdbe6b971a48e35dc26d7be7142",
   "word_count": 887,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical",
-      "medicine"
-    ]
+    "productivity": "Across more than 50 automations, Boston Children’s has captured about 60,000 hours in time savings, which is equivalent to more than $7 million in redeployed labor.",
+    "life-sciences": "The hospital developed what it describes as a “co-pilot geneticist,” designed to integrate genetic data, phenotypic information and global medical literature."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/boston-childrens-hospital",
   "last_checked_at": "2026-11-13T05:12:54+00:00",
   "last_error": null,
@@ -53,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:54+00:00",
   "content_updated_at": "2026-11-13T05:12:54+00:00",
   "path": "articles/openai/2026/e62972f402e43362a660",
-  "feed_published_at": "2026-05-29"
+  "feed_published_at": "2026-05-29",
+  "classification_input_hash": "12d432e0e55d9f58692a729015acf902728c9907791fe259b10b13f13ce9b349"
 }

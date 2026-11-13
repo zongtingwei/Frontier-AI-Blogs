@@ -30,20 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "document",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Sonnet 5.5 is our second model in the Claude 5.5 family after Opus 5.5. It's a clear upgrade over Sonnet 5 and is smarter, more efficient and 30% faster.",
+    "productivity": "Use Sonnet 5.5 for well-scoped everyday tasks like fixing bugs and quickly iterating on features."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/building-with-claude-sonnet-5-5",
   "last_checked_at": "2026-11-13T05:04:04+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:04+00:00",
   "content_updated_at": "2026-11-13T05:04:04+00:00",
-  "path": "articles/anthropic/2026/09e1fe5d7a6f40d90def"
+  "path": "articles/anthropic/2026/09e1fe5d7a6f40d90def",
+  "classification_input_hash": "2c218e2318ecbdf50777a94344f884f529ed45245499e2a92e5a24a960997278"
 }

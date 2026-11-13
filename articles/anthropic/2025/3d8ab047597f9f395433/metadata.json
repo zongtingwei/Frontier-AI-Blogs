@@ -28,14 +28,12 @@
   "content_hash": "e483d6add42e0b2a2e003ea3d6358c5cf930b80950c3a5ec843fd9756435eee7",
   "word_count": 560,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "LLMs using Incalmo succeeded in fully compromising 5 out of 10 test networks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/cyber-toolkits",
   "last_checked_at": "2026-11-13T05:06:15+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:15+00:00",
   "content_updated_at": "2026-11-13T05:06:15+00:00",
-  "path": "articles/anthropic/2025/3d8ab047597f9f395433"
+  "path": "articles/anthropic/2025/3d8ab047597f9f395433",
+  "classification_input_hash": "19a1d3a47502a5a605fcca0bd057cffae2bac7a24c93eab351ae099ddbdc8bf5"
 }

@@ -26,19 +26,12 @@
   "content_hash": "fea52de92691b1ffd06ffdf0dfbf7d51171b3977424e55ba514aa0f5fa23fe74",
   "word_count": 1184,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "improvements on math and coding evaluations like AIME 2025 and Codeforces"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1",
   "last_checked_at": "2026-11-13T05:07:30+00:00",
   "last_error": null,
@@ -47,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:07:30+00:00",
   "content_updated_at": "2026-11-13T05:07:30+00:00",
   "path": "articles/openai/2025/5bea303cfdb176bb1a01",
-  "feed_published_at": "2025-11-12"
+  "feed_published_at": "2025-11-12",
+  "classification_input_hash": "c42e7c7b5fc2a8029cd1eeff6ede5bfd803a32f207f8361ce0c480f08f23545d"
 }

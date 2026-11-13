@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Daybreak Red gives approved organizations access to specialized cyber models for more sensitive and technically demanding work",
+    "productivity": "Teams were able to use that support to review code and system configurations, validate findings, develop patches, and confirm fixes while water systems remained operational"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/daybreak-for-frontline-defenders",
   "last_checked_at": "2026-11-13T05:13:46+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:46+00:00",
   "content_updated_at": "2026-11-13T05:13:46+00:00",
   "path": "articles/openai/2026/fc40ddafdd41e0cc6b8e",
-  "feed_published_at": "2026-09-03"
+  "feed_published_at": "2026-09-03",
+  "classification_input_hash": "d32661635d5371faf3634a4c3c42ad0f40aa8e3a16e4a2691cd1a11208b4a0bd"
 }

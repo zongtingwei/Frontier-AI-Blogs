@@ -28,13 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "it’s how organizations repeatably identify the right use cases, redesign workflows, integrate with existing systems, and drive adoption and change management at scale."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-partner-network",
   "last_checked_at": "2026-11-13T05:06:46+00:00",
   "last_error": null,
@@ -43,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:46+00:00",
   "content_updated_at": "2026-11-13T05:06:46+00:00",
   "path": "articles/openai/2026/4a1a2edfc53fbcf838cd",
-  "feed_published_at": "2026-06-14"
+  "feed_published_at": "2026-06-14",
+  "classification_input_hash": "a6533b645fd399d00f525e404904c1f92b77180d3be55d34689cbfc1fff9bb85"
 }

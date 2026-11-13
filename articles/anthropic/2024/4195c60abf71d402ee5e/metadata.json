@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "guide customers on prompt and platform engineering to help them deploy AI models through Amazon Bedrock and Amazon SageMaker"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/accenture-aws-anthropic",
   "last_checked_at": "2026-11-13T05:06:25+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:25+00:00",
   "content_updated_at": "2026-11-13T05:06:25+00:00",
-  "path": "articles/anthropic/2024/4195c60abf71d402ee5e"
+  "path": "articles/anthropic/2024/4195c60abf71d402ee5e",
+  "classification_input_hash": "481994586f3f2bd200df1fe360888c0266677a647cf07b9ea57e3599764b4819"
 }

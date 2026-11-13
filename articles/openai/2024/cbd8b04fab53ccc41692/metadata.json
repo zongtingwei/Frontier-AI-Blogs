@@ -34,15 +34,14 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "It takes a lot of effort to build code that runs consistently and works very well. And I think the thing that's really, really exciting now is every human is going to be able to build way more."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o1-coding",
   "last_checked_at": "2026-11-13T05:16:02+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:02+00:00",
-  "content_updated_at": "2026-11-13T05:16:02+00:00"
+  "content_updated_at": "2026-11-13T05:16:02+00:00",
+  "classification_input_hash": "fc4fe9d6f128bf8e777593a63999a8c9627a5fdb4e7e6c628283f786cd7b374b"
 }

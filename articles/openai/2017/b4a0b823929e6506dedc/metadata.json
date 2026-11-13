@@ -29,22 +29,16 @@
   "page_published_at": "2017-06-05",
   "content_hash": "8362552002ce37caca6bc7ad822360a1aa340a62deac0559f70e94dfc8251091",
   "word_count": 76,
-  "tags": [
-    "llm"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ucb-exploration-via-q-ensembles",
   "last_checked_at": "2026-11-13T05:15:58+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:58+00:00",
-  "content_updated_at": "2026-11-13T05:15:58+00:00"
+  "content_updated_at": "2026-11-13T05:15:58+00:00",
+  "classification_input_hash": "33d4920c3b5d80e4a5878b0b3db05649236ba5046301acf2488751b31ff2e755"
 }

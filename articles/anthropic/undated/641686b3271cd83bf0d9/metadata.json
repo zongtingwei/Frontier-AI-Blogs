@@ -21,24 +21,12 @@
   "content_hash": "a7e40dff7eece70fde3960d0522cb039b372fc0e496e1d6821d3f6ce97782430",
   "word_count": 1581,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "productivity": "~838 estimated hours saved per month from HR’s 21 implemented use cases alone"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jamf",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -46,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
-  "path": "articles/anthropic/undated/641686b3271cd83bf0d9"
+  "path": "articles/anthropic/undated/641686b3271cd83bf0d9",
+  "classification_input_hash": "d5dd0aeb5e7f83c018ddb7e99a574d550421616bb87f12ba8b02c6c973b7c8df"
 }

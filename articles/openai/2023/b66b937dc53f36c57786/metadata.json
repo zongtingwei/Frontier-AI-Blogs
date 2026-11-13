@@ -30,20 +30,19 @@
   "content_hash": "435ecd73a995fbc72962be868953ef2f725f9f2be62cd8768d3f3e9ed6c4af10",
   "word_count": 189,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "we assess occupations based on their correspondence with GPT capabilities, incorporating both human expertise and classifications from GPT‑4."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpts-are-gpts",
   "last_checked_at": "2026-11-13T05:16:00+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:00+00:00",
-  "content_updated_at": "2026-11-13T05:16:00+00:00"
+  "content_updated_at": "2026-11-13T05:16:00+00:00",
+  "classification_input_hash": "6f24b769b694cc87aaa70bcb56c117a2e7fa38131a852302acc2a7aa9d0fcbed"
 }

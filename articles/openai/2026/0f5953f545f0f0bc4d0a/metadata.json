@@ -29,25 +29,19 @@
   "content_hash": "c2eba09c5211f5ba3e9e4d0dbc6cf0f412907718e53dd3df469046775ee039af",
   "word_count": 782,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "Analyze campaign performance data to see what is driving the strongest results."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/marketing",
   "last_checked_at": "2026-11-13T05:17:38+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:38+00:00",
-  "content_updated_at": "2026-11-13T05:17:38+00:00"
+  "content_updated_at": "2026-11-13T05:17:38+00:00",
+  "classification_input_hash": "d3a6eb8880cb77a810dee3eb1008aefe16104533fe44112b7d563e7942428c3e"
 }

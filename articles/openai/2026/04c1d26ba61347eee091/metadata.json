@@ -26,7 +26,7 @@
   "word_count": 1018,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stargate-michigan-data-center",
   "last_checked_at": "2026-11-13T05:03:51+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:03:51+00:00",
   "content_updated_at": "2026-11-13T05:03:51+00:00",
   "path": "articles/openai/2026/04c1d26ba61347eee091",
-  "feed_published_at": "2026-06-01"
+  "feed_published_at": "2026-06-01",
+  "classification_input_hash": "7bded5692f9cf0ec02224c10ada5e50d3b69d2760c327e44829ef83a209ec028"
 }

@@ -31,26 +31,13 @@
   "word_count": 3187,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "protein",
-      "single-cell",
-      "biomedical"
-    ]
+    "llm": "We report a number of developing ideas on the Anthropic interpretability team",
+    "life-sciences": "This post summarizes recent progress in applying sparse autoencoders to biological AI systems, particularly protein language models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/july-update/index.html",
   "last_checked_at": "2026-11-13T05:04:08+00:00",
   "last_error": null,
@@ -59,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:04:08+00:00",
   "content_updated_at": "2026-11-13T05:04:08+00:00",
   "path": "articles/anthropic/undated/0a2ab4f291c4a7735b1b",
-  "feed_updated_at": "2025-07-25T00:00:00+00:00"
+  "feed_updated_at": "2025-07-25T00:00:00+00:00",
+  "classification_input_hash": "774cb2a934cd50a74c37e64327629d284d98277d54ba071ecb0c322d83be00ea"
 }

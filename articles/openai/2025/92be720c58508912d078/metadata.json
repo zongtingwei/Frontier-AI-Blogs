@@ -30,25 +30,16 @@
   "page_published_at": "2025-05-22",
   "content_hash": "d32a28d5587caa903f93f55abd82a6060e801094e9ca0f77eea10a88804722cd",
   "word_count": 466,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-stargate-uae",
   "last_checked_at": "2026-11-13T05:15:41+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:41+00:00",
-  "content_updated_at": "2026-11-13T05:15:41+00:00"
+  "content_updated_at": "2026-11-13T05:15:41+00:00",
+  "classification_input_hash": "585fa0da88d3fdf675dce8499467b70b023654ecba5bc54486138e978c34f415"
 }

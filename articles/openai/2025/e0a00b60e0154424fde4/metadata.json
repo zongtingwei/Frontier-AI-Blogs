@@ -31,21 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "it was trained on real-world tasks requiring browser and Python tool use, using the same reinforcement learning methods behind OpenAI o1",
+    "productivity": "find, analyze, and synthesize hundreds of online sources to create a comprehensive report at the level of a research analyst"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-deep-research",
   "last_checked_at": "2026-11-13T05:12:41+00:00",
   "last_error": null,
@@ -54,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:12:41+00:00",
   "content_updated_at": "2026-11-13T05:12:41+00:00",
   "path": "articles/openai/2025/e0a00b60e0154424fde4",
-  "feed_published_at": "2025-02-02"
+  "feed_published_at": "2025-02-02",
+  "classification_input_hash": "64a24696d0ca8c1364c649d8fd69a1d20d539c3d4a8b8e36a8623bfe06dc237c"
 }

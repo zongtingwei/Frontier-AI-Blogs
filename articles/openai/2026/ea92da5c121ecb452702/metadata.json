@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "a custom, post-trained frontier LLM that makes tool calls for retrieval (identifying the top options), ranking (predicting user engagement), relevance (evaluating the usefulness of the ad)"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-chatgpt-ad-stack",
   "last_checked_at": "2026-11-13T05:13:05+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:05+00:00",
   "content_updated_at": "2026-11-13T05:13:05+00:00",
   "path": "articles/openai/2026/ea92da5c121ecb452702",
-  "feed_published_at": "2026-10-21"
+  "feed_published_at": "2026-10-21",
+  "classification_input_hash": "a9f9a6d33e11869edf30acade896fdc198eb523f8a7f1dd85b85dd5748d6a236"
 }

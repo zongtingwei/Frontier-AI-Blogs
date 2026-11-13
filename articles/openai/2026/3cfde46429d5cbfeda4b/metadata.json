@@ -27,30 +27,14 @@
   "content_hash": "b9ea2bdcfb9ac3cb12f4e6f25f9ad9ecbf0e50a4d719aefa983198a6fe92cc23",
   "word_count": 2522,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "workers across every industry, in every job function, and at companies of every size. Today, over a quarter of U.S. workers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
   "last_checked_at": "2026-11-13T05:15:20+00:00",
   "last_error": null,
@@ -58,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:20+00:00",
   "content_updated_at": "2026-11-13T05:15:20+00:00",
-  "path": "articles/openai/2026/3cfde46429d5cbfeda4b"
+  "path": "articles/openai/2026/3cfde46429d5cbfeda4b",
+  "classification_input_hash": "a0b9396435f4376540a830bcefa99a5c549db123bb14e2638ee1feb8a32e15f5"
 }

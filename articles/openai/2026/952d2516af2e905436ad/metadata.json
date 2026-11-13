@@ -29,13 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "alignment"
-    ]
+    "llm": "Control Room is a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/control-room",
   "last_checked_at": "2026-11-13T05:09:46+00:00",
   "last_error": null,
@@ -44,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:46+00:00",
   "content_updated_at": "2026-11-13T05:09:46+00:00",
   "path": "articles/openai/2026/952d2516af2e905436ad",
-  "feed_published_at": "2026-11-09"
+  "feed_published_at": "2026-11-09",
+  "classification_input_hash": "71cba44c7091d941dc8bb430356059b4b06320417131abc6313409f6c3e7727c"
 }

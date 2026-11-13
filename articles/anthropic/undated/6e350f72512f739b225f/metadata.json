@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "It’s an infrastructure investment where we have VMs that are in the DoorDash cloud, where you can spin up Claude sessions that are, blessed by security, that have access to the right type of tools.",
+    "productivity": "try to get projects done in 3 to 5x less time. So, like, if a project last year would have taken you 12 weeks, try to get it done in at max four weeks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/doordash-boris-office-hours",
   "last_checked_at": "2026-11-13T05:08:16+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:16+00:00",
   "content_updated_at": "2026-11-13T05:08:16+00:00",
-  "path": "articles/anthropic/undated/6e350f72512f739b225f"
+  "path": "articles/anthropic/undated/6e350f72512f739b225f",
+  "classification_input_hash": "97e09f445d53315734cc9e565757710109c359d00213ef6b10f5d7eb6331e2a5"
 }

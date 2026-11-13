@@ -25,25 +25,12 @@
   "content_hash": "766f5e7ce82c756e0dd9f9f3d4a049575ead3bfbf75a457e30f3ea232ae382e3",
   "word_count": 1158,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "automated search, summarization, and classification, cutting research time by 95% and expanding coverage 10x"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dai-nippon-printing",
   "last_checked_at": "2026-11-13T05:07:31+00:00",
   "last_error": null,
@@ -52,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:31+00:00",
   "content_updated_at": "2026-11-13T05:07:31+00:00",
   "path": "articles/openai/2025/5bff17ab9eadda38e0be",
-  "feed_published_at": "2025-10-28"
+  "feed_published_at": "2025-10-28",
+  "classification_input_hash": "13577c8dae60db57fd81661c9accc44668d624c88c1c5882dacbd1c4640ee3b2"
 }

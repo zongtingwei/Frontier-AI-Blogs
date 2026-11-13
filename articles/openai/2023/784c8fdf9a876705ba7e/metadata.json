@@ -29,13 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "We use GPT‑4 to automatically write explanations for the behavior of neurons in large language models and to score those explanations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
   "last_checked_at": "2026-11-13T05:08:37+00:00",
   "last_error": null,
@@ -44,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:37+00:00",
   "content_updated_at": "2026-11-13T05:08:37+00:00",
   "path": "articles/openai/2023/784c8fdf9a876705ba7e",
-  "feed_published_at": "2023-05-09"
+  "feed_published_at": "2023-05-09",
+  "classification_input_hash": "eb03cde40729a95f1875265556d2320837c6c8c3491d7166cd7bfb9f703d5a3a"
 }

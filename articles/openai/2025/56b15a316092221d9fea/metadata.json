@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "hands-on training, playbooks, and real-world examples that help teams save time and focus on high-impact journalism"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-academy-for-news-organizations",
   "last_checked_at": "2026-11-13T05:07:16+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:16+00:00",
   "content_updated_at": "2026-11-13T05:07:16+00:00",
   "path": "articles/openai/2025/56b15a316092221d9fea",
-  "feed_published_at": "2025-12-17"
+  "feed_published_at": "2025-12-17",
+  "classification_input_hash": "fa6f4a4f3653ed72770a3ff0fd7e1c18a8de3aae08f25a64cb213a4f0efa05ac"
 }

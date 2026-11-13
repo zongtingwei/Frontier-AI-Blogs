@@ -47,16 +47,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "post-training",
-      "reinforcement learning",
-      "agent",
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "We develop three agents that autonomously perform alignment auditing tasks. When tested against models with intentionally-inserted alignment issues, our agents successfully uncover an LLM's hidden goal"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/automated-auditing",
   "last_checked_at": "2026-11-13T05:16:31+00:00",
   "last_error": null,
@@ -66,5 +59,6 @@
   "content_updated_at": "2026-11-13T05:09:08+00:00",
   "path": "articles/anthropic/2025/85741d10541ff001af0d",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8ae1ca2040233d0f7bb02e8a4f1b13e7241ce36e305f39ff658e5c977de9f568"
 }

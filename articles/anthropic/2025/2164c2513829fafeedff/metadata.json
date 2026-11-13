@@ -30,24 +30,19 @@
   "content_hash": "e45ebd2c93e4b16709a14c859a312f5cb2c4ecd8f2fe8f6371ea61c0c9caaa19",
   "word_count": 63,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "developing work from the Anthropic Interpretability team on Crosscoder Model Diffing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/crosscoder-model-diffing",
   "last_checked_at": "2026-11-13T05:15:08+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:08+00:00",
-  "content_updated_at": "2026-11-13T05:15:08+00:00"
+  "content_updated_at": "2026-11-13T05:15:08+00:00",
+  "classification_input_hash": "672c2df8cc3342ef8e5f436ad73052e0f832fc8d2a7fc77e9ce5282e7b2077f9"
 }

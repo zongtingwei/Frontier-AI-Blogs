@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "The team ran internal benchmarks using a battery of engineering tasks from real HubSpot work. Claude consistently required the least human intervention to reach finished solutions.",
+    "productivity": "Achieved up to 40% productivity increases across web development and content creation workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hubspot",
   "last_checked_at": "2026-11-13T05:11:02+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:02+00:00",
   "content_updated_at": "2026-11-13T05:11:02+00:00",
-  "path": "articles/anthropic/undated/b70a06b21cc6e3804f5e"
+  "path": "articles/anthropic/undated/b70a06b21cc6e3804f5e",
+  "classification_input_hash": "8518a8b1fa87445edfecabb259cf6543c050b43169b3864fa9944569601d45f3"
 }

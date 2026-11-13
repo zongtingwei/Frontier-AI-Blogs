@@ -26,21 +26,12 @@
   "content_hash": "bf71687bf2e684425252a851ceb84aa14c3e8e5d11cd7e17944eeabaaa02eb9a",
   "word_count": 550,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Deploying Claude and Claude Code with Cognizant Flowsource™ Platform (which connects tools and teams across the software development process) to accelerate coding tasks, testing, documentation and DevOps workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/cognizant-partnership",
   "last_checked_at": "2026-11-13T05:12:20+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:20+00:00",
   "content_updated_at": "2026-11-13T05:12:20+00:00",
-  "path": "articles/anthropic/2025/db8b9d45a99ee7967461"
+  "path": "articles/anthropic/2025/db8b9d45a99ee7967461",
+  "classification_input_hash": "afca386c751ff1a8c2df1aebec6178bf37132a091b152cbd0032e5c5980f6619"
 }

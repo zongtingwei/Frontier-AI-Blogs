@@ -33,26 +33,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "protein",
-      "genomics",
-      "single-cell",
-      "life sciences",
-      "biomedical",
-      "healthcare",
-      "molecular"
-    ]
+    "llm": "Users interact with a generalist coordinating agent with access to over 60 curated skills and connectors",
+    "productivity": "brings these fragmented tools into a single research environment where scientists can conduct all stages of their work",
+    "life-sciences": "single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
   "last_checked_at": "2026-11-13T05:10:20+00:00",
   "last_error": null,
@@ -60,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:20+00:00",
   "content_updated_at": "2026-11-13T05:10:20+00:00",
-  "path": "articles/anthropic/2026/a577f205a73beafce77a"
+  "path": "articles/anthropic/2026/a577f205a73beafce77a",
+  "classification_input_hash": "7bb5255d76f89bbe4164974d928f910c19a2aac3eee5c5a1a5887d94971c04d9"
 }

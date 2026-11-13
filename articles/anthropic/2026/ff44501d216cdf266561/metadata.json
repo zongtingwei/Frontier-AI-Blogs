@@ -31,18 +31,12 @@
   "content_hash": "15fede599c852ac4074dcb2e202c23fc015c5d194427aade73193d838742f1d7",
   "word_count": 3614,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "The bottleneck, now, is all of the developer infrastructure built for human scale: source control, builds, and CI."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/redesigning-source-control",
   "last_checked_at": "2026-11-13T05:13:51+00:00",
   "last_error": null,
@@ -50,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:51+00:00",
   "content_updated_at": "2026-11-13T05:13:51+00:00",
-  "path": "articles/anthropic/2026/ff44501d216cdf266561"
+  "path": "articles/anthropic/2026/ff44501d216cdf266561",
+  "classification_input_hash": "04225b6e6afc081d3de21f063e1dc6f8148bede136ea1539da9dcf2013770e98"
 }

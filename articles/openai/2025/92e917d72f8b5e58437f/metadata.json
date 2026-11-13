@@ -29,18 +29,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "life-sciences": [
-      "protein",
-      "wet-lab",
-      "life sciences",
-      "clinical",
-      "medicine"
-    ]
+    "llm": "we designed and trained a custom model—GPT‑4b micro—to possess a broad base of knowledge and skills across biology, with a particular focus on steerability",
+    "life-sciences": "In vitro, these redesigned proteins achieved greater than a 50-fold higher expression of stem cell reprogramming markers than wild-type controls"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
   "last_checked_at": "2026-11-13T05:09:41+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:41+00:00",
   "content_updated_at": "2026-11-13T05:09:41+00:00",
   "path": "articles/openai/2025/92e917d72f8b5e58437f",
-  "feed_published_at": "2025-08-22"
+  "feed_published_at": "2025-08-22",
+  "classification_input_hash": "7bed744bdf23b2036e6f779e9a669149cac3003847d7bf9539156cc0e51a7e8d"
 }

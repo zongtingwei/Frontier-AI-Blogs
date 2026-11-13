@@ -21,14 +21,12 @@
   "content_hash": "a69e2b8c9e6f7bfd796bc223d19559854e7bc92ae2bd081aa8545702913c92e2",
   "word_count": 482,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Once your changes look right, ask Claude to review them using the new “Review code” button. Claude examines your local diffs and leaves comments directly in the desktop diff view"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/preview-review-and-merge-with-claude-code",
   "last_checked_at": "2026-11-13T05:06:27+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:27+00:00",
   "content_updated_at": "2026-11-13T05:06:27+00:00",
-  "path": "articles/anthropic/2026/41ad18313c0c1281c92f"
+  "path": "articles/anthropic/2026/41ad18313c0c1281c92f",
+  "classification_input_hash": "b588ca08d00a6f18b6deffdefb7a478e8f826a66a22d13038fe92652dabd732e"
 }

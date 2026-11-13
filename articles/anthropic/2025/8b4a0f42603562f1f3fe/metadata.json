@@ -32,12 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "alignment"
-    ]
+    "llm": "forecast the rare behaviors, extrapolating from the relatively small number of instances we’ve observed before deployment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/forecasting-rare-behaviors",
   "last_checked_at": "2026-11-13T05:09:22+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:22+00:00",
   "content_updated_at": "2026-11-13T05:09:22+00:00",
-  "path": "articles/anthropic/2025/8b4a0f42603562f1f3fe"
+  "path": "articles/anthropic/2025/8b4a0f42603562f1f3fe",
+  "classification_input_hash": "8206164f6fe7bec0ee1f07e6d5fc8510e8663e5f69f22f06175a92a7af8a7b0a"
 }

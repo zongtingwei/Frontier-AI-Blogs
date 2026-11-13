@@ -29,24 +29,12 @@
   "content_hash": "e83385258f76c501a52ebfb90f1a4fca9cc55c31fb44c61cef3077ce1756a5cf",
   "word_count": 13050,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "API customers also deploy Claude to create marketing materials (4.7%) and to process business & recruitment data (1.9%)."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
   "last_checked_at": "2026-11-13T05:09:55+00:00",
   "last_error": null,
@@ -54,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:55+00:00",
   "content_updated_at": "2026-11-13T05:09:55+00:00",
-  "path": "articles/anthropic/2025/99d3d029848cb1e288a9"
+  "path": "articles/anthropic/2025/99d3d029848cb1e288a9",
+  "classification_input_hash": "1402b0c7a8d991100798a4ce347ed75300100ad81b0470ae89ac5d05160f65be"
 }

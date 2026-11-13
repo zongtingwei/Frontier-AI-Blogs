@@ -26,20 +26,12 @@
   "content_hash": "15f88ac97490f1fc5f5dc643e5e8b26d14fa4faf0036165181de54e2f8da2533",
   "word_count": 793,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "Private Safety Processing extends those protections across related interactions, allowing automated systems to identify patterns without OpenAI personnel having access to retained customer content"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
   "last_checked_at": "2026-11-13T05:12:37+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:37+00:00",
   "content_updated_at": "2026-11-13T05:12:37+00:00",
   "path": "articles/openai/2026/df8f12302a5b421ac186",
-  "feed_published_at": "2026-08-19"
+  "feed_published_at": "2026-08-19",
+  "classification_input_hash": "df0d8aa0014c970debc5e83b61ffbb59059b0419edd0768985d0a938de3c9ade"
 }

@@ -21,22 +21,12 @@
   "content_hash": "435486f59ff0e5bce1c81912646516b7ebe183e1892e187c87bee279fb5d153a",
   "word_count": 992,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "Migrated 10,000 lines of Scala to Java in four days, a project estimated at ten engineering weeks without AI assistance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/stripe",
   "last_checked_at": "2026-11-13T05:10:22+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:22+00:00",
   "content_updated_at": "2026-11-13T05:10:22+00:00",
-  "path": "articles/anthropic/undated/a6a8ae1d6a867177052c"
+  "path": "articles/anthropic/undated/a6a8ae1d6a867177052c",
+  "classification_input_hash": "b933d3e90a16ce6510572dfc42127d1adb286dd885f5f37fb4298d077424901f"
 }

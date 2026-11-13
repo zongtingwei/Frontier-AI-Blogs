@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "productivity": "46% of Claude conversations are for work, 7% for coursework, 47% for personal use."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-australia-uses-claude",
   "last_checked_at": "2026-11-13T05:09:24+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:24+00:00",
   "content_updated_at": "2026-11-13T05:09:24+00:00",
-  "path": "articles/anthropic/2026/8bdd4935b0b1e150167d"
+  "path": "articles/anthropic/2026/8bdd4935b0b1e150167d",
+  "classification_input_hash": "981144e752d8bb621cbb7204c99b5d9d4e69246e284c532924bfb9ffda33e776"
 }

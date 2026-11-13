@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "On OpenAI’s internal investment banking benchmark, which evaluates real-world workflows such as building a three-statement model with proper formatting and citations, performance improved from 43.7% with GPT‑5 to 87.3% with GPT‑5.4 Thinking.",
+    "productivity": "ChatGPT can reason across workbooks, understand how sheets and formulas connect across the model, explain why outputs changed, trace and fix errors"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-excel",
   "last_checked_at": "2026-11-13T05:07:46+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:46+00:00",
   "content_updated_at": "2026-11-13T05:07:46+00:00",
   "path": "articles/openai/2026/61b0991879bce7e14b6f",
-  "feed_published_at": "2026-03-05"
+  "feed_published_at": "2026-03-05",
+  "classification_input_hash": "2114d7f48390ff6f9ccf699eec1fdda7ca89e1139ea8f4ba77eab819452a5f31"
 }

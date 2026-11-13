@@ -25,14 +25,14 @@
   "content_hash": "abe42b95493f9fa35891b467828bef9777ee239c744433a93d927e11211b1fc2",
   "word_count": 1076,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "That required AI that could understand natural-language project questions, reason across the details of a home improvement job",
+    "productivity": "Mylow Companion brings frontier intelligence to every associate by putting project guidance at their fingertips."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lowes",
   "last_checked_at": "2026-11-13T05:06:07+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:07+00:00",
   "content_updated_at": "2026-11-13T05:06:07+00:00",
   "path": "articles/openai/2026/3971cab2d7d4566fcc70",
-  "feed_published_at": "2026-09-25"
+  "feed_published_at": "2026-09-25",
+  "classification_input_hash": "d470436d55f9f97884cf145a2152c67e4e781d61b148d4231638667b2bd14321"
 }

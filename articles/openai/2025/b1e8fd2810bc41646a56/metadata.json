@@ -25,21 +25,12 @@
   "content_hash": "6d8898e1e7761ff77800dc5dc2497f42597a33de6b156a0ca501715597f7edd4",
   "word_count": 1943,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "AP is using AI tools to save hundreds of hours on data mining, as well as to provide tips from hundreds of federal agencies to local newsrooms."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/partnering-with-axios-expands-openai-work-with-the-news-industry",
   "last_checked_at": "2026-11-13T05:10:52+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:52+00:00",
   "content_updated_at": "2026-11-13T05:10:52+00:00",
   "path": "articles/openai/2025/b1e8fd2810bc41646a56",
-  "feed_published_at": "2025-01-15"
+  "feed_published_at": "2025-01-15",
+  "classification_input_hash": "3755cdc07b7a9baa3155d3d7e70b8e90ac06e4e5aeb57f0d074c3a1a988f1961"
 }

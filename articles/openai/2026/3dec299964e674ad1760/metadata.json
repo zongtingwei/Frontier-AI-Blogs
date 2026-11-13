@@ -28,12 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "instructions placed in external content in an attempt to make the model do something the user did not ask for"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
   "last_checked_at": "2026-11-13T05:06:17+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:17+00:00",
   "content_updated_at": "2026-11-13T05:06:17+00:00",
   "path": "articles/openai/2026/3dec299964e674ad1760",
-  "feed_published_at": "2026-03-11"
+  "feed_published_at": "2026-03-11",
+  "classification_input_hash": "5ceba9b157204ccc29aa2b7a7f79fa75a8bae127a9ed0919f476ff2d7fe2a5e8"
 }

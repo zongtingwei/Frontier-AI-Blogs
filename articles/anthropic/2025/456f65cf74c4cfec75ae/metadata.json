@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "we ran extensive safety testing across sensitive wellbeing-related topics and edge cases—including whether memory could reinforce harmful patterns in conversations",
+    "productivity": "With memory, Claude focuses on learning your professional context and work patterns to maximize productivity. It remembers your team’s processes, client needs, project details, and priorities."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/memory",
   "last_checked_at": "2026-11-13T05:06:35+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:35+00:00",
   "content_updated_at": "2026-11-13T05:06:35+00:00",
-  "path": "articles/anthropic/2025/456f65cf74c4cfec75ae"
+  "path": "articles/anthropic/2025/456f65cf74c4cfec75ae",
+  "classification_input_hash": "8046909275110a406e1261931a0bd5f19a389f18241eaca03d2ad0635df4f382"
 }

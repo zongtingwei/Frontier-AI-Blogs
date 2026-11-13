@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "the agent runs formatting, linting, builds, and tests in a verification process to ensure its changes are valid, shippable code",
+    "productivity": "Saves up to 90% of engineering time on complex code migrations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/spotify",
   "last_checked_at": "2026-11-13T05:09:45+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:45+00:00",
   "content_updated_at": "2026-11-13T05:09:45+00:00",
-  "path": "articles/anthropic/undated/959e43c14a971156829a"
+  "path": "articles/anthropic/undated/959e43c14a971156829a",
+  "classification_input_hash": "d45f792ea8c45c104fd5b61de2ad0a51a5ff273c62799ce569dd8ceb508967a2"
 }

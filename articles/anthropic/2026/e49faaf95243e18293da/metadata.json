@@ -29,14 +29,12 @@
   "content_hash": "62b13ba38f7e219d5df3677fda47d69fe1cd9547efe5cc78904a029933182040",
   "word_count": 3336,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Claude Science accomplished this in one shot, without any scientific oversight more sophisticated than “keep going.”"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
   "last_checked_at": "2026-11-13T05:12:47+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
   "content_updated_at": "2026-11-13T05:12:47+00:00",
-  "path": "articles/anthropic/2026/e49faaf95243e18293da"
+  "path": "articles/anthropic/2026/e49faaf95243e18293da",
+  "classification_input_hash": "7bacdaf222666a4e210443f020da03d8a9576cc78fb14d5b38deb75a58628c5e"
 }

@@ -26,14 +26,12 @@
   "content_hash": "5bdc524985fb2f211238cc9a351f207ffb9d21c742343e0f233bd416a46912ab",
   "word_count": 982,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "I lead a research team that studies the internal structure of these models—what is actually happening inside them. And I will be honest: we keep finding things that are mysterious, even unsettling."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/chris-olah-pope-leo-encyclical",
   "last_checked_at": "2026-11-13T05:11:57+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:57+00:00",
   "content_updated_at": "2026-11-13T05:11:57+00:00",
-  "path": "articles/anthropic/2026/cf2879a4f8bc2f9cb0e5"
+  "path": "articles/anthropic/2026/cf2879a4f8bc2f9cb0e5",
+  "classification_input_hash": "7130086fcf22120d4f1a24b8bcb9806fce7151b1681e64bf27188bc54aaf817f"
 }

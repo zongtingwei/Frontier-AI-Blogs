@@ -28,15 +28,9 @@
   "language": "en-US",
   "content_hash": "63e00dd17b69b4777fbcadb6712b2a427ebd4a1433167b7c59d0c8e1afd46573",
   "word_count": 1124,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/apple-is-getting-this-wrong",
   "last_checked_at": "2026-11-13T05:06:49+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:49+00:00",
   "content_updated_at": "2026-11-13T05:06:49+00:00",
   "path": "articles/openai/2026/4a9b73e77846b899c80a",
-  "feed_published_at": "2026-08-03"
+  "feed_published_at": "2026-08-03",
+  "classification_input_hash": "4aa488fe43b61e0a146336bc3276b9051b6eb7893da431202511253e5a9e02c4"
 }

@@ -22,26 +22,13 @@
   "word_count": 836,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Claude’s reliable reasoning and low hallucination rates, naturally helpful tone, and high context capacity for processing long hiring histories.",
+    "productivity": "50% reduction in manual screening effort"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/fountain",
   "last_checked_at": "2026-11-13T05:11:37+00:00",
   "last_error": null,
@@ -49,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:37+00:00",
   "content_updated_at": "2026-11-13T05:11:37+00:00",
-  "path": "articles/anthropic/undated/c622b3865d75d42b5491"
+  "path": "articles/anthropic/undated/c622b3865d75d42b5491",
+  "classification_input_hash": "dfba0d4a592a03d4fd97f332b9fa4db617e55eb50576dcccf3f58bdd05608931"
 }

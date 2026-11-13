@@ -21,21 +21,12 @@
   "content_hash": "fd61302e7cb87aa68f93ceb87c4679374cac22dd6588d1fab2722e1e1ce6c8e0",
   "word_count": 627,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "powerpoint",
-      "presentation"
-    ]
+    "productivity": "Tome pulls data from a company’s sales and marketing stack alongside external sources like financial filings, websites, and news."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tome",
   "last_checked_at": "2026-11-13T05:11:37+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:37+00:00",
   "content_updated_at": "2026-11-13T05:11:37+00:00",
-  "path": "articles/anthropic/undated/c5db64c395b2f0e011c6"
+  "path": "articles/anthropic/undated/c5db64c395b2f0e011c6",
+  "classification_input_hash": "fda06b1a21ff8fcdb5c45f8133703ae014d94f512c8ef42a69e84976d63ac0fa"
 }

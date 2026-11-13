@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "MavenAGI works by training GPT‑4 to the context of customer service in three stages",
+    "productivity": "Improved customer service representatives’ productivity by 2X, providing more time for human interactions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mavenagi",
   "last_checked_at": "2026-11-13T05:10:46+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:46+00:00",
   "content_updated_at": "2026-11-13T05:10:46+00:00",
   "path": "articles/openai/2024/b06189c39363159bd780",
-  "feed_published_at": "2024-05-29"
+  "feed_published_at": "2024-05-29",
+  "classification_input_hash": "f4604baef6a1a7f9c8fcea4e430198ee0294af148a078679894c40cd7c231cb4"
 }

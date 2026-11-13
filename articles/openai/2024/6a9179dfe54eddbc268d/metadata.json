@@ -26,23 +26,12 @@
   "content_hash": "06feefd0112d0f827fe3345f50bb5dae9b87e646cb4e85eae781dc718da0e11b",
   "word_count": 690,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "reinforcement learning",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "o1‑mini is a smaller model optimized for STEM reasoning during pretraining. After training with the same high-compute reinforcement learning (RL) pipeline as o1"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
   "last_checked_at": "2026-11-13T05:08:08+00:00",
   "last_error": null,
@@ -51,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:08+00:00",
   "content_updated_at": "2026-11-13T05:08:08+00:00",
   "path": "articles/openai/2024/6a9179dfe54eddbc268d",
-  "feed_published_at": "2024-09-12"
+  "feed_published_at": "2024-09-12",
+  "classification_input_hash": "69c2dd2f10a80aff17e9246c6f4b7055d5c6aef4b545bfb1cb23e54c5e1be734"
 }

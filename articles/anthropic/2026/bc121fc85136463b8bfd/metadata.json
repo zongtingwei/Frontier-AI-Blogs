@@ -25,12 +25,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "productivity": "An estimator can now have Claude read a customer’s request, compare costs on similar jobs, and draft the quote"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-manufacturing",
   "last_checked_at": "2026-11-13T05:11:14+00:00",
   "last_error": null,
@@ -38,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:14+00:00",
   "content_updated_at": "2026-11-13T05:11:14+00:00",
-  "path": "articles/anthropic/2026/bc121fc85136463b8bfd"
+  "path": "articles/anthropic/2026/bc121fc85136463b8bfd",
+  "classification_input_hash": "cadb9fb659376a9d24d623ddcb82bd9f28a3b44e246039f07756369028559572"
 }

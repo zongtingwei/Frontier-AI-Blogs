@@ -29,23 +29,16 @@
   "page_published_at": "2025-10-01",
   "content_hash": "0b9b893201e42162ec1dcc55e60519309fc9ae48426b3fa09b506cdb1d2180c2",
   "word_count": 499,
-  "tags": [
-    "productivity"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/samsung-and-sk-join-stargate",
   "last_checked_at": "2026-11-13T05:15:17+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:17+00:00",
-  "content_updated_at": "2026-11-13T05:15:17+00:00"
+  "content_updated_at": "2026-11-13T05:15:17+00:00",
+  "classification_input_hash": "5a574177d515e2af1953ffe352f89538f1f04d3b792a205186c065f4fc66b7b7"
 }

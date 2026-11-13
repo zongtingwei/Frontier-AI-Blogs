@@ -27,23 +27,13 @@
   "word_count": 508,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "life sciences"
-    ]
+    "llm": "Model Context Protocol servers that connect Claude to scientific instruments and tools",
+    "productivity": "access fifty years of DOE research, and use this context to accelerate the research cycle in strategically important domains and provide well-informed research support"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/genesis-mission-partnership",
   "last_checked_at": "2026-11-13T05:06:32+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:32+00:00",
   "content_updated_at": "2026-11-13T05:06:32+00:00",
-  "path": "articles/anthropic/2025/44ac920a588954c2505b"
+  "path": "articles/anthropic/2025/44ac920a588954c2505b",
+  "classification_input_hash": "07aec20328f33a2bcdf78c660cd88a5917bb51ac9d1b1a1586ea719d949ad19d"
 }

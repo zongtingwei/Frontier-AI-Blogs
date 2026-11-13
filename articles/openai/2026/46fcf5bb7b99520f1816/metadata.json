@@ -25,19 +25,9 @@
   "language": "en-US",
   "content_hash": "c5d3ed67db5a28a6bc5984095dc34028593b519218371022d2d4daffb5f27893",
   "word_count": 3133,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
   "last_checked_at": "2026-11-13T05:06:39+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:06:39+00:00",
   "content_updated_at": "2026-11-13T05:06:39+00:00",
   "path": "articles/openai/2026/46fcf5bb7b99520f1816",
-  "feed_published_at": "2026-09-11"
+  "feed_published_at": "2026-09-11",
+  "classification_input_hash": "e80c8a34add50dc8dbc82f0f891e2e8828b2cde56c0631cf42a241420afa4557"
 }

@@ -25,19 +25,12 @@
   "content_hash": "1fec3dcd93adfd13d1453d6a6c0fd463037cab2764472c834fd6114781e9eb9d",
   "word_count": 861,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "responses containing at least one factual error were about 62% less common with GPT‑5.6 Luna and 68% less common with GPT‑5.6 Sol than with GPT‑5.5 Instant"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
   "last_checked_at": "2026-11-13T05:10:51+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:51+00:00",
   "content_updated_at": "2026-11-13T05:10:51+00:00",
   "path": "articles/openai/2026/b1c9322e571fec76add6",
-  "feed_published_at": "2026-08-06"
+  "feed_published_at": "2026-08-06",
+  "classification_input_hash": "8434636c92ee8e75be7b4ebbb4986ebde895aa7e4d524640506bd00973ec9482"
 }

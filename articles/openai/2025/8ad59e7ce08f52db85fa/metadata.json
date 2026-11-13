@@ -27,14 +27,12 @@
   "content_hash": "99fff7fcd11a93e1db187e0e81601ba060f5c2a3c433f45abc6590e00dc8cca9",
   "word_count": 835,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "They used ChatGPT to translate conversational sentences between Chinese and several other languages"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
   "last_checked_at": "2026-11-13T05:09:23+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:23+00:00",
   "content_updated_at": "2026-11-13T05:09:23+00:00",
   "path": "articles/openai/2025/8ad59e7ce08f52db85fa",
-  "feed_published_at": "2025-06-01"
+  "feed_published_at": "2025-06-01",
+  "classification_input_hash": "a7a2639b937b9df8372ec08ccec84eef2c6f4fa0fe6370ce54cbb168704c0d7b"
 }

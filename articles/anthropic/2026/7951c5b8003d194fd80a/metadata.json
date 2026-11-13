@@ -42,22 +42,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning"
-    ],
-    "productivity": [
-      "document",
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "wet-lab",
-      "clinical",
-      "medicine"
-    ]
+    "llm": "We create a measure of how well AI can, in theory, perform each research task.",
+    "productivity": "Scientists primarily use Claude to analyze data and to write. Data analysis alone accounts for about one-third of sessions on Claude and nearly half of sessions on Claude Code.",
+    "life-sciences": "the task “Propose mechanistic models for protein–protein or protein–ligand interactions” is 5.6x more likely to appear on Claude Science than on Claude"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-researchers-use-claude",
   "last_checked_at": "2026-11-13T05:08:39+00:00",
   "last_error": null,
@@ -65,5 +54,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:39+00:00",
   "content_updated_at": "2026-11-13T05:08:39+00:00",
-  "path": "articles/anthropic/2026/7951c5b8003d194fd80a"
+  "path": "articles/anthropic/2026/7951c5b8003d194fd80a",
+  "classification_input_hash": "a17dbd4334e5f286208947fead38461d17acf7af10413e7c8fa286804d662502"
 }

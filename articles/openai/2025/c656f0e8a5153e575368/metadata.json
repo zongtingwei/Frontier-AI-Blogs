@@ -29,21 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "powerpoint",
-      "presentation",
-      "meeting",
-      "workflow",
-      "coding"
-    ]
+    "llm": "we’ve built and fine-tuned systems specifically to parse and interact with the kinds of data financial professionals use daily",
+    "productivity": "preparing quarterly earnings summaries used to take hours. Now, agents handle this entire process: they pull the data, format the slides, and publish the Powerpoint"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/model-ml-chaz-englander",
   "last_checked_at": "2026-11-13T05:11:38+00:00",
   "last_error": null,
@@ -52,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:11:38+00:00",
   "content_updated_at": "2026-11-13T05:11:38+00:00",
   "path": "articles/openai/2025/c656f0e8a5153e575368",
-  "feed_published_at": "2025-07-23"
+  "feed_published_at": "2025-07-23",
+  "classification_input_hash": "a5dc7825491fef52e57d7295907054f0be818e12ef4c045e02c32ce94909819d"
 }

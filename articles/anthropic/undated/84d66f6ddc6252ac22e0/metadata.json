@@ -21,15 +21,12 @@
   "content_hash": "24cc6bba1b53b602054166024386a4b3a00d1ddf6712fba6fb2bdd5da0093115",
   "word_count": 972,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "productivity": "Reduced customer support resolution time by over 87%"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lyft",
   "last_checked_at": "2026-11-13T05:09:06+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:06+00:00",
   "content_updated_at": "2026-11-13T05:09:06+00:00",
-  "path": "articles/anthropic/undated/84d66f6ddc6252ac22e0"
+  "path": "articles/anthropic/undated/84d66f6ddc6252ac22e0",
+  "classification_input_hash": "c4ddf2b05afb57fb4d9c6a417547b0126238f8290ebe7d7d72c34288b895d02e"
 }

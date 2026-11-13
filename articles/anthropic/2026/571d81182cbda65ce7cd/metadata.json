@@ -27,15 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "When a PR is opened, Code Review dispatches a team of agents. The agents look for bugs in parallel, verify bugs to filter out false positives, and rank bugs by severity.",
+    "productivity": "Code output per Anthropic engineer has grown 200% in the last year. Code review has become a bottleneck, and we hear the same from customers every week."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/code-review",
   "last_checked_at": "2026-11-13T05:07:16+00:00",
   "last_error": null,
@@ -43,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:16+00:00",
   "content_updated_at": "2026-11-13T05:07:16+00:00",
-  "path": "articles/anthropic/2026/571d81182cbda65ce7cd"
+  "path": "articles/anthropic/2026/571d81182cbda65ce7cd",
+  "classification_input_hash": "3e6d7486999714cb0f6d2f37c43b255ee4cfe5cf6db38c6304829e2ddd62a313"
 }

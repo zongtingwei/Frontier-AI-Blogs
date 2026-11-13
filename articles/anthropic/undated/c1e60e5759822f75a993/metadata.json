@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ]
+    "llm": "The release of Claude Sonnet 3.7 significantly improved instruction handling and reasoning capabilities. However, the launch of Claude Sonnet 4.0 delivered the performance CRED needed.",
+    "productivity": "Developers rely on Claude Code for identifying incremental solutions to writing, testing, and committing code across both new and existing projects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cred",
   "last_checked_at": "2026-11-13T05:11:26+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:26+00:00",
   "content_updated_at": "2026-11-13T05:11:26+00:00",
-  "path": "articles/anthropic/undated/c1e60e5759822f75a993"
+  "path": "articles/anthropic/undated/c1e60e5759822f75a993",
+  "classification_input_hash": "4f79a7f444be2ed23e4c142b62f5824383c3146ef62cf37518f6b77b17c5412c"
 }

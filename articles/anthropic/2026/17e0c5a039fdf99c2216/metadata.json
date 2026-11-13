@@ -26,15 +26,12 @@
   "content_hash": "5a0e90d3e210ecc76c87dd790573315e47376d16463b77d4853e126a51d406c5",
   "word_count": 1566,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "coding"
-    ]
+    "llm": "Claude Opus 4.7—operating without human assistance—was about 20 times faster than the fastest human team"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-fetch-phase-two",
   "last_checked_at": "2026-11-13T05:04:38+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:38+00:00",
   "content_updated_at": "2026-11-13T05:04:38+00:00",
-  "path": "articles/anthropic/2026/17e0c5a039fdf99c2216"
+  "path": "articles/anthropic/2026/17e0c5a039fdf99c2216",
+  "classification_input_hash": "38145a887264056e413d1d364f6e27984c6ce5a829333aa665ba772c8d3113b7"
 }

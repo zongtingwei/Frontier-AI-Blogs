@@ -21,19 +21,12 @@
   "content_hash": "caf3ded237ce75ad25aa50a5d42b6ac5bd4f1b6cf5df5e96de9c8601673405f3",
   "word_count": 688,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "reducing costs by up to 90% and latency by up to 85% for long prompts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/prompt-caching",
   "last_checked_at": "2026-11-13T05:08:08+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:08+00:00",
   "content_updated_at": "2026-11-13T05:08:08+00:00",
-  "path": "articles/anthropic/2025/6b6da161f579178d268c"
+  "path": "articles/anthropic/2025/6b6da161f579178d268c",
+  "classification_input_hash": "47251a2c3986636c790663e80f4c0eb1727d65f9716eee871319208dc7f77824"
 }

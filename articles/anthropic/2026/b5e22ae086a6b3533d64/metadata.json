@@ -25,20 +25,9 @@
   "language": "en",
   "content_hash": "5b1d177fa33799afb6bb6e95af440aab6a1896b3099d8b701f45718fc42b342d",
   "word_count": 641,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/series-h",
   "last_checked_at": "2026-11-13T05:10:58+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:58+00:00",
   "content_updated_at": "2026-11-13T05:10:58+00:00",
-  "path": "articles/anthropic/2026/b5e22ae086a6b3533d64"
+  "path": "articles/anthropic/2026/b5e22ae086a6b3533d64",
+  "classification_input_hash": "643ac8de8bfa5db16eaa044a347a5a1213a326d2f4d9238786dca3e0fa4bc3d8"
 }

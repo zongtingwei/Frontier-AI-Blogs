@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "77abbf5193c2f35984439379ff5a33541080faa850de73c9e901072388b9c42e",
   "word_count": 280,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/strategic-collaboration-with-japan-digital-agency",
   "last_checked_at": "2026-11-13T05:04:33+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:04:33+00:00",
   "content_updated_at": "2026-11-13T05:04:33+00:00",
   "path": "articles/openai/2025/15f17b33ed3ad7c77246",
-  "feed_published_at": "2025-10-02"
+  "feed_published_at": "2025-10-02",
+  "classification_input_hash": "32218796b90045749543f166097a5549edb50fad80f9ed2f0166ac562a84c339"
 }

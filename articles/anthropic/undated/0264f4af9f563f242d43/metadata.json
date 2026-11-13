@@ -22,19 +22,12 @@
   "content_hash": "c298cae90e56f01f80dbbc96227c919fc61df913890f6f917af5768141b74879",
   "word_count": 2409,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "extracting human interpretable features from LLMs using dictionary learning"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/features-as-classifiers/index.html",
   "last_checked_at": "2026-11-13T05:03:43+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:03:43+00:00",
   "content_updated_at": "2026-11-13T05:03:43+00:00",
   "path": "articles/anthropic/undated/0264f4af9f563f242d43",
-  "feed_updated_at": "2024-10-16T00:00:00+00:00"
+  "feed_updated_at": "2024-10-16T00:00:00+00:00",
+  "classification_input_hash": "47680239aa1b55900b2dc757c76c95ed3b0055722bd65aa3a225e6fd6677df0d"
 }

@@ -22,21 +22,12 @@
   "content_hash": "b29d23009db61b32e16811cd1b1612f48893ff3b3c784a6bef0526f41ff9e41a",
   "word_count": 1328,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "we assemble these components into attribution graphs that turn opaque computation into legible circuits, and we steer with them to test their causal effect on model output behavior"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/may-update/index.html",
   "last_checked_at": "2026-11-13T05:10:51+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:10:51+00:00",
   "content_updated_at": "2026-11-13T05:10:51+00:00",
   "path": "articles/anthropic/undated/b2f00612ff97604ee840",
-  "feed_updated_at": "2026-06-01T00:00:00+00:00"
+  "feed_updated_at": "2026-06-01T00:00:00+00:00",
+  "classification_input_hash": "cd83f68927fbe90004f1f901d7365421d869c088d45e148fc47ed79cc715e9f0"
 }

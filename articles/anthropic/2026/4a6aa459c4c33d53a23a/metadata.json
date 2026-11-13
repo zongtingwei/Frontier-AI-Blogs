@@ -32,14 +32,14 @@
   "content_hash": "5a6a7b0ed431630375fdeffa123162d99e75e627c0fc0848cdb37e3a77a02a14",
   "word_count": 3922,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "A mod is a small JavaScript or TypeScript file that runs inside your Claude Code session. It can watch what's happening, change what Claude Code does, or draw its own UI",
+    "productivity": "You can add a readout you check all the time, put a guard in front of the commands that make you nervous, or build a review view for how you like to read changes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
   "last_checked_at": "2026-11-13T05:06:46+00:00",
   "last_error": null,
@@ -47,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:46+00:00",
   "content_updated_at": "2026-11-13T05:06:46+00:00",
-  "path": "articles/anthropic/2026/4a6aa459c4c33d53a23a"
+  "path": "articles/anthropic/2026/4a6aa459c4c33d53a23a",
+  "classification_input_hash": "c66155baf2c4aa8f002e3799fa1f8b8215214518f500b553d5950b95d018d95c"
 }

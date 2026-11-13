@@ -23,21 +23,12 @@
   "content_hash": "b66565423fb9f613d470e2af7a65fd4d270811c88a85f0cc30a8a6ad4461113e",
   "word_count": 274,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "meeting",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "Seven common Claude Cowork workflows, including research briefs, meeting prep, and recurring reports"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-claude-cowork-product-guide",
   "last_checked_at": "2026-11-13T05:06:42+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:42+00:00",
   "content_updated_at": "2026-11-13T05:06:42+00:00",
-  "path": "articles/anthropic/2026/48bf5fc8ca9ef28a9469"
+  "path": "articles/anthropic/2026/48bf5fc8ca9ef28a9469",
+  "classification_input_hash": "890cd764862ae78c1aafdfec2fe7830c883e40f913283fb8d1e71d2c729c1a36"
 }

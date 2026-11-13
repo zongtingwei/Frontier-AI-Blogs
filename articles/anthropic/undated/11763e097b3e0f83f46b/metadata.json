@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "Dynamic ticket categorization using meta-prompting that adapts to each customer’s unique taxonomy",
+    "productivity": "Increased customer satisfaction by 20% while decreasing support spend"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/assembled",
   "last_checked_at": "2026-11-13T05:04:23+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:23+00:00",
   "content_updated_at": "2026-11-13T05:04:23+00:00",
-  "path": "articles/anthropic/undated/11763e097b3e0f83f46b"
+  "path": "articles/anthropic/undated/11763e097b3e0f83f46b",
+  "classification_input_hash": "c40a656aaea971d180e1f35c497468c4f775858a3809dd4d91ec02ac561b1a98"
 }

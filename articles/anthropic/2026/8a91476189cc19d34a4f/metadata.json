@@ -33,11 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ]
+    "llm": "LLMs have gone from finding under 20% of vulnerabilities at the beginning of last year to finding over 85% this year"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
   "last_checked_at": "2026-11-13T05:09:20+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:20+00:00",
   "content_updated_at": "2026-11-13T05:09:20+00:00",
-  "path": "articles/anthropic/2026/8a91476189cc19d34a4f"
+  "path": "articles/anthropic/2026/8a91476189cc19d34a4f",
+  "classification_input_hash": "af02966e193826d0441174848ce48d0922e39f876e97f4702b5be5f683773f31"
 }

@@ -29,14 +29,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "life-sciences": "an LLM could summarize this text into clear, jargon-free notes that could be easily shared",
+    "productivity": "Doctors have reported a significant reduction in the time taken for note-taking and administrative tasks by 5x"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/summer-health",
   "last_checked_at": "2026-11-13T05:13:11+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:11+00:00",
   "content_updated_at": "2026-11-13T05:13:11+00:00",
   "path": "articles/openai/2023/ec5b44387d7af555d1d5",
-  "feed_published_at": "2023-12-14"
+  "feed_published_at": "2023-12-14",
+  "classification_input_hash": "a3ec4d87166e63958364ba56819517ac58220a177e995ac44df001e84be580f7"
 }

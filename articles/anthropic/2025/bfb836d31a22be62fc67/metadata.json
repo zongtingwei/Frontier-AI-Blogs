@@ -33,19 +33,12 @@
   "content_hash": "a86d57bd17d70de88918d4767f344b5b591eb6f6cd03a2976208468863c053f0",
   "word_count": 689,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "reduces learning of an undesired behavior by modifying train-time prompts to explicitly request it"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/inoculation-prompting",
   "last_checked_at": "2026-11-13T05:16:39+00:00",
   "last_error": null,
@@ -55,5 +48,6 @@
   "content_updated_at": "2026-11-13T05:11:21+00:00",
   "path": "articles/anthropic/2025/bfb836d31a22be62fc67",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "16b80df344d2fb5424eca9aadb925b81c2c007b9ede136d5b14c7e14d68e6684"
 }

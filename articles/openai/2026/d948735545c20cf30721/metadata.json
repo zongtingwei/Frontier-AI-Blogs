@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "The tool inventories and categorizes a data room, grouping related documents by themes and issues."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ropes-gray-ai-diligence",
   "last_checked_at": "2026-11-13T05:12:17+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:17+00:00",
   "content_updated_at": "2026-11-13T05:12:17+00:00",
   "path": "articles/openai/2026/d948735545c20cf30721",
-  "feed_published_at": "2026-10-29"
+  "feed_published_at": "2026-10-29",
+  "classification_input_hash": "a7113b7182e6f1b4ef2804f9123504499008ba1031d3e2be50daac6dcf097bbe"
 }

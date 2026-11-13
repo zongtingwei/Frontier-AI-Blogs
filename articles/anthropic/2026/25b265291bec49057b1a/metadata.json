@@ -20,20 +20,9 @@
   "language": "en",
   "content_hash": "a5a0ffa9e20e0dfa58175cdf4c87257d506d5827a9c08d40ccdf3ad91430108e",
   "word_count": 1116,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
   "last_checked_at": "2026-11-13T05:05:14+00:00",
   "last_error": null,
@@ -41,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:14+00:00",
   "content_updated_at": "2026-11-13T05:05:14+00:00",
-  "path": "articles/anthropic/2026/25b265291bec49057b1a"
+  "path": "articles/anthropic/2026/25b265291bec49057b1a",
+  "classification_input_hash": "8321caef439e153fd138675ffeab73b86a1ec3eec175798a3ce0f0c2a84dbe2d"
 }

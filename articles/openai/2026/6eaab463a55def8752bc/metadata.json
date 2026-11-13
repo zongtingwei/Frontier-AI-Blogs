@@ -24,16 +24,9 @@
   "language": "en-US",
   "content_hash": "36ef33453f2fc7a47be728582c6c4e16a0beed76d595192db941ddfc9b59b7bd",
   "word_count": 432,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
   "last_checked_at": "2026-11-13T05:08:19+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:19+00:00",
   "content_updated_at": "2026-11-13T05:08:19+00:00",
   "path": "articles/openai/2026/6eaab463a55def8752bc",
-  "feed_published_at": "2026-08-13"
+  "feed_published_at": "2026-08-13",
+  "classification_input_hash": "77c2b717ebdd2ed0e6bff5364842a98c5679f6db2ae6a8cad68a6a572b391aeb"
 }

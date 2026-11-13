@@ -28,15 +28,20 @@
   "page_published_at": "2026-08-10",
   "content_hash": "08ed974539f380387c495bc62a30e0e56765f71d1b5d94c448d1de6247e4a3cc",
   "word_count": 684,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "Previously, employees had to navigate several dashboard tools, authenticated workspaces, licenses, user profiles, and report suites to understand different parts of the journey."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
   "last_checked_at": "2026-11-13T05:17:38+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:38+00:00",
-  "content_updated_at": "2026-11-13T05:17:38+00:00"
+  "content_updated_at": "2026-11-13T05:17:38+00:00",
+  "classification_input_hash": "9d0d14b8137d7a4709bd696c707488129a515a1f974ae036d5e63fbb526a82d0"
 }

@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "llm": "Personal connectors provide admins more governance options. They can provide access to a shared set of tools under an agent identity",
+    "productivity": "\"@Claude check my Google Drive doc 'Checkout migration, Q3' against what we've shipped. What's still open?\""
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
   "last_checked_at": "2026-11-13T05:11:21+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:21+00:00",
   "content_updated_at": "2026-11-13T05:11:21+00:00",
-  "path": "articles/anthropic/2026/bf450a65ef1605bbab8a"
+  "path": "articles/anthropic/2026/bf450a65ef1605bbab8a",
+  "classification_input_hash": "1c2922778503cc21c188c530ff461b4e0a6dd3e3d86daf2752d0a661b7d71919"
 }

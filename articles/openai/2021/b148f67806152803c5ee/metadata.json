@@ -26,23 +26,13 @@
   "word_count": 1332,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Developers can “program” GPT‑3 by showing it just a few examples or “prompts.”",
+    "productivity": "Viable identifies themes, emotions, and sentiment from surveys, help desk tickets, live chat logs, reviews, and more."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-3-apps",
   "last_checked_at": "2026-11-13T05:10:50+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:50+00:00",
   "content_updated_at": "2026-11-13T05:10:50+00:00",
   "path": "articles/openai/2021/b148f67806152803c5ee",
-  "feed_published_at": "2021-03-25"
+  "feed_published_at": "2021-03-25",
+  "classification_input_hash": "e8d60da05f852c62b3b2b6763a702852b20c7f711fb2399c5be21e625a976cc5"
 }

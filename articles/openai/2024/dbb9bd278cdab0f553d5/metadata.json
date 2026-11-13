@@ -24,21 +24,9 @@
   "language": "en-US",
   "content_hash": "b545c0714563628edf3bd04d5dadf4ea357d3bc09db580462cf2538d835f2a82",
   "word_count": 760,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openais-approach-to-ai-and-national-security",
   "last_checked_at": "2026-11-13T05:19:34+00:00",
   "last_error": null,
@@ -48,5 +36,6 @@
   "content_updated_at": "2026-11-13T05:12:24+00:00",
   "path": "articles/openai/2024/dbb9bd278cdab0f553d5",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a964492bd54a1a680112b837142887b5414047277185115817a8d582cd14290e"
 }

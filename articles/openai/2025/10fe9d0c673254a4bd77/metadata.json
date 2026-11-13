@@ -28,15 +28,20 @@
   "page_published_at": null,
   "content_hash": "38dd15f612aaa3a7bd92cbc2a6512aed93264103c4dce6feb8db9acfc0e18a27",
   "word_count": 22,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "reference_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "See how canvas in ChatGPT helps turn notes, transcripts, and rough drafts into polished writing."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/writing-with-canvas-in-chatgpt",
   "last_checked_at": "2026-11-13T05:17:40+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:40+00:00",
-  "content_updated_at": "2026-11-13T05:17:40+00:00"
+  "content_updated_at": "2026-11-13T05:17:40+00:00",
+  "classification_input_hash": "d30fa0042f66e47a200e6dd989f909a584c6213a9fc322177d3029e25654b001"
 }

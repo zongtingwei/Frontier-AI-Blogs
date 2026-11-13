@@ -26,11 +26,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Engineering teams can now measure how Claude Code impacts their team’s velocity, tracking PRs shipped and code committed with Claude's help."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/contribution-metrics",
   "last_checked_at": "2026-11-13T05:09:59+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:59+00:00",
   "content_updated_at": "2026-11-13T05:09:59+00:00",
-  "path": "articles/anthropic/2026/9b919c8c83e5fe0c613c"
+  "path": "articles/anthropic/2026/9b919c8c83e5fe0c613c",
+  "classification_input_hash": "421af78e93a930649703f6f9c7c85ac4d22015fa0e0a8ad609a5f476ae4f2bd9"
 }

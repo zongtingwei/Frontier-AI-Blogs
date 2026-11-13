@@ -27,24 +27,13 @@
   "word_count": 702,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "multimodal"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "llm": "We also advanced our **multimodal models** to enable richer workflows",
+    "productivity": "cutting code review times by **50%** and shrinking project timelines from **weeks to days**"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
   "last_checked_at": "2026-11-13T05:03:54+00:00",
   "last_error": null,
@@ -53,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:03:54+00:00",
   "content_updated_at": "2026-11-13T05:03:54+00:00",
   "path": "articles/openai/2025/059597e6b10663e40960",
-  "feed_published_at": "2025-11-05"
+  "feed_published_at": "2025-11-05",
+  "classification_input_hash": "96673a4c3b4ef27a3bd5faf77da3bde95a18ebea7f592609f92c279ce2d2eb31"
 }

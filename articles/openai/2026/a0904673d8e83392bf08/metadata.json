@@ -25,16 +25,14 @@
   "content_hash": "b73ce7c4c15b4ce86ec9851980b0f915830877bbcbd4b6de10eee7d6c238b3c6",
   "word_count": 984,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "We needed three things simultaneously: accuracy at instruction-following, low hallucination rates, and function-calling reliability, all under voice latency constraints.",
+    "productivity": "Most deployments start with over 50% resolution rates on day one, even for complex workflows like disputes, account verification, and fraud."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gradient-labs",
   "last_checked_at": "2026-11-13T05:10:11+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:11+00:00",
   "content_updated_at": "2026-11-13T05:10:11+00:00",
   "path": "articles/openai/2026/a0904673d8e83392bf08",
-  "feed_published_at": "2026-04-01"
+  "feed_published_at": "2026-04-01",
+  "classification_input_hash": "0bade8d1a4dccbda0ef8e8423b5db8986100fe6f23554be931f364eaefdcd0ad"
 }

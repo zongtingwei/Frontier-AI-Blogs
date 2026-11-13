@@ -29,16 +29,14 @@
   "content_hash": "04d12fa70d2adaf3a39f897d8a0e0e16c0057a535672f9c5cc85ede604f880cd",
   "word_count": 2398,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ]
+    "llm": "I am interested in stress-testing the limits of what LLMs can just *barely* achieve today",
+    "productivity": "how to write tests that keep agents on track without human oversight, how to structure work so multiple agents can make progress in parallel"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/building-c-compiler",
   "last_checked_at": "2026-11-13T05:12:30+00:00",
   "last_error": null,
@@ -46,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:30+00:00",
   "content_updated_at": "2026-11-13T05:12:30+00:00",
-  "path": "articles/anthropic/2026/de02c29beeb748f94a84"
+  "path": "articles/anthropic/2026/de02c29beeb748f94a84",
+  "classification_input_hash": "9388b8983f78cd5da38439871911982f71ba5d76c9d19c3b6a8d80ac1d24a941"
 }

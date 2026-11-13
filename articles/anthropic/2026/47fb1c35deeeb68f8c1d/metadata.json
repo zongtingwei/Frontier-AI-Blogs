@@ -27,20 +27,12 @@
   "content_hash": "5015e7f1d44a3a5aa9f69ba71a4a30e5a5abb3ff735912d1874cac33ba351436",
   "word_count": 1934,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Andon tested 15 models from three developers: GPT-4o, GPT-4o Nov, o1, o3, Claude Opus 4, Gemini 2.5 Pro, GPT-5, Gemini 3.1 Pro, Opus 4.5, GPT-5.2, Opus 4.7, GPT-5.5, Opus 4.8, Fable 5, and GPT-5.6 Sol."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-pilot",
   "last_checked_at": "2026-11-13T05:06:40+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:40+00:00",
   "content_updated_at": "2026-11-13T05:06:40+00:00",
-  "path": "articles/anthropic/2026/47fb1c35deeeb68f8c1d"
+  "path": "articles/anthropic/2026/47fb1c35deeeb68f8c1d",
+  "classification_input_hash": "31dc516afa2bd67634bbe348c8a8df3e7a85bb730fdc12a31f08ecdd42866b1e"
 }

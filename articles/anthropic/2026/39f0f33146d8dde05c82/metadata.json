@@ -23,24 +23,12 @@
   "content_hash": "823fac16350e8be4ca21effac8df77e99d15779e3e9b54f051d09850cad0cae4",
   "word_count": 1413,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ],
-    "life-sciences": [
-      "drug development",
-      "protein"
-    ]
+    "productivity": "largely instructing Claude Code instead, and use the tool to autonomously generate automation scripts and MCP implementations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
   "last_checked_at": "2026-11-13T05:06:08+00:00",
   "last_error": null,
@@ -48,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:08+00:00",
   "content_updated_at": "2026-11-13T05:06:08+00:00",
-  "path": "articles/anthropic/2026/39f0f33146d8dde05c82"
+  "path": "articles/anthropic/2026/39f0f33146d8dde05c82",
+  "classification_input_hash": "724030654461008c5f10cc397a0ccfb3ef8a23379417ce56d88f4679947d9195"
 }

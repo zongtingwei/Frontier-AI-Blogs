@@ -21,19 +21,12 @@
   "content_hash": "b1f198006d082bd4c5fb77172c34681e0fb836114decf94a15e36f6e3938baf7",
   "word_count": 1305,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "llm": "We conducted extensive adversarial prompt injection testing, evaluating 123 test cases representing 29 different attack scenarios. Browser use without our safety mitigations showed a 23.6% attack success rate"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-chrome",
   "last_checked_at": "2026-11-13T05:11:29+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:29+00:00",
   "content_updated_at": "2026-11-13T05:11:29+00:00",
-  "path": "articles/anthropic/2025/c309b5023cfdd595291b"
+  "path": "articles/anthropic/2025/c309b5023cfdd595291b",
+  "classification_input_hash": "e87fec188c7d34cb85086b62be5d0ee3d61f0cedb3aff0117f58410137c4e6c1"
 }

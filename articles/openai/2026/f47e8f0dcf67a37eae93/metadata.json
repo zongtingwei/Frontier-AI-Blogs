@@ -25,21 +25,12 @@
   "content_hash": "1e9c0d44dc826997807704d436e7290e894ee71e30dd17970e645786a18cd7d0",
   "word_count": 997,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "In finance and investor relations, for instance, Cars24 teams use Codex to pull numbers from their systems of record, run analysis, and prepare investor reporting workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cars24",
   "last_checked_at": "2026-11-13T05:13:29+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:29+00:00",
   "content_updated_at": "2026-11-13T05:13:29+00:00",
   "path": "articles/openai/2026/f47e8f0dcf67a37eae93",
-  "feed_published_at": "2026-07-16"
+  "feed_published_at": "2026-07-16",
+  "classification_input_hash": "bb9b658ac31894da0698c88e728ccb35adedaf221be5655d137e45c3733957b3"
 }

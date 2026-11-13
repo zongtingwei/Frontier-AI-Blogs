@@ -21,22 +21,12 @@
   "content_hash": "c59b055c19f815c3ab79d027fe2c922a80af0a15e8a0b5a4a9365c919f346a1d",
   "word_count": 878,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "document",
-      "workflow"
-    ]
+    "llm": "a scheduled process in Claude Managed Agents that reviews agent sessions and memory stores, extracts patterns, and curates memories so agents improve over time."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
   "last_checked_at": "2026-11-13T05:09:10+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:10+00:00",
   "content_updated_at": "2026-11-13T05:09:10+00:00",
-  "path": "articles/anthropic/2026/8620f2870bf5989585d5"
+  "path": "articles/anthropic/2026/8620f2870bf5989585d5",
+  "classification_input_hash": "2c99d7b4a452105388e13e954c255b7e9bbaa6c233cd0700fc52af67b5398a85"
 }

@@ -31,12 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning"
-    ]
+    "llm": "we construct proof-of-concept examples of deceptive behavior in large language models (LLMs)"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
   "last_checked_at": "2026-11-13T05:09:02+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:02+00:00",
   "content_updated_at": "2026-11-13T05:09:02+00:00",
-  "path": "articles/anthropic/2024/83b187f91a7c6b88c232"
+  "path": "articles/anthropic/2024/83b187f91a7c6b88c232",
+  "classification_input_hash": "0c0fdb6db283ac8b2eae48c9646aa4fd7d76a2b13e3455fed106676aa20a9190"
 }

@@ -21,21 +21,12 @@
   "content_hash": "73d3b6e434288a79e572e2fd65078f4df8bd48b0419e515ae6823388e092f444",
   "word_count": 407,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Researcher helps you tackle complex, multistep research—reasoning over not only the web and trusted third-party data, but all of your work content across your emails, chats, meetings, files, and more"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot",
   "last_checked_at": "2026-11-13T05:08:37+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:37+00:00",
   "content_updated_at": "2026-11-13T05:08:37+00:00",
-  "path": "articles/anthropic/2025/7800be3c807d9f729f0d"
+  "path": "articles/anthropic/2025/7800be3c807d9f729f0d",
+  "classification_input_hash": "0e3ee59a54136d5907f0bd5d2d64ccdd0a7a7a1b696dbe263039e028cd624ddd"
 }

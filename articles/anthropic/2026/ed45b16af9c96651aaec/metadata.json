@@ -28,22 +28,12 @@
   "content_hash": "dd6da24bc1aa6eff304f78b6e71e404374a2473dfc6fa909bb620eaab369a760",
   "word_count": 1824,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "The constitution is a crucial part of our model training process, and its content directly shapes Claude’s behavior."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-new-constitution",
   "last_checked_at": "2026-11-13T05:13:11+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:11+00:00",
   "content_updated_at": "2026-11-13T05:13:11+00:00",
-  "path": "articles/anthropic/2026/ed45b16af9c96651aaec"
+  "path": "articles/anthropic/2026/ed45b16af9c96651aaec",
+  "classification_input_hash": "cba4c8184c911b2d898edd46f5b67c4d0b221b65f90c0ae13df4785f45a6afee"
 }

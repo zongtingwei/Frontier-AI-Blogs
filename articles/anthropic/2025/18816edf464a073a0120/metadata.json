@@ -29,28 +29,12 @@
   "content_hash": "06437e1cee7913a412f89f955ee4d5ef0c11e1fd9073a9c655ac956e355091e7",
   "word_count": 1481,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "coding"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "state-of-the-art on the SWE-bench Verified evaluation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
   "last_checked_at": "2026-11-13T05:04:38+00:00",
   "last_error": null,
@@ -58,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:38+00:00",
   "content_updated_at": "2026-11-13T05:04:38+00:00",
-  "path": "articles/anthropic/2025/18816edf464a073a0120"
+  "path": "articles/anthropic/2025/18816edf464a073a0120",
+  "classification_input_hash": "f5686a4c6caa958c5068a5f5b529f3b0dde4217b2bc83ba75a86c915d9847f92"
 }

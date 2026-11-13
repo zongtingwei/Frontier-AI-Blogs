@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "llm": "Fable’s frontier intelligence is most valuable when you're tackling a big problem with it, and then we look to smaller models to fill in a lot of the details on code changes.",
+    "productivity": "In any given migration, we might merge a thousand pull requests orchestrated by Fable. That lets engineers focus on the hard design decisions instead of the mechanical work."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
   "last_checked_at": "2026-11-13T05:13:04+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:04+00:00",
   "content_updated_at": "2026-11-13T05:13:04+00:00",
-  "path": "articles/anthropic/2026/eab494be28572104b531"
+  "path": "articles/anthropic/2026/eab494be28572104b531",
+  "classification_input_hash": "89cc8171025f9ff9632f5a5181c1fc9f0bc084be5c931f291569093a7622e16a"
 }

@@ -31,28 +31,19 @@
   "content_hash": "24814ab33bfd7cf280ab062f8282f7b61b32a1c35d11cd7c38eac9714146b6e3",
   "word_count": 2049,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "post-training",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "GPT‑4 Turbo is more capable and has knowledge of world events up to April 2023. It has a 128k context window so it can fit the equivalent of more than 300 pages of text in a single prompt."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
   "last_checked_at": "2026-11-13T05:16:09+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:09+00:00",
-  "content_updated_at": "2026-11-13T05:16:09+00:00"
+  "content_updated_at": "2026-11-13T05:16:09+00:00",
+  "classification_input_hash": "19b28b816dbcb2c7b7394971cfd63715d245df192abca75bb11655c7fe0c7242"
 }

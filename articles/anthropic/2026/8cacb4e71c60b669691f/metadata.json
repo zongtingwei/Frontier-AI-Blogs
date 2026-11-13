@@ -44,21 +44,12 @@
   "content_hash": "15e0caefa33c628d2fcc8aae85d51c40af7888a1330b3a48ee007fc330236769",
   "word_count": 2955,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We introduce introspection adapters (IA), a technique for training an LLM to self-report behaviors it learned during fine-tuning."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/introspection-adapters",
   "last_checked_at": "2026-11-13T05:16:32+00:00",
   "last_error": null,
@@ -68,5 +59,6 @@
   "content_updated_at": "2026-11-13T05:09:26+00:00",
   "path": "articles/anthropic/2026/8cacb4e71c60b669691f",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "69e5e9ef8375815a214c76b10591aea57cc7a2c7e10eaa3155bcc9262a4c9f67"
 }

@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ]
+    "llm": "GPT‑3 is the most powerful model behind the API today, with 175 billion parameters."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
   "last_checked_at": "2026-11-13T05:12:02+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:02+00:00",
   "content_updated_at": "2026-11-13T05:12:02+00:00",
   "path": "articles/openai/2020/d1937720d23b7c0042d4",
-  "feed_published_at": "2020-09-22"
+  "feed_published_at": "2020-09-22",
+  "classification_input_hash": "ad061cea36c5e04202b830974a3d2804ad5527040c13162581e0b60963aaee79"
 }

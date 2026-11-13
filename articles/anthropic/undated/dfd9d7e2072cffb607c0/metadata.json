@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "coding"
-    ]
+    "llm": "the system spins off multiple Claude sub-agents to explore each sheet in parallel, similar to how Claude Code operates.",
+    "productivity": "Users report saving multiple hours per day on tasks like financial model buildouts, data extraction, and formula auditing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/shortcut",
   "last_checked_at": "2026-11-13T05:12:36+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:36+00:00",
   "content_updated_at": "2026-11-13T05:12:36+00:00",
-  "path": "articles/anthropic/undated/dfd9d7e2072cffb607c0"
+  "path": "articles/anthropic/undated/dfd9d7e2072cffb607c0",
+  "classification_input_hash": "9beb1e06019324c063498617cb9f5afd8e23fb29f343e9796e0d41b525a8f8de"
 }

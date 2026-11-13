@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "c038f5829b0f6c52831b3d014074e1bd33a4e6f8fe0c7f508ba446e71b4de7b7",
   "word_count": 167,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "conduct rigorous testing of our models' cyber offense capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-4-cyber",
   "last_checked_at": "2026-11-13T05:09:58+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:58+00:00",
   "content_updated_at": "2026-11-13T05:09:58+00:00",
-  "path": "articles/anthropic/2025/9b8b3808b69b7589be36"
+  "path": "articles/anthropic/2025/9b8b3808b69b7589be36",
+  "classification_input_hash": "63af7aa483672300c1ae62d78c82ad61fbddc3f8c41c5ba4a818a3f70587a706"
 }

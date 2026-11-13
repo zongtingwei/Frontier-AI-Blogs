@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ]
+    "llm": "Using a technique called fine-tuning, Anthropic will leverage SKT’s domain experience in telecommunications in order to make the model optimized for a wide variety of telco applications"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/skt-partnership-announcement",
   "last_checked_at": "2026-11-13T05:13:19+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:19+00:00",
   "content_updated_at": "2026-11-13T05:13:19+00:00",
-  "path": "articles/anthropic/2023/efed6cb82992cd6e5daa"
+  "path": "articles/anthropic/2023/efed6cb82992cd6e5daa",
+  "classification_input_hash": "6526048d6d2ae662146ed8b6cfdbf8e4a16a2eceee30987a93d6c68b85572ab5"
 }

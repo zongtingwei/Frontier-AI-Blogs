@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "Claude outperformed all competitors in our internal tests, making it the top choice for our needs.",
+    "productivity": "Agent assist tool: Helps human agents draft responses, explain procedures, and access relevant information."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/coinbase",
   "last_checked_at": "2026-11-13T05:10:41+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:41+00:00",
   "content_updated_at": "2026-11-13T05:10:41+00:00",
-  "path": "articles/anthropic/undated/ae767b2c847df811f402"
+  "path": "articles/anthropic/undated/ae767b2c847df811f402",
+  "classification_input_hash": "aad124a54aa83dfdb4b50fc3390ed60a1780566cbeaf74795a67975374534a47"
 }

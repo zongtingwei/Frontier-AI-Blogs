@@ -21,30 +21,14 @@
   "content_hash": "7e36f0df1d3b3d631486a760324fd4a68f2db0c3766c7d319c7969dd9b478a6c",
   "word_count": 1512,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "drug development",
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "documentation that took **10+ weeks now takes 10 minutes**—a 90% reduction in writing time",
+    "life-sciences": "Clinical study reports can run 300 pages, and staff writers averaged just 2.3 reports annually."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude",
   "last_checked_at": "2026-11-13T05:13:03+00:00",
   "last_error": null,
@@ -52,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:03+00:00",
   "content_updated_at": "2026-11-13T05:13:03+00:00",
-  "path": "articles/anthropic/2025/ea55d9ee56c1efa774b7"
+  "path": "articles/anthropic/2025/ea55d9ee56c1efa774b7",
+  "classification_input_hash": "1029ec7ba5e556aa8dd4a92af877bfe3ba571ae19eaa30291f275c4e9e50c974"
 }

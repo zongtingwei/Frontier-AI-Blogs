@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Better token utilization means longer conversation histories, more complex context, and richer agent training, all for the same cost.",
+    "productivity": "production-quality applications from natural language across 40+ languages"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/chatandbuild",
   "last_checked_at": "2026-11-13T05:03:45+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:45+00:00",
   "content_updated_at": "2026-11-13T05:03:45+00:00",
-  "path": "articles/anthropic/undated/03363175290605090f85"
+  "path": "articles/anthropic/undated/03363175290605090f85",
+  "classification_input_hash": "11a7886e07e385b1a1113ba0786af3aaf3527c3ba68f5d45f7620daed1febb1f"
 }

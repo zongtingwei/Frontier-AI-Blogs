@@ -38,20 +38,12 @@
   "content_hash": "59648e0df29e69bb73da3c4f3a8e2148b76d1dd2b54fd46c1d901751bd835448",
   "word_count": 4766,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting",
-      "coding"
-    ]
+    "llm": "extracting features from superposition by using dictionary learning on the activations of a trained, dense model"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/may-update/index.html",
   "last_checked_at": "2026-11-13T05:05:39+00:00",
   "last_error": null,
@@ -60,5 +52,6 @@
   "first_archived_at": "2026-11-13T05:05:39+00:00",
   "content_updated_at": "2026-11-13T05:05:39+00:00",
   "path": "articles/anthropic/undated/3028b7c225dfa3a6f8ac",
-  "feed_updated_at": "2023-05-24T00:00:00+00:00"
+  "feed_updated_at": "2023-05-24T00:00:00+00:00",
+  "classification_input_hash": "8701e0c5038ec0ff6ee7dfabf8cc9170a24a1eef8f7faf85ad8fb308f30564fd"
 }

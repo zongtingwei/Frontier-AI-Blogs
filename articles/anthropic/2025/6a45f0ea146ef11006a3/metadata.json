@@ -26,19 +26,12 @@
   "content_hash": "4c5200303b6dd31f282c3f07076881401152a5f27910ae52e987fffd955bc9c2",
   "word_count": 1014,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Students can draft literature reviews with proper citations, work through calculus problems with step-by-step guidance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude-for-education",
   "last_checked_at": "2026-11-13T05:08:05+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:05+00:00",
   "content_updated_at": "2026-11-13T05:08:05+00:00",
-  "path": "articles/anthropic/2025/6a45f0ea146ef11006a3"
+  "path": "articles/anthropic/2025/6a45f0ea146ef11006a3",
+  "classification_input_hash": "9df996d4ae71db088fd680351ea9337aa8400db1d381dd60330db07ee6e49bba"
 }

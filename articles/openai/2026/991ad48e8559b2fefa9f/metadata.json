@@ -25,19 +25,9 @@
   "language": "en-US",
   "content_hash": "3f218e15e44be182e43c0a15019ca6b5b9ff473afe814d5910db48b5f8f6cb65",
   "word_count": 773,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-businesses-chatgpt",
   "last_checked_at": "2026-11-13T05:09:55+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:09:55+00:00",
   "content_updated_at": "2026-11-13T05:09:55+00:00",
   "path": "articles/openai/2026/991ad48e8559b2fefa9f",
-  "feed_published_at": "2026-11-10"
+  "feed_published_at": "2026-11-10",
+  "classification_input_hash": "95c69abc82a2fbdff287610c7bb1f69baa97656850bc5580416d5f33b558bf28"
 }

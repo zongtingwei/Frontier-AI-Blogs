@@ -26,21 +26,12 @@
   "content_hash": "d53747b5c7fd37485c9750b970a68c64672c250be93b6ea34d0d8129e63774c6",
   "word_count": 838,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "Experiments with the tool woven into Claude's decision loop showed markedly lower rates of misaligned behavior on several internal alignment evaluations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/widening-conversation-ai",
   "last_checked_at": "2026-11-13T05:08:02+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:02+00:00",
   "content_updated_at": "2026-11-13T05:08:02+00:00",
-  "path": "articles/anthropic/2026/68c93a2e843db05ba880"
+  "path": "articles/anthropic/2026/68c93a2e843db05ba880",
+  "classification_input_hash": "5cead801b26c418e77b170e45b5226d3f971b7a1cb5c980a51459819353fb92d"
 }

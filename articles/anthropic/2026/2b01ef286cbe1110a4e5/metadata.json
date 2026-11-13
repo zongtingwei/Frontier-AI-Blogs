@@ -21,15 +21,12 @@
   "content_hash": "57c7115cb1250bf3488c6c7acb9ef60065008a5c386a7e4cf28375f437882ff7",
   "word_count": 1434,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "we've been working on safety classifiers and safeguards that let us expand access to Mythos-class models without putting their offensive cyber capabilities in the wrong hands."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders",
   "last_checked_at": "2026-11-13T05:05:24+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:24+00:00",
   "content_updated_at": "2026-11-13T05:05:24+00:00",
-  "path": "articles/anthropic/2026/2b01ef286cbe1110a4e5"
+  "path": "articles/anthropic/2026/2b01ef286cbe1110a4e5",
+  "classification_input_hash": "4d168c9b470fd71fd5ba6e36e078f7c0004782e8d68f70fc78ceeda904be3887"
 }

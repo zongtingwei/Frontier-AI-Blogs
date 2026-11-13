@@ -30,30 +30,20 @@
   "word_count": 1154,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "It tests how well models follow instructions, stay grounded in the information they are given, call the right tools, and use natural conversational language.",
+    "productivity": "Retell’s engineers use Codex throughout development, from researching unfamiliar code to building features and debugging issues"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/retell-ai",
   "last_checked_at": "2026-11-13T05:15:07+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:07+00:00",
-  "content_updated_at": "2026-11-13T05:15:07+00:00"
+  "content_updated_at": "2026-11-13T05:15:07+00:00",
+  "classification_input_hash": "7bcbd22c095b4e94416360ae18e0906ccf71b108acfad4fcb3d5306c88d3528d"
 }

@@ -24,16 +24,9 @@
   "language": "en-US",
   "content_hash": "52ff63ad7aa39bf561492cd911910d338b8dfe9b5a58a772fe04462b128aa79f",
   "word_count": 480,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/content-partnership-with-financial-times",
   "last_checked_at": "2026-11-13T05:07:58+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:07:58+00:00",
   "content_updated_at": "2026-11-13T05:07:58+00:00",
   "path": "articles/openai/2024/6690e16164d97bde8aa3",
-  "feed_published_at": "2024-04-29"
+  "feed_published_at": "2024-04-29",
+  "classification_input_hash": "79130d7e2b9d17a765dec62c68e494b1c1773f8b77acebb070f2584c79e38908"
 }

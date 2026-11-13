@@ -24,12 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "productivity": "Claude can write formulas, build pivot tables and native Sheets charts, and add new tabs."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
   "last_checked_at": "2026-11-13T05:11:25+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:25+00:00",
   "content_updated_at": "2026-11-13T05:11:25+00:00",
-  "path": "articles/anthropic/2026/c115ce57a51e58c9dac6"
+  "path": "articles/anthropic/2026/c115ce57a51e58c9dac6",
+  "classification_input_hash": "e43d36ceb0d7d40d5b791e8d1e299456c544fddbf902a166be0aca9f38cc12d4"
 }

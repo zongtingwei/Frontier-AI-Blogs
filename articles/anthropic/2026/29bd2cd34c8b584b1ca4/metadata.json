@@ -24,15 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "[Zapier](https://claude.com/customers/zapier-cowork-qa) connected Cowork to their org database, Slack, and Jira to surface engineering bottlenecks—getting back a dashboard, team-by-team analyses, and a prioritized roadmap"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-for-enterprise",
   "last_checked_at": "2026-11-13T05:05:22+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:22+00:00",
   "content_updated_at": "2026-11-13T05:05:22+00:00",
-  "path": "articles/anthropic/2026/29bd2cd34c8b584b1ca4"
+  "path": "articles/anthropic/2026/29bd2cd34c8b584b1ca4",
+  "classification_input_hash": "277c3fa460a5df18059196022d118021b367ee5ea6d961772fd366d1d3399b66"
 }

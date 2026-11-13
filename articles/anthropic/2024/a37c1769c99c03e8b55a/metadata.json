@@ -21,15 +21,14 @@
   "content_hash": "ca432db84a3cc56aa91d114e3ad0ad2773919c23d312cfd69c5fdfc3ae641d83",
   "word_count": 691,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ]
+    "llm": "The prompt improver strengthens existing prompts via the following methods: 1. **Chain-of-thought reasoning:** Adds a dedicated section for Claude to think through problems systematically",
+    "productivity": "The prompt improver allows developers to take existing prompts and leverage Claude to automatically refine them using advanced prompt engineering techniques."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/prompt-improver",
   "last_checked_at": "2026-11-13T05:10:19+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:19+00:00",
   "content_updated_at": "2026-11-13T05:10:19+00:00",
-  "path": "articles/anthropic/2024/a37c1769c99c03e8b55a"
+  "path": "articles/anthropic/2024/a37c1769c99c03e8b55a",
+  "classification_input_hash": "afcf406ad00cd734fe83f67ef59332e96eb4bc2e8e85eeaa9f6eddb095a0b3f5"
 }

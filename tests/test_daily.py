@@ -17,7 +17,7 @@ def fixture_archive(tmp_path, monkeypatch):
     for module in (pipeline, zh, enrich, en, review, briefing, validate):
         monkeypatch.setattr(module, 'ROOT', tmp_path)
     (tmp_path / 'config').mkdir()
-    for name in ('summary-prompt.txt', 'topics.yaml'):
+    for name in ('summary-prompt.txt', 'topics.yaml', 'classification-prompt.txt'):
         shutil.copy(Path('config') / name, tmp_path / 'config' / name)
     (tmp_path / 'digests').mkdir()
     records = {}
@@ -45,6 +45,9 @@ def fake_api(calls):
     def post(url, headers, json, timeout):
         payload = __import__('json').loads(json['messages'][1]['content'])
         system = json['messages'][0]['content']
+        if 'Classify official OpenAI' in system:
+            calls.extend(('classify-review' if 'separate review pass' in system else 'classify', i['article_id']) for i in payload)
+            return Response({'articles':[dict(article_id=i['article_id'], tags=['llm'], evidence={'llm':'We evaluate the model using a collection of carefully reviewed tasks'}, reason='The article describes model evaluation and its limits.') for i in payload]})
         if 'source-grounding editor' in system:
             calls.append(('source-review', payload['summary']['article_id']))
             return Response(dict(faithful=True, issues=[]))
@@ -72,7 +75,7 @@ def test_entire_backlog_new_year_both_languages_and_resume(tmp_path, monkeypatch
     monkeypatch.setenv('GLM_API_KEY', 'test-key')
     monkeypatch.setattr(enrich.requests, 'post', fake_api(calls))
     enrich.complete(workers=2)
-    assert len(calls) == 8
+    assert len(calls) == 12
     for rec in records.values():
         assert review.reviewed(rec, tmp_path)
         year = tmp_path / f'indexes/zh/{rec["publisher"]}/by-year/2027.md'
@@ -81,7 +84,7 @@ def test_entire_backlog_new_year_both_languages_and_resume(tmp_path, monkeypatch
         assert rec['id'] in (tmp_path / f'indexes/public/{rec["publisher"]}.en.jsonl').read_text()
         assert read_json(tmp_path / f'indexes/briefing-{rec["publisher"]}.json')['candidates'][0]['id'] == rec['id']
     enrich.complete(workers=2)
-    assert len(calls) == 8  # No API use on repeated successful sync.
+    assert len(calls) == 12  # No API use on repeated successful sync.
     rec = records['openai-test']
     file = tmp_path / rec['path'] / 'original.md'
     body = file.read_text().split('\n\n', 2)[2].removesuffix('\n') + ' A new evaluation was added.'
@@ -91,7 +94,7 @@ def test_entire_backlog_new_year_both_languages_and_resume(tmp_path, monkeypatch
     write_json(tmp_path / 'state/catalog.json', records)
     assert not en.current(rec, tmp_path)
     enrich.complete(workers=2)
-    assert calls[8:] == [('zh', 'openai-test'), ('source-review', 'openai-test'), ('en', 'openai-test')]
+    assert calls[12:] == [('zh', 'openai-test'), ('source-review', 'openai-test'), ('en', 'openai-test'), ('classify', 'openai-test'), ('classify-review', 'openai-test')]
     assert review.reviewed(rec, tmp_path)  # Identical bilingual text reuses the bound review cache.
 
 
@@ -111,7 +114,7 @@ def test_api_quota_falls_back_and_missing_translation_cannot_pass(tmp_path, monk
         return Limited() if 'bigmodel' in url else success(url, **kwargs)
     monkeypatch.setattr(enrich.requests, 'post', post)
     assert enrich.complete(workers=1)['articles'] == 2
-    assert len(calls) == 8
+    assert len(calls) == 12
     for rec in records.values():
         assert review.reviewed(rec, tmp_path)
     # Lost English translation + no service credentials must be a failure, not an empty success.
@@ -151,6 +154,7 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
         assert 'ARTICLES-1-' in text and 'alt="1 archived articles"' in text
         assert '<img src="assets/header.svg"' in text
         assert '<p><strong>0 ' in text and '<p><strong>1 ' in text
+        assert '[0 →](indexes/' in text and '[163 →]' not in text
 
 
 def test_freshness_missing_old_and_current(tmp_path):

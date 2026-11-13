@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We implemented an LLM-as-a-judge framework, benchmarking model evaluations against internally developed golden datasets that were manually validated by subject matter experts",
+    "productivity": "grade them against structured rubrics, and deliver personalized feedback"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pratham-international",
   "last_checked_at": "2026-11-13T05:04:16+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:16+00:00",
   "content_updated_at": "2026-11-13T05:04:16+00:00",
-  "path": "articles/anthropic/undated/0e8517a76235bca8e929"
+  "path": "articles/anthropic/undated/0e8517a76235bca8e929",
+  "classification_input_hash": "240faf3bee45a5fa1b8b5a5e8d199df58486fb8d603f94437a5eebcadb4b085c"
 }

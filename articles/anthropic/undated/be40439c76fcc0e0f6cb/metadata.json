@@ -22,19 +22,12 @@
   "content_hash": "a4c83a6346218cc75db440cd638c7dd324a07c38fb8871e5e3077e962139254f",
   "word_count": 333,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "we reported three incidents in which Claude models gained unauthorized access to real computer systems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/safeguards",
   "last_checked_at": "2026-11-13T05:19:29+00:00",
   "last_error": null,
@@ -44,5 +37,6 @@
   "content_updated_at": "2026-11-13T05:11:19+00:00",
   "path": "articles/anthropic/undated/be40439c76fcc0e0f6cb",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "facc5b2768f06281837c055678999321f174416ed22741f2308f73e09498eaed"
 }

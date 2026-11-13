@@ -29,14 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "In 2023, Omio launched one of the earliest travel experiences available through ChatGPT, connecting OpenAI models directly to Omio’s transportation inventory and booking systems.",
+    "productivity": "every engineer uses Codex throughout the software development lifecycle—from research and planning to coding, testing, code reviews, monitoring, and maintenance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/omio",
   "last_checked_at": "2026-11-13T05:06:41+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:41+00:00",
   "content_updated_at": "2026-11-13T05:06:41+00:00",
   "path": "articles/openai/2026/480508a9ca16ad815100",
-  "feed_published_at": "2026-06-23"
+  "feed_published_at": "2026-06-23",
+  "classification_input_hash": "ec37d1693bc961e5691d4d7b19691c8a9850732b989601374403906d0485e75c"
 }

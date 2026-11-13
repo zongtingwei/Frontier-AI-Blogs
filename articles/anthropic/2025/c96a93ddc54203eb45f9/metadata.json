@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "64cc3b25f1f3d77d64828fd03e9cc798b2c5ea5495dc855cc94e1e14f947b53b",
   "word_count": 503,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/seoul-becomes-third-anthropic-office-in-asia-pacific",
   "last_checked_at": "2026-11-13T05:11:43+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:43+00:00",
   "content_updated_at": "2026-11-13T05:11:43+00:00",
-  "path": "articles/anthropic/2025/c96a93ddc54203eb45f9"
+  "path": "articles/anthropic/2025/c96a93ddc54203eb45f9",
+  "classification_input_hash": "370092edad722159492484616b98f4fa8de3afcf67496a5b4e232a34ee6a018d"
 }

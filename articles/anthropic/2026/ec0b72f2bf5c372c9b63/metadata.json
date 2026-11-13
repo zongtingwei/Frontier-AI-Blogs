@@ -24,12 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "knowledge work"
-    ]
+    "productivity": "more than 90% of it wasn’t software development. Most of it was everyday knowledge work, and the largest categories were business operations and content creation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-web-mobile",
   "last_checked_at": "2026-11-13T05:13:09+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:09+00:00",
   "content_updated_at": "2026-11-13T05:13:09+00:00",
-  "path": "articles/anthropic/2026/ec0b72f2bf5c372c9b63"
+  "path": "articles/anthropic/2026/ec0b72f2bf5c372c9b63",
+  "classification_input_hash": "becb34a15cf2304d5203eb17c06629a662d9ddd8c07fc81dcd7570825cbc0246"
 }

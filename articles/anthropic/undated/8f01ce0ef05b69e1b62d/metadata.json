@@ -22,22 +22,13 @@
   "word_count": 937,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "We ran eval tests and comparisons of Claude versus other models, and it outperformed them by approximately 15%",
+    "productivity": "Accelerated implementation timeframe from weeks to just a few days"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vanta",
   "last_checked_at": "2026-11-13T05:09:30+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:30+00:00",
   "content_updated_at": "2026-11-13T05:09:30+00:00",
-  "path": "articles/anthropic/undated/8f01ce0ef05b69e1b62d"
+  "path": "articles/anthropic/undated/8f01ce0ef05b69e1b62d",
+  "classification_input_hash": "cb5f500b8afe35641f5d6e33337d27b7927b9c4e35e6fc0be68568225d9dd376"
 }

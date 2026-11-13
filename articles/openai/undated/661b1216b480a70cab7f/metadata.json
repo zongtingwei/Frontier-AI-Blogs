@@ -23,15 +23,9 @@
   "language": "en-US",
   "content_hash": "073a0e70bc7d4c78529f6c5e3c44900fa5e0e4ddc16b531baec553bc96aaa447",
   "word_count": 273,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
   "last_checked_at": "2026-11-13T05:16:25+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "content_updated_at": "2026-11-13T05:07:56+00:00",
   "path": "articles/openai/undated/661b1216b480a70cab7f",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f85aee24522ef5a6ff65d23345b2ee26fce723774a1707fcf61a6feb8178b323"
 }

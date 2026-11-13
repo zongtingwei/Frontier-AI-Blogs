@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "heavy reasoning tasks go to GPT‑4.1 or GPT‑4o, while lightweight checks run on smaller models such as GPT‑4o-mini",
+    "productivity": "Teachers report saving 10+ hours a week"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/schoolai",
   "last_checked_at": "2026-11-13T05:10:26+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:26+00:00",
   "content_updated_at": "2026-11-13T05:10:26+00:00",
   "path": "articles/openai/2025/a7ffce3117a3e7901110",
-  "feed_published_at": "2025-09-22"
+  "feed_published_at": "2025-09-22",
+  "classification_input_hash": "7c57d312838f9ec97409a65fdf43437011d3c196c410e02b002634a4a0030cbd"
 }

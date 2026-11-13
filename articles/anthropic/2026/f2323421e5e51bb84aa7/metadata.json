@@ -31,7 +31,7 @@
   "word_count": 322,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
   "last_checked_at": "2026-11-13T05:13:23+00:00",
   "last_error": null,
@@ -39,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:23+00:00",
   "content_updated_at": "2026-11-13T05:13:23+00:00",
-  "path": "articles/anthropic/2026/f2323421e5e51bb84aa7"
+  "path": "articles/anthropic/2026/f2323421e5e51bb84aa7",
+  "classification_input_hash": "fb52fdc5039ac611fc362331d88a2b5e81a4f151d12b6fad5640736c8d67a237"
 }

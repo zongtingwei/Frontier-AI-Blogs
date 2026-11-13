@@ -26,18 +26,12 @@
   "content_hash": "afae301802b43cf799a86f7344a1044fd4cefb020c6cc6660c957aa3fd8bbda2",
   "word_count": 689,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "It will provide personalized career advice, help people access training, explain supports, and intelligently route people to the right services based on individual circumstances."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/gov-UK-partnership",
   "last_checked_at": "2026-11-13T05:06:27+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:27+00:00",
   "content_updated_at": "2026-11-13T05:06:27+00:00",
-  "path": "articles/anthropic/2026/4219e5eab4dba8fe41f0"
+  "path": "articles/anthropic/2026/4219e5eab4dba8fe41f0",
+  "classification_input_hash": "14b1983305249008dda8270999b832f3727ba407e52580bf348b9d4d25f61cad"
 }

@@ -25,19 +25,12 @@
   "content_hash": "c9e1e269e209d6d1b2f60d03c387c29a6d5ae59c3ad93c5edc277d264c54a8be",
   "word_count": 897,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "Now generative AI is providing scale in descriptive analytics. I can be more hands-on across our marketing activities thanks to tools that help with summarization, trendspotting, and real-time analysis."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expedia-jochen-koedijk",
   "last_checked_at": "2026-11-13T05:13:52+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:52+00:00",
   "content_updated_at": "2026-11-13T05:13:52+00:00",
   "path": "articles/openai/2025/ff19993f03e86fcae819",
-  "feed_published_at": "2025-05-14"
+  "feed_published_at": "2025-05-14",
+  "classification_input_hash": "127d7f8ea983267121f0469eb7ab341fd925036649cc0b1ad7d62c40037f4829"
 }

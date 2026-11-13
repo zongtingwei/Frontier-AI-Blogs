@@ -29,22 +29,13 @@
   "word_count": 1186,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow"
-    ],
-    "life-sciences": [
-      "protein"
-    ]
+    "llm": "GPT‑5 can sometimes hallucinate citations, mechanisms, or proofs that appear plausible; it can be sensitive to scaffolding and warm-up problems",
+    "productivity": "It compiles early case studies across math, physics, biology, computer science, astronomy, and materials science in which GPT‑5 helped researchers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-science-gpt-5",
   "last_checked_at": "2026-11-13T05:13:29+00:00",
   "last_error": null,
@@ -53,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:13:29+00:00",
   "content_updated_at": "2026-11-13T05:13:29+00:00",
   "path": "articles/openai/2025/f484173e297645d80805",
-  "feed_published_at": "2025-11-20"
+  "feed_published_at": "2025-11-20",
+  "classification_input_hash": "83c4ab6ef02b1fba1980130be79f6347daf9c05ed8a6eabd8ab0e7a53f78578c"
 }

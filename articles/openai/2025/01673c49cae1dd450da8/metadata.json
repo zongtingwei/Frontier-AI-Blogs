@@ -25,7 +25,7 @@
   "word_count": 300,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/brazil-ai-moment-is-here",
   "last_checked_at": "2026-11-13T05:16:21+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "content_updated_at": "2026-11-13T05:03:28+00:00",
   "path": "articles/openai/2025/01673c49cae1dd450da8",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "94484205f0afc870c38b6011fad14010db6707b9445b97d69fd7d01490c27a2d"
 }

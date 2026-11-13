@@ -32,12 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning"
-    ]
+    "llm": "We find that the RLHF models are increasingly difficult to red team as they scale"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned",
   "last_checked_at": "2026-11-13T05:09:49+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:49+00:00",
   "content_updated_at": "2026-11-13T05:09:49+00:00",
-  "path": "articles/anthropic/2022/97222a7cf729db25b226"
+  "path": "articles/anthropic/2022/97222a7cf729db25b226",
+  "classification_input_hash": "189956745b322d020a3b5b76a6ad0e61044766a4ee0b8990f70ba22a2c8eb35d"
 }

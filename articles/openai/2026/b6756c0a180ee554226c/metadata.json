@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "analysts can now turn a round of comments in a day with Codex, and often answer questions during the meeting itself"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/benefit-street-partners",
   "last_checked_at": "2026-11-13T05:11:02+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:11:02+00:00",
   "content_updated_at": "2026-11-13T05:11:02+00:00",
   "path": "articles/openai/2026/b6756c0a180ee554226c",
-  "feed_published_at": "2026-10-16"
+  "feed_published_at": "2026-10-16",
+  "classification_input_hash": "80599f74ceacb8e15db5d2dbec61419af4a7d216756853a29c720f6a8274d6a9"
 }

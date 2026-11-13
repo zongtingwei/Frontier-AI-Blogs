@@ -27,15 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "The really big difference between prior models and today’s frontier models is their ability to incorporate additional context over long time horizons",
+    "productivity": "we can let the models consume a lot more context about the service, whether that's the code itself, design documents, issues in Jira"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
   "last_checked_at": "2026-11-13T05:11:38+00:00",
   "last_error": null,
@@ -43,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:38+00:00",
   "content_updated_at": "2026-11-13T05:11:38+00:00",
-  "path": "articles/anthropic/2026/c6a20cc9ce8ea68921df"
+  "path": "articles/anthropic/2026/c6a20cc9ce8ea68921df",
+  "classification_input_hash": "7ae2de0338142b8535ca1da1ee7fb2aa9bdb11cb0aa9f4fbaec08a3615445fba"
 }

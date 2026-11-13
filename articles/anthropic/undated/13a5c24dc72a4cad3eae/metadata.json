@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Built multi-agent systems where specialized Claude instances handle frontend, backend, testing, and deployment",
+    "productivity": "write code, manage databases, handle deployment, and debug issues without human intervention"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/emergent",
   "last_checked_at": "2026-11-13T05:04:28+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:28+00:00",
   "content_updated_at": "2026-11-13T05:04:28+00:00",
-  "path": "articles/anthropic/undated/13a5c24dc72a4cad3eae"
+  "path": "articles/anthropic/undated/13a5c24dc72a4cad3eae",
+  "classification_input_hash": "f4cdc8ec670d870469b7de89392b6723b28e42625aa5d36c59a31fe966b91afd"
 }

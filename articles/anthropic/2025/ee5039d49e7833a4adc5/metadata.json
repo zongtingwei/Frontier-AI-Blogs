@@ -37,14 +37,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ]
+    "llm": "we evaluated both Sonnet 4.5 and GPT-5 in simulation against 2,849 recently deployed contracts without any known vulnerabilities"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/smart-contracts",
   "last_checked_at": "2026-11-13T05:13:14+00:00",
   "last_error": null,
@@ -52,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:14+00:00",
   "content_updated_at": "2026-11-13T05:13:14+00:00",
-  "path": "articles/anthropic/2025/ee5039d49e7833a4adc5"
+  "path": "articles/anthropic/2025/ee5039d49e7833a4adc5",
+  "classification_input_hash": "b1dfd35cd3f0cf0ba09f03061db4b41eaddd2690da85aaf56a7cae3f1f675891"
 }

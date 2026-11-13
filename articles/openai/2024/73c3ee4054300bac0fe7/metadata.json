@@ -24,19 +24,9 @@
   "language": "en-US",
   "content_hash": "76203b140f263adea0bd0a9c66737ce9586b7c868bda575f41ab8445c765ca71",
   "word_count": 7047,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "meeting"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/elon-musk-wanted-an-openai-for-profit",
   "last_checked_at": "2026-11-13T05:08:27+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:27+00:00",
   "content_updated_at": "2026-11-13T05:08:27+00:00",
   "path": "articles/openai/2024/73c3ee4054300bac0fe7",
-  "feed_published_at": "2024-12-13"
+  "feed_published_at": "2024-12-13",
+  "classification_input_hash": "fe0cab31a584d60a403280f5690f20f92b882844371597b33b95515d7584e45f"
 }

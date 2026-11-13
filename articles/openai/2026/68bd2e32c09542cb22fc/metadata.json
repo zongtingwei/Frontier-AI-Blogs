@@ -26,7 +26,7 @@
   "word_count": 1640,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-intelligence-age",
   "last_checked_at": "2026-11-13T05:08:03+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:03+00:00",
   "content_updated_at": "2026-11-13T05:08:03+00:00",
   "path": "articles/openai/2026/68bd2e32c09542cb22fc",
-  "feed_published_at": "2026-08-20"
+  "feed_published_at": "2026-08-20",
+  "classification_input_hash": "53edd0df147c3d64e596df269c18adc84313c7f140f2d42539720f7c928630c9"
 }

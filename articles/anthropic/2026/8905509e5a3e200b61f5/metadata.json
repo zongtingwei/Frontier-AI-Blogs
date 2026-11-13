@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "teachers who know their students best can now build tools tailored to them"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-teach-for-all",
   "last_checked_at": "2026-11-13T05:09:15+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:15+00:00",
   "content_updated_at": "2026-11-13T05:09:15+00:00",
-  "path": "articles/anthropic/2026/8905509e5a3e200b61f5"
+  "path": "articles/anthropic/2026/8905509e5a3e200b61f5",
+  "classification_input_hash": "988895abc62efdfc33d858c8b7ebb02dc2c0fe9b0eb0ab7dc6e78590463c3cbe"
 }

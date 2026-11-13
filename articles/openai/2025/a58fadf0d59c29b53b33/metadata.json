@@ -31,12 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ]
+    "llm": "We evaluate several frontier models on PaperBench, finding that the best-performing tested agent, Claude 3.5 Sonnet (New) with open-source scaffolding, achieves an average replication score of 21.0%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paperbench",
   "last_checked_at": "2026-11-13T05:10:22+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:22+00:00",
   "content_updated_at": "2026-11-13T05:10:22+00:00",
   "path": "articles/openai/2025/a58fadf0d59c29b53b33",
-  "feed_published_at": "2025-04-02"
+  "feed_published_at": "2025-04-02",
+  "classification_input_hash": "054c85606ae43812c7fdccf39be4f53e70fc6337996df048a95634b628bf9913"
 }

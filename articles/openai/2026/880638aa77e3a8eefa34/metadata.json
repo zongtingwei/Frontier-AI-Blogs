@@ -25,15 +25,14 @@
   "content_hash": "ff758f203c1dfc0c85dd0f6484df932c94d7a1d01c63e5a62deb0e2ceda1fe1e",
   "word_count": 452,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Codex can literally print more text in the terminal without getting slow, and other models just can’t replicate that",
+    "productivity": "the team can copy and paste requests into Codex, create a preview branch, and show the completed request to the customer in minutes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/braintrust",
   "last_checked_at": "2026-11-13T05:09:14+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:14+00:00",
   "content_updated_at": "2026-11-13T05:09:14+00:00",
   "path": "articles/openai/2026/880638aa77e3a8eefa34",
-  "feed_published_at": "2026-05-29"
+  "feed_published_at": "2026-05-29",
+  "classification_input_hash": "08cc811f916bb351a9ea991976a1c6daaa64b7a78da4770636441e3c8ededb13"
 }

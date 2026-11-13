@@ -26,21 +26,12 @@
   "content_hash": "92a4be6c80163675b8b4af819c6a21b60ea99a26fe52e19891a22435f53eace8",
   "word_count": 1423,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "we give the model access to a Python environment with z3-solver and it is good at using it when needed"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
   "last_checked_at": "2026-11-13T05:09:22+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:22+00:00",
   "content_updated_at": "2026-11-13T05:09:22+00:00",
   "path": "articles/openai/2026/8a8601b30dd910cc816f",
-  "feed_published_at": "2026-03-16"
+  "feed_published_at": "2026-03-16",
+  "classification_input_hash": "2090ff5539119bfa3d985391089049f2fba65352c218e9323fb7082780f57730"
 }

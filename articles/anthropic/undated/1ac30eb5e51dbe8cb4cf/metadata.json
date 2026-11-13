@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "44fffc007c35db4b818fbdf1fedaf91d885ea3b32b3b4162911bfbb4ae259144",
   "word_count": 964,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Rori is a student-facing math tutor that uses a mix of pre-written lesson plans and dynamically generated conversations to help students learn mathematics."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rising-academies",
   "last_checked_at": "2026-11-13T05:04:46+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:46+00:00",
   "content_updated_at": "2026-11-13T05:04:46+00:00",
-  "path": "articles/anthropic/undated/1ac30eb5e51dbe8cb4cf"
+  "path": "articles/anthropic/undated/1ac30eb5e51dbe8cb4cf",
+  "classification_input_hash": "a7439b8f3cd7fd4df4573882e994e3f49d42a816229e3ad8683d06e92f160efc"
 }

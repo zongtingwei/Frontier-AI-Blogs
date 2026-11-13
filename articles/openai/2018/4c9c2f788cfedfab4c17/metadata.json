@@ -31,15 +31,9 @@
   "language": "en-US",
   "content_hash": "52a4ca4e183f45b1fac7edd8559d7afd7cb25d747a74c36216737c94d69129f9",
   "word_count": 1633,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
   "last_checked_at": "2026-11-13T05:06:53+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:06:53+00:00",
   "content_updated_at": "2026-11-13T05:06:53+00:00",
   "path": "articles/openai/2018/4c9c2f788cfedfab4c17",
-  "feed_published_at": "2018-01-18"
+  "feed_published_at": "2018-01-18",
+  "classification_input_hash": "49b090a6354bc478e5bbc85dd0a230eca9485432520bf173ae1e8d1160f0209e"
 }

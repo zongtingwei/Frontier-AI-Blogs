@@ -25,14 +25,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "benchmark",
-      "interpretability",
-      "context"
-    ]
+    "llm": "we train a one-layer transformer, decompose it into the virtual weights between its tokens, positions, features, and logits"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
   "last_checked_at": "2026-11-13T05:08:41+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:08:41+00:00",
   "content_updated_at": "2026-11-13T05:08:41+00:00",
   "path": "articles/anthropic/undated/7ad561be51ffa64b50b1",
-  "feed_updated_at": "2026-08-21T00:00:00+00:00"
+  "feed_updated_at": "2026-08-21T00:00:00+00:00",
+  "classification_input_hash": "a4c53569b01aea26a7aad060e4851a1a3d5a9b20b290c92b9c7ce7b30d2df2eb"
 }

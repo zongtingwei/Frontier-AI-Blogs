@@ -31,18 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "GPT‑5.1‑Codex‑Max is built on an update to our foundational reasoning model, which is trained on agentic tasks across software engineering, math, research, and more.",
+    "productivity": "GPT‑5.1‑Codex‑Max was trained on real-world software engineering tasks, like PR creation, code review, frontend coding, and Q&A"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-codex-max",
   "last_checked_at": "2026-11-13T05:07:14+00:00",
   "last_error": null,
@@ -51,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:07:14+00:00",
   "content_updated_at": "2026-11-13T05:07:14+00:00",
   "path": "articles/openai/2025/55da04f42e321f995dad",
-  "feed_published_at": "2025-11-19"
+  "feed_published_at": "2025-11-19",
+  "classification_input_hash": "eb3e8e7bf06dcd7c8834fea2b912e85306294e3305ca9b06670aab9d44b9bb7e"
 }

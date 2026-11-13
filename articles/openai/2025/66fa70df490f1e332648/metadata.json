@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "At the core of invideo AI is a multi-agent system where each OpenAI model handles a different part of the video creation process.",
+    "productivity": "Users are spending 10x less time on production, cutting a full day’s work to 30 minutes or less."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/invideo-ai",
   "last_checked_at": "2026-11-13T05:07:59+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:59+00:00",
   "content_updated_at": "2026-11-13T05:07:59+00:00",
   "path": "articles/openai/2025/66fa70df490f1e332648",
-  "feed_published_at": "2025-07-17"
+  "feed_published_at": "2025-07-17",
+  "classification_input_hash": "3163e3fb40d8f8777884fc5edfa654980b1a606a75e4438b159819341fc65dc6"
 }

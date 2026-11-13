@@ -32,12 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning"
-    ]
+    "llm": "We then train with RL using the preference model as the reward signal, i.e. we use 'RL from AI Feedback' (RLAIF)."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback",
   "last_checked_at": "2026-11-13T05:13:00+00:00",
   "last_error": null,
@@ -45,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:00+00:00",
   "content_updated_at": "2026-11-13T05:13:00+00:00",
-  "path": "articles/anthropic/2022/e99a5c1697baa07d9618"
+  "path": "articles/anthropic/2022/e99a5c1697baa07d9618",
+  "classification_input_hash": "9cd341d445886b323b9214651555ba74ba34cb264d9fb749ed58f83504f43629"
 }

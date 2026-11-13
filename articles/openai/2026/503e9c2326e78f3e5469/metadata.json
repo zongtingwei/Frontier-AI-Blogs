@@ -30,14 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Connecting Codex to the lab software that coordinates experiments allowed it to run measurements, analyze the results, and decide what to try next.",
+    "productivity": "This freed her to spend more time on analyzing results, designing experiments, and planning out the next steps in her research."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-quantum-computing-experiments",
   "last_checked_at": "2026-11-13T05:07:01+00:00",
   "last_error": null,
@@ -46,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:07:01+00:00",
   "content_updated_at": "2026-11-13T05:07:01+00:00",
   "path": "articles/openai/2026/503e9c2326e78f3e5469",
-  "feed_published_at": "2026-09-08"
+  "feed_published_at": "2026-09-08",
+  "classification_input_hash": "3da5bc932a7eb26fd20fc3df9b3c53628cd3b5bf2eebb699772d0828047b5fa6"
 }

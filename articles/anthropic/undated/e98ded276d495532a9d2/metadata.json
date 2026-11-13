@@ -24,27 +24,12 @@
   "content_hash": "f828875479b1d99481555a8cf502aac72de5c442af72e7254d9be3722f4b2b8a",
   "word_count": 43784,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "post-training",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "protein"
-    ]
+    "llm": "we present evidence that an analogous functional distinction has emerged in modern AI models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/workspace/index.html",
   "last_checked_at": "2026-11-13T05:13:01+00:00",
   "last_error": null,
@@ -53,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:13:01+00:00",
   "content_updated_at": "2026-11-13T05:13:01+00:00",
   "path": "articles/anthropic/undated/e98ded276d495532a9d2",
-  "feed_updated_at": "2026-07-06T00:00:00+00:00"
+  "feed_updated_at": "2026-07-06T00:00:00+00:00",
+  "classification_input_hash": "e89a26bc363915b0f7b9aa04991224988931439bd2bc062964dc49449a0a0d18"
 }

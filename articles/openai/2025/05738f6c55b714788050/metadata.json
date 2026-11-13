@@ -30,24 +30,12 @@
   "content_hash": "115cbef902d305ed878e62ca3f27aa99650e25a85a3bd19d3f08d3471aa296a4",
   "word_count": 3482,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "presentation",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "GPT‑5 is a unified system with a **smart, efficient model** that answers most questions, a **deeper reasoning model** (GPT‑5 thinking) for harder problems, and a **real‑time router**"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5",
   "last_checked_at": "2026-11-13T05:03:53+00:00",
   "last_error": null,
@@ -56,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:03:53+00:00",
   "content_updated_at": "2026-11-13T05:03:53+00:00",
   "path": "articles/openai/2025/05738f6c55b714788050",
-  "feed_published_at": "2025-08-07"
+  "feed_published_at": "2025-08-07",
+  "classification_input_hash": "9c520eae75026568416edd26b57682c695be840eb1aa6812d558a7fb8fa22fa0"
 }

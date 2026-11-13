@@ -27,20 +27,14 @@
   "content_hash": "83d6ed5afca643466389c0fc4063cb0a91f22394ca7981669a6605d3ae2c602f",
   "word_count": 193,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "produce the first usable version of the artifact: an off-track brief, strategic initiative update, leadership decision packet"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
   "last_checked_at": "2026-11-13T05:14:57+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:14:57+00:00",
   "content_updated_at": "2026-11-13T05:14:57+00:00",
-  "path": "articles/openai/2026/083efae304f8dcca292d"
+  "path": "articles/openai/2026/083efae304f8dcca292d",
+  "classification_input_hash": "5bd75d1b3d1927e426c95811981026093f441dcb67c0c1d698f066893621c2ee"
 }

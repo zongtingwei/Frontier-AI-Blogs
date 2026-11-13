@@ -29,14 +29,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "CARE Scribe automatically transcribes doctor-patient interactions and converts these conversations directly into structured EMR entries",
+    "life-sciences": "10BedICU uses OpenAI’s API to improve India’s critical care infrastructure"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/10bedicu",
   "last_checked_at": "2026-11-13T05:10:55+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:55+00:00",
   "content_updated_at": "2026-11-13T05:10:55+00:00",
   "path": "articles/openai/2024/b44184323beb3e9e36c8",
-  "feed_published_at": "2024-06-06"
+  "feed_published_at": "2024-06-06",
+  "classification_input_hash": "1511333d5fb53c866192051e03557b32e6ea5d5b100260ea889aba9b34eeec64"
 }

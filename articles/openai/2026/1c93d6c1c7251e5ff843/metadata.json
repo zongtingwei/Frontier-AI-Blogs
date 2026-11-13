@@ -29,23 +29,12 @@
   "content_hash": "c87a197a8b704f7c7be9cbd526351fd29829476c66f8a0e3652c81b87e2b9578",
   "word_count": 1579,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "The proof came from a new general-purpose reasoning model, rather than from a system trained specifically for mathematics, scaffolded to search through proof strategies"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
   "last_checked_at": "2026-11-13T05:04:51+00:00",
   "last_error": null,
@@ -54,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:04:51+00:00",
   "content_updated_at": "2026-11-13T05:04:51+00:00",
   "path": "articles/openai/2026/1c93d6c1c7251e5ff843",
-  "feed_published_at": "2026-05-20"
+  "feed_published_at": "2026-05-20",
+  "classification_input_hash": "15a94f671b3f376ad4c9ce5235cc943f1022cde419e90c49d5020d0f4d5e8904"
 }

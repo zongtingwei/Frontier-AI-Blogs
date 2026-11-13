@@ -33,13 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "benchmark",
-      "context"
-    ]
+    "llm": "We shape Claude’s behavior in these situations through two ways. One is through our “system prompt”"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/protecting-well-being-of-users",
   "last_checked_at": "2026-11-13T05:05:32+00:00",
   "last_error": null,
@@ -47,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:32+00:00",
   "content_updated_at": "2026-11-13T05:05:32+00:00",
-  "path": "articles/anthropic/2025/2dc4c52f48c69c82b11a"
+  "path": "articles/anthropic/2025/2dc4c52f48c69c82b11a",
+  "classification_input_hash": "5549935ef8c01e84944354935802617cab50407bae6394e4e3fc158d0a58615e"
 }

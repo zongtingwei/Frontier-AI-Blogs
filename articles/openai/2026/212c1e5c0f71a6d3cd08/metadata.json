@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "GPT-5.4 was trained to use image search and image generation tools natively, allowing it to incorporate visual reasoning directly into its design process",
+    "productivity": "This guide explains practical techniques for steering GPT-5.4 toward crafting the designs you envision."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4",
   "last_checked_at": "2026-11-13T05:19:37+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:05:01+00:00",
   "path": "articles/openai/2026/212c1e5c0f71a6d3cd08",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9521a8bfee1abf6c48fdbaac82fb712c59593790bd16193e99c044ef0738ee89"
 }

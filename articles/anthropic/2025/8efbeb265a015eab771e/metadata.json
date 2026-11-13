@@ -21,20 +21,12 @@
   "content_hash": "f08f34eee727673d949dd8af10f46eb45bf88c2c6b67e6a02092fe4684342268",
   "word_count": 829,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Ask Claude to pull together meeting notes from last week, identify action items from follow-up email threads, and search relevant documents for additional context."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/research",
   "last_checked_at": "2026-11-13T05:09:30+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:30+00:00",
   "content_updated_at": "2026-11-13T05:09:30+00:00",
-  "path": "articles/anthropic/2025/8efbeb265a015eab771e"
+  "path": "articles/anthropic/2025/8efbeb265a015eab771e",
+  "classification_input_hash": "4e2b3113109c82f8a45afdc9c77e3eb4fe035a56a7dcf45ae608c463ac232ca9"
 }

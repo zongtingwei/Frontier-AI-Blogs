@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "CLUE Triage performs the first-pass triage before a human analyst ever sees them. Claude uses tools to enrich each alert with additional context from across Anthropic's systems",
+    "productivity": "CLUE automated roughly 12,000 queries and 27,000 tool calls—work that would have taken an estimated 1,870 hours (234 person-days) to complete manually"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity",
   "last_checked_at": "2026-11-13T05:10:05+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:05+00:00",
   "content_updated_at": "2026-11-13T05:10:05+00:00",
-  "path": "articles/anthropic/2026/9e2aa588be35956736ad"
+  "path": "articles/anthropic/2026/9e2aa588be35956736ad",
+  "classification_input_hash": "9abbb8ca0abc1477bc281876859fcb8411d17fecc192773cb6199662eacb90c2"
 }

@@ -25,21 +25,12 @@
   "content_hash": "69216384c1355e0bc12e5dc7e087f1e3f4d408116070101022200a9176b50afb",
   "word_count": 1157,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "It also helped improve speculative decoding, increasing token-generation efficiency by more than 15 percent."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-abundant-intelligence",
   "last_checked_at": "2026-11-13T05:09:49+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:49+00:00",
   "content_updated_at": "2026-11-13T05:09:49+00:00",
   "path": "articles/openai/2026/966cd163f8692d8ca443",
-  "feed_published_at": "2026-07-31"
+  "feed_published_at": "2026-07-31",
+  "classification_input_hash": "5be426ce2055ba5410cef70022d3577f90ce56e0efd3f245838f7f8c63a98948"
 }

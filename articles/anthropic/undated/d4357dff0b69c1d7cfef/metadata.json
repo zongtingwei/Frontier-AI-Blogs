@@ -24,12 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "powerpoint"
-    ]
+    "productivity": "With Claude Code, we shipped the full Signal integration in roughly 30 days."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rainn",
   "last_checked_at": "2026-11-13T05:12:07+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:07+00:00",
   "content_updated_at": "2026-11-13T05:12:07+00:00",
-  "path": "articles/anthropic/undated/d4357dff0b69c1d7cfef"
+  "path": "articles/anthropic/undated/d4357dff0b69c1d7cfef",
+  "classification_input_hash": "a0cbdfed420db6db3a8d1d250c59147dcae89b9d9f11a7a80a5230bc174fe970"
 }

@@ -31,22 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "powerpoint",
-      "presentation",
-      "document",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "on our coding and knowledge-work evaluations, Opus 5.5 at Medium matched or beat Opus 5 at High",
+    "productivity": "the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
   "last_checked_at": "2026-11-13T05:05:03+00:00",
   "last_error": null,
@@ -54,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:03+00:00",
   "content_updated_at": "2026-11-13T05:05:03+00:00",
-  "path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff"
+  "path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff",
+  "classification_input_hash": "eb568eb14055f295d0d7b4c0c7e16bcd25500e3c268dd2f3d027fd2148e4be30"
 }

@@ -28,26 +28,13 @@
   "word_count": 1492,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "protein",
-      "genomics",
-      "life sciences",
-      "medicine",
-      "molecular"
-    ]
+    "llm": "After 21 hours spent searching this data by roughly 950 agents using 210 million tokens, one of the agents spotted something remarkable",
+    "life-sciences": "Claude autonomously discovered a novel enzyme system that is associated with an array of DNA repeats, a pattern reminiscent of CRISPR"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
   "last_checked_at": "2026-11-13T05:08:26+00:00",
   "last_error": null,
@@ -55,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:26+00:00",
   "content_updated_at": "2026-11-13T05:08:26+00:00",
-  "path": "articles/anthropic/2026/73e86071f981e7f05e2d"
+  "path": "articles/anthropic/2026/73e86071f981e7f05e2d",
+  "classification_input_hash": "60ff293f508a9b5ab22dda1ec675ec1a3304fea936f391b5638bd6b08bcaf0d6"
 }

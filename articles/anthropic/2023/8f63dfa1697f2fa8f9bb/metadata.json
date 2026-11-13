@@ -29,21 +29,12 @@
   "content_hash": "74c3eb04c80fc28d5c9a8c64c35890b1a10fc1f62f64b697736a52b783042b97",
   "word_count": 3170,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning",
-      "context"
-    ],
-    "life-sciences": [
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "During the second phase, a model is trained via reinforcement learning, but rather than using human feedback, it uses AI-generated feedback based on the set of principles"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claudes-constitution",
   "last_checked_at": "2026-11-13T05:09:31+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:31+00:00",
   "content_updated_at": "2026-11-13T05:09:31+00:00",
-  "path": "articles/anthropic/2023/8f63dfa1697f2fa8f9bb"
+  "path": "articles/anthropic/2023/8f63dfa1697f2fa8f9bb",
+  "classification_input_hash": "78710b1bc0d9af1ef23733f7ea5dba3c62e716f2c1fe2c49a4a671a71a66001a"
 }

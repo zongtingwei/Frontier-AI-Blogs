@@ -21,20 +21,12 @@
   "content_hash": "e5672202cc4697793331d4893d9d3f57c7040a691bfeced0a2a28cc2cbce49a1",
   "word_count": 916,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Translates natural language into complex ShopifyQL analytics queries, combining multiple data sources for contextual insights"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/shopify",
   "last_checked_at": "2026-11-13T05:08:31+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:31+00:00",
   "content_updated_at": "2026-11-13T05:08:31+00:00",
-  "path": "articles/anthropic/undated/751ffa9fc6719d45aaa8"
+  "path": "articles/anthropic/undated/751ffa9fc6719d45aaa8",
+  "classification_input_hash": "db98c0ddb25455b76d9cf71776bd601fbcfaeecfc55a28ed8bb2e7bf4156b4fe"
 }

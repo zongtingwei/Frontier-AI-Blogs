@@ -26,20 +26,12 @@
   "content_hash": "7bb429dc7e9531573bd3504cbca85ca4b4038703e3427f2d0e76b8fc18477985",
   "word_count": 880,
   "tags": [
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "life-sciences": "Scientists already use Claude to detect patterns in systematic reviews and large datasets, and to screen potential drug and vaccine candidates."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/gates-foundation-partnership",
   "last_checked_at": "2026-11-13T05:12:14+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:14+00:00",
   "content_updated_at": "2026-11-13T05:12:14+00:00",
-  "path": "articles/anthropic/2026/d6f6970b30183c40f63a"
+  "path": "articles/anthropic/2026/d6f6970b30183c40f63a",
+  "classification_input_hash": "0627122175716a9afe75c867888bdf999ec5443905f48f371e4f10df9f08a73a"
 }

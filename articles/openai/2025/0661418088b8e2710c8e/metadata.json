@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "AgentKit, a complete set of tools for developers and enterprises to build, deploy, and optimize agents",
+    "productivity": "expand them over time with automated graders and human annotations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-agentkit",
   "last_checked_at": "2026-11-13T05:03:56+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:03:56+00:00",
   "content_updated_at": "2026-11-13T05:03:56+00:00",
   "path": "articles/openai/2025/0661418088b8e2710c8e",
-  "feed_published_at": "2025-10-06"
+  "feed_published_at": "2025-10-06",
+  "classification_input_hash": "c3e0fa8f18d7dbc25e061e8253dc1ef1469cba1b65f30d9704468330ff4e9a20"
 }

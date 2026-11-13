@@ -34,16 +34,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "state-of-the-art performance (74.9% on SWE-bench Verified) and the controls developers have to steer and shape behavior.",
+    "productivity": "Proven startup strategies to migrate, prompt, and scale with OpenAI's newest frontier model."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
   "last_checked_at": "2026-11-13T05:16:20+00:00",
   "last_error": null,
@@ -51,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:20+00:00",
   "content_updated_at": "2026-11-13T05:16:20+00:00",
-  "path": "articles/openai/2026/feff5c589b8ce53b1458"
+  "path": "articles/openai/2026/feff5c589b8ce53b1458",
+  "classification_input_hash": "aae4aba54b292ba83e2829a4a09ddc4647aa94c3a0ca5a92d2aaf7aedf922957"
 }

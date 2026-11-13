@@ -21,20 +21,12 @@
   "content_hash": "de11298d92e3d076300b8bb9400a004d56e934a7ee50f4858e6858c68cbd0d02",
   "word_count": 682,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "Reduces report writing time by up to 80% for clients"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/quillit",
   "last_checked_at": "2026-11-13T05:05:21+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:21+00:00",
   "content_updated_at": "2026-11-13T05:05:21+00:00",
-  "path": "articles/anthropic/undated/295426bd0626d08e62a5"
+  "path": "articles/anthropic/undated/295426bd0626d08e62a5",
+  "classification_input_hash": "a0dc4a702eed05b9c5fc3df4ce95073f653eab699da30e0752c5c85dc4e33ea6"
 }

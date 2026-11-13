@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "49aab9f77d8b126c28a7c37b504a32982d277720e7ad62499da36b5f8f5920d8",
   "word_count": 440,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/mou-uk-government",
   "last_checked_at": "2026-11-13T05:09:09+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:09+00:00",
   "content_updated_at": "2026-11-13T05:09:09+00:00",
-  "path": "articles/anthropic/2025/85c315da0869d02bb899"
+  "path": "articles/anthropic/2025/85c315da0869d02bb899",
+  "classification_input_hash": "6e2856945312765d88d31e9b37e7763ddca81d4dfba0b91f9339889b2b76340d"
 }

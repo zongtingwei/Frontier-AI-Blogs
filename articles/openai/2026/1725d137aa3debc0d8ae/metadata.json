@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "spreadsheet",
-      "workflow"
-    ]
+    "productivity": "Ted uses ChatGPT Work to bring those factors together and get pricing recommendations in 1 - 2 hours instead of 5 days."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ted-taylor-restaurant",
   "last_checked_at": "2026-11-13T05:04:37+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:37+00:00",
   "content_updated_at": "2026-11-13T05:04:37+00:00",
   "path": "articles/openai/2026/1725d137aa3debc0d8ae",
-  "feed_published_at": "2026-10-20"
+  "feed_published_at": "2026-10-20",
+  "classification_input_hash": "214a8681447ae277813b10eb8cf6f62c1ab531d8784df16413d3ea4898cf0168"
 }

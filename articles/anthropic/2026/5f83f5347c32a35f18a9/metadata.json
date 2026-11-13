@@ -34,21 +34,12 @@
   "content_hash": "65ee9d0763c9aab06b3fe5be925f6b02007cc8c84c96a4e69dd2669f938e7c94",
   "word_count": 3653,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "Mythos Preview achieved these results mostly autonomously and mostly without human intervention. Over the course of a week, one Anthropic researcher worked together with Claude to develop the HAWK attack"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
   "last_checked_at": "2026-11-13T05:07:38+00:00",
   "last_error": null,
@@ -56,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:38+00:00",
   "content_updated_at": "2026-11-13T05:07:38+00:00",
-  "path": "articles/anthropic/2026/5f83f5347c32a35f18a9"
+  "path": "articles/anthropic/2026/5f83f5347c32a35f18a9",
+  "classification_input_hash": "bf56ecdd0d2f1595dd46b205c901e1b37c4715a883b94301897b528b6a0907b0"
 }

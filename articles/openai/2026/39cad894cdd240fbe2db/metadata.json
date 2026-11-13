@@ -25,18 +25,12 @@
   "content_hash": "78f40ae6be19e5938523e0ea69a07ced04f4411c70981f75aaf3670391cf6acc",
   "word_count": 393,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "The system would classify and prioritize requests, connect them with relevant precedent, research, and past work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/att-legal",
   "last_checked_at": "2026-11-13T05:06:08+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:06:08+00:00",
   "content_updated_at": "2026-11-13T05:06:08+00:00",
   "path": "articles/openai/2026/39cad894cdd240fbe2db",
-  "feed_published_at": "2026-10-21"
+  "feed_published_at": "2026-10-21",
+  "classification_input_hash": "afa5333007c6e01a69eba587c5151b7dff33f9d24c0bdc82d9cc3280bd5304f1"
 }

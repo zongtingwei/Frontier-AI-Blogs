@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "Chinese AI companies like DeepSeek openly acknowledge that chip restrictions are their primary constraint, requiring them to use 2-4x more power to achieve similar results"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
   "last_checked_at": "2026-11-13T05:08:31+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:31+00:00",
   "content_updated_at": "2026-11-13T05:08:31+00:00",
-  "path": "articles/anthropic/2025/753804538177a6fb83ae"
+  "path": "articles/anthropic/2025/753804538177a6fb83ae",
+  "classification_input_hash": "6ffb9a174ff488218d74307c13f53068bbe24c61e8caa44bee874780cc73c4ca"
 }

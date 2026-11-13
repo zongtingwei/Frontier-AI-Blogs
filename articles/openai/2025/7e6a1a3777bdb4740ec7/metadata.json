@@ -26,7 +26,7 @@
   "word_count": 494,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/leadership-expansion-with-fidji-simo",
   "last_checked_at": "2026-11-13T05:08:52+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:52+00:00",
   "content_updated_at": "2026-11-13T05:08:52+00:00",
   "path": "articles/openai/2025/7e6a1a3777bdb4740ec7",
-  "feed_published_at": "2025-05-07"
+  "feed_published_at": "2025-05-07",
+  "classification_input_hash": "b20c639501c3c8bb903a79509724a97d8ddda67222428dcc82e7b6b9393f6ac0"
 }

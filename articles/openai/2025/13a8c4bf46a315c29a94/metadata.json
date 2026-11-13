@@ -30,20 +30,12 @@
   "content_hash": "c0b2042dcd543d30c34cfe587158b3b39231e71fd45d683bc13c17082439c894",
   "word_count": 2063,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We evaluated a range of models on BrowseComp, including models without browsing—GPT‑4o, GPT‑4.5, and OpenAI o1 (medium)—as well as GPT‑4o with browsing and Deep Research"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/browsecomp",
   "last_checked_at": "2026-11-13T05:04:28+00:00",
   "last_error": null,
@@ -52,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:04:28+00:00",
   "content_updated_at": "2026-11-13T05:04:28+00:00",
   "path": "articles/openai/2025/13a8c4bf46a315c29a94",
-  "feed_published_at": "2025-04-10"
+  "feed_published_at": "2025-04-10",
+  "classification_input_hash": "78d06924eb31b47de3ecaae26d91abba57cb27c74d51cf513dbc5279d4da1789"
 }

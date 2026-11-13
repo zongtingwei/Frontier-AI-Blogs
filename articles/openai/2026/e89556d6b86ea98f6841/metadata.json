@@ -28,14 +28,12 @@
   "content_hash": "fe770422ddf7f955d98bf862317a2f8f868fe68f938e19f4d53bd1829837034c",
   "word_count": 933,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "The network used ChatGPT and API access to our models to conduct a scaled, semi-automated romance task scam"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
   "last_checked_at": "2026-11-13T05:12:59+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:12:59+00:00",
   "content_updated_at": "2026-11-13T05:12:59+00:00",
   "path": "articles/openai/2026/e89556d6b86ea98f6841",
-  "feed_published_at": "2026-02-01"
+  "feed_published_at": "2026-02-01",
+  "classification_input_hash": "37b1445a2c5b83fcd0f88aacd805fd6cc87e195e445abf82a70de573d90c95e9"
 }

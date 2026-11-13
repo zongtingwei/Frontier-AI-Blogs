@@ -27,19 +27,12 @@
   "content_hash": "f36174b7e57fc818514e10c9af2d22281152f9132437d54757488e1fbf90c04e",
   "word_count": 1358,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "we trained language models with a very similar architecture to existing language models like GPT‑2, with one small modification: we force the vast majority of the model’s weights to be zeros"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits",
   "last_checked_at": "2026-11-13T05:04:27+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:27+00:00",
   "content_updated_at": "2026-11-13T05:04:27+00:00",
   "path": "articles/openai/2025/1285c175b36fa001a0f1",
-  "feed_published_at": "2025-11-13"
+  "feed_published_at": "2025-11-13",
+  "classification_input_hash": "45156ac8fa2b5f54aa623127a9451f3db9406e1cd50eab0d2c53af82a3878cc3"
 }

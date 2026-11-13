@@ -32,21 +32,12 @@
   "content_hash": "2c97a0663a123c562b7284c51f97ded6cab78a9fe5de5dd15d49a61fcf18c0dc",
   "word_count": 3709,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "recursive self-improvement"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "26% say a task takes a quarter of the time or less with AI, compared to 59% of Anthropic staff"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/ai-expectations-gap",
   "last_checked_at": "2026-11-13T05:13:33+00:00",
   "last_error": null,
@@ -54,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
   "content_updated_at": "2026-11-13T05:13:33+00:00",
-  "path": "articles/anthropic/2026/f67896274fc0d873e39d"
+  "path": "articles/anthropic/2026/f67896274fc0d873e39d",
+  "classification_input_hash": "652c9c41680682e3c7cda0d28bb00683034e4e7825af44d4753e645e73a06333"
 }

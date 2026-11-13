@@ -30,19 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Opus 4.7 shows a similar safety profile to Opus 4.6: our evaluations show low rates of concerning behavior such as deception, sycophancy, and cooperation with misuse.",
+    "productivity": "The new `/ultrareview` slash command produces a dedicated review session that reads through changes and flags bugs and design issues that a careful reviewer would catch."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-7",
   "last_checked_at": "2026-11-13T05:11:05+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:05+00:00",
   "content_updated_at": "2026-11-13T05:11:05+00:00",
-  "path": "articles/anthropic/2026/b8af8104c423c106c246"
+  "path": "articles/anthropic/2026/b8af8104c423c106c246",
+  "classification_input_hash": "2b115141801d9736943a99f586e968412544875246b6db306e4947c0bc72e065"
 }

@@ -21,20 +21,12 @@
   "content_hash": "64c5241eb2a7757a02b9cf526c39a957c5edbe05ea7e1b8fa4bb54a552877857",
   "word_count": 729,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "collaboration"
-    ]
+    "productivity": "helps law firms and in-house legal teams work more efficiently"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/legora",
   "last_checked_at": "2026-11-13T05:12:07+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:07+00:00",
   "content_updated_at": "2026-11-13T05:12:07+00:00",
-  "path": "articles/anthropic/undated/d41b824400a3e3028d03"
+  "path": "articles/anthropic/undated/d41b824400a3e3028d03",
+  "classification_input_hash": "6d5ff92947a1418fb0782f1ed835a1d1bbd66f824f990867f2b342bd34d2dd2f"
 }

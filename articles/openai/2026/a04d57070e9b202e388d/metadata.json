@@ -35,20 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Simplex adopted ChatGPT Enterprise as the foundation for company-wide deployment and uses Codex as its main coding agent.",
+    "productivity": "40% fewer hours to design each screen"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/simplex",
   "last_checked_at": "2026-11-13T05:15:48+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:48+00:00",
-  "content_updated_at": "2026-11-13T05:15:48+00:00"
+  "content_updated_at": "2026-11-13T05:15:48+00:00",
+  "classification_input_hash": "d069077a9a26ed09ed0727e20939ac8335ed0503b1ac9b62bc414e69a62d508d"
 }

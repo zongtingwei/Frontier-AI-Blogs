@@ -21,19 +21,12 @@
   "content_hash": "97c5bf45453b815ccf9c32118d5fc64a5d147844ef2063deaf2eb4198ae090f0",
   "word_count": 619,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "Empowers agents with real-time AI assistance to handle complex cases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/amazon-q-in-connect",
   "last_checked_at": "2026-11-13T05:09:08+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:08+00:00",
   "content_updated_at": "2026-11-13T05:09:08+00:00",
-  "path": "articles/anthropic/undated/8574a10855dc479a2fcd"
+  "path": "articles/anthropic/undated/8574a10855dc479a2fcd",
+  "classification_input_hash": "0c38162ccb881b0a8b9d6926849cf7e9d3e11239d5f3f7cf11b8e65e97557d9d"
 }

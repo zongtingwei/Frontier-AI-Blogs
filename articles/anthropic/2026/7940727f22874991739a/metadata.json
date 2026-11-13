@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "We built TASTE (The AI Safety Taste Evaluation) — a benchmark measuring how well models can judge pairs of AI safety research proposals"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/taste",
   "last_checked_at": "2026-11-13T05:16:29+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:08:40+00:00",
   "path": "articles/anthropic/2026/7940727f22874991739a",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d3680a840a6b350d3baf0b0b6895debed9e5296432efe4ba1108c5f0f526f662"
 }

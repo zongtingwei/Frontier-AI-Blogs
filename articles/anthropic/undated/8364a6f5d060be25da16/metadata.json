@@ -41,18 +41,12 @@
   "content_hash": "ef28f77fd2061459bd8cbe4cfb9923a204d227ba8a8f4f3352c651c8cb901d34",
   "word_count": 3670,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "how to train a strong model using only a weaker model's supervision. These agents outperform human researchers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
   "last_checked_at": "2026-11-13T05:16:30+00:00",
   "last_error": null,
@@ -62,5 +56,6 @@
   "content_updated_at": "2026-11-13T05:09:01+00:00",
   "path": "articles/anthropic/undated/8364a6f5d060be25da16",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3d624a0978f512298764e6126778e7eca865ea72da901444249479aba753618b"
 }

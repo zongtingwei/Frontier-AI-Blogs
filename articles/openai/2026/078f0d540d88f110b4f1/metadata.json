@@ -28,28 +28,13 @@
   "word_count": 1445,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "protein",
-      "genomics",
-      "life sciences",
-      "clinical",
-      "medicine",
-      "molecular"
-    ]
+    "llm": "we will continue to expand the frontiers of the model’s biochemical reasoning capabilities across long-horizon, tool-heavy scientific workflows",
+    "life-sciences": "delivers the best performance on tasks that require reasoning over molecules, proteins, genes, pathways, and disease-relevant biology"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-rosalind",
   "last_checked_at": "2026-11-13T05:04:00+00:00",
   "last_error": null,
@@ -58,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:04:00+00:00",
   "content_updated_at": "2026-11-13T05:04:00+00:00",
   "path": "articles/openai/2026/078f0d540d88f110b4f1",
-  "feed_published_at": "2026-04-16"
+  "feed_published_at": "2026-04-16",
+  "classification_input_hash": "d0cd06bba0de06b1b53afea1683834a6499503715b86fe80da58c8b3739727fc"
 }

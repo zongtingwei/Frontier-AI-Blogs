@@ -29,20 +29,21 @@
   "content_hash": "332dea507396801d1481c41d94faa8ad900b4f2a815b4e00bbc3f0159f48d9f2",
   "word_count": 70,
   "tags": [
-    "productivity"
+    "llm",
+    "life-sciences"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "This new series of AI models can reason through complex tasks and solve harder problems than previous models in science, coding, and math.",
+    "life-sciences": "It’s impossible to be an expert in every single gene. There’s 20,000 genes, you can’t keep everything straight. But AI can."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o1-genetics",
   "last_checked_at": "2026-11-13T05:16:01+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:01+00:00",
-  "content_updated_at": "2026-11-13T05:16:01+00:00"
+  "content_updated_at": "2026-11-13T05:16:01+00:00",
+  "classification_input_hash": "19fd215b2ab45dae9fcd4a93d9e80de150ca9510f7789ff86d8a8c6f5b3e2500"
 }

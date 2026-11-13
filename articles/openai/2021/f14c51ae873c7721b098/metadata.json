@@ -49,14 +49,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "context",
-      "multimodal"
-    ]
+    "llm": "DALL·E is a simple decoder-only transformer that receives both the text and the image as a single stream of 1280 tokens—256 for the text and 1024 for the image—and models all of them autoregressively."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e",
   "last_checked_at": "2026-11-13T05:13:22+00:00",
   "last_error": null,
@@ -65,5 +60,6 @@
   "first_archived_at": "2026-11-13T05:13:22+00:00",
   "content_updated_at": "2026-11-13T05:13:22+00:00",
   "path": "articles/openai/2021/f14c51ae873c7721b098",
-  "feed_published_at": "2021-01-05"
+  "feed_published_at": "2021-01-05",
+  "classification_input_hash": "4e1193279eda5e51376150108cb8af088feb3f6a72630a4a69345af5f6c7d216"
 }

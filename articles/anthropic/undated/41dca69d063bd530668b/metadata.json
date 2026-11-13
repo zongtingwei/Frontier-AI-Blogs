@@ -22,24 +22,13 @@
   "word_count": 836,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "Their evaluation framework measured three critical capabilities: understanding proprietary domain-specific languages, multi-step reasoning for complex data operations, and reliable tool-calling decisions.",
+    "productivity": "Eighty percent of Matillion’s developers adopted Claude Code, reporting an average 41% reduction in time spent on pull requests"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/matillion",
   "last_checked_at": "2026-11-13T05:06:27+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:27+00:00",
   "content_updated_at": "2026-11-13T05:06:27+00:00",
-  "path": "articles/anthropic/undated/41dca69d063bd530668b"
+  "path": "articles/anthropic/undated/41dca69d063bd530668b",
+  "classification_input_hash": "c297b0ce8255d4bae5916a80e84fcdd07d1e1ce512ac9cf174c42396d7f56120"
 }

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "99bdae1cde6ee7f1e2f70a2e397836fa1807037b23c2960751106e872e025811",
   "word_count": 614,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A single sermon can be transformed into devotionals, social media posts, e-books, and discipleship materials."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pulpit-ai",
   "last_checked_at": "2026-11-13T05:08:01+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:01+00:00",
   "content_updated_at": "2026-11-13T05:08:01+00:00",
-  "path": "articles/anthropic/undated/68390a353f0d9dfffacd"
+  "path": "articles/anthropic/undated/68390a353f0d9dfffacd",
+  "classification_input_hash": "1721278b9408295a771a5a9c1b80e1da3315d6ab7fe61174331a24d0702c2d03"
 }

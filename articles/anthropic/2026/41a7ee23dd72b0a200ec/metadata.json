@@ -36,16 +36,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We’ve found frontier models to benefit from increasingly simple prompts during the discovery phase. Counterintuitively, more prescriptive prompts make discovery worse",
+    "productivity": "This guide walks through how you can work with Claude Opus to build a threat model, discover vulnerabilities in your codebase, then verify, triage, and patch them."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
   "last_checked_at": "2026-11-13T05:06:26+00:00",
   "last_error": null,
@@ -53,5 +47,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:26+00:00",
   "content_updated_at": "2026-11-13T05:06:26+00:00",
-  "path": "articles/anthropic/2026/41a7ee23dd72b0a200ec"
+  "path": "articles/anthropic/2026/41a7ee23dd72b0a200ec",
+  "classification_input_hash": "9e0234de4332d08149dea7c92f401c03d0c13d3a746758d5a6aa6aa1bb46fc03"
 }

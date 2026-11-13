@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "collaboration"
-    ]
+    "llm": "We see Codex excel at being extremely persistent and trying to figure out the right solution, diving deep into some seemingly esoteric technical details to arrive at the root cause",
+    "productivity": "we were able to have one engineer build it end to end"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/nextdoor",
   "last_checked_at": "2026-11-13T05:07:28+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:28+00:00",
   "content_updated_at": "2026-11-13T05:07:28+00:00",
   "path": "articles/openai/2026/5b802ccebc3cd95495da",
-  "feed_published_at": "2026-06-09"
+  "feed_published_at": "2026-06-09",
+  "classification_input_hash": "f7e995e3d4bacde92ce7432ae2aebfe935d7f93d80a66da61347f04e3dce5de2"
 }

@@ -28,14 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "presentation",
-      "enterprise"
-    ]
+    "productivity": "It can handle a range of data tasks, like merging and cleaning large datasets, creating charts, and uncovering insights."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improvements-to-data-analysis-in-chatgpt",
   "last_checked_at": "2026-11-13T05:08:17+00:00",
   "last_error": null,
@@ -44,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:17+00:00",
   "content_updated_at": "2026-11-13T05:08:17+00:00",
   "path": "articles/openai/2024/6e3496e455e99c1ccdd6",
-  "feed_published_at": "2024-05-16"
+  "feed_published_at": "2024-05-16",
+  "classification_input_hash": "6c8392097224a0aeb37b1960aff220a0c4a00218c8452a04fa8da6640145f258"
 }

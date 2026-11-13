@@ -30,16 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "llm": "it picks up the context of the conversation, completes the task, and posts the answer or results back in the thread",
+    "productivity": "we highlight three ways Anthropic employees are making their workflows and processes more efficient with Claude Tag, with the prompts they used"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag",
   "last_checked_at": "2026-11-13T05:09:26+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:26+00:00",
   "content_updated_at": "2026-11-13T05:09:26+00:00",
-  "path": "articles/anthropic/2026/8c5bb36ccf4193d432ae"
+  "path": "articles/anthropic/2026/8c5bb36ccf4193d432ae",
+  "classification_input_hash": "2cc4cd1f88453de1f968a2470a3ffe8bb54cd926c5252cb9c67da650f33142af"
 }

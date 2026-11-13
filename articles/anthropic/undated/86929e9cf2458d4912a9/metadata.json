@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "A redesigned execution loop supporting up to 24 tool calls per run",
+    "productivity": "The role of an engineer at Dust is evolving from writing code to directing, reviewing, and orchestrating AI-generated output."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/dust",
   "last_checked_at": "2026-11-13T05:09:11+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:11+00:00",
   "content_updated_at": "2026-11-13T05:09:11+00:00",
-  "path": "articles/anthropic/undated/86929e9cf2458d4912a9"
+  "path": "articles/anthropic/undated/86929e9cf2458d4912a9",
+  "classification_input_hash": "d6551817088d4d3912cae6024f93914a4c5e2b440c31f658a2c8599217279370"
 }

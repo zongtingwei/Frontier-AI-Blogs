@@ -27,9 +27,13 @@
   "language": "en-US",
   "content_hash": "68f307976de43fd09076a8db0c43c4bebf88d72e9b407c8ccab3679a4ca08e9b",
   "word_count": 950,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "used our models to request information about US persons, forums and federal building locations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
   "last_checked_at": "2026-11-13T05:08:16+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:08:16+00:00",
   "content_updated_at": "2026-11-13T05:08:16+00:00",
   "path": "articles/openai/2026/6e340c13fb8dcd8fdba8",
-  "feed_published_at": "2026-02-01"
+  "feed_published_at": "2026-02-01",
+  "classification_input_hash": "c6918861dfcdb917cb9b86128f27777cdc5befa9b34828d7deba741c5062a79a"
 }

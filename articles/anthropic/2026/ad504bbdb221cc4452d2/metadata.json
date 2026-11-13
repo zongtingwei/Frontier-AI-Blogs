@@ -28,14 +28,12 @@
   "content_hash": "d32e525c36b2b278d4ddd3e7b2eb126ca61f4d09e0e6c265b65b7151b39fa6dc",
   "word_count": 1263,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "productivity": "Hand Claude a folder of your instructional materials—as well as your de-identified diagnostics, exit tickets, and notes—and it builds a clear picture of how your classroom is performing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-teachers",
   "last_checked_at": "2026-11-13T05:10:37+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:37+00:00",
   "content_updated_at": "2026-11-13T05:10:37+00:00",
-  "path": "articles/anthropic/2026/ad504bbdb221cc4452d2"
+  "path": "articles/anthropic/2026/ad504bbdb221cc4452d2",
+  "classification_input_hash": "7ca367db0e3f8a4d8c36e367a0b7dd3137f776f679b59a39a95e5b3ae5b6b3eb"
 }

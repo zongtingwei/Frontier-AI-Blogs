@@ -25,19 +25,9 @@
   "language": "en",
   "content_hash": "4f00d0c8c9a62ab63a0dbfe56c678dda2e8da716a6e6d4deff0fb3e50397489d",
   "word_count": 686,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/updating-our-usage-policy",
   "last_checked_at": "2026-11-13T05:08:30+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
   "content_updated_at": "2026-11-13T05:08:30+00:00",
-  "path": "articles/anthropic/2024/740252d0a0d4162cce1b"
+  "path": "articles/anthropic/2024/740252d0a0d4162cce1b",
+  "classification_input_hash": "e035e9898ab7428e64d33dc236c701ab1e0895e460a1c6ff833642b91c90c0ae"
 }

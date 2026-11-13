@@ -24,13 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "enterprise"
-    ]
+    "productivity": "Security and compliance teams rely on the Compliance API to see how Claude is used across their organization — for audits and eDiscovery"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/compliance-api-cowork-and-claude-code",
   "last_checked_at": "2026-11-13T05:04:53+00:00",
   "last_error": null,
@@ -38,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:53+00:00",
   "content_updated_at": "2026-11-13T05:04:53+00:00",
-  "path": "articles/anthropic/2026/1d53def10d28af817fb1"
+  "path": "articles/anthropic/2026/1d53def10d28af817fb1",
+  "classification_input_hash": "b4fc966c88190923615d6a8d0c313f3b4ba86978e5502313e2799e29162b2ca9"
 }

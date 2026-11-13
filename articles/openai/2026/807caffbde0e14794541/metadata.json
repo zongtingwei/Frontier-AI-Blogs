@@ -25,14 +25,12 @@
   "content_hash": "978f81a6420ebbd1a3ab79c885bcca14f1e2fa1f621547e4a5a5d51c17629b18",
   "word_count": 582,
   "tags": [
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "We continue to improve ChatGPT’s training to recognize and respond to signs of distress, de-escalate conversations in sensitive moments"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/update-on-mental-health-related-work",
   "last_checked_at": "2026-11-13T05:08:58+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:58+00:00",
   "content_updated_at": "2026-11-13T05:08:58+00:00",
   "path": "articles/openai/2026/807caffbde0e14794541",
-  "feed_published_at": "2026-02-27"
+  "feed_published_at": "2026-02-27",
+  "classification_input_hash": "270b70878b58c15f1ec901f8ddfa7bb79208cef195117aef2361cc79c805c285"
 }

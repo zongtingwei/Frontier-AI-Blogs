@@ -27,18 +27,12 @@
   "content_hash": "4ed6fe96fe1e269755f0c9ea9cc72fa57de95c9d146a0979e5fb5092cf8263b1",
   "word_count": 762,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "What once took a week of SQL queries and classifiers now happens in a few clicks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-research-assistant",
   "last_checked_at": "2026-11-13T05:06:03+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:03+00:00",
   "content_updated_at": "2026-11-13T05:06:03+00:00",
   "path": "articles/openai/2025/381b65107dc1c38e9c8c",
-  "feed_published_at": "2025-09-29"
+  "feed_published_at": "2025-09-29",
+  "classification_input_hash": "5fc2e3c59e84dc87fe4dba623eca4eae5b6aa91e5e5fe867656e773d3328235b"
 }

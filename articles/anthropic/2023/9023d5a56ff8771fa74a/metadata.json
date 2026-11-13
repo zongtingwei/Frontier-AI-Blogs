@@ -28,20 +28,12 @@
   "content_hash": "4f69cb1af0817cb4d61296d8788fd9ac5f4d52990e02ab41b41a265317363162",
   "word_count": 203,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "achieving 58.7% on the Codex evaluation compared to 52.8% in our previous model. It also scored 86.7% on the GSM8K benchmark"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/releasing-claude-instant-1-2",
   "last_checked_at": "2026-11-13T05:09:32+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:32+00:00",
   "content_updated_at": "2026-11-13T05:09:32+00:00",
-  "path": "articles/anthropic/2023/9023d5a56ff8771fa74a"
+  "path": "articles/anthropic/2023/9023d5a56ff8771fa74a",
+  "classification_input_hash": "04856c44e4f10d4c68b53f4bc991aa252696bb7d9851f2f41aa34e009ae04a8e"
 }

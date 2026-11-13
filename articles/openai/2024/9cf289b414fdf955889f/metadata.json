@@ -31,14 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "alignment",
-      "context"
-    ]
+    "llm": "We used deliberative alignment to align OpenAI’s o-series models, enabling them to use chain-of-thought (CoT) reasoning to reflect on user prompts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/deliberative-alignment",
   "last_checked_at": "2026-11-13T05:10:03+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:03+00:00",
   "content_updated_at": "2026-11-13T05:10:03+00:00",
   "path": "articles/openai/2024/9cf289b414fdf955889f",
-  "feed_published_at": "2024-12-20"
+  "feed_published_at": "2024-12-20",
+  "classification_input_hash": "735996a921f5576bad0758051bb9ee494f1e950db368947bdba9e77f031607fe"
 }

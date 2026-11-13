@@ -21,20 +21,12 @@
   "content_hash": "074828bcc892cea8c3c84003e2ef8b530324de86c0c6012e17e3832d1537c7cb",
   "word_count": 664,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "marketers can turn market trends into a compelling campaign. Product managers can upload product specifications for Claude to build an interactive prototype. Engineers can connect codebases for help on troubleshooting errors"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-enterprise",
   "last_checked_at": "2026-11-13T05:05:06+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:06+00:00",
   "content_updated_at": "2026-11-13T05:05:06+00:00",
-  "path": "articles/anthropic/2024/236a74158f576ced257d"
+  "path": "articles/anthropic/2024/236a74158f576ced257d",
+  "classification_input_hash": "a368854ef3fbb485b692467dd9d37d5ec21512dbce2cbe2aa24723a44f0bf47d"
 }

@@ -22,23 +22,12 @@
   "content_hash": "b882b094527e76238f0f0227f3767299acca7daf49887ed3b9874735007318b6",
   "word_count": 1236,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "document",
-      "meeting",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "Our FP&A team used to spend about 10 hours every forecast cycle on slides, commentary, and validation. We automated that assembly work in Claude and brought it down to under 30 minutes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
   "last_checked_at": "2026-11-13T05:06:06+00:00",
   "last_error": null,
@@ -46,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:06+00:00",
   "content_updated_at": "2026-11-13T05:06:06+00:00",
-  "path": "articles/anthropic/2026/39358eeccb703a6614c0"
+  "path": "articles/anthropic/2026/39358eeccb703a6614c0",
+  "classification_input_hash": "07ba34feab55c58843e873c7cc7a994f2ca1c8472a0b077ac955a172335fbd14"
 }

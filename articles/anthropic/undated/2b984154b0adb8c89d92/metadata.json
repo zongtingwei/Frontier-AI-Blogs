@@ -21,15 +21,14 @@
   "content_hash": "3805c1dae068cb934feb6f265df12752d9e53a949a05960f8b12bf5815934241",
   "word_count": 839,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ]
+    "llm": "Function calling in Claude models helped understand constraints and make plans",
+    "productivity": "Tidio’s support team achieved a 71% automation rate across all channels."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tidio",
   "last_checked_at": "2026-11-13T05:05:26+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:26+00:00",
   "content_updated_at": "2026-11-13T05:05:26+00:00",
-  "path": "articles/anthropic/undated/2b984154b0adb8c89d92"
+  "path": "articles/anthropic/undated/2b984154b0adb8c89d92",
+  "classification_input_hash": "6e02eabceb48edef169e7706e4107aff060a7d52bd2ba2bd7ae1b1e20de18eea"
 }

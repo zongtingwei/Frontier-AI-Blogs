@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ]
+    "llm": "After rigorous benchmarking, Block found Claude has consistently outperformed other models in codename goose",
+    "productivity": "75% of engineers saving 8 to 10+ hours every week using codename goose"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/block",
   "last_checked_at": "2026-11-13T05:13:47+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:47+00:00",
   "content_updated_at": "2026-11-13T05:13:47+00:00",
-  "path": "articles/anthropic/undated/fda689de4212e20b27c8"
+  "path": "articles/anthropic/undated/fda689de4212e20b27c8",
+  "classification_input_hash": "460de4dd728d7e7fca5de71cb590c29563c0320ca067251db19858969c9c0c4b"
 }

@@ -44,8 +44,11 @@ def candidates(records, deliveries, publisher, limit=40, at=None):
 
 def main():
     from archive.english_review import reviewed
+    from archive.classification import ready
     records = read_json(ROOT / 'state/catalog.json', {})
-    ready = {rid: r for rid, r in records.items() if r['status'] == 'archived' and reviewed(r, ROOT)}
+    classifications = read_json(ROOT / 'state/classifications.json', {})
+    eligible = {rid: r for rid, r in records.items() if r['status'] == 'archived' and reviewed(r, ROOT)
+                and ready(r, classifications.get(rid, {}), ROOT)}
     for publisher in ('openai', 'anthropic'):
         ledger = read_json(ROOT / f'state/deliveries/{publisher}.json', {'items': []})
         aliases = {url: r for r in records.values() for url in [r['url'], r.get('canonical_url', r['url'])] + r.get('aliases', [])}
@@ -59,7 +62,7 @@ def main():
             'generated_at': now(), 'publisher': publisher,
             'archive_status': read_json(ROOT / 'reports/latest-run.json', {}),
             'instructions': 'Read original.md before summarizing. Distinguish publication from backfill; verify live availability claims. Mark historical selections. Record article_id and content_hash only after a successful briefing.',
-            'candidates': candidates(ready, ledger, publisher),
+            'candidates': candidates(eligible, ledger, publisher),
         })
 
 

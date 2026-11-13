@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "1195ceb18e3df9d403572e9edaa33ab2460b7435185ff9257006e04b91a94f27",
   "word_count": 308,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
   "last_checked_at": "2026-11-13T05:06:13+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:13+00:00",
   "content_updated_at": "2026-11-13T05:06:13+00:00",
-  "path": "articles/anthropic/2025/3d12a07734e3957ada12"
+  "path": "articles/anthropic/2025/3d12a07734e3957ada12",
+  "classification_input_hash": "40b8d0d9e26c875ec265fe32273b55d53d6cac0fb7a3a3721d7b5ae0bf6f93bd"
 }

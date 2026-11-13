@@ -22,21 +22,13 @@
   "word_count": 1049,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "We have a harness around a main agent that can use subagents to orchestrate tasks effectively, with the right models at each step",
+    "productivity": "turns a plain-language description of an app into production-grade software. Users shape it through a back-and-forth conversation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lovable",
   "last_checked_at": "2026-11-13T05:13:29+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:29+00:00",
   "content_updated_at": "2026-11-13T05:13:29+00:00",
-  "path": "articles/anthropic/undated/f4da564174fc781b1e16"
+  "path": "articles/anthropic/undated/f4da564174fc781b1e16",
+  "classification_input_hash": "86735df905e1b43c4177faab33a4fa4c7bc64ab72be365a496c8ad546f3ddbae"
 }

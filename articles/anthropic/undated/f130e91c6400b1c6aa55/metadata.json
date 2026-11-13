@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "Grades production models against Claude Fable 5, the oracle model in its evaluation pipeline, with criteria vetted by legal experts",
+    "productivity": "Cuts the time to complete an agreement 10x, from roughly 10 hours of lawyer work to about one"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/spellbook",
   "last_checked_at": "2026-11-13T05:13:21+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:21+00:00",
   "content_updated_at": "2026-11-13T05:13:21+00:00",
-  "path": "articles/anthropic/undated/f130e91c6400b1c6aa55"
+  "path": "articles/anthropic/undated/f130e91c6400b1c6aa55",
+  "classification_input_hash": "0c2f716e3ddb83242ef705fa37ac38af464ff7ef1d738ea0e8e50c9a52e8aaee"
 }

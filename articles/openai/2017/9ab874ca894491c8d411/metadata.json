@@ -31,17 +31,9 @@
   "language": "en-US",
   "content_hash": "0581225b0521bed4fc0548a13ec8feff20d53b90dbcd023effd286a8f3ee32ca",
   "word_count": 740,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "benchmark"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-baselines-ppo",
   "last_checked_at": "2026-11-13T05:09:58+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:09:58+00:00",
   "content_updated_at": "2026-11-13T05:09:58+00:00",
   "path": "articles/openai/2017/9ab874ca894491c8d411",
-  "feed_published_at": "2017-07-20"
+  "feed_published_at": "2017-07-20",
+  "classification_input_hash": "7c79f18215c40735d6969a70b072a3dffcde412c5467a689040c728863a3764d"
 }

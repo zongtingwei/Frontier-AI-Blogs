@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "549c2bc5890957f8c4cec7eb6caa5584548a7d9194d642b24c0fc92992aa43af",
   "word_count": 1116,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In the year since our last refresh, Claude has taken on longer, more independent work. This update provides new examples that show how our rules apply to Claude’s new capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/2026-usage-policy-update",
   "last_checked_at": "2026-11-13T05:06:56+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:56+00:00",
   "content_updated_at": "2026-11-13T05:06:56+00:00",
-  "path": "articles/anthropic/2026/4e66a7e453a3193bb5cb"
+  "path": "articles/anthropic/2026/4e66a7e453a3193bb5cb",
+  "classification_input_hash": "67770bf76ba5fd6556369861cbd14357a832be45da1da34ace7ffbd530705380"
 }

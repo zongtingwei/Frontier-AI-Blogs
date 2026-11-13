@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "Anthropic created MCP to make agent connectivity possible. By bringing together the Stainless and Anthropic teams, the Claude Platform continues to push the frontier of developer experience and agent connectivity"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-acquires-stainless",
   "last_checked_at": "2026-11-13T05:08:34+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:34+00:00",
   "content_updated_at": "2026-11-13T05:08:34+00:00",
-  "path": "articles/anthropic/2026/7708d4e1b8241c35bf3d"
+  "path": "articles/anthropic/2026/7708d4e1b8241c35bf3d",
+  "classification_input_hash": "cb53fc7679af87acfe688926c57a09b5d2dcc9a4ce80b7e3e5c1174f09486066"
 }

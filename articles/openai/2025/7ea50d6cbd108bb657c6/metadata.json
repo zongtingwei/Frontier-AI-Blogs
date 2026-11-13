@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "9d6eddfb844649562515ac26f491d1815b448361211c7a6b9d651737782a946a",
   "word_count": 772,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Tokens and API credits to build custom, classroom-specific tools that support educators"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/aft",
   "last_checked_at": "2026-11-13T05:08:53+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:53+00:00",
   "content_updated_at": "2026-11-13T05:08:53+00:00",
   "path": "articles/openai/2025/7ea50d6cbd108bb657c6",
-  "feed_published_at": "2025-07-08"
+  "feed_published_at": "2025-07-08",
+  "classification_input_hash": "f3d8e0cd70f3adac9ad41d02a3b8c0ef13a2762b2783e74704f14a9c0c9da4d6"
 }

@@ -21,20 +21,12 @@
   "content_hash": "bad089462f75dc8cb7fb0b2d37c171014d98da6511cc85978eb73bbb738b4f2b",
   "word_count": 1133,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "These virtual teaching assistants provide personalized, round-the-clock support to students, improving engagement and performance while alleviating the burden on faculty."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/praxis",
   "last_checked_at": "2026-11-13T05:08:45+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:45+00:00",
   "content_updated_at": "2026-11-13T05:08:45+00:00",
-  "path": "articles/anthropic/undated/7c8d7b076d0492e8bbf9"
+  "path": "articles/anthropic/undated/7c8d7b076d0492e8bbf9",
+  "classification_input_hash": "2ffc50598602c15ba53a596b62a6614e536e6a90ec44abaa8453c3fdf267cf39"
 }

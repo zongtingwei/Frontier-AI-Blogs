@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "ac3540ace022cfa6a65027205d8983bcd2facc8e82ffad5f75bf3d3e81251e9d",
   "word_count": 284,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "disrupted more than 20 operations and deceptive networks from around the world that attempted to use our models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/an-update-on-disrupting-deceptive-uses-of-ai",
   "last_checked_at": "2026-11-13T05:19:19+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:04:29+00:00",
   "path": "articles/openai/2024/13ac2c97a9786673fa8d",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "25e3cbf9abc328735c720b24ec61e327ce0c8d320ce1a2cf2903f0276e8c3b53"
 }

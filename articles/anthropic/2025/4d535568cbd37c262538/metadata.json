@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "ba5caeb226cc39997d9d5a544e3fe60b588f39db71edc7e444e4614b78a80163",
   "word_count": 694,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our FCF describes how we assess and mitigate cyber offense, chemical, biological, radiological, and nuclear threats, as well as the risks of AI sabotage and loss of control, for our frontier models."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/compliance-framework-SB53",
   "last_checked_at": "2026-11-13T05:06:53+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:53+00:00",
   "content_updated_at": "2026-11-13T05:06:53+00:00",
-  "path": "articles/anthropic/2025/4d535568cbd37c262538"
+  "path": "articles/anthropic/2025/4d535568cbd37c262538",
+  "classification_input_hash": "b413f36b7fecca9cb95564cb28bc613af1d5ae8a6c2c9eb0d68e0d0b7efc3c96"
 }

@@ -21,25 +21,12 @@
   "content_hash": "0c804619e6979973f6d8df937b2e699873ed2b65ae3bb78e6f28be6d00e7a3bf",
   "word_count": 789,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Claude does 90 to 97% of the code implementation so I can focus my time on architecture design & problem solving"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/headstart",
   "last_checked_at": "2026-11-13T05:13:35+00:00",
   "last_error": null,
@@ -47,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:35+00:00",
   "content_updated_at": "2026-11-13T05:13:35+00:00",
-  "path": "articles/anthropic/undated/f6c6509d18cbf340c687"
+  "path": "articles/anthropic/undated/f6c6509d18cbf340c687",
+  "classification_input_hash": "6d11bde73cc1ae2d1989f43ac47f5403c6342db52c3507e0b8ababec40b16de6"
 }

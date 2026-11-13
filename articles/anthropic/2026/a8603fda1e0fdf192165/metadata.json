@@ -23,25 +23,12 @@
   "content_hash": "8a22b39432a0457cec6c1daaf02eadff1d128ba0822df539c823312f40ed3892",
   "word_count": 706,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "powerpoint",
-      "presentation",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Claude can pass context across multiple Excel and PowerPoint files in one continuous conversation—reading cell values, writing formulas, merging data sets, editing slides"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-excel-powerpoint-updates",
   "last_checked_at": "2026-11-13T05:10:27+00:00",
   "last_error": null,
@@ -49,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:27+00:00",
   "content_updated_at": "2026-11-13T05:10:27+00:00",
-  "path": "articles/anthropic/2026/a8603fda1e0fdf192165"
+  "path": "articles/anthropic/2026/a8603fda1e0fdf192165",
+  "classification_input_hash": "1cbe6a4335178e4ceead358d54262603544cfbfbcc67d0eaa2748255ed30f21e"
 }

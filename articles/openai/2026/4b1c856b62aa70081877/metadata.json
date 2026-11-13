@@ -25,25 +25,13 @@
   "word_count": 2326,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "llm": "Raindrop is the monitoring platform behind the world’s most ambitious AI companies to catch when their agents go off the rails in production.",
+    "productivity": "Large codebase analysis and architecture planning"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/one-year-of-responses",
   "last_checked_at": "2026-11-13T05:19:41+00:00",
   "last_error": null,
@@ -53,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:06:49+00:00",
   "path": "articles/openai/2026/4b1c856b62aa70081877",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "76938d53bbb05987ffd676e120c3846fe9a39d6450c0623eb2fd86ea83ddbdef"
 }

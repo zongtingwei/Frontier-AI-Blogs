@@ -23,9 +23,13 @@
   "language": "en-US",
   "content_hash": "0960753936d688c6ce02f855e6eb704e48d16b7eb36a04e7b26708636a73aa26",
   "word_count": 766,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They now use ChatGPT to create marketing plans, social strategies, and client reports, along with tour schedules and equipment inventory reports"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/growing-atv-big-air-tour",
   "last_checked_at": "2026-11-13T05:19:23+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:06:30+00:00",
   "path": "articles/openai/undated/434207c710f1d9d0e583",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "53ef356729deecb9dac5448c733138b042374e3edf553a74315d1e0d2b96eae4"
 }

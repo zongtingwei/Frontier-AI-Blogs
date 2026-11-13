@@ -26,20 +26,12 @@
   "content_hash": "4faecfcf52e000916523b89271514c5955570690a9d0ce4f6535cc27f98a9abe",
   "word_count": 1330,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "a new document that specifies our approach to shaping desired model behavior and how we evaluate tradeoffs when conflicts arise"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-model-spec",
   "last_checked_at": "2026-11-13T05:12:02+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:02+00:00",
   "content_updated_at": "2026-11-13T05:12:02+00:00",
   "path": "articles/openai/2024/d1406200c99ecf17fe68",
-  "feed_published_at": "2024-05-08"
+  "feed_published_at": "2024-05-08",
+  "classification_input_hash": "ab74df465dd1542dbe0078050be7d6538c6a0ff6ebb145606bd34a8521572dab"
 }

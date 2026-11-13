@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "workflow"
-    ]
+    "llm": "We built the environment for LLMs from the beginning, considering them as stakeholders in our infrastructure",
+    "productivity": "Increased first-session success rates from 43% to 92% for non-technical users building workflows"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/codewords",
   "last_checked_at": "2026-11-13T05:05:23+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:23+00:00",
   "content_updated_at": "2026-11-13T05:05:23+00:00",
-  "path": "articles/anthropic/undated/2a87d4f115219a5c9a7e"
+  "path": "articles/anthropic/undated/2a87d4f115219a5c9a7e",
+  "classification_input_hash": "c58391ee5a6000b5f48c727be5115dbd1fb7552232cba906d8463d908f56cc87"
 }

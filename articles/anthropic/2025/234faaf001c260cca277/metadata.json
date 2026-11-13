@@ -28,18 +28,12 @@
   "content_hash": "ed58ed56702452f35974fc53aecdf15fbd338fa97aff366af53cf59eeab87bb4",
   "word_count": 848,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "some Claude models have been motivated to take misaligned actions when faced with the possibility of replacement with an updated version and not given any other means of recourse"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/deprecation-commitments",
   "last_checked_at": "2026-11-13T05:05:05+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:05+00:00",
   "content_updated_at": "2026-11-13T05:05:05+00:00",
-  "path": "articles/anthropic/2025/234faaf001c260cca277"
+  "path": "articles/anthropic/2025/234faaf001c260cca277",
+  "classification_input_hash": "13bdc715c39ff708d7fcec3aae4d789f7665032581a24c89bd8f8ac4a4dadfe4"
 }

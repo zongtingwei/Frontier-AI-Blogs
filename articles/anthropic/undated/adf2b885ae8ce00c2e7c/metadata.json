@@ -21,22 +21,12 @@
   "content_hash": "d005a46810d537b0648c49ff63c273441f775adfdb4d8b6cfae30cfcfcf7d2b0",
   "word_count": 1351,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Generated working prototypes in two hours instead of two weeks, with real code behind every screen"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pictet",
   "last_checked_at": "2026-11-13T05:10:40+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
   "content_updated_at": "2026-11-13T05:10:40+00:00",
-  "path": "articles/anthropic/undated/adf2b885ae8ce00c2e7c"
+  "path": "articles/anthropic/undated/adf2b885ae8ce00c2e7c",
+  "classification_input_hash": "4103215603b8359948d15d8ad21e5180a6978593184524c88b458f536c6d6d79"
 }

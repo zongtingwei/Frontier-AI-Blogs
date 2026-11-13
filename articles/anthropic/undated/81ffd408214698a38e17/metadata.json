@@ -22,22 +22,13 @@
   "word_count": 1173,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "the deepest reasoning goes to confirmed alerts, where the stakes are highest, while high-volume work like log analysis and summarization runs on lighter, faster tiers",
+    "productivity": "customers reclaim roughly 67% of analyst time, complete investigations up to 44 times faster"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vega",
   "last_checked_at": "2026-11-13T05:08:59+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:59+00:00",
   "content_updated_at": "2026-11-13T05:08:59+00:00",
-  "path": "articles/anthropic/undated/81ffd408214698a38e17"
+  "path": "articles/anthropic/undated/81ffd408214698a38e17",
+  "classification_input_hash": "8bb617aff01b3ee0bf56cb97b5a739263370254f6ce5506ea32771c6b7cd2246"
 }

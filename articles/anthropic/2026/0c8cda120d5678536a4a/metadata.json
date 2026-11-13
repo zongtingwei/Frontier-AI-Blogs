@@ -31,20 +31,12 @@
   "content_hash": "db8178a49606017490c5d51b20d9cf204a79953044e4b8c35ca2f777c3c9606c",
   "word_count": 3379,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "productivity": "With Claude Tag, anyone can draft the PR, technical or not. Surface an idea in a thread, get live feedback from product, engineering, and GTM in the same place"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
   "last_checked_at": "2026-11-13T05:04:12+00:00",
   "last_error": null,
@@ -52,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:12+00:00",
   "content_updated_at": "2026-11-13T05:04:12+00:00",
-  "path": "articles/anthropic/2026/0c8cda120d5678536a4a"
+  "path": "articles/anthropic/2026/0c8cda120d5678536a4a",
+  "classification_input_hash": "dccc76b8328021dbc3edbec83d07ef3a741876645166d9637a92b591370ae47d"
 }

@@ -21,25 +21,12 @@
   "content_hash": "d3171b8f6d470d018453ae07b1558260e592c413ca5a9bda44ab4f0874dd36e3",
   "word_count": 1190,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "Raised the average number of pull requests each engineer handles by 47% between January and September 2026"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/doctolib",
   "last_checked_at": "2026-11-13T05:08:57+00:00",
   "last_error": null,
@@ -47,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:57+00:00",
   "content_updated_at": "2026-11-13T05:08:57+00:00",
-  "path": "articles/anthropic/undated/80be7b11f160a2b0eb61"
+  "path": "articles/anthropic/undated/80be7b11f160a2b0eb61",
+  "classification_input_hash": "2faa9de0932e2e1b8ee10b476d55a2be032ca6d01121110bda846751dbb8903f"
 }

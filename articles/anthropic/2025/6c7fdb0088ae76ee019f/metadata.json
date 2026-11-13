@@ -26,19 +26,12 @@
   "content_hash": "7ef29aeebf66c1732ce362615b50ff4403066d1c7e5c43b5a1311d4d8c5c96b5",
   "word_count": 931,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "very low, but not fully negligible, risk of misaligned autonomous actions that substantially contribute to later catastrophic outcomes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/sabotage-risk-report",
   "last_checked_at": "2026-11-13T05:16:27+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:08:11+00:00",
   "path": "articles/anthropic/2025/6c7fdb0088ae76ee019f",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b435b49654f31fb139acc559cf1511b5783adaffc9aa6d20444b6422e416efb2"
 }

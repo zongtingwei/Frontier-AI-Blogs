@@ -27,19 +27,16 @@
   "content_hash": "d3ad24c5d9ee58187bcca4c14e9d3dd3df727edc5ed6509b2dff61eb5d2aebab",
   "word_count": 957,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "Blue J’s tax research solution is built using a Retrieval-Augmented Generation (RAG) system, combining GPT‑4.1 with a proprietary library of millions of curated documents",
+    "productivity": "saving 2.7 hours per user per week on research and client communication"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/blue-j",
   "last_checked_at": "2026-11-13T05:15:18+00:00",
   "last_error": null,
@@ -47,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:18+00:00",
   "content_updated_at": "2026-11-13T05:15:18+00:00",
-  "path": "articles/openai/2025/3202e55a3db84158e3fa"
+  "path": "articles/openai/2025/3202e55a3db84158e3fa",
+  "classification_input_hash": "20ca954ca539313df01fb76b8c55090c25f7c0ad2adbde5a7dc6e92ffcb29483"
 }

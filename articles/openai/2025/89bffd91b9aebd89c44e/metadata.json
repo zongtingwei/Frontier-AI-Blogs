@@ -28,18 +28,12 @@
   "content_hash": "efe4d2f7c1ae87bcdc7bc3b0b353340d6547d173e8048e7e2b218877427463b4",
   "word_count": 180,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "o3 Operator was fine-tuned with additional safety data for computer use, including safety datasets designed to teach the model our decision boundaries on confirmations and refusals."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
   "last_checked_at": "2026-11-13T05:09:19+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:09:19+00:00",
   "content_updated_at": "2026-11-13T05:09:19+00:00",
   "path": "articles/openai/2025/89bffd91b9aebd89c44e",
-  "feed_published_at": "2025-05-23"
+  "feed_published_at": "2025-05-23",
+  "classification_input_hash": "1bac2940d65d7b335fb26aa9d16275053b55a35a36a095ab5c0c8ef3e010990a"
 }

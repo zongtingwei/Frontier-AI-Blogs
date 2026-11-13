@@ -21,14 +21,12 @@
   "content_hash": "62503f96dfef8c6ba4bd2def68e55418748e6f26899c87d2747c1abd52e8b5ee",
   "word_count": 825,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Threat Analysis: Security analysts use Claude to analyze detailed technical reports about suspicious file behaviors, converting complex findings into clear, actionable summaries."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/stairwell",
   "last_checked_at": "2026-11-13T05:06:51+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:51+00:00",
   "content_updated_at": "2026-11-13T05:06:51+00:00",
-  "path": "articles/anthropic/undated/4bd7bf5416969c57110b"
+  "path": "articles/anthropic/undated/4bd7bf5416969c57110b",
+  "classification_input_hash": "aca6a381f3db6a91a11c4f61269c121191977f9a11e32884ceebe17ac81406d3"
 }

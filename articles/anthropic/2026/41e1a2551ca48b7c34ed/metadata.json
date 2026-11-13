@@ -27,7 +27,7 @@
   "word_count": 315,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/chris-liddell-appointed-anthropic-board",
   "last_checked_at": "2026-11-13T05:06:27+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:27+00:00",
   "content_updated_at": "2026-11-13T05:06:27+00:00",
-  "path": "articles/anthropic/2026/41e1a2551ca48b7c34ed"
+  "path": "articles/anthropic/2026/41e1a2551ca48b7c34ed",
+  "classification_input_hash": "e813fd07a95216644764dadcba199d694b1eeaa79a219fb6bc2539b1224d9aee"
 }

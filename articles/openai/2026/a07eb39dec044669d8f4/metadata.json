@@ -29,15 +29,20 @@
   "page_published_at": "2026-04-23",
   "content_hash": "d4909980e1f97e3a3bcb33739e524354f8bea590a5ac1f6223e2669c0253808e",
   "word_count": 222,
-  "tags": [],
+  "tags": [
+    "llm"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "llm": "We subjected the model to our full suite of predeployment safety evaluations and our Preparedness Framework, including targeted red-teaming"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-5-system-card",
   "last_checked_at": "2026-11-13T05:15:49+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:49+00:00",
-  "content_updated_at": "2026-11-13T05:15:49+00:00"
+  "content_updated_at": "2026-11-13T05:15:49+00:00",
+  "classification_input_hash": "9d7ee15054812b13e6beba197280c8ef7ced745e8cf446c850aa00b0b1f0b22b"
 }

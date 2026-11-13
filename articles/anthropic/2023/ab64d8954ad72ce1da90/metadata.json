@@ -23,18 +23,12 @@
   "content_hash": "0f639f07edcc3161d75eb4922c8920117baaad13114863c21224b202f26eae63",
   "word_count": 932,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Claude 2.1 was trained using large amounts of feedback on long document tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-2-1-prompting",
   "last_checked_at": "2026-11-13T05:10:35+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:35+00:00",
   "content_updated_at": "2026-11-13T05:10:35+00:00",
-  "path": "articles/anthropic/2023/ab64d8954ad72ce1da90"
+  "path": "articles/anthropic/2023/ab64d8954ad72ce1da90",
+  "classification_input_hash": "c941d79c182745a18a313abc86d4b7e49a1806a6f3ae6a62dbc648fc25f4c82c"
 }

@@ -26,23 +26,14 @@
   "content_hash": "e8c9525357de750c1133fc3124bc53b7591a3b2d35c970057ec40f376e9342e9",
   "word_count": 277,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "life sciences"
-    ]
+    "life-sciences": "accelerating drug discovery especially for some of the largest global disease burdens",
+    "productivity": "help researchers analyze complex scientific data, generate hypotheses, design experiments, and communicate findings"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/ai-for-science-program",
   "last_checked_at": "2026-11-13T05:10:52+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
   "content_updated_at": "2026-11-13T05:10:52+00:00",
-  "path": "articles/anthropic/2025/b36ba38b0f97a9f8abd3"
+  "path": "articles/anthropic/2025/b36ba38b0f97a9f8abd3",
+  "classification_input_hash": "314798ad4c538284d867af7e7ac18141ff966155bce3c5635a93d68b7ecd369a"
 }

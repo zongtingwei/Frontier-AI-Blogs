@@ -24,12 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "The value tab summarizes usage and cost data to help admins understand value of Claude Code at a glance, estimating productivity lift, cost per commit, and annual value."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
   "last_checked_at": "2026-11-13T05:12:10+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:10+00:00",
   "content_updated_at": "2026-11-13T05:12:10+00:00",
-  "path": "articles/anthropic/2026/d51a9a8e930fd26f849d"
+  "path": "articles/anthropic/2026/d51a9a8e930fd26f849d",
+  "classification_input_hash": "5a450715cb4ac9dd7e6cdaa95a1b4098adb04bd8da0cc8573cad4be6ea59d095"
 }

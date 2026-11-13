@@ -29,20 +29,12 @@
   "content_hash": "9dc27078b9dcec547449919dc853537f948974fa523075ed34a51fa674dd6863",
   "word_count": 546,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Opus 4.1 advances our state-of-the-art coding performance to 74.5% on SWE-bench Verified"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-1",
   "last_checked_at": "2026-11-13T05:08:02+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:02+00:00",
   "content_updated_at": "2026-11-13T05:08:02+00:00",
-  "path": "articles/anthropic/2025/68ffcf2c57450e50fe4e"
+  "path": "articles/anthropic/2025/68ffcf2c57450e50fe4e",
+  "classification_input_hash": "ca511e5427191a947cac7642384afe6dd2e55468284718643579262e702265f2"
 }

@@ -27,15 +27,12 @@
   "content_hash": "49f2f426c4d67795eea93c24752b05f514f66a9586d4aaa66f116eb096bb293b",
   "word_count": 955,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Our findings show our models offer only limited, incremental capabilities for malicious cybersecurity tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors",
   "last_checked_at": "2026-11-13T05:10:54+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:54+00:00",
   "content_updated_at": "2026-11-13T05:10:54+00:00",
   "path": "articles/openai/2024/b3d8a86c92be8a5824b0",
-  "feed_published_at": "2024-02-14"
+  "feed_published_at": "2024-02-14",
+  "classification_input_hash": "d582bd3d0715beae193fd6a70ff857f49a56fd5ed68afb7b5243b82fe178774a"
 }

@@ -30,15 +30,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "healthcare",
-      "medicine"
-    ]
+    "productivity": "Dr. Ali and Dr. Mirza fed Lifespan’s surgical consent form into GPT‑4, along with a short prompt: “While preserving content and meaning, convert this consent form to the average American reading level.”",
+    "life-sciences": "Lifespan began deploying the revised surgical consent forms, reduced from three pages to one page, across the Lifespan health system."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lifespan",
   "last_checked_at": "2026-11-13T05:13:18+00:00",
   "last_error": null,
@@ -47,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:13:18+00:00",
   "content_updated_at": "2026-11-13T05:13:18+00:00",
   "path": "articles/openai/2024/eef4ca315747d64481f4",
-  "feed_published_at": "2024-03-06"
+  "feed_published_at": "2024-03-06",
+  "classification_input_hash": "462f63cc55e85d1d2ed35745c93344778eae4647c3f9c5ab01c3b65c3bd557bd"
 }

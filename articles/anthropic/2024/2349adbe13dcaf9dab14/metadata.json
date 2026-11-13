@@ -28,20 +28,12 @@
   "content_hash": "bc216b7afb32c930a093ab29fa690f2d012823c769da4bc3560081508b98e4b5",
   "word_count": 2519,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "collaboration"
-    ]
+    "llm": "Fine-tuning involves taking an existing model and carefully adjusting it with additional, specific training data to enhance its performance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
   "last_checked_at": "2026-11-13T05:05:05+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:05+00:00",
   "content_updated_at": "2026-11-13T05:05:05+00:00",
-  "path": "articles/anthropic/2024/2349adbe13dcaf9dab14"
+  "path": "articles/anthropic/2024/2349adbe13dcaf9dab14",
+  "classification_input_hash": "f257285e9c4e94450b8827f1bf83f2c18f5e67ee7d0e0febc0666345374c76ca"
 }

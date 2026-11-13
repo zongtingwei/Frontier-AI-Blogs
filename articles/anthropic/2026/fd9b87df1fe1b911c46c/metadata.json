@@ -26,18 +26,12 @@
   "content_hash": "444c8fbfe51b0311688f7e7776d363298435a882368a5c6f90a83462d66d6e6a",
   "word_count": 1001,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Many of Project Glasswing’s partners now use the model to write patches, as well as for pre-release checks that prevent vulnerabilities from appearing in the first place."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/expanding-project-glasswing",
   "last_checked_at": "2026-11-13T05:13:46+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:46+00:00",
   "content_updated_at": "2026-11-13T05:13:46+00:00",
-  "path": "articles/anthropic/2026/fd9b87df1fe1b911c46c"
+  "path": "articles/anthropic/2026/fd9b87df1fe1b911c46c",
+  "classification_input_hash": "adc6ccbada83c9d586efaeb261da27b87f8fde6845c4104206312b6a83c5d59f"
 }

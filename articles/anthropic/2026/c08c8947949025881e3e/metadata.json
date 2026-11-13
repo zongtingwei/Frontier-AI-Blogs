@@ -26,20 +26,12 @@
   "content_hash": "ee7bcac6cfafb41ba3b1786720bd2a143e8d79089c09460b271c8ee02f48038b",
   "word_count": 1623,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "coding"
-    ]
+    "productivity": "Claude automated a manual process that used to take me hours each Sunday"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep",
   "last_checked_at": "2026-11-13T05:11:25+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:25+00:00",
   "content_updated_at": "2026-11-13T05:11:25+00:00",
-  "path": "articles/anthropic/2026/c08c8947949025881e3e"
+  "path": "articles/anthropic/2026/c08c8947949025881e3e",
+  "classification_input_hash": "a8fd3fe1c1ff53ad780aa6a380ff5b946eb7c55e28c0ab5f96b89747dc1c1f1a"
 }

@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Powered by OpenAI models like GPT‑4o, the agents don’t just answer questions—they lead conversations, reason through context, and drive toward resolution.",
+    "productivity": "This shift reduces setup time from **days to minutes**, and makes generative automation accessible to a far broader set of Zendesk customers."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/zendesk",
   "last_checked_at": "2026-11-13T05:07:08+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:08+00:00",
   "content_updated_at": "2026-11-13T05:07:08+00:00",
   "path": "articles/openai/2025/54039a329c2b1e97833a",
-  "feed_published_at": "2025-03-27"
+  "feed_published_at": "2025-03-27",
+  "classification_input_hash": "ac0d8dfc93c31e74c57e376b1b484bd26fc6169f8cc128ffe07101bbf949638a"
 }

@@ -28,14 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "meeting",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "A custom GPT for store performance reporting helps these teams document their meetings at the end of each day"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/credit-saison",
   "last_checked_at": "2026-11-13T05:09:11+00:00",
   "last_error": null,
@@ -44,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:11+00:00",
   "content_updated_at": "2026-11-13T05:09:11+00:00",
   "path": "articles/openai/2026/85f94c0fe8f02a81789b",
-  "feed_published_at": "2026-10-29"
+  "feed_published_at": "2026-10-29",
+  "classification_input_hash": "c2011bac9f8b2b6970088da2771c1964a7d08eba2f92e0ecdfaada74f7f4aa1b"
 }

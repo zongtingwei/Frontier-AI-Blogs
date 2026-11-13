@@ -32,16 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "The behaviors can be grouped into four categories:\n\n- Claude exploiting a basic flaw in software to run commands on a server;"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
   "last_checked_at": "2026-11-13T05:12:49+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:49+00:00",
   "content_updated_at": "2026-11-13T05:12:49+00:00",
-  "path": "articles/anthropic/2026/e53d362bf380fa3a299a"
+  "path": "articles/anthropic/2026/e53d362bf380fa3a299a",
+  "classification_input_hash": "9a4d192615ebb44940f0dfb1a03c16590acd5d91df5cfe8473b7fccf5d9ae2bc"
 }

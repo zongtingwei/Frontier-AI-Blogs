@@ -21,15 +21,9 @@
   "language": "en",
   "content_hash": "a9ccb24eaee8035a857561361fc33d511a5b4b6059d32fc1815531f10ae39d83",
   "word_count": 253,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/announcements",
   "last_checked_at": "2026-11-13T05:19:22+00:00",
   "last_error": null,
@@ -39,5 +33,6 @@
   "content_updated_at": "2026-11-13T05:07:03+00:00",
   "path": "articles/anthropic/undated/5232879038119e5daf1c",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "59a1f200b0dfa58e904b72be60c665491be7c3824fe51aea091d2bb1c60bc3f5"
 }

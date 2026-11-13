@@ -21,14 +21,12 @@
   "content_hash": "69f6019d53093d268b3de2d83d19953dc048e5f2439034a3bab08231a01281b1",
   "word_count": 589,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "This technique transfers knowledge from the \"teacher\" (Claude 3.5 Sonnet) to the \"student\" (Claude 3 Haiku), enabling customers to run sophisticated tasks like retrieval augmented generation (RAG) and data analysis at a fraction of the cost."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/trainium2-and-distillation",
   "last_checked_at": "2026-11-13T05:11:41+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:41+00:00",
   "content_updated_at": "2026-11-13T05:11:41+00:00",
-  "path": "articles/anthropic/2024/c7cc472341a455c49ea1"
+  "path": "articles/anthropic/2024/c7cc472341a455c49ea1",
+  "classification_input_hash": "85cd36ceeea4b2bb4093f195283381d635d6e501f89df8922dec30fead8899c5"
 }

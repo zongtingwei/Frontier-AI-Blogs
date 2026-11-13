@@ -26,23 +26,12 @@
   "content_hash": "a9cb15a3fe7afff38ecb6dad17d6204b9f8fce0a5f954bc2ce2d43064c6d2777",
   "word_count": 1101,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "excel",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Opus models consistently rank among leading models on key industry benchmarks such as GDPval-AA for knowledge work and Terminal-Bench 2.1 for agentic coding."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
-  "path": "articles/anthropic/2026/6418997d2f37f29f2c98"
+  "path": "articles/anthropic/2026/6418997d2f37f29f2c98",
+  "classification_input_hash": "ed36788e794bba3c7ba95701f179be6a302bc07bbf7a938aa1632b36222de5ae"
 }

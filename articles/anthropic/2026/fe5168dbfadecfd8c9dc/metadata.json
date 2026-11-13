@@ -30,14 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Rather than scanning for known patterns, Claude Code Security reads and reasons about your code the way a human security researcher would",
+    "productivity": "teams can review them, inspect the suggested patches, and approve fixes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-code-security",
   "last_checked_at": "2026-11-13T05:13:49+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:49+00:00",
   "content_updated_at": "2026-11-13T05:13:49+00:00",
-  "path": "articles/anthropic/2026/fe5168dbfadecfd8c9dc"
+  "path": "articles/anthropic/2026/fe5168dbfadecfd8c9dc",
+  "classification_input_hash": "958d662813aa325a47c975e87c1130cef30d8bfb401b64431b24cde7852d2084"
 }

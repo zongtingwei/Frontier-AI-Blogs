@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Codex is also [moving beyond coding(opens in a new window)](https://developers.openai.com/codex/use-cases?category=knowledge-work), with support for tasks like browser-based work, image generation, memory",
+    "productivity": "Companies are using Codex across the software development lifecycle. Virgin Atlantic is using it to increase test coverage and increase team velocity"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
   "last_checked_at": "2026-11-13T05:04:47+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:47+00:00",
   "content_updated_at": "2026-11-13T05:04:47+00:00",
   "path": "articles/openai/2026/1b257354b88be0768ec9",
-  "feed_published_at": "2026-04-21"
+  "feed_published_at": "2026-04-21",
+  "classification_input_hash": "ace5309fce7ab630bed267e71901e508baea7ab4871e0bb9eafea0888c6d92eb"
 }

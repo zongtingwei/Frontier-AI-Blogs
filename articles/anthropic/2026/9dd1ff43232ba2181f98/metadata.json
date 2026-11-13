@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "1e103c5bda1a1e7bead9b76b93ad314e1cdb567753c08efa95f68791311b13d7",
   "word_count": 464,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The gateway is a self-hosted control plane that gives you corporate SSO login, centrally enforced policy, role-based access, and per-user cost attribution for Claude Code."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/introducing-the-claude-apps-gateway",
   "last_checked_at": "2026-11-13T05:10:04+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:04+00:00",
   "content_updated_at": "2026-11-13T05:10:04+00:00",
-  "path": "articles/anthropic/2026/9dd1ff43232ba2181f98"
+  "path": "articles/anthropic/2026/9dd1ff43232ba2181f98",
+  "classification_input_hash": "3b7ea935bb6e5306db53f7946fde63ca63603a38ec0337f7ff29f1106b403216"
 }

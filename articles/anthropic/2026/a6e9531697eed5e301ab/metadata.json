@@ -28,28 +28,12 @@
   "content_hash": "2563cdf41f77b60aa3b2bfc0df1c7dc0fccb4a7ff4a8527bd7681f143f892156",
   "word_count": 2060,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "excel"
-    ],
-    "life-sciences": [
-      "protein",
-      "medicine",
-      "molecular"
-    ]
+    "llm": "we tested how Claude fared against the dedicated NMR software chemists rely on today. We measured three Claude models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/making-claude-a-chemist",
   "last_checked_at": "2026-11-13T05:10:23+00:00",
   "last_error": null,
@@ -57,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:23+00:00",
   "content_updated_at": "2026-11-13T05:10:23+00:00",
-  "path": "articles/anthropic/2026/a6e9531697eed5e301ab"
+  "path": "articles/anthropic/2026/a6e9531697eed5e301ab",
+  "classification_input_hash": "162e3224700f3959c1d393035d08deac0092f49089dd5164401365fa7bf1ea1e"
 }

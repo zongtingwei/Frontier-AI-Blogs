@@ -26,19 +26,12 @@
   "content_hash": "640d183c775d99dfbf32181aac51fe5f3c8d45476def5521da734fd5f64bce2e",
   "word_count": 405,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "enterprise"
-    ]
+    "llm": "open-source CLI and library for evaluating and red-teaming LLM applications"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-to-acquire-promptfoo",
   "last_checked_at": "2026-11-13T05:13:23+00:00",
   "last_error": null,
@@ -47,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:13:23+00:00",
   "content_updated_at": "2026-11-13T05:13:23+00:00",
   "path": "articles/openai/2026/f16a35767e05c152e163",
-  "feed_published_at": "2026-03-09"
+  "feed_published_at": "2026-03-09",
+  "classification_input_hash": "f0a2d3af1cff7aa925cf8a7d13bf8a4a336450d31e8db68ca621171ec8bf5a91"
 }

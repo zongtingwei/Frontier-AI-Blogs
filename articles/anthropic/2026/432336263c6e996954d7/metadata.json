@@ -21,19 +21,12 @@
   "content_hash": "e619cf653a07a3f5e1223f5542ce69d7857c986479813d1e0e61e943c7259447",
   "word_count": 557,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "The redesign brings more commonly-used tools into the app, so you can review, tweak, and ship Claude's work without bouncing to your editor"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-desktop-redesign",
   "last_checked_at": "2026-11-13T05:06:29+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:29+00:00",
   "content_updated_at": "2026-11-13T05:06:29+00:00",
-  "path": "articles/anthropic/2026/432336263c6e996954d7"
+  "path": "articles/anthropic/2026/432336263c6e996954d7",
+  "classification_input_hash": "fa35ac2298f7393771402d0f6aa22b1134dbc80aafee8160aead0ee367c7ab05"
 }

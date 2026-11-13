@@ -27,15 +27,12 @@
   "content_hash": "789c1affdac0440970c4adcad071c4f4965a82c2afcbc4912964e278eaf6e323",
   "word_count": 745,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "coding"
-    ]
+    "llm": "STORM-0817 asked our models for debugging and coding support in implementing Android malware and the corresponding command and control infrastructure."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
   "last_checked_at": "2026-11-13T05:04:06+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:04:06+00:00",
   "content_updated_at": "2026-11-13T05:04:06+00:00",
   "path": "articles/openai/2024/099a71668d91e44ce7ce",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "54c3bf90117c47a46568213cada49fb5e18b14de8b3b42b7fb4dcd6892ca1621"
 }

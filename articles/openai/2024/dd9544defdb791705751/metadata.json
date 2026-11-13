@@ -25,17 +25,14 @@
   "content_hash": "9dc9f693ce86ec0c64023a0ac9bf1c5894808fa75f201127f6ff53c9ea04b4a3",
   "word_count": 789,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "presentation",
-      "document",
-      "workflow",
-      "collaboration"
-    ]
+    "llm": "OpenAI’s GPT‑4 excels at incorporating multimodalities into a single workflow",
+    "productivity": "Magic Write is optimized to support every step of the writing process, including outlining, generating paragraphs, rewriting, paraphrasing, grammar checking, and summarizing."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/canva",
   "last_checked_at": "2026-11-13T05:12:29+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:29+00:00",
   "content_updated_at": "2026-11-13T05:12:29+00:00",
   "path": "articles/openai/2024/dd9544defdb791705751",
-  "feed_published_at": "2024-05-16"
+  "feed_published_at": "2024-05-16",
+  "classification_input_hash": "26c9c0429513f605ffc323ad47166704dd950d80d93ba3572fe4c7e672f822bb"
 }

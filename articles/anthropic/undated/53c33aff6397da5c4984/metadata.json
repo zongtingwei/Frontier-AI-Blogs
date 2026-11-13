@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
+    "productivity": "Claude authenticates financial documents, drastically reducing manual review time."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/inscribe",
   "last_checked_at": "2026-11-13T05:07:07+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:07+00:00",
   "content_updated_at": "2026-11-13T05:07:07+00:00",
-  "path": "articles/anthropic/undated/53c33aff6397da5c4984"
+  "path": "articles/anthropic/undated/53c33aff6397da5c4984",
+  "classification_input_hash": "e595c4185f618c2de45a56a4633c905198799a10b054563b7bce74a3805968a2"
 }

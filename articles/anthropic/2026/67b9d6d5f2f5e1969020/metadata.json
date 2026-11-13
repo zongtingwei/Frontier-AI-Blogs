@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "llm": "\"We tested Fable, and we love its capability for self-reflection and self-verification,\"",
+    "productivity": "Rakuten deployed agents across product, sales, marketing, and finance inside a week, plugged into Slack, Microsoft Teams, and the company's own task system."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
   "last_checked_at": "2026-11-13T05:08:00+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:00+00:00",
   "content_updated_at": "2026-11-13T05:08:00+00:00",
-  "path": "articles/anthropic/2026/67b9d6d5f2f5e1969020"
+  "path": "articles/anthropic/2026/67b9d6d5f2f5e1969020",
+  "classification_input_hash": "909bbbf1ad84ca635d8502c7ec9d2cb01dace1db4875edde9aec46ad49fa80b9"
 }

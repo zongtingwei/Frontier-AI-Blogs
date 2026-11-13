@@ -31,18 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Agents can operate independently for minutes or hours while orchestrating tool calls, interacting with environments, and iterating towards solutions.",
+    "productivity": "every department, including non-technical departments such as Legal and Recruiting, uses Codex as their primary AI tool for work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-agents-are-transforming-work",
   "last_checked_at": "2026-11-13T05:06:16+00:00",
   "last_error": null,
@@ -51,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:06:16+00:00",
   "content_updated_at": "2026-11-13T05:06:16+00:00",
   "path": "articles/openai/2026/3d99cf87d464b7af5461",
-  "feed_published_at": "2026-06-25"
+  "feed_published_at": "2026-06-25",
+  "classification_input_hash": "e2f12b82bd5e317dbbca3fa11cb2ff0610e373b8f6fcc87b81f42605d417308e"
 }

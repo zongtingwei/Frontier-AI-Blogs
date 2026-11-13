@@ -27,21 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "powerpoint",
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code.",
+    "productivity": "we’ve been [using it](https://www.anthropic.com/news/how-anthropic-teams-use-claude-code) for deep research, video creation, and note-taking"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
   "last_checked_at": "2026-11-13T05:13:24+00:00",
   "last_error": null,
@@ -49,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:24+00:00",
   "content_updated_at": "2026-11-13T05:13:24+00:00",
-  "path": "articles/anthropic/2025/f30d1324bc3796457e64"
+  "path": "articles/anthropic/2025/f30d1324bc3796457e64",
+  "classification_input_hash": "f041b4686b5be3beb573c69bdbd76723f2db5536b050c3f3cb32f457ca630939"
 }

@@ -31,21 +31,12 @@
   "content_hash": "c2a4cea99cd3c2ac42d9b4e348dcde835baa7b469892d820e6708b5eac02732b",
   "word_count": 1649,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "interpretability"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "we teach AI agents to create language by dropping them into a set of simple worlds, giving them the ability to communicate"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-communicate",
   "last_checked_at": "2026-11-13T05:13:46+00:00",
   "last_error": null,
@@ -54,5 +45,6 @@
   "first_archived_at": "2026-11-13T05:13:46+00:00",
   "content_updated_at": "2026-11-13T05:13:46+00:00",
   "path": "articles/openai/2017/fc3184f921017df741cd",
-  "feed_published_at": "2017-03-16"
+  "feed_published_at": "2017-03-16",
+  "classification_input_hash": "8530c5dd0d8776a59c06a370bef536d107722e9c375dd9c1cac0cf1fb8589d2c"
 }

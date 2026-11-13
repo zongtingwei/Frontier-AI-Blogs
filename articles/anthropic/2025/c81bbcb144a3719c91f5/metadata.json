@@ -32,21 +32,12 @@
   "content_hash": "93bc67b5d8ceb387f8d80134528be56a8d644c3c1ca2c4439071410893e602d3",
   "word_count": 2603,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "workflow"
-    ]
+    "llm": "Opus 4 improved from 49% to 74%, and Opus 4.5 improved from 79.5% to 88.1% with Tool Search Tool enabled."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/advanced-tool-use",
   "last_checked_at": "2026-11-13T05:11:42+00:00",
   "last_error": null,
@@ -54,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:42+00:00",
   "content_updated_at": "2026-11-13T05:11:42+00:00",
-  "path": "articles/anthropic/2025/c81bbcb144a3719c91f5"
+  "path": "articles/anthropic/2025/c81bbcb144a3719c91f5",
+  "classification_input_hash": "0e7043ed2bc29100b1627dab81839dbaf4c1d9700899bf10dcef3af935cc6325"
 }

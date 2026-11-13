@@ -25,16 +25,9 @@
   "language": "en-US",
   "content_hash": "9487aab050a9994f50e26957712155be110af9e426b713f0cfc0499153dabb08",
   "word_count": 535,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-stargate-norway",
   "last_checked_at": "2026-11-13T05:04:39+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:04:39+00:00",
   "content_updated_at": "2026-11-13T05:04:39+00:00",
   "path": "articles/openai/2025/17d5149b1fa30b30f6fc",
-  "feed_published_at": "2025-07-31"
+  "feed_published_at": "2025-07-31",
+  "classification_input_hash": "a7bd06487548c28f20778722bd23b37c41524a5f95bf9424b81f730b4a743e1d"
 }

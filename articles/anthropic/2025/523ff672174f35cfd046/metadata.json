@@ -30,14 +30,12 @@
   "content_hash": "8cff3976c0449c3c8b7f753e7a8758428afd6bd608649a73037a12ca0d1da70e",
   "word_count": 696,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
+    "llm": "Develop and publish safety frameworks, which describe how they manage, assess, and mitigate catastrophic risks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
   "last_checked_at": "2026-11-13T05:07:03+00:00",
   "last_error": null,
@@ -45,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:03+00:00",
   "content_updated_at": "2026-11-13T05:07:03+00:00",
-  "path": "articles/anthropic/2025/523ff672174f35cfd046"
+  "path": "articles/anthropic/2025/523ff672174f35cfd046",
+  "classification_input_hash": "acface00dcb64089976bd320eafd581d5c24a8ad5ce449232595891fbc53ccff"
 }

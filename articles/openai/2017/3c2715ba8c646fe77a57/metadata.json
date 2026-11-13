@@ -26,16 +26,9 @@
   "language": "en-US",
   "content_hash": "9004aab4595f6c2b623418863a7986a4e63ef9ee8407602e28253f2f3eb578c8",
   "word_count": 520,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-a-hierarchy",
   "last_checked_at": "2026-11-13T05:06:14+00:00",
   "last_error": null,
@@ -44,5 +37,6 @@
   "first_archived_at": "2026-11-13T05:06:14+00:00",
   "content_updated_at": "2026-11-13T05:06:14+00:00",
   "path": "articles/openai/2017/3c2715ba8c646fe77a57",
-  "feed_published_at": "2017-10-26"
+  "feed_published_at": "2017-10-26",
+  "classification_input_hash": "ba7e7e5ec951c3b05b748de642ce36647ed4ba42cf02d79f7048edf5c58ce30b"
 }

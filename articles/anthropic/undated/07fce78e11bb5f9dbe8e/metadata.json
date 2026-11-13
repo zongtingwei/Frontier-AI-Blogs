@@ -21,18 +21,12 @@
   "content_hash": "d3daa34aefd2755ec6d8b8df91463c8c9f0b6cfdbfc77067be61e96e25a2cdc4",
   "word_count": 1052,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet"
-    ]
+    "productivity": "client reports that took 10 hours of manual spreadsheet work now take 20 minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/supermetrics",
   "last_checked_at": "2026-11-13T05:03:59+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:59+00:00",
   "content_updated_at": "2026-11-13T05:03:59+00:00",
-  "path": "articles/anthropic/undated/07fce78e11bb5f9dbe8e"
+  "path": "articles/anthropic/undated/07fce78e11bb5f9dbe8e",
+  "classification_input_hash": "37b3c8a459287d9fb4ec51008d2e219d442777809d651a99d69f9d9fbb5a809c"
 }

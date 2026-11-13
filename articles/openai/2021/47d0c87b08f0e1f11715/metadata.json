@@ -27,12 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent"
-    ]
+    "llm": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evaluating-large-language-models-trained-on-code",
   "last_checked_at": "2026-11-13T05:06:39+00:00",
   "last_error": null,
@@ -41,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:06:39+00:00",
   "content_updated_at": "2026-11-13T05:06:39+00:00",
   "path": "articles/openai/2021/47d0c87b08f0e1f11715",
-  "feed_published_at": "2021-07-07"
+  "feed_published_at": "2021-07-07",
+  "classification_input_hash": "078e2182b470f46292657513693095047382d9e1d324400a89754555d9212bd3"
 }

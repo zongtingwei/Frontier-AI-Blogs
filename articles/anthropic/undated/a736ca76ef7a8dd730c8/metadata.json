@@ -22,20 +22,12 @@
   "content_hash": "dbe9052ecdb3938a0f52c2f124eb0379551188a432b954aea3e35fe3686c6358",
   "word_count": 554,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "Larger models represent different languages more similarly than smaller ones"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/september-update/index.html",
   "last_checked_at": "2026-11-13T05:10:24+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:10:24+00:00",
   "content_updated_at": "2026-11-13T05:10:24+00:00",
   "path": "articles/anthropic/undated/a736ca76ef7a8dd730c8",
-  "feed_updated_at": "2025-09-29T00:00:00+00:00"
+  "feed_updated_at": "2025-09-29T00:00:00+00:00",
+  "classification_input_hash": "1293a2f2dbac8cffcc7ca7602dad32dc0b96f01a296384ab6446f0a0c387bb75"
 }

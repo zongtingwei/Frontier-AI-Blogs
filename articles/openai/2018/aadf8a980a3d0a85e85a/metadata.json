@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "aba787464f81310c7da6b747160c618f34e2f9dd0acf136786a3c09cbd67d2b4",
   "word_count": 609,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2019",
   "last_checked_at": "2026-11-13T05:10:34+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:10:34+00:00",
   "content_updated_at": "2026-11-13T05:10:34+00:00",
   "path": "articles/openai/2018/aadf8a980a3d0a85e85a",
-  "feed_published_at": "2018-10-11"
+  "feed_published_at": "2018-10-11",
+  "classification_input_hash": "17f32ebd7113dff6426b907b27dc8e94da7ae3d9c37edcbd1496e18ded89f79c"
 }

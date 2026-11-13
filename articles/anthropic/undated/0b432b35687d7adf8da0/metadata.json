@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "document",
-      "meeting",
-      "coding"
-    ]
+    "llm": "We use Claude models in our production agentic pipelines and are very satisfied with the quality of work they deliver for our users.",
+    "productivity": "Saves advisors 5+ hours per week on routine tasks, allowing them to potentially double their client capacity"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/nevis",
   "last_checked_at": "2026-11-13T05:04:08+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:08+00:00",
   "content_updated_at": "2026-11-13T05:04:08+00:00",
-  "path": "articles/anthropic/undated/0b432b35687d7adf8da0"
+  "path": "articles/anthropic/undated/0b432b35687d7adf8da0",
+  "classification_input_hash": "5ac6c187236c3ec6a735effab8ab5f4262f18bdf59be75c2ea760f89862cf719"
 }

@@ -36,12 +36,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "benchmark"
-    ]
+    "llm": "Whisper architecture is a simple end-to-end approach, implemented as an encoder-decoder Transformer"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/whisper",
   "last_checked_at": "2026-11-13T05:05:25+00:00",
   "last_error": null,
@@ -50,5 +47,6 @@
   "first_archived_at": "2026-11-13T05:05:25+00:00",
   "content_updated_at": "2026-11-13T05:05:25+00:00",
   "path": "articles/openai/2022/2b132b9f05ef7a4e30d5",
-  "feed_published_at": "2022-09-21"
+  "feed_published_at": "2022-09-21",
+  "classification_input_hash": "fd666d211322727c051a7f5abc07e1cd2f3c55e53f290aeab3ecf12ab5c18b27"
 }

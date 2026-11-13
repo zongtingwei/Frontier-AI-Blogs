@@ -33,12 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ]
+    "llm": "One avenue for addressing these issues is mechanistic interpretability, attempting to reverse engineer the detailed computations performed by transformers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2021/framework/index.html",
   "last_checked_at": "2026-11-13T05:11:06+00:00",
   "last_error": null,
@@ -47,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:11:06+00:00",
   "content_updated_at": "2026-11-13T05:11:06+00:00",
   "path": "articles/anthropic/undated/b948d6282416b5867139",
-  "feed_updated_at": "2021-12-22T00:00:00+00:00"
+  "feed_updated_at": "2021-12-22T00:00:00+00:00",
+  "classification_input_hash": "f836d0f038b2a3a84e344910fd20d823bc1f2c3c61d03a25c4ff05bf43e5c1a9"
 }

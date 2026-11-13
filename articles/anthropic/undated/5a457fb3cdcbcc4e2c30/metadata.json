@@ -21,15 +21,14 @@
   "content_hash": "143b41eb4f8a3b5363fa9a57cd75dcd461a4e57e6ed47b9d23eeab5ef5140d97",
   "word_count": 799,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding",
-      "collaboration"
-    ]
+    "llm": "cubic chose Claude Sonnet 4 for two critical capabilities: its ability to work with development tools and its well-calibrated confidence assessment.",
+    "productivity": "Teams using the platform ship code 28% faster while maintaining high quality standards, with first reviews completing in minutes instead of hours."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cubic",
   "last_checked_at": "2026-11-13T05:07:28+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:28+00:00",
   "content_updated_at": "2026-11-13T05:07:28+00:00",
-  "path": "articles/anthropic/undated/5a457fb3cdcbcc4e2c30"
+  "path": "articles/anthropic/undated/5a457fb3cdcbcc4e2c30",
+  "classification_input_hash": "69a16e5631b35d0135a132525d1a458e75a809a383ac781aaa77daebe7ec1b0c"
 }

@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Opus 4.7 offers adaptive thinking. This makes thinking *optional* at each step and allows the model to decide when to use more thinking based on context",
+    "productivity": "treat Claude more like a capable engineer you’re delegating to than a pair programmer you’re guiding line by line"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code",
   "last_checked_at": "2026-11-13T05:07:06+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:06+00:00",
   "content_updated_at": "2026-11-13T05:07:06+00:00",
-  "path": "articles/anthropic/2026/535230fc8ed6869070a2"
+  "path": "articles/anthropic/2026/535230fc8ed6869070a2",
+  "classification_input_hash": "67e3ceebe30bbfe9aa418d3032fff7f6a5ec08948e2b1d814fb41e1600aebac6"
 }

@@ -24,22 +24,9 @@
   "language": "en-US",
   "content_hash": "d020b0853e1eb64401a7fafec825813f9ab509cb2180fb281805c6c01d3f06c3",
   "word_count": 441,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-go",
   "last_checked_at": "2026-11-13T05:08:53+00:00",
   "last_error": null,
@@ -48,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:53+00:00",
   "content_updated_at": "2026-11-13T05:08:53+00:00",
   "path": "articles/openai/2026/7e92cfb2dba983456718",
-  "feed_published_at": "2026-01-16"
+  "feed_published_at": "2026-01-16",
+  "classification_input_hash": "c2dd5d2751410673c99d7ce2ea43012e95ca9b1427023b4093508fd23d8c7cb4"
 }

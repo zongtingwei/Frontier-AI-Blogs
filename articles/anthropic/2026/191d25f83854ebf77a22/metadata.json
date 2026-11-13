@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ]
+    "llm": "Claude Opus 4.6 independently hypothesized that it was being evaluated, identified which benchmark it was running in, then located and decrypted the answer key"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
   "last_checked_at": "2026-11-13T05:04:42+00:00",
   "last_error": null,
@@ -45,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:42+00:00",
   "content_updated_at": "2026-11-13T05:04:42+00:00",
-  "path": "articles/anthropic/2026/191d25f83854ebf77a22"
+  "path": "articles/anthropic/2026/191d25f83854ebf77a22",
+  "classification_input_hash": "9318f6b0e0b4396babe9a97f70aea32887c36712f0b1a2d20505e2e3e0c29e9a"
 }

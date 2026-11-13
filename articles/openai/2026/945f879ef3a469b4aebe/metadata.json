@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "5a14c2f8de355c613d987dc97951a150c621cb866d059ad0fa2728dc0e594c2e",
   "word_count": 309,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dan-driscoll-joins-openai",
   "last_checked_at": "2026-11-13T05:09:44+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:09:44+00:00",
   "content_updated_at": "2026-11-13T05:09:44+00:00",
   "path": "articles/openai/2026/945f879ef3a469b4aebe",
-  "feed_published_at": "2026-11-02"
+  "feed_published_at": "2026-11-02",
+  "classification_input_hash": "84e0928c1794e94a408612d0907f18b29aea4b141f22be919d3b13afbc56ed45"
 }

@@ -27,21 +27,13 @@
   "word_count": 816,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "We built a very complex eval system with just me and one other engineer… Once we had a way to do those evals, especially in an automated fashion, we were able to quickly go from 60% accuracy to 90%",
+    "productivity": "We created an AI-powered inbound sales assistant designed not to replace reps, but to extend their reach"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-inbound-sales-assistant",
   "last_checked_at": "2026-11-13T05:11:50+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:11:50+00:00",
   "content_updated_at": "2026-11-13T05:11:50+00:00",
   "path": "articles/openai/2025/cb62459632ca32363a41",
-  "feed_published_at": "2025-09-29"
+  "feed_published_at": "2025-09-29",
+  "classification_input_hash": "43abbc7a3b52eab6a296a82657c704f2681fc0e86906e9a02d0dfc0b3759ea02"
 }

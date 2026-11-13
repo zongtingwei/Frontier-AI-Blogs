@@ -21,19 +21,12 @@
   "content_hash": "6dcd9d043709a20240e61a0ba5317bdcdfee02ed1f3090e699780f2f975c5cd0",
   "word_count": 785,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "With the classifier removed, Claude uses context across the channel to make one of four moves"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room",
   "last_checked_at": "2026-11-13T05:10:50+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:50+00:00",
   "content_updated_at": "2026-11-13T05:10:50+00:00",
-  "path": "articles/anthropic/2026/b1e3bd713400bfa884b5"
+  "path": "articles/anthropic/2026/b1e3bd713400bfa884b5",
+  "classification_input_hash": "6382d22fb57bd6eaa3c0eaa9f2a5389519a473fa58318d243f9879086cdc41dc"
 }

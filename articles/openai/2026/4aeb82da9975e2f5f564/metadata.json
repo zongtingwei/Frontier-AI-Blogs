@@ -25,14 +25,14 @@
   "content_hash": "ffb360632a440e4ff860f6404b99d4064ce47be5ef564f354a4050f1761d0d05",
   "word_count": 342,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ]
+    "llm": "One of the big pieces that Astra improves on is its ability to test and prove that its work actually functions the way you expect.",
+    "productivity": "Having Devin test its work and provide evidence of the results could help engineers evaluate changes with less manual examination of the code."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cognition-devin-testing-with-astra",
   "last_checked_at": "2026-11-13T05:06:50+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:50+00:00",
   "content_updated_at": "2026-11-13T05:06:50+00:00",
   "path": "articles/openai/2026/4aeb82da9975e2f5f564",
-  "feed_published_at": "2026-09-11"
+  "feed_published_at": "2026-09-11",
+  "classification_input_hash": "8424f2ff5c111331189cb310959f4852f6d8f5b873a9e38b59b9f69cfeae6127"
 }

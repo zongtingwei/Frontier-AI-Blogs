@@ -25,24 +25,19 @@
   "content_hash": "14e36c5e9888bdabe02306f46105ae9ce6f352e99603b13dbfe873c9a8596847",
   "word_count": 74,
   "tags": [
-    "llm",
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "lay your foundation with stakeholder alignment and governance, launch strategic pilots designed for quick, impactful wins, and scale what works"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-retail",
   "last_checked_at": "2026-11-13T05:15:09+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:09+00:00",
-  "content_updated_at": "2026-11-13T05:15:09+00:00"
+  "content_updated_at": "2026-11-13T05:15:09+00:00",
+  "classification_input_hash": "94ceef341fd90e7db230703dd6d15ec7bd780e1179dc552a2664536171f00221"
 }

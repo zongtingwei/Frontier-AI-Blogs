@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "c161fe0dfa198904c5956ce49c9133b5f9f48fd0027d8f63c5386bd4ca4f7b3f",
   "word_count": 785,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "interactive simulations that let candidates demonstrate their actual skills in realistic workplace scenarios"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/skillfully",
   "last_checked_at": "2026-11-13T05:13:43+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:43+00:00",
   "content_updated_at": "2026-11-13T05:13:43+00:00",
-  "path": "articles/anthropic/undated/fa989b44a926904c31d2"
+  "path": "articles/anthropic/undated/fa989b44a926904c31d2",
+  "classification_input_hash": "27f15fc8952aaeffdfea9d577c0cf8a39dea12ab2b471b34f9221aab5420c9b3"
 }

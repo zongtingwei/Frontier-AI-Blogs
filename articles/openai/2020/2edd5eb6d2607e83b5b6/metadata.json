@@ -25,18 +25,12 @@
   "content_hash": "22f757f1de314a82d59861a4cb2c5fcf106c4b646373c91ad35d5d7564592081",
   "word_count": 560,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "In May, we introduced GPT‑3—the most powerful language model to date—and soon afterward launched our first commercial product, an API to safely access artificial intelligence models using simple, natural-language prompts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/organizational-update",
   "last_checked_at": "2026-11-13T05:05:36+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:36+00:00",
   "content_updated_at": "2026-11-13T05:05:36+00:00",
   "path": "articles/openai/2020/2edd5eb6d2607e83b5b6",
-  "feed_published_at": "2020-12-29"
+  "feed_published_at": "2020-12-29",
+  "classification_input_hash": "fe3609d370129b18b0dc2cfbd5f68875dec89d7926ace8534c44e09e455af447"
 }

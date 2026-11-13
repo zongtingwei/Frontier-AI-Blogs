@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "The team evaluates new models against its own benchmark of known issues.",
+    "productivity": "By using Codex, Harjot says the company has been shipping roughly 20 times more software over the last 6 months without adding engineers."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/coderabbit-codex-daybreak",
   "last_checked_at": "2026-11-13T05:03:45+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:03:45+00:00",
   "content_updated_at": "2026-11-13T05:03:45+00:00",
   "path": "articles/openai/2026/02e9abf47eaf3fa01f98",
-  "feed_published_at": "2026-11-09"
+  "feed_published_at": "2026-11-09",
+  "classification_input_hash": "dd7a844a593ef89dff0ae9f09af727e5ab8a9acab3b3a264b763084beab3cc64"
 }

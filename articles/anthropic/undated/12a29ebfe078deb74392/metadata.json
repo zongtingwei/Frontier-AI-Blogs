@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Sonnet has abilities beyond other code models.",
+    "productivity": "Accelerated developer onboarding from weeks to 1-2 days"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/augment-code",
   "last_checked_at": "2026-11-13T05:04:27+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:27+00:00",
   "content_updated_at": "2026-11-13T05:04:27+00:00",
-  "path": "articles/anthropic/undated/12a29ebfe078deb74392"
+  "path": "articles/anthropic/undated/12a29ebfe078deb74392",
+  "classification_input_hash": "ecabccadb5d36b8bbcb99f1bd4e54a9b220c932a35f6b433290087393ae60460"
 }

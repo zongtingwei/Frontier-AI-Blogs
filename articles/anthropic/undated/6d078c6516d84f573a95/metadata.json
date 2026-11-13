@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Claude serves as the main orchestrator of multiple specialized agents that work together to transform user questions into insights and visualizations.",
+    "productivity": "Early testing of Claude Code with 30 to 50 developers is also showing promising results for engineering productivity."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/loreal",
   "last_checked_at": "2026-11-13T05:08:14+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
   "content_updated_at": "2026-11-13T05:08:14+00:00",
-  "path": "articles/anthropic/undated/6d078c6516d84f573a95"
+  "path": "articles/anthropic/undated/6d078c6516d84f573a95",
+  "classification_input_hash": "d7902e92b07c4dc131d3f4d51e913d62609c722ad0d1f30847c09af699b7ba2f"
 }

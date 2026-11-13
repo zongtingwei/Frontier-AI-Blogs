@@ -22,23 +22,13 @@
   "word_count": 615,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "document",
-      "workflow"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Computer use lets you build agents that operate software they can see. Given a screenshot, the agent clicks, types, and scrolls the way someone at the keyboard would.",
+    "productivity": "A skill is a folder of instructions, scripts, and templates that Claude loads only when a task calls for it."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/computer-use-skills-api-files-api",
   "last_checked_at": "2026-11-13T05:10:42+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:42+00:00",
   "content_updated_at": "2026-11-13T05:10:42+00:00",
-  "path": "articles/anthropic/2026/afb5a1baaaa7f765d3a2"
+  "path": "articles/anthropic/2026/afb5a1baaaa7f765d3a2",
+  "classification_input_hash": "3e62d048f69306a7b552d8272ffac37bbd40cd0873108e32abe5ebdb7943859e"
 }

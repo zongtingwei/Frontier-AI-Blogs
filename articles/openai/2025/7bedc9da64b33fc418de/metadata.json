@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "17eeb6c7d493e4d7b9e3f81b5df00a8e002fddd8c472aa7fb43c11ca099670aa",
   "word_count": 523,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "They were using our models to generate German-language content about the German 2025 election, and criticizing the US and NATO."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-helgoland-bite",
   "last_checked_at": "2026-11-13T05:08:46+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:46+00:00",
   "content_updated_at": "2026-11-13T05:08:46+00:00",
   "path": "articles/openai/2025/7bedc9da64b33fc418de",
-  "feed_published_at": "2025-06-01"
+  "feed_published_at": "2025-06-01",
+  "classification_input_hash": "faab0b9905a9eb1e73f7b10a0b6f8c0306ad246b269b75b3026f32913fa81c0d"
 }

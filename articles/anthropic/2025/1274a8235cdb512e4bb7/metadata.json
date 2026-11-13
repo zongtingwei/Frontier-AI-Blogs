@@ -34,22 +34,13 @@
   "word_count": 4463,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "productivity"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "we tested Claude's time estimation capabilities against a dataset of thousands of real-world software development tasks",
+    "productivity": "current-generation AI models could increase US labor productivity growth by 1.8% annually over the next decade"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/estimating-productivity-gains",
   "last_checked_at": "2026-11-13T05:04:25+00:00",
   "last_error": null,
@@ -57,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:25+00:00",
   "content_updated_at": "2026-11-13T05:04:25+00:00",
-  "path": "articles/anthropic/2025/1274a8235cdb512e4bb7"
+  "path": "articles/anthropic/2025/1274a8235cdb512e4bb7",
+  "classification_input_hash": "4101594570c1e51e13a8e4f3d3a816e524ad51e4fee3d8f593e90ceffa50c42e"
 }

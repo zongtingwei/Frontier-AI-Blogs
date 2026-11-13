@@ -29,28 +29,19 @@
   "content_hash": "151bb595a4f8cd50cd4b46ad1cc8a14b1c0379f86b97791d5aa4436013b126d9",
   "word_count": 1401,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow"
-    ]
+    "llm": "We designed and constructed a set of evaluation data and tasks to assess the tendency of pre-trained language models to generate hateful, sexual, or violent content."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-power-of-continuous-learning",
   "last_checked_at": "2026-11-13T05:15:56+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:56+00:00",
-  "content_updated_at": "2026-11-13T05:15:56+00:00"
+  "content_updated_at": "2026-11-13T05:15:56+00:00",
+  "classification_input_hash": "f4626d43b047055550beef8de87d890854451568e9cef79c114ddf7e1ad12cc0"
 }

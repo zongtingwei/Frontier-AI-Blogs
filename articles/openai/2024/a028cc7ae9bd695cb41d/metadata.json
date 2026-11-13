@@ -32,11 +32,12 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/start-using-chatgpt-instantly",
   "last_checked_at": "2026-11-13T05:15:48+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:48+00:00",
-  "content_updated_at": "2026-11-13T05:15:48+00:00"
+  "content_updated_at": "2026-11-13T05:15:48+00:00",
+  "classification_input_hash": "ed978262edad7ca840b65678ed0fd2ec8aa9d143659949bd8e9c56df45002a5d"
 }

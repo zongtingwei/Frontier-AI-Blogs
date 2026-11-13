@@ -25,19 +25,9 @@
   "language": "en",
   "content_hash": "bffd8b9ed7a3e5c61d81b64792c41c9a9dac169bcb56357101eef289d46ebfc7",
   "word_count": 323,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-anthropic-labs",
   "last_checked_at": "2026-11-13T05:08:13+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:13+00:00",
   "content_updated_at": "2026-11-13T05:08:13+00:00",
-  "path": "articles/anthropic/2026/6d0046ccd858de43c271"
+  "path": "articles/anthropic/2026/6d0046ccd858de43c271",
+  "classification_input_hash": "8a8f5569ccd0ddb8c904d4e6e55de75ecfd8b34e2e5f2c28e820093b90748a2c"
 }

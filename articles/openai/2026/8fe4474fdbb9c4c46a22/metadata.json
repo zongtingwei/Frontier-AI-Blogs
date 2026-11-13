@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "collaboration"
-    ]
+    "productivity": "this makes it easier to explore different versions of an ad through a single prompt"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
   "last_checked_at": "2026-11-13T05:09:32+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:32+00:00",
   "content_updated_at": "2026-11-13T05:09:32+00:00",
   "path": "articles/openai/2026/8fe4474fdbb9c4c46a22",
-  "feed_published_at": "2026-09-21"
+  "feed_published_at": "2026-09-21",
+  "classification_input_hash": "0e6ce5662f350b09155f169ee3b775601f3d82960a0f843f582e9c6b0f7032b5"
 }

@@ -21,14 +21,12 @@
   "content_hash": "7861f684da2a02f1c9e691b5130e181be271e4e1712fec6eb2b749d9dccfa04d",
   "word_count": 671,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "The team uses BEES for two use cases: identifying prospective fellowship candidates and reviewing fellowship applications."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/brian-impact-foundation",
   "last_checked_at": "2026-11-13T05:12:25+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:25+00:00",
   "content_updated_at": "2026-11-13T05:12:25+00:00",
-  "path": "articles/anthropic/undated/dd0124ade6a77a8485a2"
+  "path": "articles/anthropic/undated/dd0124ade6a77a8485a2",
+  "classification_input_hash": "336faee67e40b0b6d0ac9e20d13c1df85af7acf3a3872835a60f47091d6a4214"
 }

@@ -29,22 +29,13 @@
   "word_count": 1681,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "a new open benchmark for measuring how AI systems respond in realistic mental health conversations",
+    "life-sciences": "more than 80 licensed psychologists and psychiatrists across 22 countries, speaking 19 languages, and representing nearly 20 mental health subspecialties"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-mentalhealthbench",
   "last_checked_at": "2026-11-13T05:06:16+00:00",
   "last_error": null,
@@ -53,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:06:16+00:00",
   "content_updated_at": "2026-11-13T05:06:16+00:00",
   "path": "articles/openai/2026/3d7b9aab56c8f4fe22c0",
-  "feed_published_at": "2026-09-23"
+  "feed_published_at": "2026-09-23",
+  "classification_input_hash": "3257bafe89210a3e8c5d834342738a748821d254a9b508c85c326449be09748a"
 }

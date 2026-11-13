@@ -36,19 +36,12 @@
   "content_hash": "2bc54124bd40a1004c00b9788a4897d6c080916fd3b9b895c2102d6b44739827",
   "word_count": 925,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "each Thursday is Learning Day: a day where employees have the option to self-study technical skills that will make them better at their job"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-day",
   "last_checked_at": "2026-11-13T05:09:22+00:00",
   "last_error": null,
@@ -57,5 +50,6 @@
   "first_archived_at": "2026-11-13T05:09:22+00:00",
   "content_updated_at": "2026-11-13T05:09:22+00:00",
   "path": "articles/openai/2019/8ace9587a2b910d793ca",
-  "feed_published_at": "2019-08-01"
+  "feed_published_at": "2019-08-01",
+  "classification_input_hash": "1fdae7a21a5b407328b3293841d0c926c543e93f0c68cedf110fda55cf7db216"
 }

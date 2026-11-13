@@ -35,21 +35,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "we’re launching OpenAI models, including our best frontier model GPT‑5.5, on Amazon Bedrock",
+    "productivity": "teams are using it across the software development lifecycle—to write code, explain systems, refactor applications, generate tests, modernize legacy codebases"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-on-aws",
   "last_checked_at": "2026-11-13T05:17:39+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:39+00:00",
-  "content_updated_at": "2026-11-13T05:17:39+00:00"
+  "content_updated_at": "2026-11-13T05:17:39+00:00",
+  "classification_input_hash": "4f77c70c3aee411e6d87ec1f91a78cc727c49829200b6eabace2a332597b480c"
 }

@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "Cox matches the model to the task: Haiku for retrieval and summarization, Opus for the heaviest reasoning, and Sonnet in between.",
+    "productivity": "SAMI cut the work a seller spends preparing for a call from hours to minutes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cox-and-accenture",
   "last_checked_at": "2026-11-13T05:11:49+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:49+00:00",
   "content_updated_at": "2026-11-13T05:11:49+00:00",
-  "path": "articles/anthropic/undated/cb9ebfc64bfdeaeedd22"
+  "path": "articles/anthropic/undated/cb9ebfc64bfdeaeedd22",
+  "classification_input_hash": "c3f85b4049063caa7132b102b96abd88bee7e37baf7a00a925605f0f343c7bae"
 }

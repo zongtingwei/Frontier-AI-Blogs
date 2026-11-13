@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "90d273974d08b04f3e17deb98acd5831b137e8179d75941244601cc139339762",
   "word_count": 682,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This threat actor used multiple ChatGPT accounts primarily to prototype and troubleshoot technical components that enable post-exploitation and credential theft"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling",
   "last_checked_at": "2026-11-13T05:12:00+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:00+00:00",
   "content_updated_at": "2026-11-13T05:12:00+00:00",
   "path": "articles/openai/2025/d0e249a4d21b8ad707a0",
-  "feed_published_at": "2025-10-01"
+  "feed_published_at": "2025-10-01",
+  "classification_input_hash": "e441e81e4fdc96720baf33433c044662de9649529677d4e6416ca5c0e3ad47f9"
 }

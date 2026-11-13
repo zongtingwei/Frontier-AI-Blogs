@@ -25,16 +25,9 @@
   "language": "en-US",
   "content_hash": "e2419eccc437071dec5a1d64dd381ee16a881fe176c131f142e46232dabfda22",
   "word_count": 141,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-policy-representations-in-multiagent-systems",
   "last_checked_at": "2026-11-13T05:13:12+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:12+00:00",
   "content_updated_at": "2026-11-13T05:13:12+00:00",
   "path": "articles/openai/2018/ecdd1d648f31fafdaf50",
-  "feed_published_at": "2018-06-17"
+  "feed_published_at": "2018-06-17",
+  "classification_input_hash": "749b062a6471da951a99a9a349cf8ea4ced4e0dbc8c90296a86ac18e90a25978"
 }

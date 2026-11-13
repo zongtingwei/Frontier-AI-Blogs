@@ -32,15 +32,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "life-sciences": [
-      "biological data"
-    ]
+    "llm": "The team divided the analysis among thousands of AI agents powered by GPT‑Rosalind, an approach we call distributed biological reasoning.",
+    "life-sciences": "a potential connection between cholesterol regulation and neurodegeneration"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
   "last_checked_at": "2026-11-13T05:07:52+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:07:52+00:00",
   "content_updated_at": "2026-11-13T05:07:52+00:00",
   "path": "articles/openai/2026/64ddfb139fec8a1cb459",
-  "feed_published_at": "2026-10-21"
+  "feed_published_at": "2026-10-21",
+  "classification_input_hash": "09c3b1014276d9c6247dddf769c8eb1a3145bbc849c5892e949bb5594485a911"
 }

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "454ea4e6b863d03a55851339ef2deb00ed9878a3bfe54dd03b9173ce19f40ea7",
   "word_count": 556,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "provides simple explanations of tax calculations, helping users better understand how their tax result is calculated and feel assured their taxes were completed correctly"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/intuit",
   "last_checked_at": "2026-11-13T05:06:53+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:53+00:00",
   "content_updated_at": "2026-11-13T05:06:53+00:00",
-  "path": "articles/anthropic/undated/4d3274eacf23fc1fc422"
+  "path": "articles/anthropic/undated/4d3274eacf23fc1fc422",
+  "classification_input_hash": "59b33817eb3aef0dddd138f5fa7627f22950e5538756afde165acedcaefc54db"
 }

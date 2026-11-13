@@ -32,23 +32,12 @@
   "content_hash": "5572a427e4dde6891dbebdc46c9b1f4b90820f701d8d8c37ce14dfc55273f0f3",
   "word_count": 2728,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "CUA is trained to interact with graphical user interfaces (GUIs)—the buttons, menus, and text fields people see on a screen—just as humans do."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/computer-using-agent",
   "last_checked_at": "2026-11-13T05:08:32+00:00",
   "last_error": null,
@@ -57,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:08:32+00:00",
   "content_updated_at": "2026-11-13T05:08:32+00:00",
   "path": "articles/openai/2025/74eeb7c9fb20674fe6e2",
-  "feed_published_at": "2025-01-23"
+  "feed_published_at": "2025-01-23",
+  "classification_input_hash": "128e3ad8b5047481cecd98f7625dc0829009917a7ae543e11e240850f913c0e7"
 }

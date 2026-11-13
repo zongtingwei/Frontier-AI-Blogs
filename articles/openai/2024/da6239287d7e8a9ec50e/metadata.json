@@ -25,23 +25,14 @@
   "content_hash": "6f0c1517098223a30ce50335b19eaa79211645b15012d08e73404d798744189e",
   "word_count": 1081,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "productivity"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "The claims assistant has reduced the time it takes for the claims processing team to resolve escalations by 50%",
+    "life-sciences": "With OpenAI’s API, Oscar has cut the time spent documenting medical care conversations and reviewing lab test results by nearly 40%"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/oscar",
   "last_checked_at": "2026-11-13T05:12:21+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:12:21+00:00",
   "content_updated_at": "2026-11-13T05:12:21+00:00",
   "path": "articles/openai/2024/da6239287d7e8a9ec50e",
-  "feed_published_at": "2024-04-01"
+  "feed_published_at": "2024-04-01",
+  "classification_input_hash": "92b7f577a3a00ba2bc56c735ae0edeed8bbdc7b7911a278189c5531c6e60071f"
 }

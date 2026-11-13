@@ -25,19 +25,12 @@
   "content_hash": "ec4d9aec7a52a5acede1d125b7ffbededb1353d30f3694abda65bb478093abc5",
   "word_count": 2446,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "the per-dimension normalizers in the Adam optimizer are to blame for the effect"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/privileged-basis/index.html",
   "last_checked_at": "2026-11-13T05:04:13+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:13+00:00",
   "content_updated_at": "2026-11-13T05:04:13+00:00",
   "path": "articles/anthropic/undated/0cc1c74ba5092971335d",
-  "feed_updated_at": "2023-03-16T00:00:00+00:00"
+  "feed_updated_at": "2023-03-16T00:00:00+00:00",
+  "classification_input_hash": "90d8138658148833f23acfc9285517a472da4b8351ea1b4d804a7550380105aa"
 }

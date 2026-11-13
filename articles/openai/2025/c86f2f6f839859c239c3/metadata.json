@@ -24,20 +24,12 @@
   "content_hash": "337c2c82a0cf412d99bb6b0b5071dbab709b2966c5561daba339cf99cc2ba507",
   "word_count": 1307,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Responses preserves the model’s *reasoning state* across those turns. In Chat Completions, reasoning is dropped between calls"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/responses-api",
   "last_checked_at": "2026-11-13T05:19:47+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:11:42+00:00",
   "path": "articles/openai/2025/c86f2f6f839859c239c3",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dabd86b73e258f7a78263c1a7c503cd9e78c64c6c15365dbd36b1bbf9df13bea"
 }

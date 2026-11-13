@@ -21,21 +21,12 @@
   "content_hash": "91fa9721de04a11811697470b366635a187caf8b09c73f8df53332421151518a",
   "word_count": 960,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Automate tasks and orchestrate complex workflows at scale with AI"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/asana",
   "last_checked_at": "2026-11-13T05:10:06+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:06+00:00",
   "content_updated_at": "2026-11-13T05:10:06+00:00",
-  "path": "articles/anthropic/undated/9ec5f02684cecedc34ed"
+  "path": "articles/anthropic/undated/9ec5f02684cecedc34ed",
+  "classification_input_hash": "4294e8f717c027b3f6c848ffb0e0e6ae06337ec45ff0622b91da6b9d6b6409ff"
 }

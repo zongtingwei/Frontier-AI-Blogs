@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Codex Security Cloud had analyzed more than 30 million commits across more than 30,000 codebases.",
+    "productivity": "You can review a pull request before it merges, investigate a repository or an existing vulnerability backlog, and add recurring checks to CI."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/scaling-cyber-defenders-with-daybreak",
   "last_checked_at": "2026-11-13T05:19:37+00:00",
   "last_error": null,
@@ -48,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:05:05+00:00",
   "path": "articles/openai/2026/21d9f9e8fe5603f483fe",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "add259101a27155de773d03baaca77d1350aeae3380984609c2b7665dfec31d3"
 }

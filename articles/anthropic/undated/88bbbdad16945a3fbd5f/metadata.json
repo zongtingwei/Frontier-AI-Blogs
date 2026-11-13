@@ -21,20 +21,12 @@
   "content_hash": "3eedab32f6ce9e845ac9bc4c036a8a75567fb647612351ced730557d46c0b232",
   "word_count": 671,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Saw a 25-40% improvement in core business metrics compared to other AI models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/asapp",
   "last_checked_at": "2026-11-13T05:09:15+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:15+00:00",
   "content_updated_at": "2026-11-13T05:09:15+00:00",
-  "path": "articles/anthropic/undated/88bbbdad16945a3fbd5f"
+  "path": "articles/anthropic/undated/88bbbdad16945a3fbd5f",
+  "classification_input_hash": "04258e7f2965f460bea10b8057983c863a853e3aeed77ed705434a41e64ee02f"
 }

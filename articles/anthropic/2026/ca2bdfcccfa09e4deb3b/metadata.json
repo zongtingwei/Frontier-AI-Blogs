@@ -27,7 +27,7 @@
   "word_count": 534,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/statement-comments-secretary-war",
   "last_checked_at": "2026-11-13T05:11:45+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:45+00:00",
   "content_updated_at": "2026-11-13T05:11:45+00:00",
-  "path": "articles/anthropic/2026/ca2bdfcccfa09e4deb3b"
+  "path": "articles/anthropic/2026/ca2bdfcccfa09e4deb3b",
+  "classification_input_hash": "c77edcc5fb494e0ecbf2546721e3f66dec7d4e970835536f729c4795df603387"
 }

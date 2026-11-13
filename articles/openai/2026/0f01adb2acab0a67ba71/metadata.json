@@ -28,21 +28,12 @@
   "content_hash": "1e875bc4e35dc9bc612d41e2e0816c2a81fba8fc73b1f61d4e45c4172798228d",
   "word_count": 3310,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we monitor how agents reason, what actions they take, and how those actions affect their environment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
   "last_checked_at": "2026-11-13T05:04:18+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:04:18+00:00",
   "content_updated_at": "2026-11-13T05:04:18+00:00",
   "path": "articles/openai/2026/0f01adb2acab0a67ba71",
-  "feed_published_at": "2026-10-29"
+  "feed_published_at": "2026-10-29",
+  "classification_input_hash": "7d3b756a8d6195ba99730233350d9a023a57d6689d72e447657d53ad6c4a8118"
 }

@@ -31,27 +31,12 @@
   "content_hash": "e596bb3f807219327c92c4cf09ddfaea424823786fadb6fcaa173fc611bde7e4",
   "word_count": 5385,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "protein",
-      "molecular"
-    ]
+    "llm": "We use a combination of supervised learning on specialized data and reinforcement learning to achieve this goal."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/operator-system-card",
   "last_checked_at": "2026-11-13T05:05:11+00:00",
   "last_error": null,
@@ -60,5 +45,6 @@
   "first_archived_at": "2026-11-13T05:05:11+00:00",
   "content_updated_at": "2026-11-13T05:05:11+00:00",
   "path": "articles/openai/2025/24bc39ed487b311108ae",
-  "feed_published_at": "2025-01-23"
+  "feed_published_at": "2025-01-23",
+  "classification_input_hash": "b19a91e89cef94e264814d091f80ba4bdcebe9d54d0d6f2bbdcce2ffb87aaa48"
 }

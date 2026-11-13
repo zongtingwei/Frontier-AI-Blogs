@@ -21,20 +21,12 @@
   "content_hash": "9283188993eddbd83014c762002b59eff04c2e0c475fd2e1ad701d1aa55702bd",
   "word_count": 921,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "Claude powers autonomous customer service agents handling complex workflows like refunds and cancellations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/kodif",
   "last_checked_at": "2026-11-13T05:10:36+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
   "content_updated_at": "2026-11-13T05:10:36+00:00",
-  "path": "articles/anthropic/undated/ac8cb29bd799ee20b272"
+  "path": "articles/anthropic/undated/ac8cb29bd799ee20b272",
+  "classification_input_hash": "2f8aab5099ed9cf69e0f513c43ad5db4d27497e8439892892c07d283ff2b89b1"
 }

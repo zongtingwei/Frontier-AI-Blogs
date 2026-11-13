@@ -27,7 +27,7 @@
   "word_count": 132,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/confidential-draft-s1-sec",
   "last_checked_at": "2026-11-13T05:11:19+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:19+00:00",
   "content_updated_at": "2026-11-13T05:11:19+00:00",
-  "path": "articles/anthropic/2026/bd891e1aa686b089a315"
+  "path": "articles/anthropic/2026/bd891e1aa686b089a315",
+  "classification_input_hash": "316540195dc0bcb856319c7e7a11ea8d9311f457f89cf01cd6cb51b8c5c1e893"
 }

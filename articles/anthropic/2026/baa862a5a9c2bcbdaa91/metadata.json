@@ -32,14 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "higher effort is best for tasks with lots of hidden edge cases",
+    "productivity": "Try varying effort for Opus 5.5 and Fable 5.1 based on your task or even mid-conversation by using `/effort` in Claude Code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/spending-your-effort",
   "last_checked_at": "2026-11-13T05:11:09+00:00",
   "last_error": null,
@@ -47,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:09+00:00",
   "content_updated_at": "2026-11-13T05:11:09+00:00",
-  "path": "articles/anthropic/2026/baa862a5a9c2bcbdaa91"
+  "path": "articles/anthropic/2026/baa862a5a9c2bcbdaa91",
+  "classification_input_hash": "e687e00b66bbd2972e60f9d57a7ee094476dc7b341aa2ad676ca4ee108286d84"
 }

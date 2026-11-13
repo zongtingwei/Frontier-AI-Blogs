@@ -33,16 +33,9 @@
   "language": "en-US",
   "content_hash": "3b1e05f23e6838a2b9f6ceab6c7e2fc673b9b750618d02749134373b37a1edfb",
   "word_count": 1093,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/team-update-january",
   "last_checked_at": "2026-11-13T05:12:03+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:12:03+00:00",
   "content_updated_at": "2026-11-13T05:12:03+00:00",
   "path": "articles/openai/2017/d1fd9349454fb4c0e577",
-  "feed_published_at": "2017-01-30"
+  "feed_published_at": "2017-01-30",
+  "classification_input_hash": "2399b8e24bfb1b08fe00b03568154e776ca17118d266087a67f4b59a5bc9c664"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-13T11:27:09+00:00",
+  "updated_at": "2026-11-13T11:46:48+00:00",
   "catalog_total": 2711,
   "originals_available": 2709,
   "current_summaries": 2709,
@@ -18,16 +18,16 @@
   },
   "topics": {
     "life-sciences": {
-      "total": 337,
-      "summarized": 337
+      "total": 137,
+      "summarized": 137
     },
     "llm": {
-      "total": 1828,
-      "summarized": 1828
+      "total": 1609,
+      "summarized": 1609
     },
     "productivity": {
-      "total": 1798,
-      "summarized": 1798
+      "total": 1308,
+      "summarized": 1308
     }
   }
 }

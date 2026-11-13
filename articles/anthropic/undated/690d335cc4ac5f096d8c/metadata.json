@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "The team created eight internal mock sites replicating real-world challenges—simple single-page forms, multi-step workflows, blocking interfaces like cookie consent and pop-ups",
+    "productivity": "The permit email processing agent—their highest-volume deployment—processed approximately 19,000 emails in its first month of production"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/freedom-forever",
   "last_checked_at": "2026-11-13T05:08:03+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:03+00:00",
   "content_updated_at": "2026-11-13T05:08:03+00:00",
-  "path": "articles/anthropic/undated/690d335cc4ac5f096d8c"
+  "path": "articles/anthropic/undated/690d335cc4ac5f096d8c",
+  "classification_input_hash": "c4bc7f4c2bcc7e7b2301e8aeefbbb5eb6f45c56f4c35fee548ce60c5b0b2659c"
 }

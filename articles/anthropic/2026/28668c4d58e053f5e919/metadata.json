@@ -23,22 +23,12 @@
   "content_hash": "0b55cfbf6ecabe034063d85068fb4a470547279e8fc896ad1b32c4b8cc252b1f",
   "word_count": 337,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "How Anthropic's finance, legal, sales, and product teams use Cowork in production"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
   "last_checked_at": "2026-11-13T05:05:19+00:00",
   "last_error": null,
@@ -46,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:19+00:00",
   "content_updated_at": "2026-11-13T05:05:19+00:00",
-  "path": "articles/anthropic/2026/28668c4d58e053f5e919"
+  "path": "articles/anthropic/2026/28668c4d58e053f5e919",
+  "classification_input_hash": "81c1729f1b5a98be6ef98a049c9f7acb5beebbdf90d58e2bc7fe39e991f7493e"
 }

@@ -22,7 +22,7 @@
   "word_count": 195,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-team-updates",
   "last_checked_at": "2026-11-13T05:05:55+00:00",
   "last_error": null,
@@ -30,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:55+00:00",
   "content_updated_at": "2026-11-13T05:05:55+00:00",
-  "path": "articles/anthropic/2026/35332a562bf33ab17a68"
+  "path": "articles/anthropic/2026/35332a562bf33ab17a68",
+  "classification_input_hash": "66c28649a76facc00fdc769aedcbb5dd93f67cb750d477f11656c90c6f42d5e4"
 }

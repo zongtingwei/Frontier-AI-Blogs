@@ -25,18 +25,12 @@
   "content_hash": "bb9fd940059589256e754a302fd50a40cd891dc9d1d384c3fa145326adb94066",
   "word_count": 1538,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Tools like Talent Scout and Smart Sourcing are designed to take on that repetitive work so recruiters can focus on what really matters"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/indeed-maggie-hulce",
   "last_checked_at": "2026-11-13T05:13:10+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:10+00:00",
   "content_updated_at": "2026-11-13T05:13:10+00:00",
   "path": "articles/openai/2026/ec18d5affaa654696a29",
-  "feed_published_at": "2026-01-26"
+  "feed_published_at": "2026-01-26",
+  "classification_input_hash": "546aff33dc8866c9539c6b35379839041b6a610ee2100922a3ac8fa029936e2a"
 }

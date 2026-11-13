@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "4d602b265c4ca1bf7582751bb310a8a6259e1a641771b1cc4091ca4ffa21c066",
   "word_count": 209,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/welcome-pieter-and-shivon",
   "last_checked_at": "2026-11-13T05:08:56+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:08:56+00:00",
   "content_updated_at": "2026-11-13T05:08:56+00:00",
   "path": "articles/openai/2016/7fbac0ca54c8ddd15c43",
-  "feed_published_at": "2016-04-26"
+  "feed_published_at": "2016-04-26",
+  "classification_input_hash": "8854e8538dc0046b66cc73eba2b171f9534ecfaa5477b9c634459b4a25c8fb68"
 }

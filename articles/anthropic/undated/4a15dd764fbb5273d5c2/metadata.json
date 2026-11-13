@@ -21,16 +21,12 @@
   "content_hash": "b6bb39612d0b562e6cb9e820244f95f53e55ee33dcad6c8810e88dd7dabcfa81",
   "word_count": 721,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "powerpoint",
-      "presentation",
-      "document"
-    ]
+    "llm": "In our evaluations, Claude 3 Haiku exceeded our previous LLM on output quality, in spite of being significantly more cost-effective for our business."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gamma",
   "last_checked_at": "2026-11-13T05:06:46+00:00",
   "last_error": null,
@@ -38,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:46+00:00",
   "content_updated_at": "2026-11-13T05:06:46+00:00",
-  "path": "articles/anthropic/undated/4a15dd764fbb5273d5c2"
+  "path": "articles/anthropic/undated/4a15dd764fbb5273d5c2",
+  "classification_input_hash": "6c95bd7ca655dd73407839f645d6f65bd48488047648c6b358b8dde55c6d3b75"
 }

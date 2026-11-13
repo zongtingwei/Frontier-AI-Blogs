@@ -21,14 +21,12 @@
   "content_hash": "949527363168b22a2bac0488ae1038318795685296f24fcde7615eba20b48f33",
   "word_count": 992,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Helps teachers in 90% of US elementary schools save hours each week on instructional content, behavior management, and administrative work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/classdojo",
   "last_checked_at": "2026-11-13T05:06:14+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:14+00:00",
   "content_updated_at": "2026-11-13T05:06:14+00:00",
-  "path": "articles/anthropic/undated/3d4515878afaad4e0d27"
+  "path": "articles/anthropic/undated/3d4515878afaad4e0d27",
+  "classification_input_hash": "89bd4287dc8504ffcd626e9fda9a0b129810d519b5fd3048a7936970c286cf52"
 }

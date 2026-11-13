@@ -28,12 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ]
+    "productivity": "capable of managing a range of tasks from multilingual customer service to managing refunds and returns"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/klarna",
   "last_checked_at": "2026-11-13T05:08:21+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:21+00:00",
   "content_updated_at": "2026-11-13T05:08:21+00:00",
   "path": "articles/openai/2024/7039dde8336dd49d445e",
-  "feed_published_at": "2024-04-05"
+  "feed_published_at": "2024-04-05",
+  "classification_input_hash": "718adf653ecf247d03ecb3f70d33e24374347451cb4b77fac704265149c22420"
 }

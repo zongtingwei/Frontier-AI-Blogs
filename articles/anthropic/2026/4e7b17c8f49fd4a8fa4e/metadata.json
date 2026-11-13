@@ -23,27 +23,12 @@
   "content_hash": "a346f414cce1c0085aab64dd0276bb266e650c9259c5b460ab867279714becd5",
   "word_count": 2588,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "excel",
-      "powerpoint",
-      "document",
-      "enterprise",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "handle drafting, redlining, and clause-by-clause comparisons against those playbooks, tracking every change and explaining the reasoning behind it"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-the-legal-industry",
   "last_checked_at": "2026-11-13T05:06:57+00:00",
   "last_error": null,
@@ -51,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:57+00:00",
   "content_updated_at": "2026-11-13T05:06:57+00:00",
-  "path": "articles/anthropic/2026/4e7b17c8f49fd4a8fa4e"
+  "path": "articles/anthropic/2026/4e7b17c8f49fd4a8fa4e",
+  "classification_input_hash": "a38ffb5506aa94b9aca592a2f588988e948eef3117d427a9f7ba9366320e762e"
 }

@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Agentic coding tools differ from basic code completion by understanding broader context and handling multi-step tasks.",
+    "productivity": "CLAUDE.md files document repository conventions, environment setup, and project-specific behaviors. Their value grows when shared systematically across teams."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/scaling-agentic-coding",
   "last_checked_at": "2026-11-13T05:11:58+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:58+00:00",
   "content_updated_at": "2026-11-13T05:11:58+00:00",
-  "path": "articles/anthropic/2025/cfe4cf95654e786891c6"
+  "path": "articles/anthropic/2025/cfe4cf95654e786891c6",
+  "classification_input_hash": "7d8ff0d57ee317ac42a5563577a346591dcae51950a88fa06e373a9faf5a2d12"
 }

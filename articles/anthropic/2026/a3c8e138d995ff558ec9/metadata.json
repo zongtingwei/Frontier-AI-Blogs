@@ -27,24 +27,13 @@
   "word_count": 1241,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "life sciences",
-      "clinical"
-    ]
+    "llm": "we designed the new LSVP safeguards around the concept of shared responsibility by monitoring usage against the *intended use-case* for the model access",
+    "life-sciences": "enable life science professionals to use our models across a wide range of tasks that are currently blocked in our generally available Fable models, like drug discovery, research biology, clinical development, and manufacturing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/life-sciences-verification-program",
   "last_checked_at": "2026-11-13T05:10:19+00:00",
   "last_error": null,
@@ -52,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:19+00:00",
   "content_updated_at": "2026-11-13T05:10:19+00:00",
-  "path": "articles/anthropic/2026/a3c8e138d995ff558ec9"
+  "path": "articles/anthropic/2026/a3c8e138d995ff558ec9",
+  "classification_input_hash": "814d7bbf74aea4941149f1674be3c752f985a64393231138f414445835efe955"
 }

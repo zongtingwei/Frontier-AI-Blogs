@@ -34,16 +34,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "alignment",
-      "context",
-      "multimodal"
-    ]
+    "llm": "it uses multiple, sequential reasoning steps before producing its final output, adding more computational resources as it goes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/visible-extended-thinking",
   "last_checked_at": "2026-11-13T05:08:59+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:59+00:00",
   "content_updated_at": "2026-11-13T05:08:59+00:00",
-  "path": "articles/anthropic/2025/8243dc3d3ead4c1cf3e3"
+  "path": "articles/anthropic/2025/8243dc3d3ead4c1cf3e3",
+  "classification_input_hash": "bcef18ae33cf92511200657453ac76bcaa0c516340b5c944f236040ac2e15cd4"
 }

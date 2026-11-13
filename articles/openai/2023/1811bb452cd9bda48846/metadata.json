@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "a7c067c20c1c6929355ed117bf8ac08579ee33780750421d280f8e927a38cc9d",
   "word_count": 1004,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The bug was discovered in the Redis client open-source library, redis-py. As soon as we identified the bug, we reached out to the Redis maintainers with a patch to resolve the issue."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/march-20-chatgpt-outage",
   "last_checked_at": "2026-11-13T05:04:40+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:40+00:00",
   "content_updated_at": "2026-11-13T05:04:40+00:00",
   "path": "articles/openai/2023/1811bb452cd9bda48846",
-  "feed_published_at": "2023-03-24"
+  "feed_published_at": "2023-03-24",
+  "classification_input_hash": "1549c5d78d3560dc489d402458b185b7fcc44494299d344bc893afd651c3ca4f"
 }

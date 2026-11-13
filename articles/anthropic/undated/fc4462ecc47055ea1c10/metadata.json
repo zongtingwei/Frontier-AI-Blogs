@@ -21,20 +21,12 @@
   "content_hash": "b7edb12e545134c9c60a46cc5c69235b6ece637e5ee4dc8e40688864c216d2eb",
   "word_count": 1423,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "meeting"
-    ]
+    "productivity": "the agent prepares them all in what Qonto calls a bulk transfer, ready for one final review before everything sends."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/qonto",
   "last_checked_at": "2026-11-13T05:13:45+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:45+00:00",
   "content_updated_at": "2026-11-13T05:13:45+00:00",
-  "path": "articles/anthropic/undated/fc4462ecc47055ea1c10"
+  "path": "articles/anthropic/undated/fc4462ecc47055ea1c10",
+  "classification_input_hash": "2905fb0a59d9aea65446e602726a2f0f5465e0983931155fab61143bffb67bea"
 }

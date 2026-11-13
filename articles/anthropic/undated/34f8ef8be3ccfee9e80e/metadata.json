@@ -23,15 +23,9 @@
   "language": "en",
   "content_hash": "3aed377329c1c950ff94feb2b9da4d0fdbbeb84c2ad36ccf015bc4889b0e76b6",
   "word_count": 1095,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "drug discovery"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/policy-on-the-ai-exponential",
   "last_checked_at": "2026-11-13T05:19:18+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "content_updated_at": "2026-11-13T05:05:53+00:00",
   "path": "articles/anthropic/undated/34f8ef8be3ccfee9e80e",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "17be4967fb5cab7c1a3ebaafcd5fb4860867b1ec1dff197978c7bb27b354e4e2"
 }

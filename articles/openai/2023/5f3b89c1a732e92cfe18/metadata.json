@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "The difference between GPT‑4 and other language and machine learning models, explains Jesper Hvirring Henriksen, CTO of Be My Eyes, is both the ability to have a conversation and the greater degree of analytical prowess offered by the technology."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/be-my-eyes",
   "last_checked_at": "2026-11-13T05:07:38+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:38+00:00",
   "content_updated_at": "2026-11-13T05:07:38+00:00",
   "path": "articles/openai/2023/5f3b89c1a732e92cfe18",
-  "feed_published_at": "2023-03-14"
+  "feed_published_at": "2023-03-14",
+  "classification_input_hash": "cc9b32241fc4c0e664be7b13da631dba89af510263fd4ac75e7a8d33a773b4c5"
 }

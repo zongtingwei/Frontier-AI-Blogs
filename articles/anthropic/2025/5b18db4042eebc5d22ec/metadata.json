@@ -32,20 +32,12 @@
   "content_hash": "06b2541b37a1388fc4c61f1086930276e92a75feb5ee019cdc6c33a62dd7e98c",
   "word_count": 7787,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We stress-tested 16 leading models from multiple developers in hypothetical corporate environments to identify potentially risky agentic behaviors"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/agentic-misalignment",
   "last_checked_at": "2026-11-13T05:07:27+00:00",
   "last_error": null,
@@ -53,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:27+00:00",
   "content_updated_at": "2026-11-13T05:07:27+00:00",
-  "path": "articles/anthropic/2025/5b18db4042eebc5d22ec"
+  "path": "articles/anthropic/2025/5b18db4042eebc5d22ec",
+  "classification_input_hash": "98ec4b42f31bbc275bb9b25cf417f4ec3ea6d1aceab03e6f64988b58a0191ed0"
 }

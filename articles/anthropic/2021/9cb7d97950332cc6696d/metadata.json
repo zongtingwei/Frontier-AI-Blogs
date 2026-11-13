@@ -35,16 +35,14 @@
   "extractor_version": 2,
   "content_quality": "reference_page",
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "A Mathematical Framework for Transformer Circuits"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
   "last_checked_at": "2026-11-13T05:15:44+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:44+00:00",
-  "content_updated_at": "2026-11-13T05:15:44+00:00"
+  "content_updated_at": "2026-11-13T05:15:44+00:00",
+  "classification_input_hash": "6ebc1461499a28652627755c68bc4fd0f09a9c88338ff58999292cf767fdf8ec"
 }

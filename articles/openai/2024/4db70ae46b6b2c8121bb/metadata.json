@@ -29,16 +29,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "context",
-      "multimodal"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "GPT‑4 was at least 10% more accurate than state-of-the-art ML models on a blended precision/recall metric",
+    "life-sciences": "Clinical trials are how we discover new cures, and they can be a life-saving form of treatment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paradigm",
   "last_checked_at": "2026-11-13T05:06:55+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:55+00:00",
   "content_updated_at": "2026-11-13T05:06:55+00:00",
   "path": "articles/openai/2024/4db70ae46b6b2c8121bb",
-  "feed_published_at": "2024-03-06"
+  "feed_published_at": "2024-03-06",
+  "classification_input_hash": "2dc6ccb8e623d1287773b827f504dcd8dede6d8e3e8d2a79f9665c64a52d42de"
 }

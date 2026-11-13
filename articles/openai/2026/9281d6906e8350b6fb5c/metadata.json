@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Legora evaluated GPT‑6 Astra with the Legora Benchmark for Agentic Reasoning (BAR), which measures performance on end-to-end legal tasks drawn from real-world use cases.",
+    "productivity": "Using GPT‑6 Astra, Legora’s Agent completed the tie-out across 41 documents in a single run."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/legora-financial-statement-review-with-astra",
   "last_checked_at": "2026-11-13T05:09:38+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:38+00:00",
   "content_updated_at": "2026-11-13T05:09:38+00:00",
   "path": "articles/openai/2026/9281d6906e8350b6fb5c",
-  "feed_published_at": "2026-09-03"
+  "feed_published_at": "2026-09-03",
+  "classification_input_hash": "d92549df6ed6b9c612ad8a1e15b1b003160b3dd68eca8dc23969a3c1b016cb68"
 }

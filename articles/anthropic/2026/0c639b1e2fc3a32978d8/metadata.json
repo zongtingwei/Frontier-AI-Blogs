@@ -35,13 +35,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "alignment",
-      "context"
-    ]
+    "llm": "We study the conditions needed for a backdoor to be installed in a constitutional classifier, via poisoning of the fine-tuning dataset, without the classifier losing robustness."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/backdooring-classifiers",
   "last_checked_at": "2026-11-13T05:16:19+00:00",
   "last_error": null,
@@ -51,5 +47,6 @@
   "content_updated_at": "2026-11-13T05:04:12+00:00",
   "path": "articles/anthropic/2026/0c639b1e2fc3a32978d8",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4c07fa57ef0f35003b89242e43c3cc5b386adc131eb3fabda60ecd083ea273ba"
 }

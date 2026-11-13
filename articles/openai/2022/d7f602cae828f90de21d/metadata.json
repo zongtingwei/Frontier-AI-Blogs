@@ -25,22 +25,12 @@
   "content_hash": "0c66ca571a0f9f4bf16bfe1520cdb953d072fd437188daf9b2a60fbdcb30c6c6",
   "word_count": 1763,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "agent",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "RL from human feedback is our main technique for aligning our deployed language models today. We train a class of models called InstructGPT"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-approach-to-alignment-research",
   "last_checked_at": "2026-11-13T05:12:16+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:16+00:00",
   "content_updated_at": "2026-11-13T05:12:16+00:00",
   "path": "articles/openai/2022/d7f602cae828f90de21d",
-  "feed_published_at": "2022-08-24"
+  "feed_published_at": "2022-08-24",
+  "classification_input_hash": "7f96dec9f6d993e0cf96c0d682cf69b9ad83b057b1fb4030da043a5ba3161e9d"
 }

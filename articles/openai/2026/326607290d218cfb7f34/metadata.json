@@ -25,20 +25,12 @@
   "content_hash": "663bbebb9292c77eb5f7cbca0ed001bec36bbffd0a894feb7e391017831b84f9",
   "word_count": 805,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "In practical terms, this means AI agents are increasingly operating within our CI/CD pipelines—reasoning through product requirements, autonomously proposing test-driven implementations, surfacing edge cases in distributed systems, and accelerating debugging loops."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sea-david-chen",
   "last_checked_at": "2026-11-13T05:05:46+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:46+00:00",
   "content_updated_at": "2026-11-13T05:05:46+00:00",
   "path": "articles/openai/2026/326607290d218cfb7f34",
-  "feed_published_at": "2026-05-14"
+  "feed_published_at": "2026-05-14",
+  "classification_input_hash": "27dd9da8a1cee66d93b7c7f01b7d957c4e6924e918adf1807be3c995f875a63f"
 }

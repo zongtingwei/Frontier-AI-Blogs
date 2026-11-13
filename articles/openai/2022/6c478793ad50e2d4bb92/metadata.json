@@ -30,12 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ]
+    "llm": "we used supervised learning to train language models to write critiques of topic-based summaries"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/critiques",
   "last_checked_at": "2026-11-13T05:08:13+00:00",
   "last_error": null,
@@ -44,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:13+00:00",
   "content_updated_at": "2026-11-13T05:08:13+00:00",
   "path": "articles/openai/2022/6c478793ad50e2d4bb92",
-  "feed_published_at": "2022-06-13"
+  "feed_published_at": "2022-06-13",
+  "classification_input_hash": "80717b2a62f5de04ec6bb164bb93c9cbca69abf8d15976381d5819a75b6c2197"
 }

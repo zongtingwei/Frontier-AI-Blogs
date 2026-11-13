@@ -26,18 +26,12 @@
   "content_hash": "e5f705320e00f018eec5415a8d00ae4e2eb40350463b69b06a60855e3efc55ba",
   "word_count": 770,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "students can reference readings, lecture recordings, visualizations, and textbook content directly within their conversations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-education",
   "last_checked_at": "2026-11-13T05:09:17+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:17+00:00",
   "content_updated_at": "2026-11-13T05:09:17+00:00",
-  "path": "articles/anthropic/2025/89df73f468616e60a907"
+  "path": "articles/anthropic/2025/89df73f468616e60a907",
+  "classification_input_hash": "c131ec50701d9ae04320ea0d18f77e9892fdac899a3065efc824b45ed277902b"
 }

@@ -26,21 +26,12 @@
   "content_hash": "063bd6c16f26548e84bc21ea39a6f4b2397b11126f95ca19e8b6ed823ff02f39",
   "word_count": 855,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "productivity": "Claude Code represents a new era of agentic coding, fundamentally changing how teams build software."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
   "last_checked_at": "2026-11-13T05:10:57+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:57+00:00",
   "content_updated_at": "2026-11-13T05:10:57+00:00",
-  "path": "articles/anthropic/2026/b58bb99dfec2e3187384"
+  "path": "articles/anthropic/2026/b58bb99dfec2e3187384",
+  "classification_input_hash": "0adb3a11c17d2e3cdcb06df31af5df78ee5b2a821d001e71481a083627ea1fa7"
 }

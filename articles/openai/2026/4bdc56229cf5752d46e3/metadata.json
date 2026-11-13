@@ -33,14 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "we benchmark GPT at labeling qualitative data across many use cases and find that it is highly accurate",
+    "productivity": "an open-source toolkit that uses GPT to turn unstructured text and images into quantitative measurements. It is designed for economists, social scientists, and data scientists to study qualitative data at scale."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-social-science-research",
   "last_checked_at": "2026-11-13T05:06:52+00:00",
   "last_error": null,
@@ -49,5 +45,6 @@
   "first_archived_at": "2026-11-13T05:06:52+00:00",
   "content_updated_at": "2026-11-13T05:06:52+00:00",
   "path": "articles/openai/2026/4bdc56229cf5752d46e3",
-  "feed_published_at": "2026-02-13"
+  "feed_published_at": "2026-02-13",
+  "classification_input_hash": "1b4996a392d58f72914319ebab15a14a50a797e8d1e6ef1cbdc43d41a6507257"
 }

@@ -27,30 +27,16 @@
   "content_hash": "515ce271bed4b8414ecdbc54befe7f650e0900b55330236bd72ceebdb7925c41",
   "word_count": 4805,
   "tags": [
-    "llm",
     "productivity",
     "life-sciences"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "Enterprise users report saving 40–60 minutes per day and being able to complete new technical tasks such as data analysis and coding",
+    "life-sciences": "Writing a Target Product Profile (TPP) is typically a multi-week, cross-functional effort involving teams across clinical, product, and marketing roles"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report",
   "last_checked_at": "2026-11-13T05:15:16+00:00",
   "last_error": null,
@@ -58,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:16+00:00",
   "content_updated_at": "2026-11-13T05:15:16+00:00",
-  "path": "articles/openai/2025/2b76a01192ab39abb15a"
+  "path": "articles/openai/2025/2b76a01192ab39abb15a",
+  "classification_input_hash": "80ff1812e3aea58b7cd4b60864e779bde2b56b3957ecbcf1a20df7fcc4a55993"
 }

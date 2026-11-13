@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "the team was impressed by Claude 3.5 Sonnet’s quality of code explanations and accuracy in code completion.",
+    "productivity": "In addition to helping them understand the codebase they’re working with, Tabnine handles tedious tasks like test generation, refactoring, and migrating code to new versions or languages."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tabnine",
   "last_checked_at": "2026-11-13T05:09:00+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:00+00:00",
   "content_updated_at": "2026-11-13T05:09:00+00:00",
-  "path": "articles/anthropic/undated/825e9657117192122832"
+  "path": "articles/anthropic/undated/825e9657117192122832",
+  "classification_input_hash": "adbb596c038ad1b6da2478ee11eb72f0241f8ba4e8c74e8fc5ebf8b07af66ad4"
 }

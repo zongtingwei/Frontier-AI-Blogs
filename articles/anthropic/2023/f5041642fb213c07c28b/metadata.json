@@ -28,17 +28,14 @@
   "content_hash": "ffc3c288909e9e53c8cb8cc06dcaab2b7c96681b3ec790dcad194c57734389a5",
   "word_count": 961,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "coding"
-    ]
+    "llm": "Claude can help with use cases including summarization, search, creative and collaborative writing, Q&A, coding, and more.",
+    "productivity": "We use Claude to evaluate particular parts of a contract, and to suggest new, alternative language that's more friendly to our customers."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude",
   "last_checked_at": "2026-11-13T05:13:30+00:00",
   "last_error": null,
@@ -46,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:30+00:00",
   "content_updated_at": "2026-11-13T05:13:30+00:00",
-  "path": "articles/anthropic/2023/f5041642fb213c07c28b"
+  "path": "articles/anthropic/2023/f5041642fb213c07c28b",
+  "classification_input_hash": "df668ff301792cf8133a48f0c31f1b2b30f3b4eebca3aed9c307c652523e68d4"
 }

@@ -29,9 +29,13 @@
   "language": "en-US",
   "content_hash": "744e04015ac4ea06062214f6ccaf17430fc415e4e8f0d271fdefa8129d59e493",
   "word_count": 1822,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We banned a cluster of ChatGPT accounts that very likely originated in Russia. The operators prompted in Russian to generate social media comments"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
   "last_checked_at": "2026-11-13T05:07:46+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:07:46+00:00",
   "content_updated_at": "2026-11-13T05:07:46+00:00",
   "path": "articles/openai/2026/62003111f3b592c56acd",
-  "feed_published_at": "2026-08-25"
+  "feed_published_at": "2026-08-25",
+  "classification_input_hash": "7460743558f6dec6830290ed91ce7bf16b4fc3d249f79fccad965d00873e9982"
 }

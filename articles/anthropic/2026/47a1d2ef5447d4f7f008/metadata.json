@@ -26,21 +26,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "an AI agent's performance isn't determined solely by the model. It's determined by what the model is given to work with",
+    "productivity": "What used to take months of engineering and QA per registry now ships in a week",
+    "life-sciences": "Trained abstractors read through charts, interpret physician notes, reconcile conflicting documentation, and apply clinical judgment where the record isn't clear"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/carta-healthcare-clinical-abstractor",
   "last_checked_at": "2026-11-13T05:06:40+00:00",
   "last_error": null,
@@ -48,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:40+00:00",
   "content_updated_at": "2026-11-13T05:06:40+00:00",
-  "path": "articles/anthropic/2026/47a1d2ef5447d4f7f008"
+  "path": "articles/anthropic/2026/47a1d2ef5447d4f7f008",
+  "classification_input_hash": "aebc19e778e4faf17c6ed0b6bc1d277fa65a0ac69dcc06dcfb7d3cf323d575b5"
 }

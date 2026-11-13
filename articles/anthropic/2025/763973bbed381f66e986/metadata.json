@@ -29,19 +29,12 @@
   "content_hash": "0f837b071117c208583726dd7c4a751ea2bf5718efdf0fa369aa9f4934d9b8c2",
   "word_count": 1673,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "if we want to use the Chain-of-Thought for alignment purposes, there’s a crucial question: can we actually *trust* what models say in their Chain-of-Thought?"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
   "last_checked_at": "2026-11-13T05:08:33+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:33+00:00",
   "content_updated_at": "2026-11-13T05:08:33+00:00",
-  "path": "articles/anthropic/2025/763973bbed381f66e986"
+  "path": "articles/anthropic/2025/763973bbed381f66e986",
+  "classification_input_hash": "7f8af960469470ca1465fa79c9043213934ce6ee205a53fdb821fa4b2a36c04b"
 }

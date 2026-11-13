@@ -28,15 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "presentation",
-      "meeting",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Some projects have cut work hours by over 90%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mixi",
   "last_checked_at": "2026-11-13T05:08:42+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:42+00:00",
   "content_updated_at": "2026-11-13T05:08:42+00:00",
   "path": "articles/openai/2025/7a6650f45302971b2687",
-  "feed_published_at": "2025-08-20"
+  "feed_published_at": "2025-08-20",
+  "classification_input_hash": "b1a734b4157711e094016db4587ba03516e0b3bc4d565dfe9a1b6c90010f296b"
 }

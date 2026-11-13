@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "c0659f9ba775079925921d596ca55cf2c9423405ec110a39bf0f47af58366bc4",
   "word_count": 122,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We explore the application of transformer-based language models to automated theorem proving."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/generative-language-modeling-for-automated-theorem-proving",
   "last_checked_at": "2026-11-13T05:09:17+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:17+00:00",
   "content_updated_at": "2026-11-13T05:09:17+00:00",
   "path": "articles/openai/2020/88e99ce4204ef142f132",
-  "feed_published_at": "2020-09-07"
+  "feed_published_at": "2020-09-07",
+  "classification_input_hash": "bf0835f260bf23b7e19ad4ba9f60068a90ea35556d9d44b5649fa7b8d17bb126"
 }

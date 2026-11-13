@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "3883d99e7ede2f48d223f806fa3efc01b99e93aea6ebbd474a42826fbbed7528",
   "word_count": 1251,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "College Planner brings together application requirements, deadlines, tasks, and financial-aid steps for schools on a student’s list in one plan."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teens-learn-and-plan",
   "last_checked_at": "2026-11-13T05:07:57+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:57+00:00",
   "content_updated_at": "2026-11-13T05:07:57+00:00",
   "path": "articles/openai/2026/661f64ddb5f472a2675e",
-  "feed_published_at": "2026-10-07"
+  "feed_published_at": "2026-10-07",
+  "classification_input_hash": "f3dc48a551bfa8201f097d7b6953946a09d8eff80b06522d1ab47ed65125b5e1"
 }

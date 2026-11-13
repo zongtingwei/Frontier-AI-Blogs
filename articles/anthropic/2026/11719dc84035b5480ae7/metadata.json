@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Claude Managed Agents allows teams to build and deploy agents in production environments reliably at scale",
+    "productivity": "their team has described an early prototype turning roughly twelve hours of work into twenty minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-with-claude-managed-agents",
   "last_checked_at": "2026-11-13T05:04:23+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:23+00:00",
   "content_updated_at": "2026-11-13T05:04:23+00:00",
-  "path": "articles/anthropic/2026/11719dc84035b5480ae7"
+  "path": "articles/anthropic/2026/11719dc84035b5480ae7",
+  "classification_input_hash": "40aab75aefd194fe39c1fcb7f4c20b09910b5198c3e623673f80217da5b4d1d3"
 }

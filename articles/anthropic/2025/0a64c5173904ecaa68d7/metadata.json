@@ -21,16 +21,14 @@
   "content_hash": "4dbe98556d5cdb6fca65a6d52f54053f6648ff2a5ea800345fe9deee66c4360c",
   "word_count": 455,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Every Claude Code task runs in an isolated sandbox environment with network and filesystem restrictions.",
+    "productivity": "you can assign multiple coding tasks to Claude that run on Anthropic-managed cloud infrastructure, perfect for tackling bug backlogs, routine fixes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-on-the-web",
   "last_checked_at": "2026-11-13T05:04:07+00:00",
   "last_error": null,
@@ -38,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:07+00:00",
   "content_updated_at": "2026-11-13T05:04:07+00:00",
-  "path": "articles/anthropic/2025/0a64c5173904ecaa68d7"
+  "path": "articles/anthropic/2025/0a64c5173904ecaa68d7",
+  "classification_input_hash": "9925ec574e3b0d6350cf50cbcb853ee3cd89ea5c9716ad44e4cf97755f9eaa78"
 }

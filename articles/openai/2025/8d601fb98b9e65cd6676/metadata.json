@@ -26,15 +26,14 @@
   "content_hash": "f8ecd562f4662b97f6b668f3ffc8d7b03c8ccfb8b4c1e809ba35be13eba5f299",
   "word_count": 982,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
+    "llm": "Shopping research is powered by a version of GPT‑5 mini trained with reinforcement learning specifically for shopping tasks.",
+    "productivity": "Instead of sifting through dozens of sites, you can just describe what you’re looking for"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-shopping-research",
   "last_checked_at": "2026-11-13T05:09:28+00:00",
   "last_error": null,
@@ -43,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:09:28+00:00",
   "content_updated_at": "2026-11-13T05:09:28+00:00",
   "path": "articles/openai/2025/8d601fb98b9e65cd6676",
-  "feed_published_at": "2025-11-24"
+  "feed_published_at": "2025-11-24",
+  "classification_input_hash": "ab599e51b2feeb7d07416cbd7419800154390ef0d2b4f68802e3bbcf716ba1d3"
 }

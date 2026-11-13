@@ -21,21 +21,12 @@
   "content_hash": "079403d3b4ff3929125c794158ce4f7972b26ceaa8f6da964dbd14e2cbea3f20",
   "word_count": 690,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Managers can quickly spot trends, like multiple customers facing issues with a specific integration, and drill down into relevant tickets to understand root causes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/chatbase",
   "last_checked_at": "2026-11-13T05:10:12+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:12+00:00",
   "content_updated_at": "2026-11-13T05:10:12+00:00",
-  "path": "articles/anthropic/undated/a151f31f0a1a8d93287d"
+  "path": "articles/anthropic/undated/a151f31f0a1a8d93287d",
+  "classification_input_hash": "8bf019b741cde15b063df19a2f9ed75008ff8ef88b978c8c3a42fe4b6bd43407"
 }

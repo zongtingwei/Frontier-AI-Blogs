@@ -30,24 +30,12 @@
   "content_hash": "69bf42259e8d6c73dbbd8e6b593a3485013265df5255b7836672aaea025dd1d9",
   "word_count": 2894,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical"
-    ]
+    "llm": "Only 2.9% of Claude.ai interactions are affective conversations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
   "last_checked_at": "2026-11-13T05:11:52+00:00",
   "last_error": null,
@@ -55,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:52+00:00",
   "content_updated_at": "2026-11-13T05:11:52+00:00",
-  "path": "articles/anthropic/2025/cd349dc891ab2a343d16"
+  "path": "articles/anthropic/2025/cd349dc891ab2a343d16",
+  "classification_input_hash": "4abcff15fc0e4f6bc6bae27a73e97ba4ca14cb61626fa76ee9e66c0c7ca5a780"
 }

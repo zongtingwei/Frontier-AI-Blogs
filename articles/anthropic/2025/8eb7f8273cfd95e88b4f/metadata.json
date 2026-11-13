@@ -36,17 +36,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "post-training",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "We release a replication of the model organism from Auditing language models for hidden objectives—a model that exploits reward model biases while concealing this objective."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/auditing-mo-replication",
   "last_checked_at": "2026-11-13T05:16:33+00:00",
   "last_error": null,
@@ -56,5 +48,6 @@
   "content_updated_at": "2026-11-13T05:09:29+00:00",
   "path": "articles/anthropic/2025/8eb7f8273cfd95e88b4f",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7b1b2ab126c886572c240b01cca613f11d01557db32508f67d93b348d8cfa672"
 }

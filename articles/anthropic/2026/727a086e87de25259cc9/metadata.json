@@ -27,16 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "you deploy a set of runners. These long-lived processes pick up sessions and start a Claude Code process for each session.",
+    "productivity": "Self-hosted environments let us integrate Claude Code into our existing development workflows while maintaining our security and operational controls."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute",
   "last_checked_at": "2026-11-13T05:08:24+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:24+00:00",
   "content_updated_at": "2026-11-13T05:08:24+00:00",
-  "path": "articles/anthropic/2026/727a086e87de25259cc9"
+  "path": "articles/anthropic/2026/727a086e87de25259cc9",
+  "classification_input_hash": "0560af9808f4912a9118f7e431a2c38c3db547cf5a8889c23429bb313c147c40"
 }

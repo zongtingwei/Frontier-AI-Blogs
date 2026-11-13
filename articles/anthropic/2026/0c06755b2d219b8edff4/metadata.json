@@ -34,16 +34,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "recursive self-improvement"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "advances in coding capabilities have led to dual-use cyber capabilities, and advances in scientific capabilities may lead to dual-use bio capabilities",
+    "productivity": "jobs like software engineering are changing radically. We’re watching the internal economy of Anthropic start to shift"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
   "last_checked_at": "2026-11-13T05:04:10+00:00",
   "last_error": null,
@@ -54,5 +48,6 @@
   "path": "articles/anthropic/2026/0c06755b2d219b8edff4",
   "aliases": [
     "https://www.anthropic.com/research/anthropic-institute-agenda"
-  ]
+  ],
+  "classification_input_hash": "afa2c8053d19c2fd45adc907e33155a221b1ee9d3ad79ff9fd11f661b95dcbe8"
 }

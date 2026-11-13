@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "a4d4f722b5345fa6510637eb88a8318821591f6e8e59af7347cd473c739dde08",
   "word_count": 357,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Last month, we started previewing DALL·E 2 to a limited number of trusted users to learn about the technology’s capabilities and limitations."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-2-update",
   "last_checked_at": "2026-11-13T05:04:15+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:15+00:00",
   "content_updated_at": "2026-11-13T05:04:15+00:00",
   "path": "articles/openai/2022/0df61418b28fa0223c2e",
-  "feed_published_at": "2022-05-18"
+  "feed_published_at": "2022-05-18",
+  "classification_input_hash": "5d324dec50ae61a2e6639d4a629eb36466faa9f27f9921a73f21643aacd48109"
 }

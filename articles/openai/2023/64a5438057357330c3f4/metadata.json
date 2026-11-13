@@ -27,15 +27,9 @@
   "language": "en-US",
   "content_hash": "19a57b8c0ac9fdfaaf148e60bc3d9a935bb64fc21693c9a1b4efb0b7460e20ad",
   "word_count": 1582,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/democratic-inputs-to-ai",
   "last_checked_at": "2026-11-13T05:07:52+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:07:52+00:00",
   "content_updated_at": "2026-11-13T05:07:52+00:00",
   "path": "articles/openai/2023/64a5438057357330c3f4",
-  "feed_published_at": "2023-05-25"
+  "feed_published_at": "2023-05-25",
+  "classification_input_hash": "4ec46cfeccd3a37db8ffe4d2b72c9e6c70964838d212bc8210c66b14935ba309"
 }

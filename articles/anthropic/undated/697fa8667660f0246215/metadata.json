@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "the team ran side-by-side tests against representative CTEM tasks, measuring extraction accuracy, schema compliance, hallucination rate, latency, cost",
+    "productivity": "For AppSec findings, they receive commit-ready fixes with the dependency analysis already done"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/kai",
   "last_checked_at": "2026-11-13T05:08:04+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:04+00:00",
   "content_updated_at": "2026-11-13T05:08:04+00:00",
-  "path": "articles/anthropic/undated/697fa8667660f0246215"
+  "path": "articles/anthropic/undated/697fa8667660f0246215",
+  "classification_input_hash": "8661732cadd09e1ed184a3134aaea400c842ab1561018830b2fa29a978c7c2d5"
 }

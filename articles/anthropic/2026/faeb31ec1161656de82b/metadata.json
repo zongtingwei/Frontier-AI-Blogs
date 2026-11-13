@@ -26,20 +26,12 @@
   "content_hash": "6ebc5f27e04dcdea25c6840cdac91b541ff0798d2c61e72550aac6ec85a844b9",
   "word_count": 2039,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "A husband-and-wife branding agency in New Jersey automated their entire proposal-to-contract flow but kept a human \"send\" on every prospecting email."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai",
   "last_checked_at": "2026-11-13T05:13:43+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:43+00:00",
   "content_updated_at": "2026-11-13T05:13:43+00:00",
-  "path": "articles/anthropic/2026/faeb31ec1161656de82b"
+  "path": "articles/anthropic/2026/faeb31ec1161656de82b",
+  "classification_input_hash": "96c92d17eecad893117a259c0a9bad5c81321d536386664260fe3c8c5f2f50f7"
 }

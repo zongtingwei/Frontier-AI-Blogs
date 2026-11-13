@@ -34,15 +34,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "interpretability",
-      "alignment",
-      "context"
-    ]
+    "llm": "we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
   "last_checked_at": "2026-11-13T05:12:42+00:00",
   "last_error": null,
@@ -50,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
   "content_updated_at": "2026-11-13T05:12:42+00:00",
-  "path": "articles/anthropic/2026/e16222d83dd92652e281"
+  "path": "articles/anthropic/2026/e16222d83dd92652e281",
+  "classification_input_hash": "2a6397307566d488a91ecc4bdc3eeedae42f6817dc8070d2c8b53f2860faf429"
 }

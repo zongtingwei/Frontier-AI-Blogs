@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Reconcile your books against settlements, flag what doesn't match, write a plain-English P&L, and export a close packet"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-small-business",
   "last_checked_at": "2026-11-13T05:10:51+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:51+00:00",
   "content_updated_at": "2026-11-13T05:10:51+00:00",
-  "path": "articles/anthropic/2026/b205cd86d4ec238df483"
+  "path": "articles/anthropic/2026/b205cd86d4ec238df483",
+  "classification_input_hash": "5da844b0b0bac4cf5ffe5f15d88045343a50eb61b07a642c69472785250f082b"
 }

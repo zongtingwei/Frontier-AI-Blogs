@@ -25,22 +25,12 @@
   "content_hash": "088a8fd71e74b575366fcee00d73229c82f465c8b3dc9174015064c705e6b347",
   "word_count": 467,
   "tags": [
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug discovery",
-      "drug development",
-      "life sciences",
-      "clinical",
-      "medicine"
-    ]
+    "life-sciences": "helps biopharma teams coordinate the complex process of drug development"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
   "last_checked_at": "2026-11-13T05:04:53+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:53+00:00",
   "content_updated_at": "2026-11-13T05:04:53+00:00",
   "path": "articles/openai/2026/1cfb6291fa158d05a5ba",
-  "feed_published_at": "2026-10-20"
+  "feed_published_at": "2026-10-20",
+  "classification_input_hash": "655136eb778d6b8accebcf2c64158e29d67308109c3d63a2e512a28ae1081cf2"
 }

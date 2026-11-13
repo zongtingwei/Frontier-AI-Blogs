@@ -31,22 +31,12 @@
   "content_hash": "90a5e5537b9dc52995b875c66972008268af7cb373553ddd18c5ebc48fb4194d",
   "word_count": 3903,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "Model misbehavior: The agent takes a harmful action no one asked for."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-we-contain-claude",
   "last_checked_at": "2026-11-13T05:12:47+00:00",
   "last_error": null,
@@ -54,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
   "content_updated_at": "2026-11-13T05:12:47+00:00",
-  "path": "articles/anthropic/2026/e4bdeb479512926e1731"
+  "path": "articles/anthropic/2026/e4bdeb479512926e1731",
+  "classification_input_hash": "34cc3a043fc27d609c1d050f0527096cfd3d4116b4657aed716ee940682c779d"
 }

@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent"
-    ],
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "Claygent asks GPT‑4 which section of the website is most likely to contain the desired information",
+    "productivity": "replicating how sales development researchers operate, but much faster and cheaper"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/clay",
   "last_checked_at": "2026-11-13T05:08:23+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:23+00:00",
   "content_updated_at": "2026-11-13T05:08:23+00:00",
   "path": "articles/openai/2024/726c6df64865b6917473",
-  "feed_published_at": "2024-06-18"
+  "feed_published_at": "2024-06-18",
+  "classification_input_hash": "e6720fbd40d610a9efc7237531c301d4aa6943d8d7d4ad2d06fb7d565b91ed67"
 }

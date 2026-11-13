@@ -31,19 +31,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "life-sciences": [
-      "genomics",
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "Model responses are evaluated by a model-based grader (GPT‑4.1) to assess whether each rubric criterion is met",
+    "life-sciences": "a new benchmark designed to better measure capabilities of AI systems for health"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/healthbench",
   "last_checked_at": "2026-11-13T05:13:09+00:00",
   "last_error": null,
@@ -52,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:13:09+00:00",
   "content_updated_at": "2026-11-13T05:13:09+00:00",
   "path": "articles/openai/2025/eba97d45c48b70ff9be9",
-  "feed_published_at": "2025-05-12"
+  "feed_published_at": "2025-05-12",
+  "classification_input_hash": "b8b13fa6520ebaa6e0573832a184083443bb7555e1289b2ab9a826430f59f3f0"
 }

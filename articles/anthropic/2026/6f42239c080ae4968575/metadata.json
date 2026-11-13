@@ -35,15 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "meeting"
-    ]
+    "llm": "Each run of Gwen handles a single provider, mostly on Claude Opus, so nothing from other deals influences it.",
+    "productivity": "The team had once sized building a claims system alone at 100 engineer-years."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
   "last_checked_at": "2026-11-13T05:08:18+00:00",
   "last_error": null,
@@ -51,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:18+00:00",
   "content_updated_at": "2026-11-13T05:08:18+00:00",
-  "path": "articles/anthropic/2026/6f42239c080ae4968575"
+  "path": "articles/anthropic/2026/6f42239c080ae4968575",
+  "classification_input_hash": "1e2f48008c580a65a8091c21495a006693e84f838e9fe075852872ffe2b303f1"
 }

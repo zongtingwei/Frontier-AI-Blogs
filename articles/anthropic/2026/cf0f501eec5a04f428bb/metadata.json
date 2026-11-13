@@ -57,23 +57,12 @@
   "content_hash": "c1693f8e43e33b37997af74832bdd664b50c485849ff024dc9ea264cc387fc81",
   "word_count": 12789,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "agent",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We describe the persona selection model (PSM): the idea that LLMs learn to simulate diverse characters during pre-training, and post-training elicits and refines a particular such Assistant persona."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/psm",
   "last_checked_at": "2026-11-13T05:16:41+00:00",
   "last_error": null,
@@ -83,5 +72,6 @@
   "content_updated_at": "2026-11-13T05:11:56+00:00",
   "path": "articles/anthropic/2026/cf0f501eec5a04f428bb",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5cdaaac4fb6b0e8a27b468f7540f74332d1e560aa901d99e04e9965b0be8375c"
 }

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "01fb093aa3600e6262443acdaa6263a791ddffa4017fa932da5bcf490c849f59",
   "word_count": 2432,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Engineers brief Claude Tag in Slack, and it works through the FreshTrak codebase, opens a pull request"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/mid-ohio-food-collective",
   "last_checked_at": "2026-11-13T05:07:48+00:00",
   "last_error": null,
@@ -30,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:48+00:00",
   "content_updated_at": "2026-11-13T05:07:48+00:00",
-  "path": "articles/anthropic/undated/635899a1f67389f33c53"
+  "path": "articles/anthropic/undated/635899a1f67389f33c53",
+  "classification_input_hash": "ed517eb6a51faeed9adb8c6a3cc4219fe9b98b429bb8c638aebc45d419d12090"
 }

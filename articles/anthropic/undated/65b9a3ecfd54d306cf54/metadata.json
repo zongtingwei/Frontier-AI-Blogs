@@ -21,23 +21,12 @@
   "content_hash": "bf3b3abbbb50b9f9a0d7674e379bddb1577ca71367dc3027e158bdfd79b192d5",
   "word_count": 1097,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "protein"
-    ]
+    "llm": "Claude also follows 10–15% more prompt rules than other models Gambit tested, while keeping response times fast."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gambit",
   "last_checked_at": "2026-11-13T05:07:54+00:00",
   "last_error": null,
@@ -45,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:54+00:00",
   "content_updated_at": "2026-11-13T05:07:54+00:00",
-  "path": "articles/anthropic/undated/65b9a3ecfd54d306cf54"
+  "path": "articles/anthropic/undated/65b9a3ecfd54d306cf54",
+  "classification_input_hash": "567d361201fea04cc2bffd7cdbfabd66bd46afeee64468d4c879ada555c48e78"
 }

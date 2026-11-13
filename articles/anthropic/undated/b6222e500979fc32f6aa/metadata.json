@@ -25,19 +25,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "meeting",
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "Over half of your Claude Code usage is from non-developers",
+    "life-sciences": "we're building medical event models internally at Epic—AI trained specifically on real-world health records rather than general web text"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/epic-systems",
   "last_checked_at": "2026-11-13T05:10:59+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:59+00:00",
   "content_updated_at": "2026-11-13T05:10:59+00:00",
-  "path": "articles/anthropic/undated/b6222e500979fc32f6aa"
+  "path": "articles/anthropic/undated/b6222e500979fc32f6aa",
+  "classification_input_hash": "8e77923242840f70e6b77bdb054e335dda335e5728ea338284428c4a31b8c3ea"
 }

@@ -20,15 +20,9 @@
   "language": "en",
   "content_hash": "0c7efc77c157e93691ec2b77f20fd30270df62979844122e6443a1f36d9b5485",
   "word_count": 505,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "document"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/bringing-claude-code-and-claude-cowork-to-government",
   "last_checked_at": "2026-11-13T05:11:45+00:00",
   "last_error": null,
@@ -36,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:45+00:00",
   "content_updated_at": "2026-11-13T05:11:45+00:00",
-  "path": "articles/anthropic/2026/c90edba2230484007ba7"
+  "path": "articles/anthropic/2026/c90edba2230484007ba7",
+  "classification_input_hash": "3e104c5d849906f86908d23ae764c96c404ebc11755acf3b8629faaf9fa0fd28"
 }

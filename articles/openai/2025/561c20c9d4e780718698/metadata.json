@@ -30,11 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "appeared to be attempting to use ChatGPT to develop tools for large-scale monitoring: analyzing datasets, often gathered from Western or Chinese social media platforms."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
   "last_checked_at": "2026-11-13T05:07:15+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:15+00:00",
   "content_updated_at": "2026-11-13T05:07:15+00:00",
   "path": "articles/openai/2025/561c20c9d4e780718698",
-  "feed_published_at": "2025-10-01"
+  "feed_published_at": "2025-10-01",
+  "classification_input_hash": "b9468b2ada9c9fb4510e27cd2253aff5e21469d11871ebac569b790e7b2fff8e"
 }

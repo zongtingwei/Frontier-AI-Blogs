@@ -24,15 +24,14 @@
   "content_hash": "12730dcc33c95450e7850f6b941940f2634b38888f21a1b891dcdb924515e215",
   "word_count": 1275,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "We used Realtime-1.5 in production to bring that magic to the millions of voice sessions Perplexity manages every month.",
+    "productivity": "We wanted to make podcast transcripts usable through voice so a user could jump in, ask what was happening at a specific moment two and a half hours in, and get a coherent answer."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/realtime-perplexity-computer",
   "last_checked_at": "2026-11-13T05:19:47+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:11:47+00:00",
   "path": "articles/openai/2026/caee304718523f79c7de",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ce301de3b1af98779012974188f9348912eff05d98942f4c588a8687084b1c68"
 }

@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "coding"
-    ]
+    "llm": "I've probably gone through hundreds of iterations with CLAFTS in the system prompt to generate different pieces of writing for me",
+    "productivity": "It took multiple iterations, but eventually Jared estimates CLAFTS was saving him two to three hours a day"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering",
   "last_checked_at": "2026-11-13T05:09:13+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:13+00:00",
   "content_updated_at": "2026-11-13T05:09:13+00:00",
-  "path": "articles/anthropic/2026/87fe707f7ebc148bf640"
+  "path": "articles/anthropic/2026/87fe707f7ebc148bf640",
+  "classification_input_hash": "6d8fd5eedcd279a02ab34c65dd522d2082bb71649e9062025fc03489be632250"
 }

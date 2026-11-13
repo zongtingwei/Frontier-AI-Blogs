@@ -26,22 +26,12 @@
   "content_hash": "77f688b56d9d28da0ce2ed1735f1a0c895a6313a956ae3165c2ee41c0779553e",
   "word_count": 644,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "developers can research unfamiliar frameworks through interactive chats with Claude, then implement production-ready code using Claude Code in their terminal."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
   "last_checked_at": "2026-11-13T05:13:32+00:00",
   "last_error": null,
@@ -49,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:32+00:00",
   "content_updated_at": "2026-11-13T05:13:32+00:00",
-  "path": "articles/anthropic/2025/f5b07b38319ac9ea7794"
+  "path": "articles/anthropic/2025/f5b07b38319ac9ea7794",
+  "classification_input_hash": "0e0834bf75d49f85b50ebd17b842a7dbf6983c41064153b12851c168f20c3ead"
 }

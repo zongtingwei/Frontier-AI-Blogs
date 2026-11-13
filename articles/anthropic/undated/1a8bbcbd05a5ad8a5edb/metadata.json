@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "Our approach is to replace MLPs with a sparse mixture of linear transforms (MOLT)."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/bulk-update/index.html",
   "last_checked_at": "2026-11-13T05:04:44+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:04:44+00:00",
   "content_updated_at": "2026-11-13T05:04:44+00:00",
   "path": "articles/anthropic/undated/1a8bbcbd05a5ad8a5edb",
-  "feed_updated_at": "2025-07-25T00:00:00+00:00"
+  "feed_updated_at": "2025-07-25T00:00:00+00:00",
+  "classification_input_hash": "8b767aea961c7115fa471b8278bc23c31163dc7b1b0828106d0ff288fb796393"
 }

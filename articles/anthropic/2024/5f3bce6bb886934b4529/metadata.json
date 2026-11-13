@@ -29,14 +29,12 @@
   "content_hash": "0cbeb7a356818c21e0e403d077c72f7b51fc9edef9dc33ac21fd3ecfa6dd65eb",
   "word_count": 3480,
   "tags": [
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "commits us to testing our frontier systems, like Claude, for misuses and accident risks, and to deploy only models that pass our safety tests"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/third-party-testing",
   "last_checked_at": "2026-11-13T05:07:38+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:38+00:00",
   "content_updated_at": "2026-11-13T05:07:38+00:00",
-  "path": "articles/anthropic/2024/5f3bce6bb886934b4529"
+  "path": "articles/anthropic/2024/5f3bce6bb886934b4529",
+  "classification_input_hash": "b9f436fd14ae56e4a79f16125b403f6050d9d6ceebcf7a93c080ac8b30f88042"
 }

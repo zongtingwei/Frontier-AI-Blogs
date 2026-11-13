@@ -26,23 +26,13 @@
   "word_count": 1154,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Ringg routes work to a specific OpenAI model based on the needs of the task. GPT‑4.1 handles most real-time voice and chat traffic.",
+    "productivity": "For agents to complete a customer request, it may require checking a policy, retrieving an account record, scheduling an appointment, updating a CRM"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ringg",
   "last_checked_at": "2026-11-13T05:06:58+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:58+00:00",
   "content_updated_at": "2026-11-13T05:06:58+00:00",
   "path": "articles/openai/2026/4e56c7312349a760a0ed",
-  "feed_published_at": "2026-09-23"
+  "feed_published_at": "2026-09-23",
+  "classification_input_hash": "30b1db04f2406087f7b78f73b719ef6391470c47b36fb5a891812172d0cacd5e"
 }

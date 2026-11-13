@@ -22,27 +22,13 @@
   "word_count": 1173,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "the engine breaks the task into subtasks. Claude often handles the tasks requiring detailed instruction-following: authoring content into specific CMS components",
+    "productivity": "Handles complex enterprise design systems, brand rules, and CMS architectures with less manual effort."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gradial",
   "last_checked_at": "2026-11-13T05:13:28+00:00",
   "last_error": null,
@@ -50,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:28+00:00",
   "content_updated_at": "2026-11-13T05:13:28+00:00",
-  "path": "articles/anthropic/undated/f4966a5fdd5d751c3351"
+  "path": "articles/anthropic/undated/f4966a5fdd5d751c3351",
+  "classification_input_hash": "d94a7de69fff3a0be97baddb72d0b07568c0eec63363b82b0006e23602849e40"
 }

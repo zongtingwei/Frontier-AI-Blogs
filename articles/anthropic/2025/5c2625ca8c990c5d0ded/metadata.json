@@ -27,21 +27,12 @@
   "content_hash": "43c2eb293f21aa32db55040ce0c9e951eabb57dd7a1f61bab7501d440655ff38",
   "word_count": 1386,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "post-training",
-      "alignment",
-      "context"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "SGTM works by ensuring that when the model learns from dangerous examples, only the dedicated \"removable\" parameters get updated"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/selective-gradient-masking",
   "last_checked_at": "2026-11-13T05:16:26+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:07:29+00:00",
   "path": "articles/anthropic/2025/5c2625ca8c990c5d0ded",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "45068181821dd104b4a6c496bf7daeda3e5a3f7ac2d2d1bc5341ad32aa0ee2bb"
 }

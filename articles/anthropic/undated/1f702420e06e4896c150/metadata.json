@@ -21,20 +21,12 @@
   "content_hash": "f1effed53946497c2fe8faf70581a5472e0adb1f6a47999aee0cb29ed0b3d073",
   "word_count": 1230,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "coding"
-    ]
+    "productivity": "The core engineering team uses Claude Code for architecture validation, feature development, rapid bug resolution, and an additional layer of code review."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/adalat-ai",
   "last_checked_at": "2026-11-13T05:04:56+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:56+00:00",
   "content_updated_at": "2026-11-13T05:04:56+00:00",
-  "path": "articles/anthropic/undated/1f702420e06e4896c150"
+  "path": "articles/anthropic/undated/1f702420e06e4896c150",
+  "classification_input_hash": "077eaa080992cf559bd271d991ca98c83a52c4bffa1fe2cb4e2275bdddecd6da"
 }

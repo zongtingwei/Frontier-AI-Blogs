@@ -38,13 +38,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "multimodal"
-    ]
+    "llm": "We have identified how millions of concepts are represented inside Claude Sonnet, one of our deployed large language models."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/mapping-mind-language-model",
   "last_checked_at": "2026-11-13T05:06:58+00:00",
   "last_error": null,
@@ -52,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:58+00:00",
   "content_updated_at": "2026-11-13T05:06:58+00:00",
-  "path": "articles/anthropic/2024/5019b9256d83a04c46e7"
+  "path": "articles/anthropic/2024/5019b9256d83a04c46e7",
+  "classification_input_hash": "f49973337033cf76f8e1f02fc451b700b6628a210a89605f9e3f99b532d604a3"
 }

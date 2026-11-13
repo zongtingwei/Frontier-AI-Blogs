@@ -32,28 +32,12 @@
   "content_hash": "af8fb25cdd9e31f357a305f1c32a59ee9becd091a215a094ab0a7187f4fe3f1e",
   "word_count": 5719,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "alignment",
-      "context",
-      "recursive self-improvement"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Anthropic engineers on average ship 8x as much code per quarter as they did from 2021-2025."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/recursive-self-improvement",
   "last_checked_at": "2026-11-13T05:19:27+00:00",
   "last_error": null,
@@ -63,5 +47,6 @@
   "content_updated_at": "2026-11-13T05:10:06+00:00",
   "path": "articles/anthropic/undated/9e5e9682128d06c87f34",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cd87c0d44cf8690788b541567d685a855a8630cd2910abed33d1d33774f75206"
 }

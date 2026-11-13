@@ -27,18 +27,12 @@
   "content_hash": "c42b4e446550d72d39509d75a9c4996558be94bf7018629a94904872619c1ba0",
   "word_count": 6075,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "it feels like a good moment to take stock and ask \"what are the remaining hurdles between us and having a mechanistic understanding of neural networks?\""
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/july-update/index.html",
   "last_checked_at": "2026-11-13T05:10:46+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:10:46+00:00",
   "content_updated_at": "2026-11-13T05:10:46+00:00",
   "path": "articles/anthropic/undated/b0b05dd056f72fe0034c",
-  "feed_updated_at": "2024-07-31T00:00:00+00:00"
+  "feed_updated_at": "2024-07-31T00:00:00+00:00",
+  "classification_input_hash": "d379de8741ee68e577ff230a2396cda73ac40b8718b8d891f3003dd57d237522"
 }

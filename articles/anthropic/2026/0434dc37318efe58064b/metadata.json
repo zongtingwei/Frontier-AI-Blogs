@@ -25,22 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "powerpoint",
-      "presentation",
-      "document",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "The model is substantially better than others in the market at financial reasoning, multitasking, and maintaining focus over longer multi-step tasks.",
+    "productivity": "Financial professionals use AI to research effectively across multiple data sources, support financial analyses, and create deliverables that their teams and customers can act on."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/opus-4-6-finance",
   "last_checked_at": "2026-11-13T05:03:48+00:00",
   "last_error": null,
@@ -48,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:48+00:00",
   "content_updated_at": "2026-11-13T05:03:48+00:00",
-  "path": "articles/anthropic/2026/0434dc37318efe58064b"
+  "path": "articles/anthropic/2026/0434dc37318efe58064b",
+  "classification_input_hash": "78aebfc1e9e745f7a38cfe131b35b2ff67fff7d22f039c8a118813d5c44d0e96"
 }

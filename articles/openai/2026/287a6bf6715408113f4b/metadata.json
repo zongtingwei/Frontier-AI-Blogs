@@ -32,15 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "agent",
-      "benchmark",
-      "alignment"
-    ]
+    "llm": "we introduce *CoT-Control*, an open-source evaluation suite for measuring CoT controllability of reasoning models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
   "last_checked_at": "2026-11-13T05:05:20+00:00",
   "last_error": null,
@@ -49,5 +43,6 @@
   "first_archived_at": "2026-11-13T05:05:20+00:00",
   "content_updated_at": "2026-11-13T05:05:20+00:00",
   "path": "articles/openai/2026/287a6bf6715408113f4b",
-  "feed_published_at": "2026-03-05"
+  "feed_published_at": "2026-03-05",
+  "classification_input_hash": "28c28a0db0f702e5afd742eabccc99d2867f3f2ceaceea5852edbb138080a1aa"
 }

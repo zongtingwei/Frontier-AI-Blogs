@@ -25,26 +25,12 @@
   "content_hash": "fa3504cb9f129fa0e010ab11706e51c38d0d6baeb736eefde8ae260f3fc5d00d",
   "word_count": 1154,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "physician advisors can generate structured summaries of patient charts, surface relevant clinical details and draft initial rationales."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/adventhealth",
   "last_checked_at": "2026-11-13T05:07:20+00:00",
   "last_error": null,
@@ -53,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:20+00:00",
   "content_updated_at": "2026-11-13T05:07:20+00:00",
   "path": "articles/openai/2026/57b488d288c298008e72",
-  "feed_published_at": "2026-05-21"
+  "feed_published_at": "2026-05-21",
+  "classification_input_hash": "bebc45791f8532e2afede51dacb2ad9420daecb9b4980514cbf79e0adbd8aad7"
 }

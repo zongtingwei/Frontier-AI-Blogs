@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "fe0055f737cac3181449cb5172a7233569a816389725c22d44871c5c91ed6a6c",
   "word_count": 3551,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
   "last_checked_at": "2026-11-13T05:13:24+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:24+00:00",
   "content_updated_at": "2026-11-13T05:13:24+00:00",
   "path": "articles/openai/2026/f1f7d4f8001b4288ac8c",
-  "feed_published_at": "2026-06-30"
+  "feed_published_at": "2026-06-30",
+  "classification_input_hash": "9925f10cee29e9e2c70f73b334f71dbb786eb67f4b95a7b7114ac3427e2ed5c4"
 }

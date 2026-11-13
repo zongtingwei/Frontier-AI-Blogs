@@ -21,19 +21,12 @@
   "content_hash": "f90c279866f2041eb14095cb68db418bde5a8cc360a55196724c6f4f8b6ea579",
   "word_count": 1234,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Fin powered by Claude consistently achieves a 51% average resolution rate across their customer base."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/intercom",
   "last_checked_at": "2026-11-13T05:07:59+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
   "content_updated_at": "2026-11-13T05:07:59+00:00",
-  "path": "articles/anthropic/undated/67b783ee2ef5f94d4d8d"
+  "path": "articles/anthropic/undated/67b783ee2ef5f94d4d8d",
+  "classification_input_hash": "48fcd75d5a82817cd395bb28842a5198338c688b32ffe51989af03552f0c7d0d"
 }

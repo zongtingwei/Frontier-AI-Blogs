@@ -44,9 +44,13 @@
   "language": "en-US",
   "content_hash": "c2eafbbea1b03f5874f435b0c5b795bda84177a7c0a39a29866f4612151d4946",
   "word_count": 3132,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To train a generative model we first collect a large amount of data in some domain (e.g., think millions of images, sentences, or sounds, etc.) and then train a model to generate data like it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/generative-models",
   "last_checked_at": "2026-11-13T05:09:40+00:00",
   "last_error": null,
@@ -55,5 +59,6 @@
   "first_archived_at": "2026-11-13T05:09:40+00:00",
   "content_updated_at": "2026-11-13T05:09:40+00:00",
   "path": "articles/openai/2016/92d63a1380819ff6cd17",
-  "feed_published_at": "2016-06-16"
+  "feed_published_at": "2016-06-16",
+  "classification_input_hash": "dc934c2b4a92f96dfc67768f28b52fa306072376b2a176a82c4f10b49bbba6ff"
 }

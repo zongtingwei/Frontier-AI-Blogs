@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "9bd941072b71139f99e52d7f9a48c9fccff18f83a83313d84f3e3b1496bff523",
   "word_count": 1068,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To write copy for her copious amounts of social posts. To give her marketing strategies."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ten-tiny-canvases",
   "last_checked_at": "2026-11-13T05:10:31+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:31+00:00",
   "content_updated_at": "2026-11-13T05:10:31+00:00",
   "path": "articles/openai/2025/a98a34dd9950048acb9e",
-  "feed_published_at": "2025-02-04"
+  "feed_published_at": "2025-02-04",
+  "classification_input_hash": "464117952a63b8d7373adada38d5b8dd495f0eecfbd85be13de08f0917ee54b9"
 }

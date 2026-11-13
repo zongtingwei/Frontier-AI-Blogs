@@ -27,16 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "what parameters change between model generations, and when to apply prompt caching",
+    "productivity": "Improve my cache hit rate.\"** The skill applies prompt caching rules many developers miss."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-api-skill",
   "last_checked_at": "2026-11-13T05:07:06+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:06+00:00",
   "content_updated_at": "2026-11-13T05:07:06+00:00",
-  "path": "articles/anthropic/2026/536268ff23b766545845"
+  "path": "articles/anthropic/2026/536268ff23b766545845",
+  "classification_input_hash": "259a180e13e3d9c6f7e6913918461b51cb150b195844cda1547d3eaf4873f2c2"
 }

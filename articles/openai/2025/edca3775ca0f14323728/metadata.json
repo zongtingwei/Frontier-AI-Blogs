@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "78b32ae80773108d145394780f830fd823221a3ae6dee9776ff0caf4e48aea46",
   "word_count": 560,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "meeting"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
   "last_checked_at": "2026-11-13T05:13:14+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:13:14+00:00",
   "content_updated_at": "2026-11-13T05:13:14+00:00",
   "path": "articles/openai/2025/edca3775ca0f14323728",
-  "feed_published_at": "2025-07-22"
+  "feed_published_at": "2025-07-22",
+  "classification_input_hash": "b457dbfa398dac592072403bb04ed2b8af94b59b3aa914fc2bac0f1d08240160"
 }

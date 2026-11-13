@@ -28,18 +28,12 @@
   "content_hash": "1226fbb34d2b6be8f6db2085905196786d821e567eaaa909900a8377f9207513",
   "word_count": 1368,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Combining these abilities, we trained Claude to interpret what’s happening on a screen and then use the software tools available to carry out tasks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/developing-computer-use",
   "last_checked_at": "2026-11-13T05:13:27+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:27+00:00",
   "content_updated_at": "2026-11-13T05:13:27+00:00",
-  "path": "articles/anthropic/2024/f3fa4bc0e5def4830999"
+  "path": "articles/anthropic/2024/f3fa4bc0e5def4830999",
+  "classification_input_hash": "c2e44a8f276d57ffc545104de2f41f38a7c7b3a80edfd1019274a6ac4d554432"
 }

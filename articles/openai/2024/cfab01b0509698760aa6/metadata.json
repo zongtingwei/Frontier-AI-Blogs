@@ -34,11 +34,12 @@
   "extractor_version": 2,
   "content_quality": "reference_page",
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/put-ai-to-work-for-your-product-team",
   "last_checked_at": "2026-11-13T05:16:04+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:04+00:00",
-  "content_updated_at": "2026-11-13T05:16:04+00:00"
+  "content_updated_at": "2026-11-13T05:16:04+00:00",
+  "classification_input_hash": "d459f3768ad9cec9a2e0fdfe899a7cf8bfd8de2be20dda0b1d6786b35868478d"
 }

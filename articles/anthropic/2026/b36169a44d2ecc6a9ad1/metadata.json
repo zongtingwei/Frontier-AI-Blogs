@@ -32,21 +32,12 @@
   "content_hash": "7180aa9ed67b072228cd4390afeadba61405abe62bc8ff13b1c7dac0bfffe8bd",
   "word_count": 4717,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "interpretability",
-      "context"
-    ],
-    "life-sciences": [
-      "protein"
-    ]
+    "llm": "we find evidence that Claude’s J-space has especially strong connections to the rest of its neural network"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/global-workspace",
   "last_checked_at": "2026-11-13T05:10:52+00:00",
   "last_error": null,
@@ -54,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
   "content_updated_at": "2026-11-13T05:10:52+00:00",
-  "path": "articles/anthropic/2026/b36169a44d2ecc6a9ad1"
+  "path": "articles/anthropic/2026/b36169a44d2ecc6a9ad1",
+  "classification_input_hash": "aa39627a2b64cf7b98f5e8cb8919bcf140cc9b61dbbb662d4b72423fb70c8abd"
 }

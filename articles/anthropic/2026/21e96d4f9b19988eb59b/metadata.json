@@ -26,19 +26,12 @@
   "content_hash": "5e248ed138c144de16c5a6a26500ce3badc29c9121899408d3b2ce86d99da810",
   "word_count": 4087,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "we analyzed 832 accounts associated with malicious cyber activity over the course of one year"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/attack-navigator",
   "last_checked_at": "2026-11-13T05:05:02+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:02+00:00",
   "content_updated_at": "2026-11-13T05:05:02+00:00",
-  "path": "articles/anthropic/2026/21e96d4f9b19988eb59b"
+  "path": "articles/anthropic/2026/21e96d4f9b19988eb59b",
+  "classification_input_hash": "6720415a61b4069a3a5112791357f9bff8f1ea365df00072d41540889bfc5fd1"
 }

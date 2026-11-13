@@ -30,15 +30,14 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Anthropic has developed a proven three-step approach to driving enterprise AI transformation at scale."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide",
   "last_checked_at": "2026-11-13T05:15:32+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:32+00:00",
-  "content_updated_at": "2026-11-13T05:15:32+00:00"
+  "content_updated_at": "2026-11-13T05:15:32+00:00",
+  "classification_input_hash": "9146c9478cb053bcbbeb93206efafc2333eebceba4be2475e16b9d78bb89c103"
 }

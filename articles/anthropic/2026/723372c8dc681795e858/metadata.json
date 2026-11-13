@@ -37,15 +37,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "We gave the agent its leans in hidden instructions (a system prompt) that told it to hold each lean as its own view",
+    "productivity": "we asked 50 professional analysts to do a realistic statistical analysis with Claude Code"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/agents-judgment-calls",
   "last_checked_at": "2026-11-13T05:08:23+00:00",
   "last_error": null,
@@ -53,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
   "content_updated_at": "2026-11-13T05:08:23+00:00",
-  "path": "articles/anthropic/2026/723372c8dc681795e858"
+  "path": "articles/anthropic/2026/723372c8dc681795e858",
+  "classification_input_hash": "30eba7ecd1b7e755e8927c847393a3c7797f2a8ab1673c4e10abc2a8e190b6df"
 }

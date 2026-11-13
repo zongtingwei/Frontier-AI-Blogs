@@ -29,19 +29,12 @@
   "content_hash": "007b0bdc68a3c037370fac80352b5c78659ef765c504729aac998281fe5036a5",
   "word_count": 4977,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "the members of our general sample of professionals described AI as a boost to their productivity. In the survey, 86% of professionals reported that AI saves them time"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-interviewer",
   "last_checked_at": "2026-11-13T05:12:45+00:00",
   "last_error": null,
@@ -49,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:45+00:00",
   "content_updated_at": "2026-11-13T05:12:45+00:00",
-  "path": "articles/anthropic/2025/e35f1b9db0c287fd5268"
+  "path": "articles/anthropic/2025/e35f1b9db0c287fd5268",
+  "classification_input_hash": "42bb39a180f5560ec8fda5c3f8c52ccd30dd10e6b14afcffaeefb9fa358efe8b"
 }

@@ -27,21 +27,12 @@
   "content_hash": "7d271284dceaffb5cf1f5e2c3eaf74dceec6aa50e91a39b693575f5ca73ef6dc",
   "word_count": 3590,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "coding"
-    ]
+    "llm": "a multi-agent system with Claude Opus 4 as the lead agent and Claude Sonnet 4 subagents outperformed single-agent Claude Opus 4 by 90.2% on our internal research eval"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/multi-agent-research-system",
   "last_checked_at": "2026-11-13T05:13:03+00:00",
   "last_error": null,
@@ -49,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:03+00:00",
   "content_updated_at": "2026-11-13T05:13:03+00:00",
-  "path": "articles/anthropic/2025/ea7cfd31aaf21dbe86ca"
+  "path": "articles/anthropic/2025/ea7cfd31aaf21dbe86ca",
+  "classification_input_hash": "56cae09c046ae002ecf448432af4eca8516f4cfe1cc8c2397b3c0ff4e94538c8"
 }

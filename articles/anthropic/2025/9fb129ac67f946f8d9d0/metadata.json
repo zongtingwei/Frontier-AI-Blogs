@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "d4eaf6911dacdcb1ffe5c60bcb2a9f1db2fcaaba3131750f742043971776839b",
   "word_count": 318,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we have co-developed a classifier—an AI system that automatically categorizes content—that distinguishes between concerning and benign nuclear-related conversations with 96% accuracy"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
   "last_checked_at": "2026-11-13T05:10:08+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:08+00:00",
   "content_updated_at": "2026-11-13T05:10:08+00:00",
-  "path": "articles/anthropic/2025/9fb129ac67f946f8d9d0"
+  "path": "articles/anthropic/2025/9fb129ac67f946f8d9d0",
+  "classification_input_hash": "94b247eab139020963c7145a3d523058fa4a07262a79254c59b7b2ffeb195716"
 }

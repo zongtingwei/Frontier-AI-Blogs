@@ -33,23 +33,12 @@
   "content_hash": "d023bf10fa30d1be40c35f97d41b766a4687dab8dc6398b40bf6a5a4ca8de100",
   "word_count": 2248,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ],
-    "productivity": [
-      "document"
-    ],
-    "life-sciences": [
-      "wet-lab"
-    ]
+    "llm": "large language models were essentially chat interfaces. Today they can browse the web, write and run code, use computers, and take autonomous, multi-step actions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
   "last_checked_at": "2026-11-13T05:04:13+00:00",
   "last_error": null,
@@ -57,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:13+00:00",
   "content_updated_at": "2026-11-13T05:04:13+00:00",
-  "path": "articles/anthropic/2026/0d40f97ea619e69da245"
+  "path": "articles/anthropic/2026/0d40f97ea619e69da245",
+  "classification_input_hash": "771d8a7c9e2f398a998729ef6e0c85e08f2e4cd1beb34d04f0fffd8ca568b95f"
 }

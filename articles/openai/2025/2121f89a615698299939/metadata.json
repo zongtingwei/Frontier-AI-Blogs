@@ -28,15 +28,20 @@
   "page_published_at": "2025-11-10",
   "content_hash": "3f26a8af44cba8c31070944ae5723d34aedbed264f2da480bd1532391a314304",
   "word_count": 357,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "Write and adapt a resume so your military experience shows clearly in civilian terms"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-veterans",
   "last_checked_at": "2026-11-13T05:15:10+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:10+00:00",
-  "content_updated_at": "2026-11-13T05:15:10+00:00"
+  "content_updated_at": "2026-11-13T05:15:10+00:00",
+  "classification_input_hash": "6ec381a55653bc872893e78f3c9f59fc41a6551e56eac0094ccfec59136f5fe1"
 }

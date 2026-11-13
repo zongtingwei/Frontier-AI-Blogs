@@ -26,20 +26,12 @@
   "content_hash": "3b04550f924f98c90d336b6520dd1c92422fef7dc5c9a1665f0f6be6ecdf1fd1",
   "word_count": 2835,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "a report in which Amazon researchers had found a method of bypassing Fable 5’s safeguards"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/redeploying-fable-5",
   "last_checked_at": "2026-11-13T05:13:48+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:48+00:00",
   "content_updated_at": "2026-11-13T05:13:48+00:00",
-  "path": "articles/anthropic/2026/fdd9745edc3aad4e2c44"
+  "path": "articles/anthropic/2026/fdd9745edc3aad4e2c44",
+  "classification_input_hash": "56ddec3281874bc24dfbbe065a3a251e44f957af011f203e0ed7201d887b3071"
 }

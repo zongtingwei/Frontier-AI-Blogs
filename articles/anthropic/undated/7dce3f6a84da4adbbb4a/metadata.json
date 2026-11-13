@@ -21,15 +21,16 @@
   "content_hash": "429130de5100938db7edf55c74c78aae1d00281b2cb0aa4f8d156447ac7bfd31",
   "word_count": 1377,
   "tags": [
-    "llm"
+    "llm",
+    "productivity",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "Sage started showing behaviors we never programmed, and when we dug deeper, we noticed they were baked into the content we had ingested",
+    "productivity": "Without Claude, I would have likely had to spend 4x as much time on this grant.",
+    "life-sciences": "answers only from the Foundation’s medically reviewed content"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/epilepsy-foundation-qa",
   "last_checked_at": "2026-11-13T05:08:50+00:00",
   "last_error": null,
@@ -37,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:50+00:00",
   "content_updated_at": "2026-11-13T05:08:50+00:00",
-  "path": "articles/anthropic/undated/7dce3f6a84da4adbbb4a"
+  "path": "articles/anthropic/undated/7dce3f6a84da4adbbb4a",
+  "classification_input_hash": "2c982d77ef7a50d2a67cde2753855688ed46e54a9f29853d6f26081577443a36"
 }

@@ -25,18 +25,12 @@
   "content_hash": "907be9b0dc0494694bd85d42495b67d448165bea8a79b01e1f431ebebd1f2ed7",
   "word_count": 719,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Codex conducts code review and vulnerability checks before changes reach production. Rakuten feeds internal coding principles and standards into these workflows so reviews align with company expectations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/rakuten",
   "last_checked_at": "2026-11-13T05:04:17+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:17+00:00",
   "content_updated_at": "2026-11-13T05:04:17+00:00",
   "path": "articles/openai/2026/0ed7a8a167fee1d4ad4d",
-  "feed_published_at": "2026-03-11"
+  "feed_published_at": "2026-03-11",
+  "classification_input_hash": "a501036596a9f046691cd65e8ceb6991ed7edc904e823002b7ad652254bf6d57"
 }

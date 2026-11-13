@@ -21,14 +21,14 @@
   "content_hash": "40fa6e2a1e03e638b7901e76b1a0d4ecb4d788813592643410b7cf47fa3df762",
   "word_count": 387,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "WIF is compatible with any OIDC-compliant identity provider and covers all Claude API endpoints, including when accessing the endpoints through our first-party SDKs and Claude Code.",
+    "productivity": "developers never have to handle a static API key when building with the Claude Platform."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/workload-identity-federation",
   "last_checked_at": "2026-11-13T05:08:13+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:13+00:00",
   "content_updated_at": "2026-11-13T05:08:13+00:00",
-  "path": "articles/anthropic/2026/6cb38313411a649d5ba9"
+  "path": "articles/anthropic/2026/6cb38313411a649d5ba9",
+  "classification_input_hash": "b6d776dfc2b63e80867383ec7675a7e4c12f9bbcf92c69176b4990285d8ec58f"
 }

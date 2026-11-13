@@ -33,15 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "I designed a multi-agent structure with a **generator** and **evaluator** agent.",
+    "productivity": "the generator was instructed to self-evaluate its work at the end of each sprint before handing off to QA"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/harness-design-long-running-apps",
   "last_checked_at": "2026-11-13T05:09:47+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:47+00:00",
   "content_updated_at": "2026-11-13T05:09:47+00:00",
-  "path": "articles/anthropic/2026/9674175d11a5e1500e26"
+  "path": "articles/anthropic/2026/9674175d11a5e1500e26",
+  "classification_input_hash": "fd1ce2175e1dc966284b3659632a4026c243f7d469c6652fa82ae38e75ad815d"
 }

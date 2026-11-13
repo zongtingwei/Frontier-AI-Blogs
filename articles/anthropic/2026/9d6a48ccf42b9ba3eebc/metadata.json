@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "This is one of the highest-demand enterprise workloads, and one where Claude’s agentic coding capabilities most directly translate into client outcomes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-partner-network",
   "last_checked_at": "2026-11-13T05:10:03+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:03+00:00",
   "content_updated_at": "2026-11-13T05:10:03+00:00",
-  "path": "articles/anthropic/2026/9d6a48ccf42b9ba3eebc"
+  "path": "articles/anthropic/2026/9d6a48ccf42b9ba3eebc",
+  "classification_input_hash": "02040daf36df0ef54a92cf0196064f5033aca00485472098128cc5e93cb255ae"
 }

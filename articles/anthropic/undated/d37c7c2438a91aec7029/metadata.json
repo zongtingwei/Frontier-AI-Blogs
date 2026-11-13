@@ -21,20 +21,12 @@
   "content_hash": "83ceee093411a310119a6fcfc4404d1fb1329adfee140c18ee8078e1a6fd4988",
   "word_count": 682,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "Finance teams can now attribute costs to specific business outcomes, engineers see the real cost impact of their code, and executives make informed decisions about infrastructure investments through conversations with Claude."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pelanor",
   "last_checked_at": "2026-11-13T05:12:05+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:05+00:00",
   "content_updated_at": "2026-11-13T05:12:05+00:00",
-  "path": "articles/anthropic/undated/d37c7c2438a91aec7029"
+  "path": "articles/anthropic/undated/d37c7c2438a91aec7029",
+  "classification_input_hash": "b8bf7c0d63c6da5ab87b6f2c7c8e6d9d88bae1f9a170d0e117f7b9d3945284ac"
 }

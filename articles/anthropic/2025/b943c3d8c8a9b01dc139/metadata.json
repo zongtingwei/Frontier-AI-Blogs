@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Claude writes real code that orchestrates complex AI functionality",
+    "productivity": "Claude can debug and improve its own code based on your feedback. Once your app is ready, you can share it instantly through a link"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-powered-artifacts",
   "last_checked_at": "2026-11-13T05:11:06+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:06+00:00",
   "content_updated_at": "2026-11-13T05:11:06+00:00",
-  "path": "articles/anthropic/2025/b943c3d8c8a9b01dc139"
+  "path": "articles/anthropic/2025/b943c3d8c8a9b01dc139",
+  "classification_input_hash": "cedaab119343324216e048f41d82b614d6a406dcf81aa8e23ce1e7627dc6f4c9"
 }

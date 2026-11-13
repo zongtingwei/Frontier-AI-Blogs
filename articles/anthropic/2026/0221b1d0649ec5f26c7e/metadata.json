@@ -26,20 +26,14 @@
   "content_hash": "9d9af7231a138e21e7f5642c4f14a42f26ce7a1afa518899b0d91bc14eba56ed",
   "word_count": 2742,
   "tags": [
-    "llm",
+    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ],
-    "life-sciences": [
-      "biomedical",
-      "clinical"
-    ]
+    "productivity": "used Claude Code to review 466 million lines of code across provincial systems in roughly 20 hours",
+    "life-sciences": "developing and evaluating predictive models of treatment for people with mental health conditions, and running large-scale evaluations of fairness in psychiatric AI systems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/canadian-ai-research",
   "last_checked_at": "2026-11-13T05:03:42+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:42+00:00",
   "content_updated_at": "2026-11-13T05:03:42+00:00",
-  "path": "articles/anthropic/2026/0221b1d0649ec5f26c7e"
+  "path": "articles/anthropic/2026/0221b1d0649ec5f26c7e",
+  "classification_input_hash": "bac7c8bdd9fe8cb419b093d72eebeb6bfe48520dfabd7a8ff45b597eb397693e"
 }

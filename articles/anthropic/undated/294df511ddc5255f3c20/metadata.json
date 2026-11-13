@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "They need memory, both short-term and long-term. They need to be able to retrieve information and use tools. Anthropic and Claude have consistently delivered what we need to get there.",
+    "productivity": "The company builds AI-powered systems called “Droids” that automate labor-intensive tasks throughout the software development lifecycle."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/factory",
   "last_checked_at": "2026-11-13T05:05:21+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:21+00:00",
   "content_updated_at": "2026-11-13T05:05:21+00:00",
-  "path": "articles/anthropic/undated/294df511ddc5255f3c20"
+  "path": "articles/anthropic/undated/294df511ddc5255f3c20",
+  "classification_input_hash": "29ca8bb4a0a5688708fc2fa453d2fec8379fc215312a38985de9cbadf72ff6ce"
 }

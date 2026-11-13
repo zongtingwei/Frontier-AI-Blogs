@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "CareX is the proprietary multi-agent architecture that powers Circles’ AI Concierge. It combines an orchestration agent that understands each customer’s history and current activity with specialist agents",
+    "productivity": "Teams use Codex to accelerate design, coding assistance and testing, while keeping specialists responsible for validation and final review."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/circles",
   "last_checked_at": "2026-11-13T05:09:53+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:09:53+00:00",
   "content_updated_at": "2026-11-13T05:09:53+00:00",
   "path": "articles/openai/2026/97e92714d577da88c6e3",
-  "feed_published_at": "2026-08-03"
+  "feed_published_at": "2026-08-03",
+  "classification_input_hash": "649e3359226dbd3c7070ff8addace38a4847fbcc0bef5e94e1bbf96e3d39b336"
 }

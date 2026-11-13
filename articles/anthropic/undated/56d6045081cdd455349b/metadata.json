@@ -25,21 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "powerpoint",
-      "presentation",
-      "workflow",
-      "enterprise",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "We’ve created a Claude agent for each stage: one that investigates, one that plans, and one that builds.",
+    "productivity": "Customers can kick off 30 or 40 jobs at the same time, and our platform routes them to the right person for approvals."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/notion-qa",
   "last_checked_at": "2026-11-13T05:07:15+00:00",
   "last_error": null,
@@ -47,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:15+00:00",
   "content_updated_at": "2026-11-13T05:07:15+00:00",
-  "path": "articles/anthropic/undated/56d6045081cdd455349b"
+  "path": "articles/anthropic/undated/56d6045081cdd455349b",
+  "classification_input_hash": "bbe9acc2df28872b7baa5616c632ecf8c80fd0584a1dc83c832ae73e19cf5365"
 }

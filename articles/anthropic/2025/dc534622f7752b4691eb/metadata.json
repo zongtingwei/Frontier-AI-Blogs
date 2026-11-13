@@ -43,19 +43,13 @@
   "word_count": 2512,
   "tags": [
     "llm",
-    "productivity"
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "pretraining",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We experimented with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models' pretraining data",
+    "life-sciences": "information related to chemical, biological, radiological and nuclear (CBRN) weapons could, in the wrong hands, enable bad actors with basic technical backgrounds to develop weapons of mass destruction"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/pretraining-data-filtering",
   "last_checked_at": "2026-11-13T05:16:44+00:00",
   "last_error": null,
@@ -65,5 +59,6 @@
   "content_updated_at": "2026-11-13T05:12:23+00:00",
   "path": "articles/anthropic/2025/dc534622f7752b4691eb",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "20c5d8bd18553b8cdf0e366f5df2486ee9f4d76c50072695b763416fbe6c14d4"
 }

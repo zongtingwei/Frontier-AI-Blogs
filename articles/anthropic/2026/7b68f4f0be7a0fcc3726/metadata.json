@@ -26,23 +26,12 @@
   "content_hash": "f9e29e2287882c53ad2c08759c96c6f3ec6fa6018ae90b0c75c3c3461c041e1f",
   "word_count": 464,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "productivity": "A risk-navigation tool that has helped underwriters evaluate accounts, which once took hours of manual research, in minutes—saving each person roughly eight hours a week in that deployment."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/cognizant-anthropic",
   "last_checked_at": "2026-11-13T05:08:42+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:42+00:00",
   "content_updated_at": "2026-11-13T05:08:42+00:00",
-  "path": "articles/anthropic/2026/7b68f4f0be7a0fcc3726"
+  "path": "articles/anthropic/2026/7b68f4f0be7a0fcc3726",
+  "classification_input_hash": "6d9845976d92cd5bb441919bb54e797274eb0a326963f20dfb9f8116cca8047a"
 }

@@ -25,14 +25,12 @@
   "content_hash": "8f2ca6ef2a8c20665dfe5dbdce0c457c9c7750ea1dd91a90d8bb508ecf1e79de",
   "word_count": 578,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Daybreak gives defenders access to OpenAI’s frontier cyber models that can analyze vulnerabilities, reason through attack paths, and identify security gaps in code and configurations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/check-point-daybreak",
   "last_checked_at": "2026-11-13T05:11:35+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:11:35+00:00",
   "content_updated_at": "2026-11-13T05:11:35+00:00",
   "path": "articles/openai/2026/c44dc9ed271ff418b14a",
-  "feed_published_at": "2026-10-27"
+  "feed_published_at": "2026-10-27",
+  "classification_input_hash": "6e32381027182af27e948e699dc4111fb2fd2dc8ac4792436de6789125cc6cd1"
 }

@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "NEC will establish a Center of Excellence to develop a highly skilled, AI-enabled engineering organization, supported by technical enablement and training"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-nec",
   "last_checked_at": "2026-11-13T05:10:02+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:02+00:00",
   "content_updated_at": "2026-11-13T05:10:02+00:00",
-  "path": "articles/anthropic/2026/9d08d393003b30876457"
+  "path": "articles/anthropic/2026/9d08d393003b30876457",
+  "classification_input_hash": "b4840cc344f174169ec341dd8711ede5fec46fb6163f3d6982bdb29a0dd184eb"
 }

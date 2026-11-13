@@ -33,12 +33,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
+    "llm": "We used a system of coordinating agents powered by our internal model."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/navier-stokes-solution",
   "last_checked_at": "2026-11-13T05:05:29+00:00",
   "last_error": null,
@@ -47,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:05:29+00:00",
   "content_updated_at": "2026-11-13T05:05:29+00:00",
   "path": "articles/openai/2026/2c827cba158d2f26e6e9",
-  "feed_published_at": "2026-09-08"
+  "feed_published_at": "2026-09-08",
+  "classification_input_hash": "15cae602404dcb906f47727d13cf0b72c57a0b2fb533081182419d0e7341ed2b"
 }

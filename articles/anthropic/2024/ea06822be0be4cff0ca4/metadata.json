@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "7ce18db3f865ad7c97b24ea33b1cf2fa8917e9ade3787e9ad0ef06998654bbed",
   "word_count": 475,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "expertise with large language models. To speed up development and improve outcomes, we've streamlined this process to make it easier for users to produce high quality prompts",
+    "productivity": "generate, test, and evaluate your prompts in the Anthropic Console"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/evaluate-prompts",
   "last_checked_at": "2026-11-13T05:13:02+00:00",
   "last_error": null,
@@ -30,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:02+00:00",
   "content_updated_at": "2026-11-13T05:13:02+00:00",
-  "path": "articles/anthropic/2024/ea06822be0be4cff0ca4"
+  "path": "articles/anthropic/2024/ea06822be0be4cff0ca4",
+  "classification_input_hash": "3517a47421337dc940b1429a1d84d8c90116a0672dfde6d15738cf575984ef74"
 }

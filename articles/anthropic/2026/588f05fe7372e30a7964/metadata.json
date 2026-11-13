@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "Claude Fable 5 cleared both by the widest margin Renner had measured. On the question-answering and citation test, it posted about a 20% relative gain in accuracy",
+    "productivity": "Or it might be analyzing every document tied to a credit deal (the credit agreement, amendments, side letters, each running hundreds of dense technical pages) and extracting the full covenant package"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail",
   "last_checked_at": "2026-11-13T05:07:23+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:23+00:00",
   "content_updated_at": "2026-11-13T05:07:23+00:00",
-  "path": "articles/anthropic/2026/588f05fe7372e30a7964"
+  "path": "articles/anthropic/2026/588f05fe7372e30a7964",
+  "classification_input_hash": "48229816decc3940ed9767c142276b40be59825a578c2fb93a33d7edf0788f63"
 }

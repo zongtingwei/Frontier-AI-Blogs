@@ -25,15 +25,12 @@
   "content_hash": "0aafbdaf13be6cc4c9b23e00dada643be62c81e57a2cb6ff27cdf010d8652380",
   "word_count": 723,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "our newest model, GPT‑4o, and will be rolling out more intelligence and advanced tools to ChatGPT for free"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free",
   "last_checked_at": "2026-11-13T05:07:31+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:31+00:00",
   "content_updated_at": "2026-11-13T05:07:31+00:00",
   "path": "articles/openai/2024/5c26f4b4fd4d2ff3723b",
-  "feed_published_at": "2024-05-13"
+  "feed_published_at": "2024-05-13",
+  "classification_input_hash": "7a534547c245159a45f242dca31812f278e3a2b75d22cbf78343f9131180b9ef"
 }

@@ -32,11 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "we develop a quantitative framework to evaluate whose opinions model-generated responses are more similar to"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models",
   "last_checked_at": "2026-11-13T05:06:09+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:09+00:00",
   "content_updated_at": "2026-11-13T05:06:09+00:00",
-  "path": "articles/anthropic/2023/3b94ff52b57dc77340bd"
+  "path": "articles/anthropic/2023/3b94ff52b57dc77340bd",
+  "classification_input_hash": "50be698ec7a053548b28412f271a24c01a2e3e9c2676d93d7d24f493e6feb24b"
 }

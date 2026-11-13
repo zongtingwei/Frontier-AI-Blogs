@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Claude Tag now defaults to Opus 5, which Carvana has found very well-suited to the range of tasks run through Tag.",
+    "productivity": "alert volume declined 56% as Claude Tag helped teams address recurring root causes rather than repeatedly clearing the same alerts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/carvana",
   "last_checked_at": "2026-11-13T05:09:57+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:57+00:00",
   "content_updated_at": "2026-11-13T05:09:57+00:00",
-  "path": "articles/anthropic/undated/9a9752c2f8ede874436d"
+  "path": "articles/anthropic/undated/9a9752c2f8ede874436d",
+  "classification_input_hash": "4d177a74d2ac7965fa2a98fa6dba87577d741e1afee31f585c9c65ab15a2b844"
 }

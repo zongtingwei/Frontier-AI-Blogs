@@ -27,18 +27,12 @@
   "content_hash": "cf8e643ef5b23c71ba945d2c8ef4c55b6e17d34043b9a5fac65041790757e07f",
   "word_count": 751,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "a research-level math challenge designed to test whether AI systems can produce correct, checkable proof attempts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/first-proof-submissions",
   "last_checked_at": "2026-11-13T05:13:50+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:50+00:00",
   "content_updated_at": "2026-11-13T05:13:50+00:00",
   "path": "articles/openai/2026/feae6511a0a2e0f29aa9",
-  "feed_published_at": "2026-02-20"
+  "feed_published_at": "2026-02-20",
+  "classification_input_hash": "43abf47237d61afeea9edf9266639a47b2b1e928aecc927b3f016a27a3937b16"
 }

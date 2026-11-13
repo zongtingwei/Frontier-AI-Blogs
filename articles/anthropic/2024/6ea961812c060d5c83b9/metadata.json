@@ -32,15 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "The upgraded Claude 3.5 Sonnet outperforms all publicly available models on SWE-bench Verified, a benchmark that measures how models solve real-world GitHub issues.",
+    "productivity": "Highlight problematic code to get instant analysis and fixes, or ask GitHub Copilot Chat to explain error messages and suggest solutions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/github-copilot",
   "last_checked_at": "2026-11-13T05:08:17+00:00",
   "last_error": null,
@@ -48,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:17+00:00",
   "content_updated_at": "2026-11-13T05:08:17+00:00",
-  "path": "articles/anthropic/2024/6ea961812c060d5c83b9"
+  "path": "articles/anthropic/2024/6ea961812c060d5c83b9",
+  "classification_input_hash": "7e2bce21b6e2c9c5220cd0e64ec6d27bb7e601567af3ef208047cb341b3eb56a"
 }

@@ -25,14 +25,12 @@
   "content_hash": "41bd4002bbe61a4490f6d52830b3c648ca835165022093b8004ec4f0a7064532",
   "word_count": 690,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "productivity": "The team used Codex from the very beginning of the project to the very end, from building the initial architectural building blocks to polishing the final product."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/wasmer",
   "last_checked_at": "2026-11-13T05:03:46+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:03:46+00:00",
   "content_updated_at": "2026-11-13T05:03:46+00:00",
   "path": "articles/openai/2026/032a72a6e2127c3b4bf2",
-  "feed_published_at": "2026-06-03"
+  "feed_published_at": "2026-06-03",
+  "classification_input_hash": "6c66bf4b919d7fe87f14f76be073ae473c0ed452d77878af482902ba97cdf39e"
 }

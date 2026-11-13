@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "66ef113eda76a99a27b221d8d86caaf0bc46654d770e1a8b039d988321c801b5",
   "word_count": 102,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "what each stage looks like when AI is core to your technical and organizational development, what the right tools are for each phase"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup",
   "last_checked_at": "2026-11-13T05:11:51+00:00",
   "last_error": null,
@@ -32,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:51+00:00",
   "content_updated_at": "2026-11-13T05:11:51+00:00",
-  "path": "articles/anthropic/undated/ccac6c4bc983b72d14cb"
+  "path": "articles/anthropic/undated/ccac6c4bc983b72d14cb",
+  "classification_input_hash": "508580a3ce602506a7681ca11a7a47a0ce17d64dc449246629459455a7cc51ec"
 }

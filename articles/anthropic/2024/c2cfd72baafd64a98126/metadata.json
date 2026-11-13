@@ -32,21 +32,12 @@
   "content_hash": "dc1d3709d6642935accb43136af5f5d3b494bfe5de54dada0da9d4fdb7053a0c",
   "word_count": 1738,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "reinforcement learning",
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "provides the first empirical example of a large language model engaging in alignment faking"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-faking",
   "last_checked_at": "2026-11-13T05:11:28+00:00",
   "last_error": null,
@@ -54,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:28+00:00",
   "content_updated_at": "2026-11-13T05:11:28+00:00",
-  "path": "articles/anthropic/2024/c2cfd72baafd64a98126"
+  "path": "articles/anthropic/2024/c2cfd72baafd64a98126",
+  "classification_input_hash": "15901093ba301ddf9a2aeaef7674e77d75cab9907b3e9af3f04abee4cf841d46"
 }

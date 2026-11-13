@@ -30,14 +30,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "reinforcement learning",
-      "agent"
-    ]
+    "llm": "We gave several language models control over a range of robot bodies—including classic control toys, a simulated quadruped and humanoid, a robotic arm, and a real Unitree Go2"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-plays-robotics",
   "last_checked_at": "2026-11-13T05:07:04+00:00",
   "last_error": null,
@@ -45,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:04+00:00",
   "content_updated_at": "2026-11-13T05:07:04+00:00",
-  "path": "articles/anthropic/2026/527fa4738dcd75e9f00a"
+  "path": "articles/anthropic/2026/527fa4738dcd75e9f00a",
+  "classification_input_hash": "3e6ed0fdcd5c870b2ad15c979a08aa5258b509381fbfd382ec406bacc03130df"
 }

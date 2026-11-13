@@ -28,15 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We’ve released new versions of GPT‑3 and Codex which can edit or insert content into existing text, rather than just completing existing text.",
+    "productivity": "It works well for tasks like refactoring, adding documentation, translating between programming languages, and changing coding style."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-3-edit-insert",
   "last_checked_at": "2026-11-13T05:08:43+00:00",
   "last_error": null,
@@ -45,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:43+00:00",
   "content_updated_at": "2026-11-13T05:08:43+00:00",
   "path": "articles/openai/2022/7a828343fe90eb89fb43",
-  "feed_published_at": "2022-03-15"
+  "feed_published_at": "2022-03-15",
+  "classification_input_hash": "7c24640c760909facd0f521d99c71284ccb005b6e5e06d4396e20d6e1a2459d8"
 }

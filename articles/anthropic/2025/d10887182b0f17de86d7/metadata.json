@@ -21,24 +21,12 @@
   "content_hash": "abb19e192e2a73f0f07f832591661642723b3931fcfe0fe8efda2300ee31206a",
   "word_count": 1599,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ],
-    "life-sciences": [
-      "biomedical"
-    ]
+    "productivity": "uses Claude to help accounting teams accelerate their monthly close process, cutting 3 days off the timeline with 90% less time spent on bank reconciliation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-ai-agents-for-startups",
   "last_checked_at": "2026-11-13T05:12:00+00:00",
   "last_error": null,
@@ -46,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:00+00:00",
   "content_updated_at": "2026-11-13T05:12:00+00:00",
-  "path": "articles/anthropic/2025/d10887182b0f17de86d7"
+  "path": "articles/anthropic/2025/d10887182b0f17de86d7",
+  "classification_input_hash": "71b4761bbeb4c299e0987b469a1c2d8d35c5c29d42b95f3c625030b9f44216e3"
 }

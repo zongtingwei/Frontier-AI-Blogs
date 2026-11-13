@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "Claude ran 15 SQL queries synthesizing live data from six engineering systems: GitLab, Jira, Productboard, OpsLevel, Jellyfish, and incident tracking",
+    "productivity": "I can query our product database, write messaging docs, and build landing pages in the same session. That used to mean coordinating across three different teams."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/zapier-cowork-qa",
   "last_checked_at": "2026-11-13T05:09:14+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:14+00:00",
   "content_updated_at": "2026-11-13T05:09:14+00:00",
-  "path": "articles/anthropic/undated/88a6af834d64f1d9c7db"
+  "path": "articles/anthropic/undated/88a6af834d64f1d9c7db",
+  "classification_input_hash": "602527587e1d9210056f9caa4efaf6bf080dbb5412cae0249fd1965587e00dfb"
 }

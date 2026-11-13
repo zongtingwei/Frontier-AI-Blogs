@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "499bcbf3eebdf235071fa4309761e399aa4462fecf977caea61fe899a5eb34c7",
   "word_count": 300,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When Claude incorporates information from the web into its responses, it provides direct citations so you can easily fact check sources.",
+    "productivity": "**Sales teams** can transform account planning and drive higher win rates through informed conversations with prospects by analyzing industry trends"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/web-search",
   "last_checked_at": "2026-11-13T05:07:29+00:00",
   "last_error": null,
@@ -30,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:29+00:00",
   "content_updated_at": "2026-11-13T05:07:29+00:00",
-  "path": "articles/anthropic/2025/5bef253f76ece8d3653d"
+  "path": "articles/anthropic/2025/5bef253f76ece8d3653d",
+  "classification_input_hash": "8265ebc151b32ca40ac8d18f32b4a68f760cfc4437073166ee1fff95c9320963"
 }

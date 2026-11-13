@@ -25,15 +25,14 @@
   "content_hash": "598d1c628945c9f1b62b8702540d3489bbf8635ce6ffe343b098507e57c18cf5",
   "word_count": 780,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "Ultrafast is a high-speed mode in Codex, and for engineers at OpenAI, it’s become the default for incident response.",
+    "productivity": "investigations into security issues used to take an hour or two to pull structured and unstructured data together, normalize it, and provide context to make a decision. “Now that happens in 10 to 15 minutes,”"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-cut-incident-investigation",
   "last_checked_at": "2026-11-13T05:08:29+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:29+00:00",
   "content_updated_at": "2026-11-13T05:08:29+00:00",
   "path": "articles/openai/2026/742d30efdc4090c11a97",
-  "feed_published_at": "2026-10-26"
+  "feed_published_at": "2026-10-26",
+  "classification_input_hash": "c3b3d9acb93d82a8f07b11c50e1c61cbc108f709cd60ad33ae3ea2689402a593"
 }

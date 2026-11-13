@@ -21,20 +21,12 @@
   "content_hash": "bbb0e5b49aa7e492dcd6d6a12d02bb31b5f10ce69de8b9f3c64eba7933b9212b",
   "word_count": 2690,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "This post examines the mechanics and limitations of five patterns"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
   "last_checked_at": "2026-11-13T05:13:43+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:43+00:00",
   "content_updated_at": "2026-11-13T05:13:43+00:00",
-  "path": "articles/anthropic/2026/fb121103dc704c8c7824"
+  "path": "articles/anthropic/2026/fb121103dc704c8c7824",
+  "classification_input_hash": "d2b54e44fd2ff1a1743ac6f94e2f9d2e13b98e48d8f2ec2356f2a5004fcabaf3"
 }

@@ -32,11 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reinforcement learning"
-    ]
+    "llm": "We test the hypothesis that language models trained with reinforcement learning from human feedback (RLHF) have the capability to \"morally self-correct\" -- to avoid producing harmful outputs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models",
   "last_checked_at": "2026-11-13T05:06:53+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:53+00:00",
   "content_updated_at": "2026-11-13T05:06:53+00:00",
-  "path": "articles/anthropic/2023/4d5e87f558b04761562c"
+  "path": "articles/anthropic/2023/4d5e87f558b04761562c",
+  "classification_input_hash": "96ffe7f008ba7125c022e4999248dc4bdedd39d56de5a1351cd67d5cdfd47188"
 }

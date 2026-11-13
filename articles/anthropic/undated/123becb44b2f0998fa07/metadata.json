@@ -34,20 +34,12 @@
   "content_hash": "41d8d3736da79ecb9a05c9fb37ad3723313909304ad4bd08a581ac2de9ea6859",
   "word_count": 5276,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "We have since applied dictionary learning to the MLP activations of an 8-layer transformer, and identified a number of interesting features"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/jan-update/index.html",
   "last_checked_at": "2026-11-13T05:04:24+00:00",
   "last_error": null,
@@ -56,5 +48,6 @@
   "first_archived_at": "2026-11-13T05:04:24+00:00",
   "content_updated_at": "2026-11-13T05:04:24+00:00",
   "path": "articles/anthropic/undated/123becb44b2f0998fa07",
-  "feed_updated_at": "2024-01-23T00:00:00+00:00"
+  "feed_updated_at": "2024-01-23T00:00:00+00:00",
+  "classification_input_hash": "32485eb7a776a6784da22d1807040d64d1517d64c405537161edb326e949d197"
 }

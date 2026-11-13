@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "0a0d9f0e287e41c26e0d8ddf8d2c60bf74234ad5befcff470e852b1d64a28198",
   "word_count": 168,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "PixelCNNs are a recently proposed class of powerful generative models with tractable likelihood. Here we discuss our implementation of PixelCNNs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/pixelcnn-plus-plus",
   "last_checked_at": "2026-11-13T05:07:10+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:07:10+00:00",
   "content_updated_at": "2026-11-13T05:07:10+00:00",
   "path": "articles/openai/2017/54f60ca8fca3578bca5c",
-  "feed_published_at": "2017-01-19"
+  "feed_published_at": "2017-01-19",
+  "classification_input_hash": "0260c5acd3b59cab60b6b1f394685ffd8c91c6d4245d9d973db720fc5295461d"
 }

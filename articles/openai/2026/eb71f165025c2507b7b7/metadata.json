@@ -30,27 +30,19 @@
   "content_hash": "0c3e8aaa48506917e490dc50e5212de0d6ed9d630b8751c9adb1f2c64ee4886b",
   "word_count": 1554,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "optimizing processes such as load balancing, speculative decoding, caching, and kernel optimization, to get more output from the same hardware"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
   "last_checked_at": "2026-11-13T05:16:14+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:14+00:00",
-  "content_updated_at": "2026-11-13T05:16:14+00:00"
+  "content_updated_at": "2026-11-13T05:16:14+00:00",
+  "classification_input_hash": "65291ae59896c8061d357ba3720be5093a7a0dbf67bc5112aa32265b0b4c4269"
 }

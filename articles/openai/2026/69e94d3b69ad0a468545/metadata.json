@@ -24,14 +24,14 @@
   "content_hash": "fad36f884b37f71fb41ffef3ed7a9a886403f29c1c75516f6b0fabb10d0e0ce8",
   "word_count": 1155,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "With today’s powerful coding models and tools like Codex, building your own games has never been easier",
+    "productivity": "Ask Codex to run the ROM, send a sequence of button presses, and capture a frame after each step."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/build-a-game-with-modretro-chromatic",
   "last_checked_at": "2026-11-13T05:19:42+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:08:04+00:00",
   "path": "articles/openai/2026/69e94d3b69ad0a468545",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "97f78a5178c70f98af95882367df2506851e00491381cb4fc4c9cfd1f6950584"
 }

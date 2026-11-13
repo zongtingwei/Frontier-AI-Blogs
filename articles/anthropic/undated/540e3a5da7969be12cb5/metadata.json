@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Today the team runs a split-model approach. Claude Sonnet 4.6 handles the bulk of content generation and reasoning",
+    "productivity": "90%+ reduction in content production time, compressing a one-to-three-week workflow into a 10-minute interview session"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pressmaster",
   "last_checked_at": "2026-11-13T05:07:08+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:08+00:00",
   "content_updated_at": "2026-11-13T05:07:08+00:00",
-  "path": "articles/anthropic/undated/540e3a5da7969be12cb5"
+  "path": "articles/anthropic/undated/540e3a5da7969be12cb5",
+  "classification_input_hash": "f3cbe312e3a8d5febc386da8141a51c47760661543414aae0debcd538e1780a8"
 }

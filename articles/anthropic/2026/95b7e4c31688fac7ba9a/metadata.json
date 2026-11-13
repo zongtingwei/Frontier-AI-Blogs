@@ -39,22 +39,12 @@
   "content_hash": "32b7950d9ad2bc93a61120681ca241711bcc30798c141ea1ab8bd1eff6e1ca1d",
   "word_count": 13944,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "presentation",
-      "document"
-    ]
+    "llm": "Mythos Preview is capable of identifying and then exploiting zero-day vulnerabilities in every major operating system and every major web browser"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/mythos-preview",
   "last_checked_at": "2026-11-13T05:09:46+00:00",
   "last_error": null,
@@ -62,5 +52,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:46+00:00",
   "content_updated_at": "2026-11-13T05:09:46+00:00",
-  "path": "articles/anthropic/2026/95b7e4c31688fac7ba9a"
+  "path": "articles/anthropic/2026/95b7e4c31688fac7ba9a",
+  "classification_input_hash": "a346b4c6f4475d0f22d2f80d6254adb500650c9f7f7f9e530d577619603ba752"
 }

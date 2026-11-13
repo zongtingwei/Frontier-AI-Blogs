@@ -31,11 +31,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "productivity": "We see signs of increased productivity elsewhere: we’ve closed more sales per sales representative, and processed more contracts."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/expectations-for-the-future",
   "last_checked_at": "2026-11-13T05:07:59+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
   "content_updated_at": "2026-11-13T05:07:59+00:00",
-  "path": "articles/anthropic/2026/674c86d905c0f32e3408"
+  "path": "articles/anthropic/2026/674c86d905c0f32e3408",
+  "classification_input_hash": "4be6ffa7b7874703d021779bd9daab723619ff23b5a8f4a8f2bbbbf2299377e1"
 }

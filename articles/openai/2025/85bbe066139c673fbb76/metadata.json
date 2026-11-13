@@ -32,23 +32,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "llm": "Large language model (LLM) performance and safety in health continue to advance",
+    "productivity": "This copilot is integrated into the electronic health record Penda clinicians use every day and runs in the background during every visit.",
+    "life-sciences": "clinicians with AI Consult had a 16% relative reduction in diagnostic errors and a 13% reduction in treatment errors compared to those without."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-clinical-copilot-penda-health",
   "last_checked_at": "2026-11-13T05:09:10+00:00",
   "last_error": null,
@@ -57,5 +45,6 @@
   "first_archived_at": "2026-11-13T05:09:10+00:00",
   "content_updated_at": "2026-11-13T05:09:10+00:00",
   "path": "articles/openai/2025/85bbe066139c673fbb76",
-  "feed_published_at": "2025-07-22"
+  "feed_published_at": "2025-07-22",
+  "classification_input_hash": "6f5580bf81fad7b46abd87db9ccfe7ab251f8a9adf5ce3995a87c2314e39cf38"
 }

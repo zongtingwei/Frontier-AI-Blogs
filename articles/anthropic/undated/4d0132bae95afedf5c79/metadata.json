@@ -25,19 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "coding"
-    ]
+    "llm": "eSentire’s Atlas platform runs Claude Opus 4.6 on Amazon Bedrock through Agent SDK in a multi-agent architecture that mirrors the workflow of a senior SOC analyst.",
+    "productivity": "Each case follows a structured analytical workflow that would take a senior analyst hours to replicate manually, with multiple sub-agents collaborating on each case."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/esentire",
   "last_checked_at": "2026-11-13T05:06:52+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:52+00:00",
   "content_updated_at": "2026-11-13T05:06:52+00:00",
-  "path": "articles/anthropic/undated/4d0132bae95afedf5c79"
+  "path": "articles/anthropic/undated/4d0132bae95afedf5c79",
+  "classification_input_hash": "e449d82ed8cb4a8be2467bfa3b5889d3a6bf864b4741086389cb029dc0e3200f"
 }

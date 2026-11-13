@@ -21,22 +21,12 @@
   "content_hash": "425018f9bd69be9fb13a1ebceb58a408609d74942e5835d7eac6aeec38ed640e",
   "word_count": 1367,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "document",
-      "meeting",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "roughly half of all usage comprises “the work around the work”—tasks that are part of a broad swath of jobs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-people-are-using-claude-cowork",
   "last_checked_at": "2026-11-13T05:08:01+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:01+00:00",
   "content_updated_at": "2026-11-13T05:08:01+00:00",
-  "path": "articles/anthropic/2026/67f824835272c7c9cf05"
+  "path": "articles/anthropic/2026/67f824835272c7c9cf05",
+  "classification_input_hash": "6cff80e24489204ce075416fe5a317e491833844b3556680454cd1358a94eb06"
 }

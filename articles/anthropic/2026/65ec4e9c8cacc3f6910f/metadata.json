@@ -25,21 +25,12 @@
   "content_hash": "7862e5b21748d8004a769b9923f0a434d22dda23a04e279126123cbd7f7eceec",
   "word_count": 2804,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "workflow",
-      "collaboration"
-    ]
+    "productivity": "skills designed to help with research, prep, and documentation tasks that occupy an advisor’s time and keep them from client-facing work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-financial-advisors",
   "last_checked_at": "2026-11-13T05:07:55+00:00",
   "last_error": null,
@@ -47,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:55+00:00",
   "content_updated_at": "2026-11-13T05:07:55+00:00",
-  "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f"
+  "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f",
+  "classification_input_hash": "6a4f6c2880a69ef6d1e4d5158e05edee5d95277d9076df90aa7eded17f7fb1b4"
 }

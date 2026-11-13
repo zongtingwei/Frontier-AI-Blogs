@@ -25,19 +25,9 @@
   "language": "en",
   "content_hash": "f1be1abf030c312d44f6886acfe110cb513f4a39b7dc7be4534fd9540d293dcd",
   "word_count": 95,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/circuits-updates-august-2024",
   "last_checked_at": "2026-11-13T05:13:49+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:49+00:00",
   "content_updated_at": "2026-11-13T05:13:49+00:00",
-  "path": "articles/anthropic/2024/fe980da61d6c6c06386b"
+  "path": "articles/anthropic/2024/fe980da61d6c6c06386b",
+  "classification_input_hash": "aac0653d51f340334cac11f10f81687d26397a86578900163fc5561e9bcc158f"
 }

@@ -26,9 +26,13 @@
   "language": "en-US",
   "content_hash": "e1abcf0d2c043fe11dd0eb453341dca75e53310f29268324d5d0df3a48e00ed5",
   "word_count": 665,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Separate research by OpenAI about ChatGPT usage at work shows that while AI adoption is accelerating, it remains uneven"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
   "last_checked_at": "2026-11-13T05:08:02+00:00",
   "last_error": null,
@@ -37,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:02+00:00",
   "content_updated_at": "2026-11-13T05:08:02+00:00",
   "path": "articles/openai/2025/68542ab316d77bf7140a",
-  "feed_published_at": "2025-10-06"
+  "feed_published_at": "2025-10-06",
+  "classification_input_hash": "a873f917eb7f253a52ca4042c70cc0606b5332643a53ac343ab62254730599bd"
 }

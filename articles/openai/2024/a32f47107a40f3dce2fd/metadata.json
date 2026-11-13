@@ -26,7 +26,7 @@
   "word_count": 420,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-welcomes-cfo-cpo",
   "last_checked_at": "2026-11-13T05:10:18+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:10:18+00:00",
   "content_updated_at": "2026-11-13T05:10:18+00:00",
   "path": "articles/openai/2024/a32f47107a40f3dce2fd",
-  "feed_published_at": "2024-06-10"
+  "feed_published_at": "2024-06-10",
+  "classification_input_hash": "c6c0c17fecd2a017383d7464fdb37e84118d884bb22c2d2fc3801c8d39cd0b23"
 }

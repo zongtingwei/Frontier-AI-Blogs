@@ -32,16 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "designing evaluations, and improving performance on them without fooling yourself, is hard",
+    "productivity": "you can run `/claude-api build-eval` to build an evaluation inside your codebase, and run `/claude-api hillclimb` to improve your application against it"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing",
   "last_checked_at": "2026-11-13T05:07:37+00:00",
   "last_error": null,
@@ -49,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:37+00:00",
   "content_updated_at": "2026-11-13T05:07:37+00:00",
-  "path": "articles/anthropic/2026/5f38f7da2d8e299dcd0c"
+  "path": "articles/anthropic/2026/5f38f7da2d8e299dcd0c",
+  "classification_input_hash": "64d9cd89f1e173ac2681df2feb0d1dacf90d960bfff6ca7c87050c9433dc04bb"
 }

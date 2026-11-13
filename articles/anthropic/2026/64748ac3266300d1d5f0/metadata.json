@@ -30,15 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "it makes the model even more proactive, and it works better with a full team",
+    "productivity": "65% of our product team’s code is created by our internal version of Claude Tag"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude-tag",
   "last_checked_at": "2026-11-13T05:07:51+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:51+00:00",
   "content_updated_at": "2026-11-13T05:07:51+00:00",
-  "path": "articles/anthropic/2026/64748ac3266300d1d5f0"
+  "path": "articles/anthropic/2026/64748ac3266300d1d5f0",
+  "classification_input_hash": "1a50a04a8f581f44edc5261b6ca5a3ca705e236a71d6e7a1c82e590060c6570e"
 }

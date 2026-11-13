@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "Claude Sonnet 4 now supports up to 1 million tokens of context—a 5x increase that lets you process entire codebases, synthesize extensive document sets, and build agents",
+    "productivity": "Large-scale code analysis: Load entire codebases including source files, tests, and documentation. Claude can understand project architecture, identify cross-file dependencies"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/1m-context",
   "last_checked_at": "2026-11-13T05:06:44+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:44+00:00",
   "content_updated_at": "2026-11-13T05:06:44+00:00",
-  "path": "articles/anthropic/2025/49b2d715a3af2e36f2e6"
+  "path": "articles/anthropic/2025/49b2d715a3af2e36f2e6",
+  "classification_input_hash": "e8cf1aa46868c24c2f3201720a975218579f44c91ec2996fe8b34eb37727d4ef"
 }

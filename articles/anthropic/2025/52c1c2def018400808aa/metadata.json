@@ -25,16 +25,9 @@
   "language": "en",
   "content_hash": "8517fd43e31080040c443e33f1fdb4c57f3ecae1f4533f15e5b442ee38ebae1d",
   "word_count": 333,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
   "last_checked_at": "2026-11-13T05:07:04+00:00",
   "last_error": null,
@@ -42,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:04+00:00",
   "content_updated_at": "2026-11-13T05:07:04+00:00",
-  "path": "articles/anthropic/2025/52c1c2def018400808aa"
+  "path": "articles/anthropic/2025/52c1c2def018400808aa",
+  "classification_input_hash": "587978b218b286de951a758764f1c08ac10c612e6e85d1581af522c5df940f04"
 }

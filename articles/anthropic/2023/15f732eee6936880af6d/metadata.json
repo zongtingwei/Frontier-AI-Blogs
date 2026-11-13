@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "2f6f3dbb6b801ddaf4012a0d2196d12be3fa0d4887107d38f6b8bdc034c3405c",
   "word_count": 288,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "decomposing representations into independent components is necessary to escape the curse of dimensionality and understand neural networks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/distributed-representations-composition-superposition",
   "last_checked_at": "2026-11-13T05:04:32+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:32+00:00",
   "content_updated_at": "2026-11-13T05:04:32+00:00",
-  "path": "articles/anthropic/2023/15f732eee6936880af6d"
+  "path": "articles/anthropic/2023/15f732eee6936880af6d",
+  "classification_input_hash": "8b48568de37245f52d1947190709073e710ba2932a2cf7f43ca0392e27770da4"
 }

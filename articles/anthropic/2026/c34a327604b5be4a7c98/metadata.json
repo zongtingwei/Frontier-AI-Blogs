@@ -27,25 +27,13 @@
   "word_count": 1433,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "protein",
-      "life sciences",
-      "molecular"
-    ]
+    "llm": "our automated behavioral audit found Opus 5 to be our most aligned model to date",
+    "life-sciences": "our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-5",
   "last_checked_at": "2026-11-13T05:11:30+00:00",
   "last_error": null,
@@ -53,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:30+00:00",
   "content_updated_at": "2026-11-13T05:11:30+00:00",
-  "path": "articles/anthropic/2026/c34a327604b5be4a7c98"
+  "path": "articles/anthropic/2026/c34a327604b5be4a7c98",
+  "classification_input_hash": "1c36fe91f890d408fa11a1328bf3c49ee6a064ad79da841d0b9a9be5e61b08cb"
 }

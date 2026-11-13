@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Greptile also makes heavy use of the SDK’s sub-agent capabilities. One sub-agent handles memory retrieval",
+    "productivity": "helping engineering teams catch bugs and anti-patterns before they ship to production"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/greptile",
   "last_checked_at": "2026-11-13T05:03:53+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:53+00:00",
   "content_updated_at": "2026-11-13T05:03:53+00:00",
-  "path": "articles/anthropic/undated/05db8ce19b960411a866"
+  "path": "articles/anthropic/undated/05db8ce19b960411a866",
+  "classification_input_hash": "c69a37151ebdc8f5acba07f05df264de6b1f321555c0f3401796aa74520a64a9"
 }

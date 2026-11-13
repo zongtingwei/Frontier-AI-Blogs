@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Security workflows demand something specific: following complex multi-step instructions with precision, reasoning across large volumes of evidence, and producing structured output where every conclusion cites specific supporting data.",
+    "productivity": "100% of the engineers work with Claude Code as a core part of their development workflow."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/artemis",
   "last_checked_at": "2026-11-13T05:11:16+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:16+00:00",
   "content_updated_at": "2026-11-13T05:11:16+00:00",
-  "path": "articles/anthropic/undated/bc8f3e2133bf8e9229eb"
+  "path": "articles/anthropic/undated/bc8f3e2133bf8e9229eb",
+  "classification_input_hash": "5afdd56b169a9d58648b4e4f21b3431f2137e11e16350350b5eefad1f2b02691"
 }

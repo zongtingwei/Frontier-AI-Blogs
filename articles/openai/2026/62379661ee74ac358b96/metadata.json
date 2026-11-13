@@ -29,20 +29,19 @@
   "content_hash": "755683fc38ae5c3a2d4704c8ab2fdb650cb34c09721d9c17b370f78a97b4c654",
   "word_count": 307,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "productivity": "Sift through many sources faster and capture the important details with citations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/research",
   "last_checked_at": "2026-11-13T05:17:45+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:45+00:00",
-  "content_updated_at": "2026-11-13T05:17:45+00:00"
+  "content_updated_at": "2026-11-13T05:17:45+00:00",
+  "classification_input_hash": "e969b5d41d4afe15ac00e2f478fd68f1dbabf44fa42aa04783656dedda108270"
 }

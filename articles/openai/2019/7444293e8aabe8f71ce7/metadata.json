@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "a0edd88da3ad19a078c3c2b476a08d4609e98f5d391602e7957133f497472b6d",
   "word_count": 152,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The present work evaluates 32 attacks of 5 different types against models adversarially trained on a 100-class subset of ImageNet."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types",
   "last_checked_at": "2026-11-13T05:08:29+00:00",
   "last_error": null,
@@ -36,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:08:29+00:00",
   "content_updated_at": "2026-11-13T05:08:29+00:00",
   "path": "articles/openai/2019/7444293e8aabe8f71ce7",
-  "feed_published_at": "2019-05-03"
+  "feed_published_at": "2019-05-03",
+  "classification_input_hash": "84f1ad215b232e0ec1e4ca440e8c5825bf3c12cd1a03ee81d40250957a208dd5"
 }

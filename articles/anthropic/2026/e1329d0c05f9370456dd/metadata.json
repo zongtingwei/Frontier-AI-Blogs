@@ -30,14 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "agents continue to accelerate code generation and review",
+    "productivity": "we built a deterministic test impact analysis or test selection service that determines which tests run on each change"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic",
   "last_checked_at": "2026-11-13T05:12:42+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
   "content_updated_at": "2026-11-13T05:12:42+00:00",
-  "path": "articles/anthropic/2026/e1329d0c05f9370456dd"
+  "path": "articles/anthropic/2026/e1329d0c05f9370456dd",
+  "classification_input_hash": "86d8644de8d917358004d26ae98d544b43c66e2f052d36803f065bed88476e2c"
 }

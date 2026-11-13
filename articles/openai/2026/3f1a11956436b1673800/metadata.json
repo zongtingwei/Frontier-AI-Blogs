@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "Before deploying a model, we evaluate its capabilities and risks, train it to follow safety requirements, and test whether its safeguards hold up"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/broad-access-through-consistent-standards",
   "last_checked_at": "2026-11-13T05:06:20+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:20+00:00",
   "content_updated_at": "2026-11-13T05:06:20+00:00",
   "path": "articles/openai/2026/3f1a11956436b1673800",
-  "feed_published_at": "2026-10-21"
+  "feed_published_at": "2026-10-21",
+  "classification_input_hash": "fc15a8e57444519a3a147f606d5bcf13c841469db053514e2d863629dc67c7d0"
 }

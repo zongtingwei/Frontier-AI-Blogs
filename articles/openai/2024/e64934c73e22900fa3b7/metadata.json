@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "d205c260d731ef5f52be4ffaebc852e20d3ee210f7cda6ad7c06fc16c63bacb5",
   "word_count": 511,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/a-content-and-product-partnership-with-vox-media",
   "last_checked_at": "2026-11-13T05:12:55+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:12:55+00:00",
   "content_updated_at": "2026-11-13T05:12:55+00:00",
   "path": "articles/openai/2024/e64934c73e22900fa3b7",
-  "feed_published_at": "2024-05-29"
+  "feed_published_at": "2024-05-29",
+  "classification_input_hash": "7eb51c8cd305ae32a2a1f97c2e3a1c8281e3c62c0acda3a52df382cdd102f4ee"
 }

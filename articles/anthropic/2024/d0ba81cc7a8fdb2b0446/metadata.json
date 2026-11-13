@@ -28,22 +28,12 @@
   "content_hash": "80cdef2f5a1a6623960f3d1fb1fb5160b229f1bf719e51f416fa46c4beb2fb6b",
   "word_count": 1390,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "meeting"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "we will not train or deploy models unless we have implemented safety and security measures that keep risks below acceptable levels"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy",
   "last_checked_at": "2026-11-13T05:11:59+00:00",
   "last_error": null,
@@ -51,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:59+00:00",
   "content_updated_at": "2026-11-13T05:11:59+00:00",
-  "path": "articles/anthropic/2024/d0ba81cc7a8fdb2b0446"
+  "path": "articles/anthropic/2024/d0ba81cc7a8fdb2b0446",
+  "classification_input_hash": "f8a35ed4b1d8f127b268bc7cc45963f6f64181d4a78c074e4c5fbab64f143553"
 }

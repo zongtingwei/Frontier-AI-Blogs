@@ -27,11 +27,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "productivity": "train Goodwill employment specialists to use ChatGPT to support job-seekers with resume feedback, mock interviews, and career guidance"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/scaling-the-openai-academy",
   "last_checked_at": "2026-11-13T05:19:33+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:12:07+00:00",
   "path": "articles/openai/2025/d39272b5bc5d25676884",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "389a57be9372da5be3d94f44ebf09006ece3a61161969c9b153acd262b2ce882"
 }

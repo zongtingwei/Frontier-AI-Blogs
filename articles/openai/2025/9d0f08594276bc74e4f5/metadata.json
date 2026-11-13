@@ -27,11 +27,15 @@
   "page_published_at": "2025-04-24",
   "content_hash": "dadad9161051c4374504c7858fd147fd71d837e8a0486d7ce45f0a89d5d78db0",
   "word_count": 28,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "reference_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "Hands-on demos of OpenAI o3, image generation, memory and internal knowledge."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025",
   "last_checked_at": "2026-11-13T05:15:46+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:46+00:00",
   "content_updated_at": "2026-11-13T05:15:46+00:00",
-  "path": "articles/openai/2025/9d0f08594276bc74e4f5"
+  "path": "articles/openai/2025/9d0f08594276bc74e4f5",
+  "classification_input_hash": "78c5523bfbba91440d33bb446a47103238247b4c8dd46a9f4a0a5e087f3117a6"
 }

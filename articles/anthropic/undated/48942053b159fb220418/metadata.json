@@ -21,19 +21,12 @@
   "content_hash": "667f189c68cb05a23aadfe5ce06e7fa835eb4e27fffdb37e8e34a3f36958af63",
   "word_count": 745,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Saving hundreds of hours with automated gathering of 10-K URLs, LinkedIn profile summaries, and contact research"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/clay",
   "last_checked_at": "2026-11-13T05:06:41+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
   "content_updated_at": "2026-11-13T05:06:41+00:00",
-  "path": "articles/anthropic/undated/48942053b159fb220418"
+  "path": "articles/anthropic/undated/48942053b159fb220418",
+  "classification_input_hash": "d7e56bad9c818659eabcef4a2fae99d3fd5b6d110de525cc8b1331047c708d61"
 }

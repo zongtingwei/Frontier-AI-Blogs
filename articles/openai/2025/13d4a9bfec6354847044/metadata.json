@@ -26,24 +26,12 @@
   "content_hash": "7529721bd710d8635a8bf9c23473fdaa993bc732ee42bdd15907421730075e19",
   "word_count": 207,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "medicine"
-    ]
+    "llm": "trained on real-world software engineering tasks like PR creation, code review, frontend coding and Q&A"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
   "last_checked_at": "2026-11-13T05:04:31+00:00",
   "last_error": null,
@@ -52,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:04:31+00:00",
   "content_updated_at": "2026-11-13T05:04:31+00:00",
   "path": "articles/openai/2025/13d4a9bfec6354847044",
-  "feed_published_at": "2025-11-19"
+  "feed_published_at": "2025-11-19",
+  "classification_input_hash": "c55f354cdde5a52749f37db5c450684d68656cf78ce52d3a3872fffbd04b34eb"
 }

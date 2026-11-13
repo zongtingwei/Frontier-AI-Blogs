@@ -20,21 +20,9 @@
   "language": "en",
   "content_hash": "bf8ac73218b2c6e1e150c03db6bf8f04ccf2928925e6b7eef06132b3da0692c9",
   "word_count": 940,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace",
   "last_checked_at": "2026-11-13T05:07:26+00:00",
   "last_error": null,
@@ -42,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:26+00:00",
   "content_updated_at": "2026-11-13T05:07:26+00:00",
-  "path": "articles/anthropic/2026/59dae8a2ec32ad993753"
+  "path": "articles/anthropic/2026/59dae8a2ec32ad993753",
+  "classification_input_hash": "a8567e201040160cd07997d6ac8c7716e18b23e07c846a989fb103844efe95d6"
 }

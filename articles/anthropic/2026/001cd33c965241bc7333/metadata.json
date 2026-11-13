@@ -25,14 +25,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Claude can now generate spreadsheets with tabs, formulas, formatting, and drop-downs, often from just a prompt like asking for a campaign tracker or a hiring budget."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
   "last_checked_at": "2026-11-13T05:03:24+00:00",
   "last_error": null,
@@ -40,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:24+00:00",
   "content_updated_at": "2026-11-13T05:03:24+00:00",
-  "path": "articles/anthropic/2026/001cd33c965241bc7333"
+  "path": "articles/anthropic/2026/001cd33c965241bc7333",
+  "classification_input_hash": "d477473d061239a849f150b261ab97a66e14ecd47cf13b1791ad312ec92f5cd0"
 }

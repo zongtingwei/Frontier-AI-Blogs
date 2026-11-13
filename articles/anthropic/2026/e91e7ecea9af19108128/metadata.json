@@ -30,17 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow"
-    ]
+    "llm": "Henji runs on Sonnet, and when it reaches a decision it can't make on its own, it asks Opus for advice",
+    "productivity": "the fleet saves me around 60 hours of work"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
   "last_checked_at": "2026-11-13T05:12:59+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:59+00:00",
   "content_updated_at": "2026-11-13T05:12:59+00:00",
-  "path": "articles/anthropic/2026/e91e7ecea9af19108128"
+  "path": "articles/anthropic/2026/e91e7ecea9af19108128",
+  "classification_input_hash": "41b167d2080fbd405867fdd60c46fecd24105c305f5a98113a07813ba187304b"
 }

@@ -25,16 +25,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "productivity": "We didn't even need Claude Code, that's the amazing thing. Once you have the base HTML file, making changes is a quick process you can just do with natural language.",
+    "life-sciences": "Having these visualizations made for better health outcomes in Burkina Faso—that's the story that we need to share."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/irc-qa",
   "last_checked_at": "2026-11-13T05:07:47+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:47+00:00",
   "content_updated_at": "2026-11-13T05:07:47+00:00",
-  "path": "articles/anthropic/undated/623831fbf44eaf2bf8d8"
+  "path": "articles/anthropic/undated/623831fbf44eaf2bf8d8",
+  "classification_input_hash": "e1556870c0cc20b99ecdb2627b052e6b24a57d1dc610cc5e531e8ca97a77929f"
 }

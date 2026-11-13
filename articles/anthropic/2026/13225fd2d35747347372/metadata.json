@@ -29,21 +29,12 @@
   "content_hash": "8b4f8048b3643caaf8bfa45f509fde5b5059eef322045b9640d3987c673a0804",
   "word_count": 2911,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
   "last_checked_at": "2026-11-13T05:04:28+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:28+00:00",
   "content_updated_at": "2026-11-13T05:04:28+00:00",
-  "path": "articles/anthropic/2026/13225fd2d35747347372"
+  "path": "articles/anthropic/2026/13225fd2d35747347372",
+  "classification_input_hash": "0dd345795b782d95cce1487f4f9465fd4034e3d0b8e01439cffddf8908bc467a"
 }

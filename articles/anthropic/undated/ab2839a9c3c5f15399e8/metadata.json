@@ -21,24 +21,12 @@
   "content_hash": "acf89a983c119f903437c795f7a0f962f0759d555179f94294828f090f072eff",
   "word_count": 1872,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "document",
-      "meeting",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "productivity": "market and competitor research that would have taken two days can now be done in minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/airtree",
   "last_checked_at": "2026-11-13T05:10:34+00:00",
   "last_error": null,
@@ -46,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:34+00:00",
   "content_updated_at": "2026-11-13T05:10:34+00:00",
-  "path": "articles/anthropic/undated/ab2839a9c3c5f15399e8"
+  "path": "articles/anthropic/undated/ab2839a9c3c5f15399e8",
+  "classification_input_hash": "39f6f6bc7332138e16d75aa5605a09c47a25bf21b56fd650c0187f001b38f0b4"
 }

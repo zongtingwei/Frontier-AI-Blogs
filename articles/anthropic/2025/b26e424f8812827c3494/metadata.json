@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "A hook is a custom shell command that you create to execute automatically when a targeted event occurs in your Claude Code session",
+    "productivity": "Learn how to configure Claude Code hooks to automate repetitive tasks, enforce project rules"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-configure-hooks",
   "last_checked_at": "2026-11-13T05:10:52+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
   "content_updated_at": "2026-11-13T05:10:52+00:00",
-  "path": "articles/anthropic/2025/b26e424f8812827c3494"
+  "path": "articles/anthropic/2025/b26e424f8812827c3494",
+  "classification_input_hash": "0616436d73affe11f298d217bb851a95cc198cf7d1a90ddefafe1ee7b585b955"
 }

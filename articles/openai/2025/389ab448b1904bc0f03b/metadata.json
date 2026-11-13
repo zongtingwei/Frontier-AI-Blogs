@@ -26,22 +26,12 @@
   "content_hash": "b2c864ee5e80a6d27e5d9b30afc831462a677df8e89f96b2bc09087557ac2ccf",
   "word_count": 1438,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "post-training",
-      "alignment",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "We trained our models on the joint distribution of online images and text, learning not just how images relate to language, but how they relate to each other."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-4o-image-generation",
   "last_checked_at": "2026-11-13T05:06:05+00:00",
   "last_error": null,
@@ -50,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:06:05+00:00",
   "content_updated_at": "2026-11-13T05:06:05+00:00",
   "path": "articles/openai/2025/389ab448b1904bc0f03b",
-  "feed_published_at": "2025-03-25"
+  "feed_published_at": "2025-03-25",
+  "classification_input_hash": "8a4895e37490f18729d05e033641fad263703497f1a7362f67d1b53ec2360bf3"
 }

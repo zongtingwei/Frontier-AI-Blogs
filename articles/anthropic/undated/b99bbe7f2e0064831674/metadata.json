@@ -21,14 +21,14 @@
   "content_hash": "f538ce99f99c2756b8553cbf2aece55f0725fa705bcb0e3098d0b896ea205d92",
   "word_count": 1140,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Kindora runs three Claude models matched to different jobs inside the live product. Claude Sonnet 4.6 powers the AI assistant",
+    "productivity": "He tested it himself, practicing a pitch to a real foundation."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/kindora",
   "last_checked_at": "2026-11-13T05:11:07+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:07+00:00",
   "content_updated_at": "2026-11-13T05:11:07+00:00",
-  "path": "articles/anthropic/undated/b99bbe7f2e0064831674"
+  "path": "articles/anthropic/undated/b99bbe7f2e0064831674",
+  "classification_input_hash": "969c6f88b3c822a7eac9a8ca709ce7e7c1760e6c60d42acb24e6cd0a095899e7"
 }

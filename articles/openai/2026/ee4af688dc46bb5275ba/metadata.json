@@ -23,19 +23,9 @@
   "language": "en-US",
   "content_hash": "86450a6daefe7dcf6c84fa11023bfde36c3bd30a7d6c5b82b2148aff8d4a458f",
   "word_count": 700,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-for-self-empowerment",
   "last_checked_at": "2026-11-13T05:16:43+00:00",
   "last_error": null,
@@ -45,5 +35,6 @@
   "content_updated_at": "2026-11-13T05:13:16+00:00",
   "path": "articles/openai/2026/ee4af688dc46bb5275ba",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "04d1ce3053f0defbbf0b30bccf527997c54d9e7107b0e4431af700448406a4b5"
 }

@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Since the rollout of its AI text creator, tasks that may have taken users 10 hours may now only take 10 minutes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/wix",
   "last_checked_at": "2026-11-13T05:04:31+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:31+00:00",
   "content_updated_at": "2026-11-13T05:04:31+00:00",
   "path": "articles/openai/2025/15311c4f8d51652cabc6",
-  "feed_published_at": "2025-05-29"
+  "feed_published_at": "2025-05-29",
+  "classification_input_hash": "814d783da286def4e876afc56e0daa94b406f3f9be909f3459e0ec134e712b7c"
 }

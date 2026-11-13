@@ -23,19 +23,12 @@
   "content_hash": "0ca6c081290066cc8b7d3ca8f9876e834ef4e7ce2899c1703ad3c70f8528f30f",
   "word_count": 690,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "Tool use, which enables Claude to interact with external tools and APIs, is now generally available across the entire Claude 3 model family on the Anthropic Messages API"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/tool-use-ga",
   "last_checked_at": "2026-11-13T05:03:49+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:49+00:00",
   "content_updated_at": "2026-11-13T05:03:49+00:00",
-  "path": "articles/anthropic/2024/0456cc50e653e620998e"
+  "path": "articles/anthropic/2024/0456cc50e653e620998e",
+  "classification_input_hash": "90ba58e383f46e0433f2cdfe18f55dc5e09f23f87640f77e3d279da9f36b6320"
 }

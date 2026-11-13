@@ -29,24 +29,9 @@
   "language": "en",
   "content_hash": "3ce831f7b832430e9be515c5806a627dccd4b99d71ef7742ecc2a098f1b884b2",
   "word_count": 1203,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare",
-      "medicine"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
   "last_checked_at": "2026-11-13T05:10:10+00:00",
   "last_error": null,
@@ -54,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:10+00:00",
   "content_updated_at": "2026-11-13T05:10:10+00:00",
-  "path": "articles/anthropic/2025/a05ac2a749c14fc0e372"
+  "path": "articles/anthropic/2025/a05ac2a749c14fc0e372",
+  "classification_input_hash": "a0a0bec912cc603629b075071219990b699130241c88ff885822949a5de3dd77"
 }

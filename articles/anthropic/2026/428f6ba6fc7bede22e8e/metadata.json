@@ -39,19 +39,14 @@
   "content_hash": "b29a0edb342c3a314880207379235caddd0ec6a992a8ba1e486db6b9874ad8cb",
   "word_count": 13779,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "success rates drop from around 60% for sub-hour tasks to roughly 45% for tasks estimated to take humans 5+ hours",
+    "productivity": "we revisit that analysis, incorporating the task success primitive introduced in this report and a richer treatment of task complementarity"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
   "last_checked_at": "2026-11-13T05:06:28+00:00",
   "last_error": null,
@@ -59,5 +54,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:28+00:00",
   "content_updated_at": "2026-11-13T05:06:28+00:00",
-  "path": "articles/anthropic/2026/428f6ba6fc7bede22e8e"
+  "path": "articles/anthropic/2026/428f6ba6fc7bede22e8e",
+  "classification_input_hash": "dd14dc63c6b8f5abfd8984928a2dbf8409013bf452e810950b452da99c681d5c"
 }

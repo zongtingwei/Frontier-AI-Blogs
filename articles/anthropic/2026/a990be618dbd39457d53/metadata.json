@@ -24,12 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/salesforce-in-claude",
   "last_checked_at": "2026-11-13T05:10:29+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:29+00:00",
   "content_updated_at": "2026-11-13T05:10:29+00:00",
-  "path": "articles/anthropic/2026/a990be618dbd39457d53"
+  "path": "articles/anthropic/2026/a990be618dbd39457d53",
+  "classification_input_hash": "4be8ed50c4cbd2d047ced6f71a3f9a36018b95ad5c6db48c71616adbbbc9fe63"
 }

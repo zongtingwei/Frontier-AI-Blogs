@@ -28,15 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "post-training",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ]
+    "llm": "We study whether automated alignment researchers (AARs) can post-train to mitigate alignment failures by proposing training methods and data to simultaneously optimize multiple safety benchmarks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/automated-alignment-researchers",
   "last_checked_at": "2026-11-13T05:16:35+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "content_updated_at": "2026-11-13T05:10:07+00:00",
   "path": "articles/anthropic/undated/9f49e2c2ea792062125a",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "315a89f06e55bde3047a087798e8dc43faa6923d51fbfa2f5abf09e3050adcaf"
 }

@@ -28,12 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "alignment"
-    ]
+    "llm": "research on the safety and alignment of advanced AI systems"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-safety-fellowship",
   "last_checked_at": "2026-11-13T05:03:50+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:03:50+00:00",
   "content_updated_at": "2026-11-13T05:03:50+00:00",
   "path": "articles/openai/2026/047e7bac94f5b9df19e5",
-  "feed_published_at": "2026-04-06"
+  "feed_published_at": "2026-04-06",
+  "classification_input_hash": "0e5baa2f1d679598b08077d6a6560b44e82e28478f04f3d80413382e70c2b537"
 }

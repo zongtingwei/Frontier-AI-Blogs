@@ -28,11 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "advanced models undergo rigorous review before deployment to understand their capabilities and determine whether safeguards are sufficient"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
   "last_checked_at": "2026-11-13T05:13:21+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:13:21+00:00",
   "content_updated_at": "2026-11-13T05:13:21+00:00",
   "path": "articles/openai/2026/f0aa91974e0ad6ca5868",
-  "feed_published_at": "2026-08-18"
+  "feed_published_at": "2026-08-18",
+  "classification_input_hash": "06d9f0de8fbfd58c177519fed6f940462b937d00dbb4104ee3c99410b15946dd"
 }

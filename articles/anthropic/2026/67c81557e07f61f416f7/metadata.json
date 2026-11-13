@@ -29,11 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Using Claude, YMCA SA has built custom AI skills that turn complex operational data into actionable insights, cut branded content production from hours to minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
   "last_checked_at": "2026-11-13T05:08:00+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:00+00:00",
   "content_updated_at": "2026-11-13T05:08:00+00:00",
-  "path": "articles/anthropic/2026/67c81557e07f61f416f7"
+  "path": "articles/anthropic/2026/67c81557e07f61f416f7",
+  "classification_input_hash": "c683ec844d570077992c6701cb0edb0d391e9abde87995ce639843f3610dd4db"
 }

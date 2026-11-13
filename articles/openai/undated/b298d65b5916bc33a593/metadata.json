@@ -23,17 +23,11 @@
   "language": "en-US",
   "content_hash": "77b89456fe4c62bd54485373ccb8980de1d1f1a141d5dc561c6e85c89f7e8aa1",
   "word_count": 41,
-  "tags": [
-    "llm"
-  ],
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams",
   "last_checked_at": "2026-11-13T05:15:57+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:57+00:00",
   "content_updated_at": "2026-11-13T05:15:57+00:00",
-  "path": "articles/openai/undated/b298d65b5916bc33a593"
+  "path": "articles/openai/undated/b298d65b5916bc33a593",
+  "classification_input_hash": "7ef37b9a0177067d2e6b52022db3baaf8f628d57e670a3d18f6aa2e1a4e5b07a"
 }

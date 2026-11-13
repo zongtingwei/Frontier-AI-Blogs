@@ -27,7 +27,7 @@
   "word_count": 1105,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mixpanel-incident",
   "last_checked_at": "2026-11-13T05:13:11+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:11+00:00",
   "content_updated_at": "2026-11-13T05:13:11+00:00",
   "path": "articles/openai/2025/ec9167a4ecbbee2058f4",
-  "feed_published_at": "2025-11-26"
+  "feed_published_at": "2025-11-26",
+  "classification_input_hash": "7217989e2acb133192a6e22cb8522ea66f080927315fc7b2577f5c9406335ffa"
 }

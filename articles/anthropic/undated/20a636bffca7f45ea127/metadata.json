@@ -24,15 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "excel",
-      "presentation",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "productivity": "instead of spending hours manually stitching together spreadsheets and comments, they begin with a reviewable draft and focus their time on judgment and interpretation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/thomson-reuters-qa",
   "last_checked_at": "2026-11-13T05:04:58+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:58+00:00",
   "content_updated_at": "2026-11-13T05:04:58+00:00",
-  "path": "articles/anthropic/undated/20a636bffca7f45ea127"
+  "path": "articles/anthropic/undated/20a636bffca7f45ea127",
+  "classification_input_hash": "8851ad2dbdfc46b5c396295d21f2f1496c5f96e1ad26a824ef719558d3915c0a"
 }

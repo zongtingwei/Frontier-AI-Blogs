@@ -33,16 +33,14 @@
   "content_hash": "26a437e9004fbdc2def299abd4d146f7515d2e89fb2a1879449f619a526a2986",
   "word_count": 1454,
   "tags": [
-    "llm"
+    "llm",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "context",
-      "multimodal"
-    ]
+    "llm": "we spent more than 150 hours with top biosecurity experts red teaming and evaluating our model’s ability to output harmful biological information",
+    "life-sciences": "such as designing and acquiring biological weapons. These experts learned to converse with, jailbreak, and assess our model. We developed quantitative evaluations of model capabilities."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/frontier-threats-red-teaming-for-ai-safety",
   "last_checked_at": "2026-11-13T05:09:04+00:00",
   "last_error": null,
@@ -50,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:04+00:00",
   "content_updated_at": "2026-11-13T05:09:04+00:00",
-  "path": "articles/anthropic/2023/8478b13c6bec82ac4b51"
+  "path": "articles/anthropic/2023/8478b13c6bec82ac4b51",
+  "classification_input_hash": "45be8518455e7c478e7ef774dc1e03b1258e45a8f17485e66faeab5ace20639d"
 }

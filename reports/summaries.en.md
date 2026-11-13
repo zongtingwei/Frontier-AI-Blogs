@@ -13,9 +13,9 @@ English and Chinese summaries cover the same content: a summary, practical use, 
 
 | Topic | Articles | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| 🧠 LLM research & capabilities | 1,828 | 1,828 | 1,828 |
-| 💼 Work & productivity | 1,798 | 1,798 | 1,798 |
-| 🧬 Biomedicine & life sciences | 337 | 337 | 337 |
+| 🧠 LLM research & capabilities | 1,609 | 1,609 | 1,609 |
+| 💼 Work & productivity | 1,308 | 1,308 | 1,308 |
+| 🧬 Biomedicine & life sciences | 137 | 137 | 137 |
 
 An article may appear in more than one topic.
 

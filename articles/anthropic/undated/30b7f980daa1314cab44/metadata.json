@@ -21,18 +21,12 @@
   "content_hash": "79b42b513a013f33c3dc1d3e9bdd5829b74ed078d3e0aac4f6ed60b92ef4edab",
   "word_count": 1673,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Donor query turnaround reduced from two weeks to instant results, giving advancement staff immediate access to filtered, personalized reports"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/syracuse",
   "last_checked_at": "2026-11-13T05:05:41+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:41+00:00",
   "content_updated_at": "2026-11-13T05:05:41+00:00",
-  "path": "articles/anthropic/undated/30b7f980daa1314cab44"
+  "path": "articles/anthropic/undated/30b7f980daa1314cab44",
+  "classification_input_hash": "186c12f53cdfcb31869cd83046fbb80e651650316c02855276d3553e67a1fbaa"
 }

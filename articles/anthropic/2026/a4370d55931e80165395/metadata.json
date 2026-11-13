@@ -33,21 +33,12 @@
   "content_hash": "7cd885b7a1eb82c899553a34f79b1c79948d28c9dec98dad31d7732a388d0c59",
   "word_count": 5409,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "document",
-      "meeting",
-      "coding"
-    ]
+    "llm": "We test whether our production pre-deployment alignment auditing methods can catch overt saboteurs: models trained to sabotage Anthropic but not to conceal this behavior."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
   "last_checked_at": "2026-11-13T05:16:36+00:00",
   "last_error": null,
@@ -57,5 +48,6 @@
   "content_updated_at": "2026-11-13T05:10:19+00:00",
   "path": "articles/anthropic/2026/a4370d55931e80165395",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5105340cfe0260bbdee36c851f1e04d8ae3670021ba930557ae6556e1d410228"
 }

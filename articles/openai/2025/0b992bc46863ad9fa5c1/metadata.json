@@ -25,18 +25,12 @@
   "content_hash": "c9150c29176ac17d5aafaa7a34915995bbc4d80ca159ee87e9527f9a1575eb1c",
   "word_count": 958,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "productivity": "When Calendar is connected, ChatGPT might draft a sample meeting agenda, remind you to buy a birthday gift, or surface restaurant recommendations for an upcoming trip."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-pulse",
   "last_checked_at": "2026-11-13T05:04:10+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:10+00:00",
   "content_updated_at": "2026-11-13T05:04:10+00:00",
   "path": "articles/openai/2025/0b992bc46863ad9fa5c1",
-  "feed_published_at": "2025-09-25"
+  "feed_published_at": "2025-09-25",
+  "classification_input_hash": "e5b996aa27cd6f1e97efbd69c9225cbdc81ca0e9624d00a35d38bdeed8e61299"
 }

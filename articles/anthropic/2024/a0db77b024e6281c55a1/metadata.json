@@ -40,13 +40,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "interpretability"
-    ]
+    "llm": "feature steering works as follows. First, we use a technique called dictionary learning, which identifies a large number of interpretable directions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
   "last_checked_at": "2026-11-13T05:10:10+00:00",
   "last_error": null,
@@ -54,5 +50,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:10+00:00",
   "content_updated_at": "2026-11-13T05:10:10+00:00",
-  "path": "articles/anthropic/2024/a0db77b024e6281c55a1"
+  "path": "articles/anthropic/2024/a0db77b024e6281c55a1",
+  "classification_input_hash": "996d9bb1e56c0620893e6245e43dfa6f30dbdc524a71f2cb7e4c334d0b720d6b"
 }

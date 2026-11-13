@@ -29,15 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent"
-    ],
-    "productivity": [
-      "knowledge work"
-    ]
+    "llm": "Astra issued more targeted search queries and focused on the ultimate task better, incorporating its world knowledge compared to previous models.",
+    "productivity": "research and synthesize labor-market data in half the time and at half the cost"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
   "last_checked_at": "2026-11-13T05:06:22+00:00",
   "last_error": null,
@@ -46,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:22+00:00",
   "content_updated_at": "2026-11-13T05:06:22+00:00",
   "path": "articles/openai/2026/3fcefd9c665fb2c24849",
-  "feed_published_at": "2026-09-22"
+  "feed_published_at": "2026-09-22",
+  "classification_input_hash": "530516d61e4eea4d8dab91e71fc24281b1b362447d568fdc8e0c2b12697f5c5e"
 }

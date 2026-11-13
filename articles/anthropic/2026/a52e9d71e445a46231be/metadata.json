@@ -33,19 +33,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "life-sciences": [
-      "drug development",
-      "protein",
-      "life sciences"
-    ]
+    "llm": "Claude conducted all of the work that goes into designing a binder, which can take a human operator weeks. It chose where on each protein target to design against",
+    "life-sciences": "Claude (Mythos Preview and Opus 4.8) designed protein binders against 15 targets, and succeeded against 14 of them."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
   "last_checked_at": "2026-11-13T05:10:20+00:00",
   "last_error": null,
@@ -53,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:20+00:00",
   "content_updated_at": "2026-11-13T05:10:20+00:00",
-  "path": "articles/anthropic/2026/a52e9d71e445a46231be"
+  "path": "articles/anthropic/2026/a52e9d71e445a46231be",
+  "classification_input_hash": "22a5c6d2c707d1439739444ff805c7686f6eeddaa747ffdb5bc6fd6395e25168"
 }

@@ -25,18 +25,12 @@
   "content_hash": "1edef4cdbb7a83ed10546e6a99f3abdbfa74b102a946aac0250c5280e3e0539c",
   "word_count": 725,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Amp wants agents to help with all the work that goes into building and growing a product."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/amp-beyond-coding",
   "last_checked_at": "2026-11-13T05:07:21+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:07:21+00:00",
   "content_updated_at": "2026-11-13T05:07:21+00:00",
   "path": "articles/openai/2026/57c3309db5bedcdec4e0",
-  "feed_published_at": "2026-10-14"
+  "feed_published_at": "2026-10-14",
+  "classification_input_hash": "103f7ceff79990f8d64f32780d51b9cade69053a2c0e04f91a1d101a6c724afb"
 }

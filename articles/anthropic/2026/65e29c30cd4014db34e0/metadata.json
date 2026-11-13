@@ -32,15 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "an Agent Skills-based framework to create self-improving agents where feedback compounds over time to continually refine and enhance agent output",
+    "productivity": "Warp now runs this pattern across its entire open-source repo, with separate spec-writing, review, and triage agents"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude",
   "last_checked_at": "2026-11-13T05:07:55+00:00",
   "last_error": null,
@@ -48,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:55+00:00",
   "content_updated_at": "2026-11-13T05:07:55+00:00",
-  "path": "articles/anthropic/2026/65e29c30cd4014db34e0"
+  "path": "articles/anthropic/2026/65e29c30cd4014db34e0",
+  "classification_input_hash": "43c690d222ee55268b013c24d0cdb43bf516b6c5ad2085c17ecdcae1db02cf07"
 }

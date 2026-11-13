@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "Claude Fable is the first model where I find the quality of the work is bottlenecked by my ability to clarify its unknowns.",
+    "productivity": "I’ve found that working with Fable is an iterative process of discovering my unknowns before, during, and after implementation."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
   "last_checked_at": "2026-11-13T05:10:13+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:13+00:00",
   "content_updated_at": "2026-11-13T05:10:13+00:00",
-  "path": "articles/anthropic/2026/a16f6ef18df5f7712119"
+  "path": "articles/anthropic/2026/a16f6ef18df5f7712119",
+  "classification_input_hash": "1fb1c35761f1de4612c34efab9f3cd277085ddf5b6a64299c1ad1fe2db3f967f"
 }

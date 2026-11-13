@@ -27,13 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "Claude can now natively write and execute code during web searches to filter results before they reach the context window, improving its accuracy and token efficiency"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
   "last_checked_at": "2026-11-13T05:11:25+00:00",
   "last_error": null,
@@ -41,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:25+00:00",
   "content_updated_at": "2026-11-13T05:11:25+00:00",
-  "path": "articles/anthropic/2026/c186d7c806c72690c257"
+  "path": "articles/anthropic/2026/c186d7c806c72690c257",
+  "classification_input_hash": "bd2ec2029366c6e320ad0a1ae5975a869b130f021d9aa1dd60372f0c8ac5a328"
 }

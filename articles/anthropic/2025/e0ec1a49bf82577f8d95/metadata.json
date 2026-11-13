@@ -27,19 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "powerpoint",
-      "document",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Skills are folders that include instructions, scripts, and resources that Claude can load when needed. Claude will only access a skill when it's relevant to the task at hand.",
+    "productivity": "Skills streamline our management accounting and finance workflows. Claude processes multiple spreadsheets, catches critical anomalies, and generates reports using our procedures."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/skills",
   "last_checked_at": "2026-11-13T05:12:41+00:00",
   "last_error": null,
@@ -47,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:41+00:00",
   "content_updated_at": "2026-11-13T05:12:41+00:00",
-  "path": "articles/anthropic/2025/e0ec1a49bf82577f8d95"
+  "path": "articles/anthropic/2025/e0ec1a49bf82577f8d95",
+  "classification_input_hash": "404f9518341abd19e80db0f3f4a65874e041cc3e32079b797200006791e29743"
 }

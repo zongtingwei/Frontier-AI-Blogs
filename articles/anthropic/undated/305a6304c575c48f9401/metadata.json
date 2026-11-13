@@ -32,15 +32,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "post-training",
-      "reinforcement learning",
-      "benchmark",
-      "alignment"
-    ]
+    "llm": "We introduce abstractive red-teaming, a means of testing language models’ adherence to a character specification that searches for natural-language categories of user queries that cause models to violate the specification."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/abstractive-red-teaming",
   "last_checked_at": "2026-11-13T05:16:21+00:00",
   "last_error": null,
@@ -50,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:05:40+00:00",
   "path": "articles/anthropic/undated/305a6304c575c48f9401",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5971111caa30c73f041f6881be8725a3070f6e5c4da3ad34a9575b0a7acd4f0f"
 }

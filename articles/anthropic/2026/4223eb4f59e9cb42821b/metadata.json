@@ -20,19 +20,9 @@
   "language": "en",
   "content_hash": "8b2470f0cfde4ee04fc7d60f3838df4ff16165fc7ee32d272fe1607447b5f710",
   "word_count": 504,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/connectors-for-everyday-life",
   "last_checked_at": "2026-11-13T05:06:28+00:00",
   "last_error": null,
@@ -40,5 +30,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:28+00:00",
   "content_updated_at": "2026-11-13T05:06:28+00:00",
-  "path": "articles/anthropic/2026/4223eb4f59e9cb42821b"
+  "path": "articles/anthropic/2026/4223eb4f59e9cb42821b",
+  "classification_input_hash": "84613ebe8c02d0d83ab4ba6e7e1d5679efff0caf4bf2bc8f7cbbf9535cb924e8"
 }

@@ -35,17 +35,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Context engineering refers to the set of strategies for curating and maintaining the optimal set of tokens (information) during LLM inference",
+    "productivity": "Anthropic’s agentic coding solution Claude Code uses this approach to perform complex data analysis over large databases."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
   "last_checked_at": "2026-11-13T05:08:14+00:00",
   "last_error": null,
@@ -53,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
   "content_updated_at": "2026-11-13T05:08:14+00:00",
-  "path": "articles/anthropic/2025/6d7ad609a0608e58395a"
+  "path": "articles/anthropic/2025/6d7ad609a0608e58395a",
+  "classification_input_hash": "22940dbd36f19af6e0a279d04f3c67237a3fa327a2fdd5fab4ba6db5d62b2266"
 }

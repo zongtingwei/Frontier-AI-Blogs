@@ -30,13 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Barclays is extending Claude across the bank to accelerate software development, modernize legacy systems, and improve operational efficiency"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/barclays-scales-claude",
   "last_checked_at": "2026-11-13T05:11:24+00:00",
   "last_error": null,
@@ -44,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:24+00:00",
   "content_updated_at": "2026-11-13T05:11:24+00:00",
-  "path": "articles/anthropic/2026/c08402b8f22a4b159df3"
+  "path": "articles/anthropic/2026/c08402b8f22a4b159df3",
+  "classification_input_hash": "0cba891f1ef3efe8067dd9eb4b4b7b286e4300bbf260d184148a2b523a7b9a31"
 }

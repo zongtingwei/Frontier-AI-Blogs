@@ -23,28 +23,12 @@
   "content_hash": "c9574516dac95be94a647a84c31595d7882d1cb4da72cba020486c2818488cb4",
   "word_count": 2009,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "alignment"
-    ],
-    "productivity": [
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical"
-    ]
+    "llm": "Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, an agentic coding evaluation, compared to Sonnet 5’s 10.3%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-sonnet-5-5",
   "last_checked_at": "2026-11-13T05:19:22+00:00",
   "last_error": null,
@@ -54,5 +38,6 @@
   "content_updated_at": "2026-11-13T05:06:55+00:00",
   "path": "articles/anthropic/undated/4e3ca8a95d36633072bd",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1c6abf34a4c81e0710f0db9504f133ee92e850785a910f0e3c5ee186794129d4"
 }

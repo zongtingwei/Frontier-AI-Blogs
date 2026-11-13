@@ -26,30 +26,12 @@
   "content_hash": "1ed0b85a069f1e4e8f08e06a04f4c338b4a3429d81aa67333ec14c37226fc0dc",
   "word_count": 1296,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "spreadsheet",
-      "presentation",
-      "meeting",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "clinical",
-      "healthcare"
-    ]
+    "productivity": "Teams used it for journal entries, variance analysis, and RFPs, and built on Claude Code to optimize annual planning"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/pwc-expanded-partnership",
   "last_checked_at": "2026-11-13T05:05:18+00:00",
   "last_error": null,
@@ -57,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:18+00:00",
   "content_updated_at": "2026-11-13T05:05:18+00:00",
-  "path": "articles/anthropic/2026/282f3791a4aeb335d767"
+  "path": "articles/anthropic/2026/282f3791a4aeb335d767",
+  "classification_input_hash": "fa3bfb9d2871ad2b580af57f63d5e63fd804b24b3eb3f3cdd72040bf3fa421ae"
 }

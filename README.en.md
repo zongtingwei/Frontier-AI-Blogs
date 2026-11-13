@@ -56,11 +56,11 @@ Choose a company to read English summaries, with links to original articles and 
 
 | Topic | Content | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
-| 🧠 **LLM research & capabilities** | Reasoning, multimodality, agents, evaluations, interpretability | [882 →](indexes/en/openai/llm.md) | [946 →](indexes/en/anthropic/llm.md) |
-| 💼 **Work & productivity** | Coding, knowledge work, tool use, enterprise workflows | [854 →](indexes/en/openai/productivity.md) | [944 →](indexes/en/anthropic/productivity.md) |
-| 🧬 **Biomedicine & life sciences** | Biology, drug discovery, healthcare, scientific research | [163 →](indexes/en/openai/life-sciences.md) | [174 →](indexes/en/anthropic/life-sciences.md) |
+| 🧠 **LLM research & capabilities** | Reasoning, multimodality, agents, evaluations, interpretability | [801 →](indexes/en/openai/llm.md) | [808 →](indexes/en/anthropic/llm.md) |
+| 💼 **Work & productivity** | Coding, knowledge work, tool use, enterprise workflows | [622 →](indexes/en/openai/productivity.md) | [686 →](indexes/en/anthropic/productivity.md) |
+| 🧬 **Biomedicine & life sciences** | Biology, drug discovery, healthcare, caregiving | [69 →](indexes/en/openai/life-sciences.md) | [68 →](indexes/en/anthropic/life-sciences.md) |
 
-<sub>Counts are per topic; an article may appear in more than one theme.</sub>
+<sub>Topics reflect substantive article content. Counts are per topic; an article may appear in more than one theme.</sub>
 
 ## ✨ Article contents
 

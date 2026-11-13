@@ -25,14 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Claude Security is powered by our full family of models, including Claude Mythos",
+    "productivity": "Create a project, connect your repositories through the Claude GitHub app (including GitHub Enterprise Server) or with an access token"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
   "last_checked_at": "2026-11-13T05:10:01+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:01+00:00",
   "content_updated_at": "2026-11-13T05:10:01+00:00",
-  "path": "articles/anthropic/2026/9c2e899d121755363e2a"
+  "path": "articles/anthropic/2026/9c2e899d121755363e2a",
+  "classification_input_hash": "2e901d8a707bd419bef9064d452504eb9abe016013e2387bc447e38480f7f3c1"
 }

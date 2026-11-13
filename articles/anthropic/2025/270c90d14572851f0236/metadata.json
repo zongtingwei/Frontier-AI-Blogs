@@ -26,15 +26,14 @@
   "content_hash": "fc10199a6a4585fb887348d006d53d3ff822c8a21da68d14d7be2f45c039a493",
   "word_count": 549,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "the Claude Agent SDK (formerly the Claude Code SDK) gives access to the same core tools, context management systems, and permissions frameworks that power Claude Code",
+    "productivity": "Our new checkpoint system automatically saves your code state before each change, and you can instantly rewind to previous versions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
   "last_checked_at": "2026-11-13T05:05:15+00:00",
   "last_error": null,
@@ -42,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:15+00:00",
   "content_updated_at": "2026-11-13T05:05:15+00:00",
-  "path": "articles/anthropic/2025/270c90d14572851f0236"
+  "path": "articles/anthropic/2025/270c90d14572851f0236",
+  "classification_input_hash": "a75896d521e5819ddde8c466a238430384d93e8aadc925dcde11ddec049276eb"
 }

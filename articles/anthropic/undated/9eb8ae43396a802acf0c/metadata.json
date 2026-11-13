@@ -28,22 +28,12 @@
   "content_hash": "2a962dade700b61fe0f5e7cbbdd4d8dcee5ba063134317254f438f9bc2918614",
   "word_count": 43967,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "pretraining",
-      "post-training",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "We investigate why this is the case in Claude Sonnet 4.5 and explore implications for alignment-relevant behavior. We find internal representations of emotion concepts"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/emotions/index.html",
   "last_checked_at": "2026-11-13T05:10:15+00:00",
   "last_error": null,
@@ -52,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:15+00:00",
   "content_updated_at": "2026-11-13T05:10:15+00:00",
   "path": "articles/anthropic/undated/9eb8ae43396a802acf0c",
-  "feed_updated_at": "2026-04-02T00:00:00+00:00"
+  "feed_updated_at": "2026-04-02T00:00:00+00:00",
+  "classification_input_hash": "818ed87e2ee6aca9eb6b613c0d02cb5f68110b39b130947903d9492b1eca45c5"
 }

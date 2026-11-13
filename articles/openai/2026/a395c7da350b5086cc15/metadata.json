@@ -25,21 +25,12 @@
   "content_hash": "b1ce8ae4f3a3756d226b56f41f2fb967d6850368a8532647976c2fae001c57ec",
   "word_count": 587,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "productivity": "An IT team member will be able to find similar incidents, assess the risk of a change and update a ServiceNow record without leaving ChatGPT."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-servicenow-partnership-expansion",
   "last_checked_at": "2026-11-13T05:10:19+00:00",
   "last_error": null,
@@ -48,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:19+00:00",
   "content_updated_at": "2026-11-13T05:10:19+00:00",
   "path": "articles/openai/2026/a395c7da350b5086cc15",
-  "feed_published_at": "2026-10-28"
+  "feed_published_at": "2026-10-28",
+  "classification_input_hash": "65ed1699a5a681dd55b5001a2a78235093839ced23db88fedccff1ce39e30997"
 }

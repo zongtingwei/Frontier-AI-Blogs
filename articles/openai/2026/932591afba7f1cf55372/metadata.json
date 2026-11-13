@@ -25,23 +25,12 @@
   "content_hash": "197b40dd9807a605aacb47ab416dd773ed98f8c0fd6510dc89c5e82d39feee68",
   "word_count": 1890,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise",
-      "coding",
-      "collaboration"
-    ]
+    "productivity": "turn thousands of Supreme Court filings into searchable, structured information"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-news-organizations-are-using-ai",
   "last_checked_at": "2026-11-13T05:09:41+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:41+00:00",
   "content_updated_at": "2026-11-13T05:09:41+00:00",
   "path": "articles/openai/2026/932591afba7f1cf55372",
-  "feed_published_at": "2026-07-22"
+  "feed_published_at": "2026-07-22",
+  "classification_input_hash": "173b79367553ffd93618ee0a0ac687c09f435395cf84b857befa4d341b3ee8bb"
 }

@@ -26,24 +26,12 @@
   "content_hash": "9d191fec299a9a4cd205ad19ad35c35d868e15758fac3bbcdccb33422e60566e",
   "word_count": 508,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "productivity": "TCS's banking and financial services product teams will use Claude Code to boost productivity around software engineering and IT operations"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/tcs-anthropic-partnership",
   "last_checked_at": "2026-11-13T05:08:52+00:00",
   "last_error": null,
@@ -51,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:52+00:00",
   "content_updated_at": "2026-11-13T05:08:52+00:00",
-  "path": "articles/anthropic/2026/7f42ae0d5b44a6eff498"
+  "path": "articles/anthropic/2026/7f42ae0d5b44a6eff498",
+  "classification_input_hash": "a270e3657e8523ee63ae4af0b71b814f60938ab8e0b8a17b3b8a8c2497a29289"
 }

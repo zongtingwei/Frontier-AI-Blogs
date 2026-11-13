@@ -27,14 +27,12 @@
   "content_hash": "2a3df27b3d784e5cd54fca5b4aaa2a1d18ee91be09e199a3b9b78406eb590677",
   "word_count": 704,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "79% of surveyed students reported using AI for homework or assignments, but only 47% reported being shown how"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/closing-ai-guidance-gap-education",
   "last_checked_at": "2026-11-13T05:08:04+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:04+00:00",
   "content_updated_at": "2026-11-13T05:08:04+00:00",
   "path": "articles/openai/2026/69d4d9d74efa01629a6c",
-  "feed_published_at": "2026-11-10"
+  "feed_published_at": "2026-11-10",
+  "classification_input_hash": "9e4083916af3256506887510cdcaa5c5e47027611b3e4983ee25eb6e5eebabc9"
 }

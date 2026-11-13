@@ -26,16 +26,9 @@
   "language": "en-US",
   "content_hash": "94490af261c869971447f25bdae0e6a69d42d55b3b862fa2a1ab695e2472ff47",
   "word_count": 867,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disney-sora-agreement",
   "last_checked_at": "2026-11-13T05:08:40+00:00",
   "last_error": null,
@@ -44,5 +37,6 @@
   "first_archived_at": "2026-11-13T05:08:40+00:00",
   "content_updated_at": "2026-11-13T05:08:40+00:00",
   "path": "articles/openai/2025/792a066e22a14011d4fc",
-  "feed_published_at": "2025-12-11"
+  "feed_published_at": "2025-12-11",
+  "classification_input_hash": "5475b0638785ae6cf00adcb179cfab4bc7b93511c7cc5731e01499ac8466f99e"
 }

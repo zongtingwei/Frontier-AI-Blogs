@@ -38,12 +38,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "Our new Anthropic Fellows research project extends model diffing to its most challenging and general use case: comparing models with entirely different architectures."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/diff-tool",
   "last_checked_at": "2026-11-13T05:05:00+00:00",
   "last_error": null,
@@ -51,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:00+00:00",
   "content_updated_at": "2026-11-13T05:05:00+00:00",
-  "path": "articles/anthropic/2026/21425385112b9ed6a50d"
+  "path": "articles/anthropic/2026/21425385112b9ed6a50d",
+  "classification_input_hash": "67f954227345e557bec2028212f36851857baf5a03fd01013eecc471b996b933"
 }

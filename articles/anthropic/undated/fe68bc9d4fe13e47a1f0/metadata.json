@@ -21,20 +21,12 @@
   "content_hash": "9e0d1db7a5a88bc4ead00d4e234382d7247285793dd14ecf02d4d806b34da00c",
   "word_count": 1975,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "knowledge work"
-    ]
+    "productivity": "my automations easily save me several hours a day"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/miro-qa",
   "last_checked_at": "2026-11-13T05:13:49+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:49+00:00",
   "content_updated_at": "2026-11-13T05:13:49+00:00",
-  "path": "articles/anthropic/undated/fe68bc9d4fe13e47a1f0"
+  "path": "articles/anthropic/undated/fe68bc9d4fe13e47a1f0",
+  "classification_input_hash": "8b98ed01509954787e22585d9a699d6f092ace8cba9e3524257d6667327f723d"
 }

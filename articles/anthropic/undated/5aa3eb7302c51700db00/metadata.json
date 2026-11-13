@@ -21,21 +21,12 @@
   "content_hash": "1af7046b37f9dfd35859c33005e65465117814e9834260e8edb7c10d7702a947",
   "word_count": 769,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences",
-      "healthcare"
-    ]
+    "productivity": "Medgate deployed Claude Code in a three-month pilot with four teams and approximately 15 engineers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/medgate",
   "last_checked_at": "2026-11-13T05:07:27+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:27+00:00",
   "content_updated_at": "2026-11-13T05:07:27+00:00",
-  "path": "articles/anthropic/undated/5aa3eb7302c51700db00"
+  "path": "articles/anthropic/undated/5aa3eb7302c51700db00",
+  "classification_input_hash": "ee42a8d9ccdf4b579778eaf4be655d1913de4eab48d48dee70355ffc455f2dff"
 }

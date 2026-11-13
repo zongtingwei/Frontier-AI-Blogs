@@ -25,24 +25,9 @@
   "language": "en",
   "content_hash": "241b1b0329165cf2214193b5dadab591d288b943855440f6263109164dcab848",
   "word_count": 525,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/expanding-global-operations-to-india",
   "last_checked_at": "2026-11-13T05:10:00+00:00",
   "last_error": null,
@@ -50,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:00+00:00",
   "content_updated_at": "2026-11-13T05:10:00+00:00",
-  "path": "articles/anthropic/2025/9c54a6bc752d5776d923"
+  "path": "articles/anthropic/2025/9c54a6bc752d5776d923",
+  "classification_input_hash": "1ec7f188d602011475d698c8e084062b89ea6e74137e74932bd4aee0487c7960"
 }

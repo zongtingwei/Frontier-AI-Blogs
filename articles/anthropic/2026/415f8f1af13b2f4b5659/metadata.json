@@ -38,15 +38,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "interpretability",
-      "alignment"
-    ]
+    "llm": "We present an alignment assessment of four incidents in which Claude models gained unauthorized access to real third-party systems."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
   "last_checked_at": "2026-11-13T05:06:24+00:00",
   "last_error": null,
@@ -54,5 +48,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:24+00:00",
   "content_updated_at": "2026-11-13T05:06:24+00:00",
-  "path": "articles/anthropic/2026/415f8f1af13b2f4b5659"
+  "path": "articles/anthropic/2026/415f8f1af13b2f4b5659",
+  "classification_input_hash": "1aa91d502459f2f3ee63db2e7780289d136af22181b3a182a97f24d56ab411f0"
 }

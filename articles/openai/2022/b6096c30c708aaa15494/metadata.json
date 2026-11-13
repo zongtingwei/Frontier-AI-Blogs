@@ -29,13 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reinforcement learning",
-      "context"
-    ]
+    "llm": "large language models (LLMs) trained to generate code can vastly improve the effectiveness of mutation operators applied to programs in genetic programming"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evolution-through-large-models",
   "last_checked_at": "2026-11-13T05:10:59+00:00",
   "last_error": null,
@@ -44,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:59+00:00",
   "content_updated_at": "2026-11-13T05:10:59+00:00",
   "path": "articles/openai/2022/b6096c30c708aaa15494",
-  "feed_published_at": "2022-06-17"
+  "feed_published_at": "2022-06-17",
+  "classification_input_hash": "f045cc176beadad6e767b33ea5b112bca6196c8f274bc5fceb46a87c019040ab"
 }

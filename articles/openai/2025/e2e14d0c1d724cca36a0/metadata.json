@@ -26,18 +26,12 @@
   "content_hash": "e2625e3f04471f80ae1247a5759ddb5512226204fa8563f18200618772949158",
   "word_count": 1312,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "multimodal"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "The model follows instructions more reliably than our initial version. This enables more precise edits as well as more intricate original compositions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-chatgpt-images-is-here",
   "last_checked_at": "2026-11-13T05:12:46+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:46+00:00",
   "content_updated_at": "2026-11-13T05:12:46+00:00",
   "path": "articles/openai/2025/e2e14d0c1d724cca36a0",
-  "feed_published_at": "2025-12-16"
+  "feed_published_at": "2025-12-16",
+  "classification_input_hash": "d1912988da9862625ba9468062cea0be4e3a50e90cc655f3c3fc327ca25a3fd6"
 }

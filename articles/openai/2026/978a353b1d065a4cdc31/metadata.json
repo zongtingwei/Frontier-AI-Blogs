@@ -27,16 +27,14 @@
   "content_hash": "ea3df725211dd931f8abf5b6adf94bac1eaf29e00495eff7852638757fa5c96d",
   "word_count": 471,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "productivity": "Skills let you turn repeatable tasks into structured, reusable workflows."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/personalization",
   "last_checked_at": "2026-11-13T05:15:43+00:00",
   "last_error": null,
@@ -44,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:43+00:00",
   "content_updated_at": "2026-11-13T05:15:43+00:00",
-  "path": "articles/openai/2026/978a353b1d065a4cdc31"
+  "path": "articles/openai/2026/978a353b1d065a4cdc31",
+  "classification_input_hash": "756dc98603e717ffc265c8902859ca949cd63661fef454282d91be4e01a736f0"
 }

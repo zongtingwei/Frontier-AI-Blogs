@@ -32,22 +32,12 @@
   "content_hash": "89a1bb57393343c3f13303112e3190815074e59d89fc1c5fa7a6bf696705189c",
   "word_count": 2134,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "reinforcement learning",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "realistic AI training processes can accidentally produce misaligned models"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
   "last_checked_at": "2026-11-13T05:08:40+00:00",
   "last_error": null,
@@ -55,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:40+00:00",
   "content_updated_at": "2026-11-13T05:08:40+00:00",
-  "path": "articles/anthropic/2025/7a21b9c5237a8a163b1e"
+  "path": "articles/anthropic/2025/7a21b9c5237a8a163b1e",
+  "classification_input_hash": "b7e5156ddb7c0acffb2f618c5474ba1ba866476c226b0140c0647dfbe0486205"
 }

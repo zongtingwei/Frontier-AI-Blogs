@@ -29,12 +29,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "collaboration"
-    ]
+    "productivity": "helping teachers adapt lessons, draft family communications, prepare substitute materials, and move through recurring administrative work faster"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
   "last_checked_at": "2026-11-13T05:13:42+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:13:42+00:00",
   "content_updated_at": "2026-11-13T05:13:42+00:00",
   "path": "articles/openai/2026/fa2791fbc9af008fbec5",
-  "feed_published_at": "2026-08-26"
+  "feed_published_at": "2026-08-26",
+  "classification_input_hash": "ed523a3135f19bc117f8ba5e82e086f2e9645140d011699c0d88a52b3165c032"
 }

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "404ad6c724f368ddc587f165351cc93ef7116b9d6e78d6f894361ad63408d1af",
   "word_count": 620,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we’ll work together with organizations to produce public and private datasets for training AI models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/data-partnerships",
   "last_checked_at": "2026-11-13T05:10:16+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:16+00:00",
   "content_updated_at": "2026-11-13T05:10:16+00:00",
   "path": "articles/openai/2023/a20bb63f4b1e2e3c6aaf",
-  "feed_published_at": "2023-11-09"
+  "feed_published_at": "2023-11-09",
+  "classification_input_hash": "2579aeb5bf08f86a9dc76396a41c3d50d3ecdd397d518b5bd85d407e7a23c645"
 }

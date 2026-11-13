@@ -29,20 +29,19 @@
   "content_hash": "262875e0ae7c9891324e426d6c928714f3b77773a9a735b24d088a8672f40c23",
   "word_count": 50,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "This new series of AI models can reason through complex tasks and solve harder problems than previous models in science, coding, and math."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o1-quantum-physics",
   "last_checked_at": "2026-11-13T05:15:25+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:25+00:00",
-  "content_updated_at": "2026-11-13T05:15:25+00:00"
+  "content_updated_at": "2026-11-13T05:15:25+00:00",
+  "classification_input_hash": "7b8fb874d3ac66c8070d49e127e2e47b28de0597269506bab846e6145f9f3579"
 }

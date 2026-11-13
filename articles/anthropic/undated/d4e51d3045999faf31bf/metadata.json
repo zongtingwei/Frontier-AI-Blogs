@@ -26,26 +26,11 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "collaboration"
-    ],
-    "life-sciences": [
-      "drug development",
-      "life sciences",
-      "biomedical",
-      "clinical",
-      "healthcare",
-      "medicine"
-    ]
+    "llm": "We support a suite of foundation models behind the scenes and use smart routing to pick the best model for each task",
+    "life-sciences": "regulatory submissions, clinical trial reports, and quality validations are all essential parts of the process",
+    "productivity": "Accelerate regulatory and compliance document production by 50-75%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bluenote",
   "last_checked_at": "2026-11-13T05:12:09+00:00",
   "last_error": null,
@@ -53,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:09+00:00",
   "content_updated_at": "2026-11-13T05:12:09+00:00",
-  "path": "articles/anthropic/undated/d4e51d3045999faf31bf"
+  "path": "articles/anthropic/undated/d4e51d3045999faf31bf",
+  "classification_input_hash": "d3bd390a4442f127e2ac6a76dc2c1f00054fc8da68cbe220e38dff152200e899"
 }

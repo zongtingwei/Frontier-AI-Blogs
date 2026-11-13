@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Nnenna has been using GPT‑6 Astra’s Extra High and Ultra effort settings in her own automated development workflows as well as knowledge work",
+    "productivity": "Before Codex starts writing code, it can use Qodo’s plugin to retrieve the relevant codebase rules and pull request history and patterns"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/qodo-codex-plugin",
   "last_checked_at": "2026-11-13T05:06:25+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:25+00:00",
   "content_updated_at": "2026-11-13T05:06:25+00:00",
   "path": "articles/openai/2026/4094d4340f9e66f9e2fc",
-  "feed_published_at": "2026-11-02"
+  "feed_published_at": "2026-11-02",
+  "classification_input_hash": "d6b5833775b506994ca6c622db7dd6185a6c248e7ac0d8346d292b4e2f065f3e"
 }

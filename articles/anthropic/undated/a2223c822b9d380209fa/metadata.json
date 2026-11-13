@@ -21,20 +21,12 @@
   "content_hash": "5401b90dd4fafda23d2aed01d36dcfd24db1b2ecfcd4854fdccd0105755ba503",
   "word_count": 1012,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Claude helped review complex and convoluted legal filings from both sides"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tahoe-lead-removal-project",
   "last_checked_at": "2026-11-13T05:10:16+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:16+00:00",
   "content_updated_at": "2026-11-13T05:10:16+00:00",
-  "path": "articles/anthropic/undated/a2223c822b9d380209fa"
+  "path": "articles/anthropic/undated/a2223c822b9d380209fa",
+  "classification_input_hash": "a3ebf8b2601fc5c2222f21f68d772feb523e9ee036b8ee64bc013e5afe6c48b9"
 }

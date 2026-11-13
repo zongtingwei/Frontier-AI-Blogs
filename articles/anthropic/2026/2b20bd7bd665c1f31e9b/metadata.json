@@ -27,17 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "The single highest impact optimization is also one of the simplest: pre downscale your screenshots before sending them to the API.",
+    "productivity": "LLMs are now able to power increasingly complex agentic systems that power real work, like building software applications and automating workflows across multiple, disparate technologies."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude",
   "last_checked_at": "2026-11-13T05:05:26+00:00",
   "last_error": null,
@@ -45,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:26+00:00",
   "content_updated_at": "2026-11-13T05:05:26+00:00",
-  "path": "articles/anthropic/2026/2b20bd7bd665c1f31e9b"
+  "path": "articles/anthropic/2026/2b20bd7bd665c1f31e9b",
+  "classification_input_hash": "f075ab7e6b7d0f7b08261ba008609ab9fa3c0fca7e258035d1d2ae2fedb9a3b2"
 }

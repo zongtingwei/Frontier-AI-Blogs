@@ -25,19 +25,12 @@
   "content_hash": "fddca16dea84555f093e6d367bfcd465f3633fa5b271ed9b0b142cd0f6a59c4e",
   "word_count": 324,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we developed an improved version of the J-lens that we call the J++ lens"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/october-update/index.html",
   "last_checked_at": "2026-11-13T05:05:39+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:39+00:00",
   "content_updated_at": "2026-11-13T05:05:39+00:00",
   "path": "articles/anthropic/undated/303c7f3dc85f3c3be420",
-  "feed_updated_at": "2026-10-29T00:00:00+00:00"
+  "feed_updated_at": "2026-10-29T00:00:00+00:00",
+  "classification_input_hash": "077df395a8b0a86f1a888ff65f926bfe9cc97be06cb8194414f381278e3694a9"
 }

@@ -27,12 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ]
+    "llm": "Mechanistic interpretability seeks to reverse engineer neural networks, similar to how one might reverse engineer a compiled binary computer program."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
   "last_checked_at": "2026-11-13T05:09:21+00:00",
   "last_error": null,
@@ -41,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:09:21+00:00",
   "content_updated_at": "2026-11-13T05:09:21+00:00",
   "path": "articles/anthropic/undated/8b08da96a3bdafb35081",
-  "feed_updated_at": "2022-06-27T00:00:00+00:00"
+  "feed_updated_at": "2022-06-27T00:00:00+00:00",
+  "classification_input_hash": "a026c74cf4f07efaa707586764231ec64cf7e8bbe5622520b6dcce76252aed5f"
 }

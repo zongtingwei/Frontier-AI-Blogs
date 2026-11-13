@@ -26,7 +26,7 @@
   "word_count": 416,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/court-rejects-elon",
   "last_checked_at": "2026-11-13T05:10:13+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:10:13+00:00",
   "content_updated_at": "2026-11-13T05:10:13+00:00",
   "path": "articles/openai/2025/a14828a5864e54cbd365",
-  "feed_published_at": "2025-03-14"
+  "feed_published_at": "2025-03-14",
+  "classification_input_hash": "8937a594d9cbf2d6c2436954aca6ef33fe277a5fdfefaea29a5297cea35d330f"
 }

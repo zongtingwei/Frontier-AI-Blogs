@@ -25,19 +25,12 @@
   "content_hash": "bbc27e7b0667113c242158e02a286f298d324a90f1bef5d66fe2a787cdbb28a0",
   "word_count": 1253,
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment",
-      "recursive self-improvement"
-    ],
-    "life-sciences": [
-      "drug development"
-    ]
+    "llm": "systems that can outperform the smartest humans at some of our most challenging intellectual competitions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-progress-and-recommendations",
   "last_checked_at": "2026-11-13T05:04:05+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:04:05+00:00",
   "content_updated_at": "2026-11-13T05:04:05+00:00",
   "path": "articles/openai/2025/09c5298f239a1d8e7df2",
-  "feed_published_at": "2025-11-06"
+  "feed_published_at": "2025-11-06",
+  "classification_input_hash": "ef3aa2169b298d7c8faac9adeab98bd44f156c35295050c0975861e51f502c2f"
 }

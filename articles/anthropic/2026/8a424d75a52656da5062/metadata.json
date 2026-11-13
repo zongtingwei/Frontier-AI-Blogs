@@ -35,15 +35,10 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "life-sciences": [
-      "protein",
-      "medicine"
-    ]
+    "llm": "an LLM-based agent writes code for a candidate model or a set of candidate models. Then it runs the model, constrains its parameters, compares the output to real-world data",
+    "life-sciences": "The Hodgkin-Huxley equations describe a single nerve cell. But a fruit fly’s brain contains more than 100,000, and a human brain tens of billions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
   "last_checked_at": "2026-11-13T05:09:19+00:00",
   "last_error": null,
@@ -51,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:19+00:00",
   "content_updated_at": "2026-11-13T05:09:19+00:00",
-  "path": "articles/anthropic/2026/8a424d75a52656da5062"
+  "path": "articles/anthropic/2026/8a424d75a52656da5062",
+  "classification_input_hash": "1706b276f6e34d61dc501a5fbf0298719f73e10b00c2ecc1d213e16364fb3464"
 }

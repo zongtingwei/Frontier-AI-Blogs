@@ -33,15 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently.",
+    "productivity": "We've been using skills in Claude Code extensively at Anthropic with hundreds of them in active use. These are the lessons we've learned about using skills to accelerate our development."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills",
   "last_checked_at": "2026-11-13T05:08:52+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:52+00:00",
   "content_updated_at": "2026-11-13T05:08:52+00:00",
-  "path": "articles/anthropic/2026/7f293ab6c45e83f59c3c"
+  "path": "articles/anthropic/2026/7f293ab6c45e83f59c3c",
+  "classification_input_hash": "d1cba0c25001a041fd9f3ef5bcf7027032eafae962dcce2f5fe3e3a2f9757581"
 }

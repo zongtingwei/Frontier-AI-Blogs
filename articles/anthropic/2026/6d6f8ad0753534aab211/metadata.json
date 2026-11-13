@@ -40,17 +40,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Then a subagent reviews the diff with fresh context.",
+    "productivity": "This post covers the code review flow on the Claude Code team and how it has evolved."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
   "last_checked_at": "2026-11-13T05:08:14+00:00",
   "last_error": null,
@@ -58,5 +51,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
   "content_updated_at": "2026-11-13T05:08:14+00:00",
-  "path": "articles/anthropic/2026/6d6f8ad0753534aab211"
+  "path": "articles/anthropic/2026/6d6f8ad0753534aab211",
+  "classification_input_hash": "bed3f96c86d73ff9992d2012981552ef99db8b15613d207ec72ac8de674e7cf8"
 }

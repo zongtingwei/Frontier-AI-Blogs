@@ -25,18 +25,12 @@
   "content_hash": "0297a2824664d480295bfdb65da92d79d4553f747567e19c7516b251091de04e",
   "word_count": 194,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "building AI fluency through connectors, training, leadership role modeling, and hands-on programs like forums, daily tasks, and internal experiments"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/commonwealth-bank-of-australia",
   "last_checked_at": "2026-11-13T05:12:05+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:05+00:00",
   "content_updated_at": "2026-11-13T05:12:05+00:00",
   "path": "articles/openai/2025/d2a0da8324dcb2e58fb8",
-  "feed_published_at": "2025-12-09"
+  "feed_published_at": "2025-12-09",
+  "classification_input_hash": "5897bd2c1ba5407d13e97e66fadd7824ddf165adc73f79b3655fa552f640a443"
 }

@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "1f41af8c75bfa09c069d01e33134260ae1c9055dd3a8bde77b1685b18086352c",
   "word_count": 780,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "deep linear networks—as implemented using floating-point arithmetic—are not actually linear and can perform nonlinear computation"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/nonlinear-computation-in-deep-linear-networks",
   "last_checked_at": "2026-11-13T05:09:55+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:09:55+00:00",
   "content_updated_at": "2026-11-13T05:09:55+00:00",
   "path": "articles/openai/2017/994b9539f35515e9c341",
-  "feed_published_at": "2017-09-29"
+  "feed_published_at": "2017-09-29",
+  "classification_input_hash": "899bbbcfccdf051966ce400111448ceb8af373f817c96bf6abef6ca85067e888"
 }

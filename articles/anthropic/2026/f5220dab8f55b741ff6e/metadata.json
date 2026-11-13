@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Claude Duet draws on years of security, safety, and privacy work on agents",
+    "productivity": "building dashboards with dozens of tools, creating financial or sales forecasts, prototyping, and building web apps"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-duet",
   "last_checked_at": "2026-11-13T05:13:31+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:31+00:00",
   "content_updated_at": "2026-11-13T05:13:31+00:00",
-  "path": "articles/anthropic/2026/f5220dab8f55b741ff6e"
+  "path": "articles/anthropic/2026/f5220dab8f55b741ff6e",
+  "classification_input_hash": "194b98a0f583d028c75416302d1d06da79d6b61db4c70c50783be752909261ad"
 }

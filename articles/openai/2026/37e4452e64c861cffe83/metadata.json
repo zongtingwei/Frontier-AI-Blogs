@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.",
+    "productivity": "a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cogent-security",
   "last_checked_at": "2026-11-13T05:06:01+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:06:01+00:00",
   "content_updated_at": "2026-11-13T05:06:01+00:00",
   "path": "articles/openai/2026/37e4452e64c861cffe83",
-  "feed_published_at": "2026-11-10"
+  "feed_published_at": "2026-11-10",
+  "classification_input_hash": "84296e458d641cf3e79465b9fc1a8acfbed9942bca2cd16b663fd8cb30f89845"
 }

@@ -21,19 +21,12 @@
   "content_hash": "d13ca9e61b27157ef9512e16b08450a208c279b1fc81069b179acf6926ebdd18",
   "word_count": 876,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Today, we're announcing four new capabilities on the Anthropic API that enable developers to build more powerful AI agents: the code execution tool, MCP connector, Files API, and the ability to cache prompts for up to one hour."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agent-capabilities-api",
   "last_checked_at": "2026-11-13T05:08:14+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
   "content_updated_at": "2026-11-13T05:08:14+00:00",
-  "path": "articles/anthropic/2025/6cce8a7839de26da6528"
+  "path": "articles/anthropic/2025/6cce8a7839de26da6528",
+  "classification_input_hash": "74fdad58b3945ffc220cab1c7b7fdc8eb37d9c06d3751b443e839cf5c2396825"
 }

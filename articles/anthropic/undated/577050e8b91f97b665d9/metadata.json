@@ -25,13 +25,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "interpretability",
-      "context"
-    ]
+    "llm": "Overfitting corresponds to storing data points, rather than features, in superposition."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
   "last_checked_at": "2026-11-13T05:07:18+00:00",
   "last_error": null,
@@ -40,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:07:18+00:00",
   "content_updated_at": "2026-11-13T05:07:18+00:00",
   "path": "articles/anthropic/undated/577050e8b91f97b665d9",
-  "feed_updated_at": "2023-01-05T00:00:00+00:00"
+  "feed_updated_at": "2023-01-05T00:00:00+00:00",
+  "classification_input_hash": "69992255ae4c91c30f161adf32f502c3c4f6482b9e9867797be7dbb4f5ab2c54"
 }

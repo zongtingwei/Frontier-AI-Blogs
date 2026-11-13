@@ -25,12 +25,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "knowledge work"
-    ]
+    "productivity": "engineers are building their own agents, including pull request review and self-healing agents, and sharing what works"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
   "last_checked_at": "2026-11-13T05:13:19+00:00",
   "last_error": null,
@@ -38,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:19+00:00",
   "content_updated_at": "2026-11-13T05:13:19+00:00",
-  "path": "articles/anthropic/2026/efcd29611b5022c67331"
+  "path": "articles/anthropic/2026/efcd29611b5022c67331",
+  "classification_input_hash": "12da83f597d87459681a6543499b204a55c639993cdd7f5af134bc722c493a90"
 }

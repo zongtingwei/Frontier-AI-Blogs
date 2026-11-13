@@ -21,15 +21,14 @@
   "content_hash": "71f62350c58ee9d44251da0992ea021784518e7041dadc5abcecac4145e12a9f",
   "word_count": 1157,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ]
+    "llm": "Harvey's BigLaw Bench results came back at 90.2%—the first Anthropic model to break 90% on that benchmark, with 40% of tasks receiving perfect scores.",
+    "productivity": "He had Opus 4.6 port a large library from TypeScript to Ruby for an internal prototype."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/behind-model-launch-what-customers-discovered-testing-claude-opus-4-6-early",
   "last_checked_at": "2026-11-13T05:13:35+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:35+00:00",
   "content_updated_at": "2026-11-13T05:13:35+00:00",
-  "path": "articles/anthropic/2026/f7d9a733a3e1ad862c08"
+  "path": "articles/anthropic/2026/f7d9a733a3e1ad862c08",
+  "classification_input_hash": "9b4e5832fd9ca67dcf0e31824d894445684e9bc396e3f189d8bc3ca82eb7f794"
 }

@@ -35,15 +35,14 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ]
+    "llm": "why interpretability research may have qualitative aspects be more central than we're used to in other fields"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/transformer-circuits",
   "last_checked_at": "2026-11-13T05:15:39+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:39+00:00",
-  "content_updated_at": "2026-11-13T05:15:39+00:00"
+  "content_updated_at": "2026-11-13T05:15:39+00:00",
+  "classification_input_hash": "c66a46db83e268f353367f91c574e077df83d53061ab0d98edca7ceabdb86501"
 }

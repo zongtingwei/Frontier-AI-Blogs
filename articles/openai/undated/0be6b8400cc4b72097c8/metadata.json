@@ -25,30 +25,14 @@
   "content_hash": "c932443f5ae173af066bd729839833fb4bae6a220299c1fbc1411f95ea2cd6b6",
   "word_count": 3741,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": [
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "document",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "productivity": "This guide is designed to help your organization find and scale AI use cases that deliver clear value."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/identifying-and-scaling-ai-use-cases",
   "last_checked_at": "2026-11-13T05:15:00+00:00",
   "last_error": null,
@@ -56,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:00+00:00",
   "content_updated_at": "2026-11-13T05:15:00+00:00",
-  "path": "articles/openai/undated/0be6b8400cc4b72097c8"
+  "path": "articles/openai/undated/0be6b8400cc4b72097c8",
+  "classification_input_hash": "564cc3b977b87bb15ed76c99bd17025c1cef9885ce724ff458d70693e72ef7b4"
 }

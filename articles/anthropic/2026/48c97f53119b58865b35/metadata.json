@@ -26,19 +26,12 @@
   "content_hash": "966cab4f4803946176e73925b41064f57a31e88b92a7c2eb811873c37e8443af",
   "word_count": 496,
   "tags": [
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "presentation",
-      "enterprise"
-    ],
-    "life-sciences": [
-      "life sciences"
-    ]
+    "productivity": "deployed Claude across its engineering teams, compressing an 18-month roadmap into seven months"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/milan-office-opening",
   "last_checked_at": "2026-11-13T05:06:41+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
   "content_updated_at": "2026-11-13T05:06:41+00:00",
-  "path": "articles/anthropic/2026/48c97f53119b58865b35"
+  "path": "articles/anthropic/2026/48c97f53119b58865b35",
+  "classification_input_hash": "cae14386c8325882bfcf4a12c1520eff0c07db4f1baf937bb0e5b8661724e938"
 }

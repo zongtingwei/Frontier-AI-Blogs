@@ -29,16 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Astra is state-of-the-art on computer use, browsing, professional work, software engineering, cybersecurity, and science",
+    "productivity": "Our engineering team used Astra to uncover and resolve a memory-allocation bottleneck that was causing slow Codex sessions in a test environment."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-astra-next-generation-work",
   "last_checked_at": "2026-11-13T05:05:49+00:00",
   "last_error": null,
@@ -47,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:05:49+00:00",
   "content_updated_at": "2026-11-13T05:05:49+00:00",
   "path": "articles/openai/2026/333ccaae81484d3a4e17",
-  "feed_published_at": "2026-09-09"
+  "feed_published_at": "2026-09-09",
+  "classification_input_hash": "23958b1fa77ec2b388071e580b7453cd1f83ef5cf2e445deaffc510764e5238f"
 }

@@ -28,20 +28,12 @@
   "content_hash": "da8b1e085850fb18d5731a4450c3658b15ef25d8a4003d45bffc6628e99a24c0",
   "word_count": 2029,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "we employ a red team / blue team dynamic, where we use a model to generate attacks that are likely to elicit the target behavior (red team) and then fine-tune a model on those red teamed outputs"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
   "last_checked_at": "2026-11-13T05:13:11+00:00",
   "last_error": null,
@@ -49,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:11+00:00",
   "content_updated_at": "2026-11-13T05:13:11+00:00",
-  "path": "articles/anthropic/2024/ed500889a8ff2381f73b"
+  "path": "articles/anthropic/2024/ed500889a8ff2381f73b",
+  "classification_input_hash": "f4f19224ea4ea9ab2f28f306b008ad34dc8fd0d0af4c3625dd2ff9252fc6b442"
 }

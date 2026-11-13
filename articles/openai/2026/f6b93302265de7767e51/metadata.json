@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "design environments, specify intent, and build feedback loops that allow Codex agents to do reliable work",
+    "productivity": "every line of code—application logic, tests, CI configuration, documentation, observability, and internal tooling—has been written by Codex"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/harness-engineering",
   "last_checked_at": "2026-11-13T05:13:34+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:34+00:00",
   "content_updated_at": "2026-11-13T05:13:34+00:00",
   "path": "articles/openai/2026/f6b93302265de7767e51",
-  "feed_published_at": "2026-02-11"
+  "feed_published_at": "2026-02-11",
+  "classification_input_hash": "c033c7d9d75526100ad0b83984c89a9b7d952e65b84310dff3111547de42e459"
 }

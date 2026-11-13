@@ -30,21 +30,19 @@
   "content_hash": "673705031faa8a788e47b5e43278f431fba6dace9be78a02bbd76a442d0e02c9",
   "word_count": 698,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": [
-      "enterprise",
-      "collaboration"
-    ]
+    "llm": "These capabilities were achieved by training a state-of-the art image captioner to generate better textual descriptions for the images that we trained our models on."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise",
   "last_checked_at": "2026-11-13T05:15:45+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:45+00:00",
-  "content_updated_at": "2026-11-13T05:15:45+00:00"
+  "content_updated_at": "2026-11-13T05:15:45+00:00",
+  "classification_input_hash": "5b49cba972103da3bfb2152f24c41d0564235f1fb54ee3dc2cac7497834986f9"
 }

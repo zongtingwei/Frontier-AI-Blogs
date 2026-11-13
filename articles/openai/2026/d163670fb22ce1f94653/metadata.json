@@ -26,14 +26,12 @@
   "content_hash": "67c684269a1b7a59c915b786ee427dfe030031724ef234b4c2d8e0c81c3d8089",
   "word_count": 164,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "threat actors may use different AI models at various points in their operational workflow"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-ai-uses",
   "last_checked_at": "2026-11-13T05:12:02+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:02+00:00",
   "content_updated_at": "2026-11-13T05:12:02+00:00",
   "path": "articles/openai/2026/d163670fb22ce1f94653",
-  "feed_published_at": "2026-02-25"
+  "feed_published_at": "2026-02-25",
+  "classification_input_hash": "15dd96875ae1d61a2439e8688fe521936ead87ff403004321856338bcb4990db"
 }

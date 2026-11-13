@@ -26,7 +26,7 @@
   "word_count": 578,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-announces-new-members-to-board-of-directors",
   "last_checked_at": "2026-11-13T05:06:10+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:06:10+00:00",
   "content_updated_at": "2026-11-13T05:06:10+00:00",
   "path": "articles/openai/2024/3b179a61d55c9b200d11",
-  "feed_published_at": "2024-03-08"
+  "feed_published_at": "2024-03-08",
+  "classification_input_hash": "2fd8ea6d1a2eb6a53bf4e7472dc3a454baaf2a9b3dea27cb3b28b1a3daa17e36"
 }

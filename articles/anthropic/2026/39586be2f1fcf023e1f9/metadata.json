@@ -32,17 +32,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "llm": "Every startup should maintain multiple sets of evals for their key use cases, and update them regularly, so they can prevent drift and evaluate future models.",
+    "productivity": "We spoke with more than a dozen fast-growing startups about how they use agentic coding tools to build products and scale their companies."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
   "last_checked_at": "2026-11-13T05:06:07+00:00",
   "last_error": null,
@@ -50,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:07+00:00",
   "content_updated_at": "2026-11-13T05:06:07+00:00",
-  "path": "articles/anthropic/2026/39586be2f1fcf023e1f9"
+  "path": "articles/anthropic/2026/39586be2f1fcf023e1f9",
+  "classification_input_hash": "868c2a6b2d8b30f10179b1a9eafbb44e92fe83cdbd81fd9c6d998e916813fb4e"
 }

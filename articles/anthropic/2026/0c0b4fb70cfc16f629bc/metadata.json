@@ -24,12 +24,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "Our Safeguards team built evaluations from routine-shaped tasks, each in three variants: an innocent version, one with injected instructions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
   "last_checked_at": "2026-11-13T05:04:10+00:00",
   "last_error": null,
@@ -37,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:10+00:00",
   "content_updated_at": "2026-11-13T05:04:10+00:00",
-  "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc"
+  "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc",
+  "classification_input_hash": "3f47f413be4d229809dbfe8bb747303b117d9f6ec171bef7b6492e37af0e2bb3"
 }

@@ -34,16 +34,14 @@
   "content_hash": "ab9f903075b8ba3d1025f380d56138805e319d6ca29d1ff69f04b2901ee7a20c",
   "word_count": 2022,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ]
+    "llm": "we developed an AI agent that autonomously writes property-based tests for existing code",
+    "productivity": "discover bugs in top Python packages like NumPy, SciPy, and Pandas"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/property-based-testing",
   "last_checked_at": "2026-11-13T05:07:32+00:00",
   "last_error": null,
@@ -51,5 +49,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:32+00:00",
   "content_updated_at": "2026-11-13T05:07:32+00:00",
-  "path": "articles/anthropic/2026/5cda8fddacd5c5caa58c"
+  "path": "articles/anthropic/2026/5cda8fddacd5c5caa58c",
+  "classification_input_hash": "8cd791ef6edd22165eac4e55f1f3b822fae6a091ed7db3b88477490449645cd4"
 }

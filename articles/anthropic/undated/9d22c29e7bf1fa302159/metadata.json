@@ -21,20 +21,12 @@
   "content_hash": "c0dd5890839832f9ba7f81730680ccc356c57a67b9a847f152666b6b86d4886f",
   "word_count": 733,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "collaboration"
-    ]
+    "productivity": "Claude connects to StubHub’s internal systems through a RAG (Retrieval-Augmented Generation) pipeline, pulling real-time knowledge base data, customer details, and order context for comprehensive support."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/stubhub",
   "last_checked_at": "2026-11-13T05:10:02+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:02+00:00",
   "content_updated_at": "2026-11-13T05:10:02+00:00",
-  "path": "articles/anthropic/undated/9d22c29e7bf1fa302159"
+  "path": "articles/anthropic/undated/9d22c29e7bf1fa302159",
+  "classification_input_hash": "19cd019470e49daf842f9e272200ad490c7cddef2890cb76217c50f170a7d73b"
 }

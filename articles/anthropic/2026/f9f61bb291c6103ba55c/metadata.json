@@ -21,15 +21,14 @@
   "content_hash": "0cb5c3566ec113676b45116417d3485b74163120a99b0ae3eed83ca8b7b1cae3",
   "word_count": 1387,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ]
+    "llm": "The context window is everything the model can \"see\" at once when generating its next response. It includes your system prompt, the conversation so far, every tool call and its output",
+    "productivity": "Here's a practical guide to making the right call at every turn."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
   "last_checked_at": "2026-11-13T05:13:39+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:39+00:00",
   "content_updated_at": "2026-11-13T05:13:39+00:00",
-  "path": "articles/anthropic/2026/f9f61bb291c6103ba55c"
+  "path": "articles/anthropic/2026/f9f61bb291c6103ba55c",
+  "classification_input_hash": "af5d3f47ee119511b1e2d521ddab2927bb5a01569fef1f22f889135d49a4c507"
 }

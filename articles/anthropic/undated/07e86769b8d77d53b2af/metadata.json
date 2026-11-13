@@ -21,14 +21,14 @@
   "content_hash": "af10eb45b4fe32a7105d55e4b326591533b5543f04a6227b781ba2667d057916",
   "word_count": 798,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
+    "llm": "Now, we're excited to be using all Claude 3 models: Opus, Sonnet, and Haiku.",
+    "productivity": "Claude powers the creation of blog posts, articles, and thought leadership pieces from interview transcripts or brief outlines."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/copy-ai",
   "last_checked_at": "2026-11-13T05:03:59+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:59+00:00",
   "content_updated_at": "2026-11-13T05:03:59+00:00",
-  "path": "articles/anthropic/undated/07e86769b8d77d53b2af"
+  "path": "articles/anthropic/undated/07e86769b8d77d53b2af",
+  "classification_input_hash": "900486c81b6958bb0e59cd5ebf7e93d2249a3131e66ed98af7169df3ec6aacf5"
 }

@@ -27,12 +27,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ]
+    "llm": "On our internal speech-to-speech evaluations, we’ve seen an improvement of 18.6 percentage points in instruction-following accuracy"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/updates-audio-models",
   "last_checked_at": "2026-11-13T05:19:48+00:00",
   "last_error": null,
@@ -42,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:12:02+00:00",
   "path": "articles/openai/2025/d24822695e48237b0d72",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "454e55b64ef8677219cf7ca4c7b034ebce961afbb2bd4f1f119c8f1d97efe5bd"
 }

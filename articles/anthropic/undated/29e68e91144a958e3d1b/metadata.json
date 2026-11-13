@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "A plugin might route to the data warehouse first for anything historical or aggregated, and only reach out to live sources when the request needs real-time data.",
+    "productivity": "Our engineering team has a performance review spreadsheet that covers seven areas across levels from Associate to Principal."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jamf-qa",
   "last_checked_at": "2026-11-13T05:05:22+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:22+00:00",
   "content_updated_at": "2026-11-13T05:05:22+00:00",
-  "path": "articles/anthropic/undated/29e68e91144a958e3d1b"
+  "path": "articles/anthropic/undated/29e68e91144a958e3d1b",
+  "classification_input_hash": "de086fa6807e7b36aa6b55060884a659c310f56b58a8322415602cabf3c6e5e8"
 }

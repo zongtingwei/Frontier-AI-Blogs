@@ -22,21 +22,12 @@
   "content_hash": "b35238be10c6f4583059724708a954e65851054ae4fec8f0d8184e77e6b0c20b",
   "word_count": 2374,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "pretraining",
-      "agent",
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "train a single sparse autoencoder that encodes and decodes activations from both models simultaneously"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
   "last_checked_at": "2026-11-13T05:07:47+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:07:47+00:00",
   "content_updated_at": "2026-11-13T05:07:47+00:00",
   "path": "articles/anthropic/undated/62ebbe7c2968cb254c22",
-  "feed_updated_at": "2025-02-19T00:00:00+00:00"
+  "feed_updated_at": "2025-02-19T00:00:00+00:00",
+  "classification_input_hash": "fff0a88f51cfeb05db9d9396a5ea49aee317f29c402d407be703c920f6ae9653"
 }

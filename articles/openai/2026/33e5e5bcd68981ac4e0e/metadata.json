@@ -36,19 +36,12 @@
   "content_hash": "a199629ffa6a32af39a904720561d6afbf08459a4b11e57c373d75f7f6943393",
   "word_count": 1857,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "at least 59.4% of the audited problems have flawed test cases that reject functionally correct submissions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
   "last_checked_at": "2026-11-13T05:05:51+00:00",
   "last_error": null,
@@ -57,5 +50,6 @@
   "first_archived_at": "2026-11-13T05:05:51+00:00",
   "content_updated_at": "2026-11-13T05:05:51+00:00",
   "path": "articles/openai/2026/33e5e5bcd68981ac4e0e",
-  "feed_published_at": "2026-02-23"
+  "feed_published_at": "2026-02-23",
+  "classification_input_hash": "a67eb917d473dd423bbcfddd0751f37172f5c97ba7333fc9e94d15ef457d29c9"
 }

@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "coding"
-    ]
+    "llm": "dynamic workflows are just the next level. It’s another form of test time compute",
+    "productivity": "everything from coming up with ideas, figuring out where the bugs are, getting notified when there’s problems in our logs and our systems, to writing the code, to reviewing it"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/ramp-boris-office-hours",
   "last_checked_at": "2026-11-13T05:07:42+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:42+00:00",
   "content_updated_at": "2026-11-13T05:07:42+00:00",
-  "path": "articles/anthropic/undated/6082ca4d94ff35bf8692"
+  "path": "articles/anthropic/undated/6082ca4d94ff35bf8692",
+  "classification_input_hash": "114c53a3e30774d886a451d4fa671de9b66a494b7f870c2b1defd6ac75aeab00"
 }

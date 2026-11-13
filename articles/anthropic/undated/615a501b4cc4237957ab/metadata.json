@@ -22,18 +22,12 @@
   "content_hash": "8610a15ac23f3b185c96dade9c3a3342dcfe4553469983ad6b0137b116f350a6",
   "word_count": 6877,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "This note introduces sparse crosscoders, a variant of sparse autoencoders (e.g. ) or transcoders for understanding models in superposition"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
   "last_checked_at": "2026-11-13T05:07:43+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:07:43+00:00",
   "content_updated_at": "2026-11-13T05:07:43+00:00",
   "path": "articles/anthropic/undated/615a501b4cc4237957ab",
-  "feed_updated_at": "2024-10-25T00:00:00+00:00"
+  "feed_updated_at": "2024-10-25T00:00:00+00:00",
+  "classification_input_hash": "1b96f46f398f3eba77d96a6624656a89035b7b29e2eaf3b1923f6bc22a123b9a"
 }

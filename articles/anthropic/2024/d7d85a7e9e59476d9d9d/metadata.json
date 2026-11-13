@@ -26,18 +26,12 @@
   "content_hash": "db4e3d5ae2eca86f99a069a988166b90c0c3e5f5969f4e9b01b11e01878f6a1f",
   "word_count": 759,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "Clio is an automated tool that enables analysis of real-world language model use and acts as a complement to our existing mitigation and enforcement strategies"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/elections-ai-2024",
   "last_checked_at": "2026-11-13T05:12:15+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:15+00:00",
   "content_updated_at": "2026-11-13T05:12:15+00:00",
-  "path": "articles/anthropic/2024/d7d85a7e9e59476d9d9d"
+  "path": "articles/anthropic/2024/d7d85a7e9e59476d9d9d",
+  "classification_input_hash": "d2aebbe10b1dc7ba190f52f3797fbc74433669dc2feb230f7715d9ee83e5f5f6"
 }

@@ -21,14 +21,14 @@
   "content_hash": "105ae13661529fc9addec566f498a5b3dcb098bc943107850b89558355b90a89",
   "word_count": 906,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We conducted extensive benchmarking across a variety of commercial and open-source models and found that Claude performed exceptionally well",
+    "productivity": "Amira Learning uses Claude to power key new features of their AI reading technology, helping millions of students develop reading comprehension skills"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/amira",
   "last_checked_at": "2026-11-13T05:10:22+00:00",
   "last_error": null,
@@ -36,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:22+00:00",
   "content_updated_at": "2026-11-13T05:10:22+00:00",
-  "path": "articles/anthropic/undated/a62afaaaa047bb54d2c6"
+  "path": "articles/anthropic/undated/a62afaaaa047bb54d2c6",
+  "classification_input_hash": "683e514de4b889697bc658a187bf0a1e84bf6d98dbba445700de22205bfa4ff0"
 }

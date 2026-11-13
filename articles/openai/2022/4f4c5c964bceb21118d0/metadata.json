@@ -38,9 +38,13 @@
   "language": "en-US",
   "content_hash": "75a728d8c1c1dbfbde9f04f36d763cad295941ea01d592380f18062a196afc3d",
   "word_count": 1760,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "machine learning practitioners have developed an increasing variety of techniques to parallelize model training over many GPUs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/techniques-for-training-large-neural-networks",
   "last_checked_at": "2026-11-13T05:06:59+00:00",
   "last_error": null,
@@ -49,5 +53,6 @@
   "first_archived_at": "2026-11-13T05:06:59+00:00",
   "content_updated_at": "2026-11-13T05:06:59+00:00",
   "path": "articles/openai/2022/4f4c5c964bceb21118d0",
-  "feed_published_at": "2022-06-09"
+  "feed_published_at": "2022-06-09",
+  "classification_input_hash": "c26f6d15b77efffa5a2d8578d6addca84c7ba26c9abd6a81e28ecc6507c6084b"
 }

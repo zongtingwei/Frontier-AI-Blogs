@@ -29,19 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "multimodal"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "knowledge work",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "ChatGPT Work also gives Uber access to OpenAI’s portfolio of frontier models",
+    "productivity": "enabling workers to research information, prepare meeting briefs, create presentations, analyze data and complete workflows across applications."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/uber-chatgpt-work-rollout",
   "last_checked_at": "2026-11-13T05:13:13+00:00",
   "last_error": null,
@@ -50,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:13:13+00:00",
   "content_updated_at": "2026-11-13T05:13:13+00:00",
   "path": "articles/openai/2026/eda525050cea8fce4b13",
-  "feed_published_at": "2026-10-22"
+  "feed_published_at": "2026-10-22",
+  "classification_input_hash": "053b6dfc1ac1e748bd2ee5f2a4998e2a8ce19c5399d320dd71e09d8c7b47fc92"
 }

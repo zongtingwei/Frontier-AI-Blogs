@@ -21,19 +21,12 @@
   "content_hash": "a8c6e34bd12f4c431c4d13e65f9f6559abff18f7b46d41f00358eb1817f1eb39",
   "word_count": 876,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting"
-    ]
+    "llm": "Claude has a more natural Korean tone and emulates human language better, understands intent, and knows how to speak sentimentally"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wrtn",
   "last_checked_at": "2026-11-13T05:09:33+00:00",
   "last_error": null,
@@ -41,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:33+00:00",
   "content_updated_at": "2026-11-13T05:09:33+00:00",
-  "path": "articles/anthropic/undated/9019d2790c26de882fda"
+  "path": "articles/anthropic/undated/9019d2790c26de882fda",
+  "classification_input_hash": "a987c910cd61f4a343a9ba4b811163d55aff7d8425dcecb50d54bfbc2ebb9e6a"
 }

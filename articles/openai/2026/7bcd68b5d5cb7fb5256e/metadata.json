@@ -29,17 +29,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "GPT‑5.4 is driving record engagement across agentic workflows",
+    "productivity": "our sales team brings in new business using an agent that researches inbound prospects, scores them against a rubric, sends a personalized email to qualified leads, and updates the CRM for them"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/next-phase-of-enterprise-ai",
   "last_checked_at": "2026-11-13T05:08:45+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:45+00:00",
   "content_updated_at": "2026-11-13T05:08:45+00:00",
   "path": "articles/openai/2026/7bcd68b5d5cb7fb5256e",
-  "feed_published_at": "2026-04-08"
+  "feed_published_at": "2026-04-08",
+  "classification_input_hash": "7b8d422e42b0ceadc1ea2a8f879ff7f9c18a2ba5613175b5be3e751ff562178d"
 }

@@ -29,20 +29,12 @@
   "content_hash": "6681e4017a6b75d1de1d60e43fd73311af11a84390f6711bd79ba83f008f83b5",
   "word_count": 1693,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "Petri deploys an automated agent to test a target AI system through diverse multi-turn conversations involving simulated users and tools; Petri then scores and summarizes the target’s behavior."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/petri-open-source-auditing",
   "last_checked_at": "2026-11-13T05:07:47+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:47+00:00",
   "content_updated_at": "2026-11-13T05:07:47+00:00",
-  "path": "articles/anthropic/2025/62c583fb4c6af13a49eb"
+  "path": "articles/anthropic/2025/62c583fb4c6af13a49eb",
+  "classification_input_hash": "3e5418ec746c8939ea67a593c61aa1faa1b492bd9b808698e518977401652051"
 }

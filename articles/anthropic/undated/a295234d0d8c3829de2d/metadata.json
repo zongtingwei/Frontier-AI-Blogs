@@ -24,18 +24,12 @@
   "content_hash": "93d7e71b1c962cdf06aa8771cc550003fb9412e2c1a56e5ae2a9f06d36a81c9f",
   "word_count": 757,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we've made some improvements to how we train sparse autoencoders and crosscoders"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/january-update/index.html",
   "last_checked_at": "2026-11-13T05:10:16+00:00",
   "last_error": null,
@@ -44,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:10:16+00:00",
   "content_updated_at": "2026-11-13T05:10:16+00:00",
   "path": "articles/anthropic/undated/a295234d0d8c3829de2d",
-  "feed_updated_at": "2025-01-27T00:00:00+00:00"
+  "feed_updated_at": "2025-01-27T00:00:00+00:00",
+  "classification_input_hash": "cee6b0e2cbf66329035ee79ccb88ceaf3b57c4c908a6268f08ea79d6404ada17"
 }

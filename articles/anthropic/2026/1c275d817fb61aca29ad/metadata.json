@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow"
-    ]
+    "llm": "a suite of composable APIs for building and deploying cloud-hosted agents at scale",
+    "productivity": "I can pressure test ideas, automate workflows, and get unstuck."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
   "last_checked_at": "2026-11-13T05:04:49+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:49+00:00",
   "content_updated_at": "2026-11-13T05:04:49+00:00",
-  "path": "articles/anthropic/2026/1c275d817fb61aca29ad"
+  "path": "articles/anthropic/2026/1c275d817fb61aca29ad",
+  "classification_input_hash": "c8140f9f7117673e7251c463b7708c2ffa076058d9137dd66bdd46394c6a9398"
 }

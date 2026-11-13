@@ -21,22 +21,12 @@
   "content_hash": "2fe7c01c1de210a32324bfdcb99ab8e7b0bf583a98fbde2d60f2f3c4f91d26c6",
   "word_count": 1909,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "excel",
-      "document",
-      "workflow"
-    ]
+    "llm": "Agents at each stage process inputs, make decisions, make tool calls as needed, then pass results to the next stage."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
   "last_checked_at": "2026-11-13T05:06:46+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:46+00:00",
   "content_updated_at": "2026-11-13T05:06:46+00:00",
-  "path": "articles/anthropic/2026/4a5a40eb8a3fb4af66e2"
+  "path": "articles/anthropic/2026/4a5a40eb8a3fb4af66e2",
+  "classification_input_hash": "27b8685c7d54f55fa9ee06d94a143a6da1396167f92c4ff32fa2955014267f54"
 }

@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "knowledge work"
-    ]
+    "llm": "Our big test for Claude is to really assess how good it is at making plans and using these tools effectively and correctly",
+    "productivity": "Research that \"would take dozens of hours,\" Hron says, now arrives \"in a matter of minutes,\" giving professionals a high-quality starting point"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work",
   "last_checked_at": "2026-11-13T05:10:26+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:26+00:00",
   "content_updated_at": "2026-11-13T05:10:26+00:00",
-  "path": "articles/anthropic/2026/a7fd5d27ba6df472e95e"
+  "path": "articles/anthropic/2026/a7fd5d27ba6df472e95e",
+  "classification_input_hash": "8d2da060d66bb3768d227ac4accf1bcc154f178898249bbc2cb1d9e6af1bf5db"
 }

@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "The Claude models are better at following complex instructions consistently and handling larger amounts of context without losing important details",
+    "productivity": "reviewing incoming contracts as a first line of defense, triaging support tickets, and surfacing new sales leads"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/atlassian",
   "last_checked_at": "2026-11-13T05:08:25+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:25+00:00",
   "content_updated_at": "2026-11-13T05:08:25+00:00",
-  "path": "articles/anthropic/undated/7308324765742141543c"
+  "path": "articles/anthropic/undated/7308324765742141543c",
+  "classification_input_hash": "e2ab84ea06d2d88c74e4eb252169cb29962b68841c691cb80af07b4a630b81c6"
 }

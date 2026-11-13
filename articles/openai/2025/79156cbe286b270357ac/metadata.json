@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "877ac9030ec02f0f38a859d2e73a6ab605fcb290062c2b43cd9af74d1f20ccfe",
   "word_count": 480,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-data-residency-in-asia",
   "last_checked_at": "2026-11-13T05:08:38+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:38+00:00",
   "content_updated_at": "2026-11-13T05:08:38+00:00",
   "path": "articles/openai/2025/79156cbe286b270357ac",
-  "feed_published_at": "2025-05-07"
+  "feed_published_at": "2025-05-07",
+  "classification_input_hash": "7eb1da585f54ea8b66a6f5377c2bd126d711801116623768f42d245b4d2e975c"
 }

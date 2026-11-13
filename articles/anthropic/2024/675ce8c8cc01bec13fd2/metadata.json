@@ -26,18 +26,12 @@
   "content_hash": "ed24cd74c5afccf33dca97e1d319bf51b62e2719cbacd33d07ef3a2c612ab7af",
   "word_count": 96,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we report a number of developing ideas on the Anthropic Interpretability team"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/circuits-updates-june-2024",
   "last_checked_at": "2026-11-13T05:07:59+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
   "content_updated_at": "2026-11-13T05:07:59+00:00",
-  "path": "articles/anthropic/2024/675ce8c8cc01bec13fd2"
+  "path": "articles/anthropic/2024/675ce8c8cc01bec13fd2",
+  "classification_input_hash": "bcb28d610b8965187a34566696d36bcd83e4428db27101541f9228ac81f04113"
 }

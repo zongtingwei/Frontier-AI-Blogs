@@ -30,19 +30,12 @@
   "content_hash": "90868d72dfd2a395b29fdf1008a34eef66ca78b036444fcd0165857e0010ae51",
   "word_count": 3310,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Each Claude model reflects a slightly different approach to character training as well as many other fine-tuning decisions."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-values-models-languages",
   "last_checked_at": "2026-11-13T05:12:22+00:00",
   "last_error": null,
@@ -50,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:22+00:00",
   "content_updated_at": "2026-11-13T05:12:22+00:00",
-  "path": "articles/anthropic/2026/dbe42569b9cac6f135ab"
+  "path": "articles/anthropic/2026/dbe42569b9cac6f135ab",
+  "classification_input_hash": "ffa67aa8da04869ce8f0d9e87815a429def7541f59da031bf258ff4616646670"
 }

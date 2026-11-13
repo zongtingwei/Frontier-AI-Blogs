@@ -31,21 +31,12 @@
   "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
   "word_count": 5163,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "knowledge work",
-      "coding"
-    ]
+    "productivity": "code commits per engineer have risen the fastest, coming in at 5x their velocity as six months ago"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/employment-at-anthropic",
   "last_checked_at": "2026-11-13T05:10:37+00:00",
   "last_error": null,
@@ -53,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:37+00:00",
   "content_updated_at": "2026-11-13T05:10:37+00:00",
-  "path": "articles/anthropic/2026/ac92bb3d5c094aced476"
+  "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
+  "classification_input_hash": "c4e112a5025e766358a84e3e9d207e1e0956565bf8965ab4ae6f3960fd6cba92"
 }

@@ -30,12 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "productivity": "Work accounts for 34–40% of conversations in every province, coursework for 13–18%, and personal use for 44–51%."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-canada-uses-claude",
   "last_checked_at": "2026-11-13T05:04:14+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:14+00:00",
   "content_updated_at": "2026-11-13T05:04:14+00:00",
-  "path": "articles/anthropic/2026/0e537c3c4d4b3d5bdc35"
+  "path": "articles/anthropic/2026/0e537c3c4d4b3d5bdc35",
+  "classification_input_hash": "bec7309e0d212929aa13834e88d133ed59f1c141724193e3411b43ad80179d26"
 }

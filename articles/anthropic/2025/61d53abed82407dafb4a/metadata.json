@@ -28,12 +28,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "alignment"
-    ]
+    "llm": "We construct evaluation tasks where extending the reasoning length of Large Reasoning Models (LRMs) deteriorates performance, exhibiting an inverse scaling relationship between test-time compute and accuracy."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/inverse-scaling",
   "last_checked_at": "2026-11-13T05:16:26+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "content_updated_at": "2026-11-13T05:07:44+00:00",
   "path": "articles/anthropic/2025/61d53abed82407dafb4a",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e92de08e6248a406b2063585b9b10fa91359ac266cb536531d753bc6a7610648"
 }

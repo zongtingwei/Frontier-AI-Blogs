@@ -28,17 +28,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "the agent to call the `get_design_context` tool from the Figma MCP server",
+    "productivity": "you can generate Figma design files from Codex using the Figma MCP server"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
   "last_checked_at": "2026-11-13T05:19:43+00:00",
   "last_error": null,
@@ -48,5 +41,6 @@
   "content_updated_at": "2026-11-13T05:08:35+00:00",
   "path": "articles/openai/2026/769a7338a0018a03d2cd",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ae75e5c899cfc503db4e9a1fe9ec5c7d61bd79472288bb0bcefa6406089eb420"
 }

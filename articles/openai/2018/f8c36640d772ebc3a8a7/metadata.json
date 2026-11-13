@@ -25,16 +25,9 @@
   "language": "en-US",
   "content_hash": "7727ef04fc46d0430b390b9d2b84f2cc285394c21f223037934ad7d268bc424c",
   "word_count": 201,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "agent"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines",
   "last_checked_at": "2026-11-13T05:13:37+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:37+00:00",
   "content_updated_at": "2026-11-13T05:13:37+00:00",
   "path": "articles/openai/2018/f8c36640d772ebc3a8a7",
-  "feed_published_at": "2018-03-20"
+  "feed_published_at": "2018-03-20",
+  "classification_input_hash": "4e4a71559a8b97f0097eb4502a8974a771ec089175fa0c14aebad6fc354553f2"
 }

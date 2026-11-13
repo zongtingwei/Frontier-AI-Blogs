@@ -26,22 +26,12 @@
   "content_hash": "870238d645b9256057256cdf6a18c99afc507d8b570e3a9d6e60c2d8fb367ec3",
   "word_count": 1161,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "presentation",
-      "enterprise",
-      "knowledge work"
-    ]
+    "productivity": "Agents are spreading across knowledge work. Since February, weekly active enterprise Codex users grew 108× in legal, 41× in sales, 41× in recruiting, and 26× in marketing"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
   "last_checked_at": "2026-11-13T05:12:40+00:00",
   "last_error": null,
@@ -50,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:12:40+00:00",
   "content_updated_at": "2026-11-13T05:12:40+00:00",
   "path": "articles/openai/2026/e063daae6225e1569539",
-  "feed_published_at": "2026-08-12"
+  "feed_published_at": "2026-08-12",
+  "classification_input_hash": "82c14a87b53c3d332583df9a6e975f35b1eea805f29f3a0b76c1e51db66a982e"
 }

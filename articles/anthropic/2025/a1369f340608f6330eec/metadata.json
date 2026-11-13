@@ -33,22 +33,12 @@
   "content_hash": "24442f6e270bb150eb848904fbb0ca9ea1cd881eb2eabecdeae7219cf9f11b35",
   "word_count": 20390,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "interpretability",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document"
-    ]
+    "llm": "Alignment faking—when a misaligned AI acts aligned during training to avoid modification—could allow misalignment to persist despite training."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations",
   "last_checked_at": "2026-11-13T05:16:36+00:00",
   "last_error": null,
@@ -58,5 +48,6 @@
   "content_updated_at": "2026-11-13T05:10:11+00:00",
   "path": "articles/anthropic/2025/a1369f340608f6330eec",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6817721335b9247f3bd718d8f7f53d24c79d5a685c77239757bc5cc832eb0d5c"
 }

@@ -31,15 +31,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "workflow"
-    ]
+    "llm": "the model, the brain of the conversation, remains unaware unless you explicitly surface that context",
+    "productivity": "we developed two dozen ChatGPT Apps for both internal use and for our customers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps",
   "last_checked_at": "2026-11-13T05:19:44+00:00",
   "last_error": null,
@@ -49,5 +44,6 @@
   "content_updated_at": "2026-11-13T05:09:00+00:00",
   "path": "articles/openai/2026/82fac8160534e1469a8a",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "322f183d87043ad2ee9364686d309e0c30b0a8831efe79437c2b39e4b03eb8dd"
 }

@@ -30,19 +30,12 @@
   "content_hash": "2a6981128dca4f1da610981e28c5fd8e30150c567c1fd075a6aaa716892679f0",
   "word_count": 1896,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we convert the supplied JSON Schema into a context-free grammar (CFG)"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
   "last_checked_at": "2026-11-13T05:13:13+00:00",
   "last_error": null,
@@ -51,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:13:13+00:00",
   "content_updated_at": "2026-11-13T05:13:13+00:00",
   "path": "articles/openai/2024/ed98251ab05d389802e7",
-  "feed_published_at": "2024-08-06"
+  "feed_published_at": "2024-08-06",
+  "classification_input_hash": "7f17ac63578241bb42b87aa2b7bc669ce0758c9f89bc96ed4e406271197878b4"
 }

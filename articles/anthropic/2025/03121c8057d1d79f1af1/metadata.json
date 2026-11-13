@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "We've made several updates to the Anthropic API that let developers significantly increase throughput and reduce token usage with Claude 3.7 Sonnet.",
+    "productivity": "This update lets you equip Claude with your own custom tools to perform tasks—like extracting structured data from unstructured text or automating simple tasks via APIs."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/token-saving-updates",
   "last_checked_at": "2026-11-13T05:03:45+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:45+00:00",
   "content_updated_at": "2026-11-13T05:03:45+00:00",
-  "path": "articles/anthropic/2025/03121c8057d1d79f1af1"
+  "path": "articles/anthropic/2025/03121c8057d1d79f1af1",
+  "classification_input_hash": "e762c086a6a4cf32dc58df149842f90bbe3c4c0097f2e8dea616c1732a79c5e3"
 }

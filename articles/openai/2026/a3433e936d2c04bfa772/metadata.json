@@ -26,14 +26,12 @@
   "content_hash": "0e4d2a8bfc14e1226c99eadab1aad7de13a7f8d79714f18797a557845e2bf8a5",
   "word_count": 279,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "GPT‑5.6 Cyber can help defenders investigate complex software weaknesses, reproduce vulnerabilities in controlled settings, and develop mitigations."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/daybreak-red-aws-govcloud",
   "last_checked_at": "2026-11-13T05:10:18+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:18+00:00",
   "content_updated_at": "2026-11-13T05:10:18+00:00",
   "path": "articles/openai/2026/a3433e936d2c04bfa772",
-  "feed_published_at": "2026-11-04"
+  "feed_published_at": "2026-11-04",
+  "classification_input_hash": "78e9120e88da3d033d887849d8a3d00fd0283101acec3e2e31b551d7913d9a2f"
 }

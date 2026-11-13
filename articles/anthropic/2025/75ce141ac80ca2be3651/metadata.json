@@ -25,15 +25,9 @@
   "language": "en",
   "content_hash": "681ac4ee30a18fafd805c709b7310f9c4470bdc59d008c9c8782205a417ed78e",
   "word_count": 433,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/head-of-EMEA-new-roles",
   "last_checked_at": "2026-11-13T05:08:32+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:32+00:00",
   "content_updated_at": "2026-11-13T05:08:32+00:00",
-  "path": "articles/anthropic/2025/75ce141ac80ca2be3651"
+  "path": "articles/anthropic/2025/75ce141ac80ca2be3651",
+  "classification_input_hash": "0134c4f1bd75347950f4eb9b2358775e9e9cddfbe0fb64853dea04ade8475a2c"
 }

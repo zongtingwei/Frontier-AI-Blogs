@@ -29,12 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "alignment"
-    ]
+    "llm": "we outline a hazard analysis framework constructed at OpenAI to uncover hazards or safety risks that the deployment of models like Codex may impose"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models",
   "last_checked_at": "2026-11-13T05:13:27+00:00",
   "last_error": null,
@@ -43,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:13:27+00:00",
   "content_updated_at": "2026-11-13T05:13:27+00:00",
   "path": "articles/openai/2022/f3db758df8feaad20555",
-  "feed_published_at": "2022-07-25"
+  "feed_published_at": "2022-07-25",
+  "classification_input_hash": "4a02cd9d8ed70985ce02892c30e16ae54cc7875504b1acfb77ed90b35a0d84f9"
 }

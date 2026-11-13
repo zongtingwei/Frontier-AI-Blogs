@@ -21,21 +21,12 @@
   "content_hash": "9773e37fea8da1728cdfdb1f75c9c98d707621643a01fe28a247512b1bef36d3",
   "word_count": 959,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "Sonnet with Opus as an advisor showed a 2.7 percentage point increase on SWE-bench Multilingual"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-advisor-strategy",
   "last_checked_at": "2026-11-13T05:08:48+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:48+00:00",
   "content_updated_at": "2026-11-13T05:08:48+00:00",
-  "path": "articles/anthropic/2026/7d8133c610b515e009a4"
+  "path": "articles/anthropic/2026/7d8133c610b515e009a4",
+  "classification_input_hash": "4d89ac06511b1584696de0a8ab9918ce036b188ec46f2c6cdd1b493e9e2584ae"
 }

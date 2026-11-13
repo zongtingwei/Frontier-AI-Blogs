@@ -124,13 +124,15 @@ def complete(docx=None, workers=6):
     audited = review.status(records, ROOT)
     if english['pending'] or english['errors'] or audited['remaining']:
         raise RuntimeError('Bilingual generation/review incomplete; saved work will resume next run')
+    from archive.classification import complete as classify_all
+    classification = classify_all(docx, workers, root=ROOT)
     zh.report()
     from archive.briefing import main as briefing
     from archive.validate import main as validate
     briefing()
     validate()
     result = dict(finished_at=now(), articles=english['total'], chinese_pending=0,
-                  english_pending=0, review_pending=0)
+                  english_pending=0, review_pending=0, classification_pending=classification['pending'])
     write_json(ROOT / 'reports/bilingual-sync.json', result)
     return result
 

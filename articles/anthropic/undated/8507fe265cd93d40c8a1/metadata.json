@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "running AIKKA on Claude Opus through the API",
+    "productivity": "Scaled its qualitative research to 10x of what the same small team could manage before."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pacific-community-ventures",
   "last_checked_at": "2026-11-13T05:09:06+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:06+00:00",
   "content_updated_at": "2026-11-13T05:09:06+00:00",
-  "path": "articles/anthropic/undated/8507fe265cd93d40c8a1"
+  "path": "articles/anthropic/undated/8507fe265cd93d40c8a1",
+  "classification_input_hash": "81a2129f9134399b4a769bc5443a9216db2ee46548c81ef9b4e458c74a9a0c89"
 }

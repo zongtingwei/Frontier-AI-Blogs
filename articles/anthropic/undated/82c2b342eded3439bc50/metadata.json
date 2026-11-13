@@ -24,20 +24,12 @@
   "content_hash": "b8b17ed59ade1a51c22c180ddbf545819dd05b31023052f8204e291b667c070d",
   "word_count": 1933,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "workflow"
-    ]
+    "llm": "This document describes one of the core pieces of infrastructure we've built to enable interpretability research at Anthropic: a tool we call Garçon."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2021/garcon/index.html",
   "last_checked_at": "2026-11-13T05:09:00+00:00",
   "last_error": null,
@@ -46,5 +38,6 @@
   "first_archived_at": "2026-11-13T05:09:00+00:00",
   "content_updated_at": "2026-11-13T05:09:00+00:00",
   "path": "articles/anthropic/undated/82c2b342eded3439bc50",
-  "feed_updated_at": "2021-12-22T00:00:00+00:00"
+  "feed_updated_at": "2021-12-22T00:00:00+00:00",
+  "classification_input_hash": "afa54826082662f528defaf17de5c8e32c518f5dbd78b3085aeda3f45fadb80b"
 }

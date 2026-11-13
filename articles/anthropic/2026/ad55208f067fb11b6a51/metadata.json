@@ -39,11 +39,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "An unreleased research version of Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/riemann-zeta",
   "last_checked_at": "2026-11-13T05:10:38+00:00",
   "last_error": null,
@@ -51,5 +49,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:38+00:00",
   "content_updated_at": "2026-11-13T05:10:38+00:00",
-  "path": "articles/anthropic/2026/ad55208f067fb11b6a51"
+  "path": "articles/anthropic/2026/ad55208f067fb11b6a51",
+  "classification_input_hash": "3f75ee9d33774653b06d3b3450dbd7a145efc776cec783e9b84a1a5f0d49d418"
 }

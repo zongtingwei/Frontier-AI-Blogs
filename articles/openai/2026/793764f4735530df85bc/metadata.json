@@ -30,15 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Receives MCP requests\n2. Forwards them to an approved local server\n3. Returns responses and notifications through the same connection",
+    "productivity": "Connecting these servers to hosted AI products has often required teams to create public endpoints, deploy additional proxy infrastructure"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products",
   "last_checked_at": "2026-11-13T05:19:43+00:00",
   "last_error": null,
@@ -48,5 +43,6 @@
   "content_updated_at": "2026-11-13T05:08:38+00:00",
   "path": "articles/openai/2026/793764f4735530df85bc",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "77a7525390a5662fc42b67c8a56707cfd690b1d5a68cd7fb05ee62c2a104d83a"
 }

@@ -28,11 +28,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow"
-    ]
+    "productivity": "GPT is able to understand the user’s question, read detailed documentation on their behalf, identify the relevant section and summarize the solution in one place."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stripe",
   "last_checked_at": "2026-11-13T05:08:27+00:00",
   "last_error": null,
@@ -41,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:27+00:00",
   "content_updated_at": "2026-11-13T05:08:27+00:00",
   "path": "articles/openai/2023/739c4a7efedd82fb23a5",
-  "feed_published_at": "2023-03-14"
+  "feed_published_at": "2023-03-14",
+  "classification_input_hash": "2961c64932ff7e4b2e6830d1992ef0a71abd95cb4d5e6206cf60329a92d32ec5"
 }

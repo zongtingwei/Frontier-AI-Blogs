@@ -30,21 +30,12 @@
   "content_hash": "7bcb62f0f370aff563c1e92a4f9e9bd4dff8dd1d4dd56a12f8f501acf17aa7a1",
   "word_count": 2499,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "we evaluate how much large language models can accelerate and automate the process of developing N-day exploits"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/n-days",
   "last_checked_at": "2026-11-13T05:08:59+00:00",
   "last_error": null,
@@ -52,5 +43,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:59+00:00",
   "content_updated_at": "2026-11-13T05:08:59+00:00",
-  "path": "articles/anthropic/2026/823aee61729ce1299fec"
+  "path": "articles/anthropic/2026/823aee61729ce1299fec",
+  "classification_input_hash": "8eb8a8261cdb6e01b11d57d25c0a4d29146f1d80196f8f3883ab24ed22f94bf9"
 }

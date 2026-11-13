@@ -26,18 +26,12 @@
   "content_hash": "6a5863a318273199c223497cdd3811de2ebed7544e54c58ebd1d30966f874a33",
   "word_count": 1621,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "CAISI identified two novel security vulnerabilities in ChatGPT Agent that, under certain circumstances, could have allowed a sophisticated attacker to bypass our security protections"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/us-caisi-uk-aisi-ai-update",
   "last_checked_at": "2026-11-13T05:09:56+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:09:56+00:00",
   "content_updated_at": "2026-11-13T05:09:56+00:00",
   "path": "articles/openai/2025/9992c02f629066bcde2f",
-  "feed_published_at": "2025-09-12"
+  "feed_published_at": "2025-09-12",
+  "classification_input_hash": "9fc6505a2b406bc776a00b70eee9d2f6df02e4b9aec09aeb978fd121b6dac2be"
 }

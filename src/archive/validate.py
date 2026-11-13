@@ -4,7 +4,9 @@ from archive.pipeline import ROOT, read_json
 
 
 def main():
+    from archive.classification import METHOD, ready
     records = read_json(ROOT / 'state/catalog.json', {})
+    classifications = read_json(ROOT / 'state/classifications.json', {})
     seen = set()
     for rid, rec in records.items():
         assert rid == rec['id']
@@ -21,6 +23,8 @@ def main():
         text = (folder / 'original.md').read_text()
         body = text.split('\n\n', 2)[2].removesuffix('\n')
         assert hashlib.sha256(body.encode()).hexdigest() == rec['content_hash'], f'hash mismatch: {rid}'
+        if rec.get('classification_method') == METHOD:
+            assert ready(rec, classifications.get(rid, {}), ROOT), f'classification drift: {rid}'
     print(f'Validated {len(records)} catalog records and {len(seen)} archived originals.')
 
 

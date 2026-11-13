@@ -27,7 +27,7 @@
   "word_count": 2332,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-public-record",
   "last_checked_at": "2026-11-13T05:13:50+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:50+00:00",
   "content_updated_at": "2026-11-13T05:13:50+00:00",
-  "path": "articles/anthropic/2026/feefa717668615c86e26"
+  "path": "articles/anthropic/2026/feefa717668615c86e26",
+  "classification_input_hash": "2e8f17c2c4ea541ec2294ea763576e3cc7dd833c02f114a7e9cb64029a910810"
 }

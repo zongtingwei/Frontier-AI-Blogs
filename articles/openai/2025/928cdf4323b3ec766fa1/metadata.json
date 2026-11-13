@@ -26,20 +26,9 @@
   "language": "en-US",
   "content_hash": "fe9b1ef73a50e74c7ab2f3eb6ef54e37b96acc10d9d833dacbe6c7ce2b441abd",
   "word_count": 786,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "document"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
   "last_checked_at": "2026-11-13T05:09:39+00:00",
   "last_error": null,
@@ -48,5 +37,6 @@
   "first_archived_at": "2026-11-13T05:09:39+00:00",
   "content_updated_at": "2026-11-13T05:09:39+00:00",
   "path": "articles/openai/2025/928cdf4323b3ec766fa1",
-  "feed_published_at": "2025-04-07"
+  "feed_published_at": "2025-04-07",
+  "classification_input_hash": "055cadf07a0fd9c9d28b85af9cb3644936f7a628fbe93354f29e3a892c4ffe2a"
 }

@@ -25,19 +25,12 @@
   "content_hash": "416c63da6556bd1c7af00efdba0c1435e4fc291fee993e13629017bed6ad44bf",
   "word_count": 751,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "interpretability"
-    ],
-    "productivity": [
-      "meeting"
-    ]
+    "llm": "we average the residual stream of all tokens in a single Human or Assistant turn, and train a SAE to reconstruct that representation"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/june-update/index.html",
   "last_checked_at": "2026-11-13T05:11:35+00:00",
   "last_error": null,
@@ -46,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:11:35+00:00",
   "content_updated_at": "2026-11-13T05:11:35+00:00",
   "path": "articles/anthropic/undated/c4aa44bd800790555be1",
-  "feed_updated_at": "2026-06-30T00:00:00+00:00"
+  "feed_updated_at": "2026-06-30T00:00:00+00:00",
+  "classification_input_hash": "59c6777517b464b929fe30773ce1e7809b0bc6ffb97759d8fca80032c6e3e077"
 }

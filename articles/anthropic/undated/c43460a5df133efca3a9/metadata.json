@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "collaboration"
-    ]
+    "llm": "The platform allowed them to fine-tune foundation models on their proprietary datasets without managing additional ML infrastructure.",
+    "productivity": "Reduced title classification time from 2-3 months to a 30-minute automated process"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/aura",
   "last_checked_at": "2026-11-13T05:11:34+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:34+00:00",
   "content_updated_at": "2026-11-13T05:11:34+00:00",
-  "path": "articles/anthropic/undated/c43460a5df133efca3a9"
+  "path": "articles/anthropic/undated/c43460a5df133efca3a9",
+  "classification_input_hash": "7afe9e082bccf8e1326dfe4e4f049ed77b36af640e0585f6279e82b3b0ff81a9"
 }

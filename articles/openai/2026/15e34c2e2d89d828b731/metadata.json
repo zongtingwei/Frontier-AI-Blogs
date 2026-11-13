@@ -26,23 +26,12 @@
   "content_hash": "454ca8691e5497059124543a33de095656c67f11fe9f3e364cd2fa4e78ffd994",
   "word_count": 1720,
   "tags": [
-    "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "collaboration"
-    ],
-    "life-sciences": [
-      "clinical",
-      "healthcare"
-    ]
+    "life-sciences": "You can now securely connect medical records and wellness apps—like Apple Health, Function, and MyFitnessPal—so ChatGPT can help you understand recent test results, prepare for appointments with your doctor"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-health",
   "last_checked_at": "2026-11-13T05:04:33+00:00",
   "last_error": null,
@@ -51,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:04:33+00:00",
   "content_updated_at": "2026-11-13T05:04:33+00:00",
   "path": "articles/openai/2026/15e34c2e2d89d828b731",
-  "feed_published_at": "2026-01-07"
+  "feed_published_at": "2026-01-07",
+  "classification_input_hash": "9beba67c6b51a73aafdf5f4949b271e3929d95bcf7be04f7986d03cefc8f0db5"
 }

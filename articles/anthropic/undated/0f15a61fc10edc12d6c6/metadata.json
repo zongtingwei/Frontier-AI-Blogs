@@ -21,15 +21,14 @@
   "content_hash": "a90471fd7cd24249927563bb4d3bdd974c848a8ebaa3ac5b3548a16aa1e550cd",
   "word_count": 1250,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "workflow",
-      "coding"
-    ]
+    "llm": "Beyond the models themselves, a few of Anthropic’s API features have mattered for agentic coding. Prompt caching is incredibly important for models doing longer and longer range work.",
+    "productivity": "They fix issues in an issue tracker automatically, address customer bugs as they come in, upgrade dependencies as they need to be upgraded"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cursor-qa",
   "last_checked_at": "2026-11-13T05:04:17+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:17+00:00",
   "content_updated_at": "2026-11-13T05:04:17+00:00",
-  "path": "articles/anthropic/undated/0f15a61fc10edc12d6c6"
+  "path": "articles/anthropic/undated/0f15a61fc10edc12d6c6",
+  "classification_input_hash": "aec8bc97ff6ca1f18759ef4ec256ac2094e7af71b351b81fdb9eead07abdd7fc"
 }

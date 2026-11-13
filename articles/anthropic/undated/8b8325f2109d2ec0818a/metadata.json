@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ],
-    "productivity": [
-      "excel",
-      "workflow"
-    ]
+    "llm": "The team’s rigorous evaluation framework tested models against 500 pull requests, including synthetic and real-world examples with known bugs",
+    "productivity": "When issues are identified, the system automatically generates fix suggestions for developers to implement with a single click, reducing the traditional fix-and-review cycle time."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/graphite",
   "last_checked_at": "2026-11-13T05:09:24+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:24+00:00",
   "content_updated_at": "2026-11-13T05:09:24+00:00",
-  "path": "articles/anthropic/undated/8b8325f2109d2ec0818a"
+  "path": "articles/anthropic/undated/8b8325f2109d2ec0818a",
+  "classification_input_hash": "e77b194e0813645e6fa627f2de4b4571e7b6b598f02d5089dbce8fbd4a75354e"
 }

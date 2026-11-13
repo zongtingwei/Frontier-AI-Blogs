@@ -24,11 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "productivity": "Now IT teams can keep inference inside their own environment across products, and deploy Claude Desktop organization-wide with per-user SSO, MDM policy templates"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry",
   "last_checked_at": "2026-11-13T05:06:05+00:00",
   "last_error": null,
@@ -36,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:05+00:00",
   "content_updated_at": "2026-11-13T05:06:05+00:00",
-  "path": "articles/anthropic/2026/390f7b76e2389eb5a4de"
+  "path": "articles/anthropic/2026/390f7b76e2389eb5a4de",
+  "classification_input_hash": "db898e6ce8db72b79ed717e21189c2806b7e9c1c1ab6a4dedfd0456bc86dc523"
 }

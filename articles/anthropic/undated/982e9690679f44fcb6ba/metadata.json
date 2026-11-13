@@ -25,18 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "coding"
-    ]
+    "llm": "Opus 4.6 outperformed other leading frontier models by 13–23% on intent adherence, with corresponding advantages on quality.",
+    "productivity": "Descript makes video editing work like editing a document: users change the text, and the video updates to match."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/descript",
   "last_checked_at": "2026-11-13T05:09:52+00:00",
   "last_error": null,
@@ -44,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:52+00:00",
   "content_updated_at": "2026-11-13T05:09:52+00:00",
-  "path": "articles/anthropic/undated/982e9690679f44fcb6ba"
+  "path": "articles/anthropic/undated/982e9690679f44fcb6ba",
+  "classification_input_hash": "5dea1c1e41ca1aa21d8a079dc0c5447e0388c35a30ce05b13f3054be7fc17879"
 }

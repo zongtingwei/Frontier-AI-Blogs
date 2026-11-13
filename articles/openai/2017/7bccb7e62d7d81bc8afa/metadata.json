@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "3dc2b1f47c7380ed12887fbf3000cad72e9d1a8190f9b8443d8a722aca472c17",
   "word_count": 149,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "people have already used the platform to explore the subtle settings of the t-SNE algorithm"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/distill",
   "last_checked_at": "2026-11-13T05:08:45+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:08:45+00:00",
   "content_updated_at": "2026-11-13T05:08:45+00:00",
   "path": "articles/openai/2017/7bccb7e62d7d81bc8afa",
-  "feed_published_at": "2017-03-20"
+  "feed_published_at": "2017-03-20",
+  "classification_input_hash": "ad9039aebf5dda8b6cc85528cc022c48e9b5144d853062a779c637e10a6fcc96"
 }

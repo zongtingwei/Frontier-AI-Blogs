@@ -21,22 +21,12 @@
   "content_hash": "3bc6eb3a30ec2dd7e02d1fddcf05baef5c1b01dc520d6a877e953c7d0519416d",
   "word_count": 852,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Engineering teams rapidly adopted Claude Code for everything from code generation to automated merge requests."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/zapier",
   "last_checked_at": "2026-11-13T05:13:21+00:00",
   "last_error": null,
@@ -44,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:21+00:00",
   "content_updated_at": "2026-11-13T05:13:21+00:00",
-  "path": "articles/anthropic/undated/efcf83fe8f60704b70d9"
+  "path": "articles/anthropic/undated/efcf83fe8f60704b70d9",
+  "classification_input_hash": "ef8e9b840cf1020edca399859c9488833decc93bf045a890328370ddd6112bae"
 }

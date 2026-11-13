@@ -22,22 +22,13 @@
   "word_count": 1256,
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "Claude’s function-calling behavior under the kinds of agentic workloads Composer runs is meaningfully more reliable than alternatives we have tested",
+    "productivity": "Enabled natural-language debugging of live agents, compressing hours of engineering time into minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vapi",
   "last_checked_at": "2026-11-13T05:05:03+00:00",
   "last_error": null,
@@ -45,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:03+00:00",
   "content_updated_at": "2026-11-13T05:05:03+00:00",
-  "path": "articles/anthropic/undated/219997257ca4689c894a"
+  "path": "articles/anthropic/undated/219997257ca4689c894a",
+  "classification_input_hash": "4f6a56764a261723af46ee1007379e2a62b59c9fa5ac31ee88d303dfa6b8330d"
 }

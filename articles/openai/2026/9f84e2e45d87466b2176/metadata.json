@@ -24,23 +24,9 @@
   "language": "en-US",
   "content_hash": "e76ef6c7b9db9d89b73ea92ce71135bbc46cda0308b4564dd59fe13a3c9e21a1",
   "word_count": 1312,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "agent",
-      "multimodal"
-    ],
-    "productivity": [
-      "productivity",
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-the-next-phase-ai",
   "last_checked_at": "2026-11-13T05:10:08+00:00",
   "last_error": null,
@@ -49,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:10:08+00:00",
   "content_updated_at": "2026-11-13T05:10:08+00:00",
   "path": "articles/openai/2026/9f84e2e45d87466b2176",
-  "feed_published_at": "2026-03-31"
+  "feed_published_at": "2026-03-31",
+  "classification_input_hash": "65926207378132f6f0355c184732148f9c412cde69b4e70199cb4410d7725e66"
 }

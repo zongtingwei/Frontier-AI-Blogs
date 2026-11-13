@@ -21,20 +21,12 @@
   "content_hash": "733e7f36243046c99ac6ddcebaea922f0ba7fd248b961c8c45163eabdfb148c2",
   "word_count": 828,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Designers use Claude to simulate and iterate user testing of Canva templates, with Claude populating templates with content from screenshots."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/canva",
   "last_checked_at": "2026-11-13T05:05:47+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:47+00:00",
   "content_updated_at": "2026-11-13T05:05:47+00:00",
-  "path": "articles/anthropic/undated/3336209289a0fe26d511"
+  "path": "articles/anthropic/undated/3336209289a0fe26d511",
+  "classification_input_hash": "b2fe84aa1390f79881b9b51f83e014befdb12c5e927978242f7bcd6db603aaa1"
 }

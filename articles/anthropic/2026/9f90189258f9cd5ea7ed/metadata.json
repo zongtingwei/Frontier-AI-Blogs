@@ -40,22 +40,12 @@
   "content_hash": "711a41a799f12e3ed1c3754f6151f8854e0c95bddf277567ba4c61405f84ec7f",
   "word_count": 3971,
   "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "coding"
-    ],
-    "life-sciences": [
-      "healthcare"
-    ]
+    "llm": "the length of time Claude Code works before stopping has nearly doubled in three months, from under 25 minutes to over 45 minutes"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
   "last_checked_at": "2026-11-13T05:10:07+00:00",
   "last_error": null,
@@ -63,5 +53,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:07+00:00",
   "content_updated_at": "2026-11-13T05:10:07+00:00",
-  "path": "articles/anthropic/2026/9f90189258f9cd5ea7ed"
+  "path": "articles/anthropic/2026/9f90189258f9cd5ea7ed",
+  "classification_input_hash": "b8a8122ae7fb74b785ce4953a77d7f8a99a65ee545cf7369b0adf7ec1251d976"
 }

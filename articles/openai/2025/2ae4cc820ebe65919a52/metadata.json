@@ -33,19 +33,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "context",
-      "multimodal"
-    ],
-    "productivity": [
-      "document",
-      "workflow",
-      "coding"
-    ]
+    "llm": "Models like o1, o3, and o4-mini made it clear that spending extra compute to think before answering could dramatically improve reliability on complex, multi-step work.",
+    "productivity": "Codex made it possible to build faster and better than ever."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/openai-for-developers-2025",
   "last_checked_at": "2026-11-13T05:19:39+00:00",
   "last_error": null,
@@ -55,5 +46,6 @@
   "content_updated_at": "2026-11-13T05:05:24+00:00",
   "path": "articles/openai/2025/2ae4cc820ebe65919a52",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b422ad7d0adfdb91d8ba45b6e9e4dbe567e3f34643fdb972f696a260d8cafa98"
 }

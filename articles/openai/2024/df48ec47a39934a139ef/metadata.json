@@ -25,18 +25,12 @@
   "content_hash": "83b45baf7f363118eb06deaad083cfd45f079e3e4c745a00f67062d3415c39c7",
   "word_count": 932,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "llm": "Grab taught GPT‑4o to correctly localize traffic signs and count lane dividers to refine their mapping data."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-vision-to-the-fine-tuning-api",
   "last_checked_at": "2026-11-13T05:12:35+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:35+00:00",
   "content_updated_at": "2026-11-13T05:12:35+00:00",
   "path": "articles/openai/2024/df48ec47a39934a139ef",
-  "feed_published_at": "2024-10-01"
+  "feed_published_at": "2024-10-01",
+  "classification_input_hash": "52d70ee619f262eea2f5508b75c635f904d16464596c1c387cf48fb431e3eb41"
 }

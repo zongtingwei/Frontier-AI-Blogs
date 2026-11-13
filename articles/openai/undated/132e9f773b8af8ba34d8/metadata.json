@@ -23,11 +23,15 @@
   "language": "en-US",
   "content_hash": "a590fbcd2465b461264384175d6e7ea2112c16d8fe082ee54e77aa972d2ac8c9",
   "word_count": 66,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tag_evidence": {
+    "productivity": "See how our sales team starts each day with a complete view of the business, focuses on the right opportunities, keeps account plans current, and stays close to strategic deals."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work",
   "last_checked_at": "2026-11-13T05:15:04+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:04+00:00",
   "content_updated_at": "2026-11-13T05:15:04+00:00",
-  "path": "articles/openai/undated/132e9f773b8af8ba34d8"
+  "path": "articles/openai/undated/132e9f773b8af8ba34d8",
+  "classification_input_hash": "6e76827d742fbc1828f2e1b752a724d174b782ff3d59b7c2d22e75ce709ea49c"
 }

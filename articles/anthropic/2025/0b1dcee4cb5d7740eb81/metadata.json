@@ -29,21 +29,12 @@
   "content_hash": "0a7d0b39f6da41b29108e1979e369ba1fdff7cc845682a0540db17e33c015f0c",
   "word_count": 2325,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "we pursue different approaches to model evaluation, including publicly available and custom-made benchmarks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/cyber-competitions",
   "last_checked_at": "2026-11-13T05:04:07+00:00",
   "last_error": null,
@@ -51,5 +42,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:07+00:00",
   "content_updated_at": "2026-11-13T05:04:07+00:00",
-  "path": "articles/anthropic/2025/0b1dcee4cb5d7740eb81"
+  "path": "articles/anthropic/2025/0b1dcee4cb5d7740eb81",
+  "classification_input_hash": "8cb36fd9859c55c11e21b2ca461f95d07932ca6ed691333f116aba5263bce60e"
 }

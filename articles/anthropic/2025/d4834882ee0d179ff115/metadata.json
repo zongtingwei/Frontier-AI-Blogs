@@ -27,17 +27,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Integrations, allowing Claude to work seamlessly with remote MCP servers across the web and desktop apps. Developers can build and host servers that enhance Claude’s capabilities",
+    "productivity": "With access to Atlassian’s Jira and Confluence, Claude can collaborate with you on building new products, managing tasks more effectively"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/integrations",
   "last_checked_at": "2026-11-13T05:12:09+00:00",
   "last_error": null,
@@ -45,5 +38,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:09+00:00",
   "content_updated_at": "2026-11-13T05:12:09+00:00",
-  "path": "articles/anthropic/2025/d4834882ee0d179ff115"
+  "path": "articles/anthropic/2025/d4834882ee0d179ff115",
+  "classification_input_hash": "c5c00844ce45e01e5901bca411c72c5de88173ee185d891802f20c891ff5091b"
 }

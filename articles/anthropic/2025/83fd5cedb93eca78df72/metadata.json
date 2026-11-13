@@ -21,20 +21,12 @@
   "content_hash": "62ea0f1bc106b323ad1ff03874f4af4513b4f08c7bfc31e1d2a32fdf33cd8ae6",
   "word_count": 1436,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "benchmark"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise",
-      "coding"
-    ]
+    "productivity": "Claude Code scans your codebase for loops triggering database queries, identifies specific ORM patterns causing N+1 problems, implements eager loading or batch query solutions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/optimize-code-performance-quickly",
   "last_checked_at": "2026-11-13T05:09:03+00:00",
   "last_error": null,
@@ -42,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:03+00:00",
   "content_updated_at": "2026-11-13T05:09:03+00:00",
-  "path": "articles/anthropic/2025/83fd5cedb93eca78df72"
+  "path": "articles/anthropic/2025/83fd5cedb93eca78df72",
+  "classification_input_hash": "2cca3c25e83b088ad786064aca412605dc42a836eeda409ccc5df143f212a2b8"
 }

@@ -30,15 +30,9 @@
   "language": "en",
   "content_hash": "bb3390484852e850ce304a4fbcd38f0c659477f3b8993fedc0632d2b58adbc5e",
   "word_count": 272,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-europe",
   "last_checked_at": "2026-11-13T05:10:04+00:00",
   "last_error": null,
@@ -46,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:04+00:00",
   "content_updated_at": "2026-11-13T05:10:04+00:00",
-  "path": "articles/anthropic/2024/9e2c679974b090021c1a"
+  "path": "articles/anthropic/2024/9e2c679974b090021c1a",
+  "classification_input_hash": "cf35dbb1e61cefda7256eede5cd424d82e94ec1b9a76a99235a294ca08a8fa49"
 }

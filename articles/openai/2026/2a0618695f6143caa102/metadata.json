@@ -25,18 +25,12 @@
   "content_hash": "aff1cda8dd2f689410ac174a026be00b7b9a859882be60629bd54937689cd2a2",
   "word_count": 1600,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "collaboration"
-    ]
+    "llm": "We are not providing the DoW with “guardrails off” or non-safety trained models, nor are we deploying our models on edge devices"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-agreement-with-the-department-of-war",
   "last_checked_at": "2026-11-13T05:05:24+00:00",
   "last_error": null,
@@ -45,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:05:24+00:00",
   "content_updated_at": "2026-11-13T05:05:24+00:00",
   "path": "articles/openai/2026/2a0618695f6143caa102",
-  "feed_published_at": "2026-02-28"
+  "feed_published_at": "2026-02-28",
+  "classification_input_hash": "ce1978fa6d50fe270870a7da856d8874fc0bb4f9454ef56c7e80694743565bef"
 }

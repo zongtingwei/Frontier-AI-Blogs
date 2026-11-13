@@ -29,20 +29,19 @@
   "content_hash": "19c59da35a53c0e4380421de89b4c05cdfd828272798ce5e09939eb4f39b64bc",
   "word_count": 78,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "productivity": [
-      "coding"
-    ]
+    "llm": "OpenAI o1—a new series of AI models designed to spend more time thinking before they respond. This new series of AI models can reason through complex tasks and solve harder problems than previous models in science, coding, and math."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o1-economics",
   "last_checked_at": "2026-11-13T05:17:47+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:47+00:00",
-  "content_updated_at": "2026-11-13T05:17:47+00:00"
+  "content_updated_at": "2026-11-13T05:17:47+00:00",
+  "classification_input_hash": "d11f88409f32dedb9909644d51486ca415e586a1c0cc7bf9fb2e87a9c5a97dd1"
 }

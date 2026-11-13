@@ -26,20 +26,12 @@
   "content_hash": "3cc2148df495be38325e9459dfb3f0ff7cc2ae1f96ceb6b783c15a00a642b562",
   "word_count": 198,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "context"
-    ],
-    "productivity": [
-      "productivity",
-      "coding"
-    ]
+    "productivity": "summarizing research papers, querying contracts, and iterating further on coding projects"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-pro",
   "last_checked_at": "2026-11-13T05:11:27+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:27+00:00",
   "content_updated_at": "2026-11-13T05:11:27+00:00",
-  "path": "articles/anthropic/2023/c24a752f033d33982bd8"
+  "path": "articles/anthropic/2023/c24a752f033d33982bd8",
+  "classification_input_hash": "3a280ee1a83bb88b28539901248e54a4040812956ec3977612bfc6f1ab279a5d"
 }

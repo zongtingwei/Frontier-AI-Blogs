@@ -29,11 +29,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ]
+    "llm": "developing rigorous frontier model capability evaluations and monitoring, creating a spectrum of protective actions"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-risk-and-preparedness",
   "last_checked_at": "2026-11-13T05:10:15+00:00",
   "last_error": null,
@@ -42,5 +40,6 @@
   "first_archived_at": "2026-11-13T05:10:15+00:00",
   "content_updated_at": "2026-11-13T05:10:15+00:00",
   "path": "articles/openai/2023/a1c8df89a3c96801fc06",
-  "feed_published_at": "2023-10-26"
+  "feed_published_at": "2023-10-26",
+  "classification_input_hash": "6444c9989f492ed083549e617a0555d69b17a8f7b2f4adbb302c0c4ea7b0b358"
 }

@@ -35,26 +35,12 @@
   "content_hash": "799892ada3944fcea98aeaa6f936b64ca748beb858150ba210aa5d3ead1e8c6f",
   "word_count": 3716,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "reinforcement learning",
-      "agent",
-      "benchmark",
-      "alignment",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "enterprise",
-      "knowledge work",
-      "coding"
-    ]
+    "llm": "Astra is our most aligned model, with substantial improvements in understanding user intent and model behavior—you can delegate tasks with greater confidence in Astra’s judgment."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-astra",
   "last_checked_at": "2026-11-13T05:03:48+00:00",
   "last_error": null,
@@ -63,5 +49,6 @@
   "first_archived_at": "2026-11-13T05:03:48+00:00",
   "content_updated_at": "2026-11-13T05:03:48+00:00",
   "path": "articles/openai/2026/039a4975e102cb538c36",
-  "feed_published_at": "2026-09-03"
+  "feed_published_at": "2026-09-03",
+  "classification_input_hash": "e2e056ff33995027bdd2156bbe0b5e964187ee0e95d7f1b469599c2f91578765"
 }

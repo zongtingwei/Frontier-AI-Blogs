@@ -30,13 +30,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "productivity",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "ChatGPT has saved teachers nearly six hours per week on tasks; saved state workers in Pennsylvania an average of 95 minutes a day on rote tasks"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/new-economic-analysis",
   "last_checked_at": "2026-11-13T05:08:01+00:00",
   "last_error": null,
@@ -45,5 +41,6 @@
   "first_archived_at": "2026-11-13T05:08:01+00:00",
   "content_updated_at": "2026-11-13T05:08:01+00:00",
   "path": "articles/openai/2025/684a18e96f3c7cb5fad5",
-  "feed_published_at": "2025-07-22"
+  "feed_published_at": "2025-07-22",
+  "classification_input_hash": "9b21ff823daf204c4576165a8a41294cd2c7eb9cffc6e3af9a0b85c3fcb2be4f"
 }

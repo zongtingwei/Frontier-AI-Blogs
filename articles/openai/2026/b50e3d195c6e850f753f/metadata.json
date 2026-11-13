@@ -30,18 +30,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "document",
-      "coding",
-      "collaboration"
-    ]
+    "llm": "generalizing coding agents (in this case, Codex CLI) as an effective way to extract performance from reasoning models like GPT‑5",
+    "productivity": "19 experts found that generalized coding agents have the potential to speed up NEPA document drafting work by as much as 1 to 5 hours per subsection"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/pacific-northwest-national-laboratory",
   "last_checked_at": "2026-11-13T05:10:58+00:00",
   "last_error": null,
@@ -50,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:10:58+00:00",
   "content_updated_at": "2026-11-13T05:10:58+00:00",
   "path": "articles/openai/2026/b50e3d195c6e850f753f",
-  "feed_published_at": "2026-02-26"
+  "feed_published_at": "2026-02-26",
+  "classification_input_hash": "60c19546302d526b3267e9b94023c958a3563dd3c9144cabb65ec5bf94b447b4"
 }

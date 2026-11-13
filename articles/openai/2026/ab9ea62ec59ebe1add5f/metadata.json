@@ -25,20 +25,12 @@
   "content_hash": "4a3b7bfd6daf26375032546fcd67fa9023d9d2031e940fd1888ed645df2e8d77",
   "word_count": 982,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "meeting",
-      "enterprise",
-      "knowledge work"
-    ]
+    "productivity": "teams used Codex to trace a subtle timestamp inconsistency across system logs and reconciliation data, reducing days of manual investigation to minutes."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/australian-payments-plus",
   "last_checked_at": "2026-11-13T05:10:36+00:00",
   "last_error": null,
@@ -47,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:10:36+00:00",
   "content_updated_at": "2026-11-13T05:10:36+00:00",
   "path": "articles/openai/2026/ab9ea62ec59ebe1add5f",
-  "feed_published_at": "2026-07-07"
+  "feed_published_at": "2026-07-07",
+  "classification_input_hash": "b34dacb5bd0dcc04b390538fc9d59d15b700e6636ebc65310898b9ab39455d04"
 }

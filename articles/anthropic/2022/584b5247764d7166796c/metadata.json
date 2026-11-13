@@ -35,16 +35,14 @@
   "extractor_version": 2,
   "content_quality": "reference_page",
   "tag_evidence": {
-    "llm": [
-      "interpretability",
-      "context"
-    ]
+    "llm": "Team Interpretability Topics Interpretability Training Scaling laws"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/in-context-learning-and-induction-heads",
   "last_checked_at": "2026-11-13T05:15:23+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:23+00:00",
-  "content_updated_at": "2026-11-13T05:15:23+00:00"
+  "content_updated_at": "2026-11-13T05:15:23+00:00",
+  "classification_input_hash": "8404c1091f9800e899d77f6db8d646746bf0e20f8133f7f2df175fa834c08979"
 }

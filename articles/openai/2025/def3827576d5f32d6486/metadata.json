@@ -25,23 +25,12 @@
   "content_hash": "8490a355d128d6455d48ff898b03bb6b14eb5f274d3675cb0e8a1a769b9088a1",
   "word_count": 1604,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "meeting",
-      "workflow",
-      "enterprise",
-      "collaboration"
-    ]
+    "productivity": "Contract Review Assistant: Reduces legal review time by 75%, from four hours to one, across 3,000+ annual vendor agreements each year."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bny",
   "last_checked_at": "2026-11-13T05:12:34+00:00",
   "last_error": null,
@@ -50,5 +39,6 @@
   "first_archived_at": "2026-11-13T05:12:34+00:00",
   "content_updated_at": "2026-11-13T05:12:34+00:00",
   "path": "articles/openai/2025/def3827576d5f32d6486",
-  "feed_published_at": "2025-12-12"
+  "feed_published_at": "2025-12-12",
+  "classification_input_hash": "a67a25fc665b6989dc96996a186d1d315610625fb8606ee663d8f9a03c74fd68"
 }

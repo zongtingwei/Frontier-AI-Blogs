@@ -29,7 +29,7 @@
   "word_count": 230,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-brazil",
   "last_checked_at": "2026-11-13T05:05:43+00:00",
   "last_error": null,
@@ -37,5 +37,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:43+00:00",
   "content_updated_at": "2026-11-13T05:05:43+00:00",
-  "path": "articles/anthropic/2024/318fab335036861f80d0"
+  "path": "articles/anthropic/2024/318fab335036861f80d0",
+  "classification_input_hash": "fca1e0c5da8994f79afe8935db9ffe597a14574e3647b453e6b54f032b225719"
 }

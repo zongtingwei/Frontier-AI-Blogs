@@ -24,15 +24,9 @@
   "language": "en-US",
   "content_hash": "40cc7c9432a2ea401e7bc5a071adbc2f4e43fffb614194dc6800b3cf49a40727",
   "word_count": 384,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-partners-with-schibsted-media-group",
   "last_checked_at": "2026-11-13T05:08:16+00:00",
   "last_error": null,
@@ -41,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:08:16+00:00",
   "content_updated_at": "2026-11-13T05:08:16+00:00",
   "path": "articles/openai/2025/6e04638f264415e917d4",
-  "feed_published_at": "2025-02-10"
+  "feed_published_at": "2025-02-10",
+  "classification_input_hash": "0e1ff3d86efa8f6b45bee3a35e7d7dc849933f4fc49d9a2060ae0a62a8ce84b5"
 }

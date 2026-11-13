@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "e0922af74823f5d15a9d7fac654e5875b0fcf66bcf213a8b7708e588f7cc17c0",
   "word_count": 577,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": [
-      "healthcare"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/response-to-uk-copyright-consultation",
   "last_checked_at": "2026-11-13T05:04:30+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:04:30+00:00",
   "content_updated_at": "2026-11-13T05:04:30+00:00",
   "path": "articles/openai/2025/13d5eec9459c6abe2fdf",
-  "feed_published_at": "2025-04-02"
+  "feed_published_at": "2025-04-02",
+  "classification_input_hash": "f08c604155a2ea00dfdc797847cc825f4624b437a1179365f8606b25aa61a477"
 }

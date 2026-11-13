@@ -23,9 +23,13 @@
   "language": "en",
   "content_hash": "90765d2977fc53d708824ae68ccd1d7be45e4a792299f8c60fcd93ff0a98d29a",
   "word_count": 3883,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "I started with a simple brief for a house: minimalist but detailed furniture, a garden, and a cinematic atmosphere. I asked Astra in Codex to turn that brief into an editable 3D scene in Blender."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/architectural-visualization-with-astra",
   "last_checked_at": "2026-11-13T05:19:37+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "content_updated_at": "2026-11-13T05:03:54+00:00",
   "path": "articles/openai/2026/060bb7c5db7e14f47e0d",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "831edac66dc47d5124722a394a3ee579b2241a52f4bf2f50c14d7f208836b323"
 }

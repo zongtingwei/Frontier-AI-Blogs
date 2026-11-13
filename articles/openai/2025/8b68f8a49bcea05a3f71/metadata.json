@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "4f73715cb64881ff987075217b2ab65a1172aadadcf95e7230b3e673ecb6dbb8",
   "word_count": 865,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/response-to-department-of-energy",
   "last_checked_at": "2026-11-13T05:09:24+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:09:24+00:00",
   "content_updated_at": "2026-11-13T05:09:24+00:00",
   "path": "articles/openai/2025/8b68f8a49bcea05a3f71",
-  "feed_published_at": "2025-05-07"
+  "feed_published_at": "2025-05-07",
+  "classification_input_hash": "5a9420d7aa8e3148321c49b4f7f05a5893371b665ea3ae06e96d325cb3a8a2ee"
 }

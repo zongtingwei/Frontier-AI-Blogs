@@ -23,19 +23,12 @@
   "content_hash": "b59822f150dd016c8bd70c2d892d0b579866944b6b43374d3a75ba9e5b2ecb7b",
   "word_count": 371,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "alignment"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "The organizations pulling ahead each started with a specific operational problem, proved value within weeks, and expanded from there."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation",
   "last_checked_at": "2026-11-13T05:11:49+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:49+00:00",
   "content_updated_at": "2026-11-13T05:11:49+00:00",
-  "path": "articles/anthropic/2026/cb9572288191ba015264"
+  "path": "articles/anthropic/2026/cb9572288191ba015264",
+  "classification_input_hash": "4cc0bd7a01c0af1b36a6595f890eb5f58a02013d46172550599f97c8dbd552d9"
 }

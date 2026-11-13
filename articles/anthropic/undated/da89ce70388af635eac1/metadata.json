@@ -27,22 +27,12 @@
   "content_hash": "0f765a25216bc71608c97f7131c84454e076a1c72ba294de8973c4100ab1ec8e",
   "word_count": 4754,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "pretraining",
-      "agent",
-      "interpretability",
-      "alignment"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "We attempt to fine-tune that model into a helpful, harmless, and honest agent using some combination of human preference data"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/bumpers",
   "last_checked_at": "2026-11-13T05:16:43+00:00",
   "last_error": null,
@@ -52,5 +42,6 @@
   "content_updated_at": "2026-11-13T05:12:19+00:00",
   "path": "articles/anthropic/undated/da89ce70388af635eac1",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ec1686a783c87f94f1312cd165cbbf18962191281d9440b7b637f246e9ffa361"
 }

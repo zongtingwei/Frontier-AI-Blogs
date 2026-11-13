@@ -25,15 +25,9 @@
   "language": "en-US",
   "content_hash": "c4acb1ea7240fbf08f6946ec316ce61b9ffda33d8002fc5508acdb6acd591b9e",
   "word_count": 1035,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "productivity"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
   "last_checked_at": "2026-11-13T05:08:10+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:08:10+00:00",
   "content_updated_at": "2026-11-13T05:08:10+00:00",
   "path": "articles/openai/2026/6b8c46a3e355b7789250",
-  "feed_published_at": "2026-04-29"
+  "feed_published_at": "2026-04-29",
+  "classification_input_hash": "234bdc752f6b708a8a4cd29d99ca551d88571722438ec4ce6f69259faf438245"
 }

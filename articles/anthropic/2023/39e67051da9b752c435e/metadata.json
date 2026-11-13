@@ -31,11 +31,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning"
-    ]
+    "llm": "As models become larger and more capable, they produce less faithful reasoning on most tasks we study."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
   "last_checked_at": "2026-11-13T05:06:07+00:00",
   "last_error": null,
@@ -43,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:07+00:00",
   "content_updated_at": "2026-11-13T05:06:07+00:00",
-  "path": "articles/anthropic/2023/39e67051da9b752c435e"
+  "path": "articles/anthropic/2023/39e67051da9b752c435e",
+  "classification_input_hash": "ee9f33022f038d882d2b919f7f6cb673f5c8bba76090e6fba92f880a35e167ce"
 }

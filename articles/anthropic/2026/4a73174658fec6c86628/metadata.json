@@ -25,15 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent"
-    ],
-    "productivity": [
-      "workflow",
-      "enterprise"
-    ]
+    "llm": "Claude dynamically writes orchestration scripts that run tens to hundreds of parallel subagents in a single session, checking its work before anything reaches you",
+    "productivity": "Large migrations and modernization efforts: Claude can handle framework swaps, API deprecations, language ports that span thousands of files end-to-end."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code",
   "last_checked_at": "2026-11-13T05:06:47+00:00",
   "last_error": null,
@@ -41,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:47+00:00",
   "content_updated_at": "2026-11-13T05:06:47+00:00",
-  "path": "articles/anthropic/2026/4a73174658fec6c86628"
+  "path": "articles/anthropic/2026/4a73174658fec6c86628",
+  "classification_input_hash": "86f440c527938bd25d710bf789ef066dc64ef2ac197ca8b615c420e30b02b483"
 }

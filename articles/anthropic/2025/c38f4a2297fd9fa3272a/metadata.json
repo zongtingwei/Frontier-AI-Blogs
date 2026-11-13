@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "195b5a12dd5b78c3402da2d450d0fc0ec0a8f4be14773387f3891c346b97d47a",
   "word_count": 259,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "keyword_rules_v1",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Improved handling of classified materials, as the models refuse less when engaging with classified information"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-gov-models-for-u-s-national-security-customers",
   "last_checked_at": "2026-11-13T05:11:31+00:00",
   "last_error": null,
@@ -35,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:31+00:00",
   "content_updated_at": "2026-11-13T05:11:31+00:00",
-  "path": "articles/anthropic/2025/c38f4a2297fd9fa3272a"
+  "path": "articles/anthropic/2025/c38f4a2297fd9fa3272a",
+  "classification_input_hash": "fb258d0c53fe5bfeb68bc944097c92ba2c4eaee30ba9ecc1391616d9cdca1ff1"
 }

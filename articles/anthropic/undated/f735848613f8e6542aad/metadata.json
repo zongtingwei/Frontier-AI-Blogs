@@ -25,16 +25,9 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "language model",
-      "reasoning",
-      "post-training",
-      "interpretability",
-      "alignment",
-      "context"
-    ]
+    "llm": "We investigate whether large language models are aware of their own internal states."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/introspection/index.html",
   "last_checked_at": "2026-11-13T05:13:34+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "first_archived_at": "2026-11-13T05:13:34+00:00",
   "content_updated_at": "2026-11-13T05:13:34+00:00",
   "path": "articles/anthropic/undated/f735848613f8e6542aad",
-  "feed_updated_at": "2025-10-29T00:00:00+00:00"
+  "feed_updated_at": "2025-10-29T00:00:00+00:00",
+  "classification_input_hash": "8ed4aa97aa0c57e5feb543f51d5afdb90d02a2a910bbb726d662e1700fd816bf"
 }

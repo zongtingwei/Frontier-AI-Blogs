@@ -27,20 +27,12 @@
   "content_hash": "38f5d06f6ae4a4d72184c92a024557d4742758040aaa76d446f848c61d432f75",
   "word_count": 1741,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": [
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "document",
-      "coding"
-    ]
+    "llm": "the gap between the most- and least-resourced setups on Terminal-Bench 2.0 was 6 percentage points"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/infrastructure-noise",
   "last_checked_at": "2026-11-13T05:04:29+00:00",
   "last_error": null,
@@ -48,5 +40,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:29+00:00",
   "content_updated_at": "2026-11-13T05:04:29+00:00",
-  "path": "articles/anthropic/2026/1423c176d4b3c9285ffa"
+  "path": "articles/anthropic/2026/1423c176d4b3c9285ffa",
+  "classification_input_hash": "102f7f2ebaab34273804fcbca11075b40bceb9708fe80d24410cfa38744fbc0a"
 }

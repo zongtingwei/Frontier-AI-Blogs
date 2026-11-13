@@ -25,16 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "Claude Fable 5 needed about 22% fewer steps than Opus 4.8 to reach a solution, so it gets to working code with less trial and error.",
+    "productivity": "We provide an agent running Claude Fable 5 with specifications (in the form of text and images) and make it implement sophisticated IDE-like apps."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
   "last_checked_at": "2026-11-13T05:07:57+00:00",
   "last_error": null,
@@ -42,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:57+00:00",
   "content_updated_at": "2026-11-13T05:07:57+00:00",
-  "path": "articles/anthropic/2026/66c1793d494899ed43e9"
+  "path": "articles/anthropic/2026/66c1793d494899ed43e9",
+  "classification_input_hash": "56a7e24e75677ab92e9c75af0e5c3c2f21f3ca3cfee3fab1f6689dfa72edbf2d"
 }

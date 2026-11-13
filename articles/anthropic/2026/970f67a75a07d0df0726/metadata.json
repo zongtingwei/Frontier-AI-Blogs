@@ -24,13 +24,9 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "document",
-      "meeting",
-      "enterprise"
-    ]
+    "productivity": "Claude worked through stacks of county, state and federal budgets and public meeting documents, mapped how the funding streams connect, and produced a comprehensive report that would have taken our team weeks."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/unified-claude-enterprise",
   "last_checked_at": "2026-11-13T05:09:49+00:00",
   "last_error": null,
@@ -38,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:49+00:00",
   "content_updated_at": "2026-11-13T05:09:49+00:00",
-  "path": "articles/anthropic/2026/970f67a75a07d0df0726"
+  "path": "articles/anthropic/2026/970f67a75a07d0df0726",
+  "classification_input_hash": "94cc9c1a2c64aca1a56d43c30d7d4ff6bf9192a005d5c6d06e371ceb89bf1891"
 }

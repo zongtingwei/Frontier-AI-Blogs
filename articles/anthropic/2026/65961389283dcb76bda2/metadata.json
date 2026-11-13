@@ -25,17 +25,10 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "reasoning",
-      "agent",
-      "benchmark",
-      "context"
-    ],
-    "productivity": [
-      "coding"
-    ]
+    "llm": "the model achieved 72.9% at Max effort, setting a new high",
+    "productivity": "Cursor is an AI coding agent for building professional software."
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-cursor",
   "last_checked_at": "2026-11-13T05:07:54+00:00",
   "last_error": null,
@@ -43,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:54+00:00",
   "content_updated_at": "2026-11-13T05:07:54+00:00",
-  "path": "articles/anthropic/2026/65961389283dcb76bda2"
+  "path": "articles/anthropic/2026/65961389283dcb76bda2",
+  "classification_input_hash": "9558fc8adc0096898f79edd83913e935e440f7082664105ea72bbf20bf691748"
 }

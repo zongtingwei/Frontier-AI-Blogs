@@ -35,16 +35,9 @@
   "language": "en-US",
   "content_hash": "c928f54f9e09f6ffe6992b99fd7ad74376cfd3a4455a0ed8fb5d8b4161a0c767",
   "word_count": 1366,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": [
-      "reinforcement learning",
-      "context"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-ai-training-scales",
   "last_checked_at": "2026-11-13T05:07:12+00:00",
   "last_error": null,
@@ -53,5 +46,6 @@
   "first_archived_at": "2026-11-13T05:07:12+00:00",
   "content_updated_at": "2026-11-13T05:07:12+00:00",
   "path": "articles/openai/2018/55cf833bc7db90864269",
-  "feed_published_at": "2018-12-14"
+  "feed_published_at": "2018-12-14",
+  "classification_input_hash": "bc5c3237c2acb23326c80462046fff2e52ae28ba3201f889e8302b4df77b2801"
 }

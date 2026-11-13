@@ -26,15 +26,9 @@
   "language": "en-US",
   "content_hash": "e14fe7bde7cfb141ded2876bf3f26f8ec15905485d76bae06dafa0349abaf413",
   "word_count": 218,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": [
-      "collaboration"
-    ]
-  },
-  "classification_method": "keyword_rules_v1",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
   "last_checked_at": "2026-11-13T05:09:31+00:00",
   "last_error": null,
@@ -43,5 +37,6 @@
   "first_archived_at": "2026-11-13T05:09:31+00:00",
   "content_updated_at": "2026-11-13T05:09:31+00:00",
   "path": "articles/openai/2025/8f309e2a6858057e2234",
-  "feed_published_at": "2025-11-06"
+  "feed_published_at": "2025-11-06",
+  "classification_input_hash": "a63a0d79598b8d0b5ba7649139e20dd021f238c11c5656fbcaf83d594d1a0a7d"
 }

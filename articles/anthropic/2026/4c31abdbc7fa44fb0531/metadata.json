@@ -21,18 +21,12 @@
   "content_hash": "bee1075041a317b23cd4f20a325e6651e3a63e57329e524bc0cdaa033e0600af",
   "word_count": 693,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ],
-    "productivity": [
-      "enterprise"
-    ]
+    "productivity": "Backlog management: triage new issues nightly, label, assign, and post a summary to Slack"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/introducing-routines-in-claude-code",
   "last_checked_at": "2026-11-13T05:06:52+00:00",
   "last_error": null,
@@ -40,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:52+00:00",
   "content_updated_at": "2026-11-13T05:06:52+00:00",
-  "path": "articles/anthropic/2026/4c31abdbc7fa44fb0531"
+  "path": "articles/anthropic/2026/4c31abdbc7fa44fb0531",
+  "classification_input_hash": "39d5bf94ebdb04112bac5ca27bb66b7eadf59c8973a07d5beaa97c2b7a1eb15b"
 }

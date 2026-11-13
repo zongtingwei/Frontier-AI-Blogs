@@ -21,15 +21,14 @@
   "content_hash": "69bd6de6bd58f4e06bca2996b46bcc3d42f7d2e6f4b49afdb258249a141c8229",
   "word_count": 845,
   "tags": [
+    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": [
-      "meeting",
-      "enterprise"
-    ]
+    "llm": "We conducted a blind test, evaluating models across four metrics: accuracy, clarity, relevance, and tone",
+    "productivity": "Sales reps using Claude power-up messaging book 1.35x more meetings than reps using traditional email methods"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/apollo",
   "last_checked_at": "2026-11-13T05:04:50+00:00",
   "last_error": null,
@@ -37,5 +36,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:50+00:00",
   "content_updated_at": "2026-11-13T05:04:50+00:00",
-  "path": "articles/anthropic/undated/1c819c7a7ffe6745ece3"
+  "path": "articles/anthropic/undated/1c819c7a7ffe6745ece3",
+  "classification_input_hash": "359703764a11285c6a6225d550b6fb3eff7a2eb4b9492a4926b3e800daeefe48"
 }

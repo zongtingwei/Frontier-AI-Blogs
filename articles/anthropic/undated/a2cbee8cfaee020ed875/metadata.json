@@ -21,21 +21,12 @@
   "content_hash": "7cf5f30109016570bca81365505bf7eb016ae31bbf543b21bdd99d474ea58029",
   "word_count": 1129,
   "tags": [
-    "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "alignment"
-    ],
-    "productivity": [
-      "spreadsheet",
-      "excel",
-      "document",
-      "enterprise"
-    ]
+    "productivity": "Eliminated hours of manual work transcribing and cross-checking financial documents"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pjmf",
   "last_checked_at": "2026-11-13T05:10:17+00:00",
   "last_error": null,
@@ -43,5 +34,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:17+00:00",
   "content_updated_at": "2026-11-13T05:10:17+00:00",
-  "path": "articles/anthropic/undated/a2cbee8cfaee020ed875"
+  "path": "articles/anthropic/undated/a2cbee8cfaee020ed875",
+  "classification_input_hash": "1944a1e82f22e6f526bdfff7f8695efc41e1c834b04fddce4ede461be3b23669"
 }

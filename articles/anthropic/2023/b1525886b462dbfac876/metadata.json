@@ -26,14 +26,14 @@
   "content_hash": "2688aaacd9b579c652fc6426df092d012069166855c3ce67d29fc74cf2d46fd3",
   "word_count": 392,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": [
-      "context"
-    ]
+    "llm": "We’ve expanded Claude’s context window from 9K to 100K tokens, corresponding to around 75,000 words!",
+    "productivity": "Digest, summarize, and explain dense documents like financial statements or research papers"
   },
-  "classification_method": "keyword_rules_v1",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/100k-context-windows",
   "last_checked_at": "2026-11-13T05:10:49+00:00",
   "last_error": null,
@@ -41,5 +41,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:49+00:00",
   "content_updated_at": "2026-11-13T05:10:49+00:00",
-  "path": "articles/anthropic/2023/b1525886b462dbfac876"
+  "path": "articles/anthropic/2023/b1525886b462dbfac876",
+  "classification_input_hash": "d6ea1e495acc687303f01c49ef9e77c4e2171280c9ca88a630fcd7c93d7ca54a"
 }
