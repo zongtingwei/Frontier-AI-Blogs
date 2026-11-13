@@ -232,6 +232,8 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
     assert (repo / 'README.md').read_text() == 'Unrelated user edit\n'
     assert (Path(result['worktree']) / 'state/concurrent.json').exists()
     assert daily.git(Path(result['worktree']), 'show', 'HEAD:README.md').stdout == 'Committed\n'
+    repeated = daily.execute(SimpleNamespace(command='sync', credentials_docx=None, workers=1, remote=str(remote)))
+    assert repeated['worktree'] == result['worktree']  # Daily runs do not accumulate successful clones.
 
 
 def test_writer_lock_excludes_a_second_process(tmp_path):

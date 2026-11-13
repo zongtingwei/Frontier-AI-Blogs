@@ -146,13 +146,17 @@ def execute(args):
         previous = Path(saved['worktree']) if saved.get('worktree') else None
         payload = read_json(args.input, {}) if args.command == 'record' else None
         for attempt in range(3):
-            work = runtime / ('run-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S') + '-' + uuid.uuid4().hex[:8])
-            # Clone a committed snapshot: unrelated working-tree edits are never staged.
-            subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout', str(CODE_ROOT), str(work)], check=True)
+            reusable = (attempt == 0 and saved.get('status') == 'success' and previous
+                        and previous.parent == runtime and (previous / '.git').is_dir()
+                        and not git(previous, 'status', '--porcelain').stdout.strip())
+            work = previous if reusable else runtime / ('run-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S') + '-' + uuid.uuid4().hex[:8])
+            # Reuse clean, successful task checkouts; retain failed work for recovery.
+            if not reusable:
+                subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout', str(CODE_ROOT), str(work)], check=True)
             git(work, 'remote', 'set-url', 'origin', args.remote)
             git(work, 'fetch', '--quiet', 'origin', 'main')
             git(work, 'checkout', '--quiet', '--detach', 'origin/main')
-            if args.command == 'sync':
+            if args.command == 'sync' and previous != work:
                 restore_completed(previous, work)
             write_json(state_path, dict(status='running', worktree=str(work), started_at=now()))
             try:
