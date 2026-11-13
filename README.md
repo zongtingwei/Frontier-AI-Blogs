@@ -1,5 +1,7 @@
 # OpenAI × Anthropic Blog Archive
 
+**简体中文** · [English](README.en.md)
+
 收集 OpenAI、Anthropic 与 Claude 的官方文章，提供中文摘要、原文归档和专题索引。聚焦 **大模型技术与能力、办公与生产力、生物医药与生命科学**，方便持续跟进进展，也方便回看历史研究与产品演变。
 
 截至 **2026 年 11 月 13 日**，已收录 **2,709 篇文章及中文摘要**，其中 OpenAI 1,487 篇，Anthropic / Claude 1,222 篇。
