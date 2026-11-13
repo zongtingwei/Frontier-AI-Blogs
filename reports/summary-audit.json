@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-13T06:54:59+00:00",
+  "checked_at": "2026-11-13T07:49:54.395520+00:00",
   "reviewer": "primary Codex assistant",
   "scope": "Selected semantic checks against archived originals, not independent fact verification or a human review of every summary.",
   "articles": [
@@ -128,6 +128,34 @@
       "summary_path": "articles/anthropic/undated/cd87be372d4714850b82/summary.zh.md",
       "checks": "阅读全文核对每天 53 个问题、咨询减少 30%–40%、家电品类扩展和监管核验计划；原引文太短，替换为支持主要数字的连续原文。",
       "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "4ba107b71a0707f9baeb",
+      "source_content_hash": "d4c6d5f879ba4de511e501944055e101e814b8abc3813266140f9162259995fc",
+      "summary_path": "articles/anthropic/2025/4ba107b71a0707f9baeb/summary.zh.md",
+      "checks": "核对 roughly thirty global targets 与中文约 30 个目标一致；归因在摘要中明确归于 Anthropic 的判断。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "97c582cac173ba0ce62b",
+      "source_content_hash": "78166180344b01a37794d8fe3dbaa2c8b2cae20bc94c69c5a0658895c60125ba",
+      "summary_path": "articles/anthropic/2025/97c582cac173ba0ce62b/summary.zh.md",
+      "checks": "核对 well over a gigawatt、up to one million TPUs 与中文远超 1 吉瓦、最多 100 万颗 TPU；保留计划与预期措辞。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "f14c51ae873c7721b098",
+      "source_content_hash": "0b093b7707cc84373cfc79527884caf6aa3f551079188499da3bf3e9036a7e7a",
+      "summary_path": "articles/openai/2021/f14c51ae873c7721b098/summary.zh.md",
+      "checks": "核对初代 DALL·E 的 12-billion parameter 与中文 120 亿参数一致。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "031c86eaad2b766793d4",
+      "source_content_hash": "078c63518918fb8c93dcba4d72125ea075dcc6fbf43e387c94ea2231e850eb0b",
+      "summary_path": "articles/openai/2024/031c86eaad2b766793d4/summary.zh.md",
+      "checks": "核对发布时每百万输入/输出 token 的 15/60 美分，与摘要 0.15/0.60 美元一致；摘要保留当时定价措辞。",
+      "result": "selected numeric claims supported by archived source"
     }
   ]
 }
