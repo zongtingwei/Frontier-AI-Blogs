@@ -1,0 +1,270 @@
+from datetime import datetime, timezone, timedelta
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+
+import pytest
+
+from archive import daily, enrich, summaries as zh, pipeline, english_summaries as en, english_review as review
+from archive.pipeline import write_json
+
+
+def fixture_archive(tmp_path, monkeypatch):
+    import archive.briefing as briefing
+    import archive.validate as validate
+    for module in (pipeline, zh, enrich, en, review, briefing, validate):
+        monkeypatch.setattr(module, 'ROOT', tmp_path)
+    (tmp_path / 'config').mkdir()
+    for name in ('summary-prompt.txt', 'topics.yaml'):
+        shutil.copy(Path('config') / name, tmp_path / 'config' / name)
+    (tmp_path / 'digests').mkdir()
+    records = {}
+    for publisher, tag in [('openai', 'llm'), ('anthropic', 'life-sciences')]:
+        body = 'We evaluate the model using a collection of carefully reviewed tasks. The study uses controlled benchmarks and does not establish clinical effectiveness.'
+        rid = publisher + '-test'
+        rec = dict(id=rid, publisher=publisher, source=publisher, status='archived', title='Evaluation',
+            url=f'https://example.com/{rid}', canonical_url=f'https://example.com/{rid}',
+            path=f'articles/{publisher}/2027/{rid}', tags=[tag], published_at='2027-01-01',
+            content_hash=hashlib.sha256(body.encode()).hexdigest(), word_count=len(body.split()))
+        folder = tmp_path / rec['path']; folder.mkdir(parents=True)
+        (folder / 'original.md').write_text('# Evaluation\n\nSource: ' + rec['url'] + '\n\n' + body + '\n')
+        write_json(folder / 'metadata.json', rec)
+        records[rid] = rec
+    write_json(tmp_path / 'state/catalog.json', records)
+    write_json(tmp_path / 'reports/latest-run.json', {'finished_at':datetime.now(timezone.utc).isoformat()})
+    return records
+
+
+def fake_api(calls):
+    class Response:
+        status_code = 200
+        def __init__(self, data): self.data = data
+        def json(self): return {'choices':[{'finish_reason':'stop','message':{'content':json.dumps(self.data)}}]}
+    def post(url, headers, json, timeout):
+        payload = __import__('json').loads(json['messages'][1]['content'])
+        system = json['messages'][0]['content']
+        if 'source-grounding editor' in system:
+            calls.append(('source-review', payload['summary']['article_id']))
+            return Response(dict(faithful=True, issues=[]))
+        if 'original' in payload:
+            calls.append(('zh', payload['article_id']))
+            assert 'does not establish clinical effectiveness' in payload['original']
+            return Response({'summaries':[dict(article_id=payload['article_id'], title_zh='模型评测方法',
+                summary='文章介绍模型评测的方法和结果，并说明测试场景与样本范围。研究团队讨论了结果的适用边界，不能直接推广到所有实际任务。',
+                value='可用于参考任务评测与实验设计。', limitations='文章结果来自特定测试，仍需要独立复核。',
+                source_anchor='We evaluate the model using a collection of carefully reviewed tasks')]})
+        if 'quality editor' in system:
+            calls.extend(('review', item['article_id']) for item in payload)
+            return Response({'reviews':[dict(article_id=i['article_id'], faithful=True, issues=[]) for i in payload]})
+        calls.extend(('en', item['article_id']) for item in payload)
+        return Response({'summaries':[dict(article_id=i['article_id'], title_en='Model evaluation methods',
+            summary='The article describes model evaluation methods and results, including the test settings and sample scope. The findings cannot be generalized to all practical tasks.',
+            value='The method can inform task evaluation and experimental design.',
+            limitations='The results come from specific tests and require independent verification.') for i in payload]})
+    return post
+
+
+def test_entire_backlog_new_year_both_languages_and_resume(tmp_path, monkeypatch):
+    records = fixture_archive(tmp_path, monkeypatch)
+    calls = []
+    monkeypatch.setenv('GLM_API_KEY', 'test-key')
+    monkeypatch.setattr(enrich.requests, 'post', fake_api(calls))
+    enrich.complete(workers=2)
+    assert len(calls) == 8
+    for rec in records.values():
+        assert review.reviewed(rec, tmp_path)
+        year = tmp_path / f'indexes/zh/{rec["publisher"]}/by-year/2027.md'
+        assert '[English]' in year.read_text()
+        assert 'README.en.md' in (tmp_path / f'indexes/en/{rec["publisher"]}/by-year/2027.md').read_text()
+        assert rec['id'] in (tmp_path / f'indexes/public/{rec["publisher"]}.en.jsonl').read_text()
+        assert read_json(tmp_path / f'indexes/briefing-{rec["publisher"]}.json')['candidates'][0]['id'] == rec['id']
+    enrich.complete(workers=2)
+    assert len(calls) == 8  # No API use on repeated successful sync.
+    rec = records['openai-test']
+    file = tmp_path / rec['path'] / 'original.md'
+    body = file.read_text().split('\n\n', 2)[2].removesuffix('\n') + ' A new evaluation was added.'
+    file.write_text('# Evaluation\n\nSource: ' + rec['url'] + '\n\n' + body + '\n')
+    rec['content_hash'] = hashlib.sha256(body.encode()).hexdigest()
+    write_json(tmp_path / rec['path'] / 'metadata.json', rec)
+    write_json(tmp_path / 'state/catalog.json', records)
+    assert not en.current(rec, tmp_path)
+    enrich.complete(workers=2)
+    assert calls[8:] == [('zh', 'openai-test'), ('source-review', 'openai-test'), ('en', 'openai-test')]
+    assert review.reviewed(rec, tmp_path)  # Identical bilingual text reuses the bound review cache.
+
+
+def read_json(path):
+    return json.loads(path.read_text())
+
+
+def test_api_quota_falls_back_and_missing_translation_cannot_pass(tmp_path, monkeypatch):
+    records = fixture_archive(tmp_path, monkeypatch)
+    calls = []
+    success = fake_api(calls)
+    monkeypatch.setenv('GLM_API_KEY', 'test-glm')
+    monkeypatch.setenv('KIMI_API_KEY', 'test-kimi')
+    class Limited:
+        status_code = 429
+    def post(url, **kwargs):
+        return Limited() if 'bigmodel' in url else success(url, **kwargs)
+    monkeypatch.setattr(enrich.requests, 'post', post)
+    assert enrich.complete(workers=1)['articles'] == 2
+    assert len(calls) == 8
+    for rec in records.values():
+        assert review.reviewed(rec, tmp_path)
+    # Lost English translation + no service credentials must be a failure, not an empty success.
+    rec = records['openai-test']
+    path = tmp_path / rec['path'] / 'summary.en.md'
+    path.rename(path.with_suffix('.backup'))
+    monkeypatch.delenv('GLM_API_KEY'); monkeypatch.delenv('KIMI_API_KEY')
+    with pytest.raises(RuntimeError, match='incomplete'):
+        enrich.complete(workers=1)
+
+
+def test_record_is_idempotent_and_rejects_changed_or_wrong_company(tmp_path, monkeypatch):
+    records = fixture_archive(tmp_path, monkeypatch)
+    monkeypatch.setenv('GLM_API_KEY', 'test-key')
+    monkeypatch.setattr(enrich.requests, 'post', fake_api([]))
+    enrich.complete(workers=2)
+    rec = records['openai-test']
+    payload = dict(publisher='openai', thread_id='existing-thread', markdown='# Daily briefing\n\nTest article',
+        articles=[dict(article_id=rec['id'], content_hash=rec['content_hash'])])
+    result = daily.record_briefing(tmp_path, payload)
+    assert not result['already_saved']
+    assert daily.record_briefing(tmp_path, payload)['already_saved']
+    assert len(read_json(tmp_path / 'state/deliveries/openai.json')['items']) == 1
+    with pytest.raises(ValueError, match='changed'):
+        daily.record_briefing(tmp_path, {**payload, 'articles':[dict(article_id=rec['id'], content_hash='changed')]})
+    with pytest.raises(ValueError, match='changed'):
+        daily.record_briefing(tmp_path, {**payload, 'publisher':'anthropic'})
+
+
+def test_readme_counts_refresh_without_losing_design(tmp_path):
+    from archive.home import refresh
+    for name in ('README.md', 'README.en.md'):
+        shutil.copy(name, tmp_path / name)
+    refresh({'a':dict(status='archived', publisher='openai'), 'b':dict(status='pending', publisher='anthropic')}, tmp_path)
+    for name in ('README.md', 'README.en.md'):
+        text = (tmp_path / name).read_text()
+        assert 'ARTICLES-1-' in text and 'alt="1 archived articles"' in text
+        assert '<img src="assets/header.svg"' in text
+        assert '<p><strong>0 ' in text and '<p><strong>1 ' in text
+
+
+def test_freshness_missing_old_and_current(tmp_path):
+    assert daily.stale_archive(tmp_path)
+    at = datetime.now(timezone.utc)
+    write_json(tmp_path / 'reports/latest-run.json', {'finished_at':(at-timedelta(hours=19)).isoformat()})
+    assert daily.stale_archive(tmp_path, at)
+    write_json(tmp_path / 'reports/latest-run.json', {'finished_at':at.isoformat()})
+    assert not daily.stale_archive(tmp_path, at)
+
+
+def test_fast_forward_race_never_overwrites_other_writer(tmp_path):
+    remote = tmp_path / 'remote.git'
+    subprocess.run(['git', 'init', '--bare', '-q', str(remote)], check=True)
+    first = tmp_path / 'first'
+    subprocess.run(['git', 'clone', '-q', str(remote), str(first)], check=True, capture_output=True)
+    daily.git(first, 'checkout', '-b', 'main')
+    for name in ('articles', 'indexes', 'reports', 'state', 'digests'):
+        folder = first / name; folder.mkdir(); (folder / '.keep').write_text('')
+    for name in ('README.md', 'README.en.md'): (first / name).write_text('Archive\n')
+    assert daily.publish(first, 'initial')
+    second = tmp_path / 'second'
+    subprocess.run(['git', 'clone', '-q', '-b', 'main', str(remote), str(second)], check=True)
+    (first / 'state/first.json').write_text('{}')
+    (second / 'state/second.json').write_text('{}')
+    assert daily.publish(first, 'first writer')
+    assert not daily.publish(second, 'second writer')
+    assert daily.git(second, 'show', 'origin/main:state/first.json').stdout == '{}'
+    assert (second / 'state/second.json').exists()  # Losing writer keeps work for retry.
+
+
+def test_completed_work_resumes_only_against_matching_sources(tmp_path, monkeypatch):
+    previous = tmp_path / 'previous'; previous.mkdir()
+    records = fixture_archive(previous, monkeypatch)
+    fresh = tmp_path / 'fresh'
+    shutil.copytree(previous, fresh)
+    monkeypatch.setenv('GLM_API_KEY', 'test-key')
+    monkeypatch.setattr(enrich.requests, 'post', fake_api([]))
+    enrich.complete(workers=2)
+    changed = dict(records['anthropic-test'], content_hash='changed')
+    write_json(fresh / 'state/catalog.json', {**records, 'anthropic-test':changed})
+    daily.restore_completed(previous, fresh)
+    assert review.reviewed(records['openai-test'], fresh)
+    assert not (fresh / changed['path'] / 'summary.zh.md').exists()
+
+
+def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    remote = tmp_path / 'remote.git'
+    subprocess.run(['git', 'init', '--bare', '-q', str(remote)], check=True)
+    repo = tmp_path / 'repo'
+    subprocess.run(['git', 'clone', '-q', str(remote), str(repo)], check=True, capture_output=True)
+    daily.git(repo, 'checkout', '-b', 'main')
+    for name in ('articles', 'indexes', 'reports', 'state', 'digests'):
+        (repo / name).mkdir(); (repo / name / '.keep').write_text('')
+    (repo / 'README.md').write_text('Committed\n'); (repo / 'README.en.md').write_text('English\n')
+    write_json(repo / 'reports/latest-run.json', {'finished_at':datetime.now(timezone.utc).isoformat()})
+    write_json(repo / 'state/catalog.json', {})
+    assert daily.publish(repo, 'initial')
+    (repo / 'README.md').write_text('Unrelated user edit\n')
+    monkeypatch.setattr(daily, 'ROOT', repo); monkeypatch.setattr(daily, 'CODE_ROOT', repo)
+    runs = []
+    def run_module(work, module, *args):
+        assert module == 'enrich'
+        runs.append(work)
+        write_json(work / 'reports/bilingual-sync.json', {'articles':0})
+    monkeypatch.setattr(daily, 'run_module', run_module)
+    real_publish = daily.publish
+    def race(work, message):
+        if len(runs) == 1:
+            other = tmp_path / 'other'
+            subprocess.run(['git', 'clone', '-q', '-b', 'main', str(remote), str(other)], check=True)
+            (other / 'state/concurrent.json').write_text('{}')
+            assert real_publish(other, 'concurrent writer')
+        return real_publish(work, message)
+    monkeypatch.setattr(daily, 'publish', race)
+    result = daily.execute(SimpleNamespace(command='sync', credentials_docx=None, workers=1, remote=str(remote)))
+    assert result['status'] == 'success' and len(runs) == 2
+    assert (repo / 'README.md').read_text() == 'Unrelated user edit\n'
+    assert (Path(result['worktree']) / 'state/concurrent.json').exists()
+    assert daily.git(Path(result['worktree']), 'show', 'HEAD:README.md').stdout == 'Committed\n'
+
+
+def test_writer_lock_excludes_a_second_process(tmp_path):
+    import sys
+    path = tmp_path / 'writer.lock'
+    code = '''import fcntl, sys
+with open(sys.argv[1], 'a') as handle:
+    try:
+        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        sys.exit(0)
+    sys.exit(1)
+'''
+    with daily.writer_lock(path):
+        assert subprocess.run([sys.executable, '-c', code, str(path)]).returncode == 0
+
+
+def test_source_review_rejects_factual_error_before_any_summary_is_saved(tmp_path, monkeypatch):
+    import threading
+    records = fixture_archive(tmp_path, monkeypatch)
+    generator = fake_api([])
+    attempts = []
+    class Rejected:
+        status_code = 200
+        def json(self):
+            return {'choices':[{'finish_reason':'stop','message':{'content':json.dumps(dict(faithful=False, issues=['Wrong numeric unit.']))}}]}
+    def post(url, **kwargs):
+        if 'source-grounding editor' in kwargs['json']['messages'][0]['content']:
+            return Rejected()
+        attempts.append(json.loads(kwargs['json']['messages'][1]['content']))
+        return generator(url, **kwargs)
+    monkeypatch.setattr(enrich.requests, 'post', post)
+    rec = records['openai-test']
+    assert not enrich.chinese(rec, 'test-key', 'glm', threading.Event())
+    assert len(attempts) == 3 and attempts[1]['corrections_required'] == ['Wrong numeric unit.']
+    assert not (tmp_path / rec['path'] / 'summary.zh.md').exists()

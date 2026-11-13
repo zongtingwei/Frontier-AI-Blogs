@@ -1,0 +1,25 @@
+"""Refresh homepage counts without replacing the reader-facing design."""
+import re
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+
+def refresh(records, root):
+    rows = [r for r in records.values() if r['status'] == 'archived']
+    counts = {p: sum(r['publisher'] == p for r in rows) for p in ('openai', 'anthropic')}
+    total = f'{len(rows):,}'
+    day = datetime.now(ZoneInfo('Asia/Shanghai'))
+    for name, language in [('README.md', 'zh'), ('README.en.md', 'en')]:
+        page = root / name
+        if not page.exists():
+            continue
+        text = page.read_text()
+        text = re.sub(r'(?<=/badge/ARTICLES-)[0-9%Cc,]+(?=-)', total.replace(',', '%2C'), text)
+        text = re.sub(r'alt="[\d,]+ archived articles"', f'alt="{total} archived articles"', text)
+        i = iter([f'{counts[p]:,}' for p in ('openai', 'anthropic')])
+        text = re.sub(r'(?<=<p><strong>)[\d,]+(?= (?:篇文章|articles))', lambda _: next(i), text)
+        # Counts refer to archived articles; summary coverage remains in its own report.
+        line = (f'截至 {day.year} 年 {day.month} 月 {day.day} 日 · 共 {total} 篇文章' if language == 'zh'
+                else f'As of {day.strftime("%B")} {day.day}, {day.year} · {total} archived articles')
+        text = re.sub(r'(?<=<sub>)(?:截至|As of)[^<]+(?=</sub>)', line, text)
+        page.write_text(text)

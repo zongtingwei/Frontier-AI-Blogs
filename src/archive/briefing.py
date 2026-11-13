@@ -7,26 +7,45 @@ from pathlib import Path
 from archive.pipeline import ROOT, read_json, write_json, now
 
 
-def candidates(records, deliveries, publisher, limit=40):
-    sent = {x['article_id']: x.get('content_hash') for x in deliveries.get('items', []) if x.get('article_id')}
+def candidates(records, deliveries, publisher, limit=40, at=None):
+    sent = {x['article_id'] for x in deliveries.get('items', []) if x.get('article_id')}
+    versions = {(x.get('article_id'), x.get('content_hash')) for x in deliveries.get('items', [])}
     sent_urls = {x.get('url') for x in deliveries.get('items', [])}
     rows = []
     for rec in records.values():
         if rec['publisher'] != publisher or rec['status'] != 'archived':
             continue
-        if rec['id'] in sent and sent[rec['id']] == rec.get('content_hash'):
+        if (rec['id'], rec.get('content_hash')) in versions:
             continue
         if rec['id'] not in sent and (rec['url'] in sent_urls or rec.get('canonical_url') in sent_urls):
             continue
         item = {k: rec.get(k) for k in ('id', 'source', 'title', 'description', 'published_at', 'first_seen_at', 'content_updated_at', 'canonical_url', 'content_hash', 'tags', 'path', 'word_count')}
         item['previously_delivered'] = rec['id'] in sent
+        item['summary_zh_path'] = rec.get('path', '') + '/README.md'
+        item['summary_en_path'] = rec.get('path', '') + '/README.en.md'
         rows.append(item)
-    rows.sort(key=lambda x: (bool(x['tags']), x['published_at'] or '', x['id']), reverse=True)
+    at = at or datetime.now(timezone.utc)
+    def rank(item):
+        date = item.get('published_at') or ''
+        if item['previously_delivered']:
+            date = max(date, item.get('content_updated_at') or '')
+        try:
+            timestamp = datetime.fromisoformat(date.replace('Z', '+00:00'))
+            if timestamp.tzinfo is None:
+                timestamp = timestamp.replace(tzinfo=timezone.utc)
+            age = (at - timestamp).total_seconds() / 86400
+            bucket = next((i for i, days in enumerate((1, 7, 30)) if age <= days), 3)
+        except ValueError:
+            bucket = 4
+        return (-bucket, bool(item['tags']), date, item['id'])
+    rows.sort(key=rank, reverse=True)
     return rows[:limit]
 
 
 def main():
+    from archive.english_review import reviewed
     records = read_json(ROOT / 'state/catalog.json', {})
+    ready = {rid: r for rid, r in records.items() if r['status'] == 'archived' and reviewed(r, ROOT)}
     for publisher in ('openai', 'anthropic'):
         ledger = read_json(ROOT / f'state/deliveries/{publisher}.json', {'items': []})
         aliases = {url: r for r in records.values() for url in [r['url'], r.get('canonical_url', r['url'])] + r.get('aliases', [])}
@@ -40,7 +59,7 @@ def main():
             'generated_at': now(), 'publisher': publisher,
             'archive_status': read_json(ROOT / 'reports/latest-run.json', {}),
             'instructions': 'Read original.md before summarizing. Distinguish publication from backfill; verify live availability claims. Mark historical selections. Record article_id and content_hash only after a successful briefing.',
-            'candidates': candidates(records, ledger, publisher),
+            'candidates': candidates(ready, ledger, publisher),
         })
 
 

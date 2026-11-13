@@ -24,7 +24,7 @@ import trafilatura
 import yaml
 from archive.reader import folded_months, reading_row
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(os.environ.get('BLOG_ARCHIVE_ROOT', Path(__file__).resolve().parents[2])).resolve()
 UA = 'OpenAI-Anthropic-Blog-Archive/1.0 (+https://github.com/zongtingwei/OpenAI-Anthropic-blog-archive)'
 
 

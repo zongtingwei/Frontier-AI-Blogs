@@ -204,7 +204,7 @@ def pack(records, max_articles=12, max_chars=180000):
     return batches
 
 
-def save_summary(item, rec, batch_id, method='codex_cli_batch'):
+def save_summary(item, rec, batch_id, method='codex_cli_batch', generator='configured Codex CLI model', source_review=None):
     # Check both current catalog version and actual on-disk body before attaching a summary.
     current = read_json(ROOT / 'state/catalog.json', {}).get(rec['id'])
     if not current or current.get('content_hash') != rec['content_hash']:
@@ -214,9 +214,11 @@ def save_summary(item, rec, batch_id, method='codex_cli_batch'):
     if hashlib.sha256(body.encode()).hexdigest() != rec['content_hash']:
         raise ValueError('on-disk original hash mismatch')
     header = dict(article_id=rec['id'], source_content_hash=rec['content_hash'], generated_at=now(),
-                  language='zh-CN', method=method, generator='configured Codex CLI model',
+                  language='zh-CN', method=method, generator=generator,
                   batch_id=batch_id, source_anchor=item['source_anchor'],
                   validation='schema, Chinese text, exact source anchor, source version')
+    if source_review:
+        header['source_review'] = source_review
     markdown = ('---\n' + yaml.safe_dump(header, allow_unicode=True, sort_keys=False) + '---\n\n' +
                 f"# {item['title_zh']}\n\n{item['summary']}\n\n" +
                 f"**阅读价值：**{item['value']}\n\n**证据与限制：**{item['limitations']}\n\n" +
@@ -377,6 +379,10 @@ def report():
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
     from archive.english import write_english_pages
     write_english_pages(records, ROOT)
+    # New years/topics did not have English counterparts during the first pass.
+    write_reading_indexes(rows)
+    from archive.home import refresh
+    refresh(records, ROOT)
     return summary
 
 

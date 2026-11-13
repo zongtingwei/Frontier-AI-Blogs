@@ -1,0 +1,198 @@
+"""Serialized daily writer using isolated checkouts and fast-forward-only publication."""
+import argparse
+from contextlib import contextmanager
+from datetime import datetime, timezone, timedelta
+import fcntl
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import uuid
+from zoneinfo import ZoneInfo
+
+import yaml
+
+from archive.pipeline import ROOT, read_json, write_json, now
+from archive import english_summaries as en, english_review as review
+
+REMOTE = 'git@github.com:zongtingwei/OpenAI-Anthropic-blog.git'
+CODE_ROOT = Path(__file__).resolve().parents[2]
+
+
+@contextmanager
+def writer_lock(path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open('a') as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX)
+        yield
+
+
+def git(root, *args, check=True):
+    return subprocess.run(['git', '-C', str(root), *args], check=check, text=True, capture_output=True)
+
+
+def run_module(work, module, *args):
+    env = dict(os.environ, BLOG_ARCHIVE_ROOT=str(work), PYTHONPATH=str(CODE_ROOT / 'src'))
+    subprocess.run([sys.executable, '-m', 'archive.' + module, *map(str, args)], env=env, check=True)
+
+
+def stale_archive(root, at=None):
+    at = at or datetime.now(timezone.utc)
+    result = read_json(root / 'reports/latest-run.json', {})
+    try:
+        return at - datetime.fromisoformat(result['finished_at']) > timedelta(hours=18)
+    except (KeyError, TypeError, ValueError):
+        return True
+
+
+def restore_completed(previous, work):
+    """Reuse results only when their source versions still match the new main."""
+    if not previous or not previous.is_dir():
+        return
+    before = read_json(previous / 'state/catalog.json', {})
+    after = read_json(work / 'state/catalog.json', {})
+    for rid, rec in after.items():
+        old = before.get(rid, {})
+        if rec.get('status') != 'archived' or old.get('content_hash') != rec.get('content_hash'):
+            continue
+        source = previous / old['path']
+        target = work / rec['path']
+        try:
+            old_header, old_body = en.chinese_content(old, previous)
+            try:
+                header, _ = en.chinese_content(rec, work)
+            except (OSError, ValueError):
+                header = {}
+            if header.get('source_content_hash') != rec['content_hash'] and old_header.get('source_content_hash') == rec['content_hash']:
+                shutil.copy2(source / 'summary.zh.md', target / 'summary.zh.md')
+            if not en.current(rec, work) and en.current(old, previous):
+                _, body = en.chinese_content(rec, work)
+                if body == old_body:
+                    shutil.copy2(source / 'summary.en.md', target / 'summary.en.md')
+        except (OSError, ValueError, KeyError, yaml.YAMLError):
+            continue
+    # Preserve unresolved findings across retries; stale fingerprints are ignored.
+    cache = previous / '.cache/english-review'
+    if cache.is_dir():
+        shutil.copytree(cache, work / '.cache/english-review', dirs_exist_ok=True)
+
+
+def record_briefing(root, payload):
+    publisher = payload['publisher']
+    if publisher not in ('openai', 'anthropic'):
+        raise ValueError('Invalid publisher')
+    if not payload.get('thread_id') or not payload.get('markdown', '').strip():
+        raise ValueError('A thread and final briefing text are required')
+    items = payload['articles']
+    if not isinstance(items, list) or not items or len({x['article_id'] for x in items}) != len(items):
+        raise ValueError('Select unique article IDs; an empty briefing needs no delivery record')
+    records = read_json(root / 'state/catalog.json', {})
+    path = root / f'state/deliveries/{publisher}.json'
+    ledger = read_json(path, {'items': []})
+    sent = {(x.get('article_id'), x.get('content_hash')): x for x in ledger['items']}
+    duplicates = [sent[(x['article_id'], x['content_hash'])] for x in items if (x['article_id'], x['content_hash']) in sent]
+    if duplicates:
+        digest_paths = {x.get('digest_path') for x in duplicates}
+        if len(duplicates) == len(items) and len(digest_paths) == 1 and None not in digest_paths:
+            return dict(already_saved=True, digest_path=duplicates[0]['digest_path'])
+        raise ValueError('Selection overlaps previous deliveries; rebuild from fresh candidates')
+    for item in items:
+        rec = records[item['article_id']]
+        if rec['publisher'] != publisher or rec.get('status') != 'archived' or rec['content_hash'] != item['content_hash']:
+            raise ValueError('Selected article changed; refresh the briefing')
+        if not review.reviewed(rec, root):
+            raise ValueError('Selected article is missing a current reviewed bilingual summary')
+    date = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y-%m-%d')
+    folder = root / 'digests/curated' / publisher
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / f'{date}.md'
+    if target.exists():
+        target = folder / f'{date}-{datetime.now(ZoneInfo("Asia/Shanghai")):%H%M%S}-{uuid.uuid4().hex[:6]}.md'
+    target.write_text(payload['markdown'].strip() + '\n')
+    relative = target.relative_to(root).as_posix()
+    for item in items:
+        rec = records[item['article_id']]
+        ledger['items'].append(dict(article_id=rec['id'], url=rec.get('canonical_url') or rec['url'],
+            content_hash=rec['content_hash'], delivered_at=now(), thread_id=payload['thread_id'], digest_path=relative))
+    write_json(path, ledger)
+    return dict(already_saved=False, digest_path=relative)
+
+
+def publish(work, message):
+    git(work, 'add', 'articles', 'indexes', 'reports', 'state', 'digests', 'README.md', 'README.en.md')
+    if git(work, 'diff', '--cached', '--quiet', check=False).returncode == 0:
+        return True
+    git(work, '-c', 'user.name=Blog archive automation', '-c', 'user.email=blog-archive@users.noreply.github.com',
+        'commit', '--quiet', '-m', message)
+    result = git(work, 'push', 'origin', 'HEAD:refs/heads/main', check=False)
+    if result.returncode == 0:
+        return True
+    # Rebuild on a newer head only; do not misclassify authentication/network failures as races.
+    git(work, 'fetch', '--quiet', 'origin', 'main')
+    parent = git(work, 'rev-parse', 'HEAD^').stdout.strip()
+    remote = git(work, 'rev-parse', 'origin/main').stdout.strip()
+    if parent == remote:
+        raise RuntimeError('Publication failed without a concurrent update; results retained for retry')
+    return False
+
+
+def execute(args):
+    runtime = ROOT / '.cache/daily-sync'
+    with writer_lock(runtime / 'writer.lock'):
+        state_path = runtime / ('status.json' if args.command == 'sync' else 'record-status.json')
+        saved = read_json(state_path, {})
+        previous = Path(saved['worktree']) if saved.get('worktree') else None
+        payload = read_json(args.input, {}) if args.command == 'record' else None
+        for attempt in range(3):
+            work = runtime / ('run-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S') + '-' + uuid.uuid4().hex[:8])
+            # Clone a committed snapshot: unrelated working-tree edits are never staged.
+            subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout', str(CODE_ROOT), str(work)], check=True)
+            git(work, 'remote', 'set-url', 'origin', args.remote)
+            git(work, 'fetch', '--quiet', 'origin', 'main')
+            git(work, 'checkout', '--quiet', '--detach', 'origin/main')
+            if args.command == 'sync':
+                restore_completed(previous, work)
+            write_json(state_path, dict(status='running', worktree=str(work), started_at=now()))
+            try:
+                if args.command == 'sync':
+                    if stale_archive(work):
+                        run_module(work, 'pipeline', '--mode', 'daily', '--limit', '600', '--workers', '6')
+                    options = ['--workers', str(args.workers)]
+                    if args.credentials_docx:
+                        options += ['--credentials-docx', str(args.credentials_docx)]
+                    run_module(work, 'enrich', *options)
+                    result = read_json(work / 'reports/bilingual-sync.json', {})
+                else:
+                    result = record_briefing(work, payload)
+                    run_module(work, 'summaries', 'report')
+                    run_module(work, 'briefing')
+                    run_module(work, 'validate')
+                if publish(work, 'archive: synchronize bilingual reading and briefings'):
+                    result.update(status='success', worktree=str(work), commit=git(work, 'rev-parse', 'HEAD').stdout.strip())
+                    write_json(state_path, result)
+                    print(json.dumps(result, ensure_ascii=False), flush=True)
+                    return result
+            except Exception:
+                write_json(state_path, dict(status='failed', worktree=str(work), finished_at=now()))
+                raise
+            previous = work
+        raise RuntimeError('Main changed during all publication attempts; rerun to resume saved work')
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('command', choices=['sync', 'record'])
+    parser.add_argument('--credentials-docx', type=Path)
+    parser.add_argument('--workers', type=int, default=6)
+    parser.add_argument('--remote', default=REMOTE)
+    parser.add_argument('--input', type=Path)
+    args = parser.parse_args()
+    if args.workers < 1 or (args.command == 'record' and not args.input):
+        parser.error('Positive workers and --input for record are required')
+    execute(args)
+
+
+if __name__ == '__main__':
+    main()
