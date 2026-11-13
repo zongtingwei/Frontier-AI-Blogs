@@ -49,7 +49,7 @@
 </tr>
 </table>
 
-<p align="right"><sub>截至 2026 年 11 月 13 日 · 共 2,709 篇文章及中英文摘要</sub></p>
+<p align="right"><sub>截至 2026 年 11 月 13 日 · 共 2,709 篇文章</sub></p>
 
 <a id="topics"></a>
 ## 🧭 按专题浏览

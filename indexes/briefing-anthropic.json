@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T05:24:45+00:00",
+  "generated_at": "2026-11-13T11:27:25+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-11-13T05:24:11+00:00",
@@ -30,7 +30,9 @@
       ],
       "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
       "word_count": 1928,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/23e8ac3f97dad8c18289/README.md",
+      "summary_en_path": "articles/anthropic/2026/23e8ac3f97dad8c18289/README.en.md"
     },
     {
       "id": "a91f693ccfefbc443422",
@@ -48,7 +50,9 @@
       ],
       "path": "articles/anthropic/2026/a91f693ccfefbc443422",
       "word_count": 1582,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.md",
+      "summary_en_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.en.md"
     },
     {
       "id": "efcd29611b5022c67331",
@@ -65,7 +69,9 @@
       ],
       "path": "articles/anthropic/2026/efcd29611b5022c67331",
       "word_count": 437,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/efcd29611b5022c67331/README.md",
+      "summary_en_path": "articles/anthropic/2026/efcd29611b5022c67331/README.en.md"
     },
     {
       "id": "6d32c6450e41928930d3",
@@ -84,7 +90,43 @@
       ],
       "path": "articles/anthropic/2026/6d32c6450e41928930d3",
       "word_count": 3448,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.md",
+      "summary_en_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.en.md"
+    },
+    {
+      "id": "de39c5946a7a9f562120",
+      "source": "claude",
+      "title": "J. Crew brings its signature approach to styling to life with Claude",
+      "description": "J.Crew’s new Style Advisor uses Claude to help customers shop JCrew.com by complete outfit, drawing on looks created by J.Crew’s own stylists.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:12:31+00:00",
+      "canonical_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+      "content_hash": "28dcaa22bd538e8ca73ce50f2a9a45015f7bd6ba801c731d47881a695b37445d",
+      "tags": [],
+      "path": "articles/anthropic/2026/de39c5946a7a9f562120",
+      "word_count": 640,
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.md",
+      "summary_en_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.en.md"
+    },
+    {
+      "id": "84757a8b6e04ab0dc5be",
+      "source": "anthropic",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "published_at": "2026-11-10",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:09:04+00:00",
+      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
+      "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
+      "tags": [],
+      "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
+      "word_count": 290,
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
+      "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
     },
     {
       "id": "8ce7eabf07520571d561",
@@ -102,7 +144,9 @@
       ],
       "path": "articles/anthropic/2026/8ce7eabf07520571d561",
       "word_count": 4203,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/8ce7eabf07520571d561/README.md",
+      "summary_en_path": "articles/anthropic/2026/8ce7eabf07520571d561/README.en.md"
     },
     {
       "id": "a58c1d2e0d942cdb1165",
@@ -120,7 +164,9 @@
       ],
       "path": "articles/anthropic/2026/a58c1d2e0d942cdb1165",
       "word_count": 7026,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a58c1d2e0d942cdb1165/README.md",
+      "summary_en_path": "articles/anthropic/2026/a58c1d2e0d942cdb1165/README.en.md"
     },
     {
       "id": "480dd369b21eec5546d2",
@@ -137,7 +183,9 @@
       ],
       "path": "articles/anthropic/2026/480dd369b21eec5546d2",
       "word_count": 1191,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/480dd369b21eec5546d2/README.md",
+      "summary_en_path": "articles/anthropic/2026/480dd369b21eec5546d2/README.en.md"
     },
     {
       "id": "eeb92871f1c91dcf31d3",
@@ -155,7 +203,9 @@
       ],
       "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3",
       "word_count": 613,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md",
+      "summary_en_path": "articles/anthropic/2026/eeb92871f1c91dcf31d3/README.en.md"
     },
     {
       "id": "84b4c4707efe8f21fc46",
@@ -173,7 +223,9 @@
       ],
       "path": "articles/anthropic/2026/84b4c4707efe8f21fc46",
       "word_count": 916,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.md",
+      "summary_en_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.en.md"
     },
     {
       "id": "7270457062ab576b0613",
@@ -190,7 +242,9 @@
       ],
       "path": "articles/anthropic/2026/7270457062ab576b0613",
       "word_count": 933,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7270457062ab576b0613/README.md",
+      "summary_en_path": "articles/anthropic/2026/7270457062ab576b0613/README.en.md"
     },
     {
       "id": "047d81f60ca5ab879683",
@@ -208,7 +262,9 @@
       ],
       "path": "articles/anthropic/2026/047d81f60ca5ab879683",
       "word_count": 1913,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.md",
+      "summary_en_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.en.md"
     },
     {
       "id": "723372c8dc681795e858",
@@ -226,7 +282,9 @@
       ],
       "path": "articles/anthropic/2026/723372c8dc681795e858",
       "word_count": 3431,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/723372c8dc681795e858/README.md",
+      "summary_en_path": "articles/anthropic/2026/723372c8dc681795e858/README.en.md"
     },
     {
       "id": "65ec4e9c8cacc3f6910f",
@@ -244,7 +302,9 @@
       ],
       "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f",
       "word_count": 2804,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.md",
+      "summary_en_path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.en.md"
     },
     {
       "id": "550f4d88633d42452645",
@@ -261,7 +321,9 @@
       ],
       "path": "articles/anthropic/2026/550f4d88633d42452645",
       "word_count": 641,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/550f4d88633d42452645/README.md",
+      "summary_en_path": "articles/anthropic/2026/550f4d88633d42452645/README.en.md"
     },
     {
       "id": "3043e32bee1c77986969",
@@ -279,7 +341,9 @@
       ],
       "path": "articles/anthropic/2026/3043e32bee1c77986969",
       "word_count": 2632,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3043e32bee1c77986969/README.md",
+      "summary_en_path": "articles/anthropic/2026/3043e32bee1c77986969/README.en.md"
     },
     {
       "id": "97442d8e30b73df323fc",
@@ -297,7 +361,9 @@
       ],
       "path": "articles/anthropic/2026/97442d8e30b73df323fc",
       "word_count": 2191,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.md",
+      "summary_en_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.en.md"
     },
     {
       "id": "e16222d83dd92652e281",
@@ -314,7 +380,9 @@
       ],
       "path": "articles/anthropic/2026/e16222d83dd92652e281",
       "word_count": 8834,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e16222d83dd92652e281/README.md",
+      "summary_en_path": "articles/anthropic/2026/e16222d83dd92652e281/README.en.md"
     },
     {
       "id": "970f67a75a07d0df0726",
@@ -331,7 +399,9 @@
       ],
       "path": "articles/anthropic/2026/970f67a75a07d0df0726",
       "word_count": 760,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/970f67a75a07d0df0726/README.md",
+      "summary_en_path": "articles/anthropic/2026/970f67a75a07d0df0726/README.en.md"
     },
     {
       "id": "0c0b4fb70cfc16f629bc",
@@ -348,7 +418,9 @@
       ],
       "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc",
       "word_count": 1963,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.md",
+      "summary_en_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.en.md"
     },
     {
       "id": "f6a301346a05e615cdbc",
@@ -365,7 +437,9 @@
       ],
       "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
       "word_count": 3834,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.md",
+      "summary_en_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md"
     },
     {
       "id": "bdc7b775ab8d2106278d",
@@ -383,7 +457,9 @@
       ],
       "path": "articles/anthropic/2026/bdc7b775ab8d2106278d",
       "word_count": 379,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/bdc7b775ab8d2106278d/README.md",
+      "summary_en_path": "articles/anthropic/2026/bdc7b775ab8d2106278d/README.en.md"
     },
     {
       "id": "b9843ad88f05a84c240b",
@@ -400,7 +476,9 @@
       ],
       "path": "articles/anthropic/2026/b9843ad88f05a84c240b",
       "word_count": 855,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.md",
+      "summary_en_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md"
     },
     {
       "id": "6950f6169e819866442d",
@@ -418,7 +496,9 @@
       ],
       "path": "articles/anthropic/2026/6950f6169e819866442d",
       "word_count": 416,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6950f6169e819866442d/README.md",
+      "summary_en_path": "articles/anthropic/2026/6950f6169e819866442d/README.en.md"
     },
     {
       "id": "584f400ef67c0f16658d",
@@ -436,7 +516,9 @@
       ],
       "path": "articles/anthropic/2026/584f400ef67c0f16658d",
       "word_count": 2785,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.md",
+      "summary_en_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.en.md"
     },
     {
       "id": "13225fd2d35747347372",
@@ -454,7 +536,9 @@
       ],
       "path": "articles/anthropic/2026/13225fd2d35747347372",
       "word_count": 2911,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/13225fd2d35747347372/README.md",
+      "summary_en_path": "articles/anthropic/2026/13225fd2d35747347372/README.en.md"
     },
     {
       "id": "f5220dab8f55b741ff6e",
@@ -472,7 +556,9 @@
       ],
       "path": "articles/anthropic/2026/f5220dab8f55b741ff6e",
       "word_count": 1572,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/f5220dab8f55b741ff6e/README.md",
+      "summary_en_path": "articles/anthropic/2026/f5220dab8f55b741ff6e/README.en.md"
     },
     {
       "id": "9c2e899d121755363e2a",
@@ -490,7 +576,9 @@
       ],
       "path": "articles/anthropic/2026/9c2e899d121755363e2a",
       "word_count": 905,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9c2e899d121755363e2a/README.md",
+      "summary_en_path": "articles/anthropic/2026/9c2e899d121755363e2a/README.en.md"
     },
     {
       "id": "4e2150af12a97398f6e5",
@@ -507,7 +595,9 @@
       ],
       "path": "articles/anthropic/2026/4e2150af12a97398f6e5",
       "word_count": 538,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4e2150af12a97398f6e5/README.md",
+      "summary_en_path": "articles/anthropic/2026/4e2150af12a97398f6e5/README.en.md"
     },
     {
       "id": "ac67a5f12ec971da5378",
@@ -525,7 +615,9 @@
       ],
       "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
       "word_count": 2381,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ac67a5f12ec971da5378/README.md",
+      "summary_en_path": "articles/anthropic/2026/ac67a5f12ec971da5378/README.en.md"
     },
     {
       "id": "483ab5238e88e5787fa2",
@@ -542,7 +634,9 @@
       ],
       "path": "articles/anthropic/2026/483ab5238e88e5787fa2",
       "word_count": 2558,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/483ab5238e88e5787fa2/README.md",
+      "summary_en_path": "articles/anthropic/2026/483ab5238e88e5787fa2/README.en.md"
     },
     {
       "id": "72929198783211b1d499",
@@ -560,7 +654,9 @@
       ],
       "path": "articles/anthropic/2026/72929198783211b1d499",
       "word_count": 1572,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/72929198783211b1d499/README.md",
+      "summary_en_path": "articles/anthropic/2026/72929198783211b1d499/README.en.md"
     },
     {
       "id": "a0595c813318ccae8c08",
@@ -578,7 +674,9 @@
       ],
       "path": "articles/anthropic/2026/a0595c813318ccae8c08",
       "word_count": 439,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a0595c813318ccae8c08/README.md",
+      "summary_en_path": "articles/anthropic/2026/a0595c813318ccae8c08/README.en.md"
     },
     {
       "id": "f67896274fc0d873e39d",
@@ -596,7 +694,9 @@
       ],
       "path": "articles/anthropic/2026/f67896274fc0d873e39d",
       "word_count": 3709,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/f67896274fc0d873e39d/README.md",
+      "summary_en_path": "articles/anthropic/2026/f67896274fc0d873e39d/README.en.md"
     },
     {
       "id": "e91e7ecea9af19108128",
@@ -614,7 +714,9 @@
       ],
       "path": "articles/anthropic/2026/e91e7ecea9af19108128",
       "word_count": 2455,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e91e7ecea9af19108128/README.md",
+      "summary_en_path": "articles/anthropic/2026/e91e7ecea9af19108128/README.en.md"
     },
     {
       "id": "d0817155767aa3ab4345",
@@ -631,7 +733,9 @@
       ],
       "path": "articles/anthropic/2026/d0817155767aa3ab4345",
       "word_count": 3357,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.md",
+      "summary_en_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.en.md"
     },
     {
       "id": "ac92bb3d5c094aced476",
@@ -649,7 +753,9 @@
       ],
       "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
       "word_count": 5163,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.md",
+      "summary_en_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.en.md"
     },
     {
       "id": "674c86d905c0f32e3408",
@@ -666,7 +772,9 @@
       ],
       "path": "articles/anthropic/2026/674c86d905c0f32e3408",
       "word_count": 547,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/674c86d905c0f32e3408/README.md",
+      "summary_en_path": "articles/anthropic/2026/674c86d905c0f32e3408/README.en.md"
     },
     {
       "id": "c3f9aa1e97f35f2465d0",
@@ -683,42 +791,9 @@
       ],
       "path": "articles/anthropic/2026/c3f9aa1e97f35f2465d0",
       "word_count": 905,
-      "previously_delivered": false
-    },
-    {
-      "id": "6d6f8ad0753534aab211",
-      "source": "claude-developers",
-      "title": "How the Claude Code team does code review",
-      "description": "How do you review code at the volume agents produce it? On the Claude Code team, once we had high coverage and deep reviews, we started optimizing for the minimum amount of human review time that doesn't raise reverts or incidents.",
-      "published_at": "2026-10-15",
-      "first_seen_at": "2026-11-13T05:03:19+00:00",
-      "content_updated_at": "2026-11-13T05:08:14+00:00",
-      "canonical_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
-      "content_hash": "542cfec8d2fb023d264bc204330a86f08bd0eaa8b2ab3bfcd024264bee6df719",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6d6f8ad0753534aab211",
-      "word_count": 3153,
-      "previously_delivered": false
-    },
-    {
-      "id": "67e0e2ca251faa5910ae",
-      "source": "claude",
-      "title": "Code Review is now generally available",
-      "description": "Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations. ",
-      "published_at": "2026-10-15",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:08:00+00:00",
-      "canonical_url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
-      "content_hash": "c820fbbcc8ebbe989a7a18182a109be647921fcf890af39730ce16b886b8bde7",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/67e0e2ca251faa5910ae",
-      "word_count": 322,
-      "previously_delivered": false
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/c3f9aa1e97f35f2465d0/README.md",
+      "summary_en_path": "articles/anthropic/2026/c3f9aa1e97f35f2465d0/README.en.md"
     }
   ]
 }

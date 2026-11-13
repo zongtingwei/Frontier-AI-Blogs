@@ -49,7 +49,7 @@ Choose a company to read English summaries, with links to original articles and 
 </tr>
 </table>
 
-<p align="right"><sub>As of November 13, 2026 · 2,709 articles with English and Chinese summaries</sub></p>
+<p align="right"><sub>As of November 13, 2026 · 2,709 archived articles</sub></p>
 
 <a id="topics"></a>
 ## 🧭 Browse by topic
