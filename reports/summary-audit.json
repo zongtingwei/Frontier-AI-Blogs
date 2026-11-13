@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-13T07:49:54.395520+00:00",
+  "checked_at": "2026-11-13T08:40:17.432171+00:00",
   "reviewer": "primary Codex assistant",
   "scope": "Selected semantic checks against archived originals, not independent fact verification or a human review of every summary.",
   "articles": [
@@ -156,6 +156,75 @@
       "summary_path": "articles/openai/2024/031c86eaad2b766793d4/summary.zh.md",
       "checks": "核对发布时每百万输入/输出 token 的 15/60 美分，与摘要 0.15/0.60 美元一致；摘要保留当时定价措辞。",
       "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "19aa2dcabb0b262d82ca",
+      "source_content_hash": "16dd8edca0569742982e9b413747d5b2ee9aed8536a761397a694dffb0814e71",
+      "summary_path": "articles/anthropic/2026/19aa2dcabb0b262d82ca/summary.zh.md",
+      "checks": "阅读附录前的完整文章概要，核对25–50台主机、五次试验两次成功、九个网络五个无法推进。仅概括评测与限制，不复述附录操作记录；未重试被 CLI 拦截的全文请求。",
+      "result": "overview claims supported by archived source"
+    },
+    {
+      "article_id": "89a221162f32c17ddc19",
+      "source_content_hash": "5de40115f13644c520248de0975f7bf972976dfbdf9643962f5f68e480f8d45f",
+      "summary_path": "articles/openai/2026/89a221162f32c17ddc19/summary.zh.md",
+      "checks": "核对 five-nines availability 对应 99.999%，并保留官方生产指标口径。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "3447f8d32f7ed63de07b",
+      "source_content_hash": "05d175cc120cba0b395891cb6f4f5b7e4dc089e7619f3debacedb8d5a0c55d0b",
+      "summary_path": "articles/openai/2026/3447f8d32f7ed63de07b/summary.zh.md",
+      "checks": "核对 more than 1,600 K–12 teachers，筛查器把紧邻的 K 误作千位单位；摘要 1,600 人正确。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "2d6c85bd3e8673cf6c78",
+      "source_content_hash": "ab2b0fdf28b39feefc15869ab940284e529437d39ef6ce60fb6a7a3a935d94bf",
+      "summary_path": "articles/openai/2017/2d6c85bd3e8673cf6c78/summary.zh.md",
+      "checks": "核对 ninety-five properties 与中文 95 项属性一致。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "58b43fef10bcc9c0f8a2",
+      "source_content_hash": "69ad39b6f1cbcf3f54809923b05878687536ee7f143db0e77cf5320c9f56cf3b",
+      "summary_path": "articles/anthropic/undated/58b43fef10bcc9c0f8a2/summary.zh.md",
+      "checks": "核对 over half a million AI-suggested responses 与超过 50 万条一致。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "d648091168790d6b06b9",
+      "source_content_hash": "c45a6c892291b7d14de36c3ba5dc1a0690e958fa0d383e84422057e9598a5467",
+      "summary_path": "articles/anthropic/undated/d648091168790d6b06b9/summary.zh.md",
+      "checks": "核对 Six hundred 与 600 人一致，1,200 名员工及 91% 周使用率保留受访者自报属性。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "d2d9ab3370bef28a6f49",
+      "source_content_hash": "de446e539ce5d8e5163804b00519b0ea9860146223e2b2641c71647f6c8feafe",
+      "summary_path": "articles/openai/undated/d2d9ab3370bef28a6f49/summary.zh.md",
+      "checks": "阅读全文确认仅有红队人员、机构和 Uhura Evals 署名名单；修订简述以说明页面结构和缺少评测结果，不推断参与者职责。",
+      "result": "overview supported by complete archived page"
+    },
+    {
+      "article_id": "08dfc80ca8207b95c813",
+      "source_content_hash": "ac9a647a9e705e24483e79de87ab94dc47ed0642f5ae699f2f5e57f0136489bd",
+      "summary_path": "articles/openai/undated/08dfc80ca8207b95c813/summary.zh.md",
+      "checks": "阅读全文确认红队个人、红队机构与 Preparedness 合作者三类名单；修订页面概述，不推断具体贡献、职责或安全结论。",
+      "result": "overview supported by complete archived page"
+    },
+    {
+      "article_id": "f9dcba4d89443c7f5d48",
+      "source_content_hash": "915951686a5c3228932c335dc1a4a96192ab855b5d457728d7ac99a59cfcedba",
+      "summary_path": "articles/openai/2016/f9dcba4d89443c7f5d48/summary.zh.md",
+      "checks": "阅读全文核对 over a hundred and fifty 与超过 150 人一致，并核对自主组织讨论、主持、讲授与会议反馈安排。",
+      "result": "overview supported by complete archived page"
     }
-  ]
+  ],
+  "numeric_screening": {
+    "summaries_scanned": 2705,
+    "unresolved_candidates": 0,
+    "method": "Heuristic digit comparison, including common units and dates; candidate differences checked against source.",
+    "limitation": "Does not detect all numerical or semantic errors; not a substitute for expert review."
+  }
 }

@@ -242,7 +242,7 @@ def report():
     for t in FOCUS:
         lines.append(f"| {labels[t]} | {summary['topics'][t]['total']} | {summary['topics'][t]['summarized']} |")
     lines += ['', '同一文章可属于多个专题，专题计数不能相加。', '',
-              '摘要根据归档全文生成，记录原文哈希和生成时间。批量摘要通过格式、中文内容、原文短引文和版本校验，并进行语义抽查；这不等于每篇都经过人工逐句核对。',
+              '常规批量摘要接收完整归档正文，记录原文哈希和生成时间。带有冗长操作记录的个别文章只概括正文评测概要，具体范围记录在 source_scope 中。结构化摘要通过格式、中文内容、原文短引文和版本校验，并进行语义抽查；这不等于每篇都经过人工逐句核对。',
               '复核记录：[自动校验](summary-validation.json) · [语义抽查](summary-audit.json)。',
               '历史产品和研究结论按文章当时的叙述概括，不代表当前功能可用性或独立验证。缺少正文的条目不编造摘要。']
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
@@ -266,7 +266,7 @@ def read_summary(path):
 
 def verify(require_complete=False):
     records = read_json(ROOT / 'state/catalog.json', {})
-    errors, checked, legacy, pending = {}, 0, 0, 0
+    errors, checked, assistant_checked, legacy, pending = {}, 0, 0, 0, 0
     for rec in records.values():
         if rec['status'] != 'archived':
             continue
@@ -277,7 +277,7 @@ def verify(require_complete=False):
         text = path.read_text()
         try:
             header = yaml.safe_load(text.split('---', 2)[1])
-            if header.get('method') != 'codex_cli_batch':
+            if 'source_anchor' not in header:
                 legacy += 1
                 if han_count(text.split('---', 2)[2]) < 25:
                     errors[rec['id']] = ['legacy summary has no substantive Chinese text']
@@ -286,10 +286,13 @@ def verify(require_complete=False):
             problems = validate_summary(item, rec, original(rec))
             if problems:
                 errors[rec['id']] = problems
-            checked += 1
+            if header.get('method') == 'codex_cli_batch':
+                checked += 1
+            else:
+                assistant_checked += 1
         except (ValueError, KeyError, TypeError, yaml.YAMLError) as exc:
             errors[rec['id']] = [str(exc)]
-    result = dict(checked_at=now(), batch_summaries_checked=checked, legacy_summaries_checked=legacy,
+    result = dict(checked_at=now(), batch_summaries_checked=checked, assistant_summaries_checked=assistant_checked, legacy_summaries_checked=legacy,
                   pending_summaries=pending, errors=errors,
                   checks=['article ID', 'Chinese fields', 'source anchor', 'source version'],
                   scope='Automated checks; semantic correctness is sampled separately.')

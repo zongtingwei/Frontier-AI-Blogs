@@ -1,6 +1,6 @@
 # 大模型技术与能力：中文摘要索引
 
-更新：2026-11-13T08:19:30+00:00
+更新：2026-11-13T08:39:09+00:00
 
 - 2026-11-12 · [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../articles/openai/2026/d7726fc963b246408ee1/summary.zh.md)
 - 2026-11-12 · [在自身安全边界内部署 Claude Managed Agents](../../articles/anthropic/2026/c3d1bbdfab443c537394/summary.zh.md)

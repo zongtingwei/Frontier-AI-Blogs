@@ -70,3 +70,22 @@ def test_429_stops_queue_without_requiring_quota_wording():
     assert access_limited('exceeded retry limit, last status: 429 Too Many Requests')
     assert access_limited('Usage limit reached; try again later')
     assert not access_limited('CLI timeout after 900 seconds')
+
+
+def test_section_based_summary_still_receives_anchor_validation(tmp_path, monkeypatch):
+    import yaml
+    import pytest
+    import archive.summaries as s
+    rec, item = sample()
+    rec.update(status='archived', path='article')
+    folder = tmp_path / 'article'; folder.mkdir()
+    header = dict(article_id='a', method='codex_reading_sections', source_anchor='Unrelated words that never occur within the provided source')
+    body = ('# ' + item['title_zh'] + '\n\n' + item['summary'] + '\n\n**阅读价值：**' + item['value'] +
+            '\n\n**证据与限制：**' + item['limitations'] + '\n\n[原文](https://example.com)\n')
+    (folder / 'summary.zh.md').write_text('---\n' + yaml.safe_dump(header) + '---\n\n' + body)
+    monkeypatch.setattr(s, 'ROOT', tmp_path)
+    monkeypatch.setattr(s, 'read_json', lambda *args:{'a':rec})
+    monkeypatch.setattr(s, 'summary_current', lambda r:True)
+    monkeypatch.setattr(s, 'original', lambda r:item['source_anchor'])
+    with pytest.raises(ValueError, match='1 invalid summaries'):
+        s.verify()
