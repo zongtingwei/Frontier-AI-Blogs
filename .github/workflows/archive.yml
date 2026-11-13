@@ -41,6 +41,7 @@ jobs:
       - name: Build briefing inputs and validate
         run: |
           python -m archive.briefing
+          python -m archive.summaries report
           python -m archive.validate
       - name: Commit archive
         run: |

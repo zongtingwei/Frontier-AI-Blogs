@@ -1,0 +1,65 @@
+from archive.summaries import validate_summary, pack, eligible
+
+
+def sample():
+    rec = {'id':'a', 'word_count':100}
+    item = dict(article_id='a', title_zh='模型评测方法',
+                summary='文章介绍模型评测的方法和结果，并说明测试场景与样本范围。研究团队讨论了结果的适用边界，不能直接推广到所有实际任务。',
+                value='可用于参考任务评测与实验设计。', limitations='文章结果来自特定测试，仍需要独立复核。',
+                source_anchor='We evaluate the model using a collection of carefully reviewed tasks')
+    return rec,item
+
+
+def test_grounding_anchor_must_exist_in_original():
+    rec,item=sample()
+    assert validate_summary(item,rec,'We evaluate the model using a collection of carefully reviewed tasks.') == []
+    assert 'source anchor not found verbatim in original' in validate_summary(item,rec,'An unrelated document.')
+
+
+def test_wrong_article_or_placeholder_rejected():
+    rec,item=sample();item['article_id']='wrong'
+    assert 'article ID mismatch' in validate_summary(item,rec,item['source_anchor'])
+    item['summary']='TODO'
+    assert any('placeholder' in x for x in validate_summary(item,rec,item['source_anchor']))
+
+
+def test_priority_topics_precede_other_content(monkeypatch):
+    import archive.summaries as s
+    monkeypatch.setattr(s,'summary_current',lambda r:False)
+    records={k:dict(id=k,status='archived',tags=tags,published_at='2026-11-13') for k,tags in [('other',[]),('bio',['life-sciences']),('llm',['llm']),('work',['productivity'])]}
+    assert [r['id'] for r in eligible(records)] == ['bio','llm','work','other']
+
+
+def test_packing_preserves_long_original_in_single_batch(monkeypatch):
+    import archive.summaries as s
+    monkeypatch.setattr(s,'original',lambda r:r['text'])
+    rows=[{'id':'a','text':'a'*100},{'id':'b','text':'b'*5}]
+    result=pack(rows,max_articles=12,max_chars=20)
+    assert result == [[rows[0]],[rows[1]]]
+
+
+def test_rejected_cache_is_not_reused(tmp_path, monkeypatch):
+    import json
+    import archive.summaries as s
+    rec, item = sample()
+    monkeypatch.setattr(s, 'original', lambda r:item['source_anchor'])
+    path = tmp_path / 'result.json'
+    path.write_text(json.dumps({'summaries':[item]}))
+    assert s.cached_result_valid(path, [rec])
+    path.write_text(json.dumps({'summaries':[item, item]}))
+    assert not s.cached_result_valid(path, [rec])
+    item['summary'] = 'TODO'
+    path.write_text(json.dumps({'summaries':[item]}))
+    assert not s.cached_result_valid(path, [rec])
+
+
+def test_saved_summary_fields_round_trip(tmp_path):
+    import yaml
+    from archive.summaries import read_summary
+    rec, item = sample()
+    path = tmp_path / 'summary.zh.md'
+    header = dict(article_id=rec['id'], source_anchor=item['source_anchor'])
+    path.write_text('---\n' + yaml.safe_dump(header) + '---\n\n# ' + item['title_zh'] + '\n\n' +
+                    item['summary'] + '\n\n**阅读价值：**' + item['value'] +
+                    '\n\n**证据与限制：**' + item['limitations'] + '\n\n[原文](https://example.com)\n')
+    assert read_summary(path) == (header, item)

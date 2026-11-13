@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-11-13T06:28:03.474002+00:00",
+  "reviewer": "primary Codex assistant",
+  "scope": "Selected semantic checks against archived originals, not independent fact verification or a human review of every summary.",
+  "articles": [
+    {
+      "article_id": "dcad83d827337ce853e7",
+      "source_content_hash": "772e15dce104a9fc4a97a0699304c1d70f2346422ab7e9e51880b1c1a677a293",
+      "summary_path": "articles/anthropic/2026/dcad83d827337ce853e7/summary.zh.md",
+      "checks": "核对 BigHat 约 1,010 个变体、约十周、Enveda 89% 文档审核时间变化，以及细胞/小鼠结果与人体疗效的区别。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "f0247d2be6d23fda2798",
+      "source_content_hash": "835b5b6c4b855b15d76f4c35216eaec9c1cef2ba68fd7a3afe737ed288f2efa8",
+      "summary_path": "articles/anthropic/2026/f0247d2be6d23fda2798/summary.zh.md",
+      "checks": "核对外部记忆架构、wiki/search 61% 与 search 53% 的测试比较，以及单次游戏实验的适用限制。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "ac94b61a25ade5edbf71",
+      "source_content_hash": "1631cddc8c0f76eb0a7c76f262efd171d5e6ae09f145312bb1c5c38358569399",
+      "summary_path": "articles/openai/2026/ac94b61a25ade5edbf71/summary.zh.md",
+      "checks": "核对退伍军人使用 ChatGPT Plus 的人数与简历、面试案例；摘要标注其为官方案例与自报反馈。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "8a424d75a52656da5062",
+      "source_content_hash": "d5aeaa84401d38c3e30f9c96c0711c5637636a25040c0ee95aa5826c48d5a7fb",
+      "summary_path": "articles/anthropic/2026/8a424d75a52656da5062/summary.zh.md",
+      "checks": "核对 Hodgkin–Huxley 示例和构建、约束、解释科学模型的框架；保留分布和认识论限制。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "0c8cda120d5678536a4a",
+      "source_content_hash": "db8178a49606017490c5d51b20d9cf204a79953044e4b8c35ca2f777c3c9606c",
+      "summary_path": "articles/anthropic/2026/0c8cda120d5678536a4a/summary.zh.md",
+      "checks": "核对八位创业者访谈、Beta 状态、人工代码复核与区分已核实和推断信息的建议。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "c417f8e3d39d0b893c07",
+      "source_content_hash": "0cb1117784e2817e6e95373e8071088d015acaf55e9c107b0dc1e349eb74d578",
+      "summary_path": "articles/openai/2026/c417f8e3d39d0b893c07/summary.zh.md",
+      "checks": "阅读全文核对 Oracle Workspace 为开发目标，招聘研究准备由两至四天降至 15—20 分钟为 Oracle 自报；修正跨 Markdown 链接的短引文为连续原文。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "381e7f583722c98d0f69",
+      "source_content_hash": "4affbcf8a5488d378ddc5d02bb1e7b6418d39c252326e871511ce22187faf7f6",
+      "summary_path": "articles/openai/2026/381e7f583722c98d0f69/summary.zh.md",
+      "checks": "阅读全文核对 750 项任务、七类工作流程、36.1% 对 25.7%、70% 任务阈值、科学交流仅 9 题；摘要明确区分任务通过率与研发或临床收益。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "e11fcea9cd94bb207930",
+      "source_content_hash": "af89dd9b4816ee2d5bb7b31dde206662bdbc9a2fdf7a941bcfe17588b33cb895",
+      "summary_path": "articles/anthropic/2026/e11fcea9cd94bb207930/summary.zh.md",
+      "checks": "阅读全文核对共享底层模型、安全分类器回退、30 天数据留存、蛋白设计候选与未发表基因组学研究；摘要保留页面顶部暂停访问通知。补充中文标题描述。",
+      "result": "selected claims supported by archived source"
+    },
+    {
+      "article_id": "fbaa86a829ad59fd10c5",
+      "source_content_hash": "c62364777c86246e26c03605561330bd5975cc6930b2363cc0b41919b778e984",
+      "summary_path": "articles/openai/2026/fbaa86a829ad59fd10c5/summary.zh.md",
+      "checks": "核对 API 成本：原文 $1,213,430，摘要约 121 万美元，属于合理取整。",
+      "result": "selected numeric claims supported by archived source"
+    },
+    {
+      "article_id": "26b4e01c469da5ded830",
+      "source_content_hash": "4bb3288b8ec1ded7b929e4b3e2549ab30509ec1cae4c78dda91b566d40256035",
+      "summary_path": "articles/anthropic/2026/26b4e01c469da5ded830/summary.zh.md",
+      "checks": "核对资助区间：原文 $5–30 million，摘要 500 万至 3,000 万美元，单位换算正确。",
+      "result": "selected numeric claims supported by archived source"
+    }
+  ]
+}

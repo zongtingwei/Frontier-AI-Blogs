@@ -13,6 +13,9 @@
 - [每日新增与修订](digests/)
 - [完整机器可读索引](indexes/all.jsonl)
 - [每日推送衔接说明](docs/briefings.md)
+- [中文摘要补全进度](reports/summaries.md)
+- [全部中文摘要](indexes/zh/all.md)
+- [大模型中文摘要](indexes/zh/llm.md) · [办公生产力中文摘要](indexes/zh/productivity.md) · [生命科学中文摘要](indexes/zh/life-sciences.md)
 
 ## 收录范围
 
@@ -63,3 +66,16 @@ PYTHONPATH=src .venv/bin/python -m archive.validate
 发布时间、首次发现时间和正文修改时间分别保存。日期无法核实时保留空值。`short_page` 是原页正文较短或主要引向论文/附件，不代表保存了关联论文全文。规则标签仅供初筛，生命科学证据层级由阅读任务核实。
 
 `state/catalog.json` 是可续跑的权威清单；`indexes/` 是派生视图；`state/deliveries/` 保存已推送文章及版本。正文哈希仅比较正文，网页导航变化不应产生文章修订。
+
+## 历史中文摘要
+
+历史补全使用用户明确授权的已登录 Codex CLI，三个重点专题优先，其余文章随后处理。CLI 在只读沙箱中接收完整归档正文，返回结构化摘要；控制程序校验文章 ID、中文字段、原文短引文和正文版本后才写入文件。不会从标题或模板伪造正文摘要。
+
+```bash
+# 仅在已授权使用本机登录的 Codex CLI 时执行；不需要导出登录凭据。
+PYTHONPATH=src .venv/bin/python -m archive.summaries run --workers 3
+PYTHONPATH=src .venv/bin/python -m archive.summaries report
+PYTHONPATH=src .venv/bin/python -m archive.summaries verify --require-complete
+```
+
+运行可断点续跑，已存在且对应当前正文的摘要会跳过。任务日志和模型原始结果保存在被 Git 忽略的 `.cache/summary-backfill/`；正式摘要、中文索引和覆盖报告进入仓库。GitHub Actions 只更新摘要状态报告，不调用本机 CLI 或复制账号凭据。

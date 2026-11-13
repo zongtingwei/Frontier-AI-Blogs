@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-13T06:31:05+00:00",
+  "batch_summaries_checked": 515,
+  "legacy_summaries_checked": 3,
+  "pending_summaries": 2191,
+  "errors": {},
+  "checks": [
+    "article ID",
+    "Chinese fields",
+    "source anchor",
+    "source version"
+  ],
+  "scope": "Automated checks; semantic correctness is sampled separately."
+}
