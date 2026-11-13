@@ -150,3 +150,20 @@ def test_reader_pages_exclude_diagnostics_but_retries_remain(tmp_path, monkeypat
     exported = [json.loads(line) for line in (tmp_path / 'indexes/all.jsonl').read_text().splitlines()]
     assert len(exported) == 1 and exported[0]['id'] == 'saved'
     assert 'last_error' not in exported[0] and 'status' not in exported[0]
+
+
+def test_digest_uses_original_when_saved_summary_is_stale(tmp_path, monkeypatch):
+    import archive.pipeline as p
+    monkeypatch.setattr(p, 'ROOT', tmp_path)
+    folder = tmp_path / 'articles/openai/2026/a'
+    folder.mkdir(parents=True)
+    (folder / 'summary.zh.md').write_text('---\nsource_content_hash: old\n---\n旧摘要')
+    (folder / 'README.md').write_text('# 旧摘要\n')
+    rec = dict(id='a', publisher='openai', status='archived', path='articles/openai/2026/a',
+               content_hash='new', title='Updated article', url='https://example.org/a')
+    digest = tmp_path / 'digests/2026/11/13.json'
+    digest.parent.mkdir(parents=True)
+    p.write_digest({'a': rec}, digest, dict(date='2026-11-13', new=[], updated=['a']))
+    text = digest.with_name('13-openai.md').read_text()
+    assert '[Updated article](https://example.org/a)' in text
+    assert 'articles/openai/2026/a/README.md' not in text

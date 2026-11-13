@@ -41,11 +41,12 @@ def folded_months(rows, page, root, short_date=False):
     return lines or ['暂无文章。', '']
 
 
-def reading_row(rec, root):
+def reading_row(rec, root, use_summary=True):
     page = root / rec.get('path', '') / 'README.md'
+    readable = use_summary and page.is_file()
     title = rec.get('title') or rec['url']
-    if page.is_file():
+    if readable:
         title = page.read_text().splitlines()[0].removeprefix('# ')
     return dict(article_id=rec['id'], title_zh=title, published_at=rec.get('published_at'),
                 source_url=rec.get('canonical_url') or rec['url'],
-                path=page.relative_to(root).as_posix() if page.is_file() else None)
+                path=page.relative_to(root).as_posix() if readable else None)

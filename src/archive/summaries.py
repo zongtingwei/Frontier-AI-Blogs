@@ -376,11 +376,12 @@ def write_downloads(records, rows):
     fields = ('article_id', 'publisher', 'title_zh', 'original_title', 'published_at',
               'tags', 'path', 'source_url', 'summary_markdown')
     data = [{key: row.get(key) for key in fields} for row in rows]
+    current_paths = {row['article_id']: row['path'] for row in rows}
     exports = [('articles', '文章索引', [
         dict(article_id=r['id'], publisher=r['publisher'], title=r.get('title'),
              published_at=r.get('published_at'), tags=r.get('tags', []),
              source_url=r.get('canonical_url') or r['url'],
-             path=r['path']+'/README.md' if r.get('path') and (ROOT/r['path']/'README.md').exists() else None)
+             path=current_paths.get(r['id']))
         for r in records.values() if r['status'] == 'archived'])]
     exports += [(p, f'{label} 中文摘要', [r for r in data if r['publisher'] == p])
                 for p, label in PUBLISHER_LABELS.items()]

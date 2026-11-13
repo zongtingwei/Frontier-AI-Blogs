@@ -363,7 +363,7 @@ def write_digest(records, digest, data):
                          '点击月份查看文章，日期为原文发布日期。', '']
         counts = {}
         for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
-            items = [reading_row(archived[rid], ROOT) for rid in data[kind]
+            items = [reading_row(archived[rid], ROOT, use_summary=summary_current(archived[rid])) for rid in data[kind]
                      if rid in archived and archived[rid]['publisher'] == publisher]
             counts[kind] = len(items)
             if not items:
@@ -372,7 +372,7 @@ def write_digest(records, digest, data):
             company_lines += ['<details>', f'<summary><strong>{label}</strong> · {len(items):,} 篇</summary>', '']
             company_lines += folded_months(items, company_page, ROOT)
             company_lines += ['</details>', '']
-        company_page.write_text('\n'.join(company_lines) + '\n')
+        company_page.write_text('\n'.join(company_lines).rstrip() + '\n')
         lines.append(f'| [{company}]({company_page.name}) | {counts["new"]:,} | {counts["updated"]:,} |')
     digest.with_suffix('.md').write_text('\n'.join(lines) + '\n')
     write_digest_index(records)
