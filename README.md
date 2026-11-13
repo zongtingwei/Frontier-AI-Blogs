@@ -6,12 +6,6 @@
 
 <strong>简体中文</strong> · <a href="README.en.md">English</a>
 
-<br /><br />
-
-<a href="reports/coverage.md"><img src="https://img.shields.io/badge/BLOGS-2%2C709-8ce4c2?style=for-the-badge&amp;labelColor=15242e" alt="2,709 archived blog posts" /></a>
-<a href="reports/summaries.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
-<a href="digests/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
-
 ### Learn from the Blog
 
 收录 OpenAI 与 Anthropic 的官方博客、技术报告与模型卡。
