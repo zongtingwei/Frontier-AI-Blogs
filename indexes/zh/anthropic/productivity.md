@@ -1,6 +1,6 @@
 # Anthropic · 办公与生产力
 
-[Anthropic 阅读入口](README.md) · [全部文章](all.md)
+[Anthropic 文章索引](README.md) · [全部文章](all.md)
 
 共 944 篇中文摘要。
 

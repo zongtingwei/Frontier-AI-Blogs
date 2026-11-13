@@ -64,7 +64,7 @@ def write_reading_indexes(rows):
         for topic in FOCUS + ('all',):
             articles = selected if topic == 'all' else [r for r in selected if topic in r['tags']]
             write_article_index(folder / (topic+'.md'), f'{label} · {TOPIC_LABELS[topic]}', articles,
-                                f'[{label} 阅读入口](README.md) · [全部文章](all.md)')
+                                f'[{label} 文章索引](README.md) · [全部文章](all.md)')
         years = {}
         for row in selected:
             year = (row.get('published_at') or '')[:4] or 'undated'
@@ -72,24 +72,24 @@ def write_reading_indexes(rows):
         for year, articles in years.items():
             year_label = '未标注日期' if year == 'undated' else year
             write_article_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
-                                f'[{label} 阅读入口](../README.md) · [全部文章](../all.md)')
+                                f'[{label} 文章索引](../README.md) · [全部文章](../all.md)')
         page = folder / 'README.md'
-        lines = [f'# {label} 中文阅读索引', '', '[返回仓库首页](../../../README.md)', '',
+        lines = [f'# {label} 文章索引', '', '[返回仓库首页](../../../README.md)', '',
                  f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部文章](all.md)**', '',
-                 '## 按专题阅读', '', '| 专题 | 文章数 |', '|---|---:|']
+                 '## 按专题浏览', '', '| 专题 | 文章数 |', '|---|---:|']
         for topic in ('llm', 'productivity', 'life-sciences'):
             lines.append(f'| [{TOPIC_LABELS[topic]}]({topic}.md) | {sum(topic in r["tags"] for r in selected):,} |')
-        lines += ['', '## 按年份阅读', '', ' · '.join(
+        lines += ['', '## 按年份浏览', '', ' · '.join(
             f'[{"未标注日期" if year == "undated" else year}（{len(articles)}）](by-year/{year}.md)'
             for year, articles in years.items()), '', '## 最近发布', '']
         dated = [r for r in selected if r.get('published_at')]
         lines += [article_link(r, page) for r in dated[:12]]
-        lines += ['', '[下载该来源的中文摘要数据](summaries.jsonl)', '']
+        lines += ['', '[下载中文摘要（JSONL）](summaries.jsonl)', '']
         page.write_text('\n'.join(lines))
     # Existing shared URLs remain useful as source selectors, without mixed feeds.
     for topic in FOCUS + ('all',):
-        lines = [f'# {TOPIC_LABELS[topic]} · 选择来源', '', '[返回仓库首页](../../README.md)', '',
-                 '| 来源 | 中文摘要 |', '|---|---:|']
+        lines = [f'# {TOPIC_LABELS[topic]} · 按公司浏览', '', '[返回仓库首页](../../README.md)', '',
+                 '| 公司 | 中文摘要 |', '|---|---:|']
         for publisher, label in PUBLISHER_LABELS.items():
             count = sum(r['publisher']==publisher and (topic=='all' or topic in r['tags']) for r in rows)
             target = 'README.md' if topic == 'all' else topic+'.md'
@@ -301,15 +301,14 @@ def report():
     (ROOT / 'indexes/summaries.zh.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False)+'\n' for x in rows))
     labels = TOPIC_LABELS
     write_reading_indexes(rows)
-    lines = ['# 中文摘要补全状态', '', f'更新：{summary["updated_at"]}', '',
-             f"可用正文 {summary['originals_available']} 篇，当前版本摘要 {len(rows)} 篇，待补 {len(pending)} 篇；另有 {summary['missing_originals']} 条尚无正文。", '',
-             '| 重点方向 | 有正文 | 有当前摘要 |', '|---|---:|---:|']
+    lines = ['# 中文摘要概览', '', f'更新：{summary["updated_at"]}', '',
+             f"已归档 **{summary['originals_available']:,} 篇**文章，其中 **{len(rows):,} 篇**有对应当前正文的中文摘要。", '',
+             '| 专题 | 归档文章 | 中文摘要 |', '|---|---:|---:|']
     for t in FOCUS:
         lines.append(f"| {labels[t]} | {summary['topics'][t]['total']} | {summary['topics'][t]['summarized']} |")
-    lines += ['', '同一文章可属于多个专题，专题计数不能相加。', '',
-              '常规批量摘要接收完整归档正文，记录原文哈希和生成时间。带有冗长操作记录的个别文章只概括正文评测概要，具体范围记录在 source_scope 中。结构化摘要通过格式、中文内容、原文短引文和版本校验，并进行语义抽查；这不等于每篇都经过人工逐句核对。',
-              '复核记录：[自动校验](summary-validation.json) · [语义抽查](summary-audit.json)。',
-              '历史产品和研究结论按文章当时的叙述概括，不代表当前功能可用性或独立验证。缺少正文的条目不编造摘要。']
+    lines += ['', '一篇文章可属于多个专题。', '',
+              '[OpenAI 文章索引](../indexes/zh/openai/README.md) · [Anthropic 文章索引](../indexes/zh/anthropic/README.md)', '',
+              '校验记录：[格式与原文校验](summary-validation.json) · [摘要抽查](summary-audit.json)。']
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
     return summary
 

@@ -1,4 +1,4 @@
-# OpenAI 中文阅读索引
+# OpenAI 文章索引
 
 [返回仓库首页](../../../README.md)
 
@@ -6,7 +6,7 @@
 
 **[浏览全部文章](all.md)**
 
-## 按专题阅读
+## 按专题浏览
 
 | 专题 | 文章数 |
 |---|---:|
@@ -14,7 +14,7 @@
 | [办公与生产力](productivity.md) | 854 |
 | [生物医药与生命科学](life-sciences.md) | 163 |
 
-## 按年份阅读
+## 按年份浏览
 
 [2026（609）](by-year/2026.md) · [2025（366）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（69）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（44）](by-year/undated.md)
 
@@ -33,4 +33,4 @@
 - 2026-11-10 · [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/summary.zh.md)
 - 2026-11-10 · [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/summary.zh.md)
 
-[下载该来源的中文摘要数据](summaries.jsonl)
+[下载中文摘要（JSONL）](summaries.jsonl)

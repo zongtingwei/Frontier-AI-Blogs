@@ -1,6 +1,6 @@
 # OpenAI · 大模型技术与能力
 
-[OpenAI 阅读入口](README.md) · [全部文章](all.md)
+[OpenAI 文章索引](README.md) · [全部文章](all.md)
 
 共 882 篇中文摘要。
 

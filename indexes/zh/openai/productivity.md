@@ -1,6 +1,6 @@
 # OpenAI · 办公与生产力
 
-[OpenAI 阅读入口](README.md) · [全部文章](all.md)
+[OpenAI 文章索引](README.md) · [全部文章](all.md)
 
 共 854 篇中文摘要。
 

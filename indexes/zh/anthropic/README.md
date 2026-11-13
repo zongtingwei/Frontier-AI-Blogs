@@ -1,4 +1,4 @@
-# Anthropic 中文阅读索引
+# Anthropic 文章索引
 
 [返回仓库首页](../../../README.md)
 
@@ -6,7 +6,7 @@
 
 **[浏览全部文章](all.md)**
 
-## 按专题阅读
+## 按专题浏览
 
 | 专题 | 文章数 |
 |---|---:|
@@ -14,7 +14,7 @@
 | [办公与生产力](productivity.md) | 944 |
 | [生物医药与生命科学](life-sciences.md) | 174 |
 
-## 按年份阅读
+## 按年份浏览
 
 [2026（476）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（391）](by-year/undated.md)
 
@@ -33,4 +33,4 @@
 - 2026-11-10 · [Claude 扩展协作方式：表格、白板与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/summary.zh.md)
 - 2026-11-10 · [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/summary.zh.md)
 
-[下载该来源的中文摘要数据](summaries.jsonl)
+[下载中文摘要（JSONL）](summaries.jsonl)

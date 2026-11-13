@@ -341,9 +341,9 @@ def write_coverage(records):
         count = sum(r['publisher'] == sid for r in archived)
         if count:
             lines.append(f'| {labels.get(sid, sid)} | {count:,} |')
-    lines += ['', '## 开始阅读', '',
-              '- [OpenAI 阅读索引](../indexes/zh/openai/README.md)',
-              '- [Anthropic 阅读索引](../indexes/zh/anthropic/README.md)',
+    lines += ['', '## 文章索引', '',
+              '- [OpenAI 文章索引](../indexes/zh/openai/README.md)',
+              '- [Anthropic 文章索引](../indexes/zh/anthropic/README.md)',
               '- [更新记录](../digests/)']
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')
