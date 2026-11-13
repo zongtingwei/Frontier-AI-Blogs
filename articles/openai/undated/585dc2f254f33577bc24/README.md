@@ -1,6 +1,6 @@
 # Safety Gym：面向深度强化学习安全探索的约束式基准评测报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/08dae8a4fd032874021c98d12dfc7e61eed148dcaff0e222aed30e81bed1f8c1.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/08dae8a4fd032874021c98d12dfc7e61eed148dcaff0e222aed30e81bed1f8c1.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

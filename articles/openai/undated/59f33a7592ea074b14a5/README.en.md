@@ -1,6 +1,6 @@
 # DALL-E 3 Technical Report: Improving Text-to-Image Prompt Following with Better Synthetic Captions
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

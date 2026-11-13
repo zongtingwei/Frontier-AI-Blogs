@@ -1,6 +1,6 @@
 # SWE-Lancer: Evaluating Model Capabilities and Economic Value Through Real Freelance Software Tasks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-05-29
 

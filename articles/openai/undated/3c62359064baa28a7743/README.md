@@ -1,6 +1,6 @@
 # GPT-2 报告：语言建模中的无监督多任务学习
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

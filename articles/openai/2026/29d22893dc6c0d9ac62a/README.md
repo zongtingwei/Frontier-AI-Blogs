@@ -1,6 +1,6 @@
 # GeneBench-Pro案例研究：LD感知的cis-MVMR中赢家诅咒与残余多效性处理
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fdc06b6f69b570b0f91523c81ac3016030f2c04c42453b35c2b3a04a29a0c94d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fdc06b6f69b570b0f91523c81ac3016030f2c04c42453b35c2b3a04a29a0c94d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

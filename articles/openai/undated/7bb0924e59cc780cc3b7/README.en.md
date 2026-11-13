@@ -1,6 +1,6 @@
 # FrontierScience: Two Tracks for Evaluating Expert-Level Scientific Reasoning
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # GPT-Rosalind-6 System Card Addendum: Biological Capability Evaluations and Deployment Safeguards for a Frontier Life Sciences Reasoning Model
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-30
 

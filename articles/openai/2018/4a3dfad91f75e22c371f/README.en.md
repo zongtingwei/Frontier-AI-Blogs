@@ -1,6 +1,6 @@
 # Variational Skill Discovery: VALOR, Curriculum Learning, and Downstream Transfer Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-07-26
 

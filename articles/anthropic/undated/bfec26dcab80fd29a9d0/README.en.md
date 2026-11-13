@@ -1,6 +1,6 @@
 # Claude Opus 4 and Claude Sonnet 4 System Card: Safety and Alignment Evaluations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # Claude Opus 4 and Claude Sonnet 4 Safety System Card
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  May 2025
 

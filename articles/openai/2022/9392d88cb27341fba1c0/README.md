@@ -1,6 +1,6 @@
 # FIM：高效训练语言模型补全中间文本
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-07-28
 

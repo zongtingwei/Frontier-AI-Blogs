@@ -1,6 +1,6 @@
 # Multi-agent organizations may improve task performance while reducing adherence to behavioral standards
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-11-08
 

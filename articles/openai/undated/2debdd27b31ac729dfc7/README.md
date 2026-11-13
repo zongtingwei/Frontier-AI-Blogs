@@ -1,6 +1,6 @@
 # GPT-Red：通过大规模自博弈训练自动红队与提升提示注入防御
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

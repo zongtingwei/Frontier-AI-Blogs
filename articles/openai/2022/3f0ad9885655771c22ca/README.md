@@ -1,6 +1,6 @@
 # WebGPT：结合网页浏览与人类反馈的长篇问答研究报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-06-01
 

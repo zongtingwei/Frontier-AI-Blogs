@@ -1,6 +1,6 @@
 # GPT-5.5 System Card: Safety Evaluations, Preparedness Capability Assessment, and Safeguards
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-23
 

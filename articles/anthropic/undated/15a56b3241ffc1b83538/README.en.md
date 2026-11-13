@@ -1,6 +1,6 @@
 # Predictability, Emergent Capabilities, and Deployment Risks in Large Generative Models
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

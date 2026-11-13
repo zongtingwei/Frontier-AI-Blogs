@@ -1,6 +1,6 @@
 # 一阶元学习算法报告：Reptile的方法、理论与少样本评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

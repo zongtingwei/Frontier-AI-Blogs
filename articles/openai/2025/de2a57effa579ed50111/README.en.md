@@ -1,6 +1,6 @@
 # Why Language Models Hallucinate: Statistical Roots in Pretraining and Evaluation Incentives
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-09-04
 

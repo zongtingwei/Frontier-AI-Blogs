@@ -1,6 +1,6 @@
 # OT-GAN：以最优传输和小批量能量距离改进图像生成
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-03-15
 

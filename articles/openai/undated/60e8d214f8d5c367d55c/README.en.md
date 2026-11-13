@@ -1,6 +1,6 @@
 # Glow: Generative Flow with Invertible 1×1 Convolutions—Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

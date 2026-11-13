@@ -1,6 +1,6 @@
 # 非对称 Actor-Critic：利用仿真完整状态训练视觉机器人策略
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e807f73e6ef36adf219025a5dd5ec292f54a05032cbb86ba7faba39bb6cbed6a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e807f73e6ef36adf219025a5dd5ec292f54a05032cbb86ba7faba39bb6cbed6a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-10-18
 

@@ -1,6 +1,6 @@
 # Large-Scale Online Deanonymization with Language Models: Linking Identities Across Platforms and Time
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-02-25
 

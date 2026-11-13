@@ -1,6 +1,6 @@
 # OpenAI 威胁情报报告：AI 与隐蔽影响力行动最新趋势（2024年5月）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

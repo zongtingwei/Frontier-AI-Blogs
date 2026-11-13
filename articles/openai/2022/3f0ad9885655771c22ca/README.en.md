@@ -1,6 +1,6 @@
 # WebGPT: A Study of Long-Form Question Answering with Web Browsing and Human Feedback
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/acad8d9fd55a30b94de9dfdae413e10b21e07bde54d767b2405b31341739cedb.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-06-01
 

@@ -1,6 +1,6 @@
 # GPT-5.6 系统卡：能力评测、安全风险与防护措施
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/aa8073bcfa15449167c64aab7c520c2d0c71e33220f64dff62baa0f2118e7e8b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/aa8073bcfa15449167c64aab7c520c2d0c71e33220f64dff62baa0f2118e7e8b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-07-09
 

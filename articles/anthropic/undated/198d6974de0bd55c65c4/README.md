@@ -1,6 +1,6 @@
 # 以通用语言助手研究对齐：提示、偏好建模与预训练迁移
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

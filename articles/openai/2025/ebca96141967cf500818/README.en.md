@@ -1,6 +1,6 @@
 # Technical Report on Early Science Acceleration Experiments with GPT-5
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-20
 

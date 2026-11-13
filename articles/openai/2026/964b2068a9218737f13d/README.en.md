@@ -1,6 +1,6 @@
 # GPT-Live-1.1 System Card: Voice Safety and Alignment Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-15
 

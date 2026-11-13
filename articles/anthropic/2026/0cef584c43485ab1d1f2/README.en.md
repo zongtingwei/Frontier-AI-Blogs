@@ -1,6 +1,6 @@
 # Claude Mythos Preview Alignment Risk Assessment
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-07
 

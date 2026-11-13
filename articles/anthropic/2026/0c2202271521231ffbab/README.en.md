@@ -1,6 +1,6 @@
 # Inconsistent AI Failures: Model Scale, Task Complexity, and Bias–Variance Decomposition
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-10
 

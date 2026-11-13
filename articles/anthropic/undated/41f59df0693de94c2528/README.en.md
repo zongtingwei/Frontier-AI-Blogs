@@ -1,6 +1,6 @@
 # Claude Opus 4.5 System Card: Capability Testing, Safety Assessment, and RSP Decisions
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-24
 

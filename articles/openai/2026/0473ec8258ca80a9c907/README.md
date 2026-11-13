@@ -1,6 +1,6 @@
 # GeneBench-Pro 报告：环境 RNA 校正后的活化单核细胞 eQTL 估计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

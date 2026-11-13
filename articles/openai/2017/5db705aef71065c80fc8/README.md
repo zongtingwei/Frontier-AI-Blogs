@@ -1,6 +1,6 @@
 # VLAE变分有损自编码器：控制潜在表示并改进密度估计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-03-04
 

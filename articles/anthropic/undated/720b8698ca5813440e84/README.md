@@ -1,6 +1,6 @@
 # 《Claude各模型与语言中的价值观》附录：方法细节与提示词
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/19f46911fcdef2d41d27bc8706c3656aaf3b6c89997df028d170c05ff6e1e050.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/19f46911fcdef2d41d27bc8706c3656aaf3b6c89997df028d170c05ff6e1e050.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

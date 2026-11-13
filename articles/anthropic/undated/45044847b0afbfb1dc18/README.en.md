@@ -1,6 +1,6 @@
 # Contextual Retrieval Appendix II: Complete Breakdown of Experimental Results
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

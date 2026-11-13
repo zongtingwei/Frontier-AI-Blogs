@@ -1,6 +1,6 @@
 # 机器学习黑盒对抗攻击：替代模型、迁移性与防御评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-03-19
 

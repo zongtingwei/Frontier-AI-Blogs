@@ -1,6 +1,6 @@
 # GPT-5.1 Instant 与 GPT-5.1 Thinking 系统卡附录：安全评测更新
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-12
 

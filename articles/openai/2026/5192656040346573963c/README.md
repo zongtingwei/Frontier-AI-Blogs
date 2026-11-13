@@ -1,6 +1,6 @@
 # GPT-Rosalind-6 System Card Addendum：生命科学前沿推理模型的生物能力评估与部署防护报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-10-30
 

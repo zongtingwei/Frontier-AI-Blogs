@@ -1,6 +1,6 @@
 # GPT-5.2 System Card Update: Safety Evaluations and Preparedness Capability Assessments
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/37df7ab47f5c142891d25a1f351a7b3e9d1e38f5e13b8346ac15ed6470074db0.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/37df7ab47f5c142891d25a1f351a7b3e9d1e38f5e13b8346ac15ed6470074db0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-12-11
 

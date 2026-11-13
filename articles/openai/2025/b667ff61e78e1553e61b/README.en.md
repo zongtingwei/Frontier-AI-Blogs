@@ -1,6 +1,6 @@
 # Deep Research System Card: Capabilities, Safety Evaluations, and Preparedness Risk Assessment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-02-25
 

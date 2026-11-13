@@ -1,6 +1,6 @@
 # Studying Alignment with a General Language Assistant: Prompting, Preference Modeling, and Pretraining Transfer
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

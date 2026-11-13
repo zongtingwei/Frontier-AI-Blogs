@@ -1,6 +1,6 @@
 # GeneBench-Pro 案例研究报告：lncRNA 转录本依赖与局部位点效应的区分
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

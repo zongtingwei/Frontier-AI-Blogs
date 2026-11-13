@@ -1,6 +1,6 @@
 # OpenAI Five：大规模深度强化学习在 Dota 2 中的训练与评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2021-03-10
 

@@ -1,6 +1,6 @@
 # 语言模型迎合行为：表现、人类偏好与优化机制
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-05-10
 

@@ -1,6 +1,6 @@
 # GPT-6 Cyber System Card：网络安全特化模型的安全评测报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-11-05
 

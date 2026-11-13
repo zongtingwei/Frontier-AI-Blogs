@@ -1,6 +1,6 @@
 # Claude Opus 4 与 Claude Sonnet 4 System Card：安全测试与对齐评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-05-01
 

@@ -1,6 +1,6 @@
 # Learning Interpretable Teaching Examples Through Staged Training
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-02-14
 

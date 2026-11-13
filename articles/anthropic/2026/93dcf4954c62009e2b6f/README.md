@@ -1,6 +1,6 @@
 # Claude自主完成从头蛋白质结合物设计的技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-08-18
 

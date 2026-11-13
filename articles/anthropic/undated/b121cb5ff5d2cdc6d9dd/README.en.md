@@ -1,6 +1,6 @@
 # TASTE: A Technical Report on Evaluating AI Models' Ability to Judge AI Safety Research Proposals
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # 谁在主导？真实大模型使用中的自主权削弱模式
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-01-27
 

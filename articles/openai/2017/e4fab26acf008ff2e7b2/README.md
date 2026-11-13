@@ -1,6 +1,6 @@
 # PixelCNN++：离散逻辑斯蒂混合似然与多尺度图像生成改进
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-01-19
 

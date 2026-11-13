@@ -1,6 +1,6 @@
 # 人们如何向 Claude 寻求人生指导：方法与补充结果报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

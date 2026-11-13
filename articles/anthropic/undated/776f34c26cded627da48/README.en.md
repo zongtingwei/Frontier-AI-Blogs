@@ -1,6 +1,6 @@
 # Collective Constitutional AI: Aligning a Language Model with Public Input
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

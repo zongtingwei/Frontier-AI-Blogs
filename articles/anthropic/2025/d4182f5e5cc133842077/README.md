@@ -1,6 +1,6 @@
 # LLM投毒攻击所需样本数接近恒定的技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-08
 

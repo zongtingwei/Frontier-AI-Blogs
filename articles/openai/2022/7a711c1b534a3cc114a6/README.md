@@ -1,6 +1,6 @@
 # TruthfulQA：评估语言模型对人类错误观念的模仿
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-05-08
 

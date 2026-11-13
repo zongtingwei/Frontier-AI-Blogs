@@ -1,6 +1,6 @@
 # DALL-E 3 技术报告：用更高质量的合成图像描述提升文生图的提示跟随能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

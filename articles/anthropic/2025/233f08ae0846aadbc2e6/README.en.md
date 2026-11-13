@@ -1,6 +1,6 @@
 # Forecasting Rare Language Model Behaviors: Predicting Rare Risks at Deployment Scale with an Elicitation Probability Scaling Law
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-02-24
 

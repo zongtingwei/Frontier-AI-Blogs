@@ -1,6 +1,6 @@
 # 块稀疏权重 GPU 内核技术报告（OpenAI Blocksparse）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # Evaluating Claude Opus 4.7 on NMR Prediction and Structure Elucidation
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-05
 

@@ -1,6 +1,6 @@
 # Dexterous In-Hand Manipulation with a Five-Fingered Robotic Hand Through Reinforcement Learning in Simulation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

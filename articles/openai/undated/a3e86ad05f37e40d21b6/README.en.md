@@ -1,6 +1,6 @@
 # GPT-1 Technical Report: Improving Language Understanding by Generative Pre-Training
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

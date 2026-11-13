@@ -1,6 +1,6 @@
 # OpenAI o3 Operator 系统 System Card 附录：安全评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-05-23
 

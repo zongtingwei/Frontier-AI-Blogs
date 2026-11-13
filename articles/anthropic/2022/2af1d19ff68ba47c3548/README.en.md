@@ -1,6 +1,6 @@
 # Red Teaming Language Models: Safety Interventions, Scaling Effects, and Evaluation Limitations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4396213de970d6fcdf9f6659056ad0d8cde5ee88cc522713ae9918105496b794.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4396213de970d6fcdf9f6659056ad0d8cde5ee88cc522713ae9918105496b794.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-11-22
 

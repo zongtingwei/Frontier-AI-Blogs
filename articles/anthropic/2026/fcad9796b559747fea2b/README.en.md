@@ -1,6 +1,6 @@
 # Introspection Adapters: Training Language Models to Report Learned Behaviors
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-28
 

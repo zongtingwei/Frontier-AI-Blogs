@@ -1,6 +1,6 @@
 # 通过域随机化与自回归生成模型学习机器人抓取
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-04-03
 

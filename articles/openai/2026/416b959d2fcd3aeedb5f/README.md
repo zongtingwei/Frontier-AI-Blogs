@@ -1,6 +1,6 @@
 # ChatGPT Images 2.0 与 Thinking 模式系统卡
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-21
 

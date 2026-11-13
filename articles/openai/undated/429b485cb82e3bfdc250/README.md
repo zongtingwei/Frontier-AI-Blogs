@@ -1,6 +1,6 @@
 # 弱到强泛化：弱监督能否激发强模型能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

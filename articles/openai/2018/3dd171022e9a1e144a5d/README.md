@@ -1,6 +1,6 @@
 # 多智能体协作中具备环境指代与组合结构的语言涌现
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-07-24
 

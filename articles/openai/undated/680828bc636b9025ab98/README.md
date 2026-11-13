@@ -1,6 +1,6 @@
 # ChatGPT与工资信息查询：WorkerBench 技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

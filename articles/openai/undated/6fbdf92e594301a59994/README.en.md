@@ -1,6 +1,6 @@
 # Addendum to the GPT-5 System Card: Safety Report for the GPT-5-Codex Agentic Coding Model
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-09-15
 

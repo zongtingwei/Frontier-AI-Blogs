@@ -1,6 +1,6 @@
 # CLIP 技术报告：基于自然语言监督学习可迁移的视觉模型
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2021-02-26
 

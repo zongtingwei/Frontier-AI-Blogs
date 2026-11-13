@@ -1,6 +1,6 @@
 # Anthropic Technical Report: Naturally Emergent Misalignment from Reward Hacking in Production RL
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-23
 

@@ -1,6 +1,6 @@
 # Anthropic 报告：通过红队测试语言模型以减少危害
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5ba1b22a1d5040f946860c0ec42d9a6b476094a8a4443ce57b198c80b70d402b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5ba1b22a1d5040f946860c0ec42d9a6b476094a8a4443ce57b198c80b70d402b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-09-01
 

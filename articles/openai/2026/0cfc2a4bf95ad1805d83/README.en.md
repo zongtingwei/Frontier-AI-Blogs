@@ -1,6 +1,6 @@
 # ChatGPT Images 2.5 System Card: Image-Generation Safety Evaluations and Safeguards
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-08
 

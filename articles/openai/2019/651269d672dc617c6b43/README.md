@@ -1,6 +1,6 @@
 # POLO：结合在线规划、离线价值学习与探索的控制框架
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2019-01-28
 

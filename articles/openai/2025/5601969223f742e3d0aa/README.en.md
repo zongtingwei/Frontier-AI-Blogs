@@ -1,6 +1,6 @@
 # OpenAI's February 2025 Report on Disrupting Malicious Model Use: Eight Threat Actor Cases
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-02-01
 

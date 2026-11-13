@@ -1,6 +1,6 @@
 # Variational Lossy Autoencoder: Controlling Latent Representations and Improving Density Estimation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-03-04
 

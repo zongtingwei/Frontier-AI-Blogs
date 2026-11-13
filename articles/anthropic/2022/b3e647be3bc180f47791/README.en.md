@@ -1,6 +1,6 @@
 # Constitutional AI: A Technical Report on Training Harmless Models with AI Feedback
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-12-15
 

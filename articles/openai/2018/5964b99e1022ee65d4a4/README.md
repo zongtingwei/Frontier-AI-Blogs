@@ -1,6 +1,6 @@
 # 通过分阶段训练学习可解释的教学示例
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-02-14
 

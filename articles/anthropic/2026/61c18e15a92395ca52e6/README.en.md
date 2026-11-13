@@ -1,6 +1,6 @@
 # Appendix to Measuring AI Agent Autonomy in Practice: Classification Methods and Human Validation
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-02-19
 

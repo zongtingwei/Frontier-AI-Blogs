@@ -1,6 +1,6 @@
 # Anthropic 2026年2月风险报告：自主破坏、研发自动化与化学生物风险
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

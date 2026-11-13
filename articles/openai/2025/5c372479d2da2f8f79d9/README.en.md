@@ -1,6 +1,6 @@
 # BrowseComp: A Difficult Benchmark for Browsing Agents' Persistent Search Abilities
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8de2e7a024b43ff7fbab29e0bb6dbdc131ad07206e6c186c2122502d69477760.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8de2e7a024b43ff7fbab29e0bb6dbdc131ad07206e6c186c2122502d69477760.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-04-16
 

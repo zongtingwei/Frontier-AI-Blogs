@@ -1,6 +1,6 @@
 # OpenAI’s Technical Report on Undesired Content Detection: A Holistic Approach to Real-World Content Moderation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

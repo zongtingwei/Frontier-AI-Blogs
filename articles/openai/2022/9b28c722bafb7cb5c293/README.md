@@ -1,6 +1,6 @@
 # 奖励模型过度优化的缩放规律与合成实验评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-10-19
 

@@ -1,6 +1,6 @@
 # Claude Mythos Preview System Card: Capability Gains, Cybersecurity Testing, and Alignment Assessment
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-07
 

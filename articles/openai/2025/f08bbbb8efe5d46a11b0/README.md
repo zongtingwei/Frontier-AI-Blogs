@@ -1,6 +1,6 @@
 # 人格特征如何调控语言模型的涌现失对齐
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-06
 

@@ -1,6 +1,6 @@
 # HealthBench Professional：基于医生实际对话任务的医疗大模型评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-30
 

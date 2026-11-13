@@ -1,6 +1,6 @@
 # Teacher–Student Curriculum Learning: Allocating Training Tasks by Learning Progress
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e9b0e7578ff2f534fa51ba700aa52d62a7c5cf49d171d45b80d99bdcda76795c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e9b0e7578ff2f534fa51ba700aa52d62a7c5cf49d171d45b80d99bdcda76795c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-11-29
 

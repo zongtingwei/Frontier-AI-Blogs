@@ -1,6 +1,6 @@
 # How LLMs Change the Economics of Exploit Development and Cybercrime
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-05-16
 

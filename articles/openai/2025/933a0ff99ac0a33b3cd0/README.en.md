@@ -1,6 +1,6 @@
 # Preventing URL-Based Data Exfiltration in Language-Model Agents: A Technical Report on ChatGPT Agent Mitigations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-01-20
 

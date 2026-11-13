@@ -1,6 +1,6 @@
 # OpenAI报告：基于规则奖励（Rule Based Rewards）的语言模型安全训练
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # CoinRun: Quantifying Generalization and Overfitting in Reinforcement Learning (Technical Report)
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2019-07-14
 

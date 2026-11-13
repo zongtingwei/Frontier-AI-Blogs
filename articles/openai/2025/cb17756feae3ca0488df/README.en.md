@@ -1,6 +1,6 @@
 # OpenAI o3 Operator System Card Addendum: Safety Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-05-23
 

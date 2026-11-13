@@ -1,6 +1,6 @@
 # 神经网络强化学习策略的对抗扰动与跨模型迁移评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-02-08
 

@@ -1,6 +1,6 @@
 # OpenAI GPT-2 分阶段发布与社会影响技术报告（2019年8月，774M模型）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

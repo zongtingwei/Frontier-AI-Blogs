@@ -1,6 +1,6 @@
 # LifeSciBench: Evaluating Language Models on Realistic, Expert-Level Life Sciences Tasks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

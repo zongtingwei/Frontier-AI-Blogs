@@ -1,6 +1,6 @@
 # Diffuse AI Control on Fuzzy Tasks: An Adversarial Evaluation of Diffuse AI Threats
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-11-04
 

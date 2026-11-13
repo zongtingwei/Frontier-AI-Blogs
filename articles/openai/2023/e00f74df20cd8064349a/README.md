@@ -1,6 +1,6 @@
 # GPT-4 技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-03-14
 

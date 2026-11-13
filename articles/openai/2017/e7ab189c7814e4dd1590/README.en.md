@@ -1,6 +1,6 @@
 # Temporal Segment Models: Learning Trajectory Distributions for Prediction and Control
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-07-13
 

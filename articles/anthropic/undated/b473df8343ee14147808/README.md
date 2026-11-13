@@ -1,6 +1,6 @@
 # Claude Opus 5.5 System Card：能力评测与风险定级报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：September 2026
 

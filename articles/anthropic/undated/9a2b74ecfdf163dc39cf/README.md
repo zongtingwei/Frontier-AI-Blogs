@@ -1,6 +1,6 @@
 # Claude 3.5 Sonnet 系统卡补充报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：June 2024
 

@@ -1,6 +1,6 @@
 # Scaling Laws for Reward Model Overoptimization: A Synthetic Experimental Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c793c551a1b027402f758cce0fbf6b400cf66d0df57d2875d275e73cfd58bfc9.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-10-19
 

@@ -1,6 +1,6 @@
 # Inoculation Prompting: A Technical Report on Improving Test-Time Alignment by Requesting Misbehavior During Training
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-27
 

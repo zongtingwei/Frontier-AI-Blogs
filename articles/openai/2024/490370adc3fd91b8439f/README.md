@@ -1,6 +1,6 @@
 # First-Person Fairness in Chatbots：基于用户姓名的聊天机器人公平性评测报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/80c31a2609f54a686c406be5f449f7ad35d6239efc8544bf7e0c67ca2de3d059.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/80c31a2609f54a686c406be5f449f7ad35d6239efc8544bf7e0c67ca2de3d059.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-10-15
 

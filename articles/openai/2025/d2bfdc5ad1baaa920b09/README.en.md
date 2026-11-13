@@ -1,6 +1,6 @@
 # OpenAI's Disrupting Malicious Uses of AI: June 2025 Case Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-06-01
 

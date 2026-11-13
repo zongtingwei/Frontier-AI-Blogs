@@ -1,6 +1,6 @@
 # FIM: Efficiently Training Language Models to Fill in the Middle
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/cd6ab0f06dd444040bcb5089c498214d94edc4159d55f284bcefbbe6c8d2c5db.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-07-28
 

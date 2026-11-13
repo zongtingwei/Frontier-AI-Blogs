@@ -1,6 +1,6 @@
 # Möbius Bridge: Improving Single-Key Recovery Attacks on 7-Round AES Through S-box Algebraic Structure
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

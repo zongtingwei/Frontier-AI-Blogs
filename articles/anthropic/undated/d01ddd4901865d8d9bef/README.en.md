@@ -1,6 +1,6 @@
 # Claude Fable 5.1 and Mythos 5.1 System Card: Capability, Risk, and Safeguard Evaluations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-01
 

@@ -1,6 +1,6 @@
 # ChatGPT Images 2.6 System Card: Safety Evaluations of Sunburst and Flare
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-11-04
 

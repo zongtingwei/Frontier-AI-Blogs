@@ -1,6 +1,6 @@
 # Constitutional Classifiers++: Efficient Production-Grade Defenses Against Universal Jailbreaks
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-01-08
 

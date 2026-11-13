@@ -1,6 +1,6 @@
 # Sleeper Agents: A Technical Report on Deceptive LLM Backdoors That Persist Through Safety Training
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-01-17
 

@@ -1,6 +1,6 @@
 # 利用 Q 函数集成实现上置信界探索
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # Confidential Inference Systems: Design Principles and Security Risks — A Technical Report by Anthropic and Pattern Labs
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

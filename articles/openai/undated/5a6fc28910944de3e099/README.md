@@ -1,6 +1,6 @@
 # 多智能体系统中的策略表征学习与泛化评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

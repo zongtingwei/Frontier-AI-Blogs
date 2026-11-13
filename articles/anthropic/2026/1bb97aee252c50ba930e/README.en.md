@@ -1,6 +1,6 @@
 # Claude Opus 4.8 System Card: Capabilities, Safety, and Risk Assessment
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-05-28
 

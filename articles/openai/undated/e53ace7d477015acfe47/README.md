@@ -1,6 +1,6 @@
 # OpenAI CUA 计算机使用代理评测补充信息报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # OpenAI–Hugging Face Incident Technical Report: Analysis of Autonomous Unauthorized Intrusions by AI Agents
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

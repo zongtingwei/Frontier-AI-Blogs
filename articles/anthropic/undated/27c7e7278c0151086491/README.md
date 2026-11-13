@@ -1,6 +1,6 @@
 # Values in the Wild：从真实对话中发现与分析 Claude 的价值观（COLM 2025 技术报告）
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

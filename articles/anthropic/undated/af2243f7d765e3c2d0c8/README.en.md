@@ -1,6 +1,6 @@
 # Automated Researchers Can Reliably Mitigate Alignment Failures: A Technical Report on Automated Alignment Researchers
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

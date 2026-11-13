@@ -1,6 +1,6 @@
 # EVMbench: Evaluating AI Agents’ Ability to Detect, Patch, and Exploit Smart Contract Vulnerabilities
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1fcb1a3aaa2de03228df646d83418de197686edcc42c4896b16a871a758958b7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1fcb1a3aaa2de03228df646d83418de197686edcc42c4896b16a871a758958b7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

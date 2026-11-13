@@ -1,6 +1,6 @@
 # Anthropic Report: Measuring the Persuasiveness of Language Models
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

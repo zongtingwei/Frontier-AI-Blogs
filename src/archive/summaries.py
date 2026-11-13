@@ -340,7 +340,7 @@ def report():
             if r.get('kind') == 'model_report':
                 reader_path.write_text(heading + '\n\n' +
                     f'[{PUBLISHER_LABELS[r["publisher"]]} 报告目录]({index}/reports.md) · '
-                    f'[原始 {r["format"].upper()}]({r["file_path"]}) · [提取正文](original.md)' +
+                    f'[原始 {r["format"].upper()}]({r["file_path"]}?raw=1) · [提取正文](original.md)' +
                     (' · [English summary](README.en.md)' if english_current(r, ROOT) else '') + '\n\n' +
                     f'报告日期：{r.get("published_at") or r.get("publication_label") or "未标注"}\n\n' + body.strip() + '\n')
                 continue

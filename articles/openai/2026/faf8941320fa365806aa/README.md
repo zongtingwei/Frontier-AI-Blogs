@@ -1,6 +1,6 @@
 # GPT-5.3-Codex System Card：网络安全首次按High能力评估的编码模型安全报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-02-05
 

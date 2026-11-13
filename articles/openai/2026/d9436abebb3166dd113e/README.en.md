@@ -1,6 +1,6 @@
 # GPT-5.5 Instant System Card: Safety Evaluations and High-Capability Preparedness Classification
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-05-05
 

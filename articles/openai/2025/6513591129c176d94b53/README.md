@@ -1,6 +1,6 @@
 # GPT-5 System Card：OpenAI 关于 GPT-5 模型系列的安全与能力评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-08-13
 

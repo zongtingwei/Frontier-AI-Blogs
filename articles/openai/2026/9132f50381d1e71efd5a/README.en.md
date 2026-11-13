@@ -1,6 +1,6 @@
 # GPT-5.4 Thinking System Card: Safety Evaluations and Preparedness Assessment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-03-05
 

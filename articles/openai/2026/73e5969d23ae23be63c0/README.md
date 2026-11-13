@@ -1,6 +1,6 @@
 # GPT-6 Luna（10月29日更新）系统卡附录：更新版模型安全评测与 Preparedness 评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-10-29
 

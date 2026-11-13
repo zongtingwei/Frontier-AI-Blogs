@@ -1,6 +1,6 @@
 # LAMA2相关先天性肌营养不良双特异性桥接抗体临床前表征报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-10-26
 

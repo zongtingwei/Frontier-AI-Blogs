@@ -1,6 +1,6 @@
 # gpt-oss-120b and gpt-oss-20b: Technical Report on Open-Weight Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-08-05
 

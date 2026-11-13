@@ -1,6 +1,6 @@
 # GeneBench-Pro report: Multi-parent QTL mapping through founder reconstruction
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

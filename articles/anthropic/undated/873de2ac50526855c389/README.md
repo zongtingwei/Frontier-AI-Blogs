@@ -1,6 +1,6 @@
 # 2025年8月威胁情报报告：AI辅助网络攻击与欺诈案例
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

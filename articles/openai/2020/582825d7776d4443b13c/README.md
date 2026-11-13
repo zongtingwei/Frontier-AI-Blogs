@@ -1,6 +1,6 @@
 # Jukebox：基于多尺度离散编码的音乐与歌声生成报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2020-04-30
 

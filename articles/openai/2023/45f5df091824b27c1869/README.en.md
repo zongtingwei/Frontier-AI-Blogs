@@ -1,6 +1,6 @@
 # OpenAI Preparedness Framework (Beta): A Technical Report on Tracking and Governing Catastrophic Risks from Frontier Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-12-18
 

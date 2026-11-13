@@ -1,6 +1,6 @@
 # 语言模型红队测试报告：安全干预、规模效应与评估局限
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/4396213de970d6fcdf9f6659056ad0d8cde5ee88cc522713ae9918105496b794.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/4396213de970d6fcdf9f6659056ad0d8cde5ee88cc522713ae9918105496b794.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-11-22
 

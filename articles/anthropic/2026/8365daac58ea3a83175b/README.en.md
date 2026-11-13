@@ -1,6 +1,6 @@
 # Claude Mythos Preview System Card: Capabilities, Safety Assessment, and Restricted Deployment
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-07
 

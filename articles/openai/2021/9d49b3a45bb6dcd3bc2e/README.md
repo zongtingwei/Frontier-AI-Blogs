@@ -1,6 +1,6 @@
 # 半监督文本分类中的对抗训练与虚拟对抗训练
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2021-11-16
 

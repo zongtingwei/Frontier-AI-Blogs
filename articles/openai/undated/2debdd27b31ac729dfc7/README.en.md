@@ -1,6 +1,6 @@
 # GPT-Red: Automated Red Teaming and Stronger Prompt-Injection Defenses Through Large-Scale Self-Play
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

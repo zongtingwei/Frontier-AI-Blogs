@@ -1,6 +1,6 @@
 # DALL-E 技术报告：基于自回归 Transformer 的零样本文本到图像生成
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/794e3bd5c486ef87bf527d95c97170fe096a58defe372224c9797590ea436795.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/794e3bd5c486ef87bf527d95c97170fe096a58defe372224c9797590ea436795.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2021-02-26
 

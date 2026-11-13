@@ -1,6 +1,6 @@
 # Claude Sonnet 5 System Card: Anthropic’s Model Safety and Capability Evaluation Report
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  June 2026
 

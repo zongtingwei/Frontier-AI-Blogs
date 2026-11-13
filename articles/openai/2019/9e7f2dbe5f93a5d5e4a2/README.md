@@ -1,6 +1,6 @@
 # CoinRun：量化强化学习中的泛化与过拟合（技术报告）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2019-07-14
 

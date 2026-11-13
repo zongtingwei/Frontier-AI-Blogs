@@ -1,6 +1,6 @@
 # CryptanalysisBench: A report on evaluating large language models’ cryptanalysis capabilities
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-07-29
 

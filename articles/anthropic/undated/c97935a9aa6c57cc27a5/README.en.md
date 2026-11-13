@@ -1,6 +1,6 @@
 # Appendix on Anthropic Insights Research Partnerships: Procedures, Privacy Audits, and the Threat Model
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

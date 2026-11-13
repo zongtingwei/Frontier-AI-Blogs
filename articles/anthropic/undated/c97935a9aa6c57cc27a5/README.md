@@ -1,6 +1,6 @@
 # Anthropic Insights 外部研究合作附录：流程、隐私审计与威胁模型
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

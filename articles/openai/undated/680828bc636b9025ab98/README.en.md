@@ -1,6 +1,6 @@
 # ChatGPT and Wage Information Searches: The WorkerBench Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

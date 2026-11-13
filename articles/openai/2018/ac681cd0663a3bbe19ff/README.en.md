@@ -1,6 +1,6 @@
 # A Large-Scale Study of Curiosity-Driven Learning: Feature Choice, Transfer, and Limits from Randomness
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-08-13
 

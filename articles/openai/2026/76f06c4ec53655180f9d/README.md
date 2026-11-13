@@ -1,6 +1,6 @@
 # GeneBench：基因组学多阶段推断智能体基准报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-23
 

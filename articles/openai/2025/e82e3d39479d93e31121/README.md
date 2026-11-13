@@ -1,6 +1,6 @@
 # GPT-5系统卡增补报告：敏感对话安全评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-27
 

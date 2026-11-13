@@ -1,6 +1,6 @@
 # Technical Report: Using a GPT-5-Driven Autonomous Lab to Optimize the Cost and Titer of Cell-Free Protein Synthesis
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

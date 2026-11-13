@@ -1,6 +1,6 @@
 # SHADE-Arena：评测 LLM 智能体的破坏能力与监控能力的技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

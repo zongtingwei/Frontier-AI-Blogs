@@ -1,6 +1,6 @@
 # OpenAI 报告：稀疏自编码器的缩放与评测（TopK 方法及 GPT-4 上的 1600 万 latent 训练）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

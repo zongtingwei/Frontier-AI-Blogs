@@ -1,6 +1,6 @@
 # Monitoring Reasoning Models' Chains of Thought and the Risk of Optimization-Induced Intent Concealment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-03-14
 

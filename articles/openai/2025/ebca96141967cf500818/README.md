@@ -1,6 +1,6 @@
 # GPT-5早期科学加速实验技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-20
 

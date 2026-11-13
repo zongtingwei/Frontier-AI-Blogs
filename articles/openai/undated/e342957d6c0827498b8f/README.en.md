@@ -1,6 +1,6 @@
 # iGPT: Learning Image Representations through Generative Pretraining from Pixels
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

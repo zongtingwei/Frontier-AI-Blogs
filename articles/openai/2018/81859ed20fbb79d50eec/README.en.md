@@ -1,6 +1,6 @@
 # Hindsight Experience Replay: Learning Sparse-Reward Tasks by Relabeling Goals
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-02-23
 

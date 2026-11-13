@@ -1,6 +1,6 @@
 # Forecasting Rare Language Model Behaviors：用elicitation probability scaling law预测大规模部署下的罕见风险
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-02-24
 

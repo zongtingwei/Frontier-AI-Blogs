@@ -1,6 +1,6 @@
 # Disrupting Malicious Model Use: A February 2026 Investigation of Scams and Covert Influence Operations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

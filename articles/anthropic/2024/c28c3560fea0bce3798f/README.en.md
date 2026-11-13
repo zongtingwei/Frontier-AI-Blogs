@@ -1,6 +1,6 @@
 # Clio: A Technical Report on Privacy-Preserving Analysis of Real-World AI Use
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9fc58931e8f1f5fc3bec070a5662bca7d136a0953fb53d602c7c9c4ec24cd2a7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9fc58931e8f1f5fc3bec070a5662bca7d136a0953fb53d602c7c9c4ec24cd2a7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-12-18
 

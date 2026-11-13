@@ -1,6 +1,6 @@
 # Claude Opus 4.6 系统报告：能力、安全对齐与 ASL-3 部署评估
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-02-01
 

@@ -1,6 +1,6 @@
 # Claude 3.7 Sonnet System Card: Safety Evaluations and the ASL-2 Decision for a Hybrid Reasoning Model
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  February 2025
 

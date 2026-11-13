@@ -1,6 +1,6 @@
 # CHIVE: Evaluating Explanations of LLM Behavior with Counterfactual Experiments—Technical Report
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-08-17
 

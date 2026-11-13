@@ -1,6 +1,6 @@
 # Learning to Explore through Meta-Reinforcement Learning: Sampling Distributions and Post-Adaptation Returns
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6a66c1fbe96a296a84de272971cf35089686210dd1ce283f75a16a77c7f8d2e1.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6a66c1fbe96a296a84de272971cf35089686210dd1ce283f75a16a77c7f8d2e1.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

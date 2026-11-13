@@ -1,6 +1,6 @@
 # Neural GPU：模型扩展、课程学习与算法泛化的局限
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2016-11-04
 

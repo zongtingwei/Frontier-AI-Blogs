@@ -1,6 +1,6 @@
 # Claude Mythos Preview 对齐风险评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-07
 

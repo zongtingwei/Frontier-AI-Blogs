@@ -1,6 +1,6 @@
 # textGrain 技术报告：以熵预算校准语言模型文本水印
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/206e7345bb7d73fe98cf1d560df4cdd8f41b4e9125e98cda22d057c34e7bced8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/206e7345bb7d73fe98cf1d560df4cdd8f41b4e9125e98cda22d057c34e7bced8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-10-05
 

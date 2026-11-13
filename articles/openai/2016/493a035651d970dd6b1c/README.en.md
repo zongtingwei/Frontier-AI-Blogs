@@ -1,6 +1,6 @@
 # Five Concrete Research Problems in AI Safety
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2016-07-25
 

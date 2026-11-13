@@ -1,6 +1,6 @@
 # AI Consult：内罗毕初级诊疗中基于 LLM 的临床决策支持真实世界研究报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

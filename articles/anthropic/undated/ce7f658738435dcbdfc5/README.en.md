@@ -1,6 +1,6 @@
 # Claude Haiku 4.5 System Card: Safety Evaluation of a Small Hybrid Reasoning Model
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  October 2025
 

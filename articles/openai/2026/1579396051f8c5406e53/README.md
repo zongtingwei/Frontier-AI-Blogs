@@ -1,6 +1,6 @@
 # GeneBench-Pro 报告：通过创始亲本重建进行多亲本 QTL 定位
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

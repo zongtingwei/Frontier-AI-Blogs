@@ -1,6 +1,6 @@
 # GamePad：面向 Coq 定理证明的机器学习环境
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-12-21
 

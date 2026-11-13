@@ -1,6 +1,6 @@
 # Claude Opus 4.1 System Card Appendix: Safety Evaluations and RSP Compliance
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  August 2025
 

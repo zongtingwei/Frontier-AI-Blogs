@@ -1,6 +1,6 @@
 # MentalHealthBench: An Expert-Informed Benchmark for Realistic Mental Health Conversations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f4ce5da8db2c7c3ec3512363f57b82a07367b30eb1b5ff20f0349f09bfcabd75.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f4ce5da8db2c7c3ec3512363f57b82a07367b30eb1b5ff20f0349f09bfcabd75.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

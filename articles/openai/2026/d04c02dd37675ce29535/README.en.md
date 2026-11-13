@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: Parent-Specific Recent Admixture Timing from Local Ancestry Tracts
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

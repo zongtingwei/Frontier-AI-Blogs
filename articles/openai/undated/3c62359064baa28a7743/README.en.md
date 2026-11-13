@@ -1,6 +1,6 @@
 # The GPT-2 Report: Unsupervised Multitask Learning Through Language Modeling
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

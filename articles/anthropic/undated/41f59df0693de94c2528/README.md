@@ -1,6 +1,6 @@
 # Claude Opus 4.5 系统卡：能力评测、安全评估与 RSP 判定技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-24
 

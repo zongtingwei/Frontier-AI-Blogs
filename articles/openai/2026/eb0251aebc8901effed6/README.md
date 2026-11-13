@@ -1,6 +1,6 @@
 # GPT-5.5 System Card：安全评测、Preparedness 能力评估与防护措施报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-23
 

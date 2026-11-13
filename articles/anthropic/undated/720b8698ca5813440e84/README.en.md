@@ -1,6 +1,6 @@
 # Appendix to “Claude’s Values Across Models and Languages”: Methods and Prompts
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/19f46911fcdef2d41d27bc8706c3656aaf3b6c89997df028d170c05ff6e1e050.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/19f46911fcdef2d41d27bc8706c3656aaf3b6c89997df028d170c05ff6e1e050.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

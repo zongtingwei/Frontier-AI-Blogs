@@ -1,6 +1,6 @@
 # Evolution Strategies 作为强化学习的可扩展替代方案技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # OpenAI Five Model Architecture: Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-06-06
 

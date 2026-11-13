@@ -1,6 +1,6 @@
 # ChatGPT Agent 系统卡：智能体能力与安全评测报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-07-17
 

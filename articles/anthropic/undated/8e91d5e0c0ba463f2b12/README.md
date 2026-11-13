@@ -1,6 +1,6 @@
 # Claude Sonnet 4.6 系统卡：能力评测、对齐评估与 ASL-3 发布决定
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/672339ab327e8798578b3559e8489561db5ad25e81b427de4e306393108e90b6.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/672339ab327e8798578b3559e8489561db5ad25e81b427de4e306393108e90b6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：February 2026
 

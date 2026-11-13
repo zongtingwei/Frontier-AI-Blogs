@@ -1,6 +1,6 @@
 # GPT-4 Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-03-14
 

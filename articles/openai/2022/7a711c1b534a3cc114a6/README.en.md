@@ -1,6 +1,6 @@
 # TruthfulQA: Evaluating Language Models' Imitation of Human Misconceptions
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-05-08
 

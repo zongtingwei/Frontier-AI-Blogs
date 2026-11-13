@@ -1,6 +1,6 @@
 # Agentic Property-Based Testing: Finding Bugs Across the Python Ecosystem
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-10
 

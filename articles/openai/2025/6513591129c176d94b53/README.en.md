@@ -1,6 +1,6 @@
 # GPT-5 System Card: OpenAI's Safety and Capability Assessment of the GPT-5 Model Family
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-08-13
 

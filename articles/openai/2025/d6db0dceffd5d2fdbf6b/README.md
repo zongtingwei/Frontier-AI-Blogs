@@ -1,6 +1,6 @@
 # GDPval：评估 AI 完成真实经济价值任务的能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-05
 

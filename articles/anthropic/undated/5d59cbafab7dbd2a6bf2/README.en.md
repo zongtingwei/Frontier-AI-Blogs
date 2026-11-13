@@ -1,6 +1,6 @@
 # Technical Report: HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

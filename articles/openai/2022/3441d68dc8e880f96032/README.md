@@ -1,6 +1,6 @@
 # Video PreTraining (VPT)：通过观看无标注网络视频学习行动
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-06-23
 

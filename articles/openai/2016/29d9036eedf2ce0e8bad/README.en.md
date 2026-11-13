@@ -1,6 +1,6 @@
 # RL²: Training a Fast Adaptation Algorithm through Slow Reinforcement Learning
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2016-11-10
 

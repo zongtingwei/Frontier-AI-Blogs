@@ -1,6 +1,6 @@
 # Accelerating Open-Source Biomolecular Models with Claude: Exact, Fast, and Big Inference Optimizations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-17
 

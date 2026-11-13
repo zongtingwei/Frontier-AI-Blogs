@@ -1,6 +1,6 @@
 # Detecting and countering misuse of AI（2026年9月威胁情报报告）
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-09-10
 

@@ -1,6 +1,6 @@
 # Addendum to the GPT-4o System Card: Safety Evaluation of Native Image Generation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-03-25
 

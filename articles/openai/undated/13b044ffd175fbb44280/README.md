@@ -1,6 +1,6 @@
 # OpenAI技术报告：用自动生成奖励与多步强化学习实现多样化高效自动化红队测试
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

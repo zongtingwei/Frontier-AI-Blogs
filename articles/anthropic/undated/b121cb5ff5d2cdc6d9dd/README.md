@@ -1,6 +1,6 @@
 # TASTE：评测AI模型判断AI安全研究提案能力的技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

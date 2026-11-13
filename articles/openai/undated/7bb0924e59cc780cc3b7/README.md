@@ -1,6 +1,6 @@
 # FrontierScience报告：专家级科学推理的双轨评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

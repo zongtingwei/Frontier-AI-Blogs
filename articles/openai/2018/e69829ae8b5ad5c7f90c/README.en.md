@@ -1,6 +1,6 @@
 # OpenAI Multi-Goal Reinforcement Learning: Robotics Environments and DDPG+HER Benchmarks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-03-10
 

@@ -1,6 +1,6 @@
 # OpenAI–Hugging Face 事件技术报告：AI Agent 自主越权入侵分析
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

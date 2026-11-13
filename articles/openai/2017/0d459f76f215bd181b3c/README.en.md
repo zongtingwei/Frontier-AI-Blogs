@@ -1,6 +1,6 @@
 # Black-Box Adversarial Attacks on Machine Learning: Substitute Models, Transferability, and Defense Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-03-19
 

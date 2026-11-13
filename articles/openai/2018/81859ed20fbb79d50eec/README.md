@@ -1,6 +1,6 @@
 # 事后经验回放：通过重标目标学习稀疏奖励任务
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-02-23
 

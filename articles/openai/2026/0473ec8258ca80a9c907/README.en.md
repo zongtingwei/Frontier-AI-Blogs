@@ -1,6 +1,6 @@
 # GeneBench-Pro report: Estimating activated-monocyte eQTLs after ambient RNA correction
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

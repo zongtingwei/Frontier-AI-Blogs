@@ -1,6 +1,6 @@
 # Learning Robotic Grasping through Domain Randomization and Autoregressive Generative Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6ab53c7a2526aacf8ade23ed2a1992dcecbfacdf516a601315919f2d606c3ca3.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-04-03
 

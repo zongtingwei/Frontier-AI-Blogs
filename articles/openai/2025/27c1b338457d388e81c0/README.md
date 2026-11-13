@@ -1,6 +1,6 @@
 # MLE-bench：机器学习智能体端到端工程能力评测报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-02-26
 

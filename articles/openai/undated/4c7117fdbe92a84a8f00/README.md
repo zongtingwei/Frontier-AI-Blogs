@@ -1,6 +1,6 @@
 # HealthBench 技术报告：面向医疗健康的大语言模型开放式评测基准
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

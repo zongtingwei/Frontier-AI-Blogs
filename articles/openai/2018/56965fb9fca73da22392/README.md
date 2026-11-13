@@ -1,6 +1,6 @@
 # Gotta Learn Fast：基于Sonic游戏的强化学习泛化基准技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-04-23
 

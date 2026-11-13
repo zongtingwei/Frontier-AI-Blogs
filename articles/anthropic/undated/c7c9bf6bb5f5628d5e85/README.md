@@ -1,6 +1,6 @@
 # Anthropic报告：测量语言模型的说服力
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

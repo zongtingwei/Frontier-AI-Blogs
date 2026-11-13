@@ -1,6 +1,6 @@
 # Report: Disrupting an AI-Orchestrated Cyber Espionage Campaign
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-17
 

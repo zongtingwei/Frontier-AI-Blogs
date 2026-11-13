@@ -1,6 +1,6 @@
 # Optimizing AI Agent Attacks With Synthetic Data for Control Evaluations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-04
 

@@ -1,6 +1,6 @@
 # 通过元强化学习学习探索：采样分布与适应后回报
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6a66c1fbe96a296a84de272971cf35089686210dd1ce283f75a16a77c7f8d2e1.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6a66c1fbe96a296a84de272971cf35089686210dd1ce283f75a16a77c7f8d2e1.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # Comparing Specific and General Principles for Constitutional AI
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-10-20
 

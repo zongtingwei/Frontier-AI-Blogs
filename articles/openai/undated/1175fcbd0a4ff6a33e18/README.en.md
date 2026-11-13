@@ -1,6 +1,6 @@
 # OpenAI Report: Scaling and Evaluating Sparse Autoencoders with TopK and 16 Million Latents on GPT-4
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

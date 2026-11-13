@@ -1,6 +1,6 @@
 # BrowseComp：面向浏览智能体的高难度信息检索基准
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

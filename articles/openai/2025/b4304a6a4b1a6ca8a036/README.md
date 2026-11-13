@@ -1,6 +1,6 @@
 # OpenAI o3 与 o4-mini 系统卡增补：Codex 编程代理安全评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/066d1d99a6c812207754fb2d7c6904509d252275994d30dc054931d04fbfa695.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/066d1d99a6c812207754fb2d7c6904509d252275994d30dc054931d04fbfa695.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-05-16
 

@@ -1,6 +1,6 @@
 # DALL-E Technical Report: Zero-Shot Text-to-Image Generation with an Autoregressive Transformer
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/794e3bd5c486ef87bf527d95c97170fe096a58defe372224c9797590ea436795.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/794e3bd5c486ef87bf527d95c97170fe096a58defe372224c9797590ea436795.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2021-02-26
 

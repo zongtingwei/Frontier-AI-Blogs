@@ -1,6 +1,6 @@
 # PATE: Protecting Training-Data Privacy through Teacher Ensembles and Semi-Supervised Knowledge Transfer
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-03-03
 

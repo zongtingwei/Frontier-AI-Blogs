@@ -1,6 +1,6 @@
 # Claude Fable 5.2 与 Claude Mythos 5.2 系统卡：能力、安全与对齐评测报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：November 2026
 

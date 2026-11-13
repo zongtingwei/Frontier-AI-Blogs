@@ -1,6 +1,6 @@
 # August 2025 Threat Intelligence Report: AI-Assisted Cyberattacks and Fraud
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

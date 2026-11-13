@@ -1,6 +1,6 @@
 # GeneBench-Pro 案例报告：古DNA误差下的 Wright–Fisher 选择系数估计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

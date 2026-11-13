@@ -1,6 +1,6 @@
 # Believe It or Not: Evaluating the Depth of LLM Belief in Implanted Facts
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-20
 

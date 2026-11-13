@@ -1,6 +1,6 @@
 # 用强化学习训练对齐审计员（技术报告）
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-08-26
 

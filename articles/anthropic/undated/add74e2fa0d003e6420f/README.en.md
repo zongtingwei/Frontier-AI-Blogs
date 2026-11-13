@@ -1,6 +1,6 @@
 # Claude Sonnet 5.5 System Card: Anthropic's Predeployment Safety and Capability Evaluation Report
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  September 2026
 

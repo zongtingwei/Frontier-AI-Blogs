@@ -1,6 +1,6 @@
 # GPT-6.1 Sol System Card Addendum: Safety Capabilities, Monitoring, and Safeguard Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1ae4ad6f0e2425a0f85623d3ccfc2a747c13611432a504ef0a7b5f4228789884.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1ae4ad6f0e2425a0f85623d3ccfc2a747c13611432a504ef0a7b5f4228789884.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-29
 

@@ -1,6 +1,6 @@
 # InstructGPT: Training Language Models to Follow Instructions with Human Feedback
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-03-04
 

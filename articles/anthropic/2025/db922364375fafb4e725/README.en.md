@@ -1,6 +1,6 @@
 # Subliminal Learning: Language Models Transmit Behavioral Traits Through Hidden Signals in Data
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-07-20
 

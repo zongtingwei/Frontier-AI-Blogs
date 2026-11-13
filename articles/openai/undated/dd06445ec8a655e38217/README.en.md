@@ -1,6 +1,6 @@
 # Implicit Generation and Modeling with Energy-Based Models: MCMC-Based Training of High-Dimensional EBMs (NeurIPS 2019 Technical Report)
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2020-06-30
 

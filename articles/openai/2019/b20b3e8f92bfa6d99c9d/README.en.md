@@ -1,6 +1,6 @@
 # Sparse Transformer: Generating Long Sequences with Sparse Attention
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2019-04-23
 

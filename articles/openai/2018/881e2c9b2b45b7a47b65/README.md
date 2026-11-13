@@ -1,6 +1,6 @@
 # 通过L0正则化在训练中学习稀疏神经网络
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-06-22
 

@@ -1,6 +1,6 @@
 # 大语言模型如何改变漏洞利用与网络攻击获利的经济条件
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-05-16
 

@@ -1,6 +1,6 @@
 # iGPT：从像素生成预训练中学习图像表征
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

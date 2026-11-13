@@ -1,6 +1,6 @@
 # Evaluating Chain-of-Thought Faithfulness Through Interventions
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # Agentic Misalignment Appendix: Technical Details and Extended Results on LLMs as Potential Insider Threats
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2bb49882a748bf1a3def39d19159b3792adae589aeb393e880a7680c8f92c75d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2bb49882a748bf1a3def39d19159b3792adae589aeb393e880a7680c8f92c75d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

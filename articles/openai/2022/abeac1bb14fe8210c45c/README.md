@@ -1,6 +1,6 @@
 # Point·E：从复杂文本提示快速生成三维彩色点云
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-12-16
 

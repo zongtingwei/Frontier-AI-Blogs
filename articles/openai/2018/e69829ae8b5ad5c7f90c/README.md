@@ -1,6 +1,6 @@
 # OpenAI 多目标强化学习技术报告：机器人环境套件与 DDPG+HER 基准
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9a57fe95cd695f357ae0b298042fc2d5c7f7af1b916af046e3af5f681e0947fc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-03-10
 

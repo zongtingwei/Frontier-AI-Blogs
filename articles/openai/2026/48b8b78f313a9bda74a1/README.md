@@ -1,6 +1,6 @@
 # GPT-6 Sol与GPT-6 Luna系统卡：2026年10月安全与能力更新
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-10-07
 

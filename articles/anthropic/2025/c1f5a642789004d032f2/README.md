@@ -1,6 +1,6 @@
 # SHADE-Arena：评估大语言模型智能体的隐蔽破坏与监控能力
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-07-08
 

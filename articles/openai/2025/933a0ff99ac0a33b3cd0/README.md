@@ -1,6 +1,6 @@
 # 防止语言模型代理基于URL的数据外泄：ChatGPT Agents缓解机制技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-01-20
 

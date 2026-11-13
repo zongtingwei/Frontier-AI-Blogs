@@ -1,6 +1,6 @@
 # Claude Opus 5 系统卡：Anthropic 官方能力与安全评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：July 2026
 

@@ -1,6 +1,6 @@
 # OpenAI CUA Evaluation: Supplementary Information on Computer-Using Agents
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

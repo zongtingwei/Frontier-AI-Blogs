@@ -1,6 +1,6 @@
 # BrowseComp：评估浏览智能体持续搜索能力的高难度基准
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8de2e7a024b43ff7fbab29e0bb6dbdc131ad07206e6c186c2122502d69477760.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8de2e7a024b43ff7fbab29e0bb6dbdc131ad07206e6c186c2122502d69477760.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-04-16
 

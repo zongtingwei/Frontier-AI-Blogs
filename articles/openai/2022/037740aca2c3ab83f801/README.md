@@ -1,6 +1,6 @@
 # unCLIP：基于 CLIP 潜表示的层级式文本条件图像生成技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-04-13
 

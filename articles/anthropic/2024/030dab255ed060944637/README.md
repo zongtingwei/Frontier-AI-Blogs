@@ -1,6 +1,6 @@
 # 激活工程：用ActAdd引导语言模型的主题与情感
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-10-10
 

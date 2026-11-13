@@ -1,6 +1,6 @@
 # OpenAI Technical Report on GPT-2's Staged Release and Social Impacts: August 2019, 774M Model
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

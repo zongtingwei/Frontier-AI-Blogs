@@ -1,6 +1,6 @@
 # PaperBench: Evaluating AI Agents' Ability to Replicate Machine Learning Research from Scratch
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-04-07
 

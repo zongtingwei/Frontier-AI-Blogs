@@ -1,6 +1,6 @@
 # Claude 3 模型家族技术报告与模型卡
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

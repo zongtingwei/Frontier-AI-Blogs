@@ -1,6 +1,6 @@
 # Training Verifiers to Improve Math Word Problem Solving
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2021-11-18
 

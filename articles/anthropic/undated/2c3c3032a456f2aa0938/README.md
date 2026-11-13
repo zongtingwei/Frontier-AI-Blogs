@@ -1,6 +1,6 @@
 # 问题分解提升模型生成推理忠实度的技术研究
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

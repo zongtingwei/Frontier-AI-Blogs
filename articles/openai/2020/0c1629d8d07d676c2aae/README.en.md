@@ -1,6 +1,6 @@
 # GPT-3 Technical Report: Language Models as Few-Shot Learners
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2020-07-22
 

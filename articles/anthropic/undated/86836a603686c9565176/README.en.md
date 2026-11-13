@@ -1,6 +1,6 @@
 # Claude Sonnet 4.5 System Card: Anthropic's Safety and Capability Assessment of a Hybrid Reasoning Model
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-09-29
 

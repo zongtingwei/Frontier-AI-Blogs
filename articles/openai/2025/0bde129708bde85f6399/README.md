@@ -1,6 +1,6 @@
 # OpenAI 2025年10月威胁情报报告：AI恶意使用的中断与案例研究
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e119c3e9ebbbc321838a1fc5720305ed40853dccbfef5b8b26cf7f31777dc535.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e119c3e9ebbbc321838a1fc5720305ed40853dccbfef5b8b26cf7f31777dc535.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-01
 

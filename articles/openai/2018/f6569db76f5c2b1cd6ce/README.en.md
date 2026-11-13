@@ -1,6 +1,6 @@
 # OT-GAN: Improving Image Generation with Optimal Transport and Minibatch Energy Distance
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ee744062ef5c2b4c9d06e68760f29761bf2017d72516227132cfaa7ebe6e9a0b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-03-15
 

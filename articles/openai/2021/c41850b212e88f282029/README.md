@@ -1,6 +1,6 @@
 # Codex 技术报告：代码训练、功能正确性评测与安全限制
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2021-07-14
 

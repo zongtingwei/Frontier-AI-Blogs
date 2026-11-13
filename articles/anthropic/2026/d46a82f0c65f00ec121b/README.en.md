@@ -1,6 +1,6 @@
 # Who’s in Charge? Disempowerment Patterns in Real-World LLM Usage
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-01-27
 

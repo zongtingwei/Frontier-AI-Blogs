@@ -1,6 +1,6 @@
 # 内省适配器：训练大语言模型报告已学得的行为
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-28
 

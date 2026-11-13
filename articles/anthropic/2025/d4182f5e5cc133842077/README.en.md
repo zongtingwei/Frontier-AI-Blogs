@@ -1,6 +1,6 @@
 # Technical Report: LLM Poisoning Attacks Require a Near-Constant Number of Samples
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8b8c5e05deedff10c93be7d49555d9c41028e18bc902dad428da759ad3358f5a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-08
 

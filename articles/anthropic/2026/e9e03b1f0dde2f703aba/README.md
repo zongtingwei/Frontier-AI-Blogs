@@ -1,6 +1,6 @@
 # Claude Sonnet 5 系统卡：能力、安全与对齐评测报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/0ce49aa473c3037455b45579980fd0b55708c1066df3f5f99f92bb3169d9b9b7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/0ce49aa473c3037455b45579980fd0b55708c1066df3f5f99f92bb3169d9b9b7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-30
 

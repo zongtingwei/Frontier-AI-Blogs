@@ -1,6 +1,6 @@
 # GPT-5.6 System Card: Capability Evaluations, Safety Risks, and Safeguards
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/aa8073bcfa15449167c64aab7c520c2d0c71e33220f64dff62baa0f2118e7e8b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/aa8073bcfa15449167c64aab7c520c2d0c71e33220f64dff62baa0f2118e7e8b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-07-09
 

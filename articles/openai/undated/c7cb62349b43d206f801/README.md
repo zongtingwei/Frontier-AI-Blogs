@@ -1,6 +1,6 @@
 # 智能体时代科学研究中的 AI 编程智能体：八项科学计算案例探索报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

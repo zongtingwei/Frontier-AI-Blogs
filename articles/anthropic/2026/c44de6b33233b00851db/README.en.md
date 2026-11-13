@@ -1,6 +1,6 @@
 # Claude Opus 4.6 System Card: Capabilities, Safety Alignment, and ASL-3 Deployment Assessment
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-02-01
 

@@ -1,6 +1,6 @@
 # Transferring Simulated Vision Models to Real Robots through Domain Randomization
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-03-20
 

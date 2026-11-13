@@ -1,6 +1,6 @@
 # One-Shot Imitation Learning: Generalizing to New Tasks Through Attention
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-12-04
 

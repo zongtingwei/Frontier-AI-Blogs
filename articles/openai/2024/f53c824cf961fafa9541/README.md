@@ -1,6 +1,6 @@
 # OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-09-12
 

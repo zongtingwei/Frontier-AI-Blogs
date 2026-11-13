@@ -1,6 +1,6 @@
 # 好奇心驱动学习的大规模评估：特征选择、迁移与随机性限制
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-08-13
 

@@ -1,6 +1,6 @@
 # Red-Teaming Auto Mode：对抗恶意编码代理的拦截分类器安全评测报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-09-27
 

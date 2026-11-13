@@ -1,6 +1,6 @@
 # Learning Text and Code Embeddings Through Contrastive Pre-Training
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-01-24
 

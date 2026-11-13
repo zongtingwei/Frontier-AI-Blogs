@@ -1,6 +1,6 @@
 # 用能量模型进行隐式生成与建模：基于MCMC的高维EBM训练（NeurIPS 2019技术报告）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2020-06-30
 

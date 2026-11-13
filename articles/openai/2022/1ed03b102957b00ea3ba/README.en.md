@@ -1,6 +1,6 @@
 # Training GPT-3 to Express Calibrated Uncertainty in Natural Language
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-06-13
 

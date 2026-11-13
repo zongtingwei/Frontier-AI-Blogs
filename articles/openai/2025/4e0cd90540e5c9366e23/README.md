@@ -1,6 +1,6 @@
 # OpenAI o3-mini System Card：推理模型安全评估与 Preparedness 风险分级报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-01-31
 

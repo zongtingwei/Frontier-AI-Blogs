@@ -1,6 +1,6 @@
 # 基于智能体的属性测试：在 Python 生态中发现缺陷
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/326c4fb8d9b5592e20d25efa6124122af9b29e6932b01549aedf2a22a6a32026.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-10
 

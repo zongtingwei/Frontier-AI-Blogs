@@ -1,6 +1,6 @@
 # DALL·E 3 System Report: Image Generation Risk Assessment and Layered Mitigations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d2bf58b8ab4531778a48a3b77d65f654a87ce60beaf08eaa5ea222012f6751d6.large.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d2bf58b8ab4531778a48a3b77d65f654a87ce60beaf08eaa5ea222012f6751d6.large.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-10-03
 

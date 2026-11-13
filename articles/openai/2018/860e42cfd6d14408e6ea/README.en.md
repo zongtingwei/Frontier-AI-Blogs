@@ -1,6 +1,6 @@
 # AI Safety via Debate: A Theoretical Framework and Preliminary MNIST Experiments
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-10-22
 

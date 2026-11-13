@@ -1,6 +1,6 @@
 # OpenAI GPT-4.5 System Card：模型训练与安全评测技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-02-27
 

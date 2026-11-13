@@ -1,6 +1,6 @@
 # OpenAI外部红队测试方法白皮书：设计流程与实践经验
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

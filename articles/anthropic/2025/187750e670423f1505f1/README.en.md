@@ -1,6 +1,6 @@
 # Auditing Language Models for Hidden Objectives: Training a Model with a Hidden Objective and Testing Alignment Audits
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-03-28
 

@@ -1,6 +1,6 @@
 # Weak-to-Strong Generalization: Can Weak Supervision Elicit Strong Model Capabilities?
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

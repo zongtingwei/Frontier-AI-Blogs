@@ -1,6 +1,6 @@
 # GPT-5.4 Thinking 系统卡：安全评测与 Preparedness 评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-03-05
 

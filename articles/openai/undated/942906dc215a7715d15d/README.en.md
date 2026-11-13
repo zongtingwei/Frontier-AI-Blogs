@@ -1,6 +1,6 @@
 # Estimating Worst-Case Frontier Risks of the gpt-oss Open-Weight Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

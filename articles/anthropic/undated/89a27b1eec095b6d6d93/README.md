@@ -1,6 +1,6 @@
 # Claude 3.5 Haiku 与升级版 Claude 3.5 Sonnet 系统卡补充报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：October 2024
 

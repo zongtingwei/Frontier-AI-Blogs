@@ -1,6 +1,6 @@
 # Addendum to the GPT-6 Luna System Card: October 29, 2026 Update—Safety Evaluations and Preparedness Assessment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-29
 

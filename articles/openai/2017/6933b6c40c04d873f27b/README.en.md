@@ -1,6 +1,6 @@
 # Adversarial Examples in the Physical World: ICLR 2017 Workshop Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0d473a870b4b5e2db806cdf17034ce8b9847de9932bdd89cea96249a0ff2ffbc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0d473a870b4b5e2db806cdf17034ce8b9847de9932bdd89cea96249a0ff2ffbc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-02-11
 

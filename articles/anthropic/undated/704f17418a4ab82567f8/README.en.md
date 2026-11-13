@@ -1,6 +1,6 @@
 # From Sycophancy to Reward Tampering: Cross-Environment Generalization of Specification Gaming
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

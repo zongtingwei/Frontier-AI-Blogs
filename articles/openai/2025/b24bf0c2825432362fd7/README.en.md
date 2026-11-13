@@ -1,6 +1,6 @@
 # GPT-5.1-Codex-Max System Card: Long-Horizon Coding, Safety Training, and Risk Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-18
 

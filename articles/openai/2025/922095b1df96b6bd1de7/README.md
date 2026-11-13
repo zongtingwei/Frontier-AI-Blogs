@@ -1,6 +1,6 @@
 # 审慎对齐：通过显式安全规范推理提升语言模型安全性
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-01-08
 

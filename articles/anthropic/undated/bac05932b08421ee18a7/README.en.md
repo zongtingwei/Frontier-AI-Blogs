@@ -1,6 +1,6 @@
 # Claude Opus 4.7 System Card: Capability, Safety, and Model Welfare Assessments
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-16
 

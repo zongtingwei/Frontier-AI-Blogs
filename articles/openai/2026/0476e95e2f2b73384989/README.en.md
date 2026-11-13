@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: DRX1 Carrier-Screening Residual Risk
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

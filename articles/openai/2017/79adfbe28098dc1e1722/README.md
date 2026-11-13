@@ -1,6 +1,6 @@
 # 教师—学生课程学习：按学习进展自动分配训练任务
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e9b0e7578ff2f534fa51ba700aa52d62a7c5cf49d171d45b80d99bdcda76795c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e9b0e7578ff2f534fa51ba700aa52d62a7c5cf49d171d45b80d99bdcda76795c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-11-29
 

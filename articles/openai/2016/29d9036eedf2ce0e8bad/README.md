@@ -1,6 +1,6 @@
 # RL²：通过慢速强化学习训练快速适应算法
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/39c4537b080187e8ab02127381efd3c198ab6bbbaeeef72d08c62f4a884926a8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2016-11-10
 

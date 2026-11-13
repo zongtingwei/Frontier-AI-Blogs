@@ -1,6 +1,6 @@
 # SHADE-Arena: A Technical Report on Evaluating Sabotage and Monitoring in LLM Agents
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

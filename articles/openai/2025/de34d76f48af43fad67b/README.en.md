@@ -1,6 +1,6 @@
 # GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum: Updated Safety Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-12
 

@@ -1,6 +1,6 @@
 # 语言模型在多大程度上知道自己知道什么：置信度校准与自我评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-11-21
 

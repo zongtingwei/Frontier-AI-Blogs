@@ -1,6 +1,6 @@
 # Inoculation Prompting：训练时要求不良行为以提升测试时对齐的技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/6c025d6b6aee9ef927ae47acb1fcedd216fd230b70df062487c1ea9c5b830296.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-27
 

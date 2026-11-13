@@ -1,6 +1,6 @@
 # GRAM：通过模块化预训练实现模型能力访问控制
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-07-09
 

@@ -1,6 +1,6 @@
 # OpenAI Threat Intelligence Report: AI and Covert Influence Operations, Latest Trends (May 2024)
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

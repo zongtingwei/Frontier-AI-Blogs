@@ -1,6 +1,6 @@
 # Claude 3 系列 System Card：Opus、Sonnet、Haiku 模型卡及 3.5 版本附录
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：March 2024
 

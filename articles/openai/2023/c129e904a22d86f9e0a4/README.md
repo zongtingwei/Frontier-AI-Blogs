@@ -1,6 +1,6 @@
 # 一致性模型：单步图像生成、扩散蒸馏与零样本编辑
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-05-31
 

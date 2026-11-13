@@ -1,6 +1,6 @@
 # sCM: Simplifying, Stabilizing, and Scaling Continuous-Time Consistency Models—ICLR 2025 Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

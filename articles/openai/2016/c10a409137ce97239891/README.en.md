@@ -1,6 +1,6 @@
 # Transferring Simulated Actions to Real Robots with Deep Inverse Dynamics Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2016-10-11
 

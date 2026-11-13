@@ -1,6 +1,6 @@
 # August 2026 Risk Report: Model Misalignment, R&D Automation, and Biological and Chemical Risks
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

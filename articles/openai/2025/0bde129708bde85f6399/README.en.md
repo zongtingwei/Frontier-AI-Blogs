@@ -1,6 +1,6 @@
 # OpenAI October 2025 Threat Intelligence Report: Disrupting Malicious AI Use and Case Studies
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e119c3e9ebbbc321838a1fc5720305ed40853dccbfef5b8b26cf7f31777dc535.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e119c3e9ebbbc321838a1fc5720305ed40853dccbfef5b8b26cf7f31777dc535.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-01
 

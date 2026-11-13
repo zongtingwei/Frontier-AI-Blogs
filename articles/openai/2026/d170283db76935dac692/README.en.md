@@ -1,6 +1,6 @@
 # GPT-6 Astra System Card: Safety and Capability Evaluation of a Model Rated Critical for Cybersecurity
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-03
 

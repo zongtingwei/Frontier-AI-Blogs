@@ -1,6 +1,6 @@
 # LifeSciBench：评估语言模型在生命科学真实专家级任务上的报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

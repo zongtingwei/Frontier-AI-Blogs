@@ -1,6 +1,6 @@
 # 利用影响函数研究大语言模型的训练数据归因与泛化
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-08-07
 

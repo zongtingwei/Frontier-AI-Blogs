@@ -1,6 +1,6 @@
 # Deliberative Alignment: Improving Language Model Safety Through Explicit Reasoning About Safety Specifications
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/baa269bca96556970a7d26d00cd1b20ce2cf59f51d5cb0f5fc230a1a71663ae2.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-01-08
 

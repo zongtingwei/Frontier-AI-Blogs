@@ -1,6 +1,6 @@
 # OpenAI o3-mini System Card: Reasoning Model Safety Evaluations and Preparedness Risk Ratings
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-01-31
 

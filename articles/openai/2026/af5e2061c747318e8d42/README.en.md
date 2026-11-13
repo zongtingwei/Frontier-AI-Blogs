@@ -1,6 +1,6 @@
 # GPT-Rosalind-5.5 System Card: A Reasoning Model for Life Sciences Research Under Restricted Deployment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-03
 

@@ -1,6 +1,6 @@
 # MRC 与 SRv6：大规模 AI 训练网络的多路径容错设计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

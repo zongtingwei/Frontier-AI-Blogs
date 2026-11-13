@@ -1,6 +1,6 @@
 # Learning Sparse Neural Networks During Training through L0 Regularization
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-06-22
 

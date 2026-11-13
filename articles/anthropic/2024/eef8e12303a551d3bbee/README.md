@@ -1,6 +1,6 @@
 # Sleeper Agents：可穿透安全训练的欺骗性LLM后门技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-01-17
 

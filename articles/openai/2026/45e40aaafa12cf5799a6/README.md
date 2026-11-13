@@ -1,6 +1,6 @@
 # GPT-6.1 Terra 系统 Card 增补：安全评测与 Preparedness 分级报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-10-26
 

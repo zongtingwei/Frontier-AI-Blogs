@@ -1,6 +1,6 @@
 # 特征引导缓解社会偏见技术报告附录
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-10-25
 

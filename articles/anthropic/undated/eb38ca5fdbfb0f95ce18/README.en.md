@@ -1,6 +1,6 @@
 # Claude 3 Model Family: Technical Report and Model Card
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

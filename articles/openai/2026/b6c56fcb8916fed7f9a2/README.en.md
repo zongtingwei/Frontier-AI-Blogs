@@ -1,6 +1,6 @@
 # Case Study: Agentic Calibration of Superconducting Qubits—An MIT EQuS and OpenAI Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-04
 

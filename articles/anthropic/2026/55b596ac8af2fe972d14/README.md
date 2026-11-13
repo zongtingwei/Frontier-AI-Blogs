@@ -1,6 +1,6 @@
 # Claude Mythos Preview 系统卡：能力、安全与未公开发布决策报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-04-07
 

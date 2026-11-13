@@ -1,6 +1,6 @@
 # Claude Mythos Preview System Card: Capabilities, Safety, and the Decision Against General Release
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-07
 

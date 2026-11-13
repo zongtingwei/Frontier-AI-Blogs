@@ -1,6 +1,6 @@
 # Claude Opus 4.6 System Card: Capability Evaluations, Safety Assessments, and the ASL-3 Deployment Decision
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  February 2026
 

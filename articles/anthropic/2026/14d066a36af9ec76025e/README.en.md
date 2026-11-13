@@ -1,6 +1,6 @@
 # Red-Teaming Auto Mode: Evaluating Blocking Classifiers Against Malicious Coding Agents
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-27
 

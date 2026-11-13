@@ -1,6 +1,6 @@
 # PALMS Report: Adjusting GPT-3 Behavior with a Small Values-Targeted Fine-Tuning Dataset
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

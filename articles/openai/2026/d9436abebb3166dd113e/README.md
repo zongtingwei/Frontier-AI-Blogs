@@ -1,6 +1,6 @@
 # GPT-5.5 Instant 系统卡：安全评测与 Preparedness 高能力认定
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-05-05
 

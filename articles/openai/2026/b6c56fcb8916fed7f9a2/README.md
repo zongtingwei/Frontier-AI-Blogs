@@ -1,6 +1,6 @@
 # 案例研究：智能体自主校准超导量子比特（MIT EQuS × OpenAI 技术报告）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-09-04
 

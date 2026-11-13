@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: SV-masked Hi-C Loop-strength Estimation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/369c32605e918a89f8d9caf8c9a19efb1f954df7e93692a9f62b197464d32d46.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/369c32605e918a89f8d9caf8c9a19efb1f954df7e93692a9f62b197464d32d46.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

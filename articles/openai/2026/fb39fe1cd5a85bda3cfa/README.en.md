@@ -1,6 +1,6 @@
 # GPT-5.6 August update system report: Safety, health questions, and high-risk capability evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/44b2d419b9a84bde1dab856fd70d1cfc81c21c34de7996cd06c89e241c97a59f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/44b2d419b9a84bde1dab856fd70d1cfc81c21c34de7996cd06c89e241c97a59f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-08-06
 

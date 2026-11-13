@@ -1,6 +1,6 @@
 # GPT-4V(ision) System Card: Deployment Preparation and Safety Evaluation for Visual Capabilities
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-09-25
 

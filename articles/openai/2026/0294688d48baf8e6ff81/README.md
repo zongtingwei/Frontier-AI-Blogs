@@ -1,6 +1,6 @@
 # AI智能体对间接提示注入的脆弱性：大规模公开竞赛评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-03-16
 

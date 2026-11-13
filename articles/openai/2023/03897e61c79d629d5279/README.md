@@ -1,6 +1,6 @@
 # DALL·E 3 系统报告：图像生成风险评估与多层缓解措施
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d2bf58b8ab4531778a48a3b77d65f654a87ce60beaf08eaa5ea222012f6751d6.large.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d2bf58b8ab4531778a48a3b77d65f654a87ce60beaf08eaa5ea222012f6751d6.large.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-10-03
 

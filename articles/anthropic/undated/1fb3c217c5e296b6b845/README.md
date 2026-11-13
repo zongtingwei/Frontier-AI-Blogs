@@ -1,6 +1,6 @@
 # Anthropic 技术报告：大语言模型中的对齐伪装（Alignment Faking）实证研究
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

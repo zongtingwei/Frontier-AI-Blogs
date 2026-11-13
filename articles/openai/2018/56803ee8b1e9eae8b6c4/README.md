@@ -1,6 +1,6 @@
 # 利用动作相关因子化基线降低策略梯度方差
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-03-20
 

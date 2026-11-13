@@ -1,6 +1,6 @@
 # Hierarchical Reinforcement Learning with Reusable Skills Learned by Stochastic Neural Networks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-04-10
 

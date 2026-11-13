@@ -1,6 +1,6 @@
 # Claude Opus 5 System Card: Anthropic’s Official Capability and Safety Assessment
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  July 2026
 

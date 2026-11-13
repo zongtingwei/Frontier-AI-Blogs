@@ -1,6 +1,6 @@
 # Claude Opus 4.6 System Card: Capability and Safety Evaluations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/75130eefef08af5b37eb356f59ccfbe64985d54cb3184be2568db9fe287841f5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/75130eefef08af5b37eb356f59ccfbe64985d54cb3184be2568db9fe287841f5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-02-01
 

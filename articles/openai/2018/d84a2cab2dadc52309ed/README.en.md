@@ -1,6 +1,6 @@
 # GamePad: A Machine-Learning Environment for Coq Theorem Proving
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-12-21
 

@@ -1,6 +1,6 @@
 # Evolution Strategies as a Scalable Alternative to Reinforcement Learning: Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

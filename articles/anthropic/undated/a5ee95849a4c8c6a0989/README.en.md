@@ -1,6 +1,6 @@
 # Anthropic Report: Reasoning Models' Chains of Thought Do Not Always Faithfully Reflect Their Reasoning
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: Handling Winner's Curse and Residual Pleiotropy in LD-aware cis-MVMR
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fdc06b6f69b570b0f91523c81ac3016030f2c04c42453b35c2b3a04a29a0c94d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fdc06b6f69b570b0f91523c81ac3016030f2c04c42453b35c2b3a04a29a0c94d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

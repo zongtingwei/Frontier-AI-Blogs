@@ -1,6 +1,6 @@
 # GPT-4o System Card: Multimodal Capabilities and Safety Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-08-08
 

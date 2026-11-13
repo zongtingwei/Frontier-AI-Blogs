@@ -1,6 +1,6 @@
 # Adversarial and Virtual Adversarial Training for Semi-Supervised Text Classification
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2021-11-16
 

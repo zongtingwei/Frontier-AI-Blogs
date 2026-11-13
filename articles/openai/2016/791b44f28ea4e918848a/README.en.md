@@ -1,6 +1,6 @@
 # Improving GAN Training: Semi-Supervised Classification, Image Generation, and Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2016-06-10
 

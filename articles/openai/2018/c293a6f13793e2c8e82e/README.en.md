@@ -1,6 +1,6 @@
 # LOLA: Encouraging Multi-Agent Cooperation Through Opponent-Learning Awareness
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-09-19
 

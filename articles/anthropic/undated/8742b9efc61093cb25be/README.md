@@ -1,6 +1,6 @@
 # Many-shot Jailbreaking：长上下文多示例越狱攻击技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/08d20dead36d4f09995f3b641f272e86876b856082816558f5820d8edd13567a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/08d20dead36d4f09995f3b641f272e86876b856082816558f5820d8edd13567a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

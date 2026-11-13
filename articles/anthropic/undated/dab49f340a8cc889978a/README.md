@@ -1,6 +1,6 @@
 # 思维链推理忠实度的干预评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

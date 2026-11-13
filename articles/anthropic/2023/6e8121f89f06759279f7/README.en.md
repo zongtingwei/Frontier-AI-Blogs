@@ -1,6 +1,6 @@
 # Anthropic Claude Model Card and Evaluations: Claude 2 and the Claude 2.1 Appendix
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-11-21
 

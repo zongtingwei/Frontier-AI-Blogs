@@ -1,6 +1,6 @@
 # 阻断模型恶意使用：2026年2月诈骗与隐蔽影响行动调查报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

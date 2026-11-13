@@ -1,6 +1,6 @@
 # Training Alignment Auditors via Reinforcement Learning: Technical Report
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-08-26
 

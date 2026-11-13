@@ -1,6 +1,6 @@
 # 物理世界中的对抗样本：ICLR 2017 工作坊技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0d473a870b4b5e2db806cdf17034ce8b9847de9932bdd89cea96249a0ff2ffbc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0d473a870b4b5e2db806cdf17034ce8b9847de9932bdd89cea96249a0ff2ffbc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-02-11
 

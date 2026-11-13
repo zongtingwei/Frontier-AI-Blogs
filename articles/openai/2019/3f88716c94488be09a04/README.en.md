@@ -1,6 +1,6 @@
 # Transfer of Adversarial Robustness Between Perturbation Types
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2019-05-03
 

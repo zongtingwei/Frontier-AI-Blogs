@@ -1,6 +1,6 @@
 # Gotta Learn Fast: A Sonic-Based Benchmark for Generalization in Reinforcement Learning
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fbd364947963bbc5d9e1799d0184e4b7469e97d7b06df5067ea30ca63ebdcda3.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-04-23
 

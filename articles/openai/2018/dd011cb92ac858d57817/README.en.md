@@ -1,6 +1,6 @@
 # Equivalence Between Policy Gradients and Soft Q-Learning Under Entropy Regularization
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-10-14
 

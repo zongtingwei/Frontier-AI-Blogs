@@ -1,6 +1,6 @@
 # AI 安全中的五类具体研究问题
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2016-07-25
 

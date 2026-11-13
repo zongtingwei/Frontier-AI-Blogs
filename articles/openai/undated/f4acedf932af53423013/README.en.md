@@ -1,6 +1,6 @@
 # GPT as a Measurement Tool: GABRIEL Software Package Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

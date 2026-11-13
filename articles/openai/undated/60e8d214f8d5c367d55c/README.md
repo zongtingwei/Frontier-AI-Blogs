@@ -1,6 +1,6 @@
 # Glow：带可逆1×1卷积的生成流技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

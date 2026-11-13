@@ -1,6 +1,6 @@
 # Anthropic 报告：生产级 RL 中的奖励作弊引发自然涌现的失对齐
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/60f452dcd1101447a306b2e31e181633e16a546c247cdbd5673aa2579f97b425.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/60f452dcd1101447a306b2e31e181633e16a546c247cdbd5673aa2579f97b425.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

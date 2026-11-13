@@ -1,6 +1,6 @@
 # AI Consult: A Real-World Study of LLM-Based Clinical Decision Support in Nairobi Primary Care
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

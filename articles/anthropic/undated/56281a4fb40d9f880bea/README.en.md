@@ -1,6 +1,6 @@
 # How AI Agents Shape Experts' Research Judgment Calls: A Randomized Controlled Trial
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ab13c3f167809608f18da3017051b6a1b28b8ed5442de1d1c4dbf10ebc760b06.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ab13c3f167809608f18da3017051b6a1b28b8ed5442de1d1c4dbf10ebc760b06.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

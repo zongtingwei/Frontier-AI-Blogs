@@ -1,6 +1,6 @@
 # 生成式语言模型与自动化影响行动：新兴威胁及缓解措施报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-01-10
 

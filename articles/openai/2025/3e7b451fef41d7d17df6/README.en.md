@@ -1,6 +1,6 @@
 # Sora 2 System Card: Safety Framework and Evaluation of a Video and Audio Generation Model
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-09-30
 

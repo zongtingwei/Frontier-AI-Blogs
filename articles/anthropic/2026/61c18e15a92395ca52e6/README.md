@@ -1,6 +1,6 @@
 # AI智能体自主性测量报告附录：分类方法与人工验证
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-02-19
 

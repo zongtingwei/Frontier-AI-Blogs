@@ -1,6 +1,6 @@
 # Project Swap: An Experiment in AI-Agent Book Trading
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-09-24
 

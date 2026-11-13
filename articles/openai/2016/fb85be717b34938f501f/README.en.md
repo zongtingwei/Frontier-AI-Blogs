@@ -1,6 +1,6 @@
 # Weight Normalization: Accelerating Neural Network Training by Separating Magnitude and Direction
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2016-06-04
 

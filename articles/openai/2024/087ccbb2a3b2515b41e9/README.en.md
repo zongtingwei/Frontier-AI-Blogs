@@ -1,6 +1,6 @@
 # CriticGPT: Using Language Models to Help Humans Find Code Errors
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-06-28
 

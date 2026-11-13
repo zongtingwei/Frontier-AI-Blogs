@@ -558,7 +558,7 @@ def render(records,root=ROOT):
                     date=r.get('published_at') or period(r) or ('Undated' if en else '未标注日期')
                     topics={'llm':'LLMs' if en else '大模型','productivity':'Productivity' if en else '生产力','life-sciences':'Life sciences' if en else '生命科学'}
                     tags=' · '.join(topics[t] for t in r.get('tags',[]) if t in topics) or ('Other' if en else '其他')
-                    lines.append(f'| {date} | [{title}]({target}) | {tags} | [{r["format"].upper()}]({file}) |')
+                    lines.append(f'| {date} | [{title}]({target}) | {tags} | [{r["format"].upper()}]({file}?raw=1) |')
                 if current_year is not None: lines += ['', '</details>', '']
                 lines.append('')
             page.write_text('\n'.join(lines)+'\n')

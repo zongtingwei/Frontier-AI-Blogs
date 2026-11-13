@@ -1,6 +1,6 @@
 # Incalmo: Autonomous Red Teaming of Multi-Host Networks Through Separate Planning and Execution
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ff84682b5a463a3ebc5ade6025d50e29304ea51dc0530d1de88521f5194e5e30.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ff84682b5a463a3ebc5ade6025d50e29304ea51dc0530d1de88521f5194e5e30.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-22
 

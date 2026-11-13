@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: Estimating Wright–Fisher Selection Coefficients under Ancient-DNA Error
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

@@ -1,6 +1,6 @@
 # Meta Learning Shared Hierarchies: Faster Adaptation Through Reusable Subpolicies
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/32b3ea1551e95b02cbd7e1e9463d03495f86a66fc3ae22ace300a9b5cf5e3572.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/32b3ea1551e95b02cbd7e1e9463d03495f86a66fc3ae22ace300a9b5cf5e3572.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-10-26
 

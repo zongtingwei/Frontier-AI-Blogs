@@ -1,6 +1,6 @@
 # Claude Opus 4.6 System Card：能力评测、安全评估与ASL-3部署决定
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：February 2026
 

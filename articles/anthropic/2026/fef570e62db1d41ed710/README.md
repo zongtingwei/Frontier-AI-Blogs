@@ -1,6 +1,6 @@
 # 大语言模型规模化在线去匿名化：跨平台与跨时间身份关联评估
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-02-25
 

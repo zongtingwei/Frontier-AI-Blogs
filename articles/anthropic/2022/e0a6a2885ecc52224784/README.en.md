@@ -1,6 +1,6 @@
 # How Well Do Language Models Know What They Know? A Report on Confidence Calibration and Self-Evaluation
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/1d861f7732f65769703cb2731dc085f3c9e69771b1b6196d074646d1473c3fbf.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-11-21
 

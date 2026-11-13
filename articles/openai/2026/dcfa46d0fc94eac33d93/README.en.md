@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: Distinguishing lncRNA Transcript Dependency from Local-locus Effects
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

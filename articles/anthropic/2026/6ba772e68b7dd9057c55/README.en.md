@@ -1,6 +1,6 @@
 # Claude Fable 5 and Mythos 5 System Card: Capabilities, Deployment Safeguards, and Risk Evaluations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-09
 

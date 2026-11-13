@@ -1,6 +1,6 @@
 # GRAFT: Using Gradient Routing to Localize and Remove Reward Hacking in Reinforcement Learning
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-12
 

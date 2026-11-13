@@ -1,6 +1,6 @@
 # Scaling and Evaluating Sparse Autoencoders: Training Methods and Evaluation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-06-06
 

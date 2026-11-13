@@ -1,6 +1,6 @@
 # 解码器式生成模型的对数似然估计与定量评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-06-06
 

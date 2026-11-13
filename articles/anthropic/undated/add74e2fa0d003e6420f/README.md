@@ -1,6 +1,6 @@
 # Claude Sonnet 5.5 System Card：Anthropic 部署前安全评测与能力评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：September 2026
 

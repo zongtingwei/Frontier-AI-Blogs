@@ -1,6 +1,6 @@
 # 利用人类反馈强化学习训练有帮助且无害的助手：方法、评测与局限
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-04-12
 

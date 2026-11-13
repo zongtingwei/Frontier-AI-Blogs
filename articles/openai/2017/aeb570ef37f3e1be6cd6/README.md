@@ -1,6 +1,6 @@
 # PATE：通过教师集成与半监督知识迁移保护训练数据隐私
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-03-03
 

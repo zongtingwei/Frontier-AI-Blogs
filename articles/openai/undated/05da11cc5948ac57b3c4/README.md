@@ -1,6 +1,6 @@
 # OpenAIundesired内容检测系统技术报告：真实世界内容审核的整体方法
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

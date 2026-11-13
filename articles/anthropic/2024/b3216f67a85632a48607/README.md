@@ -1,6 +1,6 @@
 # 衡量语言模型对全球主观意见的代表性
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-04-12
 

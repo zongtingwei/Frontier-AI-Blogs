@@ -1,6 +1,6 @@
 # Stress-Testing Value Conflicts to Identify Model-Specification Gaps and Behavioral Differences
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-23
 

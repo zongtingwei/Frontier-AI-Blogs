@@ -1,6 +1,6 @@
 # Point·E: Rapidly Generating Colored 3D Point Clouds from Complex Text Prompts
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b55e4387073ab084daeb964cbbd53667ff96153c746d1964b502a7c0b278e334.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-12-16
 

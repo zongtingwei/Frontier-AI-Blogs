@@ -1,6 +1,6 @@
 # The Claude 3 Model Family Technical Report: Opus, Sonnet, and Haiku
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

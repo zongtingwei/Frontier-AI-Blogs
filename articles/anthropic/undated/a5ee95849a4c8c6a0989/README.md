@@ -1,6 +1,6 @@
 # Anthropic报告：推理模型思维链并不总能如实反映真实推理
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # 用随机神经网络学习可复用技能的分层强化学习
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/10862497c71d28c21360eeb93b8f78835b6c079447c3b918a105f9395a569f83.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-04-10
 

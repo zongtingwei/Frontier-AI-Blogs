@@ -1,6 +1,6 @@
 # 不同扰动类型之间的对抗鲁棒性迁移
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2019-05-03
 

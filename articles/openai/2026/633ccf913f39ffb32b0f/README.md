@@ -1,6 +1,6 @@
 # ExploitGym：评估AI智能体将真实漏洞转化为攻击的能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-05-11
 

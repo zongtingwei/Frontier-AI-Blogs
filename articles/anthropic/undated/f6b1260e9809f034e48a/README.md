@@ -1,6 +1,6 @@
 # 跨平台多客户影响力网络的调查与影响评估
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

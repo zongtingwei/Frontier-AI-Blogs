@@ -1,6 +1,6 @@
 # GeneBench-Pro 案例研究：基于局部祖先片段的亲本特异性近期混合时间估计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

@@ -1,6 +1,6 @@
 # 不可信 AI 智能体控制协议的安全性与适应性攻击评估
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-04
 

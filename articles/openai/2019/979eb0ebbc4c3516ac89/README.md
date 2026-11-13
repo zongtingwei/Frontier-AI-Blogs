@@ -1,6 +1,6 @@
 # 第三人称模仿学习：通过域混淆从不同视角示范中学习策略
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2019-09-22
 

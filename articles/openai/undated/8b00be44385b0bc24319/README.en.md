@@ -1,6 +1,6 @@
 # OpenAI Report: Monitoring Reward Hacking Through Chain of Thought and the Risk of Encouraging Obfuscation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

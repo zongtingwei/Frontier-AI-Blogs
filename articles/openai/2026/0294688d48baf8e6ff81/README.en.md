@@ -1,6 +1,6 @@
 # AI Agents' Vulnerability to Indirect Prompt Injection: A Large-Scale Public Competition
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-03-16
 

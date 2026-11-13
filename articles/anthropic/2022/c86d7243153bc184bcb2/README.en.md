@@ -1,6 +1,6 @@
 # Scaling Laws and Mechanistic Interpretability of Learning from Repeated Data
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/43358820e4c4d95f01571b912682a68ff01ea4d77889f9819fb6d21fbbf13ba9.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/43358820e4c4d95f01571b912682a68ff01ea4d77889f9819fb6d21fbbf13ba9.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-05-21
 

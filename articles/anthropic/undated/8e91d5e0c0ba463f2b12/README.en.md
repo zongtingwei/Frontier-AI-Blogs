@@ -1,6 +1,6 @@
 # Claude Sonnet 4.6 System Card: Capability and Alignment Evaluations and the ASL-3 Deployment Decision
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/672339ab327e8798578b3559e8489561db5ad25e81b427de4e306393108e90b6.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/672339ab327e8798578b3559e8489561db5ad25e81b427de4e306393108e90b6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  February 2026
 

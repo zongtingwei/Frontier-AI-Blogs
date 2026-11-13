@@ -1,6 +1,6 @@
 # 从直接拒绝到安全补全：以输出为中心的安全训练
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-08-11
 

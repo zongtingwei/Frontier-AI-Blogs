@@ -1,6 +1,6 @@
 # GPT-Rosalind-5.5 System Card：面向生命科学研究的受限部署推理模型报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-03
 

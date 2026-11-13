@@ -1,6 +1,6 @@
 # Believe It or Not：LLM 被植入事实的信念深度评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/6c1230ecc7149350362b61325771deccbf52fafbdb8ff0015ecc0dac1712971c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-20
 

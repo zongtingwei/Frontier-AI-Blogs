@@ -1,6 +1,6 @@
 # 训练验证器提升数学应用题求解能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2021-11-18
 

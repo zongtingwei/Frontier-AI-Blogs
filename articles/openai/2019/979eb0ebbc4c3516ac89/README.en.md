@@ -1,6 +1,6 @@
 # Third-Person Imitation Learning: Learning Policies from Different Viewpoints Through Domain Confusion
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2019-09-22
 

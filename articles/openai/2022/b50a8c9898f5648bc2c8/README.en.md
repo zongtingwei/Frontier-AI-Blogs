@@ -1,6 +1,6 @@
 # Capability Evaluation and Hazard Analysis for Code-Generating Large Language Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-07-25
 

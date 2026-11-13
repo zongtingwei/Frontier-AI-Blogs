@@ -1,6 +1,6 @@
 # The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-01-15
 

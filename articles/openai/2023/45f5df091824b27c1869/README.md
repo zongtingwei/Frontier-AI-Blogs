@@ -1,6 +1,6 @@
 # OpenAI Preparedness Framework（Beta版）：前沿模型灾难性风险追踪与治理框架技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-12-18
 

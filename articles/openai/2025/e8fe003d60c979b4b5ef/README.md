@@ -1,6 +1,6 @@
 # GPT-4o System Card增补：4o原生图像生成的安全评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-03-25
 

@@ -1,6 +1,6 @@
 # Evaluating the Safety of Control Protocols for Untrusted AI Agents Under Adaptive Attacks
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/1dcffc4983b07b989be8d8534ba38aae587722901e527fa1e37961aba18cd0e0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-04
 

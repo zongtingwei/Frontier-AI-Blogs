@@ -1,6 +1,6 @@
 # Claude 3.7 Sonnet 系统卡：混合推理模型的安全评测与 ASL-2 判定
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：February 2025
 

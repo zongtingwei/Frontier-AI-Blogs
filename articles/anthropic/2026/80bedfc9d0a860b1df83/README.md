@@ -1,6 +1,6 @@
 # Turn-Averaged SAEs：轮次平均稀疏自编码器用于特征发现与长上下文归因（技术报告）
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

@@ -1,6 +1,6 @@
 # Question Decomposition Improves the Faithfulness of Model-Generated Reasoning
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

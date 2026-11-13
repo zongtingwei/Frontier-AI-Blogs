@@ -1,6 +1,6 @@
 # Anthropic Technical Report: An Empirical Study of Alignment Faking in Large Language Models
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # Claude 3 模型家族技术报告：Opus、Sonnet、Haiku
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

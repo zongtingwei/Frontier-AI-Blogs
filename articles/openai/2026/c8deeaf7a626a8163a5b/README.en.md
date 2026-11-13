@@ -1,6 +1,6 @@
 # GeneBench-Pro Case Study: SV-driven TXR1 Tumor-board Utility Estimation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

@@ -1,6 +1,6 @@
 # OpenAI 2024年10月威胁报告：影响力行动与网络行动更新
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-10-01
 

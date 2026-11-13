@@ -1,6 +1,6 @@
 # OpenAI o1 System Card：推理模型的安全评测与风险评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-12-05
 

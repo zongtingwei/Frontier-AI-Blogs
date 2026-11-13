@@ -1,6 +1,6 @@
 # FFJORD：用连续动力学构建可扩展的可逆生成模型
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-10-22
 

@@ -1,6 +1,6 @@
 # GPT-4 System Card：GPT-4 系统卡安全评估与缓解措施报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

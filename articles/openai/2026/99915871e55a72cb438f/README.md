@@ -1,6 +1,6 @@
 # GPT-Live System Card：全双工语音模型 GPT-Live-1 的安全评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-07-08
 

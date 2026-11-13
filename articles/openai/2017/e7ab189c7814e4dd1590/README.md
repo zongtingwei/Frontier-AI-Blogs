@@ -1,6 +1,6 @@
 # 时间片段模型：学习轨迹分布并用于预测与控制
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-07-13
 

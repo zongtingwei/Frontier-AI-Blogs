@@ -1,6 +1,6 @@
 # GPT-6 Sol and GPT-6 Luna System Card: October 2026 Safety and Capability Update
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-07
 

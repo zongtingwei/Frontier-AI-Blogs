@@ -1,6 +1,6 @@
 # GPT-5.3 Instant 系统卡：安全评测与健康能力报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-03-02
 

@@ -1,6 +1,6 @@
 # GPT-4V(ision) System Card：视觉能力部署准备与安全评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-09-25
 

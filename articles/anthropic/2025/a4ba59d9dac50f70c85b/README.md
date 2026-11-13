@@ -1,6 +1,6 @@
 # Persona Vectors：用激活空间中的“人格向量”监测与控制语言模型的性格特质（技术报告）
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-09-05
 

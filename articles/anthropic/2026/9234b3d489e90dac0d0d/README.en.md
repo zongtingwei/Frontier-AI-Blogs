@@ -1,6 +1,6 @@
 # Appendix to the Report on LLM-Based Formal Software Verification: Proof Scope, Scale, and Evaluation Setup
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-22
 

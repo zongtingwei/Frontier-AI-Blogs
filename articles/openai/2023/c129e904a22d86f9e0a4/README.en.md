@@ -1,6 +1,6 @@
 # Consistency Models: One-Step Image Generation, Diffusion Distillation, and Zero-Shot Editing
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-05-31
 

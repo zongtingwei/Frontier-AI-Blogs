@@ -1,6 +1,6 @@
 # gpt-oss-safeguard 模型性能与基线评测报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-29
 

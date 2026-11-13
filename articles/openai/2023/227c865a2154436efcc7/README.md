@@ -1,6 +1,6 @@
 # GPT-4 技术报告：能力评测、可预测扩展与安全分析
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-03-27
 

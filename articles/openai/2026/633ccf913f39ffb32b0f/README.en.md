@@ -1,6 +1,6 @@
 # ExploitGym: Evaluating AI Agents' Ability to Turn Real Vulnerabilities into Attacks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c25dbb381d6385c76f77b2be4b14765a1c58eaf1316b270ffafd68ea25b3582f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-05-11
 

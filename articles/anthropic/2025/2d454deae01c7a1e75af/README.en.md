@@ -1,6 +1,6 @@
 # Constitutional Classifiers: A Technical Report on Defending Against Universal Jailbreaks
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9eeb537ebf4bf47a76284f5c82fe37c6c71f5ca57d93dedc7a9a269beb3c1a7e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/9eeb537ebf4bf47a76284f5c82fe37c6c71f5ca57d93dedc7a9a269beb3c1a7e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-01-31
 

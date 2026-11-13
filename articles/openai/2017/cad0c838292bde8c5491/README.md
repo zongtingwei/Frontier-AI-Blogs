@@ -1,6 +1,6 @@
 # 单次示范模仿学习：通过注意力泛化到新任务
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-12-04
 

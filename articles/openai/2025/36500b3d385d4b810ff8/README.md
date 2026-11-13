@@ -1,6 +1,6 @@
 # 通过“忏悔”训练提升大语言模型诚实报告能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-12-22
 

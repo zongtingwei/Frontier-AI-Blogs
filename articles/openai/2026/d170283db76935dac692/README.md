@@ -1,6 +1,6 @@
 # GPT-6 Astra System Card：网络安全达 Critical 级模型的安全与能力评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-09-03
 

@@ -1,6 +1,6 @@
 # 变分技能发现：VALOR、课程学习与下游迁移评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a2581310989e6cfc5312e67e74ee288ccf26ab6d066a1057b72192d5de407604.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-07-26
 

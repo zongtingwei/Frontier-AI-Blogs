@@ -1,6 +1,6 @@
 # How Persona Features Control Emergent Misalignment in Language Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/619b277c2e636dc769780cc2d6421e32f85c9689e7ee398f21ac8cb65714c326.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-06
 

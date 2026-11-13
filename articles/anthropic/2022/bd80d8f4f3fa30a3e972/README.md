@@ -1,6 +1,6 @@
 # 大语言模型可扩展监督的实验框架与人机协作评估
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/534ef4f8a41b2053736fdf7cdbb40de3a582e5baa176fc3ea6629708451546c6.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/534ef4f8a41b2053736fdf7cdbb40de3a582e5baa176fc3ea6629708451546c6.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-11-11
 

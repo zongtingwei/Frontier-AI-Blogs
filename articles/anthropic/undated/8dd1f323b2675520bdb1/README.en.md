@@ -1,6 +1,6 @@
 # How People Ask Claude for Life Guidance: Methods and Supplementary Results
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # OpenAI's Approach to External Red Teaming: Process Design and Practical Lessons
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # GeneBench-Pro 案例报告：DRX1 携带者筛查残余风险
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

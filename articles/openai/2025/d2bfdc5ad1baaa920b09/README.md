@@ -1,6 +1,6 @@
 # OpenAI 报告：Disrupting malicious uses of AI（2025年6月）恶意使用 AI 干预案例汇总
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-06-01
 

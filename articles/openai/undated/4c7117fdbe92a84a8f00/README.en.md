@@ -1,6 +1,6 @@
 # HealthBench Technical Report: An Open-Ended Benchmark for Large Language Models in Healthcare
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

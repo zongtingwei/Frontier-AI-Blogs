@@ -1,6 +1,6 @@
 # Neural GPU: Model Extensions, Curriculum Learning, and Limits to Algorithmic Generalization
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/898b99d24b64306c51a934c596ff9a0188ce3c4b6470fef757355f79162d1fe7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2016-11-04
 

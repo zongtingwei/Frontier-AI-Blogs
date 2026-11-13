@@ -1,6 +1,6 @@
 # 代码生成大语言模型的能力评估与危害分析框架
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-07-25
 

@@ -1,6 +1,6 @@
 # Asymmetric Actor-Critic: Training Visual Robot Policies with Full Simulation State
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e807f73e6ef36adf219025a5dd5ec292f54a05032cbb86ba7faba39bb6cbed6a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/e807f73e6ef36adf219025a5dd5ec292f54a05032cbb86ba7faba39bb6cbed6a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-10-18
 

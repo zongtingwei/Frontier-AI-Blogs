@@ -1,6 +1,6 @@
 # AI Coding Agents in Scientific Research: An Exploratory Report on Eight Scientific Computing Cases
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

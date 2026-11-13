@@ -1,6 +1,6 @@
 # GPT-4o System Card：多模态模型能力与安全评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-08-08
 

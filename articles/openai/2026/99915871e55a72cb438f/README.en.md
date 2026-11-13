@@ -1,6 +1,6 @@
 # GPT-Live System Card: Safety Evaluation of the Full-Duplex GPT-Live-1 Voice Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-07-08
 

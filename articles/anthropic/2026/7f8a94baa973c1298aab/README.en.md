@@ -1,6 +1,6 @@
 # How Deterministic Viral Data Access Improves Scientific Agent Retrieval Reliability
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-04
 

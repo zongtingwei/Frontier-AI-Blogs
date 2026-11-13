@@ -1,6 +1,6 @@
 # 稀疏自编码器的规模化训练与评测方法报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-06-06
 

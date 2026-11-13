@@ -1,6 +1,6 @@
 # 通过动力学随机化将机器人控制从仿真迁移到实体机械臂
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-03-03
 

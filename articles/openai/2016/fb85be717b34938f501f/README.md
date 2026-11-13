@@ -1,6 +1,6 @@
 # 权重归一化：通过分离长度与方向加速神经网络训练
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d7049ad3e0e47bd98f933251c2f626f231d3f38e4590915bf578c68a9921e673.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2016-06-04
 

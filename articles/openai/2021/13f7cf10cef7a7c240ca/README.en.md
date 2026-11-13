@@ -1,6 +1,6 @@
 # OpenAI Five: Training and Evaluating Large-Scale Deep Reinforcement Learning in Dota 2
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2021-03-10
 

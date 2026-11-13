@@ -1,6 +1,6 @@
 # GPT-5.2-Codex 系统卡补遗：代理编程模型的安全评测与能力评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-12-18
 

@@ -1,6 +1,6 @@
 # 利用哈希计数改善深度强化学习的探索
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-12-05
 

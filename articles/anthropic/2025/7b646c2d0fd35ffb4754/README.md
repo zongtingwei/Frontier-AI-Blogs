@@ -1,6 +1,6 @@
 # 通过价值冲突压力测试识别模型规范缺口与行为差异
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/3249354c1579c2bc1b39780a4939377dda1f437095eddfba7bf056adb8812c36.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-10-23
 

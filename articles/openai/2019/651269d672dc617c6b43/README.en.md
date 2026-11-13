@@ -1,6 +1,6 @@
 # POLO: Combining Online Planning, Offline Value Learning, and Exploration for Control
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/730cf5f2040d99e910e3ac287caff813db7945346110ecaaf9d1016f57cd3e72.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2019-01-28
 

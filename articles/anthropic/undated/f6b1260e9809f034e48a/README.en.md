@@ -1,6 +1,6 @@
 # Investigating Cross-Platform, Multi-Client Influence Networks and Assessing Their Impact
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

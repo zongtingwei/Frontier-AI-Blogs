@@ -1,6 +1,6 @@
 # OpenAI报告：用思维链监控推理模型的奖励作弊及其导致隐蔽化的风险
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

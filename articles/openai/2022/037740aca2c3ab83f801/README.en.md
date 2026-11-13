@@ -1,6 +1,6 @@
 # unCLIP Technical Report: Hierarchical Text-Conditional Image Generation with CLIP Latents
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-04-13
 

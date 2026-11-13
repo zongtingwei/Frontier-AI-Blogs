@@ -1,6 +1,6 @@
 # MRC and SRv6: Multipath Fault Tolerance for Large-Scale AI Training Networks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

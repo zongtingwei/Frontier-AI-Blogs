@@ -1,6 +1,6 @@
 # 指令层级：训练语言模型优先遵循高权限指令
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-04-19
 

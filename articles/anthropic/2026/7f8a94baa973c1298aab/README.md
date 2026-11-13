@@ -1,6 +1,6 @@
 # 确定性病毒数据访问如何提高科学智能体检索可靠性
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/8086fbb3b8f36ff7f291ba6ce6d1945309851dfc615e2bfaa59fde4b308d11c0.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-04
 

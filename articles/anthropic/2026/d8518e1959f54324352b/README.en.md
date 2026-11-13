@@ -1,6 +1,6 @@
 # Model Spec Midtraining: Learning Specifications to Improve Alignment Generalization
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-05-22
 

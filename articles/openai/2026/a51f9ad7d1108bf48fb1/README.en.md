@@ -1,6 +1,6 @@
 # textGrain technical report: Calibrating language-model text watermarks with an entropy budget
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/206e7345bb7d73fe98cf1d560df4cdd8f41b4e9125e98cda22d057c34e7bced8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/206e7345bb7d73fe98cf1d560df4cdd8f41b4e9125e98cda22d057c34e7bced8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-05
 

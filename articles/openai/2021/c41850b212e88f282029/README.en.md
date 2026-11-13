@@ -1,6 +1,6 @@
 # Codex Technical Report: Code Training, Functional Correctness Evaluation, and Safety Limitations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2021-07-14
 

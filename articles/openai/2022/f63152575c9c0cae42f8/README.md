@@ -1,6 +1,6 @@
 # ELM：以大语言模型驱动程序进化与条件化设计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-06-20
 

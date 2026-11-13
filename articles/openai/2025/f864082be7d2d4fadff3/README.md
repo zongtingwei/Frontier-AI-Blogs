@@ -1,6 +1,6 @@
 # PaperBench：评估 AI 智能体从零复现机器学习研究的能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2f58f1a6581af9d99432422dccf3cf61f5c263377c1e4550e7333c4a22d7184d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-04-07
 

@@ -57,7 +57,7 @@ def write_english_pages(records, root):
                 _, body = text.split('Published:', 1)
                 save(reader, [f'# {english["title_en"]}', '',
                     f'[{company} reports]({relative(index + "/reports.md", reader, root)}) · '
-                    f'[Archived {rec["format"].upper()}]({rec["file_path"]}) · [Extracted text](original.md) · '
+                    f'[Archived {rec["format"].upper()}]({rec["file_path"]}?raw=1) · [Extracted text](original.md) · '
                     '[Chinese summary](README.md)', '', 'Report date: ' + body])
         if rec.get('kind') == 'model_report':
             continue

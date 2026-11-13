@@ -1,6 +1,6 @@
 # OpenAI 2025年2月恶意使用模型干扰报告：八个威胁行为案例
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-02-01
 

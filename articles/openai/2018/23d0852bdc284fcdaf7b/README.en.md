@@ -1,6 +1,6 @@
 # FFJORD: Scalable Reversible Generative Models Through Continuous Dynamics
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-10-22
 

@@ -1,6 +1,6 @@
 # 逐步验证：数学推理中过程监督与结果监督的比较报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-05-31
 

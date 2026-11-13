@@ -1,6 +1,6 @@
 # OpenAI Five Technical Report: Playing Dota 2 with Large-Scale Deep Reinforcement Learning
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2019-12-13
 

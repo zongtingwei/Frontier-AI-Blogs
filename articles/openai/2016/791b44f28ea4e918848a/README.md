@@ -1,6 +1,6 @@
 # GAN 训练改进：半监督分类、图像生成与评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2016-06-10
 

@@ -1,6 +1,6 @@
 # OpenAI Privacy Filter Model Card: Bidirectional PII Detection and Redaction
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-22
 

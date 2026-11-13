@@ -1,6 +1,6 @@
 # Whisper：通过大规模弱监督实现稳健语音识别
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

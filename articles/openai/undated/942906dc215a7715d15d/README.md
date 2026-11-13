@@ -1,6 +1,6 @@
 # gpt-oss 开源权重模型最坏情况前沿风险评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

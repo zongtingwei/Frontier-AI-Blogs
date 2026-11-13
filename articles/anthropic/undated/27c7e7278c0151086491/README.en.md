@@ -1,6 +1,6 @@
 # Values in the Wild: Discovering and Analyzing Claude's Values in Real-World Conversations (COLM 2025 Technical Report)
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

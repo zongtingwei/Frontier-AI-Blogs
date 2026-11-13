@@ -1,6 +1,6 @@
 # 策略梯度与软Q学习在熵正则化条件下的等价关系
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-10-14
 

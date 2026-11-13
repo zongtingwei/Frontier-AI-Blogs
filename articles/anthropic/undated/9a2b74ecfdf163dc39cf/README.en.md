@@ -1,6 +1,6 @@
 # Claude 3.5 Sonnet System Card Addendum
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  June 2024
 

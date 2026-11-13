@@ -1,6 +1,6 @@
 # GPT-5.6 Preview System Card：能力、安全评测与防护报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

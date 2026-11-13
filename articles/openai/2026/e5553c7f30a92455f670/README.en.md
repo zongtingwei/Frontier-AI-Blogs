@@ -1,6 +1,6 @@
 # GPT-5.3 Instant System Card: Safety Evaluations and Health Capabilities
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-03-02
 

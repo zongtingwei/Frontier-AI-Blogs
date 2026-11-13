@@ -1,6 +1,6 @@
 # 共享层级元学习：用可复用子策略加速新任务适应
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/32b3ea1551e95b02cbd7e1e9463d03495f86a66fc3ae22ace300a9b5cf5e3572.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/32b3ea1551e95b02cbd7e1e9463d03495f86a66fc3ae22ace300a9b5cf5e3572.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-10-26
 

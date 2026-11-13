@@ -1,6 +1,6 @@
 # Whisper: Robust Speech Recognition Through Large-Scale Weak Supervision
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # CLIP Technical Report: Learning Transferable Visual Models from Natural Language Supervision
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2021-02-26
 

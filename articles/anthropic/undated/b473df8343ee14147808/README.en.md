@@ -1,6 +1,6 @@
 # Claude Opus 5.5 System Card: Capability Evaluations and Risk Classification
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  September 2026
 

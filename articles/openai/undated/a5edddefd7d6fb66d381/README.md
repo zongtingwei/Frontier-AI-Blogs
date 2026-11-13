@@ -1,6 +1,6 @@
 # EVMbench：评估 AI 智能体在智能合约安全上的检测、修复与利用能力
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1fcb1a3aaa2de03228df646d83418de197686edcc42c4896b16a871a758958b7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1fcb1a3aaa2de03228df646d83418de197686edcc42c4896b16a871a758958b7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

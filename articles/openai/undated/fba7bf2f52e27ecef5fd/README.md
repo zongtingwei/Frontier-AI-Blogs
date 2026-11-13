@@ -1,6 +1,6 @@
 # ChatGPT情感使用与情绪福祉研究技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

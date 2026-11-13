@@ -1,6 +1,6 @@
 # 通过域随机化将仿真视觉模型迁移到真实机器人
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2017-03-20
 

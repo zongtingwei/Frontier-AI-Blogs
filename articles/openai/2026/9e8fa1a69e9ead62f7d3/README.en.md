@@ -1,6 +1,6 @@
 # HealthBench Professional: Evaluating Medical Language Models on Real Clinician Conversations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-30
 

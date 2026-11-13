@@ -1,6 +1,6 @@
 # Weight-Sparse Transformers Have Interpretable Circuits: A Technical Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-11-17
 

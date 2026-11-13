@@ -1,6 +1,6 @@
 # GPT-4 System Card: Safety Evaluation and Mitigation Report
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

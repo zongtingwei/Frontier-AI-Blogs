@@ -1,6 +1,6 @@
 # Emergence of Grounded, Compositional Language in Multi-Agent Cooperation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/2f1d35067ac0a0feec5b9203a6a8c4caa7354156b940135e7c1eafeef853364c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-07-24
 

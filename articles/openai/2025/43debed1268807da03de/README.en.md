@@ -1,6 +1,6 @@
 # Operator System Card: Safety Evaluations and Layered Mitigations for a Computer-Using Agent
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-01-23
 

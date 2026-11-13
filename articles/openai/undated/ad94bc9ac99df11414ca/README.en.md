@@ -1,6 +1,6 @@
 # BrowseComp: A Challenging Information Retrieval Benchmark for Browsing Agents
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

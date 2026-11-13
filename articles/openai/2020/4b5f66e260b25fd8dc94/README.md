@@ -1,6 +1,6 @@
 # GPT-f：结合生成式语言模型与形式验证的自动定理证明
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2020-09-07
 

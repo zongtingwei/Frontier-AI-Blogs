@@ -1,6 +1,6 @@
 # GPT-5 System Card: Model Architecture, Safety Evaluations and Preparedness Assessment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-08-13
 

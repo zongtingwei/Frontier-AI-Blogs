@@ -1,6 +1,6 @@
 # OpenAI’s October 2024 Threat Report: An Update on Influence and Cyber Operations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-10-01
 

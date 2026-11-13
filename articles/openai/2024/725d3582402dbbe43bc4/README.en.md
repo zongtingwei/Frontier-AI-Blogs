@@ -1,6 +1,6 @@
 # OpenAI o1 System Card: Safety Assessment of o1-preview and o1-mini
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-09-12
 

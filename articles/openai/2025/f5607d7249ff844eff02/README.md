@@ -1,6 +1,6 @@
 # Weight-sparse transformers 技术报告：权重稀疏 Transformer 具有可解释电路
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5cac48ebaa1f7d3d6ec326be2257c66cbc3dbd09978e1383d42cfa6b54c029ac.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-17
 

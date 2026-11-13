@@ -1,6 +1,6 @@
 # 模型规范中期训练：通过学习规范内容改善对齐泛化
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-05-22
 

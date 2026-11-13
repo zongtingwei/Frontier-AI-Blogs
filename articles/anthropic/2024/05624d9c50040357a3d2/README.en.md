@@ -1,6 +1,6 @@
 # Appendix to the Technical Report on Feature Steering for Mitigating Social Biases
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-10-25
 

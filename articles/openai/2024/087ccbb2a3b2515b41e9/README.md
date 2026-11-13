@@ -1,6 +1,6 @@
 # CriticGPT：用大语言模型辅助人工发现代码错误
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-06-28
 

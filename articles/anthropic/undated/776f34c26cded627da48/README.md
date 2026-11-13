@@ -1,6 +1,6 @@
 # Collective Constitutional AI：用公众输入对齐语言模型的报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

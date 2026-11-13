@@ -1,6 +1,6 @@
 # GPT-6.1 Terra System Card Addendum: Safety Evaluations and Preparedness Classifications
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-10-26
 

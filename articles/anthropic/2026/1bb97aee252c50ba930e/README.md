@@ -1,6 +1,6 @@
 # Claude Opus 4.8 系统卡：能力、安全与风险评估
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-05-28
 

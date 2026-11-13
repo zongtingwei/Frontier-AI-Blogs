@@ -1,6 +1,6 @@
 # ChatGPT Images 2.6 系统卡：Sunburst 与 Flare 图像模型安全评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-11-04
 

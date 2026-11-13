@@ -1,6 +1,6 @@
 # OpenAI o1 System Card: Safety Evaluations and Risk Assessment for Reasoning Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-12-05
 

@@ -1,6 +1,6 @@
 # OpenAI Technical Report: Diverse and Effective Automated Red Teaming with Auto-generated Rewards and Multi-step Reinforcement Learning
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # HealthBench Professional: A Technical Report on Evaluating Large Language Models Using Real Clinician Chats
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

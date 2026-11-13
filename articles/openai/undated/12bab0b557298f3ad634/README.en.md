@@ -1,6 +1,6 @@
 # High-Throughput Study: TEMPO Improves Primary Sulfonamide Chan–Lam Couplings and Reduces Oxidative Deboronation
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

@@ -1,6 +1,6 @@
 # GPT-6 Cyber System Card: Safety Evaluation Report for a Cybersecurity-Specialized Model
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-11-05
 

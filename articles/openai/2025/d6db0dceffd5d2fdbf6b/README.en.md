@@ -1,6 +1,6 @@
 # GDPval: Evaluating AI Performance on Real-World Economically Valuable Tasks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-05
 

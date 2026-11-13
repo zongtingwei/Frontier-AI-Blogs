@@ -1,6 +1,6 @@
 # Estimating Log-Likelihoods and Quantitatively Evaluating Decoder-Based Generative Models
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9bdde56fcb855b00f21930b2ae585cf9f3c806e14d33dc5ed0b865620d1916b4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-06-06
 

@@ -1,6 +1,6 @@
 # sCM：简化、稳定并扩展连续时间一致性模型（ICLR 2025 技术报告）
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/7c05850d733f5d69f6f2b10e14e2f1597f94d0cce1cb22cdf0bc3c039bb9a337.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

@@ -1,6 +1,6 @@
 # Training a Helpful and Harmless Assistant with RLHF: Methods, Evaluation, and Limitations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-04-12
 

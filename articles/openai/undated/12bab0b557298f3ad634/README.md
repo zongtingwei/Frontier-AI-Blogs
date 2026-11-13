@@ -1,6 +1,6 @@
 # TEMPO改善伯磺酰胺Chan–Lam偶联并抑制氧化脱硼的高通量研究报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

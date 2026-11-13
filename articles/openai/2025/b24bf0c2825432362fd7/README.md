@@ -1,6 +1,6 @@
 # GPT-5.1-Codex-Max系统卡：长时程编码能力、安全训练与风险评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-18
 

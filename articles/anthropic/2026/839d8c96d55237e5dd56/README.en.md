@@ -1,6 +1,6 @@
 # GRAM: Controlling access to model capabilities through modular pretraining
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-07-09
 

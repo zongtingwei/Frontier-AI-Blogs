@@ -1,6 +1,6 @@
 # Clio：隐私保护的真实世界 AI 使用分析平台技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/9fc58931e8f1f5fc3bec070a5662bca7d136a0953fb53d602c7c9c4ec24cd2a7.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/9fc58931e8f1f5fc3bec070a5662bca7d136a0953fb53d602c7c9c4ec24cd2a7.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-12-18
 

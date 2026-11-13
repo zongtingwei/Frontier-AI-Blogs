@@ -1,6 +1,6 @@
 # 推理模型的思维链监测与优化诱发的意图隐藏风险
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-03-14
 

@@ -1,6 +1,6 @@
 # Anthropic's February 2026 Risk Report: Autonomous Sabotage, R&D Automation, and Chemical and Biological Risks
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

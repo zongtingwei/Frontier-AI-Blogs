@@ -1,6 +1,6 @@
 # 机密推理系统设计原则与安全风险技术报告（Anthropic 与 Pattern Labs）
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

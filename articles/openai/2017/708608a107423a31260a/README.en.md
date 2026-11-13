@@ -1,6 +1,6 @@
 # Improving Exploration in Deep Reinforcement Learning with Hash-Based Counts
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/354c402be3e65d8b5ed999db97138973e7a65a42ef1e9663a29951ce86959448.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-12-05
 

@@ -1,6 +1,6 @@
 # AI Safety Level 3 Deployment Safeguards Report: Measures and Evidence on CBRN Misuse Prevention
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

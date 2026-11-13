@@ -1,6 +1,6 @@
 # Activation Engineering: Steering Language Model Topics and Sentiment with ActAdd
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/dd3db9f8ed1c327d01343cb49aa29983368cf4ad241a413ce5d10e4ba1796b71.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-10-10
 

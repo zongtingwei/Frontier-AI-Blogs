@@ -1,6 +1,6 @@
 # GeneBench-Pro 案例报告：SV 掩蔽 Hi-C 环强度估计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/369c32605e918a89f8d9caf8c9a19efb1f954df7e93692a9f62b197464d32d46.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/369c32605e918a89f8d9caf8c9a19efb1f954df7e93692a9f62b197464d32d46.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

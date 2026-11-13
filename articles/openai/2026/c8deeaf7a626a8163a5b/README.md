@@ -1,6 +1,6 @@
 # GeneBench-Pro 案例报告：结构变异驱动的 TXR1 肿瘤-board 效用估计
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-06-26
 

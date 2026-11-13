@@ -1,6 +1,6 @@
 # GPT-4 Technical Report: Capability Evaluations, Predictable Scaling, and Safety Analysis
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-03-27
 

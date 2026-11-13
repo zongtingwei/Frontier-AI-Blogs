@@ -1,6 +1,6 @@
 # GPT-5.3-Codex System Card: The First Coding Model Release Treated as High Cybersecurity Capability
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-02-05
 

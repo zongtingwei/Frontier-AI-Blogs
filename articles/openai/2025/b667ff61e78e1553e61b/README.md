@@ -1,6 +1,6 @@
 # Deep Research 系统卡：模型能力、安全评测与 Preparedness 风险评估报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-02-25
 

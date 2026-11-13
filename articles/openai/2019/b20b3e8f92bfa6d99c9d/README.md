@@ -1,6 +1,6 @@
 # Sparse Transformer：通过稀疏注意力生成长序列
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2019-04-23
 

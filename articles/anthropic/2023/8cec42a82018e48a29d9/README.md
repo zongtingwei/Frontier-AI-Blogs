@@ -1,6 +1,6 @@
 # 大型语言模型道德自我纠正能力评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-02-18
 

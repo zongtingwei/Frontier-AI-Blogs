@@ -1,6 +1,6 @@
 # MLE-bench: Evaluating Machine Learning Agents' End-to-End Engineering Capabilities
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-02-26
 

@@ -1,6 +1,6 @@
 # Technical Report on gpt-oss-safeguard Performance and Baseline Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-29
 

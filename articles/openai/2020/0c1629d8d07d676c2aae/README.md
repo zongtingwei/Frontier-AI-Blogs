@@ -1,6 +1,6 @@
 # GPT-3 技术报告：语言模型作为少样本学习者
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2020-07-22
 

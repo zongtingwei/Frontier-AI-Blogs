@@ -1,6 +1,6 @@
 # Transferring Robotic Control from Simulation to a Physical Arm through Dynamics Randomization
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-03-03
 

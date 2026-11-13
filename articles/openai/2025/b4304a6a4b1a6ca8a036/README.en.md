@@ -1,6 +1,6 @@
 # OpenAI o3 and o4-mini System Card Addendum: Codex Coding-Agent Safety Assessment
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/066d1d99a6c812207754fb2d7c6904509d252275994d30dc054931d04fbfa695.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/066d1d99a6c812207754fb2d7c6904509d252275994d30dc054931d04fbfa695.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-05-16
 

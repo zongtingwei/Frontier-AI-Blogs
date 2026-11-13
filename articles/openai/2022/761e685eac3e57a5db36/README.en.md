@@ -1,6 +1,6 @@
 # GLIDE: Photorealistic Image Generation and Editing with Text-Guided Diffusion
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-03-08
 

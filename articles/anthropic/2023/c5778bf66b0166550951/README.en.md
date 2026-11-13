@@ -1,6 +1,6 @@
 # Studying Language Model Training-Data Attribution and Generalization with Influence Functions
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-08-07
 

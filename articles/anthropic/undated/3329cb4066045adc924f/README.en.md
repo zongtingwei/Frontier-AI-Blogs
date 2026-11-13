@@ -1,6 +1,6 @@
 # Claude Fable 5.2 and Claude Mythos 5.2 System Card: Capability, Safety, and Alignment Evaluations
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  November 2026
 

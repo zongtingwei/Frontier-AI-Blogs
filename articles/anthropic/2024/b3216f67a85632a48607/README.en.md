@@ -1,6 +1,6 @@
 # Measuring How Language Models Represent Subjective Global Opinions
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-04-12
 

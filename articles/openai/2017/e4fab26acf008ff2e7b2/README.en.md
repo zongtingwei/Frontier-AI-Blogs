@@ -1,6 +1,6 @@
 # PixelCNN++: Discretized Logistic Mixture Likelihood and Multiscale Image Generation Improvements
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-01-19
 

@@ -1,6 +1,6 @@
 # 训练 GPT-3 用自然语言表达校准的不确定性
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/8290fc142e96b940087d45e6b3cbfd1e5c8099754ba4d254d18363082c4c4119.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-06-13
 

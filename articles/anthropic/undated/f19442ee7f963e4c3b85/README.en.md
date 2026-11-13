@@ -1,6 +1,6 @@
 # Claude 3 System Card: Opus, Sonnet, and Haiku, with Claude 3.5 Addenda
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  March 2024
 

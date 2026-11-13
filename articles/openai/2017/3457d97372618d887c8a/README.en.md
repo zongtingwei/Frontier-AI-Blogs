@@ -1,6 +1,6 @@
 # Evaluating Adversarial Perturbations and Cross-Model Transfer in Neural Reinforcement Learning Policies
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2017-02-08
 

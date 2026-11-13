@@ -1,6 +1,6 @@
 # Many-shot Jailbreaking: A Technical Report on Long-Context Attacks Using Numerous Examples
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/08d20dead36d4f09995f3b641f272e86876b856082816558f5820d8edd13567a.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/08d20dead36d4f09995f3b641f272e86876b856082816558f5820d8edd13567a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

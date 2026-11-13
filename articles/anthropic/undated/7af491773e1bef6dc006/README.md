@@ -1,6 +1,6 @@
 # Sabotage Evaluations for Frontier Models：模型暗中破坏能力评测报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

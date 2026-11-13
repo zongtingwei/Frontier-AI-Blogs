@@ -1,6 +1,6 @@
 # GPT-5 System Card 系统卡：模型架构、安全评测与 Preparedness 评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-08-13
 

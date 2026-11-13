@@ -1,6 +1,6 @@
 # Constitutional AI（宪法式AI）：基于AI反馈训练无害模型的技术报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2022-12-15
 

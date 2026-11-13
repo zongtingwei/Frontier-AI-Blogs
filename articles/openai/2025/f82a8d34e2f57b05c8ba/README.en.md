@@ -1,6 +1,6 @@
 # GPT-5.2-Codex System Card Addendum: Safety and Capability Evaluations for an Agentic Coding Model
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-12-18
 

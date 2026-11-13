@@ -1,6 +1,6 @@
 # Anthropic Report: Red Teaming Language Models to Reduce Harms
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5ba1b22a1d5040f946860c0ec42d9a6b476094a8a4443ce57b198c80b70d402b.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5ba1b22a1d5040f946860c0ec42d9a6b476094a8a4443ce57b198c80b70d402b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-09-01
 

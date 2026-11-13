@@ -1,6 +1,6 @@
 # Assessing Discrimination in Language Model Decisions and Prompt-Based Interventions
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-12-06
 

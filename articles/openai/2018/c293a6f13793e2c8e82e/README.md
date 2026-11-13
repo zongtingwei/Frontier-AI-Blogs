@@ -1,6 +1,6 @@
 # LOLA：通过感知对手学习过程促进多智能体合作
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-09-19
 

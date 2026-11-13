@@ -1,6 +1,6 @@
 # Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/87c5af9a2d444412e42f950cb5341c36608e4bed54c2fe0fbd1cadc406ecab85.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-06-23
 

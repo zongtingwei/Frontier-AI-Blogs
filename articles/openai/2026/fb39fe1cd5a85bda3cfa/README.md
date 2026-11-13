@@ -1,6 +1,6 @@
 # GPT-5.6 八月更新系统报告：安全、健康问答与高风险能力评估
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/44b2d419b9a84bde1dab856fd70d1cfc81c21c34de7996cd06c89e241c97a59f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/44b2d419b9a84bde1dab856fd70d1cfc81c21c34de7996cd06c89e241c97a59f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-08-06
 

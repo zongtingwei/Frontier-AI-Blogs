@@ -1,6 +1,6 @@
 # LifeVal: Evaluating agent capabilities on personalized everyday tasks
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-11-05
 

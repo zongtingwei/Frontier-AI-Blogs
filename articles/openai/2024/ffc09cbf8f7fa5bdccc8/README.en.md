@@ -1,6 +1,6 @@
 # The Instruction Hierarchy: Training Language Models to Prioritize Privileged Instructions
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fbc2d65e913e75b8f0ae74e83e3443c36a727636d1038a071a2f10d8be63dac4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-04-19
 

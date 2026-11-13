@@ -1,6 +1,6 @@
 # Sycophancy in Language Models: Behaviors, Human Preferences, and Optimization Mechanisms
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-05-10
 

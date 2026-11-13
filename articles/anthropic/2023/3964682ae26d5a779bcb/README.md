@@ -1,6 +1,6 @@
 # 语言模型决策中的歧视评估与提示干预
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2023-12-06
 

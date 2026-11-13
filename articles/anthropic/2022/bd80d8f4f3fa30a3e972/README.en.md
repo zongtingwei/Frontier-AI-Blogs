@@ -1,6 +1,6 @@
 # An Experimental Framework for Scalable Oversight of Large Language Models and Human–AI Evaluation
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/534ef4f8a41b2053736fdf7cdbb40de3a582e5baa176fc3ea6629708451546c6.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/534ef4f8a41b2053736fdf7cdbb40de3a582e5baa176fc3ea6629708451546c6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2022-11-11
 

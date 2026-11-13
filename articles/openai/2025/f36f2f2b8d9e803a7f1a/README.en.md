@@ -1,6 +1,6 @@
 # ChatGPT Agent System Card: Agent Capabilities and Safety Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-07-17
 

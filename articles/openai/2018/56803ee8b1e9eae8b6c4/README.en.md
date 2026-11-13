@@ -1,6 +1,6 @@
 # Reducing Policy-Gradient Variance with Action-Dependent Factorized Baselines
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2018-03-20
 

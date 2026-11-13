@@ -1,6 +1,6 @@
 # Upper Confidence Bound Exploration with Q-Function Ensembles
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/10774e5ee4ed78eb105a4d8a688feb7038a8f824c7cbc51f13e23310ad18e927.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

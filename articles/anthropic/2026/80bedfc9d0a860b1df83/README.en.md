@@ -1,6 +1,6 @@
 # Turn-Averaged SAEs for Feature Discovery and Long-Context Attribution: Technical Report
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a23e06ba3e131dd076b8c5cad16913ec6a12f13996bcd3dd144f267ee98561fb.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-06-26
 

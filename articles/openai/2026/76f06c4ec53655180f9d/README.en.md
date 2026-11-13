@@ -1,6 +1,6 @@
 # GeneBench: A Benchmark for Multi-Stage Genomics Inference Agents
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2026-04-23
 

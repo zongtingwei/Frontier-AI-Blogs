@@ -1,6 +1,6 @@
 # OpenAI GPT-4.5 System Card: Model Training and Safety Evaluations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-02-27
 

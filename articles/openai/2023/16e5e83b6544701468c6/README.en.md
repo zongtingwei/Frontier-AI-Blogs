@@ -1,6 +1,6 @@
 # Step-by-Step Verification: Comparing Process and Outcome Supervision for Mathematical Reasoning
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-05-31
 

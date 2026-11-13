@@ -1,6 +1,6 @@
 # From Hard Refusals to Safe-Completions: Output-Centric Safety Training
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-08-11
 

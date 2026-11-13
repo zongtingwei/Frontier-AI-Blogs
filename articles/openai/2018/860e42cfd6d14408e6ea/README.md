@@ -1,6 +1,6 @@
 # 通过辩论实现 AI 安全：理论框架与 MNIST 初步实验
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-10-22
 

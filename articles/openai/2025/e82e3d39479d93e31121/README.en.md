@@ -1,6 +1,6 @@
 # GPT-5 System Card Addendum: Safety Evaluations for Sensitive Conversations
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-10-27
 

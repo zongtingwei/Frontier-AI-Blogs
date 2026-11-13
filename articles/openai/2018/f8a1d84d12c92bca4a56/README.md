@@ -1,6 +1,6 @@
 # OpenAI Five 模型架构技术报告
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2018-06-06
 

@@ -1,6 +1,6 @@
 # Policy Representation Learning and Generalization in Multiagent Systems
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/34af51d1579f3a7c309e9ec55813e298f06b0d47c5ecb91acb3425418e8817c4.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

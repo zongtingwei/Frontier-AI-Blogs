@@ -1,6 +1,6 @@
 # 利用合成数据优化 AI 智能体攻击策略的控制评估报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-11-04
 

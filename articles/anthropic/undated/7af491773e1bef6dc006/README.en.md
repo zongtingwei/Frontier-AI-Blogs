@@ -1,6 +1,6 @@
 # Sabotage Evaluations for Frontier Models: Assessing Covert Disruption Capabilities
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Date not specified
 

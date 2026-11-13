@@ -1,6 +1,6 @@
 # AI Agent 如何左右专家的研究判断：一项随机对照试验报告
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ab13c3f167809608f18da3017051b6a1b28b8ed5442de1d1c4dbf10ebc760b06.pdf) · [提取正文](original.md) · [English summary](README.en.md)
+[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/ab13c3f167809608f18da3017051b6a1b28b8ed5442de1d1c4dbf10ebc760b06.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：未标注
 

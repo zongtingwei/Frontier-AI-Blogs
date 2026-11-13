@@ -1,6 +1,6 @@
 # Claude 3.5 Haiku and Upgraded Claude 3.5 Sonnet: System Card Addendum
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  October 2024
 

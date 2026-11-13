@@ -1,6 +1,6 @@
 # First-Person Fairness in Chatbots: Evaluating Fairness Based on User Names
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/80c31a2609f54a686c406be5f449f7ad35d6239efc8544bf7e0c67ca2de3d059.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/80c31a2609f54a686c406be5f449f7ad35d6239efc8544bf7e0c67ca2de3d059.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-10-15
 

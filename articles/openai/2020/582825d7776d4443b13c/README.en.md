@@ -1,6 +1,6 @@
 # Jukebox: Generating Music and Vocals with Multiscale Discrete Codes
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/278979a4e05318007625ea64bf4ddfc611f7742d7e51c9c01a9cd1969b43a8bf.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2020-04-30
 

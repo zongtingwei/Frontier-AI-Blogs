@@ -1,6 +1,6 @@
 # GPT-f: Automated Theorem Proving with Generative Language Models and Formal Verification
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46.pdf) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2020-09-07
 
