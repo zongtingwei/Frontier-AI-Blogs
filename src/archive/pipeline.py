@@ -22,6 +22,7 @@ import requests
 from bs4 import BeautifulSoup
 import trafilatura
 import yaml
+from archive.reader import folded_months, reading_row
 
 ROOT = Path(__file__).resolve().parents[2]
 UA = 'OpenAI-Anthropic-Blog-Archive/1.0 (+https://github.com/zongtingwei/OpenAI-Anthropic-blog-archive)'
@@ -344,7 +345,7 @@ def write_coverage(records):
     lines += ['', '## 文章索引', '',
               '- [OpenAI 文章索引](../indexes/zh/openai/README.md)',
               '- [Anthropic 文章索引](../indexes/zh/anthropic/README.md)',
-              '- [更新记录](../digests/)']
+              '- [更新记录](../digests/README.md)']
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')
 
@@ -352,14 +353,53 @@ def write_coverage(records):
 def write_digest(records, digest, data):
     """Publish available articles without exposing retry queues or run status."""
     archived = {rid: r for rid, r in records.items() if r['status'] == 'archived'}
-    lines = [f"# {data['date']} 收录更新", '',
-             '本页汇总当天新增收录与正文修订，条目前的日期为文章发布日期。', '']
-    for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
-        lines += [f'## {label}', '']
-        items = [archived[rid] for rid in data[kind] if rid in archived]
-        lines += [f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})" for r in items] or ['暂无。']
-        lines.append('')
+    lines = [f"# {data['date']} 收录更新", '', '[全部更新](../../README.md)', '',
+             '按公司查看本次收录，文章日期为原文发布日期。', '',
+             '| 公司 | 新增收录 | 正文修订 |', '| :--- | ---: | ---: |']
+    for publisher, company in [('openai', 'OpenAI'), ('anthropic', 'Anthropic')]:
+        company_page = digest.with_name(f'{digest.stem}-{publisher}.md')
+        company_lines = [f'# {company} · {data["date"]} 收录更新', '',
+                         f'[本次更新]({digest.stem}.md) · [全部更新](../../README.md)', '',
+                         '点击月份查看文章，日期为原文发布日期。', '']
+        counts = {}
+        for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
+            items = [reading_row(archived[rid], ROOT) for rid in data[kind]
+                     if rid in archived and archived[rid]['publisher'] == publisher]
+            counts[kind] = len(items)
+            if not items:
+                company_lines += [f'{label}：0 篇。', '']
+                continue
+            company_lines += ['<details>', f'<summary><strong>{label}</strong> · {len(items):,} 篇</summary>', '']
+            company_lines += folded_months(items, company_page, ROOT)
+            company_lines += ['</details>', '']
+        company_page.write_text('\n'.join(company_lines) + '\n')
+        lines.append(f'| [{company}]({company_page.name}) | {counts["new"]:,} | {counts["updated"]:,} |')
     digest.with_suffix('.md').write_text('\n'.join(lines) + '\n')
+    write_digest_index(records)
+
+
+def write_digest_index(records):
+    folder = ROOT / 'digests'
+    folder.mkdir(exist_ok=True)
+    lines = ['# 更新记录', '', '[返回仓库首页](../README.md)', '',
+             '归档更新记录新增收录和正文修订。日报按主题介绍选中的文章。', '',
+             '## 归档更新', '', '| 日期 | 新增收录 | 正文修订 |', '| :--- | ---: | ---: |']
+    for path in sorted(folder.glob('*/*/*.json'), reverse=True):
+        data = read_json(path, {})
+        if not all(k in data for k in ('date', 'new', 'updated')):
+            continue
+        counts = {k: sum(i in records and records[i]['status'] == 'archived' for i in data[k])
+                  for k in ('new', 'updated')}
+        target = path.with_suffix('.md').relative_to(folder).as_posix()
+        lines.append(f'| [{data["date"]}]({target}) | {counts["new"]:,} | {counts["updated"]:,} |')
+    lines += ['', '## 日报', '', '| OpenAI | Anthropic |', '| :--- | :--- |']
+    files = [sorted((folder / 'curated' / p).glob('*.md'), reverse=True) for p in ('openai', 'anthropic')]
+    for i in range(max(map(len, files), default=0)):
+        cells = []
+        for group in files:
+            cells.append(f'[{group[i].stem.replace("-imported", "")} 日报]({group[i].relative_to(folder).as_posix()})' if i < len(group) else '—')
+        lines.append('| ' + ' | '.join(cells) + ' |')
+    (folder / 'README.md').write_text('\n'.join(lines) + '\n')
 
 
 def write_year_directories(records):
@@ -382,18 +422,33 @@ def write_year_directories(records):
         path.write_text('\n'.join(lines) + '\n')
 
 
-def publish(records, source_states, events, started, mode):
+def write_public_catalog(records):
     rows = sorted(records.values(), key=lambda x: (x.get('published_at') or '', x['id']), reverse=True)
     (ROOT / 'indexes').mkdir(exist_ok=True)
-    (ROOT / 'indexes/all.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows))
+    public_fields = ('id', 'publisher', 'source', 'title', 'description', 'published_at',
+                     'modified_at', 'tags', 'canonical_url', 'path')
+    (ROOT / 'indexes/all.jsonl').write_text(''.join(
+        json.dumps({k: r.get(k) for k in public_fields}, ensure_ascii=False) + '\n'
+        for r in rows if r['status'] == 'archived'))
+
+
+def write_topic_directories():
+    for name, label in [('llm', '大模型技术与能力'), ('productivity', '办公与生产力'),
+                        ('life-sciences', '生物医药与生命科学')]:
+        path = ROOT / 'indexes/by-topic' / f'{name}.md'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(f'# {label}\n\n[返回仓库首页](../../README.md)\n\n'
+                        f'[OpenAI](../zh/openai/{name}.md) · [Anthropic](../zh/anthropic/{name}.md)\n')
+
+
+def publish(records, source_states, events, started, mode):
+    rows = sorted(records.values(), key=lambda x: (x.get('published_at') or '', x['id']), reverse=True)
+    write_public_catalog(records)
     pending = [r for r in rows if r['status'] == 'pending' or r.get('last_error')]
     (ROOT / 'state/pending.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in pending))
     enrichment = [dict(id=r['id'], publisher=r['publisher'], path=r.get('path'), content_hash=r.get('content_hash'), task='chinese_summary') for r in rows if r['status']=='archived' and not summary_current(r)]
     (ROOT / 'state/enrichment.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in enrichment))
-    topics = yaml.safe_load((ROOT / 'config/topics.yaml').read_text())
-    for name, subset in [(k, [r for r in rows if k in r.get('tags', [])]) for k in topics]:
-        path = ROOT / 'indexes/by-topic' / f'{name}.md'; path.parent.mkdir(exist_ok=True)
-        path.write_text(f"# {topics[name]['label']}\n\n" + ''.join(f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})\n" for r in subset))
+    write_topic_directories()
     write_year_directories(records)
     write_coverage(records)
     partial = bool(pending or any(s.get('errors') or s.get('discovery_health') == 'failed' for s in source_states.values()))

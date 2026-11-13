@@ -1,0 +1,17 @@
+# Datadog 如何为 Claude Code 构建“通用机床”
+
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md)
+
+发布日期：2026-07-21
+
+文章介绍 Datadog 的 Temper：让智能体生成规格，由确定性内核验证并执行，使控制逻辑成为可检查、可复用的组件。每项能力以行为、数据和授权三类契约描述，加载前经过符号推理、穷尽状态探索、确定性模拟和随机属性测试。团队将其用于 Helix 的智能体管理、开发工具衔接及控制接口，试图解决代码生成加速后出现的验证与生产协调瓶颈。
+
+### 用途
+
+为智能体基础设施提供架构参考：显式定义状态机与权限，将验证放在模型之外，并让验证对象与执行对象保持一致。
+
+### 证据与限制
+
+属于 Datadog 的工程案例，未提供独立验证或广泛适用性测试；Helix 当时仍在推进生产上线，成本优势是观察到的潜力，不能视为已兑现收益。
+
+[原文](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)

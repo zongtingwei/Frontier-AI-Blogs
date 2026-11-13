@@ -1,0 +1,17 @@
+# Claude 接入 Microsoft 365 Copilot
+
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md)
+
+发布日期：2025-09-24
+
+文章宣布当时 Microsoft 365 Copilot 开始引入 Claude：Researcher 可选择 Opus 4.1，Copilot Studio 则提供 Sonnet 4 与 Opus 4.1，用于研究、工作流自动化及企业智能体构建。相关体验通过 Frontier Program 向符合条件且主动加入的客户推出，并需管理员启用访问。文章特别说明，Anthropic 模型托管于微软管理环境之外，适用 Anthropic 的条款。
+
+### 用途
+
+帮助企业理解研究助手与智能体开发平台的模型选择差异，并识别接入审批、托管位置和服务条款等评估要点。
+
+### 证据与限制
+
+这是当时的接入公告，未提供效果对比、可靠性评测或完整数据处理细节；推出范围受项目资格、许可和管理员设置限制。
+
+[原文](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)

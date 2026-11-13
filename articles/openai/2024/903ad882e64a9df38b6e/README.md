@@ -1,0 +1,17 @@
+# OpenAI 与《大西洋月刊》达成内容及产品合作
+
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2024.md) · [原文存档](original.md)
+
+发布日期：2024-05-29
+
+文章宣布 OpenAI 与《大西洋月刊》建立内容及产品合作，使其报道可在 ChatGPT 等产品中被发现，相关回答将附来源署名和全文链接。合作还包括产品团队优先接触 OpenAI 技术、提供反馈及应用案例；《大西洋月刊》当时正开发 Atlantic Labs 实验网站，计划试用 OpenAI 等技术探索服务新闻业务与读者的新功能。
+
+### 用途
+
+为研究出版商与 AI 平台的合作方式提供案例，涵盖内容发现、来源链接、产品反馈及实验性新闻服务。
+
+### 证据与限制
+
+公告未披露商业条款、上线覆盖范围或流量收益；有关新闻发现体验和读者增长的表述主要是合作目标。
+
+[原文](https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic)

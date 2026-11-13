@@ -97,6 +97,8 @@ def test_reading_indexes_separate_publishers_and_resolve_nested_links(tmp_path, 
     import archive.summaries as s
     monkeypatch.setattr(s, 'ROOT', tmp_path)
     (tmp_path / 'README.md').write_text('# Archive')
+    (tmp_path / 'indexes').mkdir()
+    (tmp_path / 'indexes/data.md').write_text('# Downloads')
     rows = []
     for rid, publisher, date in [('a','openai','2025-01-01'), ('b','anthropic','2026-01-01'),
                                  ('c','openai',None), ('d','openai','2026-02-01')]:
@@ -117,7 +119,7 @@ def test_reading_indexes_separate_publishers_and_resolve_nested_links(tmp_path, 
     for page in (tmp_path/'indexes/zh').rglob('*.md'):
         for target in re.findall(r'\]\(([^)]+)\)', page.read_text()):
             if not target.startswith('#'):
-                assert (page.parent/target).exists(), (page, target)
+                assert (page.parent/target.split('#')[0]).exists(), (page, target)
 
 
 def test_year_topics_keep_overlaps_other_articles_and_bounded_tables(tmp_path, monkeypatch):
@@ -148,3 +150,37 @@ def test_year_topics_keep_overlaps_other_articles_and_bounded_tables(tmp_path, m
     s.write_year_index(page, '未标注日期', rows[:1], '')
     assert '未标注日期</strong>' in page.read_text()
     assert '| — |' in page.read_text()
+
+
+def test_report_builds_reader_pages_and_public_downloads(tmp_path, monkeypatch):
+    import json
+    import yaml
+    import archive.summaries as s
+    import archive.pipeline as p
+    monkeypatch.setattr(s, 'ROOT', tmp_path)
+    monkeypatch.setattr(p, 'ROOT', tmp_path)
+    folder = tmp_path / 'articles/openai/2026/a'
+    folder.mkdir(parents=True)
+    rec = dict(id='a', source='openai', publisher='openai', status='archived',
+               title='Research', published_at='2026-01-01', path='articles/openai/2026/a',
+               url='https://example.org/a', canonical_url='https://example.org/a',
+               tags=['llm'], content_hash='hash', last_error='secret diagnostic')
+    header = dict(article_id='a', source_content_hash='hash', generator='local CLI', batch_id='private-run')
+    body = '# 研究摘要\n\n结果和具体限制。\n\n[原文](https://example.org/a)\n'
+    original = '---\n' + yaml.safe_dump(header) + '---\n\n' + body
+    (folder / 'summary.zh.md').write_text(original)
+    p.write_json(tmp_path / 'state/catalog.json', {'a':rec})
+    s.report()
+    reader = (folder / 'README.md').read_text()
+    assert reader.startswith('# 研究摘要\n') and '结果和具体限制。' in reader
+    assert 'hash' not in reader and 'private-run' not in reader and 'CLI' not in reader
+    assert (folder / 'summary.zh.md').read_text() == original
+    index = (tmp_path / 'indexes/zh/openai/all.md').read_text()
+    assert 'articles/openai/2026/a/README.md' in index and '<details>' in index
+    assert 'summary.zh.md' not in index
+    download = json.loads((tmp_path / 'indexes/public/openai.jsonl').read_text())
+    assert 'content_hash' not in download and download['summary_markdown'] == body.strip()
+    assert download['path'].endswith('/README.md')
+    assert (tmp_path / 'digests/README.md').exists()
+    assert (tmp_path / 'indexes/zh/openai/by-year/README.md').exists()
+    assert 'summary-validation.json' not in (tmp_path / 'reports/summaries.md').read_text()

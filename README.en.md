@@ -9,8 +9,8 @@
 <br /><br />
 
 <a href="reports/coverage.md"><img src="https://img.shields.io/badge/ARTICLES-2%2C709-8ce4c2?style=for-the-badge&amp;labelColor=15242e" alt="2,709 archived articles" /></a>
-<a href="indexes/zh/openai/README.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
-<a href="digests/"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
+<a href="reports/summaries.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
+<a href="digests/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
 ### Learn from the Blog
 
@@ -18,7 +18,7 @@ Official articles from OpenAI and Anthropic,<br />with Chinese summaries, archiv
 
 <a href="#read">Start reading</a> &nbsp; / &nbsp;
 <a href="#topics">Browse by topic</a> &nbsp; / &nbsp;
-<a href="digests/">Daily updates</a> &nbsp; / &nbsp;
+<a href="digests/README.md">Daily updates</a> &nbsp; / &nbsp;
 <a href="#data">Download data</a>
 
 </div>
@@ -37,14 +37,14 @@ Choose a company to view articles and Chinese summaries.
 <p>Model research, ChatGPT, Codex, and developer applications.</p>
 <p><strong>1,487 articles · Chinese summaries</strong></p>
 <p><a href="indexes/zh/openai/README.md"><strong>Browse OpenAI →</strong></a></p>
-<p><a href="indexes/zh/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/">Browse by year</a></p>
+<p><a href="indexes/zh/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/README.md">Browse by year</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
 <p>Model capabilities, alignment, interpretability, and Claude applications.</p>
 <p><strong>1,222 articles · Chinese summaries</strong></p>
 <p><a href="indexes/zh/anthropic/README.md"><strong>Browse Anthropic →</strong></a></p>
-<p><a href="indexes/zh/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/">Browse by year</a></p>
+<p><a href="indexes/zh/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/README.md">Browse by year</a></p>
 </td>
 </tr>
 </table>
@@ -72,7 +72,7 @@ Choose a company to view articles and Chinese summaries.
 
 New articles and recent revisions are checked daily; historical content is reviewed weekly.
 
-**[Browse the update log →](digests/)** &nbsp;·&nbsp; [View archive coverage](reports/coverage.md)
+**[Browse the update log →](digests/README.md)** &nbsp;·&nbsp; [View archive coverage](reports/coverage.md)
 
 <details>
 <summary><strong>Sources</strong></summary>
@@ -89,5 +89,5 @@ New articles and recent revisions are checked daily; historical content is revie
 
 Article indexes and Chinese summaries are available as JSONL for search, note-taking, and research tools.
 
-- **[Complete article index](indexes/all.jsonl)** — Titles, sources, dates, topics, and archive paths.
-- **[OpenAI summary data](indexes/zh/openai/summaries.jsonl)** / **[Anthropic summary data](indexes/zh/anthropic/summaries.jsonl)** — Chinese titles and summaries, topics, and original links.
+- **[Download the article index](indexes/data.md#articles)** — Titles, sources, dates, topics, and archive paths.
+- **[OpenAI summary data](indexes/data.md#openai)** / **[Anthropic summary data](indexes/data.md#anthropic)** — Chinese titles and summaries, topics, and original links.

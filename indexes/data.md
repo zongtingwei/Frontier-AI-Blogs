@@ -1,0 +1,35 @@
+# 数据下载
+
+[返回仓库首页](../README.md)
+
+文件格式为 JSONL，每行一篇文章。在线阅读请使用 [文章索引](zh/all.md)。
+
+| 数据集 | 条目数 | 下载 |
+| :--- | ---: | :--- |
+| [文章索引](#articles) | 2,709 | [下载 JSONL](public/articles.jsonl?raw=1) |
+| [OpenAI 中文摘要](#openai) | 1,487 | [下载 JSONL](public/openai.jsonl?raw=1) |
+| [Anthropic 中文摘要](#anthropic) | 1,222 | [下载 JSONL](public/anthropic.jsonl?raw=1) |
+
+<a id="articles"></a>
+
+## 文章索引
+
+字段：公司、标题、发布日期、专题、原文链接、阅读页路径。
+
+[下载 文章索引](public/articles.jsonl?raw=1)
+
+<a id="openai"></a>
+
+## OpenAI 中文摘要
+
+字段：公司、中文标题、原文标题、发布日期、专题、阅读页路径、原文链接、中文摘要。
+
+[下载 OpenAI 中文摘要](public/openai.jsonl?raw=1)
+
+<a id="anthropic"></a>
+
+## Anthropic 中文摘要
+
+字段：公司、中文标题、原文标题、发布日期、专题、阅读页路径、原文链接、中文摘要。
+
+[下载 Anthropic 中文摘要](public/anthropic.jsonl?raw=1)

@@ -9,8 +9,8 @@
 <br /><br />
 
 <a href="reports/coverage.md"><img src="https://img.shields.io/badge/ARTICLES-2%2C709-8ce4c2?style=for-the-badge&amp;labelColor=15242e" alt="2,709 archived articles" /></a>
-<a href="indexes/zh/openai/README.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
-<a href="digests/"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
+<a href="reports/summaries.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
+<a href="digests/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
 ### Learn from the Blog
 
@@ -18,7 +18,7 @@
 
 <a href="#read">开始阅读</a> &nbsp; / &nbsp;
 <a href="#topics">按专题浏览</a> &nbsp; / &nbsp;
-<a href="digests/">每日更新</a> &nbsp; / &nbsp;
+<a href="digests/README.md">每日更新</a> &nbsp; / &nbsp;
 <a href="#data">数据下载</a>
 
 </div>
@@ -37,14 +37,14 @@
 <p>模型研究、ChatGPT、Codex 与开发者应用。</p>
 <p><strong>1,487 篇文章 · 中文摘要</strong></p>
 <p><a href="indexes/zh/openai/README.md"><strong>浏览 OpenAI →</strong></a></p>
-<p><a href="indexes/zh/openai/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/">按年份浏览</a></p>
+<p><a href="indexes/zh/openai/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/README.md">按年份浏览</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
 <p>模型能力、对齐、可解释性与 Claude 应用。</p>
 <p><strong>1,222 篇文章 · 中文摘要</strong></p>
 <p><a href="indexes/zh/anthropic/README.md"><strong>浏览 Anthropic →</strong></a></p>
-<p><a href="indexes/zh/anthropic/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/">按年份浏览</a></p>
+<p><a href="indexes/zh/anthropic/all.md">全部文章</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/README.md">按年份浏览</a></p>
 </td>
 </tr>
 </table>
@@ -72,7 +72,7 @@
 
 每天收录新文章、检查近期修订，每周复查历史内容。
 
-**[查看更新记录 →](digests/)** &nbsp;·&nbsp; [查看收录概览](reports/coverage.md)
+**[查看更新记录 →](digests/README.md)** &nbsp;·&nbsp; [查看收录概览](reports/coverage.md)
 
 <details>
 <summary><strong>查看收录来源</strong></summary>
@@ -89,5 +89,5 @@
 
 提供 JSONL 格式的文章索引和中文摘要，可用于搜索、笔记和研究工具。
 
-- **[文章总索引](indexes/all.jsonl)** — 标题、来源、日期、专题和归档路径。
-- **[OpenAI 摘要数据](indexes/zh/openai/summaries.jsonl)** / **[Anthropic 摘要数据](indexes/zh/anthropic/summaries.jsonl)** — 中文标题、摘要、专题和原文链接。
+- **[文章索引下载](indexes/data.md#articles)** — 标题、来源、日期、专题和归档路径。
+- **[OpenAI 摘要数据](indexes/data.md#openai)** / **[Anthropic 摘要数据](indexes/data.md#anthropic)** — 中文标题、摘要、专题和原文链接。

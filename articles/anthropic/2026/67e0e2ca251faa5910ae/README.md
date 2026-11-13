@@ -1,0 +1,17 @@
+# Code Review正式发布
+
+[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md)
+
+发布日期：2026-10-15
+
+文章宣布Code Review结束研究预览，面向当时的Claude Team和Enterprise组织正式发布。官方称多数审查由约20分钟缩短至6至10分钟，并改善问题描述，允许管理员为各仓库选择Quick、Standard或Deep级别。管理员启用服务、安装GitHub App并选定仓库后，新PR会自动触发审查；符合条件的企业组织还可申领限期促销额度。
+
+### 用途
+
+为工程团队评估自动PR审查提供配置入口、审查深度和耗时信息，便于按仓库重要性安排审查流程与试用预算。
+
+### 证据与限制
+
+速度与质量提升属于官方报告，文中未提供独立对照、漏报率或误报率。正式开放范围与促销条件均为当时安排，额度申领期限和有效期另有限制。
+
+[原文](https://claude.com/resources/articles/code-review-is-now-generally-available)

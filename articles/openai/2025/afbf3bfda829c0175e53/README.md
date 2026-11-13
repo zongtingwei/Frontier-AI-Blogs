@@ -1,0 +1,17 @@
+# 使用ChatGPT辅助战略规划
+
+[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md)
+
+发布日期：2025-04-08
+
+这是一则关于ChatGPT辅助战略规划的演示介绍。页面概括了分析背景、生成备选方案，以及把决策转化为后续行动三个用途。
+
+### 用途
+
+提供一个简明的战略规划辅助流程，可作为探索演示内容的入口。
+
+### 证据与限制
+
+原文未展示实际规划案例、提示词、实施步骤或决策质量评估。
+
+[原文](https://openai.com/business/learn/strategic-planning-with-chatgpt)

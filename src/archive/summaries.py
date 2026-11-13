@@ -8,7 +8,6 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
-from html import escape
 import json
 from pathlib import Path
 import posixpath
@@ -21,6 +20,7 @@ import unicodedata
 import yaml
 
 from archive.pipeline import ROOT, read_json, write_json, now, summary_current
+from archive.reader import table, folded_months
 
 CACHE = ROOT / '.cache/summary-backfill'
 FIELDS = ('article_id', 'title_zh', 'summary', 'value', 'limitations', 'source_anchor')
@@ -44,12 +44,14 @@ def write_article_index(page, title, rows, navigation):
         year = (row.get('published_at') or '')[:4] or '未标注日期'
         groups.setdefault(year, []).append(row)
     lines = [f'# {title}', '', navigation, '', f'共 {len(rows):,} 篇中文摘要。', '']
-    if len(groups) > 1:
-        lines += [' · '.join(f'[{year}](#{year})' for year in groups), '']
+    lines += ['展开年份后，点击月份查看文章。', '', '| 年份 | 文章数 |', '| :--- | ---: |']
+    lines += [f'| [{year}](#{year}) | {len(items):,} |' for year, items in groups.items()]
+    lines.append('')
     for year, articles in groups.items():
         lines += [f'## {year}', '']
-        lines += [article_link(row, page) for row in articles]
-        lines.append('')
+        lines += ['<details>', f'<summary>查看 {len(articles):,} 篇文章</summary>', '']
+        lines += folded_months(articles, page, ROOT)
+        lines += ['</details>', '']
     page.write_text('\n'.join(lines)+'\n')
 
 
@@ -74,30 +76,7 @@ def write_year_index(page, title, rows, navigation):
     lines += ['', '点击月份展开列表，点击标题查看中文摘要。多专题文章会在对应分类中重复出现。', '']
     for topic, label in sections:
         lines += [f'<a id="{topic}"></a>', '', f'## {label}', '']
-        months = {}
-        for row in groups[topic]:
-            month = row['published_at'][5:7] + ' 月' if row.get('published_at') else '未标注日期'
-            months.setdefault(month, []).append(row)
-        if not months:
-            lines += ['暂无文章。', '']
-        batches = []
-        for month, articles in months.items():
-            for start in range(0, len(articles), 25):
-                chunk = articles[start:start + 25]
-                label = f'{month}（{start + 1}–{start + len(chunk)} / {len(articles)}）' if len(articles) > 25 else month
-                batches.append((label, chunk))
-        for month, articles in batches:
-            lines += ['<details>', f'<summary><strong>{month}</strong> · {len(articles)} 篇</summary>', '',
-                      '| 日期 | 文章（中文摘要） | 原&#8288;文 |', '| :--- | :--- | :---: |']
-            for row in articles:
-                text = escape(row['title_zh']).replace('|', '&#124;').replace('\n', ' ')
-                text = re.sub(r'([\\\[\]*_`])', r'\\\1', text)
-                target = posixpath.relpath(row['path'], page.parent.relative_to(ROOT).as_posix())
-                source = row.get('source_url', '').replace('(', '%28').replace(')', '%29')
-                original_link = f'[↗]({source})' if source else '—'
-                date = row['published_at'][5:].replace('-', '&#8209;') if row.get('published_at') else '—'
-                lines.append(f'| {date} | [{text}]({target}) | {original_link} |')
-            lines += ['', '</details>', '']
+        lines += folded_months(groups[topic], page, ROOT, short_date=True)
         lines += ['[返回分类](#top)', '', '---', '']
     page.write_text('\n'.join(lines) + '\n')
 
@@ -123,6 +102,12 @@ def write_reading_indexes(rows):
             year_label = '未标注日期' if year == 'undated' else year
             write_year_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
                                 f'[{label} 文章索引](../README.md) · [全部文章](../all.md)')
+        year_lines = [f'# {label} · 按年份浏览', '', f'[{label} 文章索引](../README.md)', '',
+                      '| 年份 | 文章数 |', '| :--- | ---: |']
+        year_lines += [f'| [{"未标注日期" if year == "undated" else year}]({year}.md) | {len(items):,} |'
+                       for year, items in years.items()]
+        (folder / 'by-year').mkdir(exist_ok=True)
+        (folder / 'by-year/README.md').write_text('\n'.join(year_lines) + '\n')
         page = folder / 'README.md'
         lines = [f'# {label} 文章索引', '', '[返回仓库首页](../../../README.md)', '',
                  f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部文章](all.md)**', '',
@@ -133,8 +118,8 @@ def write_reading_indexes(rows):
             f'[{"未标注日期" if year == "undated" else year}（{len(articles)}）](by-year/{year}.md)'
             for year, articles in years.items()), '', '## 最近发布', '']
         dated = [r for r in selected if r.get('published_at')]
-        lines += [article_link(r, page) for r in dated[:12]]
-        lines += ['', '[下载中文摘要（JSONL）](summaries.jsonl)', '']
+        lines += table(dated[:12], page, ROOT)
+        lines += ['', f'[数据下载](../../data.md#{publisher})', '']
         page.write_text('\n'.join(lines))
     # Existing shared URLs remain useful as source selectors, without mixed feeds.
     for topic in FOCUS + ('all',):
@@ -320,6 +305,7 @@ def generate(batch, index, stop, timeout):
 
 
 def report():
+    (ROOT / 'indexes').mkdir(exist_ok=True)
     records = read_json(ROOT / 'state/catalog.json', {})
     rows, pending = [], []
     for r in records.values():
@@ -329,9 +315,19 @@ def report():
             p = ROOT / r['path'] / 'summary.zh.md'
             text = p.read_text(); content = text.split('---', 2)[-1].strip()
             title = next((line[2:] for line in content.splitlines() if line.startswith('# ')), r['title'])
+            reader_path = ROOT / r['path'] / 'README.md'
+            year = (r.get('published_at') or '')[:4] or 'undated'
+            index = f'../../../../indexes/zh/{r["publisher"]}'
+            heading, body = content.split('\n', 1)
+            body = re.sub(r'(?m)^(?:\*\*)?(?:阅读价值|研究价值|应用价值)：(?:\*\*)?', '### 用途\n\n', body)
+            body = re.sub(r'(?m)^(?:\*\*)?(?:证据与限制|证据限制)：(?:\*\*)?', '### 证据与限制\n\n', body)
+            reader_path.write_text(heading + '\n\n' +
+                f'[{PUBLISHER_LABELS[r["publisher"]]} 文章索引]({index}/README.md) · '
+                f'[按年份浏览]({index}/by-year/{year}.md) · [原文存档](original.md)\n\n' +
+                (f'发布日期：{r["published_at"]}\n\n' if r.get('published_at') else '') + body.strip() + '\n')
             rows.append(dict(article_id=r['id'], publisher=r['publisher'], title_zh=title,
                              original_title=r['title'], published_at=r.get('published_at'),
-                             tags=r.get('tags', []), path=r['path']+'/summary.zh.md',
+                             tags=r.get('tags', []), path=r['path']+'/README.md',
                              source_url=r['canonical_url'], content_hash=r['content_hash'], summary_markdown=content))
         else:
             pending.append(dict(id=r['id'], publisher=r['publisher'], path=r['path'],
@@ -351,16 +347,55 @@ def report():
     (ROOT / 'indexes/summaries.zh.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False)+'\n' for x in rows))
     labels = TOPIC_LABELS
     write_reading_indexes(rows)
+    write_downloads(records, rows)
+    # Refresh reader pages after the summaries are ready, without creating a new run.
+    from archive.pipeline import write_digest, write_digest_index, write_year_directories, write_public_catalog, write_topic_directories
+    write_year_directories(records)
+    write_public_catalog(records)
+    write_topic_directories()
+    write_digest_index(records)
+    for digest in (ROOT / 'digests').rglob('*.json'):
+        data = read_json(digest, {})
+        if all(k in data for k in ('date', 'new', 'updated')):
+            write_digest(records, digest, data)
     lines = ['# 中文摘要概览', '', f'更新：{summary["updated_at"]}', '',
              f"已归档 **{summary['originals_available']:,} 篇**文章，其中 **{len(rows):,} 篇**有对应当前正文的中文摘要。", '',
              '| 专题 | 归档文章 | 中文摘要 |', '|---|---:|---:|']
     for t in FOCUS:
         lines.append(f"| {labels[t]} | {summary['topics'][t]['total']} | {summary['topics'][t]['summarized']} |")
     lines += ['', '一篇文章可属于多个专题。', '',
-              '[OpenAI 文章索引](../indexes/zh/openai/README.md) · [Anthropic 文章索引](../indexes/zh/anthropic/README.md)', '',
-              '校验记录：[格式与原文校验](summary-validation.json) · [摘要抽查](summary-audit.json)。']
+              '[OpenAI 文章索引](../indexes/zh/openai/README.md) · [Anthropic 文章索引](../indexes/zh/anthropic/README.md)']
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
     return summary
+
+
+def write_downloads(records, rows):
+    """Publish data fields readers use, separate from crawler and model state."""
+    folder = ROOT / 'indexes/public'
+    folder.mkdir(parents=True, exist_ok=True)
+    fields = ('article_id', 'publisher', 'title_zh', 'original_title', 'published_at',
+              'tags', 'path', 'source_url', 'summary_markdown')
+    data = [{key: row.get(key) for key in fields} for row in rows]
+    exports = [('articles', '文章索引', [
+        dict(article_id=r['id'], publisher=r['publisher'], title=r.get('title'),
+             published_at=r.get('published_at'), tags=r.get('tags', []),
+             source_url=r.get('canonical_url') or r['url'],
+             path=r['path']+'/README.md' if r.get('path') and (ROOT/r['path']/'README.md').exists() else None)
+        for r in records.values() if r['status'] == 'archived'])]
+    exports += [(p, f'{label} 中文摘要', [r for r in data if r['publisher'] == p])
+                for p, label in PUBLISHER_LABELS.items()]
+    lines = ['# 数据下载', '', '[返回仓库首页](../README.md)', '',
+             '文件格式为 JSONL，每行一篇文章。在线阅读请使用 [文章索引](zh/all.md)。', '',
+             '| 数据集 | 条目数 | 下载 |', '| :--- | ---: | :--- |']
+    for key, label, items in exports:
+        (folder / f'{key}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in items))
+        lines.append(f'| [{label}](#{key}) | {len(items):,} | [下载 JSONL](public/{key}.jsonl?raw=1) |')
+    for key, label, _ in exports:
+        lines += ['', f'<a id="{key}"></a>', '', f'## {label}', '',
+                  '字段：公司、标题、发布日期、专题、原文链接、阅读页路径。' if key == 'articles' else
+                  '字段：公司、中文标题、原文标题、发布日期、专题、阅读页路径、原文链接、中文摘要。', '',
+                  f'[下载 {label}](public/{key}.jsonl?raw=1)']
+    (ROOT / 'indexes/data.md').write_text('\n'.join(lines) + '\n')
 
 
 def read_summary(path):

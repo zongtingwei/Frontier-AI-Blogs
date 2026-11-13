@@ -135,7 +135,7 @@ def test_reader_pages_exclude_diagnostics_but_retries_remain(tmp_path, monkeypat
     p.publish(records, states, {'new': ['saved', 'missing'], 'updated': [], 'failed': ['missing']},
               '2026-11-13T00:00:00+00:00', 'daily')
     coverage = (tmp_path / 'reports/coverage.md').read_text()
-    digest = next((tmp_path / 'digests').rglob('*.md')).read_text()
+    digest = next((tmp_path / 'digests').glob('*/*/*-openai.md')).read_text()
     assert '**1 篇**' in coverage
     assert 'Available article' in digest
     for text in (coverage, digest):
@@ -147,3 +147,6 @@ def test_reader_pages_exclude_diagnostics_but_retries_remain(tmp_path, monkeypat
     assert pending[0]['last_error']
     assert json.loads((tmp_path / 'reports/latest-run.json').read_text())['status'] == 'partial'
     assert records['saved']['last_error'] == '403 Client Error: Forbidden'
+    exported = [json.loads(line) for line in (tmp_path / 'indexes/all.jsonl').read_text().splitlines()]
+    assert len(exported) == 1 and exported[0]['id'] == 'saved'
+    assert 'last_error' not in exported[0] and 'status' not in exported[0]
