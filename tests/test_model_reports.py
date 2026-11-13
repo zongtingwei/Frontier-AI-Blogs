@@ -155,3 +155,13 @@ def test_overview_extraction_excludes_later_method_sections():
     result=report_overview(source)
     assert overview in result
     assert 'Detailed method section' not in result
+
+
+def test_month_only_recent_reports_receive_daily_revision_checks():
+    from datetime import datetime, timezone
+    at=datetime(2026,11,14,tzinfo=timezone.utc)
+    assert m.recently_published({'publication_label':'November 2026'}, {}, at)
+    assert m.recently_published({'publication_label':'October 2026'}, {}, at)
+    assert not m.recently_published({'publication_label':'September 2026'}, {}, at)
+    assert m.recently_published({'record_id':'r'}, {'r':{'published_at':'2026-11-01'}}, at)
+    assert not m.recently_published({}, {}, at)

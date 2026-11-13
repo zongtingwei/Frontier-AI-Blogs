@@ -396,6 +396,23 @@ def persist(entry, fetched, decision, records, root=ROOT):
     return 'new' if previous_hash is None else 'updated' if previous_hash!=rec['content_hash'] else 'unchanged'
 
 
+def recently_published(entry, records, at=None):
+    at = at or datetime.now(timezone.utc)
+    cutoff = (at - timedelta(days=30)).date().isoformat()
+    rec = records.get(entry.get('record_id'), {})
+    date = entry.get('published_at') or rec.get('published_at')
+    if date:
+        return date >= cutoff
+    label = entry.get('publication_label') or rec.get('publication_label') or ''
+    try:
+        month = datetime.strptime(label, '%B %Y').strftime('%Y-%m')
+    except ValueError:
+        return False
+    # Month-only dates stay imprecise, but current/recent months still receive
+    # daily revision checks rather than silently falling into the weekly queue.
+    return month >= cutoff[:7]
+
+
 def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only=False, refresh=False):
     from archive.english_summaries import credentials
     records=read_json(root/'state/catalog.json',{})
@@ -415,7 +432,7 @@ def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only
             decision = dict(overrides[entry['url']], reviewed=True, scope_version=SCOPE_VERSION, method='source_checked_override')
             if not decision['include']:
                 return {}, decision
-        recent = (entry.get('published_at') or '') >= (datetime.now(timezone.utc)-timedelta(days=30)).date().isoformat()
+        recent = recently_published(entry, records)
         recent_cutoff = (datetime.now(timezone.utc)-timedelta(hours=20)).isoformat()
         due=refresh or entry.get('last_checked_at','') < (recent_cutoff if recent else cutoff)
         old=entry.get('fetched',{})
