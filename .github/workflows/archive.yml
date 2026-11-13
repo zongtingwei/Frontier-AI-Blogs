@@ -64,7 +64,7 @@ jobs:
           failures = {k:v for k,v in states.items() if v.get('discovery_health') == 'failed'}
           for name, state in states.items():
               if state.get('errors'):
-                  print(f'::warning::{name}: one or more discovery endpoints failed; see reports/coverage.md. Other channels found {state.get("discovered_this_run", 0)} URLs.')
+                  print(f'::warning::{name}: one or more discovery endpoints failed; see state/sources.json. Other channels found {state.get("discovered_this_run", 0)} URLs.')
           if failures:
               raise SystemExit(f'Source coverage lost or inventory unexpectedly shrank (archive saved): {list(failures)}')
           PY

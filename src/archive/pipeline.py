@@ -330,6 +330,43 @@ def write_article(rec, body):
     write_json(folder / 'metadata.json', rec)
 
 
+def write_coverage(records):
+    """Render reader-facing coverage; diagnostics stay in state and run logs."""
+    archived = [r for r in records.values() if r['status'] == 'archived']
+    labels = {
+        'openai': 'OpenAI', 'openai-developers': 'OpenAI Developers',
+        'anthropic': 'Anthropic', 'claude': 'Claude',
+        'claude-developers': 'Claude Developers', 'alignment': 'Alignment Science',
+        'transformer-circuits': 'Transformer Circuits',
+    }
+    lines = ['# 收录概览', '', f'更新：{now()}', '',
+             f'已收录 **{len(archived):,} 篇**官方文章，按来源浏览：', '',
+             '| 来源 | 已收录文章 |', '|---|---:|']
+    for sid in dict.fromkeys([*labels, *(r['source'] for r in archived)]):
+        count = sum(r['source'] == sid for r in archived)
+        if count:
+            lines.append(f'| {labels.get(sid, sid)} | {count:,} |')
+    lines += ['', '## 开始阅读', '',
+              '- [OpenAI 阅读索引](../indexes/zh/openai/README.md)',
+              '- [Anthropic / Claude 阅读索引](../indexes/zh/anthropic/README.md)',
+              '- [更新记录](../digests/)']
+    (ROOT / 'reports').mkdir(exist_ok=True)
+    (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')
+
+
+def write_digest(records, digest, data):
+    """Publish available articles without exposing retry queues or run status."""
+    archived = {rid: r for rid, r in records.items() if r['status'] == 'archived'}
+    lines = [f"# {data['date']} 收录更新", '',
+             '本页汇总当天新增收录与正文修订，条目前的日期为文章发布日期。', '']
+    for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
+        lines += [f'## {label}', '']
+        items = [archived[rid] for rid in data[kind] if rid in archived]
+        lines += [f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})" for r in items] or ['暂无。']
+        lines.append('')
+    digest.with_suffix('.md').write_text('\n'.join(lines) + '\n')
+
+
 def publish(records, source_states, events, started, mode):
     rows = sorted(records.values(), key=lambda x: (x.get('published_at') or '', x['id']), reverse=True)
     (ROOT / 'indexes').mkdir(exist_ok=True)
@@ -347,15 +384,7 @@ def publish(records, source_states, events, started, mode):
     for year in years:
         path = ROOT / 'indexes/by-year' / f'{year}.md'; path.parent.mkdir(exist_ok=True)
         path.write_text(f'# {year}\n\n' + ''.join(f"- {r.get('published_at') or '日期待核实'} · [{r.get('title') or r['url']}]({r.get('canonical_url') or r['url']})\n" for r in rows if year_of(r) == year))
-    report = ['# 收录覆盖报告', '', f'更新：{now()}', '', '范围：配置中七个官方来源的英文/默认语言文章；翻译镜像、视频、普通产品页不计入。数字为规范链接去重后的已发现条目，不代表互联网绝对全量。', '', '| 来源 | 已发现 | 正文归档 | 待获取 | 日期未知 | 本轮发现入口 |', '|---|---:|---:|---:|---:|---|']
-    for sid, state in source_states.items():
-        subset = [r for r in rows if r['source'] == sid]
-        report.append(f"| {sid} | {len(subset)} | {sum(r['status']=='archived' for r in subset)} | {sum(r['status']=='pending' for r in subset)} | {sum(not r.get('published_at') for r in subset)} | {'成功' if not state.get('errors') else '部分失败'} |")
-    report += ['', '正文为自动提取结果，包含图表链接和相关资源；交互组件、视频和 PDF 全文不保证被保留。关键词标签为初筛，中文精选由每日推送阅读原文后生成。', '', '## 发现入口异常']
-    report += [f"- {sid}: {e['url']} — {e['error']}" for sid, state in source_states.items() for e in state.get('errors', [])] or ['- 无']
-    report += ['', '## 待处理正文', ''] + [f"- [{r.get('title') or r['url']}]({r['url']}): {r.get('last_error') or '尚未抓取'}" for r in pending]
-    (ROOT / 'reports').mkdir(exist_ok=True)
-    (ROOT / 'reports/coverage.md').write_text('\n'.join(report) + '\n')
+    write_coverage(records)
     partial = bool(pending or any(s.get('errors') or s.get('discovery_health') == 'failed' for s in source_states.values()))
     result = dict(started_at=started, finished_at=now(), mode=mode, status='partial' if partial else 'success',
                   discovered=len(rows), archived=sum(r['status']=='archived' for r in rows), pending=len(pending),
@@ -368,11 +397,7 @@ def publish(records, source_states, events, started, mode):
         old[kind] = list(dict.fromkeys(old[kind] + events[kind]))
     old['runs'].append(result)
     write_json(digest, old)
-    lines = [f"# {old['date']} 归档增量", '', f"运行状态：{result['status']}；累计收录 {result['archived']} 篇；待处理 {result['pending']} 篇。", '', '历史回填不等于今日发表。请根据 published_at 区分新发布与历史补录。', '']
-    for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
-        lines += [f'## {label}', '']
-        lines += [f"- {records[i].get('published_at') or '日期待核实'} · [{records[i].get('title') or records[i]['url']}]({records[i].get('canonical_url') or records[i]['url']})" for i in old[kind] if i in records]
-    digest.with_suffix('.md').write_text('\n'.join(lines) + '\n')
+    write_digest(records, digest, old)
     print(json.dumps(result, ensure_ascii=False), flush=True)
 
 

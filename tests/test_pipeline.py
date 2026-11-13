@@ -115,3 +115,35 @@ def test_redundant_endpoint_failure_is_visible_but_not_total_outage():
     assert discovery_health(0, [{'error':'offline'}], 100) == 'failed'
     assert discovery_health(20, [], 100) == 'failed'
     assert discovery_health(100, [], 100) == 'healthy'
+
+
+def test_reader_pages_exclude_diagnostics_but_retries_remain(tmp_path, monkeypatch):
+    import archive.pipeline as p
+    monkeypatch.setattr(p, 'ROOT', tmp_path)
+    (tmp_path / 'state').mkdir()
+    (tmp_path / 'config').mkdir()
+    (tmp_path / 'config/topics.yaml').write_text('{}')
+    records = {
+        'saved': dict(id='saved', source='openai', publisher='openai', status='archived',
+                      title='Available article', url='https://openai.com/index/saved',
+                      last_error='403 Client Error: Forbidden'),
+        'missing': dict(id='missing', source='openai', publisher='openai', status='pending',
+                        title='Unavailable article', url='https://openai.com/index/missing',
+                        last_error='incomplete extraction: 11 words'),
+    }
+    states = {'openai': {'errors': [{'url': 'https://openai.com/news/', 'error': '403 Client Error'}]}}
+    p.publish(records, states, {'new': ['saved', 'missing'], 'updated': [], 'failed': ['missing']},
+              '2026-11-13T00:00:00+00:00', 'daily')
+    coverage = (tmp_path / 'reports/coverage.md').read_text()
+    digest = next((tmp_path / 'digests').rglob('*.md')).read_text()
+    assert '**1 篇**' in coverage
+    assert 'Available article' in digest
+    for text in (coverage, digest):
+        for internal in ('403', 'incomplete extraction', 'Unavailable article',
+                         '待处理', '发现入口异常', 'partial', '运行状态'):
+            assert internal not in text
+    pending = [json.loads(line) for line in (tmp_path / 'state/pending.jsonl').read_text().splitlines()]
+    assert len(pending) == 2
+    assert pending[0]['last_error']
+    assert json.loads((tmp_path / 'reports/latest-run.json').read_text())['status'] == 'partial'
+    assert records['saved']['last_error'] == '403 Client Error: Forbidden'
