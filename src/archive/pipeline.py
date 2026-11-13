@@ -464,6 +464,8 @@ def publish(records, source_states, events, started, mode):
     old['runs'].append(result)
     write_json(digest, old)
     write_digest(records, digest, old)
+    from archive.english import write_english_pages
+    write_english_pages(records, ROOT)
     print(json.dumps(result, ensure_ascii=False), flush=True)
 
 

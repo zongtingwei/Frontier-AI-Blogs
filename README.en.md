@@ -8,9 +8,9 @@
 
 <br /><br />
 
-<a href="reports/coverage.md"><img src="https://img.shields.io/badge/ARTICLES-2%2C709-8ce4c2?style=for-the-badge&amp;labelColor=15242e" alt="2,709 archived articles" /></a>
-<a href="reports/summaries.md"><img src="https://img.shields.io/badge/SUMMARIES-中文-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
-<a href="digests/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
+<a href="reports/coverage.en.md"><img src="https://img.shields.io/badge/ARTICLES-2%2C709-8ce4c2?style=for-the-badge&amp;labelColor=15242e" alt="2,709 archived articles" /></a>
+<a href="reports/summaries.en.md"><img src="https://img.shields.io/badge/SUMMARIES-Chinese-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="Chinese summaries" /></a>
+<a href="digests/en/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
 ### Learn from the Blog
 
@@ -18,7 +18,7 @@ Official articles from OpenAI and Anthropic,<br />with Chinese summaries, archiv
 
 <a href="#read">Start reading</a> &nbsp; / &nbsp;
 <a href="#topics">Browse by topic</a> &nbsp; / &nbsp;
-<a href="digests/README.md">Daily updates</a> &nbsp; / &nbsp;
+<a href="digests/en/README.md">Daily updates</a> &nbsp; / &nbsp;
 <a href="#data">Download data</a>
 
 </div>
@@ -28,23 +28,23 @@ Official articles from OpenAI and Anthropic,<br />with Chinese summaries, archiv
 <a id="read"></a>
 ## 📚 Browse by company
 
-Choose a company to view articles and Chinese summaries.
+Choose a company to read original articles. Chinese summaries are linked separately.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="indexes/zh/openai/README.md"><img src="assets/openai.svg" width="100%" alt="OpenAI" /></a>
+<a href="indexes/en/openai/README.md"><img src="assets/openai.svg" width="100%" alt="OpenAI" /></a>
 <p>Model research, ChatGPT, Codex, and developer applications.</p>
-<p><strong>1,487 articles · Chinese summaries</strong></p>
-<p><a href="indexes/zh/openai/README.md"><strong>Browse OpenAI →</strong></a></p>
-<p><a href="indexes/zh/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/README.md">Browse by year</a></p>
+<p><strong>1,487 articles · Original titles</strong></p>
+<p><a href="indexes/en/openai/README.md"><strong>Browse OpenAI →</strong></a></p>
+<p><a href="indexes/en/openai/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/en/openai/by-year/README.md">Browse by year</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="indexes/zh/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
+<a href="indexes/en/anthropic/README.md"><img src="assets/anthropic.svg" width="100%" alt="Anthropic" /></a>
 <p>Model capabilities, alignment, interpretability, and Claude applications.</p>
-<p><strong>1,222 articles · Chinese summaries</strong></p>
-<p><a href="indexes/zh/anthropic/README.md"><strong>Browse Anthropic →</strong></a></p>
-<p><a href="indexes/zh/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/zh/anthropic/by-year/README.md">Browse by year</a></p>
+<p><strong>1,222 articles · Original titles</strong></p>
+<p><a href="indexes/en/anthropic/README.md"><strong>Browse Anthropic →</strong></a></p>
+<p><a href="indexes/en/anthropic/all.md">All articles</a> &nbsp;·&nbsp; <a href="indexes/en/anthropic/by-year/README.md">Browse by year</a></p>
 </td>
 </tr>
 </table>
@@ -56,9 +56,9 @@ Choose a company to view articles and Chinese summaries.
 
 | Topic | Content | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
-| 🧠 **LLM research & capabilities** | Reasoning, multimodality, agents, evaluations, interpretability | [882 →](indexes/zh/openai/llm.md) | [946 →](indexes/zh/anthropic/llm.md) |
-| 💼 **Work & productivity** | Coding, knowledge work, tool use, enterprise workflows | [854 →](indexes/zh/openai/productivity.md) | [944 →](indexes/zh/anthropic/productivity.md) |
-| 🧬 **Biomedicine & life sciences** | Biology, drug discovery, healthcare, scientific research | [163 →](indexes/zh/openai/life-sciences.md) | [174 →](indexes/zh/anthropic/life-sciences.md) |
+| 🧠 **LLM research & capabilities** | Reasoning, multimodality, agents, evaluations, interpretability | [882 →](indexes/en/openai/llm.md) | [946 →](indexes/en/anthropic/llm.md) |
+| 💼 **Work & productivity** | Coding, knowledge work, tool use, enterprise workflows | [854 →](indexes/en/openai/productivity.md) | [944 →](indexes/en/anthropic/productivity.md) |
+| 🧬 **Biomedicine & life sciences** | Biology, drug discovery, healthcare, scientific research | [163 →](indexes/en/openai/life-sciences.md) | [174 →](indexes/en/anthropic/life-sciences.md) |
 
 <sub>Counts are per topic; an article may appear in more than one theme.</sub>
 
@@ -72,7 +72,7 @@ Choose a company to view articles and Chinese summaries.
 
 New articles and recent revisions are checked daily; historical content is reviewed weekly.
 
-**[Browse the update log →](digests/README.md)** &nbsp;·&nbsp; [View archive coverage](reports/coverage.md)
+**[Browse the update log →](digests/en/README.md)** &nbsp;·&nbsp; [View archive coverage](reports/coverage.en.md)
 
 <details>
 <summary><strong>Sources</strong></summary>
@@ -89,5 +89,5 @@ New articles and recent revisions are checked daily; historical content is revie
 
 Article indexes and Chinese summaries are available as JSONL for search, note-taking, and research tools.
 
-- **[Download the article index](indexes/data.md#articles)** — Titles, sources, dates, topics, and archive paths.
-- **[OpenAI summary data](indexes/data.md#openai)** / **[Anthropic summary data](indexes/data.md#anthropic)** — Chinese titles and summaries, topics, and original links.
+- **[Download the article index](indexes/data.en.md#articles)** — Titles, sources, dates, topics, and archive paths.
+- **[OpenAI summary data](indexes/data.en.md#openai)** / **[Anthropic summary data](indexes/data.en.md#anthropic)** — Chinese titles and summaries, topics, and original links.

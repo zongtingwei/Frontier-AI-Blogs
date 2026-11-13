@@ -366,6 +366,8 @@ def report():
     lines += ['', '一篇文章可属于多个专题。', '',
               '[OpenAI 文章索引](../indexes/zh/openai/README.md) · [Anthropic 文章索引](../indexes/zh/anthropic/README.md)']
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
+    from archive.english import write_english_pages
+    write_english_pages(records, ROOT)
     return summary
 
 

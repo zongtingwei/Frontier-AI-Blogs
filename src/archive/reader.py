@@ -9,10 +9,12 @@ def link_text(value):
     return re.sub(r'([\\\[\]*_`])', r'\\\1', value)
 
 
-def table(rows, page, root, short_date=False):
-    lines = ['| 日期 | 文章 | 原&#8288;文 |', '| :--- | :--- | :---: |']
+def table(rows, page, root, short_date=False, language='zh'):
+    english = language == 'en'
+    lines = ['| Date | Article | Source | Chinese summary |' if english else '| 日期 | 文章 | 原&#8288;文 |',
+             '| :--- | :--- | :---: | :---: |' if english else '| :--- | :--- | :---: |']
     for row in rows:
-        title = link_text(row['title_zh'])
+        title = link_text(row['title'] if english else row['title_zh'])
         source = row.get('source_url', '').replace('(', '%28').replace(')', '%29')
         target = posixpath.relpath(row['path'], page.parent.relative_to(root).as_posix()) if row.get('path') else source
         date = row.get('published_at') or '—'
@@ -20,25 +22,35 @@ def table(rows, page, root, short_date=False):
             date = date[5:]
         date = date.replace('-', '&#8209;')
         original = f'[↗]({source})' if source else '—'
-        lines.append(f'| {date} | [{title}]({target}) | {original} |')
+        line = f'| {date} | [{title}]({target}) | {original} |'
+        if english:
+            summary = row.get('summary_path')
+            summary = posixpath.relpath(summary, page.parent.relative_to(root).as_posix()) if summary else None
+            line += f' [Chinese]({summary}) |' if summary else ' — |'
+        lines.append(line)
     return lines
 
 
-def folded_months(rows, page, root, short_date=False):
+def folded_months(rows, page, root, short_date=False, language='zh'):
+    english = language == 'en'
+    undated = 'Undated' if english else '未标注日期'
     months = {}
     for row in sorted(rows, key=lambda r: (r.get('published_at') or '', r['article_id']), reverse=True):
-        month = row['published_at'][:7] if row.get('published_at') else '未标注日期'
+        month = row['published_at'][:7] if row.get('published_at') else undated
         months.setdefault(month, []).append(row)
     lines = []
     for month, articles in months.items():
-        label = month[5:] + ' 月' if short_date and month != '未标注日期' else month
+        label = month[5:] + ' 月' if short_date and month != undated and not english else month
         for start in range(0, len(articles), 25):
             chunk = articles[start:start + 25]
-            name = f'{label}（{start + 1}–{start + len(chunk)} / {len(articles)}）' if len(articles) > 25 else label
-            lines += ['<details>', f'<summary><strong>{name}</strong> · {len(chunk)} 篇</summary>', '']
-            lines += table(chunk, page, root, short_date)
+            name = f'{label} ({start + 1}–{start + len(chunk)} / {len(articles)})' if len(articles) > 25 else label
+            if not english and len(articles) > 25:
+                name = f'{label}（{start + 1}–{start + len(chunk)} / {len(articles)}）'
+            unit = ('article' if len(chunk) == 1 else 'articles') if english else '篇'
+            lines += ['<details>', f'<summary><strong>{name}</strong> · {len(chunk)} {unit}</summary>', '']
+            lines += table(chunk, page, root, short_date, language)
             lines += ['', '</details>', '']
-    return lines or ['暂无文章。', '']
+    return lines or ['No articles.' if english else '暂无文章。', '']
 
 
 def reading_row(rec, root, use_summary=True):
