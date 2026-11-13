@@ -1,6 +1,6 @@
 # Patrick J. McGovern 基金会借助 Claude 标准化资助评估
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Patrick J. McGovern 基金会开发 Grant Guardian，用 Claude 从不同格式的非营利组织财务材料中提取指标，并按照资助方标准生成统一档案。工具允许调整评估参数，例如避免仅因财务历史较短就将新机构标记为高风险，重点是指出需要进一步沟通的问题。案例称当时已有美国超过100家慈善机构使用，已处理数百项资助，并减少人工转录与核对工作。
 

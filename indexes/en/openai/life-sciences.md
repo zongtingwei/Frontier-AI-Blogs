@@ -1,12 +1,12 @@
 # OpenAI · 🧬 Biomedicine & life sciences
 
-[OpenAI articles](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
+[OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
 
-**69 articles** · English summaries and archived originals
+**69 blog posts** · English summaries and archived originals
 
-Expand a year, then a month to view articles.
+Expand a year, then a month to view blog posts.
 
-| Year | Articles |
+| Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 38 |
 | [2025](#2025) | 13 |
@@ -17,12 +17,12 @@ Expand a year, then a month to view articles.
 ## 2026
 
 <details>
-<summary>View 38 articles</summary>
+<summary>View 38 blog posts</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 3 articles</summary>
+<summary><strong>2026-11</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;10 | [Helping caregivers use AI in everyday life](../../../articles/openai/2026/0f0020abcf733229d29f/README.en.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) | [Chinese](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) |
 | 2026&#8209;11&#8209;10 | [Pushing voice agents further: inside four GPT-Live builds](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) | [Chinese](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) |
@@ -31,9 +31,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 4 articles</summary>
+<summary><strong>2026-10</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;10&#8209;23 | [Anima uses GPT-6 and GPT-Live to help clinics cut call wait times by at least 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.en.md) | [↗](https://openai.com/index/anima) | [Chinese](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) |
 | 2026&#8209;10&#8209;21 | [Using thousands of AI agents to uncover new leads in biological data](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.en.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) | [Chinese](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) |
@@ -43,9 +43,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 3 articles</summary>
+<summary><strong>2026-09</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;09&#8209;23 | [Introducing MentalHealthBench](../../../articles/openai/2026/3d7b9aab56c8f4fe22c0/README.en.md) | [↗](https://openai.com/index/introducing-mentalhealthbench) | [Chinese](../../../articles/openai/2026/3d7b9aab56c8f4fe22c0/README.md) |
 | 2026&#8209;09&#8209;10 | [How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules](../../../articles/openai/2026/39842fa0b34b37cbe3f7/README.en.md) | [↗](https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials) | [Chinese](../../../articles/openai/2026/39842fa0b34b37cbe3f7/README.md) |
@@ -54,9 +54,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 3 articles</summary>
+<summary><strong>2026-08</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;08&#8209;28 | [Meet Rosalind Workbench: Empowering every scientist to be their own research team](../../../articles/openai/2026/98839a3f342e5eefdb4d/README.en.md) | [↗](https://developers.openai.com/blog/rosalind-workbench) | [Chinese](../../../articles/openai/2026/98839a3f342e5eefdb4d/README.md) |
 | 2026&#8209;08&#8209;25 | [Meet the winners of OpenAI Build Week](../../../articles/openai/2026/d42bc163255efd8daeee/README.en.md) | [↗](https://developers.openai.com/blog/build-week-winners) | [Chinese](../../../articles/openai/2026/d42bc163255efd8daeee/README.md) |
@@ -65,9 +65,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 4 articles</summary>
+<summary><strong>2026-07</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;28 | [Scientific Computing in the Age of Agentic AI](../../../articles/openai/2026/824b5ba22f1e74f57103/README.en.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) | [Chinese](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) |
@@ -77,9 +77,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-06</strong> · 9 articles</summary>
+<summary><strong>2026-06</strong> · 9 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;06&#8209;30 | [Inside Genebench-Pro](../../../articles/openai/2026/617f45738c65d6baaf10/README.en.md) | [↗](https://openai.com/index/genebench-pro/case-studies) | [Chinese](../../../articles/openai/2026/617f45738c65d6baaf10/README.md) |
 | 2026&#8209;06&#8209;30 | [Introducing GeneBench-Pro](../../../articles/openai/2026/0b8dc2473cab870ca249/README.en.md) | [↗](https://openai.com/index/introducing-genebench-pro) | [Chinese](../../../articles/openai/2026/0b8dc2473cab870ca249/README.md) |
@@ -94,9 +94,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-05</strong> · 3 articles</summary>
+<summary><strong>2026-05</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;05&#8209;29 | [Boston Children&#x27;s uses AI to unlock new diagnoses](../../../articles/openai/2026/e62972f402e43362a660/README.en.md) | [↗](https://openai.com/index/boston-childrens-hospital) | [Chinese](../../../articles/openai/2026/e62972f402e43362a660/README.md) |
 | 2026&#8209;05&#8209;29 | [Strengthening societal resilience with Rosalind Biodefense](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.en.md) | [↗](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) | [Chinese](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.md) |
@@ -105,9 +105,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-04</strong> · 4 articles</summary>
+<summary><strong>2026-04</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;04&#8209;23 | [Introducing GPT‑5.5](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5-5) | [Chinese](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.md) |
 | 2026&#8209;04&#8209;22 | [Making ChatGPT better for clinicians](../../../articles/openai/2026/8cad933a121d8b62c9d4/README.en.md) | [↗](https://openai.com/index/making-chatgpt-better-for-clinicians) | [Chinese](../../../articles/openai/2026/8cad933a121d8b62c9d4/README.md) |
@@ -117,27 +117,27 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-03</strong> · 1 article</summary>
+<summary><strong>2026-03</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;03&#8209;24 | [Update on the OpenAI Foundation](../../../articles/openai/2026/f7bebe3fb5356cb2f0d6/README.en.md) | [↗](https://openai.com/index/update-on-the-openai-foundation) | [Chinese](../../../articles/openai/2026/f7bebe3fb5356cb2f0d6/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-02</strong> · 1 article</summary>
+<summary><strong>2026-02</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;02&#8209;05 | [GPT‑5 lowers the cost of cell-free protein synthesis](../../../articles/openai/2026/aec434a838fad6164b10/README.en.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) | [Chinese](../../../articles/openai/2026/aec434a838fad6164b10/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 3 articles</summary>
+<summary><strong>2026-01</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;01&#8209;20 | [Horizon 1000: Advancing AI for primary healthcare](../../../articles/openai/2026/b857161094218dbbb5f8/README.en.md) | [↗](https://openai.com/index/horizon-1000) | [Chinese](../../../articles/openai/2026/b857161094218dbbb5f8/README.md) |
 | 2026&#8209;01&#8209;08 | [Introducing OpenAI for Healthcare](../../../articles/openai/2026/bedda3a88515a4926f18/README.en.md) | [↗](https://openai.com/index/openai-for-healthcare) | [Chinese](../../../articles/openai/2026/bedda3a88515a4926f18/README.md) |
@@ -151,12 +151,12 @@ Expand a year, then a month to view articles.
 ## 2025
 
 <details>
-<summary>View 13 articles</summary>
+<summary>View 13 blog posts</summary>
 
 <details>
-<summary><strong>2025-12</strong> · 3 articles</summary>
+<summary><strong>2025-12</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;12&#8209;17 | [The state of enterprise AI](../../../articles/openai/2025/2b76a01192ab39abb15a/README.en.md) | [↗](https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report) | [Chinese](../../../articles/openai/2025/2b76a01192ab39abb15a/README.md) |
 | 2025&#8209;12&#8209;16 | [Measuring AI&#x27;s capability to accelerate biological research in the wet lab](../../../articles/openai/2025/3f703ff65ec620e53df7/README.en.md) | [↗](https://openai.com/index/accelerating-biological-research-in-the-wet-lab) | [Chinese](../../../articles/openai/2025/3f703ff65ec620e53df7/README.md) |
@@ -165,9 +165,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2025-10</strong> · 2 articles</summary>
+<summary><strong>2025-10</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;10&#8209;27 | [Strengthening ChatGPT&#x27;s responses in sensitive conversations](../../../articles/openai/2025/087387dbcb427fbcaeda/README.en.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) | [Chinese](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) |
 | 2025&#8209;10&#8209;14 | [Expert Council on Well-Being and AI](../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
@@ -175,18 +175,18 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2025-09</strong> · 1 article</summary>
+<summary><strong>2025-09</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](../../../articles/openai/2025/4955eca90327b60ac28f/README.en.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | [Chinese](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-08</strong> · 3 articles</summary>
+<summary><strong>2025-08</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;08&#8209;22 | [Accelerating life sciences research](../../../articles/openai/2025/92e917d72f8b5e58437f/README.en.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) | [Chinese](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) |
 | 2025&#8209;08&#8209;07 | [GPT-5: Medical Research](../../../articles/openai/2025/a315f70061d32781b3fc/README.en.md) | [↗](https://openai.com/index/gpt-5-medical-research) | [Chinese](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) |
@@ -195,9 +195,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2025-07</strong> · 2 articles</summary>
+<summary><strong>2025-07</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;07&#8209;22 | [Pioneering an AI clinical copilot with Penda Health](../../../articles/openai/2025/85bbe066139c673fbb76/README.en.md) | [↗](https://openai.com/index/ai-clinical-copilot-penda-health) | [Chinese](../../../articles/openai/2025/85bbe066139c673fbb76/README.md) |
 | 2025&#8209;07&#8209;21 | [AI as the greatest source of empowerment for all](../../../articles/openai/2025/cfc0caf59afc4c977b68/README.en.md) | [↗](https://openai.com/index/ai-as-the-greatest-source-of-empowerment-for-all) | [Chinese](../../../articles/openai/2025/cfc0caf59afc4c977b68/README.md) |
@@ -205,18 +205,18 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2025-06</strong> · 1 article</summary>
+<summary><strong>2025-06</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;06&#8209;18 | [Preparing for future AI capabilities in biology](../../../articles/openai/2025/f282bcdc97e33a39a20d/README.en.md) | [↗](https://openai.com/index/preparing-for-future-ai-capabilities-in-biology) | [Chinese](../../../articles/openai/2025/f282bcdc97e33a39a20d/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-05</strong> · 1 article</summary>
+<summary><strong>2025-05</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;05&#8209;12 | [Introducing HealthBench](../../../articles/openai/2025/eba97d45c48b70ff9be9/README.en.md) | [↗](https://openai.com/index/healthbench) | [Chinese](../../../articles/openai/2025/eba97d45c48b70ff9be9/README.md) |
 
@@ -228,21 +228,21 @@ Expand a year, then a month to view articles.
 ## 2024
 
 <details>
-<summary>View 15 articles</summary>
+<summary>View 15 blog posts</summary>
 
 <details>
-<summary><strong>2024-12</strong> · 1 article</summary>
+<summary><strong>2024-12</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;12&#8209;05 | [OpenAI o1 System Card](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.en.md) | [↗](https://openai.com/index/openai-o1-system-card) | [Chinese](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2024-09</strong> · 2 articles</summary>
+<summary><strong>2024-09</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;09&#8209;19 | [Genmab launches “AI Everywhere”](../../../articles/openai/2024/5838a1fb2a7322c084d7/README.en.md) | [↗](https://openai.com/index/genmab) | [Chinese](../../../articles/openai/2024/5838a1fb2a7322c084d7/README.md) |
 | 2024&#8209;09&#8209;12 | [Catherine Brownstein: OpenAI o1 &amp; Genetics](../../../articles/openai/2024/c736e55a9994d1cbd1f5/README.en.md) | [↗](https://openai.com/index/o1-genetics) | [Chinese](../../../articles/openai/2024/c736e55a9994d1cbd1f5/README.md) |
@@ -250,27 +250,27 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2024-08</strong> · 1 article</summary>
+<summary><strong>2024-08</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;08&#8209;08 | [GPT-4o System Card](../../../articles/openai/2024/e8cc130e4af681b7bc93/README.en.md) | [↗](https://openai.com/index/gpt-4o-system-card) | [Chinese](../../../articles/openai/2024/e8cc130e4af681b7bc93/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2024-07</strong> · 1 article</summary>
+<summary><strong>2024-07</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;07&#8209;10 | [OpenAI and Los Alamos National Laboratory announce bioscience research partnership](../../../articles/openai/2024/4fb73cf59fb260602a79/README.en.md) | [↗](https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together) | [Chinese](../../../articles/openai/2024/4fb73cf59fb260602a79/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2024-06</strong> · 2 articles</summary>
+<summary><strong>2024-06</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;06&#8209;17 | [Color Health](../../../articles/openai/2024/bee456f3098d126d6703/README.en.md) | [↗](https://openai.com/index/color-health) | [Chinese](../../../articles/openai/2024/bee456f3098d126d6703/README.md) |
 | 2024&#8209;06&#8209;06 | [10BedICU: AI-Supported Critical Care Workflows in India](../../../articles/openai/2024/b44184323beb3e9e36c8/README.en.md) | [↗](https://openai.com/index/10bedicu) | [Chinese](../../../articles/openai/2024/b44184323beb3e9e36c8/README.md) |
@@ -278,9 +278,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2024-04</strong> · 2 articles</summary>
+<summary><strong>2024-04</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;04&#8209;24 | [Accelerating the development of life-saving treatments](../../../articles/openai/2024/b05a89059af7b43ced55/README.en.md) | [↗](https://openai.com/index/moderna) | [Chinese](../../../articles/openai/2024/b05a89059af7b43ced55/README.md) |
 | 2024&#8209;04&#8209;01 | [Oscar: Applying AI to Health Insurance and Medical Documentation Work](../../../articles/openai/2024/da6239287d7e8a9ec50e/README.en.md) | [↗](https://openai.com/index/oscar) | [Chinese](../../../articles/openai/2024/da6239287d7e8a9ec50e/README.md) |
@@ -288,9 +288,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2024-03</strong> · 4 articles</summary>
+<summary><strong>2024-03</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;03&#8209;29 | [Navigating the Challenges and Opportunities of Synthetic Voices](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.en.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) | [Chinese](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) |
 | 2024&#8209;03&#8209;13 | [Healthify: Improving Food Logging and Health Coaching with OpenAI Models](../../../articles/openai/2024/719ea4e0bf68791853fb/README.en.md) | [↗](https://openai.com/index/healthify) | [Chinese](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) |
@@ -300,18 +300,18 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2024-02</strong> · 1 article</summary>
+<summary><strong>2024-02</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;02&#8209;02 | [Response to NIST Executive Order on AI](../../../articles/openai/2024/4d4b527252b505dd91fb/README.en.md) | [↗](https://openai.com/global-affairs/response-to-nist-executive-order-on-ai) | [Chinese](../../../articles/openai/2024/4d4b527252b505dd91fb/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2024-01</strong> · 1 article</summary>
+<summary><strong>2024-01</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;01&#8209;31 | [Building an early warning system for LLM-aided biological threat creation](../../../articles/openai/2024/65ffab8a128a67b3a12f/README.en.md) | [↗](https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation) | [Chinese](../../../articles/openai/2024/65ffab8a128a67b3a12f/README.md) |
 
@@ -323,12 +323,12 @@ Expand a year, then a month to view articles.
 ## 2023
 
 <details>
-<summary>View 1 articles</summary>
+<summary>View 1 blog posts</summary>
 
 <details>
-<summary><strong>2023-12</strong> · 1 article</summary>
+<summary><strong>2023-12</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;12&#8209;14 | [Summer Health](../../../articles/openai/2023/ec5b44387d7af555d1d5/README.en.md) | [↗](https://openai.com/index/summer-health) | [Chinese](../../../articles/openai/2023/ec5b44387d7af555d1d5/README.md) |
 
@@ -340,12 +340,12 @@ Expand a year, then a month to view articles.
 ## Undated
 
 <details>
-<summary>View 2 articles</summary>
+<summary>View 2 blog posts</summary>
 
 <details>
-<summary><strong>Undated</strong> · 2 articles</summary>
+<summary><strong>Undated</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Accelerating antibiotic discovery with ChatGPT](../../../articles/openai/undated/b9e66e6d9e023675070c/README.en.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) | [Chinese](../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) |
 | — | [Frontier Builders](../../../articles/openai/undated/258410d92c940e824782/README.en.md) | [↗](https://openai.com/index/frontier-builders) | [Chinese](../../../articles/openai/undated/258410d92c940e824782/README.md) |

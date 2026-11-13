@@ -1,6 +1,6 @@
 # Sora：从文本生成视频
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍当时的 Sora 文生视频模型，可生成最长一分钟的视频，也可让静态图像动起来、延长视频或补齐缺失帧。其采用扩散与 Transformer 架构，以数据块统一表示图像和视频，并借助详细训练字幕改善指令遵循；页面同时展示了物理交互、因果关系及空间细节上的失败案例。文章说明了红队测试和内容检测等安全工作，页面另注明 Sora 产品自2026年4月26日起不再提供。
 

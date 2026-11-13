@@ -1,6 +1,6 @@
 # GPT 也是通用技术：大语言模型对劳动力市场潜在影响的初步研究
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2023.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2023.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2023-03-17
 

@@ -1,6 +1,6 @@
 # ClassDojo 借助 Claude 为教师节省时间
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 ClassDojo 当时将 Claude 用于备课、活动设计、学生干预方案、辅导准备和身份验证，并以语气、准确性及安全性作为选型依据。案例称，拍照导入班级名单可将原先20至30分钟的录入缩短至数秒，辅导回顾和家庭作业解释也帮助家长参与；阅读辅导与诊断评估等扩展则属于当时的建设方向。
 

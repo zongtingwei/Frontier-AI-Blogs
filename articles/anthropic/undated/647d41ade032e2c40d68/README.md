@@ -1,6 +1,6 @@
 # Bubble 借助 Claude 将自然语言提示转化为可持续编辑的应用
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Bubble 将 Claude 接入可视化应用编辑器，向模型提供组件、数据结构和逻辑上下文，由智能体提出修改并经用户批准后执行，结果仍可通过界面编辑。公司报告应用生成器上线后首周激活率和首月留存翻倍，换用 Claude 后编辑请求的正向反馈约从70%升至90%；内部也用 Claude Code 推进此前搁置的前端迁移。
 

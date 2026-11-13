@@ -1,6 +1,6 @@
 # Spring.new 借助 Google Cloud Vertex AI 上的 Claude 构建业务应用
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Spring.new 使用 Google Cloud Vertex AI 上的 Claude，让业务人员通过自然语言创建内部应用，流程涵盖上下文分析、架构规划、系统集成、迭代修改和错误修复。平台当时提供200多项业务工具集成，并自报研发项目节省95%至99%的时间；案例中，一名没有编程经验的银行高管独立完成销售系统约90%的工作，最后集成环节仍需少量协助。
 

@@ -1,6 +1,6 @@
 # Factory 借助 Claude 构建软件工程 Droids
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Factory 用 Claude 3 系列构建软件工程 Droids，覆盖代码审查、文档、重构、迁移和功能实现：Opus 承担复杂推理，Haiku 处理高吞吐、低延迟任务。Review Droid 分析拉取请求并提供上下文与行内评论，Code Droid 可读取工单并提交实现；公司估计客户累计节省约55万小时开发时间，开发周期平均缩短20%。
 

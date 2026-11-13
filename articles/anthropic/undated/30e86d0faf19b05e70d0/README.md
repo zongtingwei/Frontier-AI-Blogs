@@ -1,6 +1,6 @@
 # League 案例：借助 Claude 将产品开发周期缩短一半
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍数字健康企业 League 围绕 Claude 重组工程、财务与安全流程，通过小团队短周期开发、Swarm 夜间多代理协作及人工审查推进交付。企业报告，从想法到拉取请求的周期缩短一半，AI 编写代码占比升至98%，财务团队自动化了60多项流程。供应商安全风险评估由数周缩至15分钟，仍须人工签核；患者数据则保留在 Claude 无权访问的独立环境。
 

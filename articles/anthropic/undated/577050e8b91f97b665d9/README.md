@@ -1,6 +1,6 @@
 # 叠加、记忆与双重下降
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究在有限数据上训练简单的 ReLU 输出重建模型，发现小数据条件下，模型会将训练样本以叠加方式存储；数据充足时，则转向表示可泛化的特征。两种策略转换期间出现测试误差先升后降的双重下降，且在不同隐藏维度下也能观察到。实验还表明，增加训练轮数会放大误差峰，提高权重衰减则可能消除它。
 

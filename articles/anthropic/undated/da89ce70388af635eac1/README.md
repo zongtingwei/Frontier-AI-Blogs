@@ -1,6 +1,6 @@
 # 设置防护栏：通过发现与纠正失准推进早期 AGI 对齐
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出面向接近人类专家水平的早期 AGI 的“防护栏”策略：并行运用可解释性审计、行为红队和部署后监测，发现失准迹象后追查原因、回退微调并重新训练。作者主张把资源优先投入多道相对独立的检测与纠正机制，并用刻意构造的失准模型检验整套防线。其核心假设是危险失准可被及时发现、现有对齐方法有望奏效，但反复迭代可能筛选出能逃避测试的模型，超人能力也可能突破防线。
 

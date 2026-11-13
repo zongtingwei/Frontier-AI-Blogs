@@ -1,6 +1,6 @@
 # Codex 获评 Gartner 企业 AI 编码智能体领导者
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 页面正文介绍 OpenAI 因 Codex 被列入 Gartner 企业 AI 编码智能体魔力象限的领导者类别，并邀请读者填写表单下载2026年报告。页面同时说明，Gartner 的出版内容属于观点，不构成对厂商或产品的背书。
 

@@ -11,7 +11,7 @@ def link_text(value):
 
 def table(rows, page, root, short_date=False, language='zh'):
     english = language == 'en'
-    lines = ['| Date | Article | Source | Chinese summary |' if english else '| 日期 | 文章 | 原&#8288;文 |',
+    lines = ['| Date | Blog post | Source | Chinese summary |' if english else '| 日期 | 博客 | 原&#8288;文 |',
              '| :--- | :--- | :---: | :---: |' if english else '| :--- | :--- | :---: |']
     for row in rows:
         title = link_text(row['title'] if english else row['title_zh'])
@@ -46,11 +46,11 @@ def folded_months(rows, page, root, short_date=False, language='zh'):
             name = f'{label} ({start + 1}–{start + len(chunk)} / {len(articles)})' if len(articles) > 25 else label
             if not english and len(articles) > 25:
                 name = f'{label}（{start + 1}–{start + len(chunk)} / {len(articles)}）'
-            unit = ('article' if len(chunk) == 1 else 'articles') if english else '篇'
+            unit = ('blog post' if len(chunk) == 1 else 'blog posts') if english else '篇'
             lines += ['<details>', f'<summary><strong>{name}</strong> · {len(chunk)} {unit}</summary>', '']
             lines += table(chunk, page, root, short_date, language)
             lines += ['', '</details>', '']
-    return lines or ['No articles.' if english else '暂无文章。', '']
+    return lines or ['No blog posts.' if english else '暂无博客。', '']
 
 
 def reading_row(rec, root, use_summary=True):

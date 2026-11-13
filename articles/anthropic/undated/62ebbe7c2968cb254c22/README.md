@@ -1,6 +1,6 @@
 # Crosscoder 模型差异分析的新观察
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份研究更新发现，Crosscoder 提取的模型专属特征往往更高频且多义；玩具模型提示，有限特征容量下，共享特征竞争优势可能迫使专属特征承载更多信息。作者通过指定少量低稀疏惩罚的共享特征缓解竞争，并在基础与微调模型、普通助手与潜伏智能体的比较中提取出更易解释的专属特征，但专属特征数量对称的原因尚未完全厘清。
 

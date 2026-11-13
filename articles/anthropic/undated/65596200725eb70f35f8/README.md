@@ -1,6 +1,6 @@
 # 精简团队 Blank Metal 如何用 Claude Cowork 运营专业服务业务
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇访谈介绍30人规模的 Blank Metal 如何用 Claude Cowork 处理商务拓展、排期、提案和内部流程，并将品牌规范与重复操作封装成共享技能。受访者描述线索插件自动评估客户匹配度、创建 HubSpot 商机并向 Slack 汇总；三版初始开发累计约一小时，团队自报每天可节省至少数小时的线索处理工作，另以 Claude Code 支持工程开发。
 

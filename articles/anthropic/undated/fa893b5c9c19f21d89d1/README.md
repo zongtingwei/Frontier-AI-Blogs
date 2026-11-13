@@ -1,6 +1,6 @@
 # 面向 AI 智能体的零信任安全框架
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份指南介绍如何将零信任原则应用于企业自主 AI 智能体部署。介绍页概述了通过分层框架建立安全基础能力、应对现有威胁，以及开展适应自主威胁速度的防御运营。
 

@@ -1,6 +1,6 @@
 # Vercel 如何围绕开放 Skills 标准构建生态
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 Vercel 基于开放 Skills 规范建立 skills.sh，让开发者发现、安装并修改本地技能，同时用部署技能缩短从 Claude 中的作品到可分享应用的路径。Andrew Qu 分享了内部将迁移、排障、设计规范和数据分析流程整理为技能的经验，其中数据科学智能体使用约100项技能。文章还讨论明确命名、与 MCP 及子智能体组合，以及非开发者贡献领域知识。
 

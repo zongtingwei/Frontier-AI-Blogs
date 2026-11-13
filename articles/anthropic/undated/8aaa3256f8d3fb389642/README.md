@@ -1,6 +1,6 @@
 # Transformer 电路练习题
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这组配套练习通过手写注意力头权重，帮助读者把 Transformer 算法理解落实到具体参数。内容从查询、键、值和输出矩阵的作用出发，讨论低秩矩阵、跨层信息传递，以及两个前一词元注意力头如何组合出跨两个词元的复制行为。后续练习构造基于位置指针运算和前序内容复制的两种归纳头机制，并给出解答说明。
 

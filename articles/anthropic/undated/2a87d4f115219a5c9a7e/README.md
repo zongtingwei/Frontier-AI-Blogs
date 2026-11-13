@@ -1,6 +1,6 @@
 # CodeWords 借助 Claude 让非技术用户构建自动化工作流
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Agemo 开发的 CodeWords，以 Claude 驱动的 Cody 将自然语言需求转换为代码并部署工作流，面向运营、营销和小企业等非技术用户。平台结合上下文系统与代码规范，支持连接 Jira、Salesforce 等来源的复杂自动化；公司报告单次会话构建成功率从开放测试期的43%升至92%，复杂任务构建时间从25分钟降至6分钟，简单任务从11分钟降至115秒。
 

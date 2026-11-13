@@ -1,6 +1,6 @@
 # 神经网络回路研究动态：2024年3月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章汇集 Anthropic 可解释性团队的初步研究：在一个18层模型中，利用第9层稀疏自编码器特征，从单条运动员提示定位运动类别表征，再追踪提取这些属性的注意力头，为回路分析生成假设。团队同时修正此前的优化经验，指出在其他改进和错误修复后，Ghost Grads、特定 Adam 参数和特征剪枝已无明显收益。文章还评介黑白棋回路、叠加计算、AtP* 归因修补及消融后的自我修复研究。
 

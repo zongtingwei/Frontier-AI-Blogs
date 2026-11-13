@@ -1,6 +1,6 @@
 # N26 借助 Claude 自动化客户运营流程
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 N26 自2024年起通过欧洲区域的 AWS Bedrock 接入 Claude，将其用于五语客服、对话分析、拒付材料处理及金融犯罪调查辅助。银行报告首年部署超过15个内部用例，目标流程中的任务自动化比例最高达70%，部分流程人工处理减少最多50%。复杂案件中，Claude 综合材料、建议处理决定并草拟报告；部分实现可在一至两周内进入初步测试。
 

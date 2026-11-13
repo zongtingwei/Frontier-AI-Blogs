@@ -1,6 +1,6 @@
 # FutureHouse 借助 Claude 构建科学发现智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 FutureHouse 在开源 Aviary 框架中以 Claude 支持四类科学智能体：Crow 回答文献问题，Falcon 生成深度报告，实验性 Phoenix 处理化学信息任务，Owl 检索研究先例。团队强调不确定性表达、引用溯源和迭代检索，并报告移除智能体步骤会显著降低问答准确率。将实验数据分析纳入循环及扩展多模态能力，当时属于后续方向。
 

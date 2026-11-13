@@ -1,6 +1,6 @@
 # Rocket Money 如何借助 Claude 构建个人财务智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Rocket Money 的短信财务助手 Rowan：请求先经分类器路由至单一职责子智能体，常规操作则固化为确定性代码，网站变化导致流程失效时再由智能体修复。系统通过结构化输出、执行结果分类和调用追踪支持评测与排错。团队报告测试期几乎未见幻觉、月度代码提交量约增至11倍；文章发布时产品正开始分阶段私密推出。
 

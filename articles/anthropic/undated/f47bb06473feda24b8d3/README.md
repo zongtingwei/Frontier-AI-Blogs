@@ -1,6 +1,6 @@
 # 在组织内部署 Claude：Anthropic 的 Cowork 使用经验
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份指南介绍页概述了在业务部门部署 Claude Cowork 的主题，包括选择起点、组织试点和扩大有效实践。页面称案例来自 Anthropic 的财务、法务、销售与产品团队，以及 Thomson Reuters、Zapier 和 Jamf 等客户。
 

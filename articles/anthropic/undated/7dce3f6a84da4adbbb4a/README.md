@@ -1,6 +1,6 @@
 # 癫痫基金会如何在组织工作中使用 Claude
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇访谈介绍癫痫基金会如何以医学审核内容支撑 Sage 助手，并在内部使用 Claude 编写资助申请、分析匿名会话和改进提示词约束。负责人表示，一份申请在一天内完成，估计不用 Claude 需花四倍时间；每周会话报告则揭示用户希望助手记住既往交流。文章还讨论共享项目上下文、人员培训和健康信息治理，当时带身份验证及长期记忆的 Sage Next 仍属下一阶段计划。
 

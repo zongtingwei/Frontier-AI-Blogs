@@ -1,6 +1,6 @@
 # 神经网络回路研究进展：2024年7月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份研究更新梳理机制可解释性的五类障碍：遗漏特征、跨层叠加、注意力叠加、干扰权重，以及从局部回路走向整体理解；同时将线性表示界定为可加组合与强度缩放，讨论其对多维特征的约束。文章还报告小型 Transformer 回路表格的复现经验，并用 Claude 筛选概念相关文本评估特征敏感度，发现单个命名特征经常遗漏相关片段，提示概念可能由多个特征共同表示。
 

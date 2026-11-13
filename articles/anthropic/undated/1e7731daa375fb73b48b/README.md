@@ -1,6 +1,6 @@
 # Parcha 如何用 Claude Agent SDK 在两周内构建通用客户尽调智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Parcha 将 Claude Agent SDK 加入既有合规平台，使客户尽调和交易监控能够按不同金融机构的规则动态调整，减少为每家客户重新编写固定工作流的需求。团队还报告在两周内开发出面向合规分析师的自主开源情报研究产品，直接支持企业和个人背景调查。官方案例称这一转变扩大了可服务客户范围，并让工程团队更专注于工具和业务应用。
 

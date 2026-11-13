@@ -1,6 +1,6 @@
 # Anthropic 专题报道索引
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 Anthropic 的专题报道索引，列出三篇文章，主题分别涉及全球卫生组织使用 Claude 应对埃博拉疫情、Claude Code 从内部 CLI 发展为编码智能体，以及 Claude 辅助火星车行驶。页面仅提供简介和日期，另附媒体与支持入口。
 

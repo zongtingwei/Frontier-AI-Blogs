@@ -1,8 +1,8 @@
 # Anthropic · Browse by year
 
-[Anthropic articles](../README.md) · [Home](../../../../README.en.md)
+[Anthropic blogs](../README.md) · [Home](../../../../README.en.md)
 
-| Year | Articles |
+| Year | Blog posts |
 | :--- | ---: |
 | [2026](2026.md) | 476 |
 | [2025](2025.md) | 225 |

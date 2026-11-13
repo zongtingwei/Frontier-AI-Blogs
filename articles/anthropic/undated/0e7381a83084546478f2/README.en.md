@@ -1,6 +1,6 @@
 # Qualified Health and the University of Texas System use Claude to identify patients needing potentially life-saving care
 
-[Anthropic articles](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
+[Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 

@@ -1,6 +1,6 @@
 # OpenAI 对 NTIA 人工智能问责政策征询的意见
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章是 OpenAI 对 NTIA 人工智能问责政策征询的回应，主张建立兼顾跨领域要求与行业专门规则的问责生态，并协调法律、标准及企业自愿承诺。文中介绍当时使用的系统卡、内部与外部红队、自动化安全评估和滥用治理实践，同时讨论危险能力评估与第三方审查的作用。对于未来可能带来重大公共安全风险的高能力基础模型，OpenAI 支持研究注册与许可要求，并强调监管范围应谨慎界定。
 

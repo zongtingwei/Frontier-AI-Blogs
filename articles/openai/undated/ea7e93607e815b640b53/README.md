@@ -1,6 +1,6 @@
 # Zalando 以 GPT‑4o mini 升级购物助手体验
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Zalando 同步改进购物助手的评测流程并将模型从 GPT‑3.5 迁移至 GPT‑4o mini，通过组件级评测和更清晰的少样本评分示例支持定向优化。官方案例报告，相较旧版，推荐轮播中的商品点击增加23%，心愿单添加增加41%，被评为无帮助的推荐减少5%。助手当时扩展至25个市场，流量增至12倍，支出未显著增加。
 

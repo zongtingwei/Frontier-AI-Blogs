@@ -1,6 +1,6 @@
 # Trellix 在 Amazon Bedrock 上利用 Claude 部署自主安全智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Trellix 通过 Amazon Bedrock 使用 Claude，在 Wise 平台开展跨终端、网络、邮件和云环境的告警分析、威胁关联及处置建议生成，并以文档为智能体提供依据。企业自报每处理一百条告警平均节省八小时人工时间，典型客户获得相当于增加十名分析师的处理能力。案例还称，借助 Sidekick 构建安全解析器与 API 集成的时间由四十小时降至不足五分钟。
 

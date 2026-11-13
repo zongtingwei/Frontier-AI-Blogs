@@ -1,6 +1,6 @@
 # Lindy 使用 Claude 驱动 AI 代理协助团队扩展工作能力
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Lindy 将 Claude Sonnet 3.5 设为默认模型，用于销售线索筛选、客户支持和高管日程等代理工作流，公司称此后客户规模增长10倍。案例包括一家企业每月预约40多场潜客会议，另一家解决超过70%的常规工单；平台报告相关工作流生产力提升3至5倍，并介绍当时已推出的电脑操作 Autopilot 和提示式 Agent Builder。
 

@@ -1,6 +1,6 @@
 # Prosper Global 借助 Claude 加快人道援助中的社区反馈处理
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Prosper Global 在社区问责反馈机制 CARM 中试用 Claude，对脱敏报告进行翻译、主题标注和六级严重程度初评，由受训人员复核并承担最终责任。团队报告反馈分析从一周缩短至约一小时；覆盖13个团队、42名用户的试点调查显示，跟踪任务平均节省88%的时间。CARM 当时仍逐案测试，尚未成为完整集成的生产系统。
 

@@ -1,6 +1,6 @@
 # Jamf 工程团队如何用 Cowork 将结构化流程变成交互工具
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇访谈介绍 Jamf 在全部16个部门部署 Claude Enterprise 后，如何用 Cowork 的清单、交互提问和 MCP 集成构建可复用流程。工程团队将绩效自评表改为按岗位引导、追问具体证据并读取 Jira 工单的技能，受访者称构建用时不足45分钟，典型使用过程为60至90分钟；另有供应商审查技能负责研究和起草答案，再逐项交由人员批准。
 

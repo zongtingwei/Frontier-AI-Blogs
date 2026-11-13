@@ -1,6 +1,6 @@
 # 大语言模型中涌现的内省觉察能力
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究通过向模型内部激活注入概念向量，检验自我报告是否与内部状态存在因果联系，而非仅凭对话判断内省能力。实验发现，部分模型能识别注入概念、区分内部表征与输入文本，并利用先前激活判断预填输出是否出自自身；Claude Opus 4 和 4.1 总体表现较强，在适当层与强度下，注入识别成功率约为两成。模型也能按指令调节部分概念表征，但这些能力高度不可靠且依赖情境。
 

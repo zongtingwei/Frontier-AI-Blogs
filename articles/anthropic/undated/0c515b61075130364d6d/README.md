@@ -1,6 +1,6 @@
 # 通过特征交互追踪注意力计算
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出 QK 归因，将 softmax 前的注意力分数分解为查询端与键端特征的双线性交互，并用各注意力头对图边的贡献补充归因图，解释信息为何被关注及如何传递。研究在 Claude 3.5 Haiku 的归纳续写、反义词、选择题和陈述判断案例中分析相关机制，借助定向干预验证部分解释，并发现任务机制与通用启发式并行参与计算。
 

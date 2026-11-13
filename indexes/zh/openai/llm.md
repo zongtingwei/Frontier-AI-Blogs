@@ -1,12 +1,12 @@
 # OpenAI · 大模型技术与能力
 
-[OpenAI 文章索引](README.md) · [全部文章](all.md) · [English](../../en/openai/llm.md)
+[OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
 共 801 篇中文摘要。
 
-展开年份后，点击月份查看文章。
+展开年份后，点击月份查看博客。
 
-| 年份 | 文章数 |
+| 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 329 |
 | [2025](#2025) | 189 |
@@ -24,12 +24,12 @@
 ## 2026
 
 <details>
-<summary>查看 329 篇文章</summary>
+<summary>查看 329 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 21 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |
 | 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 将产品改进交付时间缩至一至两天](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
@@ -58,7 +58,7 @@
 <details>
 <summary><strong>2026-10（1–25 / 44）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;30 | [合理使用惠及所有人](../../../articles/openai/2026/574dbaf7fc8731e40575/README.md) | [↗](https://openai.com/index/fair-use-benefits-everyone) |
 | 2026&#8209;10&#8209;29 | [更新 Model Spec：让更强大的 AI 更好地造福人类](../../../articles/openai/2026/9349f418e7bc7ab45091/README.md) | [↗](https://openai.com/index/updated-model-spec) |
@@ -91,7 +91,7 @@
 <details>
 <summary><strong>2026-10（26–44 / 44）</strong> · 19 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;15 | [Sullivan &amp; Cromwell 将法律专业经验融入协议审查](../../../articles/openai/2026/94eadcab22c41e356a1d/README.md) | [↗](https://openai.com/index/sullivan-cromwell) |
 | 2026&#8209;10&#8209;15 | [将 GPT‑Rosalind 引入学术研究实验室](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) |
@@ -118,7 +118,7 @@
 <details>
 <summary><strong>2026-09（1–25 / 48）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;09&#8209;30 | [阻断一场有组织的模型蒸馏活动](../../../articles/openai/2026/90249c2a3882c6d31b88/README.md) | [↗](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign) |
 | 2026&#8209;09&#8209;29 | [GPT‑6.1 Sol：以五分之一标准价格接近 Astra 的能力](../../../articles/openai/2026/d6b9f5e651b1891e950e/README.md) | [↗](https://openai.com/index/introducing-gpt-6-1-sol) |
@@ -151,7 +151,7 @@
 <details>
 <summary><strong>2026-09（26–48 / 48）</strong> · 23 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;09&#8209;16 | [Hex 借助 GPT‑6 Astra 将复杂分析转化为可视化报告](../../../articles/openai/2026/27cd99b1dbe344203177/README.md) | [↗](https://openai.com/index/hex-gpt-6-astra) |
 | 2026&#8209;09&#8209;14 | [Perplexity 将端到端系统任务交给 GPT‑6 Astra](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.md) | [↗](https://openai.com/index/perplexity-improving-accuracy-with-astra) |
@@ -182,7 +182,7 @@
 <details>
 <summary><strong>2026-08（1–25 / 26）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;26 | [Hugging Face 安全事件复盘与后续措施](../../../articles/openai/2026/34e62ff4c7cf4defda5b/README.md) | [↗](https://openai.com/index/hugging-face-incident-and-the-road-ahead) |
 | 2026&#8209;08&#8209;25 | [认识 OpenAI Build Week 的获奖项目](../../../articles/openai/2026/d42bc163255efd8daeee/README.md) | [↗](https://developers.openai.com/blog/build-week-winners) |
@@ -215,7 +215,7 @@
 <details>
 <summary><strong>2026-08（26–26 / 26）</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;01 | [数学与理论计算机科学的十项进展](../../../articles/openai/2026/e299630b866e2d7ebb7f/README.md) | [↗](https://openai.com/index/ten-advances-in-mathematics) |
 
@@ -224,7 +224,7 @@
 <details>
 <summary><strong>2026-07</strong> · 21 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;31 | [阻断一个位于柬埔寨的犯罪诈骗网络](../../../articles/openai/2026/ff7c1653ce2eb767fcfc/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation) |
 | 2026&#8209;07&#8209;31 | [推进欧洲负责任人工智能实践](../../../articles/openai/2026/f8ec64126bdac17b3b31/README.md) | [↗](https://openai.com/index/advancing-responsible-ai-across-europe) |
@@ -253,7 +253,7 @@
 <details>
 <summary><strong>2026-06（1–25 / 28）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [深入了解 GeneBench-Pro：十个代表性案例](../../../articles/openai/2026/617f45738c65d6baaf10/README.md) | [↗](https://openai.com/index/genebench-pro/case-studies) |
 | 2026&#8209;06&#8209;30 | [GeneBench-Pro：评估计算生物学研究判断能力](../../../articles/openai/2026/0b8dc2473cab870ca249/README.md) | [↗](https://openai.com/index/introducing-genebench-pro) |
@@ -286,7 +286,7 @@
 <details>
 <summary><strong>2026-06（26–28 / 28）</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;03 | [GPT‑Rosalind 新增生命科学研究能力](../../../articles/openai/2026/ba562226725de1d8218d/README.md) | [↗](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind) |
 | 2026&#8209;06&#8209;01 | [“Data Center Bandwagon”行动：针对美国受众的影响活动](../../../articles/openai/2026/b6a1a5c9851acb810bf1/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon) |
@@ -297,7 +297,7 @@
 <details>
 <summary><strong>2026-05（1–25 / 28）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;29 | [可信第三方评测的共同实践框架](../../../articles/openai/2026/8c84b8422093501f7094/README.md) | [↗](https://openai.com/index/trustworthy-third-party-evaluations-foundations) |
 | 2026&#8209;05&#8209;29 | [Braintrust 如何借助 Codex 将客户需求转化为代码](../../../articles/openai/2026/880638aa77e3a8eefa34/README.md) | [↗](https://openai.com/index/braintrust) |
@@ -330,7 +330,7 @@
 <details>
 <summary><strong>2026-05（26–28 / 28）</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;05 | [GPT‑5.5 Instant：更智能、清晰且个性化](../../../articles/openai/2026/01a8b52eee8198f545c2/README.md) | [↗](https://openai.com/index/gpt-5-5-instant) |
 | 2026&#8209;05&#8209;04 | [OpenAI 如何大规模提供低延迟语音 AI](../../../articles/openai/2026/5c3d93bd7160f244287b/README.md) | [↗](https://openai.com/index/delivering-low-latency-voice-ai-at-scale) |
@@ -341,7 +341,7 @@
 <details>
 <summary><strong>2026-04（1–25 / 28）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;04&#8209;29 | [模型里的“哥布林”比喻从何而来](../../../articles/openai/2026/8b7276cd935e31848cb5/README.md) | [↗](https://openai.com/index/where-the-goblins-came-from) |
 | 2026&#8209;04&#8209;29 | [智能时代的网络安全](../../../articles/openai/2026/180302e63d71fe712432/README.md) | [↗](https://openai.com/index/cybersecurity-in-the-intelligence-age) |
@@ -374,7 +374,7 @@
 <details>
 <summary><strong>2026-04（26–28 / 28）</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;04&#8209;08 | [推出儿童安全蓝图](../../../articles/openai/2026/487938567ca08f298d45/README.md) | [↗](https://openai.com/index/introducing-child-safety-blueprint) |
 | 2026&#8209;04&#8209;06 | [OpenAI 推出安全研究 Fellowship 试点计划](../../../articles/openai/2026/047e7bac94f5b9df19e5/README.md) | [↗](https://openai.com/index/introducing-openai-safety-fellowship) |
@@ -385,7 +385,7 @@
 <details>
 <summary><strong>2026-03（1–25 / 28）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;03&#8209;25 | [OpenAI 推出安全风险漏洞赏金计划](../../../articles/openai/2026/fb38dfafd80a435f42a8/README.md) | [↗](https://openai.com/index/safety-bug-bounty) |
 | 2026&#8209;03&#8209;25 | [Perplexity 如何利用 Realtime API 支持每月数百万次语音会话](../../../articles/openai/2026/caee304718523f79c7de/README.md) | [↗](https://developers.openai.com/blog/realtime-perplexity-computer) |
@@ -418,7 +418,7 @@
 <details>
 <summary><strong>2026-03（26–28 / 28）</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;03&#8209;04 | [将单负螺旋度散射振幅推广到引力子](../../../articles/openai/2026/5bd932ab7f49df706824/README.md) | [↗](https://openai.com/index/extending-single-minus-amplitudes-to-gravitons) |
 | 2026&#8209;03&#8209;03 | [GPT‑5.3 Instant 系统卡说明](../../../articles/openai/2026/b4a245738a8f15bbdeba/README.md) | [↗](https://openai.com/index/gpt-5-3-instant-system-card) |
@@ -429,7 +429,7 @@
 <details>
 <summary><strong>2026-02（1–25 / 36）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;02&#8209;28 | [OpenAI 与美国战争部协议的部署安排及安全边界](../../../articles/openai/2026/2a0618695f6143caa102/README.md) | [↗](https://openai.com/index/our-agreement-with-the-department-of-war) |
 | 2026&#8209;02&#8209;27 | [OpenAI 与 Amazon 宣布战略合作](../../../articles/openai/2026/ced2f6d2cab8772ae7cc/README.md) | [↗](https://openai.com/index/amazon-partnership) |
@@ -462,7 +462,7 @@
 <details>
 <summary><strong>2026-02（26–36 / 36）</strong> · 11 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;02&#8209;04 | [开放 Codex 运行框架：App Server 的架构与构建经验](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) |
 | 2026&#8209;02&#8209;04 | [构建 ChatGPT Apps 的十五条实践经验](../../../articles/openai/2026/82fac8160534e1469a8a/README.md) | [↗](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps) |
@@ -481,7 +481,7 @@
 <details>
 <summary><strong>2026-01</strong> · 21 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;01&#8209;29 | [揭秘 OpenAI 自建的内部数据智能体](../../../articles/openai/2026/fa5410010e0ab5accf84/README.md) | [↗](https://openai.com/index/inside-our-in-house-data-agent) |
 | 2026&#8209;01&#8209;29 | [OpenAI 宣布从 ChatGPT 退役 GPT‑4o 等旧模型](../../../articles/openai/2026/54ada6137f6932008291/README.md) | [↗](https://openai.com/index/retiring-gpt-4o-and-older-models) |
@@ -512,12 +512,12 @@
 ## 2025
 
 <details>
-<summary>查看 189 篇文章</summary>
+<summary>查看 189 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 23 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;12&#8209;30 | [OpenAI 2025 年开发者产品与平台回顾](../../../articles/openai/2025/2ae4cc820ebe65919a52/README.md) | [↗](https://developers.openai.com/blog/openai-for-developers-2025) |
 | 2025&#8209;12&#8209;22 | [面向语音应用开发者的音频模型更新](../../../articles/openai/2025/d24822695e48237b0d72/README.md) | [↗](https://developers.openai.com/blog/updates-audio-models) |
@@ -548,7 +548,7 @@
 <details>
 <summary><strong>2025-11</strong> · 17 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;11&#8209;24 | [ChatGPT推出购物研究功能](../../../articles/openai/2025/8d601fb98b9e65cd6676/README.md) | [↗](https://openai.com/index/chatgpt-shopping-research) |
 | 2025&#8209;11&#8209;24 | [GPT‑5如何协助Ernest Ryu研究延续四十年的优化难题](../../../articles/openai/2025/2cae3df5b44652a8d773/README.md) | [↗](https://openai.com/index/gpt-5-mathematical-discovery) |
@@ -573,7 +573,7 @@
 <details>
 <summary><strong>2025-10</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;30 | [Aardvark：OpenAI 的智能体安全研究工具](../../../articles/openai/2025/fed198f10f4df35b5cc4/README.md) | [↗](https://openai.com/index/introducing-aardvark) |
 | 2025&#8209;10&#8209;30 | [OWL：ChatGPT Atlas 浏览器背后的进程架构](../../../articles/openai/2025/3556c47e80db65b8a163/README.md) | [↗](https://openai.com/index/building-chatgpt-atlas) |
@@ -606,7 +606,7 @@
 <details>
 <summary><strong>2025-09</strong> · 20 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;09&#8209;30 | [以负责任的方式推出 Sora](../../../articles/openai/2025/c658f25dfd916ec1dc89/README.md) | [↗](https://openai.com/index/launching-sora-responsibly) |
 | 2025&#8209;09&#8209;30 | [Sora 2 系统卡：能力与安全措施概览](../../../articles/openai/2025/8530f5b0e216eb6d9b20/README.md) | [↗](https://openai.com/index/sora-2-system-card) |
@@ -634,7 +634,7 @@
 <details>
 <summary><strong>2025-08</strong> · 20 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;08&#8209;28 | [发布 gpt-realtime 与面向生产语音智能体的 Realtime API 更新](../../../articles/openai/2025/402e4cf4a0dd101e5edb/README.md) | [↗](https://openai.com/index/introducing-gpt-realtime) |
 | 2025&#8209;08&#8209;27 | [Anthropic—OpenAI 对齐评估试点：OpenAI 安全测试结果](../../../articles/openai/2025/ad13fe7d3321b824a618/README.md) | [↗](https://openai.com/index/openai-anthropic-safety-evaluation) |
@@ -662,7 +662,7 @@
 <details>
 <summary><strong>2025-07</strong> · 9 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;07&#8209;30 | [Intercom 建立可持续 AI 优势的三条经验](../../../articles/openai/2025/107199a2fa92c8066bfe/README.md) | [↗](https://openai.com/index/intercom) |
 | 2025&#8209;07&#8209;24 | [Outtake 借助 OpenAI 将网络威胁处置缩短至数小时](../../../articles/openai/2025/6181ef1bea32b748607c/README.md) | [↗](https://openai.com/index/outtake) |
@@ -679,7 +679,7 @@
 <details>
 <summary><strong>2025-06</strong> · 16 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;06&#8209;26 | [Retell 使用 OpenAI 模型支持每月逾一亿通电话](../../../articles/openai/2025/1e3ebf94e41ebe19793b/README.md) | [↗](https://openai.com/index/retell-ai) |
 | 2025&#8209;06&#8209;24 | [Unify：按任务匹配模型以扩展销售线索开发](../../../articles/openai/2025/1dbdd72894e598d97f53/README.md) | [↗](https://openai.com/index/unify) |
@@ -703,7 +703,7 @@
 <details>
 <summary><strong>2025-05</strong> · 7 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;05&#8209;23 | [OpenAI o3 与 o4-mini 系统卡补充：o3 Operator](../../../articles/openai/2025/89bffd91b9aebd89c44e/README.md) | [↗](https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3) |
 | 2025&#8209;05&#8209;22 | [CodeRabbit 利用 OpenAI 模型提升代码审查准确性](../../../articles/openai/2025/175f05b6e283a13cdb74/README.md) | [↗](https://openai.com/index/coderabbit) |
@@ -718,7 +718,7 @@
 <details>
 <summary><strong>2025-04</strong> · 11 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;04&#8209;29 | [GPT‑4o 的迎合问题：事件经过与改进措施](../../../articles/openai/2025/3da06b55f73b9af36f02/README.md) | [↗](https://openai.com/index/sycophancy-in-gpt-4o) |
 | 2025&#8209;04&#8209;23 | [在 API 中推出图像生成模型 gpt-image-1](../../../articles/openai/2025/1017f7b9eef2f56d1ece/README.md) | [↗](https://openai.com/index/image-generation-api) |
@@ -737,7 +737,7 @@
 <details>
 <summary><strong>2025-03</strong> · 12 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;03&#8209;27 | [Zendesk借助OpenAI构建以问题解决为目标的自适应客服智能体](../../../articles/openai/2025/54039a329c2b1e97833a/README.md) | [↗](https://openai.com/index/zendesk) |
 | 2025&#8209;03&#8209;26 | [通往AGI之路上的安全建设](../../../articles/openai/2025/e5cf09edb190e3725145/README.md) | [↗](https://openai.com/index/security-on-the-path-to-agi) |
@@ -757,7 +757,7 @@
 <details>
 <summary><strong>2025-02</strong> · 21 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;02&#8209;28 | [千名科学家 AI 共创活动：携手美国国家实验室推进科学研究](../../../articles/openai/2025/c2bb33243cb181452873/README.md) | [↗](https://openai.com/global-affairs/1000-scientist-ai-jam-session) |
 | 2025&#8209;02&#8209;27 | [Mercari 借助 GPT‑4o mini 优化商品发布并支持卖家](../../../articles/openai/2025/e031cb6ab9d29be54c7d/README.md) | [↗](https://openai.com/index/mercari) |
@@ -786,7 +786,7 @@
 <details>
 <summary><strong>2025-01</strong> · 8 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;01&#8209;31 | [OpenAI o3‑mini：面向 STEM 的小型推理模型](../../../articles/openai/2025/cd0416914af542e1cf1c/README.md) | [↗](https://openai.com/index/openai-o3-mini) |
 | 2025&#8209;01&#8209;31 | [OpenAI o3‑mini 系统卡与风险评级](../../../articles/openai/2025/8fe8674e01953afa22e6/README.md) | [↗](https://openai.com/index/o3-mini-system-card) |
@@ -804,12 +804,12 @@
 ## 2024
 
 <details>
-<summary>查看 113 篇文章</summary>
+<summary>查看 113 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 8 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;12&#8209;20 | [面向安全测试开放前沿模型提前访问申请](../../../articles/openai/2024/aa86f104f4492513b625/README.md) | [↗](https://openai.com/index/early-access-for-safety-testing) |
 | 2024&#8209;12&#8209;20 | [审慎对齐：通过推理提升语言模型安全性](../../../articles/openai/2024/9cf289b414fdf955889f/README.md) | [↗](https://openai.com/index/deliberative-alignment) |
@@ -825,7 +825,7 @@
 <details>
 <summary><strong>2024-11</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;11&#8209;21 | [结合人类与 AI 推进红队测试](../../../articles/openai/2024/a93dc3ad8dab98aa6d80/README.md) | [↗](https://openai.com/index/advancing-red-teaming-with-people-and-ai) |
 | 2024&#8209;11&#8209;20 | [Grab 利用视觉微调改进东南亚地图](../../../articles/openai/2024/5863ed7e543b2daf597c/README.md) | [↗](https://openai.com/index/grab) |
@@ -836,7 +836,7 @@
 <details>
 <summary><strong>2024-10</strong> · 24 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;10&#8209;31 | [推出 ChatGPT 搜索：结合对话与网页来源](../../../articles/openai/2024/bd5105ccfa254f063bb1/README.md) | [↗](https://openai.com/index/introducing-chatgpt-search) |
 | 2024&#8209;10&#8209;30 | [推出 SimpleQA：评估简短事实问答的基准](../../../articles/openai/2024/e92e95daf8e048b1a539/README.md) | [↗](https://openai.com/index/introducing-simpleqa) |
@@ -868,7 +868,7 @@
 <details>
 <summary><strong>2024-09</strong> · 13 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;09&#8209;26 | [以全新多模态审核模型升级 Moderation API](../../../articles/openai/2024/51451d5e60a14009c625/README.md) | [↗](https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model) |
 | 2024&#8209;09&#8209;24 | [Mercado Libre 推出由 GPT‑4o 等模型驱动的 AI 开发平台 Verdi](../../../articles/openai/2024/e7704551fa59bea8e022/README.md) | [↗](https://openai.com/index/mercado-libre) |
@@ -889,7 +889,7 @@
 <details>
 <summary><strong>2024-08</strong> · 9 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;08&#8209;26 | [GPT‑4o 微调网络研讨会](../../../articles/openai/2024/b4e55b7c2a07d4cb0685/README.md) | [↗](https://openai.com/business/learn/fine-tuning-gpt-4o-webinar) |
 | 2024&#8209;08&#8209;20 | [GPT‑4o 开放微调：定制能力与合作伙伴评测](../../../articles/openai/2024/cc68ebb190f383ab8861/README.md) | [↗](https://openai.com/index/gpt-4o-fine-tuning) |
@@ -906,7 +906,7 @@
 <details>
 <summary><strong>2024-07</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;07&#8209;24 | [用基于规则的奖励改善模型安全行为](../../../articles/openai/2024/dcb04574301fb527601c/README.md) | [↗](https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards) |
 | 2024&#8209;07&#8209;18 | [GPT‑4o mini：推进高性价比智能](../../../articles/openai/2024/031c86eaad2b766793d4/README.md) | [↗](https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence) |
@@ -918,7 +918,7 @@
 <details>
 <summary><strong>2024-06</strong> · 11 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;06&#8209;27 | [用 GPT‑4 找出 GPT‑4 的错误](../../../articles/openai/2024/575cb0a6069ca3a88e32/README.md) | [↗](https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4) |
 | 2024&#8209;06&#8209;20 | [通过网络安全资助计划支持防御者](../../../articles/openai/2024/c2c6b4643598298d6a0d/README.md) | [↗](https://openai.com/index/empowering-defenders-through-our-cybersecurity-grant-program) |
@@ -937,7 +937,7 @@
 <details>
 <summary><strong>2024-05</strong> · 17 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;05&#8209;30 | [阻断隐蔽影响行动对 AI 的欺骗性使用](../../../articles/openai/2024/79aae2d11d487c9b57f9/README.md) | [↗](https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations) |
 | 2024&#8209;05&#8209;29 | [MavenAGI 推出基于 OpenAI 的自动化客服智能体](../../../articles/openai/2024/b06189c39363159bd780/README.md) | [↗](https://openai.com/index/mavenagi) |
@@ -962,7 +962,7 @@
 <details>
 <summary><strong>2024-04</strong> · 7 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;04&#8209;24 | [推出 GPT‑3.5 Turbo 与 Whisper API](../../../articles/openai/2024/e53397b32e7f3ab85667/README.md) | [↗](https://openai.com/index/introducing-chatgpt-and-whisper-apis) |
 | 2024&#8209;04&#8209;24 | [GPT‑4 API 全面开放与旧版 Completions 模型退役计划](../../../articles/openai/2024/e348e92308b875980759/README.md) | [↗](https://openai.com/index/gpt-4-api-general-availability) |
@@ -977,7 +977,7 @@
 <details>
 <summary><strong>2024-03</strong> · 6 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;03&#8209;29 | [探索合成声音的机遇与挑战](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) |
 | 2024&#8209;03&#8209;28 | [Zelma：用 GPT‑4 降低教育数据查询门槛](../../../articles/openai/2024/d9603f28b559ea0eb0dc/README.md) | [↗](https://openai.com/index/zelma) |
@@ -991,7 +991,7 @@
 <details>
 <summary><strong>2024-02</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;02&#8209;15 | [视频生成模型作为世界模拟器](../../../articles/openai/2024/0fe3432110402a0f01ed/README.md) | [↗](https://openai.com/index/video-generation-models-as-world-simulators) |
 | 2024&#8209;02&#8209;14 | [阻断国家关联威胁行为者对 AI 的恶意使用](../../../articles/openai/2024/b3d8a86c92be8a5824b0/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors) |
@@ -1003,7 +1003,7 @@
 <details>
 <summary><strong>2024-01</strong> · 7 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;01&#8209;31 | [建立大语言模型辅助生物威胁形成的早期预警评估体系](../../../articles/openai/2024/65ffab8a128a67b3a12f/README.md) | [↗](https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation) |
 | 2024&#8209;01&#8209;25 | [新嵌入模型与 API 更新](../../../articles/openai/2024/e38af086f18a5b521372/README.md) | [↗](https://openai.com/index/new-embedding-models-and-api-updates) |
@@ -1020,12 +1020,12 @@
 ## 2023
 
 <details>
-<summary>查看 46 篇文章</summary>
+<summary>查看 46 篇博客</summary>
 
 <details>
 <summary><strong>2023-12</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;12&#8209;14 | [超级对齐快速资助计划](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
 | 2023&#8209;12&#8209;14 | [弱到强泛化：用较弱模型监督更强模型](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
@@ -1036,7 +1036,7 @@
 <details>
 <summary><strong>2023-11</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;11&#8209;09 | [OpenAI数据合作计划](../../../articles/openai/2023/a20bb63f4b1e2e3c6aaf/README.md) | [↗](https://openai.com/index/data-partnerships) |
 | 2023&#8209;11&#8209;06 | [DevDay 发布的新模型与开发者产品](../../../articles/openai/2023/e17d0bf107811c3dfa1a/README.md) | [↗](https://openai.com/index/new-models-and-developer-products-announced-at-devday) |
@@ -1047,7 +1047,7 @@
 <details>
 <summary><strong>2023-10</strong> · 6 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;10&#8209;26 | [前沿 AI 风险与防范准备](../../../articles/openai/2023/a1c8df89a3c96801fc06/README.md) | [↗](https://openai.com/index/frontier-risk-and-preparedness) |
 | 2023&#8209;10&#8209;26 | [OpenAI 应对前沿 AI 风险的方法](../../../articles/openai/2023/56afb76f078d2ef26a80/README.md) | [↗](https://openai.com/global-affairs/our-approach-to-frontier-risk) |
@@ -1061,7 +1061,7 @@
 <details>
 <summary><strong>2023-09</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;09&#8209;25 | [ChatGPT 新增看图、听音与语音对话能力](../../../articles/openai/2023/f951bda6a0f47540544d/README.md) | [↗](https://openai.com/index/chatgpt-can-now-see-hear-and-speak) |
 | 2023&#8209;09&#8209;25 | [GPT‑4V 视觉能力系统卡](../../../articles/openai/2023/a954527833699237e262/README.md) | [↗](https://openai.com/index/gpt-4v-system-card) |
@@ -1072,7 +1072,7 @@
 <details>
 <summary><strong>2023-08</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;08&#8209;28 | [ChatGPT Enterprise 企业版发布](../../../articles/openai/2023/9508517bc8f220149e5f/README.md) | [↗](https://openai.com/index/introducing-chatgpt-enterprise) |
 | 2023&#8209;08&#8209;24 | [OpenAI 与 Scale 合作支持企业模型微调](../../../articles/openai/2023/347cccd7e6347d99863e/README.md) | [↗](https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models) |
@@ -1084,7 +1084,7 @@
 <details>
 <summary><strong>2023-07</strong> · 5 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;07&#8209;21 | [推进人工智能治理](../../../articles/openai/2023/544d184728d7f71ba0e5/README.md) | [↗](https://openai.com/index/moving-ai-governance-forward) |
 | 2023&#8209;07&#8209;20 | [ChatGPT 自定义指令：跨对话保留偏好](../../../articles/openai/2023/4b127611578b917a8f88/README.md) | [↗](https://openai.com/index/custom-instructions-for-chatgpt) |
@@ -1097,7 +1097,7 @@
 <details>
 <summary><strong>2023-06</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;06&#8209;22 | [Sam Altman 向美国参议院提交的书面证词](../../../articles/openai/2023/8b34baa53d1175e6c35c/README.md) | [↗](https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate) |
 | 2023&#8209;06&#8209;22 | [Sam Altman 参议院听证会书面补充答复](../../../articles/openai/2023/4327627febfab24d4396/README.md) | [↗](https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record) |
@@ -1109,7 +1109,7 @@
 <details>
 <summary><strong>2023-05</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;05&#8209;31 | [通过过程监督改善数学推理](../../../articles/openai/2023/b6a5fdb87e9fa85c46b6/README.md) | [↗](https://openai.com/index/improving-mathematical-reasoning-with-process-supervision) |
 | 2023&#8209;05&#8209;09 | [用语言模型解释语言模型中的神经元](../../../articles/openai/2023/784c8fdf9a876705ba7e/README.md) | [↗](https://openai.com/index/language-models-can-explain-neurons-in-language-models) |
@@ -1119,7 +1119,7 @@
 <details>
 <summary><strong>2023-04</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;04&#8209;11 | [OpenAI 宣布推出漏洞赏金计划](../../../articles/openai/2023/7b7c824de80067f5d763/README.md) | [↗](https://openai.com/index/bug-bounty-program) |
 | 2023&#8209;04&#8209;05 | [OpenAI 的 AI 安全方法](../../../articles/openai/2023/770b565132155c1db526/README.md) | [↗](https://openai.com/index/our-approach-to-ai-safety) |
@@ -1129,7 +1129,7 @@
 <details>
 <summary><strong>2023-03</strong> · 9 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;03&#8209;24 | [3 月 20 日 ChatGPT 服务中断：原因与修复](../../../articles/openai/2023/1811bb452cd9bda48846/README.md) | [↗](https://openai.com/index/march-20-chatgpt-outage) |
 | 2023&#8209;03&#8209;23 | [ChatGPT 插件：连接信息、计算与外部服务](../../../articles/openai/2023/97786632d087ad76c7fc/README.md) | [↗](https://openai.com/index/chatgpt-plugins) |
@@ -1146,7 +1146,7 @@
 <details>
 <summary><strong>2023-02</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;02&#8209;16 | [AI 系统应如何表现，又该由谁决定？](../../../articles/openai/2023/b34c98233be7b51ec97b/README.md) | [↗](https://openai.com/index/how-should-ai-systems-behave) |
 
@@ -1155,7 +1155,7 @@
 <details>
 <summary><strong>2023-01</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;01&#8209;31 | [用于识别 AI 生成文本的分类器](../../../articles/openai/2023/ddac8850e482fa2be8c1/README.md) | [↗](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text) |
 | 2023&#8209;01&#8209;23 | [OpenAI 与微软延长合作伙伴关系](../../../articles/openai/2023/33f4997f6e37520f69a6/README.md) | [↗](https://openai.com/index/openai-and-microsoft-extend-partnership) |
@@ -1169,12 +1169,12 @@
 ## 2022
 
 <details>
-<summary>查看 34 篇文章</summary>
+<summary>查看 34 篇博客</summary>
 
 <details>
 <summary><strong>2022-12</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;12&#8209;23 | [持续学习的力量](../../../articles/openai/2022/aff00e273aee973d43cb/README.md) | [↗](https://openai.com/index/the-power-of-continuous-learning) |
 | 2022&#8209;12&#8209;16 | [Point‑E：从复杂提示生成三维点云的系统](../../../articles/openai/2022/28adad6ac48b8ef49f43/README.md) | [↗](https://openai.com/index/point-e) |
@@ -1186,7 +1186,7 @@
 <details>
 <summary><strong>2022-11</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;11&#8209;30 | [ChatGPT 首次发布介绍](../../../articles/openai/2022/bc1a61aec959b957d136/README.md) | [↗](https://openai.com/index/chatgpt) |
 | 2022&#8209;11&#8209;03 | [DALL·E API 当时开放公开测试](../../../articles/openai/2022/929080260e16739fdbc8/README.md) | [↗](https://openai.com/index/dall-e-api-now-available-in-public-beta) |
@@ -1196,7 +1196,7 @@
 <details>
 <summary><strong>2022-10</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;10&#8209;19 | [奖励模型过度优化的缩放规律](../../../articles/openai/2022/1a032a768300cb63fd31/README.md) | [↗](https://openai.com/index/scaling-laws-for-reward-model-overoptimization) |
 
@@ -1205,7 +1205,7 @@
 <details>
 <summary><strong>2022-09</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;09&#8209;28 | [DALL·E 测试版取消候补名单](../../../articles/openai/2022/27297a80fac035bb463f/README.md) | [↗](https://openai.com/index/dall-e-now-available-without-waitlist) |
 | 2022&#8209;09&#8209;21 | [Whisper 语音识别模型介绍](../../../articles/openai/2022/2b132b9f05ef7a4e30d5/README.md) | [↗](https://openai.com/index/whisper) |
@@ -1215,7 +1215,7 @@
 <details>
 <summary><strong>2022-08</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;08&#8209;31 | [DALL·E 推出图像扩展功能](../../../articles/openai/2022/298e5cc3eb0ae7650844/README.md) | [↗](https://openai.com/index/dall-e-introducing-outpainting) |
 | 2022&#8209;08&#8209;24 | [OpenAI 的对齐研究方法](../../../articles/openai/2022/d7f602cae828f90de21d/README.md) | [↗](https://openai.com/index/our-approach-to-alignment-research) |
@@ -1226,7 +1226,7 @@
 <details>
 <summary><strong>2022-07</strong> · 5 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;07&#8209;28 | [高效训练语言模型补全中间文本](../../../articles/openai/2022/54ba9a907ae8da166764/README.md) | [↗](https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle) |
 | 2022&#8209;07&#8209;25 | [代码生成大语言模型的危险分析框架](../../../articles/openai/2022/f3db758df8feaad20555/README.md) | [↗](https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models) |
@@ -1239,7 +1239,7 @@
 <details>
 <summary><strong>2022-06</strong> · 5 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;06&#8209;28 | [DALL·E 2 的预训练风险缓解措施](../../../articles/openai/2022/cf1134280999fed071d2/README.md) | [↗](https://openai.com/index/dall-e-2-pre-training-mitigations) |
 | 2022&#8209;06&#8209;17 | [借助大型模型进行程序进化](../../../articles/openai/2022/b6096c30c708aaa15494/README.md) | [↗](https://openai.com/index/evolution-through-large-models) |
@@ -1252,7 +1252,7 @@
 <details>
 <summary><strong>2022-05</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;05&#8209;28 | [教模型用语言表达自身的不确定性](../../../articles/openai/2022/a4a912d18824ad27e2b1/README.md) | [↗](https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words) |
 | 2022&#8209;05&#8209;24 | [OpenAI Codex 如何为新一代应用提供代码能力](../../../articles/openai/2022/21b0842f98ec05c2d965/README.md) | [↗](https://openai.com/index/codex-apps) |
@@ -1263,7 +1263,7 @@
 <details>
 <summary><strong>2022-04</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;04&#8209;13 | [测量古德哈特定律](../../../articles/openai/2022/38a77e414481d7ac19db/README.md) | [↗](https://openai.com/index/measuring-goodharts-law) |
 | 2022&#8209;04&#8209;13 | [利用 CLIP 潜在表征进行分层文本条件图像生成](../../../articles/openai/2022/2c38d2f354face65464f/README.md) | [↗](https://openai.com/index/hierarchical-text-conditional-image-generation-with-clip-latents) |
@@ -1273,7 +1273,7 @@
 <details>
 <summary><strong>2022-03</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;03&#8209;15 | [GPT‑3 新能力：编辑与插入](../../../articles/openai/2022/7a828343fe90eb89fb43/README.md) | [↗](https://openai.com/index/gpt-3-edit-insert) |
 | 2022&#8209;03&#8209;03 | [语言模型安全与滥用的经验教训](../../../articles/openai/2022/40010aa33c6bb36164e2/README.md) | [↗](https://openai.com/index/language-model-safety-and-misuse) |
@@ -1284,7 +1284,7 @@
 <details>
 <summary><strong>2022-02</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;02&#8209;02 | [求解部分形式化数学奥林匹克问题](../../../articles/openai/2022/89ed49981586ff9ca7d1/README.md) | [↗](https://openai.com/index/formal-math) |
 
@@ -1293,7 +1293,7 @@
 <details>
 <summary><strong>2022-01</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2022&#8209;01&#8209;27 | [对齐语言模型，使其遵循指令](../../../articles/openai/2022/87477ad8b4769c320a36/README.md) | [↗](https://openai.com/index/instruction-following) |
 | 2022&#8209;01&#8209;25 | [推出文本与代码嵌入](../../../articles/openai/2022/ee502169554502dd95e8/README.md) | [↗](https://openai.com/index/introducing-text-and-code-embeddings) |
@@ -1306,12 +1306,12 @@
 ## 2021
 
 <details>
-<summary>查看 16 篇文章</summary>
+<summary>查看 16 篇博客</summary>
 
 <details>
 <summary><strong>2021-12</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;12&#8209;16 | [WebGPT：通过网页浏览提高语言模型的事实准确性](../../../articles/openai/2021/bb1464aabad937f897db/README.md) | [↗](https://openai.com/index/webgpt) |
 | 2021&#8209;12&#8209;14 | [为应用定制 GPT‑3：微调功能介绍](../../../articles/openai/2021/e6c9dffd1960774fbf2b/README.md) | [↗](https://openai.com/index/customizing-gpt-3) |
@@ -1321,7 +1321,7 @@
 <details>
 <summary><strong>2021-11</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;11&#8209;18 | [OpenAI API 取消候补名单](../../../articles/openai/2021/b50beb89f16ff8d60dc4/README.md) | [↗](https://openai.com/index/api-no-waitlist) |
 
@@ -1330,7 +1330,7 @@
 <details>
 <summary><strong>2021-10</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;10&#8209;29 | [求解数学应用题](../../../articles/openai/2021/34f845c1e7102eae7122/README.md) | [↗](https://openai.com/index/solving-math-word-problems) |
 
@@ -1339,7 +1339,7 @@
 <details>
 <summary><strong>2021-09</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;09&#8209;23 | [利用人类反馈生成整本书的摘要](../../../articles/openai/2021/7f768525daf55aabfdf2/README.md) | [↗](https://openai.com/index/summarizing-books) |
 | 2021&#8209;09&#8209;08 | [TruthfulQA：衡量模型如何模仿人类的错误认知](../../../articles/openai/2021/c16f4ae139bfe9058ec3/README.md) | [↗](https://openai.com/index/truthfulqa) |
@@ -1349,7 +1349,7 @@
 <details>
 <summary><strong>2021-08</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;08&#8209;10 | [OpenAI Codex：将自然语言转换为代码](../../../articles/openai/2021/5a992319f41ed1bcd275/README.md) | [↗](https://openai.com/index/openai-codex) |
 
@@ -1358,7 +1358,7 @@
 <details>
 <summary><strong>2021-07</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;07&#8209;28 | [推出 Triton：面向神经网络的开源 GPU 编程语言](../../../articles/openai/2021/03e8feb802d3a2648af4/README.md) | [↗](https://openai.com/index/triton) |
 | 2021&#8209;07&#8209;07 | [评估使用代码训练的大型语言模型](../../../articles/openai/2021/47d0c87b08f0e1f11715/README.md) | [↗](https://openai.com/index/evaluating-large-language-models-trained-on-code) |
@@ -1368,7 +1368,7 @@
 <details>
 <summary><strong>2021-06</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;06&#8209;10 | [用精选数据集训练，改善语言模型行为](../../../articles/openai/2021/49090b5da7f8294943b4/README.md) | [↗](https://openai.com/index/improving-language-model-behavior) |
 
@@ -1377,7 +1377,7 @@
 <details>
 <summary><strong>2021-05</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;05&#8209;10 | [OpenAI Scholars 2021：结业项目](../../../articles/openai/2021/332821c365c3be27c349/README.md) | [↗](https://openai.com/index/openai-scholars-2021-final-projects) |
 
@@ -1386,7 +1386,7 @@
 <details>
 <summary><strong>2021-03</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;03&#8209;25 | [GPT‑3 驱动新一代应用](../../../articles/openai/2021/b148f67806152803c5ee/README.md) | [↗](https://openai.com/index/gpt-3-apps) |
 | 2021&#8209;03&#8209;04 | [人工神经网络中的多模态神经元](../../../articles/openai/2021/93d6498f623347f611c1/README.md) | [↗](https://openai.com/index/multimodal-neurons) |
@@ -1396,7 +1396,7 @@
 <details>
 <summary><strong>2021-02</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;02&#8209;04 | [理解大型语言模型的能力、局限与社会影响](../../../articles/openai/2021/4748993efd3bf170e1c5/README.md) | [↗](https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models) |
 
@@ -1405,7 +1405,7 @@
 <details>
 <summary><strong>2021-01</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2021&#8209;01&#8209;05 | [DALL·E：从文本生成图像](../../../articles/openai/2021/f14c51ae873c7721b098/README.md) | [↗](https://openai.com/index/dall-e) |
 | 2021&#8209;01&#8209;05 | [CLIP：连接文本与图像](../../../articles/openai/2021/bc37d5969edc18ccd84d/README.md) | [↗](https://openai.com/index/clip) |
@@ -1417,12 +1417,12 @@
 ## 2020
 
 <details>
-<summary>查看 14 篇文章</summary>
+<summary>查看 14 篇博客</summary>
 
 <details>
 <summary><strong>2020-12</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;12&#8209;29 | [OpenAI组织调整公告](../../../articles/openai/2020/2edd5eb6d2607e83b5b6/README.md) | [↗](https://openai.com/index/organizational-update) |
 
@@ -1431,7 +1431,7 @@
 <details>
 <summary><strong>2020-09</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;09&#8209;22 | [OpenAI向微软授权GPT‑3技术](../../../articles/openai/2020/d1937720d23b7c0042d4/README.md) | [↗](https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft) |
 | 2020&#8209;09&#8209;07 | [将生成式语言建模用于自动定理证明](../../../articles/openai/2020/88e99ce4204ef142f132/README.md) | [↗](https://openai.com/index/generative-language-modeling-for-automated-theorem-proving) |
@@ -1442,7 +1442,7 @@
 <details>
 <summary><strong>2020-07</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;07&#8209;09 | [OpenAI Scholars 2020：结业项目展示](../../../articles/openai/2020/c4e1cd39ef0a891fa5c0/README.md) | [↗](https://openai.com/index/openai-scholars-2020-final-projects) |
 
@@ -1451,7 +1451,7 @@
 <details>
 <summary><strong>2020-06</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;06&#8209;17 | [Image GPT：用像素序列学习图像表示](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) | [↗](https://openai.com/index/image-gpt) |
 | 2020&#8209;06&#8209;11 | [OpenAI API：通用语言模型接口的早期发布](../../../articles/openai/2020/3b6a4c260e20b9c08d5d/README.md) | [↗](https://openai.com/index/openai-api) |
@@ -1461,7 +1461,7 @@
 <details>
 <summary><strong>2020-05</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;05&#8209;28 | [语言模型是少样本学习者](../../../articles/openai/2020/8f27ffb5bc663a63e3b5/README.md) | [↗](https://openai.com/index/language-models-are-few-shot-learners) |
 | 2020&#8209;05&#8209;05 | [AI 与算法效率](../../../articles/openai/2020/3e1e4e4eb6ba1816237b/README.md) | [↗](https://openai.com/index/ai-and-efficiency) |
@@ -1471,7 +1471,7 @@
 <details>
 <summary><strong>2020-04</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;04&#8209;30 | [Jukebox：生成含初步歌声的音乐音频](../../../articles/openai/2020/3039e4df07aab690a6de/README.md) | [↗](https://openai.com/index/jukebox) |
 | 2020&#8209;04&#8209;16 | [提高AI开发声明的可验证性](../../../articles/openai/2020/a77a394cc7a9e9f5ee8b/README.md) | [↗](https://openai.com/index/improving-verifiability) |
@@ -1482,7 +1482,7 @@
 <details>
 <summary><strong>2020-01</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;01&#8209;30 | [OpenAI 将 PyTorch 统一为主要深度学习框架](../../../articles/openai/2020/1aad186b08fb66c36fbb/README.md) | [↗](https://openai.com/index/openai-pytorch) |
 | 2020&#8209;01&#8209;23 | [神经语言模型的规模定律](../../../articles/openai/2020/bd2a7f12ec033efae496/README.md) | [↗](https://openai.com/index/scaling-laws-for-neural-language-models) |
@@ -1494,12 +1494,12 @@
 ## 2019
 
 <details>
-<summary>查看 14 篇文章</summary>
+<summary>查看 14 篇博客</summary>
 
 <details>
 <summary><strong>2019-12</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;12&#8209;05 | [深度学习中的双重下降现象](../../../articles/openai/2019/19b78ea11083222742b3/README.md) | [↗](https://openai.com/index/deep-double-descent) |
 
@@ -1508,7 +1508,7 @@
 <details>
 <summary><strong>2019-11</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;11&#8209;21 | [Safety Gym：衡量强化学习中的安全探索](../../../articles/openai/2019/c23fd24e1cf8ad7361de/README.md) | [↗](https://openai.com/index/safety-gym) |
 | 2019&#8209;11&#8209;05 | [GPT‑2：发布15亿参数版本](../../../articles/openai/2019/31066a8ed5c3a077637d/README.md) | [↗](https://openai.com/index/gpt-2-1-5b-release) |
@@ -1518,7 +1518,7 @@
 <details>
 <summary><strong>2019-09</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;09&#8209;19 | [利用人类偏好微调 GPT‑2](../../../articles/openai/2019/dd954fe97ea9426708a1/README.md) | [↗](https://openai.com/index/fine-tuning-gpt-2) |
 
@@ -1527,7 +1527,7 @@
 <details>
 <summary><strong>2019-08</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;08&#8209;22 | [测试模型对未预见对抗攻击的鲁棒性](../../../articles/openai/2019/90184b0d09ceaa8b2866/README.md) | [↗](https://openai.com/index/testing-robustness) |
 | 2019&#8209;08&#8209;20 | [GPT‑2 发布六个月后的进展回顾](../../../articles/openai/2019/aec2fcecd95ebb499e08/README.md) | [↗](https://openai.com/index/gpt-2-6-month-follow-up) |
@@ -1537,7 +1537,7 @@
 <details>
 <summary><strong>2019-07</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;07&#8209;10 | [为什么负责任的 AI 开发需要安全合作](../../../articles/openai/2019/c411875eb53ea2c9fda5/README.md) | [↗](https://openai.com/index/cooperation-on-safety) |
 
@@ -1546,7 +1546,7 @@
 <details>
 <summary><strong>2019-05</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;05&#8209;03 | [不同扰动类型之间的对抗鲁棒性迁移](../../../articles/openai/2019/7444293e8aabe8f71ce7/README.md) | [↗](https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types) |
 
@@ -1555,7 +1555,7 @@
 <details>
 <summary><strong>2019-04</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;04&#8209;25 | [MuseNet：生成多乐器与混合风格音乐](../../../articles/openai/2019/e603f49506154d376a1d/README.md) | [↗](https://openai.com/index/musenet) |
 | 2019&#8209;04&#8209;23 | [使用稀疏 Transformer 进行生成建模](../../../articles/openai/2019/288dc1f2b7856868875c/README.md) | [↗](https://openai.com/index/sparse-transformer) |
@@ -1565,7 +1565,7 @@
 <details>
 <summary><strong>2019-03</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;03&#8209;21 | [能量模型的隐式生成与泛化方法](../../../articles/openai/2019/a193572aa133c67f2d29/README.md) | [↗](https://openai.com/index/energy-based-models) |
 | 2019&#8209;03&#8209;06 | [介绍激活图谱：可视化神经网络的联合表征](../../../articles/openai/2019/e4ccd46451d8f5ccd063/README.md) | [↗](https://openai.com/index/introducing-activation-atlases) |
@@ -1575,7 +1575,7 @@
 <details>
 <summary><strong>2019-02</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;02&#8209;19 | [AI 安全需要社会科学家参与](../../../articles/openai/2019/badf447fbf1d9ecc61c6/README.md) | [↗](https://openai.com/index/ai-safety-needs-social-scientists) |
 | 2019&#8209;02&#8209;14 | [更强的语言模型及其影响：GPT‑2 与分阶段发布](../../../articles/openai/2019/1b5948ab02410cc11a7e/README.md) | [↗](https://openai.com/index/better-language-models) |
@@ -1587,12 +1587,12 @@
 ## 2018
 
 <details>
-<summary>查看 12 篇文章</summary>
+<summary>查看 12 篇博客</summary>
 
 <details>
 <summary><strong>2018-11</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;11&#8209;08 | [Spinning Up：深度强化学习入门资源](../../../articles/openai/2018/da2451f0c1b3f8782596/README.md) | [↗](https://openai.com/index/spinning-up-in-deep-rl) |
 | 2018&#8209;11&#8209;07 | [用能量函数学习概念](../../../articles/openai/2018/32d654a60eb0624662af/README.md) | [↗](https://openai.com/index/learning-concepts-with-energy-functions) |
@@ -1602,7 +1602,7 @@
 <details>
 <summary><strong>2018-10</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;10&#8209;22 | [通过迭代放大学习复杂目标](../../../articles/openai/2018/650ead310c3dba6f4ea3/README.md) | [↗](https://openai.com/index/learning-complex-goals-with-iterated-amplification) |
 
@@ -1611,7 +1611,7 @@
 <details>
 <summary><strong>2018-07</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;07&#8209;09 | [Glow：改进的可逆生成模型](../../../articles/openai/2018/745cade4a69feb19eaa9/README.md) | [↗](https://openai.com/index/glow) |
 
@@ -1620,7 +1620,7 @@
 <details>
 <summary><strong>2018-06</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;06&#8209;11 | [通过无监督预训练改进语言理解](../../../articles/openai/2018/91c4184aef84fc42daf5/README.md) | [↗](https://openai.com/index/language-unsupervised) |
 
@@ -1629,7 +1629,7 @@
 <details>
 <summary><strong>2018-05</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;05&#8209;16 | [AI 与计算量：大型模型训练投入的历史趋势](../../../articles/openai/2018/6a0c4b2b4d23d83f7b37/README.md) | [↗](https://openai.com/index/ai-and-compute) |
 | 2018&#8209;05&#8209;03 | [通过辩论辅助 AI 安全监督](../../../articles/openai/2018/b9028523d1d692380ffb/README.md) | [↗](https://openai.com/index/debate) |
@@ -1639,7 +1639,7 @@
 <details>
 <summary><strong>2018-03</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;03&#8209;15 | [利用最优传输改进 GAN](../../../articles/openai/2018/57da868082bd0465d37c/README.md) | [↗](https://openai.com/index/improving-gans-using-optimal-transport) |
 
@@ -1648,7 +1648,7 @@
 <details>
 <summary><strong>2018-02</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;02&#8209;20 | [为 AI 的恶意使用做好准备](../../../articles/openai/2018/e2f2677a18ef84d35d16/README.md) | [↗](https://openai.com/index/preparing-for-malicious-uses-of-ai) |
 | 2018&#8209;02&#8209;15 | [通过教学实现可解释机器学习](../../../articles/openai/2018/74460ec29c9bfad63914/README.md) | [↗](https://openai.com/index/interpretable-machine-learning-through-teaching) |
@@ -1659,7 +1659,7 @@
 <details>
 <summary><strong>2018-01</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2018&#8209;01&#8209;31 | [研究问题征集 2.0](../../../articles/openai/2018/c105ed6e84d9a38bccbc/README.md) | [↗](https://openai.com/index/requests-for-research-2) |
 
@@ -1670,12 +1670,12 @@
 ## 2017
 
 <details>
-<summary>查看 10 篇文章</summary>
+<summary>查看 10 篇博客</summary>
 
 <details>
 <summary><strong>2017-12</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;12&#8209;06 | [块稀疏 GPU 内核：支持更宽、更深的神经网络](../../../articles/openai/2017/f0d270fbca2eedeae418/README.md) | [↗](https://openai.com/index/block-sparse-gpu-kernels) |
 
@@ -1684,7 +1684,7 @@
 <details>
 <summary><strong>2017-09</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;09&#8209;29 | [深层线性网络中的非线性计算](../../../articles/openai/2017/994b9539f35515e9c341/README.md) | [↗](https://openai.com/index/nonlinear-computation-in-deep-linear-networks) |
 
@@ -1693,7 +1693,7 @@
 <details>
 <summary><strong>2017-08</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;08&#8209;03 | [收集人类反馈](../../../articles/openai/2017/698b1890fdd155cb5e24/README.md) | [↗](https://openai.com/index/gathering-human-feedback) |
 
@@ -1702,7 +1702,7 @@
 <details>
 <summary><strong>2017-07</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;07&#8209;17 | [对图像变换具有鲁棒性的对抗输入](../../../articles/openai/2017/0ea53cd481f01fe279b8/README.md) | [↗](https://openai.com/index/robust-adversarial-inputs) |
 
@@ -1711,7 +1711,7 @@
 <details>
 <summary><strong>2017-04</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;04&#8209;06 | [无监督学习得到的情感神经元](../../../articles/openai/2017/5dc883adf998af62977c/README.md) | [↗](https://openai.com/index/unsupervised-sentiment-neuron) |
 
@@ -1720,7 +1720,7 @@
 <details>
 <summary><strong>2017-03</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;03&#8209;20 | [Distill：重视机器学习成果清晰表达的期刊](../../../articles/openai/2017/7bccb7e62d7d81bc8afa/README.md) | [↗](https://openai.com/index/distill) |
 | 2017&#8209;03&#8209;16 | [学习沟通：智能体如何形成简单语言](../../../articles/openai/2017/fc3184f921017df741cd/README.md) | [↗](https://openai.com/index/learning-to-communicate) |
@@ -1730,7 +1730,7 @@
 <details>
 <summary><strong>2017-02</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;02&#8209;24 | [用对抗样本攻击机器学习模型](../../../articles/openai/2017/aa725438d590ef1e5657/README.md) | [↗](https://openai.com/index/attacking-machine-learning-with-adversarial-examples) |
 | 2017&#8209;02&#8209;08 | [针对神经网络策略的对抗攻击](../../../articles/openai/2017/b61e34ff0c8beefaf4e5/README.md) | [↗](https://openai.com/index/adversarial-attacks-on-neural-network-policies) |
@@ -1740,7 +1740,7 @@
 <details>
 <summary><strong>2017-01</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2017&#8209;01&#8209;19 | [PixelCNN++：通过离散化逻辑斯蒂混合似然等改进 PixelCNN](../../../articles/openai/2017/54f60ca8fca3578bca5c/README.md) | [↗](https://openai.com/index/pixelcnn-plus-plus) |
 
@@ -1751,12 +1751,12 @@
 ## 2016
 
 <details>
-<summary>查看 13 篇文章</summary>
+<summary>查看 13 篇博客</summary>
 
 <details>
 <summary><strong>2016-12</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;12&#8209;21 | [实际实验中的奖励函数失误](../../../articles/openai/2016/02a375c53f6d9ed9afc9/README.md) | [↗](https://openai.com/index/faulty-reward-functions) |
 
@@ -1765,7 +1765,7 @@
 <details>
 <summary><strong>2016-11</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;11&#8209;15 | [OpenAI 与微软的云计算合作](../../../articles/openai/2016/b8db1ad4efea58184c06/README.md) | [↗](https://openai.com/index/openai-and-microsoft) |
 | 2016&#8209;11&#8209;14 | [基于解码器的生成模型的定量分析](../../../articles/openai/2016/448ab2e5dc1ccbc62ce2/README.md) | [↗](https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models) |
@@ -1777,7 +1777,7 @@
 <details>
 <summary><strong>2016-10</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;10&#8209;18 | [利用私有训练数据进行深度学习的半监督知识迁移](../../../articles/openai/2016/7ff7a8c4064ad617246c/README.md) | [↗](https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data) |
 
@@ -1786,7 +1786,7 @@
 <details>
 <summary><strong>2016-08</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;08&#8209;29 | [支撑深度学习研究的基础设施](../../../articles/openai/2016/5eec2d002d2e97f5261d/README.md) | [↗](https://openai.com/index/infrastructure-for-deep-learning) |
 
@@ -1795,7 +1795,7 @@
 <details>
 <summary><strong>2016-07</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;07&#8209;28 | [OpenAI 特别研究项目方向](../../../articles/openai/2016/91e0b6316f3c8e67e2ab/README.md) | [↗](https://openai.com/index/special-projects) |
 
@@ -1804,7 +1804,7 @@
 <details>
 <summary><strong>2016-06</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;06&#8209;21 | [人工智能安全的具体研究问题](../../../articles/openai/2016/99799942438c5408f574/README.md) | [↗](https://openai.com/index/concrete-ai-safety-problems) |
 | 2016&#8209;06&#8209;20 | [OpenAI 的早期技术目标](../../../articles/openai/2016/41c470b2e56586016990/README.md) | [↗](https://openai.com/index/openai-technical-goals) |
@@ -1815,7 +1815,7 @@
 <details>
 <summary><strong>2016-05</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;05&#8209;25 | [用于半监督文本分类的对抗训练方法](../../../articles/openai/2016/fbe426d73ec2bff1687f/README.md) | [↗](https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification) |
 
@@ -1824,7 +1824,7 @@
 <details>
 <summary><strong>2016-03</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2016&#8209;03&#8209;31 | [OpenAI 团队扩充公告](../../../articles/openai/2016/a56ab6cba95b1b0917bf/README.md) | [↗](https://openai.com/index/team-plus-plus) |
 
@@ -1835,12 +1835,12 @@
 ## 未标注日期
 
 <details>
-<summary>查看 11 篇文章</summary>
+<summary>查看 11 篇博客</summary>
 
 <details>
 <summary><strong>未标注日期</strong> · 11 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |

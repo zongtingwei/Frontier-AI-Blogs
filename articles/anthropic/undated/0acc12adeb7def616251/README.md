@@ -1,6 +1,6 @@
 # StudyFetch 借助 Claude 为数百万学生提供个性化学习支持
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 StudyFetch 用 Claude 将讲座、教材和课程资料转化为笔记、学习指南、练习题与间隔重复卡片，并通过 AI 导师 Spark.E 提供全天候问答和反馈。公司称平台支持20多种语言、服务数百万学生，升级模型后用户满意度提高，并为教师提供进度追踪及分析能力。部分用户连续学习超过240天；文章同时介绍与 Emory University 等机构开展试点，以量化和验证学习效果的计划。
 

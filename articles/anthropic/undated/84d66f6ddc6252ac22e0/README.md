@@ -1,6 +1,6 @@
 # Lyft 案例：借助 Claude 将客服问题解决时间缩短逾87%
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Lyft 将 Claude 用于司机和乘客客服，从司机入驻指引扩展到费用争议与乘车问题，并通过模型测试评估回答准确性和品牌语气。助手处理常规问题，遇到安全、复杂争议或需要同理心的情况转交人工，并提供对话摘要。公司报告问题解决时间缩短逾87%、决策准确性提升逾30%，将节省的部分资金投入客服培训，使人工专注于需要深入理解的个案。
 

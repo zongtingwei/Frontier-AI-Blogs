@@ -1,6 +1,6 @@
 # Stripe 通过零配置企业部署向1,370名工程师提供 Claude Code
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Stripe 与 Anthropic 合作开发签名企业二进制版本，通过内部机制预装并配置规则、凭据和认证，将 Claude Code 部署给1,370名工程师。团队同时开展培训，要求像带领缺少业务背景的新工程师一样提供文档、示例与架构信息。案例报告一个团队借助 Claude 模型在四天内完成一万行 Scala 到 Java 的迁移，而人工工作量原估计为十个工程周。
 

@@ -1,6 +1,6 @@
 # 电路研究更新：2024年6月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章报告对 Gated SAE 与 TopK SAE 的复现实验：两者相比标准稀疏自编码器改善了活跃特征数量与重建误差的权衡，有限人工盲评未发现明显可解释性差异，但高 K 设置出现较多难以解释的高密度特征。文章还评述属性干预、任务级字典评估及多维特征研究，强调重建指标不能替代对模型机制理解能力的检验。
 

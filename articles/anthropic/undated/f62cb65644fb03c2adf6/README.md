@@ -1,6 +1,6 @@
 # Tasklet 如何利用 Claude 构建全天候业务自动化
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Tasklet 以长期运行的 Claude 对话承载云端智能体，让用户描述目标，再由模型迭代调用工具完成业务任务。其架构结合三千多个预建集成、动态 API 连接器、定时或事件触发，以及无 API 时的浏览器操作；当时还推出连接真实数据的交互应用生成功能。企业报告客户智能体每日执行四十五万次工具调用、用户每日创建约两千个智能体，并称五人研发团队使用 Claude Code 支持开发。
 

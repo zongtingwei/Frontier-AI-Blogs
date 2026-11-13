@@ -1,6 +1,6 @@
 # cubic 借助 Claude 将首次代码审查反馈提速60倍
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍代码审查平台 cubic 使用 Claude Sonnet 4，通过代码库导航工具检查变更，并按依赖关系组织文件、生成架构图和高置信度改进建议。公司报告首次审查从两小时缩短至两分钟，反馈周期提速60倍；团队使用两周后代码交付速度提高28%，98%的 AI 评论获得开发者正面反馈。其目标是缓解 AI 代码生成加速后出现的审查瓶颈。
 

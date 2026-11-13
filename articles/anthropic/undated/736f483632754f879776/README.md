@@ -1,6 +1,6 @@
 # 当模型操纵流形：计数任务的几何机制
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究以 Claude 3.5 Haiku 的定宽文本换行为案例，结合稀疏特征、归因图和几何分析，追踪字符计数、行宽估计与换行决策。作者发现，计数由低维空间中的弯曲流形表示，多个注意力头协同构造并变换这些表示，再结合下一词长度判断是否换行。定向干预、消融及特殊字符造成的“视觉错觉”为机制解释提供支持，也展示了离散特征与连续几何描述的互补性。
 

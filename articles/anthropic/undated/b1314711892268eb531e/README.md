@@ -1,6 +1,6 @@
 # EvenUp 自报借助 Claude 将文书起草从 15 小时缩短至 15 分钟
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 EvenUp 将 Claude 与人身伤害案件数据、领域规则及验证流程结合：先按需使用文本、OCR 和视觉读取材料，保留来源引用、去重并统一事实，再由 Opus 规划论证、Sonnet 分段起草，最终交律师核查签署。案例自报文书耗时从每案 8 至 15 小时降至分钟级，客户律所的索赔文书产出和和解报价也有提升。
 

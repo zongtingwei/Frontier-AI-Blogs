@@ -1,6 +1,6 @@
 # MagicSchool 借助 Claude 支持700万教育工作者及其学生
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 MagicSchool 将 Claude 用于备课、练习题、个别化教育计划草拟及学生写作反馈，并强调教师设定标准和参与指导。平台当时报告有700万活跃教育工作者、覆盖逾1.3万所学校及学区，累计 AI 互动超过一亿次。公司称内部 A/B 测试发现 Claude 生成的练习更有挑战性和创意、答案更可靠，并援引学区案例说明其潜在教学价值。
 

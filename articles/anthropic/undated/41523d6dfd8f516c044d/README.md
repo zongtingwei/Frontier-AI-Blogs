@@ -1,6 +1,6 @@
 # AI 投资机构：重构工作分工与运营模式
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份指南简介面向投资与交易机构，认为深入采用 AI 涉及工作分工、执行主体和管理方式的调整。文章以 Claude 初步处理财报后模型更新、持仓及现金核对为例，说明人员可将更多时间投入投资决策与执行。它还提出在投资团队中配置 AI 工程师，并明确技能维护与评估负责人的组织做法，称后续指南将结合买方机构合作经验展开。
 

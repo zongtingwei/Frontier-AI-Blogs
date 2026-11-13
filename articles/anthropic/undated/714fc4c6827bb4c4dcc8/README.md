@@ -1,6 +1,6 @@
 # Crunched 借助 Claude 改进投资与咨询领域的 Excel 建模
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Crunched 将 Claude Sonnet 4.5、Opus 4.5 与专有上下文检索和金融规则结合，为投资、银行及咨询团队提供 Excel 分析。系统覆盖跨表链接检查、金融方法错误识别、模板填充和模型搭建，并整合 PDF、网页及企业数据库。案例称部分任务显著节省时间，包括一项结合自动建模与公司研究的工作从十小时缩短至一小时，并强调按企业具体流程定制。
 

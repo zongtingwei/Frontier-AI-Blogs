@@ -1,6 +1,6 @@
 # 对话 IRC：将布基纳法索一线健康数据转化为行动
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍国际救援委员会 IRC 在布基纳法索开展的试点：团队通过 Claude 对话生成轻量 HTML 仪表板，让设施管理者离线导入由纸质记录转录的 Excel 数据。非工程人员可用自然语言调整图表，将目标、实际服务量和资助信息纳入讨论。受访者称，仪表板帮助团队发现青年性传播感染相关服务使用量上升，并结合一线反馈理解此前外展沟通调整的效果。
 

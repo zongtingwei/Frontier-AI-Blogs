@@ -1,6 +1,6 @@
 # Tabnine 借助 Claude 改善开发者体验与编码效率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Tabnine 将 Claude 集成到编码助手，为每月超过一百万名开发者提供代码解释、生成、测试、重构和迁移支持，并通过 Amazon Bedrock 满足客户的数据与安全要求。团队称 Claude 3.5 Sonnet 在代码解释、补全和边界情况测试方面表现突出。企业报告代码或文档摘要生成比所测其他模型快50%，集成后免费转付费指标提升20%，月度客户流失下降20%至30%。
 

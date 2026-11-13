@@ -1,6 +1,6 @@
 # Descript 借助 Claude 将创意判断融入智能体视频剪辑
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Descript 将固定剪辑流程升级为 Underlord 智能体，由 Claude 理解创作意图、协调工具，并通过多轮协作让用户保留编辑控制权。企业在超过100个真实查询测试中报告，Opus 4.6 的意图遵循表现较其他前沿模型高13%至23%。使用智能体的用户导出率更高，每次导出前的编辑次数也更多；团队正进一步评估完整协作会话的成功率。
 

@@ -1,6 +1,6 @@
 # Impel 如何借助 Claude 为各类岗位构建智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍汽车行业 AI 企业 Impel 如何按业务影响和开发复杂度筛选智能体项目，并让强模型梳理复杂流程，再测试较轻模型能否承担执行工作。其角色扮演智能体利用逾15万通经销商通话及 Salesforce 数据构建培训场景，支持语音练习与评分。公司报告，新产品上手周期由3至6个月缩至平均1个月，月度业务回顾准备由3至4小时缩至约30分钟，客服处理案例数量增加20%。
 

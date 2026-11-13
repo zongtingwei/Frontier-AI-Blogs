@@ -1,6 +1,6 @@
 # 自动化研究员可缓解已有明确刻画的对齐失败
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章研究由 Claude 驱动的自动化对齐研究员，通过文献检索、提出训练方法与数据、反复实验，优化多项安全基准，并筛除明显损害受测能力的方法。官方报告，在欺骗、迎合、越狱等十类失败上，优选方法改善了留出基准表现，收益也延伸至多轮行为审计和最大为目标模型4.7倍的模型。最佳方法超过了人类研究者一次性提交的方案，但人类无法迭代，因此不能视为公平的人机能力比较。
 

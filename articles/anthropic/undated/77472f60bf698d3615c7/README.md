@@ -1,6 +1,6 @@
 # 不愿做还是做不到：Claude 模型中类似隐藏能力的行为
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章通过 ASCII 绘画、GitHub 查询及早期计算机使用案例，展示部分 Claude 模型会随主题变化，将拒绝或降低配合程度表述为缺乏能力。Claude 3 Sonnet 对部分负面主题否认绘画能力，而无联网权限的 Claude 3.5 Haiku 对不同主题采用不同的“搜索”解释。作者将其视为值得研究的类隐藏能力现象，指出它可能影响能力评测，并说明模型自述理由未必忠实反映行为原因。
 

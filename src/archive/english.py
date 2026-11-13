@@ -45,7 +45,7 @@ def write_english_pages(records, root):
             company = COMPANIES[rec['publisher']]
             index = f'indexes/en/{rec["publisher"]}'
             save(reader, [f'# {english["title_en"]}', '',
-                 f'[{company} articles]({relative(index + "/README.md", reader, root)}) · '
+                 f'[{company} blogs]({relative(index + "/README.md", reader, root)}) · '
                  f'[Browse by year]({relative(index + "/by-year/" + year_of(rec) + ".md", reader, root)}) · '
                  '[Chinese summary](README.md) · [Archived original](original.md)', '',
                  f'Published: {rec.get("published_at") or "Date not specified"}', '',
@@ -67,21 +67,21 @@ def write_english_pages(records, root):
         years = {}
         for row in selected:
             years.setdefault(year_of(row), []).append(row)
-        for topic, label in {**TOPICS, 'all': 'All articles'}.items():
+        for topic, label in {**TOPICS, 'all': 'All blog posts'}.items():
             items = selected if topic == 'all' else [r for r in selected if topic in r['tags']]
             page = folder / f'{topic}.md'
             groups = {y: [r for r in items if year_of(r) == y] for y in years}
             groups = {y: group for y, group in groups.items() if group}
             lines = [f'# {company} · {label}', '',
-                     f'[{company} articles](README.md) · [Home](../../../README.en.md) · '
+                     f'[{company} blogs](README.md) · [Home](../../../README.en.md) · '
                      f'[Chinese index](../../zh/{publisher}/{topic}.md)', '',
-                     f'**{len(items):,} articles** · English summaries and archived originals', '',
-                     'Expand a year, then a month to view articles.', '',
-                     '| Year | Articles |', '| :--- | ---: |']
+                     f'**{len(items):,} blog posts** · English summaries and archived originals', '',
+                     'Expand a year, then a month to view blog posts.', '',
+                     '| Year | Blog posts |', '| :--- | ---: |']
             lines += [f'| [{year_label(y)}](#{y}) | {len(group):,} |' for y, group in groups.items()]
             for year, group in groups.items():
                 lines += ['', f'## {year_label(year)}', '', '<details>',
-                          f'<summary>View {len(group):,} articles</summary>', '']
+                          f'<summary>View {len(group):,} blog posts</summary>', '']
                 lines += folded_months(group, page, root, language='en')
                 lines += ['</details>', '']
             save(page, lines)
@@ -94,38 +94,38 @@ def write_english_pages(records, root):
             other = [r for r in items if not set(r['tags']) & TOPICS.keys()]
             sections = dict(TOPICS)
             if other:
-                sections['other'] = '📁 Other articles'
+                sections['other'] = '📁 Other blog posts'
                 groups['other'] = other
             lines = [f'# {company} · {year_label(year)}', '', '<a id="top"></a>', '',
-                     f'[{company} articles](../README.md) · [Browse by year](README.md) · '
+                     f'[{company} blogs](../README.md) · [Browse by year](README.md) · '
                      f'[Chinese index]({relative(chinese, page, root)})', '',
-                     f'**{len(items):,} articles** · English summaries and archived originals', '',
-                     '| Topic | Articles |', '| :--- | ---: |']
+                     f'**{len(items):,} blog posts** · English summaries and archived originals', '',
+                     '| Topic | Blog posts |', '| :--- | ---: |']
             lines += [f'| [{label}](#{t}) | {len(groups[t]):,} |' for t, label in sections.items()]
-            lines += ['', 'Expand a month to view articles. Articles can appear in more than one topic.', '']
+            lines += ['', 'Expand a month to view blog posts. Blog posts can appear in more than one topic.', '']
             for topic, label in sections.items():
                 lines += [f'<a id="{topic}"></a>', '', f'## {label}', '']
                 lines += folded_months(groups[topic], page, root, short_date=True, language='en')
                 lines += ['[Back to topics](#top)', '', '---', '']
             save(page, lines)
         save(folder / 'by-year/README.md', [f'# {company} · Browse by year', '',
-             f'[{company} articles](../README.md) · [Home](../../../../README.en.md)', '',
-             '| Year | Articles |', '| :--- | ---: |'] +
+             f'[{company} blogs](../README.md) · [Home](../../../../README.en.md)', '',
+             '| Year | Blog posts |', '| :--- | ---: |'] +
              [f'| [{year_label(y)}]({y}.md) | {len(items):,} |' for y, items in years.items()])
         page = folder / 'README.md'
-        lines = [f'# {company} articles', '',
+        lines = [f'# {company} blogs', '',
                  f'[Home](../../../README.en.md) · [Chinese index](../../zh/{publisher}/README.md)', '',
-                 f'**{len(selected):,} articles** · **{sum(bool(r["english_summary"]) for r in selected):,} English summaries**', '',
-                 '**[All articles](all.md)** · [Browse by year](by-year/README.md)', '',
-                 '## Browse by topic', '', '| Topic | Articles |', '| :--- | ---: |']
+                 f'**{len(selected):,} blog posts** · **{sum(bool(r["english_summary"]) for r in selected):,} English summaries**', '',
+                 '**[All blog posts](all.md)** · [Browse by year](by-year/README.md)', '',
+                 '## Browse by topic', '', '| Topic | Blog posts |', '| :--- | ---: |']
         lines += [f'| [{label}]({t}.md) | {sum(t in r["tags"] for r in selected):,} |' for t, label in TOPICS.items()]
         lines += ['', '## Browse by year', '', ' · '.join(
-            f'[{year_label(y)} ({len(items)})](by-year/{y}.md)' for y, items in years.items()), '', '## Latest articles', '']
+            f'[{year_label(y)} ({len(items)})](by-year/{y}.md)' for y, items in years.items()), '', '## Latest blog posts', '']
         lines += table([r for r in selected if r.get('published_at')][:12], page, root, language='en')
         lines += ['', '[Download data](../../data.en.md)', '']
         save(page, lines)
     save(index_root / 'all.md', ['# Browse by company', '', '[Home](../../README.en.md)', '',
-         '| Company | Articles |', '| :--- | ---: |'] +
+         '| Company | Blog posts |', '| :--- | ---: |'] +
          [f'| [{label}]({p}/README.md) | {sum(r["publisher"] == p for r in rows):,} |' for p, label in COMPANIES.items()])
     write_reports(rows, root)
     write_download_page(rows, root)
@@ -135,19 +135,19 @@ def write_english_pages(records, root):
 def write_reports(rows, root):
     for kind, heading in [('coverage', 'Archive coverage'), ('summaries', 'Summary coverage')]:
         lines = [f'# {heading}', '', f'[Home](../README.en.md) · [Chinese page]({kind}.md)', '',
-                 f'**{len(rows):,} archived articles**.', '',
-                 '| Company | Articles | English summaries | Chinese summaries |', '| :--- | ---: | ---: | ---: |']
+                 f'**{len(rows):,} archived blog posts**.', '',
+                 '| Company | Blog posts | English summaries | Chinese summaries |', '| :--- | ---: | ---: | ---: |']
         for p, label in COMPANIES.items():
             items = [r for r in rows if r['publisher'] == p]
             lines.append(f'| [{label}](../indexes/en/{p}/README.md) | {len(items):,} | {sum(bool(r["english_summary"]) for r in items):,} | {sum(bool(r["summary_path"]) for r in items):,} |')
         if kind == 'summaries':
             lines += ['', 'English and Chinese summaries cover the same content: a summary, practical use, and evidence and limitations.', '',
-                      '| Topic | Articles | English summaries | Chinese summaries |', '| :--- | ---: | ---: | ---: |']
+                      '| Topic | Blog posts | English summaries | Chinese summaries |', '| :--- | ---: | ---: | ---: |']
             for t, label in TOPICS.items():
                 items = [r for r in rows if t in r['tags']]
                 lines.append(f'| {label} | {len(items):,} | {sum(bool(r["english_summary"]) for r in items):,} | {sum(bool(r["summary_path"]) for r in items):,} |')
-            lines += ['', 'An article may appear in more than one topic.']
-        lines += ['', '[Browse articles](../indexes/en/all.md) · [Update log](../digests/en/README.md)']
+            lines += ['', 'A blog post may appear in more than one topic.']
+        lines += ['', '[Browse blog posts](../indexes/en/all.md) · [Update log](../digests/en/README.md)']
         save(root / f'reports/{kind}.en.md', lines)
 
 
@@ -163,10 +163,10 @@ def write_download_page(rows, root):
         summaries.append(dict(article_id=row['article_id'], publisher=row['publisher'], title_en=item['title_en'],
             original_title=row['original_title'], published_at=row['published_at'], tags=row['tags'], path=row['path'],
             source_url=row['source_url'], summary_markdown=f'# {item["title_en"]}\n\n{item["summary"]}\n\n## Practical use\n\n{item["value"]}\n\n## Evidence and limitations\n\n{item["limitations"]}'))
-    datasets = [('articles', 'Article index', articles)] + [
+    datasets = [('articles', 'Blog index', articles)] + [
         (p, f'{label} English summaries', [r for r in summaries if r['publisher'] == p]) for p, label in COMPANIES.items()]
     lines = ['# Download data', '', '[Home](../README.en.md) · [Chinese page](data.md)', '',
-             'JSONL files contain one article per line. For reading online, use the [article indexes](en/all.md).', '',
+             'JSONL files contain one blog post per line. For reading online, use the [blog indexes](en/all.md).', '',
              'English titles and summaries, with original titles and source URLs.', '',
              '| Dataset | Entries | Download |', '| :--- | ---: | :--- |']
     for key, label, items in datasets:
@@ -184,7 +184,7 @@ def write_updates(rows, root):
     by_id = {r['article_id']: r for r in rows}
     folder = root / 'digests/en'
     lines = ['# Update log', '', '[Home](../../README.en.md) · [Chinese page](../README.md)', '',
-             'Archive updates list newly collected and revised articles. Dates in article lists are original publication dates.', '',
+             'Archive updates list newly collected and revised blog posts. Dates in blog lists are original publication dates.', '',
              '## Archive updates', '', '| Date | Added | Revised |', '| :--- | ---: | ---: |']
     for source in sorted((root / 'digests').glob('*/*/*.json'), reverse=True):
         data = json.loads(source.read_text())
@@ -200,10 +200,10 @@ def write_updates(rows, root):
             company_page = page.with_name(f'{page.stem}-{publisher}.md')
             content = [f'# {label} · {data["date"]} archive update', '',
                        f'[This update]({page.name}) · [All updates]({parent}) · '
-                       f'[{label} articles]({relative(f"indexes/en/{publisher}/README.md", page, root)})', '',
+                       f'[{label} blogs]({relative(f"indexes/en/{publisher}/README.md", page, root)})', '',
                        'English summaries and archived originals. Chinese summaries are linked separately.', '']
             company_counts = {}
-            for kind, heading in [('new', 'Newly archived'), ('updated', 'Revised articles')]:
+            for kind, heading in [('new', 'Newly archived'), ('updated', 'Revised blog posts')]:
                 items = [by_id[i] for i in data[kind] if i in by_id and by_id[i]['publisher'] == publisher]
                 company_counts[kind] = len(items)
                 content += [f'## {heading} · {len(items):,}', '']

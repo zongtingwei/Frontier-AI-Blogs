@@ -1,6 +1,6 @@
 # ASAPP 借助 Claude 改善客服自然对话与业务表现
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 ASAPP 将 GenerativeAgent 转向 Amazon Bedrock 上的 Claude，以减少原有敏感信息脱敏及回填流程带来的错误。企业称，该部署结合私有 API 访问改善了数据处理方式，Claude 的指令遵循、澄清提问和上下文保持能力也使客服交流更自然。ASAPP 报告，不同生产用例的关键业务结果较其他模型提升25%至40%。
 

@@ -1,6 +1,6 @@
 # OpenAI 数据分析团队如何使用 ChatGPT Work
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是按需观看的网络研讨会介绍页，主题是 OpenAI 数据团队如何使用 ChatGPT Work 汇集业务数据与客户反馈，将发现转化为清晰建议，并构建交互式仪表板追踪进展。页面要求填写表单观看录像。
 

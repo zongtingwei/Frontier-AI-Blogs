@@ -1,6 +1,6 @@
 # 应对 AI 指数级发展的政策框架
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出先进 AI 与经济政策两套框架，正文重点阐述前者：要求符合训练计算量及企业规模门槛的开发者公开风险信息、接受独立评估并保护开发环境。针对生物、网络、失控和自动化研发风险，框架建议赋予政府阻止或威慑危险部署的权限，同时设置防止权力滥用的保障。文章还提出生物监测、关键基础设施加固等社会韧性措施，并主张联邦立法不应全面排除州级监管。
 

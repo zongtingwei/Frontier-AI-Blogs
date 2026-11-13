@@ -1,6 +1,6 @@
 # 模型回路研究更新：2025年11月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章用129道二选一题研究 Claude 3.5 Haiku 在有害意图提示下答错的机制：准确率从100%降至48.1%，但内部特征多数仍能区分正确答案。研究发现，“拒绝并转向”查询特征与危害检测键特征的负向交互干扰答案选择注意力头，使其更易关注错误选项。抑制这一拒绝特征后，准确率恢复至93%，为所提出的注意力机制提供干预证据。
 

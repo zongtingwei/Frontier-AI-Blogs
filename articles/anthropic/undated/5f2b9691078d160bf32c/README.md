@@ -1,6 +1,6 @@
 # Grab 借助 Claude 扩展东南亚商户个性化支持
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Grab 通过 Claude 驱动商户 AI 助手，在八个区域市场以多种语言提供全天候支持。助手结合商户数据，协助补充菜单照片、分析经营表现，并根据当地趋势和竞争情况提供菜单及促销建议。公司报告问题解决率提高5.7个百分点、商户主动发起的对话增长8%、负面情绪减少25%，并计划通过标准化基础设施扩展功能。
 

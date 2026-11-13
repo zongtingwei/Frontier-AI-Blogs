@@ -1,6 +1,6 @@
 # Brand.ai 用 Claude 将静态品牌规范转为动态管理系统
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Brand.ai 将 Claude 与两套检索系统结合，分别获取品牌知识和维持对话上下文，帮助团队在大量渠道中保持品牌语气与规范一致。公司报告，品牌指南创建及推广从24个月缩短至数天，一名文案人员可管理600份内容，部分企业客户的年度品牌合规成本从五百万美元降至其中一小部分。其目标是减少重复审核，让创意团队更多参与战略工作。
 

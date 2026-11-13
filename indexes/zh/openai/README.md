@@ -1,14 +1,14 @@
-# OpenAI 文章索引
+# OpenAI 博客索引
 
 [返回仓库首页](../../../README.md) · [English](../../en/openai/README.md)
 
 共 **1,487 篇中文摘要**。
 
-**[浏览全部文章](all.md)**
+**[浏览全部博客](all.md)**
 
 ## 按专题浏览
 
-| 专题 | 文章数 |
+| 专题 | 博客数 |
 |---|---:|
 | [大模型技术与能力](llm.md) | 801 |
 | [办公与生产力](productivity.md) | 622 |
@@ -20,7 +20,7 @@
 
 ## 最近发布
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;12 | [支持人工智能与儿童安全研究](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.md) | [↗](https://openai.com/index/children-first-declaration) |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |

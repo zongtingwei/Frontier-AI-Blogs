@@ -1,6 +1,6 @@
 # Nevis 借助 Claude 提升财富管理顾问工作效率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Nevis 当时将 Claude Opus 4.5 与 Haiku 4.5 用于财富管理行政流程，涵盖会议记录、任务生成、邮件草拟及文档检索分析，并称数日内完成生产系统接入。公司表示，模型在其内部合成任务评测中表现较好，预计平台可为顾问每周节省五小时以上，并有望逐步将服务客户数量从约一百提升至两百以上。
 

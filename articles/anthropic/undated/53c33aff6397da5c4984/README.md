@@ -1,6 +1,6 @@
 # Inscribe 借助 Claude 将欺诈审查耗时从30分钟降至90秒
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Inscribe 使用 Claude 构建面向银行和金融科技公司的 AI Risk Agents，处理申请数据异常、财务文件核验和风险分析，并通过 Amazon Bedrock 接入既有基础设施。公司称欺诈审查耗时由30分钟降至90秒，其 AI Fraud Analyst 可检查图像和 PDF、核验申请人信息并生成可审计报告。一个客户报告在未增加人员的情况下，贷款申请处理能力提高至70倍。
 

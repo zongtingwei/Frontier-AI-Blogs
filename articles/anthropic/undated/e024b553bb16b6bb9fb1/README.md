@@ -1,6 +1,6 @@
 # 自然语言自编码器：以无监督重构目标解释大语言模型激活
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究提出自然语言自编码器 NLA，用激活描述器将内部激活转成文本，再由重构器还原激活；经监督预热后，以强化学习和回归联合优化重构质量。作者报告，解释的信息量随训练提高，并在 Claude 部署前审计中辅助追查语言切换、工具结果误报及未言明的评测意识。在刻意训练的失对齐模型审计基准中，配备 NLA 的智能体更容易识别根因，部分运行无需访问目标模型训练数据。
 

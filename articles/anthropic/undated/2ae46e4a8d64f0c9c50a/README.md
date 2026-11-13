@@ -1,6 +1,6 @@
 # Presien 报告借助 Claude 将工地重大安全事件减少逾70%
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Presien 在重型机械端运行自有视觉模型检测危险，再将事件、遥测和安全规定汇入数据平台，由 Claude 通过 MCP 支持 /loop 持续分析、风险简报和多步骤处置工作流。公司报告早期部署前三个月重大安全事件下降超过70%，安全管理人员从每日人工查看视频转向根据分析结果到现场处理问题；角色化主动简报和更广泛运营分析当时仍在扩展中。
 

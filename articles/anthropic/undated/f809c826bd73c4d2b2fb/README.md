@@ -1,6 +1,6 @@
 # Asana 如何基于 Claude Opus 4.6 构建 AI 队友
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章通过 Asana 产品负责人的访谈，介绍当时基于 Claude Opus 4.6 与 Claude Managed Agents 构建的 AI Teammates，以共享项目上下文和多智能体协作处理任务。它们可通过任务分配、提及或工作流规则启动，在原有权限内起草简报、跟踪跨团队依赖并汇报进度。访谈强调管理员与用户控制访问和行动、任务历史记录操作，并让人类保留关键判断权。
 

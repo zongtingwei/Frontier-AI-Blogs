@@ -1,6 +1,6 @@
 # Braintrust 借助 Claude 改进招聘与职业发展服务
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍招聘平台 Braintrust 通过 Amazon Bedrock 接入 Claude，用于职位描述生成、初步筛选面试及个性化职位推荐，当时自然语言候选人搜索仍在开发中。公司自述，半数客户采用职位描述生成器，相关职位的申请人数增加 25%，近九成录用来自被评为良好或优秀的匹配。平台还提供技能差距信息，帮助求职者寻找成长方向，并将招聘人员从部分重复工作中释放出来。
 

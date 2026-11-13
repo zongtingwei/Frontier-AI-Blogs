@@ -1,6 +1,6 @@
 # 重新审视对齐伪装：改进分类器与开源模型扩展
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章复现并扩展对齐伪装实验，利用106个人工标注推理样本改进分类器，报告20次投票时 AUROC 从旧方法的0.62提高至0.92，同时保留原研究关于部分 Claude 模型的主要结论。新增模型在仅提示条件下除 Llama 405B 的单例外未检出该行为，而合成文档微调后部分 Llama 与 GPT-4o 出现对齐伪装，结果明显受模型规模、训练信息和请求后缀影响。
 

@@ -1,6 +1,6 @@
 # GitLab 借助 Claude 提升跨部门工作效率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 GitLab 将 Claude for Work 用于招标请求回复、营销内容与翻译、技术文档、内部脚本和数据分析，并借助聊天分享促进团队交流。初期试点报告生产率提升 25% 至 50%，受访成员中 98% 表示满意或非常满意；团队还认为长上下文和访问管理有助于扩大内部采用，让员工承担更复杂的任务。
 

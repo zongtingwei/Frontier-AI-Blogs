@@ -1,12 +1,12 @@
 # Anthropic · 🧬 Biomedicine & life sciences
 
-[Anthropic articles](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
+[Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
 
-**68 articles** · English summaries and archived originals
+**68 blog posts** · English summaries and archived originals
 
-Expand a year, then a month to view articles.
+Expand a year, then a month to view blog posts.
 
-| Year | Articles |
+| Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 34 |
 | [2025](#2025) | 8 |
@@ -16,12 +16,12 @@ Expand a year, then a month to view articles.
 ## 2026
 
 <details>
-<summary>View 34 articles</summary>
+<summary>View 34 blog posts</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 3 articles</summary>
+<summary><strong>2026-11</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;06 | [Teaching AI to build scientific models](../../../articles/anthropic/2026/8a424d75a52656da5062/README.en.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) | [Chinese](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) |
 | 2026&#8209;11&#8209;05 | [AI for scientific discovery: How researchers use Claude](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
@@ -30,9 +30,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 5 articles</summary>
+<summary><strong>2026-10</strong> · 5 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;10&#8209;28 | [AI for Science expands to foundations and research institutions](../../../articles/anthropic/2026/e63c44ee253751eb72ae/README.en.md) | [↗](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) | [Chinese](../../../articles/anthropic/2026/e63c44ee253751eb72ae/README.md) |
 | 2026&#8209;10&#8209;27 | [Early progress on accelerating drug development with Claude](../../../articles/anthropic/2026/dcad83d827337ce853e7/README.en.md) | [↗](https://www.anthropic.com/research/early-progress-drug-development) | [Chinese](../../../articles/anthropic/2026/dcad83d827337ce853e7/README.md) |
@@ -43,9 +43,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 4 articles</summary>
+<summary><strong>2026-09</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;09&#8209;23 | [Claude discovers a novel enzyme system with CRISPR-like repeats](../../../articles/anthropic/2026/73e86071f981e7f05e2d/README.en.md) | [↗](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system) | [Chinese](../../../articles/anthropic/2026/73e86071f981e7f05e2d/README.md) |
 | 2026&#8209;09&#8209;17 | [How Claude is uplifting biomolecular modeling](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.en.md) | [↗](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) | [Chinese](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.md) |
@@ -55,9 +55,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 4 articles</summary>
+<summary><strong>2026-08</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;08&#8209;27 | [Previewing the Model Hardware Standard](../../../articles/anthropic/2026/35305757066a6f711440/README.en.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) | [Chinese](../../../articles/anthropic/2026/35305757066a6f711440/README.md) |
 | 2026&#8209;08&#8209;27 | [Expanding our support for scientists](../../../articles/anthropic/2026/3368e02f484edc23efd1/README.en.md) | [↗](https://www.anthropic.com/news/expanding-support-for-scientists) | [Chinese](../../../articles/anthropic/2026/3368e02f484edc23efd1/README.md) |
@@ -67,9 +67,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 3 articles</summary>
+<summary><strong>2026-07</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;07&#8209;24 | [Introducing Claude Opus 5](../../../articles/anthropic/2026/c34a327604b5be4a7c98/README.en.md) | [↗](https://www.anthropic.com/news/claude-opus-5) | [Chinese](../../../articles/anthropic/2026/c34a327604b5be4a7c98/README.md) |
 | 2026&#8209;07&#8209;20 | [Apply for Anthropic&#x27;s AI for Science rare disease research grants](../../../articles/anthropic/2026/413ef8ab41769726c3ea/README.en.md) | [↗](https://www.anthropic.com/news/rare-disease-research-grants) | [Chinese](../../../articles/anthropic/2026/413ef8ab41769726c3ea/README.md) |
@@ -78,9 +78,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-06</strong> · 4 articles</summary>
+<summary><strong>2026-06</strong> · 4 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;06&#8209;30 | [Claude Science, an AI workbench for scientists, is now available](../../../articles/anthropic/2026/a577f205a73beafce77a/README.en.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) | [Chinese](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) |
 | 2026&#8209;06&#8209;15 | [Meet the winners of the Built with Opus 4.7 Claude Code hackathon](../../../articles/anthropic/2026/2759900a2af00962512c/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) | [Chinese](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) |
@@ -90,18 +90,18 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-05</strong> · 1 article</summary>
+<summary><strong>2026-05</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;05&#8209;14 | [Anthropic forms $200 million partnership with the Gates Foundation](../../../articles/anthropic/2026/d6f6970b30183c40f63a/README.en.md) | [↗](https://www.anthropic.com/news/gates-foundation-partnership) | [Chinese](../../../articles/anthropic/2026/d6f6970b30183c40f63a/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-04</strong> · 3 articles</summary>
+<summary><strong>2026-04</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;04&#8209;29 | [Evaluating Claude&#x27;s bioinformatics research capabilities with BioMysteryBench](../../../articles/anthropic/2026/6c5ade233b3666fde04b/README.en.md) | [↗](https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench) | [Chinese](../../../articles/anthropic/2026/6c5ade233b3666fde04b/README.md) |
 | 2026&#8209;04&#8209;20 | [Meet the winners of our Built with Opus 4.6 Claude Code hackathon](../../../articles/anthropic/2026/eaf0c4234436d3bba70f/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon) | [Chinese](../../../articles/anthropic/2026/eaf0c4234436d3bba70f/README.md) |
@@ -110,9 +110,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-03</strong> · 2 articles</summary>
+<summary><strong>2026-03</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;03&#8209;31 | [Australian government and Anthropic sign MOU for AI safety and research](../../../articles/anthropic/2026/b3be35db7b67841ef8a5/README.en.md) | [↗](https://www.anthropic.com/news/australia-MOU) | [Chinese](../../../articles/anthropic/2026/b3be35db7b67841ef8a5/README.md) |
 | 2026&#8209;03&#8209;23 | [Introducing our Science Blog](../../../articles/anthropic/2026/77bcdf2c55ab0fc29b5b/README.en.md) | [↗](https://www.anthropic.com/research/introducing-anthropic-science) | [Chinese](../../../articles/anthropic/2026/77bcdf2c55ab0fc29b5b/README.md) |
@@ -120,9 +120,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-02</strong> · 2 articles</summary>
+<summary><strong>2026-02</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;02&#8209;17 | [Anthropic and the Government of Rwanda sign MOU for AI in health and education](../../../articles/anthropic/2026/4132eb3adfd532bf4a25/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-rwanda-mou) | [Chinese](../../../articles/anthropic/2026/4132eb3adfd532bf4a25/README.md) |
 | 2026&#8209;02&#8209;02 | [Anthropic partners with Allen Institute and Howard Hughes Medical Institute to accelerate scientific discovery](../../../articles/anthropic/2026/98df153600e6195513ba/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute) | [Chinese](../../../articles/anthropic/2026/98df153600e6195513ba/README.md) |
@@ -130,9 +130,9 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 3 articles</summary>
+<summary><strong>2026-01</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;01&#8209;28 | [ServiceNow chooses Claude to power customer apps and increase internal productivity](../../../articles/anthropic/2026/94f6451e3643ff77788b/README.en.md) | [↗](https://www.anthropic.com/news/servicenow-anthropic-claude) | [Chinese](../../../articles/anthropic/2026/94f6451e3643ff77788b/README.md) |
 | 2026&#8209;01&#8209;15 | [How scientists are using Claude to accelerate research and discovery](../../../articles/anthropic/2026/9d5efcaf74ad029361db/README.en.md) | [↗](https://www.anthropic.com/research/accelerating-scientific-research) | [Chinese](../../../articles/anthropic/2026/9d5efcaf74ad029361db/README.md) |
@@ -146,12 +146,12 @@ Expand a year, then a month to view articles.
 ## 2025
 
 <details>
-<summary>View 8 articles</summary>
+<summary>View 8 blog posts</summary>
 
 <details>
-<summary><strong>2025-10</strong> · 3 articles</summary>
+<summary><strong>2025-10</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;10&#8209;30 | [Building AI agents for healthcare and life sciences](../../../articles/anthropic/2025/1788dc6f8f5e431e6cf8/README.en.md) | [↗](https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences) | [Chinese](../../../articles/anthropic/2025/1788dc6f8f5e431e6cf8/README.md) |
 | 2025&#8209;10&#8209;20 | [Claude for Life Sciences](../../../articles/anthropic/2025/f1584024fd99c557cc16/README.en.md) | [↗](https://www.anthropic.com/news/claude-for-life-sciences) | [Chinese](../../../articles/anthropic/2025/f1584024fd99c557cc16/README.md) |
@@ -160,45 +160,45 @@ Expand a year, then a month to view articles.
 </details>
 
 <details>
-<summary><strong>2025-09</strong> · 1 article</summary>
+<summary><strong>2025-09</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;09&#8209;05 | [Why do we take LLMs seriously as a potential source of biorisk?](../../../articles/anthropic/2025/bbf7ca6d9478c92a7c22/README.en.md) | [↗](https://www.anthropic.com/research/biorisk) | [Chinese](../../../articles/anthropic/2025/bbf7ca6d9478c92a7c22/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-08</strong> · 1 article</summary>
+<summary><strong>2025-08</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;08&#8209;19 | [Enhancing Model Safety through Pretraining Data Filtering](../../../articles/anthropic/2025/dc534622f7752b4691eb/README.en.md) | [↗](https://alignment.anthropic.com/2025/pretraining-data-filtering) | [Chinese](../../../articles/anthropic/2025/dc534622f7752b4691eb/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-07</strong> · 1 article</summary>
+<summary><strong>2025-07</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;07&#8209;30 | [Anthropic Signs CMS Health Tech Ecosystem Pledge to Advance Healthcare Interoperability](../../../articles/anthropic/2025/a971949e97339e5442a9/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-signs-cms-health-tech-ecosystem-pledge-to-advance-healthcare-interoperability) | [Chinese](../../../articles/anthropic/2025/a971949e97339e5442a9/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-05</strong> · 1 article</summary>
+<summary><strong>2025-05</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;05&#8209;05 | [Introducing Anthropic&#x27;s AI for Science Program](../../../articles/anthropic/2025/b36ba38b0f97a9f8abd3/README.en.md) | [↗](https://www.anthropic.com/news/ai-for-science-program) | [Chinese](../../../articles/anthropic/2025/b36ba38b0f97a9f8abd3/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-03</strong> · 1 article</summary>
+<summary><strong>2025-03</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;03&#8209;19 | [Progress from our Frontier Red Team](../../../articles/anthropic/2025/6ee48cf53e3e3c9e322b/README.en.md) | [↗](https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team) | [Chinese](../../../articles/anthropic/2025/6ee48cf53e3e3c9e322b/README.md) |
 
@@ -210,12 +210,12 @@ Expand a year, then a month to view articles.
 ## 2023
 
 <details>
-<summary>View 1 articles</summary>
+<summary>View 1 blog posts</summary>
 
 <details>
-<summary><strong>2023-07</strong> · 1 article</summary>
+<summary><strong>2023-07</strong> · 1 blog post</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;07&#8209;26 | [Frontier threats red teaming for AI safety](../../../articles/anthropic/2023/8478b13c6bec82ac4b51/README.en.md) | [↗](https://www.anthropic.com/news/frontier-threats-red-teaming-for-ai-safety) | [Chinese](../../../articles/anthropic/2023/8478b13c6bec82ac4b51/README.md) |
 
@@ -227,12 +227,12 @@ Expand a year, then a month to view articles.
 ## Undated
 
 <details>
-<summary>View 25 articles</summary>
+<summary>View 25 blog posts</summary>
 
 <details>
-<summary><strong>Undated</strong> · 25 articles</summary>
+<summary><strong>Undated</strong> · 25 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Wondr Health scales trusted health coaching with Claude](../../../articles/anthropic/undated/fea63a299f36d92f4758/README.en.md) | [↗](https://claude.com/customers/wondr-health) | [Chinese](../../../articles/anthropic/undated/fea63a299f36d92f4758/README.md) |
 | — | [:Claude: Fable 5.1 and Mythos 5.1](../../../articles/anthropic/undated/e7232d52f37fd859a2ad/README.en.md) | [↗](https://www.anthropic.com/claude-fable-and-mythos-5-1) | [Chinese](../../../articles/anthropic/undated/e7232d52f37fd859a2ad/README.md) |

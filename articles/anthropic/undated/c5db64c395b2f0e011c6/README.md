@@ -1,6 +1,6 @@
 # Tome 借助 Claude 为销售团队提炼战略洞察
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Tome 从演示文稿工具转向销售辅助，将企业内部销售与营销数据同财务文件、网站和新闻结合，由 Claude 提炼目标客户概况、战略重点、产品定位建议及联系对象。Tome 团队认为 Claude 在引用来源、处理长上下文和生成连贯销售策略方面表现较好，并通过自动化研究缩短客户准备时间；转化率等销售指标的改善仍以预期表述为主。
 

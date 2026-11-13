@@ -4,8 +4,8 @@ from archive.summaries import validate_summary, pack, eligible
 def sample():
     rec = {'id':'a', 'word_count':100}
     item = dict(article_id='a', title_zh='模型评测方法',
-                summary='文章介绍模型评测的方法和结果，并说明测试场景与样本范围。研究团队讨论了结果的适用边界，不能直接推广到所有实际任务。',
-                value='可用于参考任务评测与实验设计。', limitations='文章结果来自特定测试，仍需要独立复核。',
+                summary='博客介绍模型评测的方法和结果，并说明测试场景与样本范围。研究团队讨论了结果的适用边界，不能直接推广到所有实际任务。',
+                value='可用于参考任务评测与实验设计。', limitations='博客结果来自特定测试，仍需要独立复核。',
                 source_anchor='We evaluate the model using a collection of carefully reviewed tasks')
     return rec,item
 
@@ -105,7 +105,7 @@ def test_reading_indexes_separate_publishers_and_resolve_nested_links(tmp_path, 
         path = f'articles/{publisher}/{rid}/summary.zh.md'
         target = tmp_path / path; target.parent.mkdir(parents=True, exist_ok=True); target.write_text(rid)
         rows.append(dict(article_id=rid, publisher=publisher, published_at=date, path=path,
-                         title_zh='文章 '+rid, tags=['llm']))
+                         title_zh='博客 '+rid, tags=['llm']))
     s.write_reading_indexes(rows)
     for publisher, expected in [('openai', {'a','c','d'}), ('anthropic', {'b'})]:
         folder = tmp_path / 'indexes/zh' / publisher
@@ -131,15 +131,15 @@ def test_year_topics_keep_overlaps_other_articles_and_bounded_tables(tmp_path, m
                  source_url='https://example.org/article(test)', tags=['llm']) for i in range(28)]
     rows[0]['tags'] = ['llm', 'life-sciences']
     rows += [dict(article_id='other', publisher='openai', published_at='2026-04-02',
-                  title_zh='其他文章', path='articles/other/summary.zh.md', tags=[])]
+                  title_zh='其他博客', path='articles/other/summary.zh.md', tags=[])]
     page = tmp_path / 'indexes/zh/openai/by-year/2026.md'
     s.write_year_index(page, 'OpenAI · 2026', rows, '')
     text = page.read_text()
     sections = dict(re.findall(r'<a id="(llm|productivity|life-sciences|other)"></a>(.*?)(?=<a id=|\Z)', text, re.S))
     assert 'a00/summary.zh.md' in sections['llm'] and 'a00/summary.zh.md' in sections['life-sciences']
     assert 'other/summary.zh.md' in sections['other'] and 'other/summary.zh.md' not in sections['llm']
-    assert '暂无文章' in sections['productivity']
-    assert '**29 篇文章**' in text
+    assert '暂无博客' in sections['productivity']
+    assert '**29 篇博客**' in text
     assert '&#124;' in text and '\\[附录\\]' in text
     assert 'article%28test%29' in text
     assert '<details open' not in text

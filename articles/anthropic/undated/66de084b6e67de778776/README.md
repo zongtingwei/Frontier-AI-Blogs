@@ -1,6 +1,6 @@
 # Hebbia 借助 Claude 加速知识工作者的复杂文档分析
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Hebbia 在金融和法律文档分析平台中使用 Claude：Sonnet 负责生成分析提示，Haiku 提供元数据与简短摘要，Matrix 支持同时分析数百份文档。团队强调通过自然语言降低提示编写门槛，并认为重复文档内容适合提示缓存；文中称分析过程95%的词元重复，缓存可将响应时间最多缩短85%，全自动文件夹分析则被列为后续愿景。
 

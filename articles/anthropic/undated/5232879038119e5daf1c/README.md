@@ -1,6 +1,6 @@
 # Anthropic 公告索引
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 Anthropic 公告目录，页面标示共有79篇文章，所给摘录列出长期利益信托人员加入、工程师培训投入、科学家使用支持及罕见遗传病研究资助等公告。页面另提供新闻联系、支持入口和媒体素材下载链接。
 

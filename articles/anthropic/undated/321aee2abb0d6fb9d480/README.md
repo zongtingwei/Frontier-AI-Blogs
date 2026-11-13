@@ -1,6 +1,6 @@
 # 叠加的玩具模型：稀疏特征如何共享神经网络维度
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究使用合成稀疏数据训练小型 ReLU 网络，展示模型可通过非正交方向表示多于隐藏维度的特征，并以非线性过滤部分干扰，这一现象称为叠加。实验与简化理论分析揭示，稀疏度和特征重要性会推动表示策略发生相变，形成多种几何结构及单义、多义神经元。作者还展示了叠加状态下的绝对值计算，并讨论其对特征识别、对抗脆弱性和模型安全分析的影响。
 

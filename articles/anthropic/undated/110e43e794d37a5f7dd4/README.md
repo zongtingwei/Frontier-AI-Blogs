@@ -1,6 +1,6 @@
 # Garvan 研究所如何借助 Claude 改变科研工作方式
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 Garvan 研究所将 Claude 用于基因组研究、实验构思、数据分析及机构运营的经验。Powell 团队称已将约40%的疾病遗传因素关联到具体细胞机制，并借助 Claude 推进后续研究；MacArthur 团队正在构建多智能体系统，汇总数据库、临床登记和文献证据，支持罕见病变异解读。研究负责人还讨论了科研人员管理智能体、开展跨学科分析，以及调整机构支持和治理流程的必要性。
 

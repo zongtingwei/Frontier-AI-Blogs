@@ -1,6 +1,6 @@
 # 2026 年智能体编程趋势报告
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份报告介绍页认为，2025 年编程智能体已从实验工具走向生产应用，能够参与测试、调试、文档生成及复杂代码库中的实现工作。报告基于客户合作经验，预测 2026 年的八项趋势，分为开发方式的基础变化、智能体能力扩展，以及业务与组织影响三类。
 

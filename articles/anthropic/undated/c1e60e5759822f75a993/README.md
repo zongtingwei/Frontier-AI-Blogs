@@ -1,6 +1,6 @@
 # CRED 借助 Claude 加速金融科技开发流程
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 CRED 将 Claude 与 Claude Code 用于方案探索、复杂任务拆解、代码实现、测试和仓库文档，并认为 Sonnet 4.0 改善了指令执行及构建—测试—修复循环。团队报告功能与修复交付速度提升至两倍，既有代码库测试覆盖率增加 10%，成员也能独立完成此前优先级较低的项目；跨仓库知识索引和协同修改仍属于后续规划。
 

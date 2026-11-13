@@ -1,6 +1,6 @@
 # Claude Haiku 5.5：面向高频低成本任务的小模型
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Claude Haiku 5.5，定位于摘要、上下文压缩、数据库查询、分类及编码子代理等高频、成本敏感任务，并首次为 Haiku 系列加入可调推理投入设置。官方报告其多项基准与对齐评估较 Haiku 4.5 改善，结合历史请求分布和分词变化估算，平均运行成本降低约75%。公告同时介绍 Sonnet 5.5 缓存读取降价、订阅用户 API 额度及 SDK 更新。
 

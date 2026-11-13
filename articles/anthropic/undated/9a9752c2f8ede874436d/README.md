@@ -1,6 +1,6 @@
 # Carvana 借助 Claude Tag 将 Slack 告警推进为生产修复
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Carvana 用 Claude Tag 替代两版自建 Slack 机器人，通过团队专属配置包和受限身份接入代码、工单及数据仓库，将告警推进到根因分析、拉取请求、人工审核与上线。团队还自动对比每次发布与发布前一小时的日志基线，并按小时检查流水线和功能开关。案例报告，零售科学频道告警量下降56%，批发平台团队获得答案的用时缩短65%。
 

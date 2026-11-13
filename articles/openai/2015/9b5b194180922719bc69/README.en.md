@@ -1,6 +1,6 @@
 # Introducing OpenAI
 
-[OpenAI articles](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2015.md) · [Chinese summary](README.md) · [Archived original](original.md)
+[OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2015.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2015-12-11
 

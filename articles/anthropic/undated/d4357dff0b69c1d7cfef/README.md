@@ -1,6 +1,6 @@
 # RAINN 借助 Claude 建设加密消息危机支持渠道
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 RAINN 工程团队通过 Amazon Bedrock 使用 Claude Code，建设连接 Signal 等通信渠道与人工支持工作台的基础设施；负责人称 Signal 集成约30天交付，另一高校的 WhatsApp、短信和电话服务一周上线。组织强调危机支持始终由受训人员提供，个人信息脱敏在自有系统内完成，求助者消息不发送给 Claude，也不由其存储。
 

@@ -1,6 +1,6 @@
 # Claude Opus 5.5：性能、成本与安全改进
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Claude Opus 5.5，官方称其多数工作表现接近 Fable 5.1，默认设置下典型任务成本较 Opus 5 降低 40%，输出速度提升逾 30%。文章以编程、知识工作和自动化行为审计展示改进，并说明网络安全、生物学等任务的防护与模型回退机制；同时承认基准差距未必反映实际体验，部署前评测也无法捕获全部失败。
 

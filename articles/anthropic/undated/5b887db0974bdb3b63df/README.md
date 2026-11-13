@@ -1,6 +1,6 @@
 # 推理模型是否像人一样使用草稿？来自改写蒸馏的证据
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 研究取 Claude 3.7 Sonnet 早期检查点的一万条正确数学推理草稿，用 Claude 3.5 Sonnet 改写，再分别以原稿和改写稿微调同一基础模型。两组在 MATH 上的单次回答准确率接近，为该检查点的数学能力不显著依赖草稿措辞或格式中的隐藏编码提供证据。分块改写和随机删词可能降低表现，而空草稿与填充计数基线表现较差。
 

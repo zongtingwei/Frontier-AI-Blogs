@@ -1,6 +1,6 @@
 # 模型回路研究更新：2025年9月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章重新检查跨语言文本的特征表示，发现活跃特征的交并比（IoU）随样本长度增加而上升。研究比较英法对应段落的首句与末句，发现末句的跨语言特征重合度更高；对不相关段落进行同样比较时，结果方向相反。这些初步实验支持模型在更长上下文中形成更丰富表示的解释，而非仅由杂散激活或与语义无关的特征造成重合度上升。
 

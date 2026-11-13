@@ -1,6 +1,6 @@
 # Zapier 营销与工程团队如何用 Claude Cowork 委派实际工作
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 Zapier 三位员工使用 Claude Cowork 的工作流，包括跨工程系统分析瓶颈、搭建网红营销看板，以及生成首页定位方案。团队通过数据仓库、Zapier MCP 和本地 Skills 提供数据与可复用规范，并结合人工反馈迭代；受访者称，一次首页概念任务约15分钟即可形成可分享草稿。文章强调明确输出用途，并根据任务熟悉程度与风险保留审查。
 

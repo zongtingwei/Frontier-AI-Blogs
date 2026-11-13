@@ -1,6 +1,6 @@
 # Atlassian 如何借助 Claude 与 Google Cloud 构建可信团队智能体
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Atlassian 在 Google Cloud 上搭建多模型平台，让 Claude 承担复杂、长时间运行的任务，并用于 Rovo Chat、CLI、Max 等体验。平台按团队评测的质量与成本选择模型，通用客户智能体默认使用 Gemini Flash，复杂任务则结合 Claude、Teamwork Graph 上下文及管理员控制的运行环境。官方案例报告，客户业务流程单月运行超过五百万个智能体，并展示了从 Jira 看板生成视频的内部演示。
 

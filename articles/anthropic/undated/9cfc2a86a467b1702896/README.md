@@ -1,6 +1,6 @@
 # Prosper Global 谈 AI 为人道主义工作带来的新可能
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 访谈介绍 Prosper Global 的13团队 Claude 试点，涉及项目监测评估、证据汇总、多语言报告、数据分析和技术排障，重点是让国家团队直接利用当地知识开展工作。受访者称，苏丹市场数据分析由约一周缩至一天半，一项研究设计由估计280小时缩至约20小时，肯尼亚非工程背景团队还搭建了查询百万行数据库的 MCP 服务器。部署同时强调输入脱敏、隐私影响评估、关键环节人工监督及实用培训。
 

@@ -1,6 +1,6 @@
 # GitLab 借助 Claude 支持稳定、安全的软件开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 GitLab 当时将 Claude 3 系列用于部分 Duo 功能，并采用多模型策略，为代码生成、交互聊天、规划摘要及漏洞解释与修复等场景选择合适模型。团队设立模型评估小组，持续评估不同供应商和模型版本，并认为 Claude 的长上下文有助于结合代码背景生成答案。案例还强调开发工具和文档降低了传统软件工程师参与 AI 功能开发的门槛，以及双方对隐私和透明度的重视。
 

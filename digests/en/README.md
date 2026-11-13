@@ -2,7 +2,7 @@
 
 [Home](../../README.en.md) · [Chinese page](../README.md)
 
-Archive updates list newly collected and revised articles. Dates in article lists are original publication dates.
+Archive updates list newly collected and revised blog posts. Dates in blog lists are original publication dates.
 
 ## Archive updates
 

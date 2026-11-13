@@ -1,6 +1,6 @@
 # 构建 AI 系统的学习资源入口
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 该页面介绍 OpenAI Academy 的 AI 系统构建学习方向，强调工具、技术与实际应用模式。页面提供 Codex、ChatGPT 入门和职场应用等相关栏目入口，并邀请读者加入学习社区。
 

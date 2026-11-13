@@ -1,6 +1,6 @@
 # Wondr Health 借助 Claude 扩展可信健康辅导
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Wondr Health 与 Blank Metal 开发的 Wonda，通过 Amazon Bedrock 调用 Claude，将课程检索、目标设定和并行安全监测结合，用于衔接真人教练的入门辅导。官方报告称，该流程将原需30至60分钟的入门交流压缩为10分钟，内部人员围绕六类模拟用户测试了700多道问题，并进行自动评估及两轮人工评分。当时第一阶段已完成测试，面向真实参与者、衡量留存与激活的测试版推广尚待开展。
 

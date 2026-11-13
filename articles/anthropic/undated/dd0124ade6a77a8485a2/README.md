@@ -1,6 +1,6 @@
 # Brian Impact Foundation 借助 Claude 扩大社会创新者遴选范围
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Brian Impact Foundation 的13人团队如何构建 BEES 平台，用 Claude 从公开网络资料中提取潜在资助候选人信息、生成摘要，并按数据质量门槛和基金会评审标准整理材料，供人工审阅。平台同时支持发现候选人与审核申请，减少逐人手工搜索的负担。基金会报告，前一年审阅候选人超过两万名，为此前一年的100倍，每名候选人的评审次数也增至三倍。
 

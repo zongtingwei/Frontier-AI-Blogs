@@ -1,6 +1,6 @@
 # 衡量前沿实验室内部 AI 开发速度的方法
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出以研发自动化程度、代理监督和算力分配衡量前沿实验室的开发过程，并披露 Anthropic 内部快照。截至2026年8月，官方估计 Claude 主导26%的研发工作，超过90%达到协作或更高等级，但没有测得完全自主的工作类别；所考察一周内，AI研发算力约6%用于安全，AI驱动研发算力中该比例约12%。
 

@@ -1,6 +1,6 @@
 # 电路研究进展：2024年2月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份研究札记讨论稀疏自编码器中的超低密度特征，提出其编码方向趋同与弱激活神经元、编码前偏置及 L1 惩罚有关，并记录优化器、归一化和学习率调整实验。作者还报告 ghost grads 的实现错误意外改善训练损失，以及 tanh 惩罚虽改善稀疏度与损失恢复的权衡，却产生更多高频、难解释特征，因此暂时搁置该方向。
 

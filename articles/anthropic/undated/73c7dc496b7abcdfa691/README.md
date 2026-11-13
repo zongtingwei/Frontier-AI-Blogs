@@ -1,6 +1,6 @@
 # Cogent 借助 Claude 将关键漏洞未修复时长缩短97%
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Cogent 将 Claude Opus 和 Haiku 嵌入企业漏洞管理，汇总扫描器、资产清单与威胁情报，开展调查、风险排序及修复方案生成。公司报告称，客户关键漏洞保持未修复状态的时长减少97%，零日漏洞响应时间降至30分钟，需要人工审查的漏洞噪声减少90%。当时平台已支持识别责任人和起草实施步骤，直接执行修复的完全自主能力及攻击行为模拟仍属于后续发展方向。
 

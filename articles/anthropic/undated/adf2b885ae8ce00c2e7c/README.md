@@ -1,6 +1,6 @@
 # Pictet 借助 Claude Code 将部分数周任务缩短至数小时
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍瑞士银行 Pictet 按岗位与用例分阶段推广 Claude Code 和 Claude Cowork，并与 Artefact 开展25场实践培训，覆盖逾500人，当时约700人已获得访问权限。银行报告原型制作、基础设施开发及合规差距分析明显提速，其中比较50多份内部指令与监管标准的任务从预计三人两周缩至数小时；推广同时受数据驻留要求和既有风险框架约束。
 

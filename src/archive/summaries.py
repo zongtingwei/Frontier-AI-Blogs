@@ -27,7 +27,7 @@ FIELDS = ('article_id', 'title_zh', 'summary', 'value', 'limitations', 'source_a
 FOCUS = ('life-sciences', 'llm', 'productivity')
 PUBLISHER_LABELS = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
 TOPIC_LABELS = {'llm': '大模型技术与能力', 'productivity': '办公与生产力',
-                'life-sciences': '生物医药与生命科学', 'all': '全部文章'}
+                'life-sciences': '生物医药与生命科学', 'all': '全部博客'}
 
 
 def article_link(row, page):
@@ -47,12 +47,12 @@ def write_article_index(page, title, rows, navigation):
         year = (row.get('published_at') or '')[:4] or '未标注日期'
         groups.setdefault(year, []).append(row)
     lines = [f'# {title}', '', navigation, '', f'共 {len(rows):,} 篇中文摘要。', '']
-    lines += ['展开年份后，点击月份查看文章。', '', '| 年份 | 文章数 |', '| :--- | ---: |']
+    lines += ['展开年份后，点击月份查看博客。', '', '| 年份 | 博客数 |', '| :--- | ---: |']
     lines += [f'| [{year}](#{year}) | {len(items):,} |' for year, items in groups.items()]
     lines.append('')
     for year, articles in groups.items():
         lines += [f'## {year}', '']
-        lines += ['<details>', f'<summary>查看 {len(articles):,} 篇文章</summary>', '']
+        lines += ['<details>', f'<summary>查看 {len(articles):,} 篇博客</summary>', '']
         lines += folded_months(articles, page, ROOT)
         lines += ['</details>', '']
     page.write_text('\n'.join(lines)+'\n')
@@ -72,14 +72,14 @@ def write_year_index(page, title, rows, navigation):
     groups = {topic: [r for r in ordered if topic in r.get('tags', [])] for topic, _ in sections}
     other = [r for r in ordered if not set(r.get('tags', [])) & set(FOCUS)]
     if other:
-        sections.append(('other', '📁 其他文章'))
+        sections.append(('other', '📁 其他博客'))
         groups['other'] = other
     lines = [f'# {title}', '', '<a id="top"></a>', '', navigation, '',
-             f'**{len(rows):,} 篇文章** · 中文摘要与原文链接', '',
-             '| 分类 | 文章数 |', '| :--- | ---: |']
+             f'**{len(rows):,} 篇博客** · 中文摘要与原文链接', '',
+             '| 分类 | 博客数 |', '| :--- | ---: |']
     for topic, label in sections:
         lines.append(f'| [{label}](#{topic}) | {len(groups[topic]):,} |')
-    lines += ['', '点击月份展开列表，点击标题查看中文摘要。多专题文章会在对应分类中重复出现。', '']
+    lines += ['', '点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。', '']
     for topic, label in sections:
         lines += [f'<a id="{topic}"></a>', '', f'## {label}', '']
         lines += folded_months(groups[topic], page, ROOT, short_date=True)
@@ -99,7 +99,7 @@ def write_reading_indexes(rows):
         for topic in FOCUS + ('all',):
             articles = selected if topic == 'all' else [r for r in selected if topic in r['tags']]
             write_article_index(folder / (topic+'.md'), f'{label} · {TOPIC_LABELS[topic]}', articles,
-                                f'[{label} 文章索引](README.md) · [全部文章](all.md)')
+                                f'[{label} 博客索引](README.md) · [全部博客](all.md)')
         years = {}
         for row in selected:
             year = (row.get('published_at') or '')[:4] or 'undated'
@@ -107,18 +107,18 @@ def write_reading_indexes(rows):
         for year, articles in years.items():
             year_label = '未标注日期' if year == 'undated' else year
             write_year_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
-                                f'[{label} 文章索引](../README.md) · [全部文章](../all.md)')
-        year_lines = [f'# {label} · 按年份浏览', '', f'[{label} 文章索引](../README.md)', '',
-                      '| 年份 | 文章数 |', '| :--- | ---: |']
+                                f'[{label} 博客索引](../README.md) · [全部博客](../all.md)')
+        year_lines = [f'# {label} · 按年份浏览', '', f'[{label} 博客索引](../README.md)', '',
+                      '| 年份 | 博客数 |', '| :--- | ---: |']
         year_lines += [f'| [{"未标注日期" if year == "undated" else year}]({year}.md) | {len(items):,} |'
                        for year, items in years.items()]
         (folder / 'by-year').mkdir(exist_ok=True)
         (folder / 'by-year/README.md').write_text('\n'.join(year_lines) + '\n')
         page = folder / 'README.md'
         english_link = f' · [English](../../en/{publisher}/README.md)' if (ROOT / f'indexes/en/{publisher}/README.md').is_file() else ''
-        lines = [f'# {label} 文章索引', '', '[返回仓库首页](../../../README.md)' + english_link, '',
-                 f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部文章](all.md)**', '',
-                 '## 按专题浏览', '', '| 专题 | 文章数 |', '|---|---:|']
+        lines = [f'# {label} 博客索引', '', '[返回仓库首页](../../../README.md)' + english_link, '',
+                 f'共 **{len(selected):,} 篇中文摘要**。', '', '**[浏览全部博客](all.md)**', '',
+                 '## 按专题浏览', '', '| 专题 | 博客数 |', '|---|---:|']
         for topic in ('llm', 'productivity', 'life-sciences'):
             lines.append(f'| [{TOPIC_LABELS[topic]}]({topic}.md) | {sum(topic in r["tags"] for r in selected):,} |')
         lines += ['', '## 按年份浏览', '', ' · '.join(
@@ -332,7 +332,7 @@ def report():
             body = re.sub(r'(?m)^(?:\*\*)?(?:阅读价值|研究价值|应用价值)：(?:\*\*)?', '### 用途\n\n', body)
             body = re.sub(r'(?m)^(?:\*\*)?(?:证据与限制|证据限制)：(?:\*\*)?', '### 证据与限制\n\n', body)
             reader_path.write_text(heading + '\n\n' +
-                f'[{PUBLISHER_LABELS[r["publisher"]]} 文章索引]({index}/README.md) · '
+                f'[{PUBLISHER_LABELS[r["publisher"]]} 博客索引]({index}/README.md) · '
                 f'[按年份浏览]({index}/by-year/{year}.md) · [原文存档](original.md)' +
                 (' · [English summary](README.en.md)' if english_current(r, ROOT) else '') + '\n\n' +
                 (f'发布日期：{r["published_at"]}\n\n' if r.get('published_at') else '') + body.strip() + '\n')
@@ -370,12 +370,12 @@ def report():
         if all(k in data for k in ('date', 'new', 'updated')):
             write_digest(records, digest, data)
     lines = ['# 中文摘要概览', '', f'更新：{summary["updated_at"]}', '',
-             f"已归档 **{summary['originals_available']:,} 篇**文章，其中 **{len(rows):,} 篇**有对应当前正文的中文摘要。", '',
-             '| 专题 | 归档文章 | 中文摘要 |', '|---|---:|---:|']
+             f"已归档 **{summary['originals_available']:,} 篇**博客，其中 **{len(rows):,} 篇**有对应当前正文的中文摘要。", '',
+             '| 专题 | 归档博客 | 中文摘要 |', '|---|---:|---:|']
     for t in FOCUS:
         lines.append(f"| {labels[t]} | {summary['topics'][t]['total']} | {summary['topics'][t]['summarized']} |")
-    lines += ['', '一篇文章可属于多个专题。', '',
-              '[OpenAI 文章索引](../indexes/zh/openai/README.md) · [Anthropic 文章索引](../indexes/zh/anthropic/README.md)']
+    lines += ['', '一篇博客可属于多个专题。', '',
+              '[OpenAI 博客索引](../indexes/zh/openai/README.md) · [Anthropic 博客索引](../indexes/zh/anthropic/README.md)']
     (ROOT / 'reports/summaries.md').write_text('\n'.join(lines)+'\n')
     from archive.english import write_english_pages
     write_english_pages(records, ROOT)
@@ -394,7 +394,7 @@ def write_downloads(records, rows):
               'tags', 'path', 'source_url', 'summary_markdown')
     data = [{key: row.get(key) for key in fields} for row in rows]
     current_paths = {row['article_id']: row['path'] for row in rows}
-    exports = [('articles', '文章索引', [
+    exports = [('articles', '博客索引', [
         dict(article_id=r['id'], publisher=r['publisher'], title=r.get('title'),
              published_at=r.get('published_at'), tags=r.get('tags', []),
              source_url=r.get('canonical_url') or r['url'],
@@ -403,7 +403,7 @@ def write_downloads(records, rows):
     exports += [(p, f'{label} 中文摘要', [r for r in data if r['publisher'] == p])
                 for p, label in PUBLISHER_LABELS.items()]
     lines = ['# 数据下载', '', '[返回仓库首页](../README.md)', '',
-             '文件格式为 JSONL，每行一篇文章。在线阅读请使用 [文章索引](zh/all.md)。', '',
+             '文件格式为 JSONL，每行一篇博客。在线阅读请使用 [博客索引](zh/all.md)。', '',
              '| 数据集 | 条目数 | 下载 |', '| :--- | ---: | :--- |']
     for key, label, items in exports:
         (folder / f'{key}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in items))

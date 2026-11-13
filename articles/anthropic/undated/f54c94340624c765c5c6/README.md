@@ -1,6 +1,6 @@
 # Sourcegraph 用 Claude 整合产品与社区反馈
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Sourcegraph 将 Claude for Work 用于社区反馈分析，生成每周产品报告，并建立竞品用户情绪看板，让产品团队从概览追溯具体反馈。团队通过上传材料获得结构化报告，再人工修改；受访者称输出能完成约95%的工作，并帮助团队更快识别区域性能问题、回应用户需求。
 

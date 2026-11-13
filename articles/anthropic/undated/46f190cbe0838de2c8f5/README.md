@@ -1,6 +1,6 @@
 # Binti 借助 Claude 推进儿童福利系统现代化
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Binti 将 Claude 接入儿童福利平台，用于根据录音或手写笔记起草文书、带来源引用的个案问答，以及家庭表单翻译，帮助社工减少行政负担。使用其 AI 工具的社工报告，家访文书耗时从3至4小时降至不足2小时，部分人员节省更多时间；系统负责整理信息，不判断家庭是否适合寄养或收养，相关决定仍由人作出。
 

@@ -1,6 +1,6 @@
 # Shopify 如何利用 Google Cloud 上的 Claude 增强 Sidekick
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Shopify 利用 Google Cloud 上的 Claude 增强商家助手 Sidekick，将自然语言转成 ShopifyQL 查询，并结合商品、分析数据和业务背景，通过多步工具调用提供支持。当时 Sidekick 使用 Claude Sonnet 4.5，案例强调推理质量、响应延迟与服务可用性的配合，并称新商家首次销售可由数周缩短至数天。文章还介绍 Shopify 员工使用 Claude Code 创建内部工具，包括让非前端开发人员构建界面和工作流。
 

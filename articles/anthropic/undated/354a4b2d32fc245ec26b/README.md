@@ -1,6 +1,6 @@
 # 可解释性研究的愿景
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章阐述机制可解释性的长期愿景：先解决特征叠加并建立可核验的微观电路基础，再借助特征家族、更大尺度组织和跨模型共性理解复杂网络。作者以视觉模型与归纳头等既有观察为出发点，讨论连接微观机制与宏观学习行为、用 AI 辅助扩展分析，以及最终支持安全判断的可能路径，同时明确这些设想高度不确定。
 

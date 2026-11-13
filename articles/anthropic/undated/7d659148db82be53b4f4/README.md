@@ -1,6 +1,6 @@
 # Dolly 通过 Amazon Bedrock 中的 Claude 减轻教师工作负担
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Dolly 通过 Amazon Bedrock 使用 Claude，结合多阶段提示流程完成作业批改、带来源的教学材料生成、手写内容转录和学生进展报告，教师保留最终编辑权。企业报告数字测验及评估批改时间减少60%至70%，每位教师每周节省8至10小时，报告撰写时间减半。其下一步计划是依据学生能力、已有知识和参与情况生成更个性化的作业。
 

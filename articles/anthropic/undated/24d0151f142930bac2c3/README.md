@@ -1,6 +1,6 @@
 # Humach 借助 Claude 增强 AI 客户体验解决方案
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Humach 与 Innovative Solutions 合作，通过 Amazon Bedrock 将 Claude 接入 mAI Pilot，支持语音数字客服、人工坐席辅助、客户专属知识库、情感分析和内容分类。其 Custom Language Model 框架处理并索引客户资料，为不同交互提供上下文；公司报告运营效率提高15%至20%，约20%的来电通过 AI 自助服务实现自动化，让人工坐席更多处理复杂问题。
 

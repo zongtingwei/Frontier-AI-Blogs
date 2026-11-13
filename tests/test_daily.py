@@ -151,7 +151,7 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
     refresh({'a':dict(status='archived', publisher='openai'), 'b':dict(status='pending', publisher='anthropic')}, tmp_path)
     for name in ('README.md', 'README.en.md'):
         text = (tmp_path / name).read_text()
-        assert 'ARTICLES-1-' in text and 'alt="1 archived articles"' in text
+        assert 'BLOGS-1-' in text and 'alt="1 archived blog posts"' in text
         assert '<img src="assets/header.svg"' in text
         assert '<p><strong>0 ' in text and '<p><strong>1 ' in text
         assert '[0 →](indexes/' in text and '[163 →]' not in text

@@ -1,6 +1,6 @@
 # 将字典学习特征用于分类器的初步研究
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章以生物武器相关提示的有害性分类为例，比较字典学习特征与原始激活上的分类器，发现特征在部分合成及跨语言、编码数据上表现相当或更好，但人工专家数据未显示一致优势。特征可解释性帮助发现学术写作格式与无害标签的伪相关，并揭示两类分类器均可受其干扰；训练标签格式、领域数据比例和上下文池化方式都会影响结果。
 

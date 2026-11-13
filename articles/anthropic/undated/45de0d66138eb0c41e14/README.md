@@ -1,6 +1,6 @@
 # 分布式表示：组合与叠加
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章借助颜色与形状的二值神经元编码，将分布式表示区分为组合与叠加：前者用独立特征构成对象，支持跨组合泛化；后者让有限神经元容纳更多特征，却增加线性读取的困难。作者认为两者竞争有限的表示容量，但稀疏激活允许有限组合与叠加共存，并提醒线性探针能够预测某种属性，并不等于模型内部确实以该属性作为独立特征。
 

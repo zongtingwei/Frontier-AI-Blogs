@@ -1,6 +1,6 @@
 # 模型回路研究更新：2025年1月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章分享 Anthropic 训练稀疏自编码器与 crosscoder 的配置，采用 JumpReLU、tanh 稀疏惩罚，以及针对未激活特征的 pre-act 损失来减少失活特征。方案说明了权重和偏置初始化、数据尺度归一化、Adam 优化、梯度裁剪，以及稀疏惩罚逐步增加和训练末期学习率衰减。作者还介绍训练后规范化解码器列范数的处理，以简化特征分析。
 

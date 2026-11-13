@@ -1,6 +1,6 @@
 # Stairwell 借助 Claude 解读复杂网络威胁数据
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Stairwell 将 Claude 用于解释可疑文件行为和复杂安全报告，其自有 Maleval 系统仍负责核心恶意软件检测。团队称，大上下文窗口使其能直接处理数万字符的 API 返回内容，并以简单提示生成易懂摘要；内部也用于代码生成和代码库检索。案例强调让不同经验水平的安全人员理解技术发现，而非提供明确的节省时间指标。
 

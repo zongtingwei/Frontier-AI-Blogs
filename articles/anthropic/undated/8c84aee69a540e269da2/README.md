@@ -1,6 +1,6 @@
 # TRY 借助 Claude 提升创意与提案工作效率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍挪威传播集团 TRY 将 Claude Enterprise 应用于创意策略、客户文档分析、提案、内容改写、技术开发和知识管理，服务其400多名创意专业人员。企业报告已落地50多个用例，日常任务耗时减少30%，提案开发提速40%。员工还建立了多种内部专用智能体，团队因而开始关注智能体分类、命名及全员 AI 能力培训。
 

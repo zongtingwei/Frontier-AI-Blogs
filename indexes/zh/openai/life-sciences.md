@@ -1,12 +1,12 @@
 # OpenAI · 生物医药与生命科学
 
-[OpenAI 文章索引](README.md) · [全部文章](all.md) · [English](../../en/openai/life-sciences.md)
+[OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
 共 69 篇中文摘要。
 
-展开年份后，点击月份查看文章。
+展开年份后，点击月份查看博客。
 
-| 年份 | 文章数 |
+| 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 38 |
 | [2025](#2025) | 13 |
@@ -17,12 +17,12 @@
 ## 2026
 
 <details>
-<summary>查看 38 篇文章</summary>
+<summary>查看 38 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;10 | [帮助照护者在日常生活中使用 AI](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
@@ -33,7 +33,7 @@
 <details>
 <summary><strong>2026-10</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;23 | [Anima 借助 GPT‑6 与 GPT‑Live 帮助诊所将电话等待时间缩短至少 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) | [↗](https://openai.com/index/anima) |
 | 2026&#8209;10&#8209;21 | [用并行智能体解释单细胞扰动数据](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) |
@@ -45,7 +45,7 @@
 <details>
 <summary><strong>2026-09</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;09&#8209;23 | [推出 MentalHealthBench 心理健康对话评测基准](../../../articles/openai/2026/3d7b9aab56c8f4fe22c0/README.md) | [↗](https://openai.com/index/introducing-mentalhealthbench) |
 | 2026&#8209;09&#8209;10 | [研究者如何用Codex和ChatGPT寻找新的抗微生物分子](../../../articles/openai/2026/39842fa0b34b37cbe3f7/README.md) | [↗](https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials) |
@@ -56,7 +56,7 @@
 <details>
 <summary><strong>2026-08</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;28 | [认识 Rosalind Workbench：让科学家拥有研究团队式支持](../../../articles/openai/2026/98839a3f342e5eefdb4d/README.md) | [↗](https://developers.openai.com/blog/rosalind-workbench) |
 | 2026&#8209;08&#8209;25 | [认识 OpenAI Build Week 的获奖项目](../../../articles/openai/2026/d42bc163255efd8daeee/README.md) | [↗](https://developers.openai.com/blog/build-week-winners) |
@@ -67,7 +67,7 @@
 <details>
 <summary><strong>2026-07</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;29 | [通过 ChatGPT 学术研究者计划加速科学发现](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
@@ -79,7 +79,7 @@
 <details>
 <summary><strong>2026-06</strong> · 9 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [深入了解 GeneBench-Pro：十个代表性案例](../../../articles/openai/2026/617f45738c65d6baaf10/README.md) | [↗](https://openai.com/index/genebench-pro/case-studies) |
 | 2026&#8209;06&#8209;30 | [GeneBench-Pro：评估计算生物学研究判断能力](../../../articles/openai/2026/0b8dc2473cab870ca249/README.md) | [↗](https://openai.com/index/introducing-genebench-pro) |
@@ -96,7 +96,7 @@
 <details>
 <summary><strong>2026-05</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;29 | [波士顿儿童医院借助 AI 推进疑难病例诊断](../../../articles/openai/2026/e62972f402e43362a660/README.md) | [↗](https://openai.com/index/boston-childrens-hospital) |
 | 2026&#8209;05&#8209;29 | [通过 Rosalind Biodefense 增强社会应对生物威胁的韧性](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.md) | [↗](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) |
@@ -107,7 +107,7 @@
 <details>
 <summary><strong>2026-04</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;04&#8209;23 | [GPT‑5.5 发布介绍](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.md) | [↗](https://openai.com/index/introducing-gpt-5-5) |
 | 2026&#8209;04&#8209;22 | [让 ChatGPT 更好地支持临床专业人员](../../../articles/openai/2026/8cad933a121d8b62c9d4/README.md) | [↗](https://openai.com/index/making-chatgpt-better-for-clinicians) |
@@ -119,7 +119,7 @@
 <details>
 <summary><strong>2026-03</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;03&#8209;24 | [OpenAI 基金会进展更新](../../../articles/openai/2026/f7bebe3fb5356cb2f0d6/README.md) | [↗](https://openai.com/index/update-on-the-openai-foundation) |
 
@@ -128,7 +128,7 @@
 <details>
 <summary><strong>2026-02</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;02&#8209;05 | [GPT‑5 降低无细胞蛋白质合成成本](../../../articles/openai/2026/aec434a838fad6164b10/README.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) |
 
@@ -137,7 +137,7 @@
 <details>
 <summary><strong>2026-01</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;01&#8209;20 | [Horizon 1000：推动 AI 应用于基层医疗](../../../articles/openai/2026/b857161094218dbbb5f8/README.md) | [↗](https://openai.com/index/horizon-1000) |
 | 2026&#8209;01&#8209;08 | [推出 OpenAI for Healthcare](../../../articles/openai/2026/bedda3a88515a4926f18/README.md) | [↗](https://openai.com/index/openai-for-healthcare) |
@@ -150,12 +150,12 @@
 ## 2025
 
 <details>
-<summary>查看 13 篇文章</summary>
+<summary>查看 13 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;12&#8209;17 | [2025 年企业 AI 现状报告](../../../articles/openai/2025/2b76a01192ab39abb15a/README.md) | [↗](https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report) |
 | 2025&#8209;12&#8209;16 | [衡量 AI 加速湿实验生物研究的能力](../../../articles/openai/2025/3f703ff65ec620e53df7/README.md) | [↗](https://openai.com/index/accelerating-biological-research-in-the-wet-lab) |
@@ -166,7 +166,7 @@
 <details>
 <summary><strong>2025-10</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;27 | [加强 ChatGPT 在敏感对话中的回应表现](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) |
 | 2025&#8209;10&#8209;14 | [OpenAI 成立福祉与 AI 专家委员会](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
@@ -176,7 +176,7 @@
 <details>
 <summary><strong>2025-09</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;09&#8209;02 | [面向所有用户改进 ChatGPT 支持体验的计划](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) |
 
@@ -185,7 +185,7 @@
 <details>
 <summary><strong>2025-08</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;08&#8209;22 | [利用蛋白质设计模型加速生命科学研究](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) |
 | 2025&#8209;08&#8209;07 | [GPT‑5：医学研究主题介绍](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) | [↗](https://openai.com/index/gpt-5-medical-research) |
@@ -196,7 +196,7 @@
 <details>
 <summary><strong>2025-07</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;07&#8209;22 | [与 Penda Health 探索 AI 临床助手](../../../articles/openai/2025/85bbe066139c673fbb76/README.md) | [↗](https://openai.com/index/ai-clinical-copilot-penda-health) |
 | 2025&#8209;07&#8209;21 | [让 AI 成为赋予所有人力量的重要来源](../../../articles/openai/2025/cfc0caf59afc4c977b68/README.md) | [↗](https://openai.com/index/ai-as-the-greatest-source-of-empowerment-for-all) |
@@ -206,7 +206,7 @@
 <details>
 <summary><strong>2025-06</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;06&#8209;18 | [为未来 AI 生物学能力做好准备](../../../articles/openai/2025/f282bcdc97e33a39a20d/README.md) | [↗](https://openai.com/index/preparing-for-future-ai-capabilities-in-biology) |
 
@@ -215,7 +215,7 @@
 <details>
 <summary><strong>2025-05</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;05&#8209;12 | [介绍 HealthBench 健康领域评测基准](../../../articles/openai/2025/eba97d45c48b70ff9be9/README.md) | [↗](https://openai.com/index/healthbench) |
 
@@ -226,12 +226,12 @@
 ## 2024
 
 <details>
-<summary>查看 15 篇文章</summary>
+<summary>查看 15 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;12&#8209;05 | [OpenAI o1 系统卡：推理能力、安全评测与风险分级](../../../articles/openai/2024/dcf8ab338d73513ff7c8/README.md) | [↗](https://openai.com/index/openai-o1-system-card) |
 
@@ -240,7 +240,7 @@
 <details>
 <summary><strong>2024-09</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;09&#8209;19 | [Genmab 推出“AI Everywhere”计划](../../../articles/openai/2024/5838a1fb2a7322c084d7/README.md) | [↗](https://openai.com/index/genmab) |
 | 2024&#8209;09&#8209;12 | [Catherine Brownstein 谈 OpenAI o1 与遗传学](../../../articles/openai/2024/c736e55a9994d1cbd1f5/README.md) | [↗](https://openai.com/index/o1-genetics) |
@@ -250,7 +250,7 @@
 <details>
 <summary><strong>2024-08</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;08&#8209;08 | [GPT‑4o 系统卡：多模态能力、安全评估与风险缓解](../../../articles/openai/2024/e8cc130e4af681b7bc93/README.md) | [↗](https://openai.com/index/gpt-4o-system-card) |
 
@@ -259,7 +259,7 @@
 <details>
 <summary><strong>2024-07</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;07&#8209;10 | [OpenAI 与洛斯阿拉莫斯国家实验室宣布生物科学研究合作](../../../articles/openai/2024/4fb73cf59fb260602a79/README.md) | [↗](https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together) |
 
@@ -268,7 +268,7 @@
 <details>
 <summary><strong>2024-06</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;06&#8209;17 | [Color Health：用 GPT-4o 辅助癌症诊疗准备](../../../articles/openai/2024/bee456f3098d126d6703/README.md) | [↗](https://openai.com/index/color-health) |
 | 2024&#8209;06&#8209;06 | [10BedICU：用 AI 支持印度重症医疗工作流](../../../articles/openai/2024/b44184323beb3e9e36c8/README.md) | [↗](https://openai.com/index/10bedicu) |
@@ -278,7 +278,7 @@
 <details>
 <summary><strong>2024-04</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;04&#8209;24 | [Moderna 通过企业级 AI 支持药物研发与业务运营](../../../articles/openai/2024/b05a89059af7b43ced55/README.md) | [↗](https://openai.com/index/moderna) |
 | 2024&#8209;04&#8209;01 | [Oscar：将AI用于健康保险与医疗文档工作](../../../articles/openai/2024/da6239287d7e8a9ec50e/README.md) | [↗](https://openai.com/index/oscar) |
@@ -288,7 +288,7 @@
 <details>
 <summary><strong>2024-03</strong> · 4 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;03&#8209;29 | [探索合成声音的机遇与挑战](../../../articles/openai/2024/c34fe6af98a13dbe296a/README.md) | [↗](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices) |
 | 2024&#8209;03&#8209;13 | [Healthify：用 OpenAI 模型改进饮食记录与健康指导](../../../articles/openai/2024/719ea4e0bf68791853fb/README.md) | [↗](https://openai.com/index/healthify) |
@@ -300,7 +300,7 @@
 <details>
 <summary><strong>2024-02</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;02&#8209;02 | [OpenAI 就 AI 行政令相关工作向 NIST 提交回应](../../../articles/openai/2024/4d4b527252b505dd91fb/README.md) | [↗](https://openai.com/global-affairs/response-to-nist-executive-order-on-ai) |
 
@@ -309,7 +309,7 @@
 <details>
 <summary><strong>2024-01</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;01&#8209;31 | [建立大语言模型辅助生物威胁形成的早期预警评估体系](../../../articles/openai/2024/65ffab8a128a67b3a12f/README.md) | [↗](https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation) |
 
@@ -320,12 +320,12 @@
 ## 2023
 
 <details>
-<summary>查看 1 篇文章</summary>
+<summary>查看 1 篇博客</summary>
 
 <details>
 <summary><strong>2023-12</strong> · 1 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;12&#8209;14 | [Summer Health用GPT‑4生成供家长阅读的儿科就诊记录](../../../articles/openai/2023/ec5b44387d7af555d1d5/README.md) | [↗](https://openai.com/index/summer-health) |
 
@@ -336,12 +336,12 @@
 ## 未标注日期
 
 <details>
-<summary>查看 2 篇文章</summary>
+<summary>查看 2 篇博客</summary>
 
 <details>
 <summary><strong>未标注日期</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [利用 ChatGPT 加速抗生素候选分子发现](../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) |
 | — | [前沿构建者：基于 OpenAI 模型打造企业应用](../../../articles/openai/undated/258410d92c940e824782/README.md) | [↗](https://openai.com/index/frontier-builders) |

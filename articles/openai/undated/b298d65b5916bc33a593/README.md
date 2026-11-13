@@ -1,6 +1,6 @@
 # 下载面向销售团队的 ChatGPT Work 指南
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是销售团队指南的下载介绍页，说明指南将展示 OpenAI 销售团队使用的三个相互衔接的工作流，把客户上下文从客户账户交接延续到季度业务回顾（QBR）和客户账户规划。页面说明当时需填写表单下载。
 

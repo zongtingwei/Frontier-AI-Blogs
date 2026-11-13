@@ -1,6 +1,6 @@
 # Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 Zingage 用 Claude 作为推理层，连接电话、消息和电子病历系统，自动处理护理人员请假、替班联系、排班更新及过程记录。平台主要采用 Sonnet 4.5，并展示夜间替班与意外事件升级通知的实际案例。企业报告，一家 Medicaid 机构的非工作时段人工成本降低82%，班次覆盖率维持98%；另一家机构部署六个月后的双周收入增长35%，这些指标反映运营变化。
 

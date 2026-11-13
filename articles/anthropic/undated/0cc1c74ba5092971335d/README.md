@@ -1,6 +1,6 @@
 # Transformer 残差流中的特殊基底
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章研究 Transformer 残差流为何在特定坐标上出现异常大激活，并以逐 token 跨坐标峰度及随机旋转检验基底偏好。在约两亿参数模型中，修改归一化及分离计算与残差流基底的实验显示，模型无需这种偏好也能正常训练和运行，且重尾现象更贴近计算基底。作者据此反对 LayerNorm 与浮点精度是主要原因的解释，暂将 Adam 的逐维归一化列为最有力候选机制。
 

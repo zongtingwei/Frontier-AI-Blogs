@@ -1,6 +1,6 @@
 # Pacific Community Ventures 借助 Claude 将员工反馈研究规模扩大十倍
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 案例介绍 PCV 的语音调查工具 AIKKA：参与者用母语回答开放问题，转录后由 Claude 标注情绪和主题，团队通过抽查监督结果。PCV 报告，一次全国调查覆盖近300名员工，整体定性研究规模达到过去的十倍以上，并向企业主提供匿名反馈。另一项尚处早期的承销助手计划从申请材料提取定性信息，供自建信用风险分类模型使用，同时保留人工决策。
 

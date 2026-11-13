@@ -1,6 +1,6 @@
 # Lazy AI 借助 Claude 加速企业内部软件开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Lazy AI 将 Claude 3.5 Sonnet 集成到应用构建平台，让用户通过对话生成全栈网页应用并自动部署到云端，降低业务团队制作原型的门槛。企业报告，需要多轮修复的代码生成减少51%，功能首次实现成功率为73%，JavaScript 语法正确率达到64%；团队也用自身平台建设网站和内部工具。
 

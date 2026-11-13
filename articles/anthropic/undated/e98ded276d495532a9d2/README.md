@@ -1,6 +1,6 @@
 # 可言说表征在语言模型中形成全局工作空间
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章提出 Jacobian lens（J-lens），通过跨语境平均的雅可比矩阵读取模型内部可言说的概念，并将其稀疏组合刻画为 J-space。研究在 Claude 模型中通过替换、注入和消融实验发现，这些表征支持言语报告、指令调节、内部推理与灵活泛化；抑制它们会损害部分复杂推理，但许多常规文本处理仍能进行。研究还展示了识别未外显策略的审计案例，并报告反事实反思训练在两项诚实性评测中改善行为，相关表征消融可逆转部分或大部分收益。
 

@@ -1,6 +1,6 @@
 # 神经回路研究动态：2025 年 7 月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章汇集可解释性研究的初步思路，先用特征及其变换重新描述注意力头的 OV、QK 回路，解释复制、前一词元和归纳头的机制。随后综述稀疏自编码器在蛋白质、基因组和细胞模型中的应用，包括发现缺失注释、解析结构相关特征和探索调控网络，并提出从单个特征走向跨层计算回路的研究方向。
 

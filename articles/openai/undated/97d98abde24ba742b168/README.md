@@ -1,6 +1,6 @@
 # ChatGPT 使用学习入口
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这是 OpenAI Academy 的 ChatGPT 学习导航页，涵盖基础技能、内置工具、工作流与自动化，并介绍通过直播及点播活动学习实际使用方式。页面还提供 AI 基础、职场中的 ChatGPT 和 Codex 等相关学习方向。
 

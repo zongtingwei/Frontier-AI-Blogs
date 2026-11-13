@@ -1,6 +1,6 @@
 # Section 借助 Claude 支持企业 AI 转型与员工培训
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Section 将 Claude 用于战略讨论、客户研究资料整理和课程框架设计，并据此开发个性化 AI 教练 ProfAI。公司报告其二十五人团队中 82% 使用 Claude，半数成员获得至少 10% 的生产率提升；团队每年在包括 Claude 的 AI 账户上支出约两万美元，并估算节省十五万至二十万美元。文章还回顾了模拟董事会反馈的内部试验，以及从内部实践向客户培训扩展的思路。
 

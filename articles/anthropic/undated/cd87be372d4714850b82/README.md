@@ -1,6 +1,6 @@
 # 乐天购物借助 Claude 与 Sendbird 改善质量保证沟通
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍乐天购物通过 Sendbird 部署 Claude，构建合作伙伴助手 Moni，用于解读指导文件与检测报告、统一质量保证答复并提供全天候支持。企业报告，Moni 平均每天处理 53 个问题，合作伙伴向质量保证人员提出的咨询减少了 30%至40%。系统从时尚品类扩展至家电等品类，企业同时推进监管要求的自动核验，希望让人员集中处理复杂案例。
 

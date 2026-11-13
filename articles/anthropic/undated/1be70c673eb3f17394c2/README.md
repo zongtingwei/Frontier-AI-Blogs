@@ -1,6 +1,6 @@
 # BlueFlame AI 借助 Claude 为精简投资团队提供机构级分析
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 BlueFlame 将 Claude 用于另类投资团队的文档分析，面向缺少内部开发团队、但需要处理大量非结构化资料的机构。平台提供交易资料室文档处理、数百家公司并行比较、投资组合 KPI 提取和尽职调查自动化，并利用视觉能力分析图表丰富的金融文件。公司报告文档分析耗时从四小时以上降至数分钟，强调这些能力使小团队能够承担过去需要大型技术部门支持的分析工作。
 

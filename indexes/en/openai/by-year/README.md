@@ -1,8 +1,8 @@
 # OpenAI · Browse by year
 
-[OpenAI articles](../README.md) · [Home](../../../../README.en.md)
+[OpenAI blogs](../README.md) · [Home](../../../../README.en.md)
 
-| Year | Articles |
+| Year | Blog posts |
 | :--- | ---: |
 | [2026](2026.md) | 609 |
 | [2025](2025.md) | 366 |

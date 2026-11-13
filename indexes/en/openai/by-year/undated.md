@@ -2,27 +2,27 @@
 
 <a id="top"></a>
 
-[OpenAI articles](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/openai/by-year/undated.md)
+[OpenAI blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/openai/by-year/undated.md)
 
-**44 articles** · English summaries and archived originals
+**44 blog posts** · English summaries and archived originals
 
-| Topic | Articles |
+| Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](#llm) | 11 |
 | [💼 Work & productivity](#productivity) | 28 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 2 |
-| [📁 Other articles](#other) | 7 |
+| [📁 Other blog posts](#other) | 7 |
 
-Expand a month to view articles. Articles can appear in more than one topic.
+Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
 <a id="llm"></a>
 
 ## 🧠 LLM research & capabilities
 
 <details>
-<summary><strong>Undated</strong> · 11 articles</summary>
+<summary><strong>Undated</strong> · 11 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Comment on NTIA AI Accountability Policy](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
@@ -47,9 +47,9 @@ Expand a month to view articles. Articles can appear in more than one topic.
 ## 💼 Work & productivity
 
 <details>
-<summary><strong>Undated (1–25 / 28)</strong> · 25 articles</summary>
+<summary><strong>Undated (1–25 / 28)</strong> · 25 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
 | — | [Creating new simulations of black holes with Codex](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.en.md) | [↗](https://openai.com/index/creating-new-simulations-black-holes) | [Chinese](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.md) |
@@ -80,9 +80,9 @@ Expand a month to view articles. Articles can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (26–28 / 28)</strong> · 3 articles</summary>
+<summary><strong>Undated (26–28 / 28)</strong> · 3 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Building with GPT-Live-1 and Cognition](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.en.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) | [Chinese](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) |
 | — | [Identifying and Scaling AI Use Cases](../../../../articles/openai/undated/0be6b8400cc4b72097c8/README.en.md) | [↗](https://openai.com/business/learn/identifying-and-scaling-ai-use-cases) | [Chinese](../../../../articles/openai/undated/0be6b8400cc4b72097c8/README.md) |
@@ -99,9 +99,9 @@ Expand a month to view articles. Articles can appear in more than one topic.
 ## 🧬 Biomedicine & life sciences
 
 <details>
-<summary><strong>Undated</strong> · 2 articles</summary>
+<summary><strong>Undated</strong> · 2 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Accelerating antibiotic discovery with ChatGPT](../../../../articles/openai/undated/b9e66e6d9e023675070c/README.en.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) | [Chinese](../../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) |
 | — | [Frontier Builders](../../../../articles/openai/undated/258410d92c940e824782/README.en.md) | [↗](https://openai.com/index/frontier-builders) | [Chinese](../../../../articles/openai/undated/258410d92c940e824782/README.md) |
@@ -114,12 +114,12 @@ Expand a month to view articles. Articles can appear in more than one topic.
 
 <a id="other"></a>
 
-## 📁 Other articles
+## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 7 articles</summary>
+<summary><strong>Undated</strong> · 7 blog posts</summary>
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Download the ChatGPT Work guide for sales teams](../../../../articles/openai/undated/b298d65b5916bc33a593/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) | [Chinese](../../../../articles/openai/undated/b298d65b5916bc33a593/README.md) |
 | — | [Download the Gartner ® Magic Quadrant™ for Enterprise AI Assistants](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) | [Chinese](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) |

@@ -1,6 +1,6 @@
 # Greptile 使用 Claude Agent SDK 构建自主调查式代码审查
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Greptile 用 Claude Agent SDK 替代固定流程编排，让代码审查代理根据新线索自主追查相似函数、提交历史及拉取请求背景。当时系统运行于 Opus 4.5，借助子代理检索团队规范和项目记忆，并用 hooks 确保检查每个变更文件；公司报告缓存命中率接近90%，降低成本，也让工程团队更专注于审查工具开发。
 

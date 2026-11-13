@@ -2,18 +2,18 @@
 
 <a id="top"></a>
 
-[OpenAI 文章索引](../README.md) · [全部文章](../all.md) · [English](../../../en/openai/by-year/undated.md)
+[OpenAI 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/openai/by-year/undated.md)
 
-**44 篇文章** · 中文摘要与原文链接
+**44 篇博客** · 中文摘要与原文链接
 
-| 分类 | 文章数 |
+| 分类 | 博客数 |
 | :--- | ---: |
 | [🧠 大模型技术与能力](#llm) | 11 |
 | [💼 办公与生产力](#productivity) | 28 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
-| [📁 其他文章](#other) | 7 |
+| [📁 其他博客](#other) | 7 |
 
-点击月份展开列表，点击标题查看中文摘要。多专题文章会在对应分类中重复出现。
+点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
 <a id="llm"></a>
 
@@ -22,7 +22,7 @@
 <details>
 <summary><strong>未标注日期</strong> · 11 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |
@@ -49,7 +49,7 @@
 <details>
 <summary><strong>未标注日期（1–25 / 28）</strong> · 25 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |
 | — | [借助 Codex 探索新的黑洞模拟方法](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.md) | [↗](https://openai.com/index/creating-new-simulations-black-holes) |
@@ -82,7 +82,7 @@
 <details>
 <summary><strong>未标注日期（26–28 / 28）</strong> · 3 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [与 Cognition 探索 GPT‑Live‑1 应用开发](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) |
 | — | [如何识别并规模化推广 AI 用例](../../../../articles/openai/undated/0be6b8400cc4b72097c8/README.md) | [↗](https://openai.com/business/learn/identifying-and-scaling-ai-use-cases) |
@@ -101,7 +101,7 @@
 <details>
 <summary><strong>未标注日期</strong> · 2 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [利用 ChatGPT 加速抗生素候选分子发现](../../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) |
 | — | [前沿构建者：基于 OpenAI 模型打造企业应用](../../../../articles/openai/undated/258410d92c940e824782/README.md) | [↗](https://openai.com/index/frontier-builders) |
@@ -114,12 +114,12 @@
 
 <a id="other"></a>
 
-## 📁 其他文章
+## 📁 其他博客
 
 <details>
 <summary><strong>未标注日期</strong> · 7 篇</summary>
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [下载面向销售团队的 ChatGPT Work 指南](../../../../articles/openai/undated/b298d65b5916bc33a593/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) |
 | — | [下载 Gartner 企业 AI 助手魔力象限报告](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |

@@ -1,6 +1,6 @@
 # Orange 借助 Claude 扩大漫画本地化规模
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍漫画公司 Orange 将 Claude 翻译代理、图像修补和自动质检整合进本地化流程，并由专业人员润色对白与角色细节；迁移至 Claude 3.5 Sonnet 后，直接图像输入进一步减少了中间处理。公司报告整体效率提升五至七倍、月交付能力从五本增至五十本，每卷生成时间从十多小时降至两小时以内，生成译文采用率为50%至75%。
 

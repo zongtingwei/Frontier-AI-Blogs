@@ -1,6 +1,6 @@
 # 利用 ChatGPT 支持足球慈善机构发展
 
-[OpenAI 文章索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Bloomsbury Football Foundation 从创始人 Charlie 带四名儿童踢球起步，发展到当时服务伦敦7000名弱势背景儿童。团队使用 ChatGPT 处理日常行政、辅助教练训练、寻找潜在资助者并规划扩展，希望减少案头工作、增加与儿童相处的时间。机构提出到2030年覆盖英国五座城市、每周支持四万名儿童的目标。
 

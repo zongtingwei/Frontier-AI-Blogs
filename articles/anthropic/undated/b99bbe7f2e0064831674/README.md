@@ -1,6 +1,6 @@
 # 公益从业者如何用 Claude Code 构建非营利组织筹款工具
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Justin Steele 将筛选资助方的 Python 原型发展为 Kindora，借助 Claude Code 加快开发，并用不同 Claude 模型承担匹配评分、调研、外联和内容生成。企业报告平台已有 328 家非营利组织，创始人此前采用相关筛选方法获得八笔、合计十万美元资助。案例还介绍语音筹款演练与个人捐赠者拓展试点，后者在一个月内筹得 10.1 万美元。
 

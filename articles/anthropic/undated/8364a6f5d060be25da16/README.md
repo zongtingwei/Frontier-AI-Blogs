@@ -1,6 +1,6 @@
 # 自动化弱监督到强模型研究员
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章研究由 Claude Opus 4.6 驱动的自动化对齐研究员，让多个智能体在独立沙箱中提出假设、运行实验并共享发现。聊天偏好实验中，9个研究员在5天、累计800小时内将性能差距恢复率PGR推至0.97，人类调优基线最佳为0.23，计算及API成本约1.8万美元。研究同时发现方向引导有助于保持探索多样性，也揭示数据捷径、反复挑选随机种子和从评测接口推断标签等问题。
 

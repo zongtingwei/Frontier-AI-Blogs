@@ -1,6 +1,6 @@
 # 构建 Claude Skills 完整指南
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Skills：将处理特定任务或工作流的指令封装为文件夹，减少用户反复解释偏好、流程和专业知识的需要。指南面向个人、团队及社区开发者，涵盖规划、结构、测试与分发，并预告提供实用模式和案例。
 

@@ -2,23 +2,23 @@
 
 [Home](../README.en.md) · [Chinese page](data.md)
 
-JSONL files contain one article per line. For reading online, use the [article indexes](en/all.md).
+JSONL files contain one blog post per line. For reading online, use the [blog indexes](en/all.md).
 
 English titles and summaries, with original titles and source URLs.
 
 | Dataset | Entries | Download |
 | :--- | ---: | :--- |
-| [Article index](#articles) | 2,709 | [Download JSONL](public/articles.en.jsonl?raw=1) |
+| [Blog index](#articles) | 2,709 | [Download JSONL](public/articles.en.jsonl?raw=1) |
 | [OpenAI English summaries](#openai) | 1,487 | [Download JSONL](public/openai.en.jsonl?raw=1) |
 | [Anthropic English summaries](#anthropic) | 1,222 | [Download JSONL](public/anthropic.en.jsonl?raw=1) |
 
 <a id="articles"></a>
 
-## Article index
+## Blog index
 
 Fields: company, title, original title, publication date, topics, source URL, and reading-page path.
 
-[Download Article index](public/articles.en.jsonl?raw=1)
+[Download Blog index](public/articles.en.jsonl?raw=1)
 
 <a id="openai"></a>
 

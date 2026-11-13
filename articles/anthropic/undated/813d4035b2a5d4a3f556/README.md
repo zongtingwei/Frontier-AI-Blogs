@@ -1,6 +1,6 @@
 # HeadVis：交互式探索注意力头的研究工具
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 HeadVis，通过跨数据集的注意力模式、输出、统计指标、PCA投影及QK/OV特征归因研究注意力头。Claude Haiku 3.5 的案例揭示模糊归纳、同一头的多种行为、更广泛的内容选择机制，以及相关实体间的注意力抑制。作者强调狭窄任务可能掩盖注意力头的其他功能，并开源前端及后端接口规范，提供 Haiku 3.5 和 Gemma 3 的演示。
 

@@ -1,6 +1,6 @@
 # 电路研究进展：2023年7月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章汇总三项机制可解释性探索：团队将单层玩具模型此前难以解释的中间状态归因于优化失败，并观察到数据增多时，记忆对象从单个样本转向相关样本簇。作者提出规划、社会推理、角色、越狱及RLHF等安全相关研究目标，并解释两个注意力头如何通过条件性抵消实现跳跃三元组任务，因此重新审视该案例是否属于严格意义的注意力头叠加。
 

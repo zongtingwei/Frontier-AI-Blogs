@@ -1,6 +1,6 @@
 # Salesforce 旗下 Slack 如何借助 Claude 释放组织知识价值
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Slack 当时将 Claude 用于自然语言搜索、频道与讨论串摘要、重点消息回顾，以及工作流构建和 huddle 会议记录，使分散在对话与文件中的信息更易获取。官方案例报告，摘要和回顾功能为平均用户每周节省97分钟，并强调长上下文处理、个性化表达及内容和频道权限保护。Slack 团队还称合作加快了产品原型开发与模型测试。
 

@@ -1,6 +1,6 @@
 # Vega 网络防御平台借助 Claude 节省约67%的分析人员时间
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Vega 在安全数据原有位置运行检测、告警分诊、调查和优化流程，并按任务复杂度分配 Haiku、Sonnet 与 Opus。平台通过 detection skills 固化工程师经验，调查结果和检测变更仍需人工确认。案例报告客户节省约67%的分析人员时间，调查速度最高提升44倍，数据费用较传统 SIEM 摄取最高降低82%；一家保险公司的分诊时间从25分钟降至不足三分钟。
 

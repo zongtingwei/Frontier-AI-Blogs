@@ -1,6 +1,6 @@
 # DXC 将 Claude 融入承载数十亿份保单的保险平台
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 DXC 将 Claude 融入 Assure 的文档处理、工作流、专用智能体及合规层，按任务复杂度路由模型，并记录决策过程，对重要法律和财务事项保留人工检查。公司报告理赔材料积压从数天缩短至数分钟，新规则落地由历史上的12至18个月缩短至数天。一个工伤福利计算应用在8小时内形成可运行版本，首轮正确率为80%，其余判断交由专家处理。
 

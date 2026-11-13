@@ -1,14 +1,14 @@
-# Anthropic 文章索引
+# Anthropic 博客索引
 
 [返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
 共 **1,222 篇中文摘要**。
 
-**[浏览全部文章](all.md)**
+**[浏览全部博客](all.md)**
 
 ## 按专题浏览
 
-| 专题 | 文章数 |
+| 专题 | 博客数 |
 |---|---:|
 | [大模型技术与能力](llm.md) | 808 |
 | [办公与生产力](productivity.md) | 686 |
@@ -20,7 +20,7 @@
 
 ## 最近发布
 
-| 日期 | 文章 | 原&#8288;文 |
+| 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;12 | [J.Crew 借助 Claude 推出品牌穿搭顾问](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.md) | [↗](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) |
 | 2026&#8209;11&#8209;12 | [在自身安全边界内部署 Claude Managed Agents](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.md) | [↗](https://claude.com/resources/articles/self-hosted-claude-managed-agents) |

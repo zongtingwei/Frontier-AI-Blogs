@@ -1,6 +1,6 @@
 # IFS Nexus Black 借助 Claude 构建工业 AI
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 IFS Nexus Black 的 Resolve 工业助手，通过 Claude 分析设备图像、关联传感器数据，并结合 MCP、Skills 和 Agent SDK 接入工业资料与现场工作流。案例以 William Grant & Sons 酒厂说明故障诊断和预测性维护，称故障解决速度提升 25%，并预计该厂进入常态运营后每年可节省八百四十万英镑。文章还描述了灾害响应中的风险识别、人员调度与零件协调应用。
 

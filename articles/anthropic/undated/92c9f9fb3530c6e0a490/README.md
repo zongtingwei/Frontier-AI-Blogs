@@ -1,6 +1,6 @@
 # 全国家政工人联盟借助 Claude 支持劳动者争取更好报酬
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍全国家政工人联盟以 Claude 构建 Ask Aya，为独自面对雇主的劳动者提供英西双语沟通和谈薪支持，并由劳动者参与治理。组织报告，在包含35名家政工人的测试中，93%采用了建议，25%谈成加薪，61%感到更能影响自身报酬。系统结合隐私保护与人工转介，在涉及律师或敏感移民问题时连接可信人员。
 

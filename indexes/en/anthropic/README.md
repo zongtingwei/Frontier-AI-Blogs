@@ -1,14 +1,14 @@
-# Anthropic articles
+# Anthropic blogs
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,222 articles** · **1,222 English summaries**
+**1,222 blog posts** · **1,222 English summaries**
 
-**[All articles](all.md)** · [Browse by year](by-year/README.md)
+**[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
 ## Browse by topic
 
-| Topic | Articles |
+| Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](llm.md) | 808 |
 | [💼 Work & productivity](productivity.md) | 686 |
@@ -18,9 +18,9 @@
 
 [2026 (476)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (391)](by-year/undated.md)
 
-## Latest articles
+## Latest blog posts
 
-| Date | Article | Source | Chinese summary |
+| Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;12 | [J. Crew brings its signature approach to styling to life with Claude](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.en.md) | [↗](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) | [Chinese](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.md) |
 | 2026&#8209;11&#8209;12 | [Operate Claude Managed Agents inside your security perimeter](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md) | [↗](https://claude.com/resources/articles/self-hosted-claude-managed-agents) | [Chinese](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.md) |

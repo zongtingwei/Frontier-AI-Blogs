@@ -1,6 +1,6 @@
 # ChatAndBuild 借助 Claude 推广多语言无代码 AI 开发
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 ChatAndBuild 让无编程经验者通过自然语言构建 AI 应用，当时覆盖111个国家的14万用户。公司称 Claude 支持40多种语言、帮助用户每天构建100多个应用，并使开发时间减少90%；文中第一年8400万美元收入是基于用户销售代理的潜力估算，语言优化开发套件及更复杂的代理协作则属于发展方向。
 

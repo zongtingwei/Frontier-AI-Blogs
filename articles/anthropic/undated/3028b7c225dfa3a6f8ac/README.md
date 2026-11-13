@@ -1,6 +1,6 @@
 # 电路研究进展：2023年5月
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这篇更新围绕叠加表征展开，介绍用字典学习从模型激活中提取特征，以及以稀疏编码和字典的总信息量探索特征数量的思路；合成实验中，真实因子数对应的解位于率失真权衡前沿。文章还讨论字典学习的偏置与伪特征风险，展示玩具模型中的跨注意力头电路叠加和特征流形离散化，并汇总机制可解释性相关研究。
 

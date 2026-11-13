@@ -1,6 +1,6 @@
 # Tines 通过 Amazon Bedrock 中的 Claude 改进工作流自动化
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Tines 通过 Amazon Bedrock 接入 Claude，帮助安全与 IT 团队用自然语言构建和运行自动化流程。Haiku 支持无代码数据转换，Sonnet 驱动聊天式 Workbench 和可在执行时动态处理逻辑的 Agents。公司称复杂数据转换的易用性提升十至一百倍，并举出将一百二十步工作流转为单步代理、取得相近结果的案例，称其实现价值的速度提升一百倍。
 

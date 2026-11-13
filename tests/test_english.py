@@ -62,6 +62,6 @@ def test_english_month_tables_are_bounded_and_escape_titles(tmp_path):
                  source_url='https://example.com/article', path=None) for i in range(26)]
     text = '\n'.join(folded_months(rows, page, tmp_path, language='en'))
     assert 'Undated (1–25 / 26)' in text and 'Undated (26–26 / 26)' in text
-    assert '25 articles</summary>' in text and '1 article</summary>' in text
+    assert '25 blog posts</summary>' in text and '1 blog post</summary>' in text
     assert 'A &#124; \\[model\\]' in text
-    assert '暂无' not in text and '| Date | Article | Source | Chinese summary |' in text
+    assert '暂无' not in text and '| Date | Blog post | Source | Chinese summary |' in text

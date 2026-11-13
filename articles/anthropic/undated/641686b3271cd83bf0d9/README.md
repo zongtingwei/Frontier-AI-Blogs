@@ -1,6 +1,6 @@
 # Jamf 通过 AWS Marketplace 推广 Claude Enterprise，八周内实现89%许可用户活跃率
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Jamf 通过 AWS Marketplace 采购 Claude Enterprise 承接员工知识工作，并用 Amazon Bedrock 支持嵌入式自动化，按普通使用、定制配置和自建 API 三类路径安排治理。公司报告上线八周后许可员工活跃率达89%，16个部门记录285个用例、落地98个；仅人力资源部门21个用例便估计每月节省约838小时。
 

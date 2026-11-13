@@ -1,6 +1,6 @@
 # You.com 借助 Claude 增强搜索与生产力
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 You.com 从搜索服务发展为结合多种大语言模型的生产力平台，将 Claude 用于研究报告、多来源信息综合、代码辅助和可定制智能体。其 Research Agent 侧重复杂信息搜集，企业用户则可自动化特定工作流；案例报告营收增长1000%、累计查询达到十亿次，并引用用户反馈称生产力提高15%，当时还计划扩展智能体共享与多智能体功能。
 

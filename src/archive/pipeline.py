@@ -339,15 +339,15 @@ def write_coverage(records):
     archived = [r for r in records.values() if r['status'] == 'archived']
     labels = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
     lines = ['# 收录概览', '', f'更新：{now()}', '',
-             f'已收录 **{len(archived):,} 篇**官方文章，按公司浏览：', '',
-             '| 公司 | 已收录文章 |', '|---|---:|']
+             f'已收录 **{len(archived):,} 篇**官方博客，按公司浏览：', '',
+             '| 公司 | 已收录博客 |', '|---|---:|']
     for sid in labels:
         count = sum(r['publisher'] == sid for r in archived)
         if count:
             lines.append(f'| {labels.get(sid, sid)} | {count:,} |')
-    lines += ['', '## 文章索引', '',
-              '- [OpenAI 文章索引](../indexes/zh/openai/README.md)',
-              '- [Anthropic 文章索引](../indexes/zh/anthropic/README.md)',
+    lines += ['', '## 博客索引', '',
+              '- [OpenAI 博客索引](../indexes/zh/openai/README.md)',
+              '- [Anthropic 博客索引](../indexes/zh/anthropic/README.md)',
               '- [更新记录](../digests/README.md)']
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')
@@ -357,13 +357,13 @@ def write_digest(records, digest, data):
     """Publish available articles without exposing retry queues or run status."""
     archived = {rid: r for rid, r in records.items() if r['status'] == 'archived'}
     lines = [f"# {data['date']} 收录更新", '', '[全部更新](../../README.md)', '',
-             '按公司查看本次收录，文章日期为原文发布日期。', '',
+             '按公司查看本次收录，博客日期为原文发布日期。', '',
              '| 公司 | 新增收录 | 正文修订 |', '| :--- | ---: | ---: |']
     for publisher, company in [('openai', 'OpenAI'), ('anthropic', 'Anthropic')]:
         company_page = digest.with_name(f'{digest.stem}-{publisher}.md')
         company_lines = [f'# {company} · {data["date"]} 收录更新', '',
                          f'[本次更新]({digest.stem}.md) · [全部更新](../../README.md)', '',
-                         '点击月份查看文章，日期为原文发布日期。', '']
+                         '点击月份查看博客，日期为原文发布日期。', '']
         counts = {}
         for kind, label in [('new', '新增收录'), ('updated', '正文修订')]:
             items = [reading_row(archived[rid], ROOT, use_summary=summary_current(archived[rid])) for rid in data[kind]
@@ -385,7 +385,7 @@ def write_digest_index(records):
     folder = ROOT / 'digests'
     folder.mkdir(exist_ok=True)
     lines = ['# 更新记录', '', '[返回仓库首页](../README.md)', '',
-             '归档更新记录新增收录和正文修订。日报按主题介绍选中的文章。', '',
+             '归档更新记录新增收录和正文修订。日报按主题介绍选中的博客。', '',
              '## 归档更新', '', '| 日期 | 新增收录 | 正文修订 |', '| :--- | ---: | ---: |']
     for path in sorted(folder.glob('*/*/*.json'), reverse=True):
         data = read_json(path, {})
@@ -414,7 +414,7 @@ def write_year_directories(records):
         path.parent.mkdir(parents=True, exist_ok=True)
         label = '未标注日期' if year == 'undated' else year
         lines = [f'# {label} · 按公司浏览', '', '[返回仓库首页](../../README.md)', '',
-                 '选择公司，按专题和月份查看文章。', '', '| 公司 | 已归档文章 |', '| :--- | ---: |']
+                 '选择公司，按专题和月份查看博客。', '', '| 公司 | 已归档博客 |', '| :--- | ---: |']
         for publisher, company in [('openai', 'OpenAI'), ('anthropic', 'Anthropic')]:
             count = sum(r['publisher'] == publisher and year_of(r) == year for r in rows)
             if count:

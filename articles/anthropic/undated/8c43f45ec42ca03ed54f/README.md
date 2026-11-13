@@ -1,6 +1,6 @@
 # 2026年 AI 智能体现状报告
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 这份报告介绍页称，Anthropic 与研究机构 Material 调查了美国不同规模和行业的500多名技术负责人，了解智能体的使用情况及2026年的机会。页面将主要趋势概括为从任务自动化走向战略应用、从单一职能试点走向跨职能部署。
 

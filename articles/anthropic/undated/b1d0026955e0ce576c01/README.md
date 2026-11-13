@@ -1,6 +1,6 @@
 # Quantium 借助 Claude 推动全公司采用 AI
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 Quantium 通过领导示范、使用规范、实践培训和业务场景开发，在逾1200人的组织中推进 AI 日常使用，并将 Claude 用于编程、提案撰写、培训设计及领导力辅导。公司报告89%的员工每天使用 AI，提案与投标响应工作耗时最多减少90%，一项领导力课程开发从64天缩短至32天，还以领导者数字分身提供工作反馈。
 

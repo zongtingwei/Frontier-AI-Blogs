@@ -1,6 +1,6 @@
 # SK Telecom 通过 Amazon Bedrock 上的 Claude 增强韩国客户服务
 
-[Anthropic 文章索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
+[Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 文章介绍 SK Telecom 将 Claude、内部 RAG 系统与 Amazon Bedrock 结合，用于通话中的实时资料检索和答复辅助，以及通话后的摘要、分类、待办生成与情感分析。方案强调韩语语境、方言、服务延迟及人工监督。企业报告，坐席对通话辅助回答的质量评分提高34%，电信微调模型的低质量回答占比较基础模型下降68%，通话后处理质量约为人工的89%。
 
