@@ -5,7 +5,7 @@ from unittest.mock import Mock
 import requests
 import yaml
 
-from archive.pipeline import canonical, article_id, accepted, extract, classify, fetch_article, date_value, summary_current
+from archive.pipeline import canonical, article_id, accepted, extract, classify, fetch_article, date_value, summary_current, discovery_health
 
 
 def test_tracking_and_redirect_host_normalization():
@@ -108,3 +108,10 @@ def test_extractor_upgrade_bypasses_http_cache(monkeypatch):
     assert client.get.call_args.args[1] == {}
     assert updated['extractor_version'] == 2
     assert updated['published_at'] == '2020-01-01'
+
+
+def test_redundant_endpoint_failure_is_visible_but_not_total_outage():
+    assert discovery_health(100, [{'url':'listing', 'error':'403'}], 100) == 'degraded'
+    assert discovery_health(0, [{'error':'offline'}], 100) == 'failed'
+    assert discovery_health(20, [], 100) == 'failed'
+    assert discovery_health(100, [], 100) == 'healthy'

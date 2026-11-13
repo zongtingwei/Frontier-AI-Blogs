@@ -74,6 +74,12 @@ def accepted(url, source):
             not any(re.search(x, p.path) for x in source.get('exclude', [])))
 
 
+def discovery_health(count, errors, baseline=0):
+    if count == 0 or (baseline >= 10 and count < baseline * 0.7):
+        return 'failed'
+    return 'degraded' if errors else 'healthy'
+
+
 def date_value(value):
     if not value:
         return None
@@ -421,9 +427,15 @@ def main():
             if item.get('feed_updated_at'):
                 rec['feed_updated_at'] = item['feed_updated_at']
         state = source_states.setdefault(source['id'], {})
+        baseline = state.get('last_healthy_discovered_count', state.get('discovered_this_run', 0))
+        health = discovery_health(len(found), errors, baseline)
         state.update(last_attempt_at=now(), discovered_this_run=len(found), errors=errors)
-        if not errors:
+        state['discovery_health'] = health
+        if health == 'healthy':
             state['last_success_at'] = now()
+            state['last_healthy_discovered_count'] = len(found)
+        if health != 'failed':
+            state['last_usable_discovery_at'] = now()
         print(f"discover {source['id']}: {len(found)} URLs, {len(errors)} errors", flush=True)
         write_json(ROOT / 'state/catalog.json', records)
         write_json(ROOT / 'state/sources.json', source_states)
