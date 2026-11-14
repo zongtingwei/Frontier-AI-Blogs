@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:43.746Z",
+  "sitemap_lastmod": "2026-11-13T22:12:25.362Z",
   "title": "How Fanatics and OpenAI streamline the fan experience",
   "published_at": "2026-10-26",
-  "last_attempt_at": "2026-11-13T05:08:50+00:00",
+  "last_attempt_at": "2026-11-14T03:26:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/fanatics-streamline-fan-experience",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/fanatics-streamline-fan-experience",
   "last_checked_at": "2026-11-13T05:08:52+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/fanatics-streamline-fan-experience",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:52+00:00",
   "content_updated_at": "2026-11-13T05:08:52+00:00",
   "path": "articles/openai/2026/7e73eebe3e909303c4c5",
   "feed_published_at": "2026-10-26",
-  "classification_input_hash": "ad160236322eba703a3b5a18ef4d5ddce05823c100437fd70e2ffc8a6e56f3aa"
+  "classification_input_hash": "ad160236322eba703a3b5a18ef4d5ddce05823c100437fd70e2ffc8a6e56f3aa",
+  "needs_recheck": true
 }

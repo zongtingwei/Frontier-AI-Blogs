@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:46.195Z",
+  "sitemap_lastmod": "2026-11-13T22:12:27.263Z",
   "title": "Helping older adults use AI in everyday life",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "last_attempt_at": "2026-11-14T03:26:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
   "last_checked_at": "2026-11-13T05:10:44+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:44+00:00",
   "content_updated_at": "2026-11-13T05:10:44+00:00",
   "path": "articles/openai/2026/b0366f9850a9d166d4a5",
   "feed_published_at": "2026-09-16",
-  "classification_input_hash": "669423bc6d5ab77e7583e286e95b98153b5c4df7e83dae2f718e0fbba7749c4e"
+  "classification_input_hash": "669423bc6d5ab77e7583e286e95b98153b5c4df7e83dae2f718e0fbba7749c4e",
+  "needs_recheck": true
 }

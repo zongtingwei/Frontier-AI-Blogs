@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:34.774Z",
+  "sitemap_lastmod": "2026-11-13T19:47:11.944Z",
   "title": "Funding grants for new research into AI and mental health",
   "published_at": "2025-12-01",
-  "last_attempt_at": "2026-11-13T05:11:51+00:00",
+  "last_attempt_at": "2026-11-14T03:26:58+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-mental-health-research-grants",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-mental-health-research-grants",
   "last_checked_at": "2026-11-13T05:11:53+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ai-mental-health-research-grants",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:53+00:00",
   "content_updated_at": "2026-11-13T05:11:53+00:00",
   "path": "articles/openai/2025/cd2c685fc846718ed0d5",
   "feed_published_at": "2025-12-01",
-  "classification_input_hash": "1b420d8a45b23105d4aba9e2e85b8bd6ccf80be055a1c907a58e29817d23e345"
+  "classification_input_hash": "1b420d8a45b23105d4aba9e2e85b8bd6ccf80be055a1c907a58e29817d23e345",
+  "needs_recheck": true
 }

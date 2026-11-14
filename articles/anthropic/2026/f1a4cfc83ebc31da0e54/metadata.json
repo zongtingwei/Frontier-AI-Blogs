@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
-  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.637Z",
+  "last_attempt_at": "2026-11-14T03:27:14+00:00",
   "title": "What 81,000 people told us about the economics of AI",
   "published_at": "2026-04-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/81k-economics",
   "description": "Anthropic's recent survey of 81,000 Claude users provides a way to connect people’s economic concerns with what we’ve quantified in Claude traffic.",
   "author": {
@@ -22,28 +22,46 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://cdn.sanity.io/files/4zrzovbb/website/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
-    "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf"
+    "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+    "https://assets.claude.com/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+    "https://assets.claude.com/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf"
   ],
   "language": "en",
-  "content_hash": "a0a8b44e445ff0709d4736912bcb3106b0c45ac2c43802e2fb6ce0c4d1097156",
+  "content_hash": "efb2cb7d3d09c0706a205df6e996d6825d58ae84fd550a9f1617dd1948c5f9b4",
   "word_count": 2169,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "“It used to take months to make the website I \\[made\\] in 4-5 days”"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/81k-economics",
-  "last_checked_at": "2026-11-13T05:13:22+00:00",
+  "last_checked_at": "2026-11-14T03:27:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:22+00:00",
-  "content_updated_at": "2026-11-13T05:13:22+00:00",
+  "content_updated_at": "2026-11-14T03:27:15+00:00",
   "path": "articles/anthropic/2026/f1a4cfc83ebc31da0e54",
-  "classification_input_hash": "b112c34aa8d4f953de28d356b460e0a0647505a714d43ab36f1a26779e37f55d"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+      "label": "Read the PDF"
+    },
+    {
+      "url": "https://assets.claude.com/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+      "label": "the Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf",
+      "label": "tentative signs"
+    },
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "Economic Index finding"
+    },
+    {
+      "url": "https://assets.claude.com/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+      "label": "linked PDF"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:53:03.632Z",
+  "sitemap_lastmod": "2026-11-13T19:47:17.345Z",
   "title": "Offering Zero Data Retention for frontier models",
   "published_at": "2026-08-19",
-  "last_attempt_at": "2026-11-13T05:12:34+00:00",
+  "last_attempt_at": "2026-11-14T03:27:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
   "last_checked_at": "2026-11-13T05:12:37+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/offering-zero-data-retention-for-frontier-models",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:37+00:00",
   "content_updated_at": "2026-11-13T05:12:37+00:00",
   "path": "articles/openai/2026/df8f12302a5b421ac186",
   "feed_published_at": "2026-08-19",
-  "classification_input_hash": "df0d8aa0014c970debc5e83b61ffbb59059b0419edd0768985d0a938de3c9ade"
+  "classification_input_hash": "df0d8aa0014c970debc5e83b61ffbb59059b0419edd0768985d0a938de3c9ade",
+  "needs_recheck": true
 }

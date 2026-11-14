@@ -10,12 +10,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:18.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.600Z",
   "title": "The AI expectations gap",
-  "last_attempt_at": "2026-11-13T05:13:31+00:00",
+  "last_attempt_at": "2026-11-14T03:27:16+00:00",
   "published_at": "2026-10-16",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/ai-expectations-gap",
   "description": "How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions. ",
   "author": {
@@ -26,25 +26,40 @@
   "resources": [
     "https://assets.claude.com/1bc1a3067f9c9883d6d556b38f26fd4f1e1b640f.pdf",
     "https://assets.claude.com/a28f24814c56e2834a3eae7b13946f19d3e97ec4.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf"
+    "https://assets.claude.com/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf"
   ],
   "language": "en",
-  "content_hash": "2c97a0663a123c562b7284c51f97ded6cab78a9fe5de5dd15d49a61fcf18c0dc",
+  "content_hash": "b802c53b0878e7ee2eaeb7226408e2aea83632755d0a5d85bdaeb6171967fec6",
   "word_count": 3709,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "26% say a task takes a quarter of the time or less with AI, compared to 59% of Anthropic staff"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/ai-expectations-gap",
-  "last_checked_at": "2026-11-13T05:13:33+00:00",
+  "last_checked_at": "2026-11-14T03:27:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
-  "content_updated_at": "2026-11-13T05:13:33+00:00",
+  "content_updated_at": "2026-11-14T03:27:17+00:00",
   "path": "articles/anthropic/2026/f67896274fc0d873e39d",
-  "classification_input_hash": "652c9c41680682e3c7cda0d28bb00683034e4e7825af44d4753e645e73a06333"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/a28f24814c56e2834a3eae7b13946f19d3e97ec4.pdf",
+      "label": "Read in PDF"
+    },
+    {
+      "url": "https://assets.claude.com/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
+      "label": "Economic Scenarios for Transformative AI"
+    },
+    {
+      "url": "https://assets.claude.com/1bc1a3067f9c9883d6d556b38f26fd4f1e1b640f.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://assets.claude.com/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
+      "label": "Economic Scenarios for Transformative AI"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

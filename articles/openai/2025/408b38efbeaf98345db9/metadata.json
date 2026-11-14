@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:31.678Z",
+  "sitemap_lastmod": "2026-11-13T19:47:27.050Z",
   "title": "Addendum to GPT‑5 System Card: Sensitive conversations",
   "published_at": "2025-10-27",
-  "last_attempt_at": "2026-11-13T05:06:21+00:00",
+  "last_attempt_at": "2026-11-14T03:25:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-system-card-sensitive-conversations",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card-sensitive-conversations",
   "last_checked_at": "2026-11-13T05:06:24+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-5-system-card-sensitive-conversations",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:24+00:00",
   "content_updated_at": "2026-11-13T05:06:24+00:00",
   "path": "articles/openai/2025/408b38efbeaf98345db9",
   "feed_published_at": "2025-10-27",
-  "classification_input_hash": "2bfd70354111264d53861ad8bd06c8e6fe1ab600730ad994cba0f465b817f7be"
+  "classification_input_hash": "2bfd70354111264d53861ad8bd06c8e6fe1ab600730ad994cba0f465b817f7be",
+  "needs_recheck": true
 }

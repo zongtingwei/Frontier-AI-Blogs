@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:38.924Z",
+  "sitemap_lastmod": "2026-11-13T20:20:30.181Z",
   "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
   "published_at": "2025-11-20",
-  "last_attempt_at": "2026-11-13T05:08:35+00:00",
+  "last_attempt_at": "2026-11-14T03:26:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-and-foxconn-collaborate",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-and-foxconn-collaborate",
   "last_checked_at": "2026-11-13T05:08:36+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/openai-and-foxconn-collaborate",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:36+00:00",
   "content_updated_at": "2026-11-13T05:08:36+00:00",
   "path": "articles/openai/2025/77d49aac921aab5dc3c1",
   "feed_published_at": "2025-11-20",
-  "classification_input_hash": "77b06f04cd08183b5dc6888b3a271a53602e879ff43b8898ad24b55f0a7a42ac"
+  "classification_input_hash": "77b06f04cd08183b5dc6888b3a271a53602e879ff43b8898ad24b55f0a7a42ac",
+  "needs_recheck": true
 }

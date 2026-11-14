@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:28.927Z",
+  "sitemap_lastmod": "2026-11-13T22:13:03.798Z",
   "title": "Introducing GPT‑5.4",
   "published_at": "2026-03-05",
-  "last_attempt_at": "2026-11-13T05:13:14+00:00",
+  "last_attempt_at": "2026-11-14T03:27:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-5-4",
@@ -41,12 +41,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-4",
   "last_checked_at": "2026-11-13T05:13:18+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-gpt-5-4",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:18+00:00",
   "content_updated_at": "2026-11-13T05:13:18+00:00",
   "path": "articles/openai/2026/eea6230f612ad1136377",
   "feed_published_at": "2026-03-05",
-  "classification_input_hash": "cd56d7aed04fb804d20d3ab26506b8c0872201094bbaa212ffc998892ea032ac"
+  "classification_input_hash": "cd56d7aed04fb804d20d3ab26506b8c0872201094bbaa212ffc998892ea032ac",
+  "needs_recheck": true
 }

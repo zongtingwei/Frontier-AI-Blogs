@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T00:01:04.000Z",
-  "last_attempt_at": "2026-11-13T05:07:57+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.418Z",
+  "last_attempt_at": "2026-11-14T03:26:09+00:00",
   "title": "An update on our election safeguards",
   "published_at": "2026-04-24",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/election-safeguards-update",
   "description": "How Claude handles election-related requests ahead of the 2026 US midterms, with new results on political impartiality and access to voting information.",
   "author": {
@@ -22,25 +22,36 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf"
+    "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf"
   ],
   "language": "en",
-  "content_hash": "711dfb167e9d28f6969f65536da6e27ef313e82ca1f7e82c204cc6359d3462ce",
+  "content_hash": "c06410edd460a27c3c94d3a5198ec82bc26f7f125d8487ff2477f757d892501a",
   "word_count": 1188,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we run evaluations to measure how consistently, thoughtfully, and impartially Claude engages with prompts"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/election-safeguards-update",
-  "last_checked_at": "2026-11-13T05:07:58+00:00",
+  "last_checked_at": "2026-11-14T03:26:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:58+00:00",
-  "content_updated_at": "2026-11-13T05:07:58+00:00",
+  "content_updated_at": "2026-11-14T03:26:09+00:00",
   "path": "articles/anthropic/2026/6719220a430a909cbc54",
-  "classification_input_hash": "6a5969961c5a9621cd106f1da69224d51c6482f832e92c5d7557c5969bd914f0"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+      "label": "Opus 4.7 and Sonnet 4.6"
+    },
+    {
+      "url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+      "label": "Sonnet 4.6 and Opus 4.7"
+    },
+    {
+      "url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+      "label": "Mythos Preview and Opus 4.7"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

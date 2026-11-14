@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-13T00:29:22.105Z",
+  "sitemap_lastmod": "2026-11-13T22:40:29.076Z",
   "title": "Holiday Extras is rethinking what it can build with Codex",
   "published_at": "2026-11-12",
   "feed_published_at": "2026-11-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:19+00:00",
+  "last_attempt_at": "2026-11-14T03:27:22+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/holidays-extras-codex",
   "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
@@ -37,11 +37,12 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/holidays-extras-codex",
   "last_checked_at": "2026-11-13T05:15:22+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/holidays-extras-codex",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:22+00:00",
   "content_updated_at": "2026-11-13T05:15:22+00:00",
   "path": "articles/openai/2026/4922ca6fb0dd92994c34",
-  "classification_input_hash": "1bc310a4fc32bc4e0b017499203db5f3c8d3a3c9b8aad00d7926dc5488e19afe"
+  "classification_input_hash": "1bc310a4fc32bc4e0b017499203db5f3c8d3a3c9b8aad00d7926dc5488e19afe",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T04:57:19.000Z",
-  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "sitemap_lastmod": "2026-11-13T12:49:52.549Z",
+  "last_attempt_at": "2026-11-14T03:26:42+00:00",
   "title": "Introducing Claude for Teachers",
   "published_at": "2026-07-14",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/claude-for-teachers",
   "description": "Verified US K-12 educators get free access to premium Claude capabilities, a teaching skills library, and standards-aligned curricula for all 50 states.",
   "author": {
@@ -25,22 +25,25 @@
     "https://github.com/anthropics/k12-teacher-skills"
   ],
   "language": "en",
-  "content_hash": "d32e525c36b2b278d4ddd3e7b2eb126ca61f4d09e0e6c265b65b7151b39fa6dc",
-  "word_count": 1263,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Hand Claude a folder of your instructional materials—as well as your de-identified diagnostics, exit tickets, and notes—and it builds a clear picture of how your classroom is performing"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "337a41ad77f13779a4b3a10bac9c0422028124b2f45fde00b905480661316b4d",
+  "word_count": 1274,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-for-teachers",
-  "last_checked_at": "2026-11-13T05:10:37+00:00",
+  "last_checked_at": "2026-11-14T03:26:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:37+00:00",
-  "content_updated_at": "2026-11-13T05:10:37+00:00",
+  "content_updated_at": "2026-11-14T03:26:42+00:00",
   "path": "articles/anthropic/2026/ad504bbdb221cc4452d2",
-  "classification_input_hash": "7ca367db0e3f8a4d8c36e367a0b7dd3137f776f679b59a39a95e5b3ae5b6b3eb"
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/k12-teacher-skills",
+      "label": "open-source repository"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

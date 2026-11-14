@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:34.826Z",
+  "sitemap_lastmod": "2026-11-13T22:12:17.727Z",
   "title": "Priorities and principles for effective third party assessments",
   "published_at": "2026-09-22",
-  "last_attempt_at": "2026-11-13T05:07:41+00:00",
+  "last_attempt_at": "2026-11-14T03:26:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/priorities-principles-third-party-assessments",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/priorities-principles-third-party-assessments",
   "last_checked_at": "2026-11-13T05:07:43+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/priorities-principles-third-party-assessments",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:43+00:00",
   "content_updated_at": "2026-11-13T05:07:43+00:00",
   "path": "articles/openai/2026/60efaf744a4d6c2c20e9",
   "feed_published_at": "2026-09-22",
-  "classification_input_hash": "39b5fbd0e5552f97d3dd229ef404f1cbfa89c4a8471d82b5c1e28b9430363cb7"
+  "classification_input_hash": "39b5fbd0e5552f97d3dd229ef404f1cbfa89c4a8471d82b5c1e28b9430363cb7",
+  "needs_recheck": true
 }

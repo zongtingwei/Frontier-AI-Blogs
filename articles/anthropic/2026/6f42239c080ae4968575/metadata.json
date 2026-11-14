@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "How Curative is building a national provider network with agents on Claude",
-  "last_attempt_at": "2026-11-13T05:08:17+00:00",
+  "last_attempt_at": "2026-11-14T03:26:12+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -40,12 +40,15 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_checked_at": "2026-11-14T03:26:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:18+00:00",
   "content_updated_at": "2026-11-13T05:08:18+00:00",
   "path": "articles/anthropic/2026/6f42239c080ae4968575",
-  "classification_input_hash": "1e2f48008c580a65a8091c21495a006693e84f838e9fe075852872ffe2b303f1"
+  "classification_input_hash": "1e2f48008c580a65a8091c21495a006693e84f838e9fe075852872ffe2b303f1",
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

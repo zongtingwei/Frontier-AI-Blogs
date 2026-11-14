@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:37.936Z",
+  "sitemap_lastmod": "2026-11-13T22:12:21.906Z",
   "title": "GPT-6 Astra: A new generation of intelligence",
   "published_at": "2026-09-03",
-  "last_attempt_at": "2026-11-13T05:03:45+00:00",
+  "last_attempt_at": "2026-11-14T03:25:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-6-astra",
@@ -43,12 +43,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-astra",
   "last_checked_at": "2026-11-13T05:03:48+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-6-astra",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:48+00:00",
   "content_updated_at": "2026-11-13T05:03:48+00:00",
   "path": "articles/openai/2026/039a4975e102cb538c36",
   "feed_published_at": "2026-09-03",
-  "classification_input_hash": "e2e056ff33995027bdd2156bbe0b5e964187ee0e95d7f1b469599c2f91578765"
+  "classification_input_hash": "e2e056ff33995027bdd2156bbe0b5e964187ee0e95d7f1b469599c2f91578765",
+  "needs_recheck": true
 }

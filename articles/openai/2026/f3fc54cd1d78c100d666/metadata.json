@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:30.538Z",
+  "sitemap_lastmod": "2026-11-13T22:40:18.435Z",
   "title": "Work at the Frontier: AI’s effect on freelance work",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-11-13T05:13:25+00:00",
+  "last_attempt_at": "2026-11-14T03:27:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-effect-on-freelance-work",
@@ -36,12 +36,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-effect-on-freelance-work",
   "last_checked_at": "2026-11-13T05:13:28+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ai-effect-on-freelance-work",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:28+00:00",
   "content_updated_at": "2026-11-13T05:13:28+00:00",
   "path": "articles/openai/2026/f3fc54cd1d78c100d666",
   "feed_published_at": "2026-11-10",
-  "classification_input_hash": "b2fe057c0f0b0e4de38868a0bf569b574aa709505e646260004940dc6ca13a87"
+  "classification_input_hash": "b2fe057c0f0b0e4de38868a0bf569b574aa709505e646260004940dc6ca13a87",
+  "needs_recheck": true
 }

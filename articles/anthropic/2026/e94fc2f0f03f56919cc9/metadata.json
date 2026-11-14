@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T04:10:16.000Z",
-  "last_attempt_at": "2026-11-13T05:12:59+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.621Z",
+  "last_attempt_at": "2026-11-14T03:27:10+00:00",
   "title": "Formalizing Fermat's Last Theorem ",
   "published_at": "2026-09-04",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "author": {
@@ -22,32 +22,76 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://assets.claude.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+    "https://doi.org/10.48550/arXiv.2608.28433",
     "https://github.com/ImperialCollegeLondon/FLT",
     "https://github.com/anthropics/fermats-last-theorem",
     "https://github.com/flyspeck/flyspeck",
     "https://github.com/leanprover-community/flt-regular",
     "https://github.com/leanprover/comparator",
     "https://imperialcollegelondon.github.io/FLT/blueprint.pdf",
-    "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
     "https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf"
   ],
   "language": "en",
-  "content_hash": "930a79cdfeb4f202d41afca0605931a359ccd9030be7fec813dfbd1323bd2120",
+  "content_hash": "acd17776502cea47625b6e3db7b1ab3b253a6e9ffed11f483cd11add1042ae43",
   "word_count": 1773,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude produced the first end-to-end, computer-checked proof of FLT. Along the way, it wrote 13 million lines of Lean"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
-  "last_checked_at": "2026-11-13T05:13:01+00:00",
+  "last_checked_at": "2026-11-14T03:27:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:01+00:00",
-  "content_updated_at": "2026-11-13T05:13:01+00:00",
+  "content_updated_at": "2026-11-14T03:27:11+00:00",
   "path": "articles/anthropic/2026/e94fc2f0f03f56919cc9",
-  "classification_input_hash": "dc3aea208e697d2ab24791547ff3e667b77bc0303678c06dcd727ec59520332f"
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/fermats-last-theorem",
+      "label": "resulting proof"
+    },
+    {
+      "url": "https://imperialcollegelondon.github.io/FLT/blueprint.pdf",
+      "label": "blueprint"
+    },
+    {
+      "url": "https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf",
+      "label": "a simplified version of Wiles’s proof from Darmon, Diamond, and Taylor"
+    },
+    {
+      "url": "https://assets.claude.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/leanprover/comparator",
+      "label": "comparator"
+    },
+    {
+      "url": "https://github.com/anthropics/fermats-last-theorem",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://doi.org/10.48550/arXiv.2608.28433",
+      "label": "https://doi.org/10.48550/arXiv.2608.28433"
+    },
+    {
+      "url": "https://github.com/flyspeck/flyspeck",
+      "label": "Flyspeck"
+    },
+    {
+      "url": "https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf",
+      "label": "the exposition by Henri Darmon, Fred Diamond, and Richard Taylor."
+    },
+    {
+      "url": "https://github.com/ImperialCollegeLondon/FLT",
+      "label": "Imperial College London FLT project"
+    },
+    {
+      "url": "https://github.com/leanprover-community/flt-regular",
+      "label": "flt-regular project"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

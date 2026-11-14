@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-11T00:15:44.977Z",
+  "sitemap_lastmod": "2026-11-13T19:46:53.210Z",
   "title": "Operation “A2Z”: Multilingual influence activity",
   "published_at": "2024-10-01",
-  "last_attempt_at": "2026-11-13T05:10:07+00:00",
+  "last_attempt_at": "2026-11-14T03:26:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
   "last_checked_at": "2026-11-13T05:10:09+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:09+00:00",
   "content_updated_at": "2026-11-13T05:10:09+00:00",
   "path": "articles/openai/2024/9fe200ec9daf7a50af69",
   "feed_published_at": "2024-10-01",
-  "classification_input_hash": "db3050766cfc1cd5076fb76e015bcf71559d2def0f53ea9174a9309993d82df6"
+  "classification_input_hash": "db3050766cfc1cd5076fb76e015bcf71559d2def0f53ea9174a9309993d82df6",
+  "needs_recheck": true
 }

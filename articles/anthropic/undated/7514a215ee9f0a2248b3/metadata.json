@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
-  "final_url": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+  "final_url": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
   "aliases": [
+    "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
     "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:52:51+00:00",
-  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "last_checked_at": "2026-11-14T03:27:49+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/system-cards"

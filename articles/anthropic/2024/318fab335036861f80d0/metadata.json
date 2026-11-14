@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T16:21:31.000Z",
-  "last_attempt_at": "2026-11-13T05:05:42+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.436Z",
+  "last_attempt_at": "2026-11-14T03:25:46+00:00",
   "title": "Claude is now available in Brazil",
   "published_at": "2024-08-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/claude-brazil",
   "description": "Claude, Anthropic’s trusted AI assistant, is now available in Brazil. Starting today, consumers and businesses in Brazil will be able to access Claude.",
   "author": {
@@ -22,21 +22,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/ea3d47f547131c9fbed59bfe68ed8b1cbe747179.pdf"
+    "https://assets.claude.com/ea3d47f547131c9fbed59bfe68ed8b1cbe747179.pdf"
   ],
   "language": "en",
-  "content_hash": "7b026f49605093b3a3f553589238d782465340145aacc9a1dceccc90da348b7f",
+  "content_hash": "c69c9c07c6fb65a1dd5bd4fa11f91014e257eb0418c407759ea68befa3d5272f",
   "word_count": 230,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-brazil",
-  "last_checked_at": "2026-11-13T05:05:43+00:00",
+  "last_checked_at": "2026-11-14T03:25:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:43+00:00",
-  "content_updated_at": "2026-11-13T05:05:43+00:00",
+  "content_updated_at": "2026-11-14T03:25:47+00:00",
   "path": "articles/anthropic/2024/318fab335036861f80d0",
-  "classification_input_hash": "fca1e0c5da8994f79afe8935db9ffe597a14574e3647b453e6b54f032b225719"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/ea3d47f547131c9fbed59bfe68ed8b1cbe747179.pdf",
+      "label": "Portuguese"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

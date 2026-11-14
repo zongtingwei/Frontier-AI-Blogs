@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:51.726Z",
+  "sitemap_lastmod": "2026-11-13T20:19:36.250Z",
   "title": "OpenAI partners with Cerebras",
   "published_at": "2026-01-14",
-  "last_attempt_at": "2026-11-13T05:12:18+00:00",
+  "last_attempt_at": "2026-11-14T03:27:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cerebras-partnership",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cerebras-partnership",
   "last_checked_at": "2026-11-13T05:12:21+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/cerebras-partnership",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:21+00:00",
   "content_updated_at": "2026-11-13T05:12:21+00:00",
   "path": "articles/openai/2026/dab2a335b9a73af05c46",
   "feed_published_at": "2026-01-14",
-  "classification_input_hash": "cd147b6abfc4b50e86e9e158ccb5a4c43420a8197f9beb87f9423996db9a71db"
+  "classification_input_hash": "cd147b6abfc4b50e86e9e158ccb5a4c43420a8197f9beb87f9423996db9a71db",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-09T01:52:38.000Z",
-  "last_attempt_at": "2026-11-13T05:09:27+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.638Z",
+  "last_attempt_at": "2026-11-14T03:26:27+00:00",
   "title": "The persona selection model",
   "published_at": "2026-02-23",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-09",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/persona-selection-model",
   "description": "A theory of why AI models act like humans.",
   "author": {
@@ -22,27 +22,55 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2026/psm",
     "https://arxiv.org/abs/2412.16339",
     "https://arxiv.org/abs/2507.06261",
-    "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
+    "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
   ],
   "language": "en",
-  "content_hash": "e27f530ad4f866c5f0d24db512702f4adea133a5643970d1bd8a3647cbc4096d",
+  "content_hash": "4a0b891ead8ca01910bfafe493d37718c67d2c73e72c29cb9537f01d23d639c2",
   "word_count": 1206,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we articulate a theory—drawing on ideas discussed by many others—that might help explain why modern AI training tends to create human-like AIs. We call it the *persona selection model*."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/persona-selection-model",
-  "last_checked_at": "2026-11-13T05:09:28+00:00",
+  "last_checked_at": "2026-11-14T03:26:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:28+00:00",
-  "content_updated_at": "2026-11-13T05:09:28+00:00",
+  "content_updated_at": "2026-11-14T03:26:28+00:00",
   "path": "articles/anthropic/2026/8defd9b5fb7ed8554885",
-  "classification_input_hash": "889cda47a1a8efcbaf80ece9786c6fe2ce048c02a917bc0239bd7af000b428ea"
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2026/psm",
+      "label": "Read the full post"
+    },
+    {
+      "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "label": "express joy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.06261",
+      "label": "get stuck"
+    },
+    {
+      "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "label": "badgered"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/psm",
+      "label": "new post"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.16339",
+      "label": "similar work"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/psm",
+      "label": "full post"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

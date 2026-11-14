@@ -2,42 +2,39 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 686 篇中文摘要。
+共 669 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 270 |
-| [2025](#2025) | 97 |
-| [2024](#2024) | 14 |
+| [2026](#2026) | 255 |
+| [2025](#2025) | 96 |
+| [2024](#2024) | 13 |
 | [2023](#2023) | 10 |
 | [未标注日期](#未标注日期) | 295 |
 
 ## 2026
 
 <details>
-<summary>查看 270 篇博客</summary>
+<summary>查看 255 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 18 篇</summary>
+<summary><strong>2026-11</strong> · 15 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;13 | [初创企业 Claude Tag 使用指南](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.md) | [↗](https://claude.com/resources/articles/claude-tag-guide-for-startups) |
 | 2026&#8209;11&#8209;12 | [J.Crew 借助 Claude 推出品牌穿搭顾问](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.md) | [↗](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) |
 | 2026&#8209;11&#8209;12 | [在自身安全边界内部署 Claude Managed Agents](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.md) | [↗](https://claude.com/resources/articles/self-hosted-claude-managed-agents) |
 | 2026&#8209;11&#8209;12 | [推出 Claude for Manufacturing 制造业插件](../../../articles/anthropic/2026/bc121fc85136463b8bfd/README.md) | [↗](https://claude.com/resources/articles/claude-for-manufacturing) |
 | 2026&#8209;11&#8209;12 | [推出 Claude Meetings](../../../articles/anthropic/2026/779abe288b1c01daf6b7/README.md) | [↗](https://claude.com/resources/articles/claude-meetings) |
 | 2026&#8209;11&#8209;12 | [将 Claude Opus 5.5 作为日常知识工作的主力模型](../../../articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.md) | [↗](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work) |
-| 2026&#8209;11&#8209;12 | [初创企业 Claude Tag 使用指南](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.md) | [↗](https://claude.com/resources/articles/claude-tag-guide-for-startups) |
 | 2026&#8209;11&#8209;10 | [Curative 如何利用 Claude 智能体建设全国医疗服务机构网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
 | 2026&#8209;11&#8209;10 | [Claude 扩展协作方式：表格、白板与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
 | 2026&#8209;11&#8209;10 | [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) |
-| 2026&#8209;11&#8209;10 | [Claude 将白板、表格和数据分析接入协作流程](../../../articles/anthropic/2026/001cd33c965241bc7333/README.md) | [↗](https://claude.com/resources/articles/sheets-whiteboards-data) |
 | 2026&#8209;11&#8209;09 | [摩根大通将 Claude Code 推广至公司内更多员工](../../../articles/anthropic/2026/efcd29611b5022c67331/README.md) | [↗](https://claude.com/resources/articles/jpmorganchase-expands-claude-code) |
-| 2026&#8209;11&#8209;09 | [开发时该选哪款 Claude：Fable、Opus、Sonnet 还是 Haiku？](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) |
 | 2026&#8209;11&#8209;09 | [在真实电子设计任务中测试 Claude](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) |
-| 2026&#8209;11&#8209;05 | [用于科学发现的 AI：研究人员如何使用 Claude](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) |
 | 2026&#8209;11&#8209;05 | [为安全团队增强 Claude Enterprise 的可见性与控制能力](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.md) | [↗](https://claude.com/resources/articles/claude-enterprise-security-updates) |
 | 2026&#8209;11&#8209;05 | [Claude 推出个人财务功能](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.md) | [↗](https://claude.com/resources/articles/introducing-personal-finance-in-claude) |
 | 2026&#8209;11&#8209;04 | [Claude Marketplace新增安全、生产力与创意工具及智能体](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md) | [↗](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) |
@@ -46,7 +43,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 35）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 33）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -54,7 +51,6 @@
 | 2026&#8209;10&#8209;28 | [IDC 将 Quanta 接入 Claude，并在全公司采用 Claude](../../../articles/anthropic/2026/84b4c4707efe8f21fc46/README.md) | [↗](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company) |
 | 2026&#8209;10&#8209;28 | [Claude Enterprise 推出智能报告、应用内调查与团队共享预算](../../../articles/anthropic/2026/7270457062ab576b0613/README.md) | [↗](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets) |
 | 2026&#8209;10&#8209;28 | [推出面向法律工作的 Artifacts 交互工具](../../../articles/anthropic/2026/047d81f60ca5ab879683/README.md) | [↗](https://claude.com/resources/articles/introducing-artifacts-for-legal-work) |
-| 2026&#8209;10&#8209;27 | [AI 智能体如何影响专家的判断与取舍](../../../articles/anthropic/2026/723372c8dc681795e858/README.md) | [↗](https://www.anthropic.com/research/agents-judgment-calls) |
 | 2026&#8209;10&#8209;27 | [面向财务顾问的 Claude](../../../articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.md) | [↗](https://claude.com/resources/articles/claude-for-financial-advisors) |
 | 2026&#8209;10&#8209;27 | [扩大与 GSA 的合作，将 Claude 推广至各级政府](../../../articles/anthropic/2026/550f4d88633d42452645/README.md) | [↗](https://www.anthropic.com/news/expanding-partnership-gsa) |
 | 2026&#8209;10&#8209;27 | [管理 Google Cloud 上 Claude Code 的成本并衡量投资回报](../../../articles/anthropic/2026/3043e32bee1c77986969/README.md) | [↗](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) |
@@ -64,7 +60,6 @@
 | 2026&#8209;10&#8209;21 | [介绍 Claude Duet：主动处理工作的智能体应用](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.md) | [↗](https://claude.com/resources/articles/claude-duet) |
 | 2026&#8209;10&#8209;21 | [Claude Security 新增持续扫描与修复跟踪](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.md) | [↗](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) |
 | 2026&#8209;10&#8209;21 | [HCLTech 以 Global Premier 合作伙伴身份加入 Claude 合作伙伴网络](../../../articles/anthropic/2026/4e2150af12a97398f6e5/README.md) | [↗](https://claude.com/resources/articles/hcltech-joins-claude-partner-network) |
-| 2026&#8209;10&#8209;16 | [公众与 AI 从业者的预期差距](../../../articles/anthropic/2026/f67896274fc0d873e39d/README.md) | [↗](https://www.anthropic.com/research/ai-expectations-gap) |
 | 2026&#8209;10&#8209;16 | [Anthropic 日本业务拓展代表如何用 Claude Managed Agents 安排日常工作](../../../articles/anthropic/2026/e91e7ecea9af19108128/README.md) | [↗](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day) |
 | 2026&#8209;10&#8209;16 | [Anthropic 的工作与就业结构正在如何变化](../../../articles/anthropic/2026/ac92bb3d5c094aced476/README.md) | [↗](https://www.anthropic.com/research/employment-at-anthropic) |
 | 2026&#8209;10&#8209;16 | [在AI前沿工作如何塑造对未来的预期](../../../articles/anthropic/2026/674c86d905c0f32e3408/README.md) | [↗](https://www.anthropic.com/research/expectations-for-the-future) |
@@ -75,16 +70,16 @@
 | 2026&#8209;10&#8209;13 | [Uber 首席信息安全官谈如何为 AI 建立内部威胁管理机制](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
 | 2026&#8209;10&#8209;08 | [Block 如何用 Claude Fable 编排数千个拉取请求](../../../articles/anthropic/2026/eab494be28572104b531/README.md) | [↗](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests) |
 | 2026&#8209;10&#8209;08 | [补齐天空缺失的地图](../../../articles/anthropic/2026/4d1871c0e2f96e266ba7/README.md) | [↗](https://www.anthropic.com/research/the-missing-map-of-the-sky) |
+| 2026&#8209;10&#8209;08 | [构建有效的智能体自动化流程](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) |
+| 2026&#8209;10&#8209;08 | [用 Claude 构建实时仪表盘与动画讲解](../../../articles/anthropic/2026/2eea8542a0bf0fd1619f/README.md) | [↗](https://claude.com/resources/articles/dashboards-and-motion) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（26–35 / 35）</strong> · 10 篇</summary>
+<summary><strong>2026-10（26–33 / 33）</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;08 | [构建有效的智能体自动化流程](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) |
-| 2026&#8209;10&#8209;08 | [用 Claude 构建实时仪表盘与动画讲解](../../../articles/anthropic/2026/2eea8542a0bf0fd1619f/README.md) | [↗](https://claude.com/resources/articles/dashboards-and-motion) |
 | 2026&#8209;10&#8209;06 | [Claude 接入 Google Docs、Sheets 和 Slides](../../../articles/anthropic/2026/c115ce57a51e58c9dac6/README.md) | [↗](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides) |
 | 2026&#8209;10&#8209;06 | [扩展网络安全验证计划](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.md) | [↗](https://www.anthropic.com/news/cyber-verification-program) |
 | 2026&#8209;10&#8209;06 | [云端 Claude Code：云会话实用指南](../../../articles/anthropic/2026/0ed96e1536caec1ae1c1/README.md) | [↗](https://claude.dev/blog/claude-code-in-the-cloud) |
@@ -130,13 +125,12 @@
 </details>
 
 <details>
-<summary><strong>2026-08（1–25 / 26）</strong> · 25 篇</summary>
+<summary><strong>2026-08</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;28 | [Anthropic 员工如何使用 Claude Tag](../../../articles/anthropic/2026/8c5bb36ccf4193d432ae/README.md) | [↗](https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag) |
 | 2026&#8209;08&#8209;28 | [Claude for Teachers 当时向美国 K–12 学校与学区开放](../../../articles/anthropic/2026/20c393d7ea3b1c775993/README.md) | [↗](https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts) |
-| 2026&#8209;08&#8209;26 | [支持独立研究者分析人们如何使用 Claude](../../../articles/anthropic/2026/f4efc55098543f59e5e3/README.md) | [↗](https://www.anthropic.com/research/enabling-independent-research) |
 | 2026&#8209;08&#8209;26 | [Claude in Chrome 正式开放使用](../../../articles/anthropic/2026/78fb2d687aacc1781776/README.md) | [↗](https://claude.com/resources/articles/claude-in-chrome-generally-available) |
 | 2026&#8209;08&#8209;26 | [Warp 如何基于 Claude 构建自我改进的智能体](../../../articles/anthropic/2026/65e29c30cd4014db34e0/README.md) | [↗](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude) |
 | 2026&#8209;08&#8209;25 | [贝恩公司成为 Claude 合作伙伴网络的全球卓越级合作伙伴](../../../articles/anthropic/2026/b364b2d41e306462b8ad/README.md) | [↗](https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner) |
@@ -159,20 +153,12 @@
 | 2026&#8209;08&#8209;07 | [在生产环境中运行自动模式](../../../articles/anthropic/2026/1c14759126e516b36ed1/README.md) | [↗](https://claude.com/resources/articles/auto-mode-in-production) |
 | 2026&#8209;08&#8209;06 | [Millennium 与 Anthropic 联合开发 Claude 数字风险分析师](../../../articles/anthropic/2026/e390cf3e230a4ff47c43/README.md) | [↗](https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude) |
 | 2026&#8209;08&#8209;06 | [在自有计算基础设施上运行 Claude Code 会话](../../../articles/anthropic/2026/727a086e87de25259cc9/README.md) | [↗](https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute) |
-
-</details>
-
-<details>
-<summary><strong>2026-08（26–26 / 26）</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;08&#8209;04 | [Claude 成本可视化与控制指南](../../../articles/anthropic/2026/155b71ded92dbfcba552/README.md) | [↗](https://claude.com/resources/articles/a-guide-to-cost-visibility-and-control-in-claude) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（1–25 / 30）</strong> · 25 篇</summary>
+<summary><strong>2026-07（1–25 / 29）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -191,7 +177,6 @@
 | 2026&#8209;07&#8209;16 | [Anthropic 如何使用 Claude Code 执行大规模代码迁移](../../../articles/anthropic/2026/b71fcb6a0f8678ed7ee7/README.md) | [↗](https://claude.com/resources/articles/ai-code-migration) |
 | 2026&#8209;07&#8209;16 | [在 Claude Cowork 中使用 Claude Fable 5 的工作指南](../../../articles/anthropic/2026/009e9ac5f4ba3673be14/README.md) | [↗](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork) |
 | 2026&#8209;07&#8209;15 | [Base44 为何将复杂工程任务交给 Claude Fable 5](../../../articles/anthropic/2026/7177f689644f0047dd84/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work) |
-| 2026&#8209;07&#8209;14 | [推出 Claude for Teachers：面向美国中小学教师的教学支持](../../../articles/anthropic/2026/ad504bbdb221cc4452d2/README.md) | [↗](https://www.anthropic.com/news/claude-for-teachers) |
 | 2026&#8209;07&#8209;14 | [加拿大如何使用 Claude：Anthropic 经济指数的发现](../../../articles/anthropic/2026/0e537c3c4d4b3d5bdc35/README.md) | [↗](https://www.anthropic.com/research/how-canada-uses-claude) |
 | 2026&#8209;07&#8209;14 | [Anthropic 承诺投入一千万加元支持加拿大 AI 研究](../../../articles/anthropic/2026/0221b1d0649ec5f26c7e/README.md) | [↗](https://www.anthropic.com/news/canadian-ai-research) |
 | 2026&#8209;07&#8209;13 | [前沿实践：Hebbia 如何构建注重细节的金融尽调 AI](../../../articles/anthropic/2026/588f05fe7372e30a7964/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail) |
@@ -201,15 +186,15 @@
 | 2026&#8209;07&#8209;08 | [Anthropic 营销运营团队如何用 Claude Cowork 自动生成报告与搭建活动](../../../articles/anthropic/2026/fb1881e6560d4dbf0b47/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds) |
 | 2026&#8209;07&#8209;08 | [走在前沿：汤森路透如何为高风险专业工作构建 AI](../../../articles/anthropic/2026/a7fd5d27ba6df472e95e/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work) |
 | 2026&#8209;07&#8209;07 | [Claude Cowork 将扩展至移动端和网页端](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.md) | [↗](https://claude.com/resources/articles/cowork-web-mobile) |
+| 2026&#8209;07&#8209;07 | [人们如何使用 Claude Cowork](../../../articles/anthropic/2026/67f824835272c7c9cf05/README.md) | [↗](https://claude.com/resources/articles/how-people-are-using-claude-cowork) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（26–30 / 30）</strong> · 5 篇</summary>
+<summary><strong>2026-07（26–29 / 29）</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;07 | [人们如何使用 Claude Cowork](../../../articles/anthropic/2026/67f824835272c7c9cf05/README.md) | [↗](https://claude.com/resources/articles/how-people-are-using-claude-cowork) |
 | 2026&#8209;07&#8209;07 | [如何选择 Claude Code 的模型与 effort 等级](../../../articles/anthropic/2026/54922ab5d21b9a6b43c1/README.md) | [↗](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code) |
 | 2026&#8209;07&#8209;06 | [Claude Fable 5 实践指南：发现需求与实现中的未知](../../../articles/anthropic/2026/a16f6ef18df5f7712119/README.md) | [↗](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns) |
 | 2026&#8209;07&#8209;06 | [艾伯塔省政府使用 Claude 排查与修复政务系统漏洞](../../../articles/anthropic/2026/33ff9177ca69de68580e/README.md) | [↗](https://www.anthropic.com/news/alberta-government-claude-cybersecurity) |
@@ -218,14 +203,13 @@
 </details>
 
 <details>
-<summary><strong>2026-06（1–25 / 31）</strong> · 25 篇</summary>
+<summary><strong>2026-06（1–25 / 29）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [循环工程：智能体工作循环入门](../../../articles/anthropic/2026/d0bdb0a44331be9cadef/README.md) | [↗](https://claude.com/resources/articles/getting-started-with-loops) |
 | 2026&#8209;06&#8209;30 | [Claude Science 发布：面向科学家的 AI 工作台](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) |
 | 2026&#8209;06&#8209;29 | [面向 Amazon Bedrock 和 Google Cloud 的 Claude 应用网关](../../../articles/anthropic/2026/9dd1ff43232ba2181f98/README.md) | [↗](https://claude.com/resources/articles/introducing-the-claude-apps-gateway) |
-| 2026&#8209;06&#8209;26 | [Anthropic 经济指数报告：AI 使用的时间节律](../../../articles/anthropic/2026/41879d61cf677babbbad/README.md) | [↗](https://www.anthropic.com/research/economic-index-june-2026-report) |
 | 2026&#8209;06&#8209;24 | [构建有效的人类与智能体协作团队](../../../articles/anthropic/2026/067976f225ee9e1f32bc/README.md) | [↗](https://claude.com/resources/articles/building-effective-human-agent-teams) |
 | 2026&#8209;06&#8209;23 | [Claude Tag 发布：在 Slack 中开展团队智能体协作](../../../articles/anthropic/2026/64748ac3266300d1d5f0/README.md) | [↗](https://www.anthropic.com/news/introducing-claude-tag) |
 | 2026&#8209;06&#8209;22 | [通过 AWS、Google Cloud 和 Microsoft Foundry 使用完整 Claude Desktop 体验](../../../articles/anthropic/2026/390f7b76e2389eb5a4de/README.md) | [↗](https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry) |
@@ -236,7 +220,6 @@
 | 2026&#8209;06&#8209;17 | [通过工作负载身份联合安全访问 Claude Platform](../../../articles/anthropic/2026/6cb38313411a649d5ba9/README.md) | [↗](https://claude.com/resources/articles/workload-identity-federation) |
 | 2026&#8209;06&#8209;17 | [Anthropic 开设首尔办公室并公布韩国 AI 生态合作](../../../articles/anthropic/2026/47e96fb85bcbcad48e72/README.md) | [↗](https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem) |
 | 2026&#8209;06&#8209;17 | [Claude Opus 4.8 Build Day 黑客松获奖项目介绍](../../../articles/anthropic/2026/11d72999a576c5f40960/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon) |
-| 2026&#8209;06&#8209;16 | [智能体编程中，专业知识的优势持续存在](../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.md) | [↗](https://www.anthropic.com/research/claude-code-expertise) |
 | 2026&#8209;06&#8209;15 | [认识 Built with Opus 4.7 Claude Code 黑客松获奖项目](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) |
 | 2026&#8209;06&#8209;12 | [TCS 与 Anthropic 合作，将 Claude 引入受监管行业](../../../articles/anthropic/2026/7f42ae0d5b44a6eff498/README.md) | [↗](https://www.anthropic.com/news/tcs-anthropic-partnership) |
 | 2026&#8209;06&#8209;11 | [DXC 计划将 Claude 集成到银行、航空等受监管行业的核心系统](../../../articles/anthropic/2026/bf5c018b2741ad1d6647/README.md) | [↗](https://www.anthropic.com/news/dxc-anthropic-alliance) |
@@ -247,16 +230,16 @@
 | 2026&#8209;06&#8209;08 | [为连接器开发者提供可观测性看板](../../../articles/anthropic/2026/8b06cf47c8014bda20cb/README.md) | [↗](https://claude.com/resources/articles/observability-for-developers-building-connectors) |
 | 2026&#8209;06&#8209;05 | [Anthropic 销售人员如何用 Claude Code 重建团队工作流](../../../articles/anthropic/2026/87fe707f7ebc148bf640/README.md) | [↗](https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering) |
 | 2026&#8209;06&#8209;05 | [Claude Cowork 产品指南介绍](../../../articles/anthropic/2026/48bf5fc8ca9ef28a9469/README.md) | [↗](https://claude.com/resources/articles/the-claude-cowork-product-guide) |
+| 2026&#8209;06&#8209;03 | [如何运营 AI 原生工程组织](../../../articles/anthropic/2026/f377704d6f1d2d269f43/README.md) | [↗](https://claude.com/resources/articles/running-an-ai-native-engineering-org) |
+| 2026&#8209;06&#8209;03 | [Claude 合作伙伴网络推出服务分级体系与合作伙伴门户](../../../articles/anthropic/2026/c265f4d09da60a8497d8/README.md) | [↗](https://www.anthropic.com/news/services-track-partner-hub) |
 
 </details>
 
 <details>
-<summary><strong>2026-06（26–31 / 31）</strong> · 6 篇</summary>
+<summary><strong>2026-06（26–29 / 29）</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;06&#8209;03 | [如何运营 AI 原生工程组织](../../../articles/anthropic/2026/f377704d6f1d2d269f43/README.md) | [↗](https://claude.com/resources/articles/running-an-ai-native-engineering-org) |
-| 2026&#8209;06&#8209;03 | [Claude 合作伙伴网络推出服务分级体系与合作伙伴门户](../../../articles/anthropic/2026/c265f4d09da60a8497d8/README.md) | [↗](https://www.anthropic.com/news/services-track-partner-hub) |
 | 2026&#8209;06&#8209;03 | [构建 Claude Code 的经验：Anthropic 如何使用技能](../../../articles/anthropic/2026/7f293ab6c45e83f59c3c/README.md) | [↗](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills) |
 | 2026&#8209;06&#8209;03 | [Anthropic 如何用 Claude 支持自助数据分析](../../../articles/anthropic/2026/719e755aacd17c33dd41/README.md) | [↗](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude) |
 | 2026&#8209;06&#8209;03 | [Claude Cowork 入门实践建议](../../../articles/anthropic/2026/587c8423c749ca63c500/README.md) | [↗](https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork) |
@@ -265,13 +248,12 @@
 </details>
 
 <details>
-<summary><strong>2026-05（1–25 / 28）</strong> · 25 篇</summary>
+<summary><strong>2026-05（1–25 / 26）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;28 | [Claude Opus 4.8 发布：协作可靠性与动态工作流更新](../../../articles/anthropic/2026/5348a7d239028e9b1bf7/README.md) | [↗](https://www.anthropic.com/news/claude-opus-4-8) |
 | 2026&#8209;05&#8209;28 | [Claude Code 推出动态工作流](../../../articles/anthropic/2026/4a73174658fec6c86628/README.md) | [↗](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code) |
-| 2026&#8209;05&#8209;27 | [社会科学中的编程智能体：采用差异与研究产出调查](../../../articles/anthropic/2026/efe2b5110c7bf124752b/README.md) | [↗](https://www.anthropic.com/research/coding-agents-social-sciences) |
 | 2026&#8209;05&#8209;27 | [CodeRabbit 如何用 Claude 构建编码前的智能体规划系统](../../../articles/anthropic/2026/d815c121547046ce922d/README.md) | [↗](https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system) |
 | 2026&#8209;05&#8209;27 | [Anthropic 宣布设立米兰办公室，支持意大利企业、研究与开发者](../../../articles/anthropic/2026/48c97f53119b58865b35/README.md) | [↗](https://www.anthropic.com/news/milan-office-opening) |
 | 2026&#8209;05&#8209;27 | [使用大语言模型保障源代码安全](../../../articles/anthropic/2026/41a7ee23dd72b0a200ec/README.md) | [↗](https://claude.com/resources/articles/using-llms-to-secure-source-code) |
@@ -293,23 +275,22 @@
 | 2026&#8209;05&#8209;11 | [Claude Code 的智能体会话视图](../../../articles/anthropic/2026/f97d8f4e601b342b1568/README.md) | [↗](https://claude.com/resources/articles/agent-view-in-claude-code) |
 | 2026&#8209;05&#8209;11 | [推出 AWS 上的 Claude Platform](../../../articles/anthropic/2026/b4a4c8e7cb1e602d14ff/README.md) | [↗](https://claude.com/resources/articles/claude-platform-on-aws) |
 | 2026&#8209;05&#8209;07 | [跨 Excel、PowerPoint、Word 和 Outlook 与 Claude 协作](../../../articles/anthropic/2026/16d8bcf29f18ae6e739d/README.md) | [↗](https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook) |
-| 2026&#8209;05&#8209;07 | [Anthropic Institute 的四大研究重点](../../../articles/anthropic/2026/0c06755b2d219b8edff4/README.md) | [↗](https://www.anthropic.com/news/anthropic-institute-agenda) |
+| 2026&#8209;05&#8209;05 | [面向金融服务的 Claude 智能体模板与集成](../../../articles/anthropic/2026/8147e5470addb19351bc/README.md) | [↗](https://www.anthropic.com/news/finance-agents) |
+| 2026&#8209;05&#8209;05 | [在金融服务机构中部署 Claude 的指南介绍](../../../articles/anthropic/2026/63ec523791218d9dd860/README.md) | [↗](https://claude.com/resources/articles/deploying-claude-across-financial-services) |
 
 </details>
 
 <details>
-<summary><strong>2026-05（26–28 / 28）</strong> · 3 篇</summary>
+<summary><strong>2026-05（26–26 / 26）</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;05&#8209;05 | [面向金融服务的 Claude 智能体模板与集成](../../../articles/anthropic/2026/8147e5470addb19351bc/README.md) | [↗](https://www.anthropic.com/news/finance-agents) |
-| 2026&#8209;05&#8209;05 | [在金融服务机构中部署 Claude 的指南介绍](../../../articles/anthropic/2026/63ec523791218d9dd860/README.md) | [↗](https://claude.com/resources/articles/deploying-claude-across-financial-services) |
 | 2026&#8209;05&#8209;01 | [非技术项目经理如何借助 Claude Code 在六周内推出压力管理应用](../../../articles/anthropic/2026/ce59d19e0f032d287e20/README.md) | [↗](https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks) |
 
 </details>
 
 <details>
-<summary><strong>2026-04（1–25 / 27）</strong> · 25 篇</summary>
+<summary><strong>2026-04（1–25 / 26）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -325,7 +306,6 @@
 | 2026&#8209;04&#8209;27 | [Anthropic 任命 Theo Hourmouzis 为澳大利亚及新西兰总经理，并正式启用悉尼办公室](../../../articles/anthropic/2026/67c81557e07f61f416f7/README.md) | [↗](https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand) |
 | 2026&#8209;04&#8209;24 | [Anthropic 与 NEC 合作打造日本规模最大的 AI 工程师队伍](../../../articles/anthropic/2026/9d08d393003b30876457/README.md) | [↗](https://www.anthropic.com/news/anthropic-nec) |
 | 2026&#8209;04&#8209;23 | [Claude Code 近期质量问题的调查与修复复盘](../../../articles/anthropic/2026/0817f4ca347754c5703b/README.md) | [↗](https://www.anthropic.com/research/april-23-postmortem) |
-| 2026&#8209;04&#8209;22 | [81,000 名用户如何看待 AI 的经济影响](../../../articles/anthropic/2026/f1a4cfc83ebc31da0e54/README.md) | [↗](https://www.anthropic.com/research/81k-economics) |
 | 2026&#8209;04&#8209;22 | [Anthropic 宣布推出经济指数月度调查](../../../articles/anthropic/2026/25420b1cbb81642e2c59/README.md) | [↗](https://www.anthropic.com/research/economic-index-survey-announcement) |
 | 2026&#8209;04&#8209;20 | [认识 Built with Opus 4.6 Claude Code 黑客松获奖者](../../../articles/anthropic/2026/eaf0c4234436d3bba70f/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon) |
 | 2026&#8209;04&#8209;17 | [Anthropic Labs 推出 Claude Design](../../../articles/anthropic/2026/0dba0c3d7be35ac47490/README.md) | [↗](https://www.anthropic.com/news/claude-design-anthropic-labs) |
@@ -338,30 +318,28 @@
 | 2026&#8209;04&#8209;09 | [让 Claude Cowork 支持企业规模部署](../../../articles/anthropic/2026/29bd2cd34c8b584b1ca4/README.md) | [↗](https://claude.com/resources/articles/cowork-for-enterprise) |
 | 2026&#8209;04&#8209;08 | [Claude Managed Agents：官方称可加快生产部署十倍](../../../articles/anthropic/2026/6fe25173d339f9edb9d4/README.md) | [↗](https://claude.com/resources/articles/claude-managed-agents) |
 | 2026&#8209;04&#8209;08 | [Carta Healthcare 如何让 AI 按临床数据抽取人员的方式推理](../../../articles/anthropic/2026/47a1d2ef5447d4f7f008/README.md) | [↗](https://claude.com/resources/articles/carta-healthcare-clinical-abstractor) |
+| 2026&#8209;04&#8209;07 | [何时以及如何在 Claude Code 中使用子智能体](../../../articles/anthropic/2026/e7d23b0f3d47fe1d8c24/README.md) | [↗](https://claude.com/resources/articles/subagents-in-claude-code) |
 
 </details>
 
 <details>
-<summary><strong>2026-04（26–27 / 27）</strong> · 2 篇</summary>
+<summary><strong>2026-04（26–26 / 26）</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;04&#8209;07 | [何时以及如何在 Claude Code 中使用子智能体](../../../articles/anthropic/2026/e7d23b0f3d47fe1d8c24/README.md) | [↗](https://claude.com/resources/articles/subagents-in-claude-code) |
 | 2026&#8209;04&#8209;02 | [智能体运行框架设计：发挥 Claude 能力的三种模式](../../../articles/anthropic/2026/4bd4f467e5f14f910cc4/README.md) | [↗](https://claude.com/resources/articles/harnessing-claudes-intelligence) |
 
 </details>
 
 <details>
-<summary><strong>2026-03</strong> · 14 篇</summary>
+<summary><strong>2026-03</strong> · 12 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;03&#8209;31 | [澳大利亚如何使用 Claude：Anthropic 经济指数的发现](../../../articles/anthropic/2026/8bdd4935b0b1e150167d/README.md) | [↗](https://www.anthropic.com/research/how-australia-uses-claude) |
 | 2026&#8209;03&#8209;30 | [通过 Compliance API 审计 Claude Platform 活动](../../../articles/anthropic/2026/dde2d19b4466ceb525f3/README.md) | [↗](https://claude.com/resources/articles/claude-platform-compliance-api) |
 | 2026&#8209;03&#8209;24 | [面向长时间应用开发的智能体运行框架设计](../../../articles/anthropic/2026/9674175d11a5e1500e26/README.md) | [↗](https://www.anthropic.com/research/harness-design-long-running-apps) |
-| 2026&#8209;03&#8209;24 | [Anthropic 经济指数报告：AI 使用的学习曲线](../../../articles/anthropic/2026/490c7dfff243fe8cbfca/README.md) | [↗](https://www.anthropic.com/research/economic-index-march-2026-report) |
 | 2026&#8209;03&#8209;23 | [让 Claude 持续运行以完成科学计算开发](../../../articles/anthropic/2026/c81a6df7e20281231b7c/README.md) | [↗](https://www.anthropic.com/research/long-running-claude) |
-| 2026&#8209;03&#8209;23 | [氛围物理学：把 AI 当作研究生](../../../articles/anthropic/2026/a88ccd9cde45b630e326/README.md) | [↗](https://www.anthropic.com/research/vibe-physics) |
 | 2026&#8209;03&#8209;23 | [让 Claude 在电脑上执行任务](../../../articles/anthropic/2026/8c3ca9134d52c3df6634/README.md) | [↗](https://claude.com/resources/articles/dispatch-and-computer-use) |
 | 2026&#8209;03&#8209;23 | [介绍 Anthropic 科学博客](../../../articles/anthropic/2026/77bcdf2c55ab0fc29b5b/README.md) | [↗](https://www.anthropic.com/research/introducing-anthropic-science) |
 | 2026&#8209;03&#8209;12 | [Anthropic 宣布向 Claude 合作伙伴网络投入1亿美元](../../../articles/anthropic/2026/9d6a48ccf42b9ba3eebc/README.md) | [↗](https://www.anthropic.com/news/claude-partner-network) |
@@ -399,7 +377,7 @@
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 19 篇</summary>
+<summary><strong>2026-01</strong> · 18 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -418,7 +396,6 @@
 | 2026&#8209;01&#8209;21 | [Anthropic 与 Teach For All 推出全球教师 AI 培训计划](../../../articles/anthropic/2026/8905509e5a3e200b61f5/README.md) | [↗](https://www.anthropic.com/news/anthropic-teach-for-all) |
 | 2026&#8209;01&#8209;15 | [Anthropic 经济指数：理解 AI 使用的新基础指标](../../../articles/anthropic/2026/baf1413b738d4bdffe0e/README.md) | [↗](https://www.anthropic.com/research/economic-index-primitives) |
 | 2026&#8209;01&#8209;15 | [科学家如何利用 Claude 加速研究与发现](../../../articles/anthropic/2026/9d5efcaf74ad029361db/README.md) | [↗](https://www.anthropic.com/research/accelerating-scientific-research) |
-| 2026&#8209;01&#8209;15 | [Anthropic 经济指数报告：经济基础指标](../../../articles/anthropic/2026/428f6ba6fc7bede22e8e/README.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report) |
 | 2026&#8209;01&#8209;14 | [结合 Claude 与基于性质的测试发现 Python 生态中的缺陷](../../../articles/anthropic/2026/5cda8fddacd5c5caa58c/README.md) | [↗](https://www.anthropic.com/research/property-based-testing) |
 | 2026&#8209;01&#8209;11 | [扩展 Claude 在医疗与生命科学领域的能力](../../../articles/anthropic/2026/87ff46e228edd2eed4dd/README.md) | [↗](https://www.anthropic.com/news/healthcare-life-sciences) |
 | 2026&#8209;01&#8209;09 | [解析 AI 智能体评估：从任务设计到持续维护](../../../articles/anthropic/2026/12b54ccec592b44396bb/README.md) | [↗](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) |
@@ -430,7 +407,7 @@
 ## 2025
 
 <details>
-<summary>查看 97 篇博客</summary>
+<summary>查看 96 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 13 篇</summary>
@@ -454,7 +431,7 @@
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 16 篇</summary>
+<summary><strong>2025-11</strong> · 15 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -468,7 +445,6 @@
 | 2025&#8209;11&#8209;18 | [Anthropic携手卢旺达政府与ALX，向非洲数十万学习者推广AI教育](../../../articles/anthropic/2025/bf7945e53d0d2f53fc39/README.md) | [↗](https://www.anthropic.com/news/rwandan-government-partnership-ai-education) |
 | 2025&#8209;11&#8209;17 | [三家 YC 初创企业如何借助 Claude Code 构建业务](../../../articles/anthropic/2025/7d8fa6ca5d49d7dac7c0/README.md) | [↗](https://claude.com/resources/articles/building-companies-with-claude-code) |
 | 2025&#8209;11&#8209;13 | [马里兰州与 Anthropic 合作改善居民服务](../../../articles/anthropic/2025/9e679d6851e414338158/README.md) | [↗](https://www.anthropic.com/news/maryland-partnership) |
-| 2025&#8209;11&#8209;12 | [Project Fetch：Claude 能帮助人类训练机器狗吗？](../../../articles/anthropic/2025/7e61e3d8245b71ddb32c/README.md) | [↗](https://www.anthropic.com/research/project-fetch-robot-dog) |
 | 2025&#8209;11&#8209;12 | [通过 Skills 改善 Claude 的前端设计](../../../articles/anthropic/2025/58ed45a6e9f9d5c1b548/README.md) | [↗](https://claude.com/resources/articles/improving-frontend-design-through-skills) |
 | 2025&#8209;11&#8209;10 | [面向 2026 年的提示工程最佳实践](../../../articles/anthropic/2025/c5462a0900ecdc48a67c/README.md) | [↗](https://claude.com/resources/articles/best-practices-for-prompt-engineering) |
 | 2025&#8209;11&#8209;04 | [Cognizant 宣布向最多 35 万名员工部署 Claude](../../../articles/anthropic/2025/db8b9d45a99ee7967461/README.md) | [↗](https://www.anthropic.com/news/cognizant-partnership) |
@@ -630,7 +606,7 @@
 ## 2024
 
 <details>
-<summary>查看 14 篇博客</summary>
+<summary>查看 13 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 1 篇</summary>
@@ -683,12 +659,11 @@
 </details>
 
 <details>
-<summary><strong>2024-06</strong> · 2 篇</summary>
+<summary><strong>2024-06</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2024&#8209;06&#8209;25 | [通过 Projects 与 Claude 协作](../../../articles/anthropic/2024/723a8ef242e9b4783132/README.md) | [↗](https://www.anthropic.com/news/projects) |
-| 2024&#8209;06&#8209;21 | [Claude 3.5 Sonnet 模型发布](../../../articles/anthropic/2024/e91e6f80eaaceb584f23/README.md) | [↗](https://www.anthropic.com/news/claude-3-5-sonnet) |
 
 </details>
 

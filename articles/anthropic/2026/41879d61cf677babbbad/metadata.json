@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:35.000Z",
-  "last_attempt_at": "2026-11-13T05:06:24+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.642Z",
+  "last_attempt_at": "2026-11-14T03:25:54+00:00",
   "title": "Anthropic Economic Index report: Cadences",
   "published_at": "2026-06-26",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
   "description": "The latest Economic Index report looks at when people come to Claude, what they produce with it, and how they perceive AI's impact on their work.",
   "author": {
@@ -24,30 +24,77 @@
   "resources": [
     "https://arxiv.org/abs/2303.10130",
     "https://arxiv.org/abs/2604.01363",
-    "https://cdn.sanity.io/files/4zrzovbb/website/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf",
-    "https://cdn.sanity.io/files/4zrzovbb/website/9e0eadc8097864886c5d5060ebb1f89b02ea29d6.pdf",
-    "https://www-cdn.anthropic.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+    "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+    "https://assets.claude.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
+    "https://assets.claude.com/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf",
+    "https://assets.claude.com/9e0eadc8097864886c5d5060ebb1f89b02ea29d6.pdf",
     "https://www.federalreserve.gov/publications/files/2021-report-economic-well-being-us-households-202205.pdf",
     "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf"
   ],
   "language": "en",
-  "content_hash": "932d70fdb058623c7bde58a5658b152ce1ee2abbc326dbfca580db18988a142e",
+  "content_hash": "4efcc3d4ee5b637963801a4ec1b370668211b80fa21df219d34d292a26772d97",
   "word_count": 6124,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Work conversations most often produce documents and reports (20%), followed by explanations (9%), email drafts (7%), and analyses and summaries (6%)."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
-  "last_checked_at": "2026-11-13T05:06:25+00:00",
+  "last_checked_at": "2026-11-14T03:25:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:25+00:00",
-  "content_updated_at": "2026-11-13T05:06:25+00:00",
+  "content_updated_at": "2026-11-14T03:25:54+00:00",
   "path": "articles/anthropic/2026/41879d61cf677babbbad",
-  "classification_input_hash": "bc0384aae2c7eb818d151d8d3e6ee09124d4709e32379edf09f9463b11876f19"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/9e0eadc8097864886c5d5060ebb1f89b02ea29d6.pdf",
+      "label": "Read in PDF"
+    },
+    {
+      "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.01363",
+      "label": "rising tide"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.10130",
+      "label": "theoretical exposure"
+    },
+    {
+      "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+      "label": "the IMF has noted"
+    },
+    {
+      "url": "https://assets.claude.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
+      "label": "earlier work"
+    },
+    {
+      "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "label": "Appendix."
+    },
+    {
+      "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "label": "here."
+    },
+    {
+      "url": "https://assets.claude.com/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf",
+      "label": "Appendix."
+    },
+    {
+      "url": "https://www.federalreserve.gov/publications/files/2021-report-economic-well-being-us-households-202205.pdf",
+      "label": "observed during Covid"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

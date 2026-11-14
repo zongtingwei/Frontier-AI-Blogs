@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:25.739Z",
+  "sitemap_lastmod": "2026-11-13T22:12:45.872Z",
   "title": "Introducing OpenAI o3 and o4-mini",
   "published_at": "2025-04-16",
-  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "last_attempt_at": "2026-11-14T03:26:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-o3-and-o4-mini",
@@ -36,12 +36,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-o3-and-o4-mini",
   "last_checked_at": "2026-11-13T05:07:51+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-o3-and-o4-mini",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:51+00:00",
   "content_updated_at": "2026-11-13T05:07:51+00:00",
   "path": "articles/openai/2025/646f1157fd8be029a59f",
   "feed_published_at": "2025-04-16",
-  "classification_input_hash": "0d7216ad783efe2d16d9f3a49a30300ae936b419d1652a63bba038cbd49e06c6"
+  "classification_input_hash": "0d7216ad783efe2d16d9f3a49a30300ae936b419d1652a63bba038cbd49e06c6",
+  "needs_recheck": true
 }

@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-06-12T13:22:15.000Z",
-  "last_attempt_at": "2026-11-13T05:19:18+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.579Z",
+  "last_attempt_at": "2026-11-14T03:27:29+00:00",
   "title": "Policy on the AI Exponential",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,36 @@
   "description": "We are sharing two policy proposals to prepare for AI progress: Our Advanced AI Framework and our Economic Policy Framework.",
   "author": null,
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
+    "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
   ],
   "language": "en",
-  "content_hash": "3aed377329c1c950ff94feb2b9da4d0fdbbeb84c2ad36ccf015bc4889b0e76b6",
+  "content_hash": "0c8d7990eddb8d7763a763e74ecb3da67945b64c7852327227ab9d08d4db5157",
   "word_count": 1095,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/policy-on-the-ai-exponential",
-  "last_checked_at": "2026-11-13T05:19:18+00:00",
+  "last_checked_at": "2026-11-14T03:27:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:53+00:00",
-  "content_updated_at": "2026-11-13T05:05:53+00:00",
+  "content_updated_at": "2026-11-14T03:27:30+00:00",
   "path": "articles/anthropic/undated/34f8ef8be3ccfee9e80e",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "17be4967fb5cab7c1a3ebaafcd5fb4860867b1ec1dff197978c7bb27b354e4e2"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "label": "Read the advanced AI Safety Framework"
+    },
+    {
+      "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "label": "available in full here"
+    },
+    {
+      "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "label": "You can read the full policy framework here"
+    }
+  ]
 }

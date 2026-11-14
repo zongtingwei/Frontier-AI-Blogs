@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
-  "last_attempt_at": "2026-11-13T05:08:49+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.638Z",
+  "last_attempt_at": "2026-11-14T03:26:20+00:00",
   "title": "Project Fetch: Can Claude train a robot dog?",
   "published_at": "2025-11-12",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/project-fetch-robot-dog",
   "description": "A practical experiment on AI's ability to affect the physical world",
   "author": {
@@ -22,28 +22,33 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
-    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+    "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+    "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
   ],
   "language": "en",
-  "content_hash": "71807a0bdd2cfa082491c3e4125fcd7178275bcdc3ee26c27cfead2f0e2421f2",
+  "content_hash": "06c3a571cb62e01e6da1b9e8a70ffa4646f47656a1abfced2db0f6faf6effa05",
   "word_count": 2959,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "These experiments randomly divide participants into two groups—one with access to AI and one without—and measure the difference in task performance between them",
-    "productivity": "One member of Team Claude, however, eventually got a natural language controller working, allowing them to straightforwardly tell the robodog to walk forward"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/project-fetch-robot-dog",
-  "last_checked_at": "2026-11-13T05:08:50+00:00",
+  "last_checked_at": "2026-11-14T03:26:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:50+00:00",
-  "content_updated_at": "2026-11-13T05:08:50+00:00",
+  "content_updated_at": "2026-11-14T03:26:20+00:00",
   "path": "articles/anthropic/2025/7e61e3d8245b71ddb32c",
-  "classification_input_hash": "5d8db5b9a8bfe19aa38bfbcb4b84c55e2262f4d2b6731a203830f6c71004310a"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+      "label": "Responsible Scaling Policy"
+    },
+    {
+      "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "label": "Claude 4 System Card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

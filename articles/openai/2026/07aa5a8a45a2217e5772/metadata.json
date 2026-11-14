@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:34.397Z",
+  "sitemap_lastmod": "2026-11-13T19:47:28.069Z",
   "title": "OpenAI Bio Bug Bounty",
   "published_at": "2026-07-09",
-  "last_attempt_at": "2026-11-13T05:03:57+00:00",
+  "last_attempt_at": "2026-11-14T03:25:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bio-bug-bounty",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bio-bug-bounty",
   "last_checked_at": "2026-11-13T05:04:01+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/bio-bug-bounty",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:01+00:00",
   "content_updated_at": "2026-11-13T05:04:01+00:00",
   "path": "articles/openai/2026/07aa5a8a45a2217e5772",
   "feed_published_at": "2026-07-09",
-  "classification_input_hash": "50221e683807a8f5885b61c519d30c16bde9b86029b8bb4d871dba7df35a2c4a"
+  "classification_input_hash": "50221e683807a8f5885b61c519d30c16bde9b86029b8bb4d871dba7df35a2c4a",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T05:58:18.000Z",
-  "last_attempt_at": "2026-11-13T05:13:26+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.437Z",
+  "last_attempt_at": "2026-11-14T03:27:15+00:00",
   "title": "Detecting and countering malicious uses of Claude: March 2025",
   "published_at": "2025-04-23",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
   "description": "Anthropic's March 2025 report on detecting and countering malicious uses of Claude.",
   "author": {
@@ -22,25 +22,37 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf"
+    "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+    "https://assets.claude.com/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf"
   ],
   "language": "en",
-  "content_hash": "9657247418dc2ed5b862b63d413faf5d18a46fa3105db43c48d4e30f00d0953d",
+  "content_hash": "2a2d73c3b6efbfc04d0a16576236c04d9f5995be12b981b6b03e03b484e0331f",
   "word_count": 1630,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "The most novel case of misuse detected was a professional 'influence-as-a-service' operation showcasing a distinct evolution in how certain actors are leveraging LLMs for influence operation campaigns."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
-  "last_checked_at": "2026-11-13T05:13:27+00:00",
+  "last_checked_at": "2026-11-14T03:27:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:27+00:00",
-  "content_updated_at": "2026-11-13T05:13:27+00:00",
+  "content_updated_at": "2026-11-14T03:27:16+00:00",
   "path": "articles/anthropic/2025/f42b1051076dff0e62ba",
-  "classification_input_hash": "9064ad764010dc1c2fac684e9b82ef9998e8703a06cc5f1cf54199434f711ef5"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+      "label": "hierarchical summarization"
+    },
+    {
+      "url": "https://assets.claude.com/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

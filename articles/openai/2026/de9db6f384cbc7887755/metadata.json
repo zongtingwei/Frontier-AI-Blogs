@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-10T21:22:02.316Z",
+  "sitemap_lastmod": "2026-11-13T22:12:33.083Z",
   "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
   "published_at": "2026-10-21",
-  "last_attempt_at": "2026-11-13T05:12:30+00:00",
+  "last_attempt_at": "2026-11-14T03:27:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
@@ -37,12 +37,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
   "last_checked_at": "2026-11-13T05:12:32+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:32+00:00",
   "content_updated_at": "2026-11-13T05:12:32+00:00",
   "path": "articles/openai/2026/de9db6f384cbc7887755",
   "feed_published_at": "2026-10-21",
-  "classification_input_hash": "cf379be64bbcb994b313dbdb17bf9ab84560c34be34022507eef26ad804b53ce"
+  "classification_input_hash": "cf379be64bbcb994b313dbdb17bf9ab84560c34be34022507eef26ad804b53ce",
+  "needs_recheck": true
 }

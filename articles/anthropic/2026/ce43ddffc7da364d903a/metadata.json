@@ -10,12 +10,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:23.000Z",
+  "sitemap_lastmod": "2026-11-13T17:02:43.430Z",
   "title": "What work can robots do?",
-  "last_attempt_at": "2026-11-13T05:11:54+00:00",
+  "last_attempt_at": "2026-11-14T03:26:59+00:00",
   "published_at": "2026-09-30",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/what-work-can-robots-do",
   "description": "What work can robots do? Anthropic's robot exposure index finds robots can do 3/4 of US physical job tasks, but are cost-competitive for only 0.3%.",
   "author": [
@@ -29,28 +29,98 @@
     }
   ],
   "resources": [
-    "https://cdn.sanity.io/files/4zrzovbb/website/401a473469db99fd39bba1ca6d9a5653a70e2f12.pdf",
+    "https://assets.claude.com/401a473469db99fd39bba1ca6d9a5653a70e2f12.pdf",
+    "https://assets.claude.com/d27288375b0ac486cb9da0a30a94423b36ff0443.pdf",
+    "https://doi.org/10.18128/D010.V16.0",
+    "https://doi.org/10.3386/w34836",
+    "https://doi.org/10.3886/ICPSR06100.v2",
+    "https://doi.org/10.3886/ICPSR07845.v2",
+    "https://doi.org/10.6028/NIST.GCR.16-005",
+    "https://doi.org/10.7910/DVN/7RYD2E",
+    "https://doi.org/10.7910/DVN/DQW8IP",
     "https://github.com/openai/GPTs-are-GPTs",
     "https://huggingface.co/datasets/Anthropic/EconomicIndex",
     "https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/d27288375b0ac486cb9da0a30a94423b36ff0443.pdf",
     "https://www.econtai.org/research/AutomatingAIResearch.pdf",
     "https://www.oig.dot.gov/sites/default/files/FAA%20Flight%20Decek%20Automation_Final%20Report%5E1-7-16.pdf",
     "https://www.vitaplus.com/wp-content/uploads/2018/06/Successfull-Calfraising_with-Auto-feeders2018_2.pdf"
   ],
   "language": "en",
-  "content_hash": "1f6d8ad043a604efff65057e1a316deadb78e82a1c6e104a9704fce555315df9",
+  "content_hash": "e9b17474328cf54df624e80260755a364721a314397073279262c4bc6e40f603",
   "word_count": 10281,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/what-work-can-robots-do",
-  "last_checked_at": "2026-11-13T05:11:56+00:00",
+  "last_checked_at": "2026-11-14T03:26:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:56+00:00",
-  "content_updated_at": "2026-11-13T05:11:56+00:00",
+  "content_updated_at": "2026-11-14T03:26:59+00:00",
   "path": "articles/anthropic/2026/ce43ddffc7da364d903a",
-  "classification_input_hash": "360bf6bf97e2d6e40c041f9ecfa50d8523654d971a9d7b42e22a6d33b88f8d2a"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/401a473469db99fd39bba1ca6d9a5653a70e2f12.pdf",
+      "label": "Download the PDF"
+    },
+    {
+      "url": "https://assets.claude.com/d27288375b0ac486cb9da0a30a94423b36ff0443.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "here"
+    },
+    {
+      "url": "https://www.econtai.org/research/AutomatingAIResearch.pdf",
+      "label": "https://www.econtai.org/research/AutomatingAIResearch.pdf"
+    },
+    {
+      "url": "https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf",
+      "label": "https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf"
+    },
+    {
+      "url": "https://doi.org/10.6028/NIST.GCR.16-005",
+      "label": "https://doi.org/10.6028/NIST.GCR.16-005"
+    },
+    {
+      "url": "https://www.oig.dot.gov/sites/default/files/FAA%20Flight%20Decek%20Automation_Final%20Report%5E1-7-16.pdf",
+      "label": "https://www.oig.dot.gov/sites/default/files/FAA%20Flight%20Decek%20Automation_Final%20Report%5E1-7-16.pdf"
+    },
+    {
+      "url": "https://doi.org/10.3386/w34836",
+      "label": "https://doi.org/10.3386/w34836"
+    },
+    {
+      "url": "https://www.vitaplus.com/wp-content/uploads/2018/06/Successfull-Calfraising_with-Auto-feeders2018_2.pdf",
+      "label": "https://www.vitaplus.com/wp-content/uploads/2018/06/Successfull-Calfraising_with-Auto-feeders2018_2.pdf"
+    },
+    {
+      "url": "https://doi.org/10.7910/DVN/DQW8IP",
+      "label": "https://doi.org/10.7910/DVN/DQW8IP"
+    },
+    {
+      "url": "https://doi.org/10.7910/DVN/7RYD2E",
+      "label": "https://doi.org/10.7910/DVN/7RYD2E"
+    },
+    {
+      "url": "https://github.com/openai/GPTs-are-GPTs",
+      "label": "https://github.com/openai/GPTs-are-GPTs"
+    },
+    {
+      "url": "https://doi.org/10.3886/ICPSR07845.v2",
+      "label": "https://doi.org/10.3886/ICPSR07845.v2"
+    },
+    {
+      "url": "https://doi.org/10.18128/D010.V16.0",
+      "label": "https://doi.org/10.18128/D010.V16.0"
+    },
+    {
+      "url": "https://doi.org/10.3886/ICPSR06100.v2",
+      "label": "https://doi.org/10.3886/ICPSR06100.v2"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

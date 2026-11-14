@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-13T01:53:50.372Z",
+  "sitemap_lastmod": "2026-11-14T01:49:01.571Z",
   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-11-13T05:05:58+00:00",
+  "last_attempt_at": "2026-11-14T03:25:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cogent-security",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cogent-security",
   "last_checked_at": "2026-11-13T05:06:01+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/cogent-security",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:01+00:00",
   "content_updated_at": "2026-11-13T05:06:01+00:00",
   "path": "articles/openai/2026/37e4452e64c861cffe83",
   "feed_published_at": "2026-11-10",
-  "classification_input_hash": "84296e458d641cf3e79465b9fc1a8acfbed9942bca2cd16b663fd8cb30f89845"
+  "classification_input_hash": "84296e458d641cf3e79465b9fc1a8acfbed9942bca2cd16b663fd8cb30f89845",
+  "needs_recheck": true
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:58.750Z",
+  "sitemap_lastmod": "2026-11-13T19:47:00.260Z",
   "title": "OpenAI Red Teaming Network",
   "published_at": "2023-09-19",
-  "last_attempt_at": "2026-11-13T05:04:58+00:00",
+  "last_attempt_at": "2026-11-14T03:25:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/red-teaming-network",
@@ -43,12 +43,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/red-teaming-network",
   "last_checked_at": "2026-11-13T05:05:01+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/red-teaming-network",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:01+00:00",
   "content_updated_at": "2026-11-13T05:05:01+00:00",
   "path": "articles/openai/2023/21066da02501416e9cfd",
   "feed_published_at": "2023-09-19",
-  "classification_input_hash": "8f01daad5796a31838c770a6cfa967a0d7a4fa3b4275bd48f1bb1c333c24dc49"
+  "classification_input_hash": "8f01daad5796a31838c770a6cfa967a0d7a4fa3b4275bd48f1bb1c333c24dc49",
+  "needs_recheck": true
 }

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:57.277Z",
+  "sitemap_lastmod": "2026-11-13T19:47:10.381Z",
   "title": "gpt-oss-safeguard technical report",
   "published_at": "2025-10-29",
-  "last_attempt_at": "2026-11-13T05:12:58+00:00",
+  "last_attempt_at": "2026-11-14T03:27:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
   "last_checked_at": "2026-11-13T05:13:02+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-oss-safeguard-technical-report",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:02+00:00",
   "content_updated_at": "2026-11-13T05:13:02+00:00",
   "path": "articles/openai/2025/e943411c2e8b32ee0aed",
   "feed_published_at": "2025-10-29",
-  "classification_input_hash": "46a2517cd8347c667384587265c40a6930d0bbd65ec6e7fa9367d8ff8b6522a3"
+  "classification_input_hash": "46a2517cd8347c667384587265c40a6930d0bbd65ec6e7fa9367d8ff8b6522a3",
+  "needs_recheck": true
 }

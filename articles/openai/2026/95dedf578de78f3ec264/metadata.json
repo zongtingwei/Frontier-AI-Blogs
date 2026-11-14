@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:31.112Z",
+  "sitemap_lastmod": "2026-11-13T20:19:43.626Z",
   "title": "OpenAI models are coming to Google Cloud",
   "published_at": "2026-10-21",
-  "last_attempt_at": "2026-11-13T05:15:39+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-14T03:27:24+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/openai-models-google-cloud",
   "path": "articles/openai/2026/95dedf578de78f3ec264",
   "feed_published_at": "2026-10-21",
   "date_source": "official_feed",
@@ -39,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:42+00:00",
   "content_updated_at": "2026-11-13T05:15:42+00:00",
-  "classification_input_hash": "d07c8a47401c25b20aabcf1a01e233b9120f63f241b802520e23a4fa2dc9ac63"
+  "classification_input_hash": "d07c8a47401c25b20aabcf1a01e233b9120f63f241b802520e23a4fa2dc9ac63",
+  "needs_recheck": true
 }

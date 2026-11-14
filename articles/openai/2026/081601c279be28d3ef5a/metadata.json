@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:39:01.161Z",
+  "sitemap_lastmod": "2026-11-13T19:46:59.837Z",
   "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
   "published_at": "2026-08-10",
-  "last_attempt_at": "2026-11-13T05:03:58+00:00",
+  "last_attempt_at": "2026-11-14T03:25:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
   "last_checked_at": "2026-11-13T05:04:00+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:00+00:00",
   "content_updated_at": "2026-11-13T05:04:00+00:00",
   "path": "articles/openai/2026/081601c279be28d3ef5a",
   "feed_published_at": "2026-08-10",
-  "classification_input_hash": "54d12587d323b0448fb657961a9fa15643e92c6f3db08c5c2d158b1ebac7e911"
+  "classification_input_hash": "54d12587d323b0448fb657961a9fa15643e92c6f3db08c5c2d158b1ebac7e911",
+  "needs_recheck": true
 }

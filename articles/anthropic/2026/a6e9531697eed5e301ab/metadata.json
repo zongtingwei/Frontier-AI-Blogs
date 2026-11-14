@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-09T00:36:33.000Z",
-  "last_attempt_at": "2026-11-13T05:10:22+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.639Z",
+  "last_attempt_at": "2026-11-14T03:26:39+00:00",
   "title": "Making Claude a chemist",
   "published_at": "2026-06-05",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-09",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/making-claude-a-chemist",
   "description": "Anthropic is working with world-class synthetic, computational, and analytical chemists to make Claude better at chemistry. In this post, we share our first work as part of this effort.",
   "author": {
@@ -22,25 +22,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf"
+    "https://assets.claude.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf"
   ],
   "language": "en",
-  "content_hash": "2563cdf41f77b60aa3b2bfc0df1c7dc0fccb4a7ff4a8527bd7681f143f892156",
+  "content_hash": "236020140ec341106c42cbac2dc4db80fbfc1b894e52efb7e3fe039734b7fa1e",
   "word_count": 2060,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we tested how Claude fared against the dedicated NMR software chemists rely on today. We measured three Claude models"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/making-claude-a-chemist",
-  "last_checked_at": "2026-11-13T05:10:23+00:00",
+  "last_checked_at": "2026-11-14T03:26:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:23+00:00",
-  "content_updated_at": "2026-11-13T05:10:23+00:00",
+  "content_updated_at": "2026-11-14T03:26:39+00:00",
   "path": "articles/anthropic/2026/a6e9531697eed5e301ab",
-  "classification_input_hash": "162e3224700f3959c1d393035d08deac0092f49089dd5164401365fa7bf1ea1e"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

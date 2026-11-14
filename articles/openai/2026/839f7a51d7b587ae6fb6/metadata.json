@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:17.134Z",
+  "sitemap_lastmod": "2026-11-13T22:12:41.744Z",
   "title": "Introducing OpenAI Presence",
   "published_at": "2026-07-22",
-  "last_attempt_at": "2026-11-13T05:09:00+00:00",
+  "last_attempt_at": "2026-11-14T03:26:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-openai-presence",
@@ -36,12 +36,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-presence",
   "last_checked_at": "2026-11-13T05:09:02+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-openai-presence",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:02+00:00",
   "content_updated_at": "2026-11-13T05:09:02+00:00",
   "path": "articles/openai/2026/839f7a51d7b587ae6fb6",
   "feed_published_at": "2026-07-22",
-  "classification_input_hash": "f462fd88c16ac4a947c545538fcf0a5a3c1f00f43717d441ff6882dbc5f84d45"
+  "classification_input_hash": "f462fd88c16ac4a947c545538fcf0a5a3c1f00f43717d441ff6882dbc5f84d45",
+  "needs_recheck": true
 }

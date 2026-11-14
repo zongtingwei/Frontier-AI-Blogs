@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:50.411Z",
+  "sitemap_lastmod": "2026-11-13T22:12:43.487Z",
   "title": "Introducing GPT‑Live",
   "published_at": "2026-07-08",
-  "last_attempt_at": "2026-11-13T05:06:19+00:00",
+  "last_attempt_at": "2026-11-14T03:25:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-live",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-live",
   "last_checked_at": "2026-11-13T05:06:21+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-gpt-live",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:21+00:00",
   "content_updated_at": "2026-11-13T05:06:21+00:00",
   "path": "articles/openai/2026/3fb14968493dc68260e4",
   "feed_published_at": "2026-07-08",
-  "classification_input_hash": "7dd27461c8a1db95de44e93d59e07e18b571ddad9c3cabcf75647b0f14cc2212"
+  "classification_input_hash": "7dd27461c8a1db95de44e93d59e07e18b571ddad9c3cabcf75647b0f14cc2212",
+  "needs_recheck": true
 }

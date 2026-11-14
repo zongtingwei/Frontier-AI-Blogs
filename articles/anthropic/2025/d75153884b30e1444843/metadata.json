@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T17:07:50.000Z",
-  "last_attempt_at": "2026-11-13T05:12:13+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.587Z",
+  "last_attempt_at": "2026-11-14T03:27:02+00:00",
   "title": "Build AI in America",
   "published_at": "2025-07-21",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/build-ai-in-america",
   "description": "Build AI in America: Anthropic Energy Report",
   "author": {
@@ -22,21 +22,32 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf"
+    "https://assets.claude.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf"
   ],
   "language": "en",
-  "content_hash": "0af82ff1032ccbc3aad1680eec3008e7e68e574f27d70bd419abf2b2348b0b16",
+  "content_hash": "ec678f90a9840ea53e395593ddd60ce22015fe843f5154e6f6ca9850d454d985",
   "word_count": 845,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/build-ai-in-america",
-  "last_checked_at": "2026-11-13T05:12:15+00:00",
+  "last_checked_at": "2026-11-14T03:27:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:15+00:00",
-  "content_updated_at": "2026-11-13T05:12:15+00:00",
+  "content_updated_at": "2026-11-14T03:27:02+00:00",
   "path": "articles/anthropic/2025/d75153884b30e1444843",
-  "classification_input_hash": "32b098c11a3ab4553b414aa054bbe8c88080f70745eaee4ab047c3d4e6b621d1"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf",
+      "label": "Report: Build AI in America"
+    },
+    {
+      "url": "https://assets.claude.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf",
+      "label": "report"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

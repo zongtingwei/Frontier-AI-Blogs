@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:28.349Z",
+  "sitemap_lastmod": "2026-11-13T22:12:30.369Z",
   "title": "ChatGPT Plus for veterans and servicemembers",
   "published_at": "2026-11-11",
-  "last_attempt_at": "2026-11-13T05:10:36+00:00",
+  "last_attempt_at": "2026-11-14T03:26:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-plus-for-veterans",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-plus-for-veterans",
   "last_checked_at": "2026-11-13T05:10:37+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/chatgpt-plus-for-veterans",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:37+00:00",
   "content_updated_at": "2026-11-13T05:10:37+00:00",
   "path": "articles/openai/2026/ac94b61a25ade5edbf71",
   "feed_published_at": "2026-11-11",
-  "classification_input_hash": "4291a0b378024926081a081cf68c7a02b2f4b150438689a808e4d85f083977c3"
+  "classification_input_hash": "4291a0b378024926081a081cf68c7a02b2f4b150438689a808e4d85f083977c3",
+  "needs_recheck": true
 }

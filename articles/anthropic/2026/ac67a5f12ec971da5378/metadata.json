@@ -9,12 +9,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-20T16:04:01.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.587Z",
   "title": "How Claude designed protein binders against scorpion neurotoxins",
-  "last_attempt_at": "2026-11-13T05:10:35+00:00",
+  "last_attempt_at": "2026-11-14T03:26:41+00:00",
   "published_at": "2026-10-20",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-20",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
   "description": "We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
   "author": {
@@ -23,28 +23,49 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design",
-    "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf"
+    "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+    "https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design"
   ],
   "language": "en",
-  "content_hash": "de171444c38d03d8a682a8d774debc97d209a3d2f319e8426d5c8ab8e2542992",
+  "content_hash": "4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1",
   "word_count": 2381,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Over the next 64 hours, an internal research model, operating within Claude Science, worked mainly autonomously",
-    "life-sciences": "Claude’s design campaign produced 17 protein binders that each bind to one of four scorpion neurotoxins"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
-  "last_checked_at": "2026-11-13T05:10:36+00:00",
+  "last_checked_at": "2026-11-14T03:26:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
-  "content_updated_at": "2026-11-13T05:10:36+00:00",
+  "content_updated_at": "2026-11-14T03:26:42+00:00",
   "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
-  "classification_input_hash": "0b3d64696f82b995eca44a5ccded606481c85609fdc502d1ee0a170f35f34f2b"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "label": "Read the technical report"
+    },
+    {
+      "url": "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "label": "technical report"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design",
+      "label": "all 211 designs and their data available"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design",
+      "label": "all 211 designs and their binding data"
+    },
+    {
+      "url": "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "label": "Technical report"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design",
+      "label": "all 211 designs, their predicted structures and scores, and experimental data"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

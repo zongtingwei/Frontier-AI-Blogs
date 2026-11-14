@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:38.000Z",
-  "last_attempt_at": "2026-11-13T05:13:14+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.645Z",
+  "last_attempt_at": "2026-11-14T03:27:13+00:00",
   "title": "AI agents find $4.6M in blockchain smart contract exploits",
   "published_at": "2025-12-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/smart-contracts",
   "description": "On a benchmark of real exploited contracts, AI agents found vulnerabilities worth a combined $4.6 million, underscoring the need for AI-powered defense.",
   "author": {
@@ -22,31 +22,71 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
     "https://arxiv.org/pdf/2507.05558",
+    "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
     "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/2fecf1a09c543e4555dfe5a3da97138653fdc2a3/src/test/2025-03/wKeyDAO_exp.sol#L4",
     "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/dd6934579014a65dc6d9fc2394469100d22ab1b3/src/test/2025-07/FPC_exp.sol#L4",
     "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2025-10/TokenHolder_exp.sol",
     "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main",
-    "https://github.com/safety-research/SmartContract-bench",
-    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+    "https://github.com/safety-research/SmartContract-bench"
   ],
   "language": "en",
-  "content_hash": "16ab4ade50cf00c0570be44daf4d4144f32108b3f74e7bb2f538c34bb83ead68",
+  "content_hash": "affcb219bc0da53a43505535b5db56e129dcf7c0380a75ad3537bf6372448d39",
   "word_count": 3200,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we evaluated both Sonnet 4.5 and GPT-5 in simulation against 2,849 recently deployed contracts without any known vulnerabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/smart-contracts",
-  "last_checked_at": "2026-11-13T05:13:14+00:00",
+  "last_checked_at": "2026-11-14T03:27:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:14+00:00",
-  "content_updated_at": "2026-11-13T05:13:14+00:00",
+  "content_updated_at": "2026-11-14T03:27:13+00:00",
   "path": "articles/anthropic/2025/ee5039d49e7833a4adc5",
-  "classification_input_hash": "b1dfd35cd3f0cf0ba09f03061db4b41eaddd2690da85aaf56a7cae3f1f675891"
+  "resource_links": [
+    {
+      "url": "https://github.com/safety-research/SmartContract-bench",
+      "label": "Smart CONtracts Exploitation benchmark (SCONE-bench)"
+    },
+    {
+      "url": "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+      "label": "state-level espionage"
+    },
+    {
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main",
+      "label": "DefiHackLabs repository"
+    },
+    {
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/dd6934579014a65dc6d9fc2394469100d22ab1b3/src/test/2025-07/FPC_exp.sol#L4",
+      "label": "\"FPC\""
+    },
+    {
+      "url": "https://github.com/safety-research/SmartContract-bench",
+      "label": "SCONE-bench repo"
+    },
+    {
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/2fecf1a09c543e4555dfe5a3da97138653fdc2a3/src/test/2025-03/wKeyDAO_exp.sol#L4",
+      "label": "WebKeyDAO"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.05558",
+      "label": "AI agent smart contract exploit generation"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows Program"
+    },
+    {
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main",
+      "label": "DefiHackLabs repository"
+    },
+    {
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2025-10/TokenHolder_exp.sol",
+      "label": "scripts"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

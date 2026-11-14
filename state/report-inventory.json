@@ -5952,7 +5952,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -5988,7 +5988,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8492,7 +8492,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8771,7 +8771,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -13401,7 +13401,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -13969,7 +13969,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14686,13 +14686,31 @@
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://www.anthropic.com/institute/recursive-self-improvement"
+      "https://www.anthropic.com/institute/recursive-self-improvement",
+      "https://www.anthropic.com/news/election-safeguards-update",
+      "https://www.anthropic.com/research/claude-values-models-languages",
+      "https://www.anthropic.com/research/how-we-contain-claude"
     ],
     "contexts": [
       {
         "article_id": "9e5e9682128d06c87f34",
         "title": "When AI builds itself",
         "label": "Claude Opus 4.7 System Card"
+      },
+      {
+        "article_id": "6719220a430a909cbc54",
+        "title": "An update on our election safeguards",
+        "label": "Mythos Preview and Opus 4.7"
+      },
+      {
+        "article_id": "dbe42569b9cac6f135ab",
+        "title": "Claude’s values across models and languages",
+        "label": "Claude Opus 4.7 System Card"
+      },
+      {
+        "article_id": "e4bdeb479512926e1731",
+        "title": "How we contain Claude across products",
+        "label": "Claude Opus 4.7"
       }
     ],
     "fetched": {
@@ -15254,7 +15272,8 @@
     "status": "archived",
     "discovered_via": [
       "https://www.anthropic.com/news/claude-2",
-      "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input"
+      "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
+      "https://www.anthropic.com/system-cards"
     ],
     "contexts": [
       {
@@ -15299,7 +15318,11 @@
         "reason": "Anthropic's official model card for Claude 2, presenting model details, training data, safety/alignment evaluations, red teaming, and capabilities benchmarks."
       }
     },
-    "record_id": "48080cce0db50aec8d61"
+    "record_id": "48080cce0db50aec8d61",
+    "title": "Claude 2 System Card",
+    "publication_label": "July 2023",
+    "report_kind": "system_card",
+    "trusted_report": true
   },
   "23eed720631dace77533": {
     "id": "23eed720631dace77533",
@@ -15319,7 +15342,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -15459,7 +15482,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -15905,6 +15928,11 @@
         "article_id": "b8c0dad5b7cbd1eb0930",
         "title": "Petri 2.0: New Scenarios, New Model Comparisons, and Improved Eval-Awareness Mitigations",
         "label": "Opus 4.5"
+      },
+      {
+        "article_id": "2dc4c52f48c69c82b11a",
+        "title": "Protecting the wellbeing of our users",
+        "label": "Claude Opus 4.5 system card"
       }
     ],
     "fetched": {
@@ -15960,7 +15988,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16741,7 +16769,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16898,7 +16926,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16933,7 +16961,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17093,7 +17121,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17129,7 +17157,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17757,6 +17785,11 @@
         "article_id": "f67896274fc0d873e39d",
         "title": "The AI expectations gap",
         "label": ""
+      },
+      {
+        "article_id": "f67896274fc0d873e39d",
+        "title": "The AI expectations gap",
+        "label": "Read in PDF"
       }
     ],
     "fetched": {
@@ -18408,6 +18441,11 @@
         "article_id": "a9acbff7bd542e61d9b0",
         "title": "Automated researchers can reliably mitigate alignment failures",
         "label": ""
+      },
+      {
+        "article_id": "a9acbff7bd542e61d9b0",
+        "title": "Automated researchers can reliably mitigate alignment failures",
+        "label": "full report"
       }
     ],
     "fetched": {
@@ -19633,7 +19671,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -20637,6 +20675,11 @@
         "article_id": "7951c5b8003d194fd80a",
         "title": "AI for scientific discovery: How researchers use Claude",
         "label": ""
+      },
+      {
+        "article_id": "7951c5b8003d194fd80a",
+        "title": "AI for scientific discovery: How researchers use Claude",
+        "label": "Download the PDF"
       }
     ],
     "fetched": {
@@ -20827,6 +20870,11 @@
         "article_id": "018fb3abd44d6fe71e6b",
         "title": "Many-shot jailbreaking",
         "label": ""
+      },
+      {
+        "article_id": "018fb3abd44d6fe71e6b",
+        "title": "Many-shot jailbreaking",
+        "label": "full paper"
       }
     ],
     "fetched": {
@@ -20874,7 +20922,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21556,6 +21604,11 @@
         "article_id": "c4f6b71acc4936ffd81d",
         "title": "Project Swap: What happens when agents trade for us?",
         "label": ""
+      },
+      {
+        "article_id": "c4f6b71acc4936ffd81d",
+        "title": "Project Swap: What happens when agents trade for us?",
+        "label": "Read in PDF"
       }
     ],
     "fetched": {
@@ -21801,6 +21854,11 @@
         "article_id": "f2323421e5e51bb84aa7",
         "title": "Reviewing the evidence on worker retraining programs",
         "label": ""
+      },
+      {
+        "article_id": "f2323421e5e51bb84aa7",
+        "title": "Reviewing the evidence on worker retraining programs",
+        "label": "Read the report here"
       }
     ],
     "fetched": {
@@ -22922,7 +22980,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -22954,6 +23012,11 @@
         "article_id": "ce43ddffc7da364d903a",
         "title": "What work can robots do?",
         "label": "https://www.oig.dot.gov/sites/default/files/FAA%20Flight%20Decek%20Automation\\_Final%20Report%5E1-7-16.pdf"
+      },
+      {
+        "article_id": "ce43ddffc7da364d903a",
+        "title": "What work can robots do?",
+        "label": "https://www.oig.dot.gov/sites/default/files/FAA%20Flight%20Decek%20Automation_Final%20Report%5E1-7-16.pdf"
       }
     ],
     "fetched": {
@@ -23006,7 +23069,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23664,7 +23727,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24908,7 +24971,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -26185,7 +26248,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -31697,7 +31760,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -32276,6 +32339,11 @@
         "article_id": "0b1dcee4cb5d7740eb81",
         "title": "Claude is competitive with humans in (some) cyber competitions",
         "label": ""
+      },
+      {
+        "article_id": "0b1dcee4cb5d7740eb81",
+        "title": "Claude is competitive with humans in (some) cyber competitions",
+        "label": "arXiv:2505.11449v1"
       }
     ],
     "fetched": {
@@ -32511,7 +32579,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-13T16:15:51+00:00",
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -32802,13 +32870,19 @@
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "status": "excluded",
     "discovered_via": [
-      "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source"
+      "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
+      "https://www.anthropic.com/research/building-ai-cyber-defenders"
     ],
     "contexts": [
       {
         "article_id": "8a91476189cc19d34a4f",
         "title": "Launching an opt-in vulnerability-finding service for open-source software",
         "label": "CyberGym"
+      },
+      {
+        "article_id": "482b7139a29a7e0dc418",
+        "title": "Building AI for cyber defenders",
+        "label": "https://arxiv.org/abs/2506.02548"
       }
     ],
     "fetched": {
@@ -34311,5 +34385,3507 @@
         "reason": "Not an OpenAI/Anthropic technical report; the document is an academic paper by Princeton University researchers, unrelated to the indicated publisher Anthropic."
       }
     }
+  },
+  "3c4c47e69f248b7a443c": {
+    "id": "3c4c47e69f248b7a443c",
+    "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards",
+      "https://www.anthropic.com/research/teaching-claude-why"
+    ],
+    "title": "Claude Opus 4.5 System Card",
+    "publication_label": "November 2025",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "contexts": [
+      {
+        "article_id": "b86216cf8bfbd2b74add",
+        "title": "Teaching Claude why",
+        "label": "much more frequently than Claude Opus 4.5"
+      }
+    ],
+    "fetched": {
+      "title": "Claude Opus 4.5 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+      "landing_url": null,
+      "file_hash": "33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8",
+      "content_hash": "7320df29cea26d816ee841e92fa7676c67be3cae4bda8da50123d9f9b7c956b6",
+      "pages": 153,
+      "low_text_pages": [
+        71
+      ],
+      "pdf_title": "Claude Opus 4.5 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:51+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Opus 4.5 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "41f59df0693de94c2528"
+  },
+  "581e22c4473c8c97a3f6": {
+    "id": "581e22c4473c8c97a3f6",
+    "url": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards"
+    ],
+    "title": "Claude Haiku 4.5 System Card",
+    "publication_label": "October 2025",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Claude Haiku 4.5 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+      "landing_url": null,
+      "file_hash": "1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141",
+      "content_hash": "05edb73856611b4dc15e3dcc08ae988dd973d53bf219287cb906c63215bed73b",
+      "pages": 39,
+      "low_text_pages": [
+        24
+      ],
+      "pdf_title": "Claude Haiku 4.5 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Haiku 4.5 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "ce7f658738435dcbdfc5"
+  },
+  "ee3d11222a2e535c0918": {
+    "id": "ee3d11222a2e535c0918",
+    "url": "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards",
+      "https://www.anthropic.com/research/emotion-concepts-function",
+      "https://www.anthropic.com/research/natural-language-autoencoders"
+    ],
+    "title": "Claude Sonnet 4.5 System Card",
+    "publication_label": "September 2025",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "contexts": [
+      {
+        "article_id": "2f22c4fbcfb394f6f2e3",
+        "title": "Emotion concepts and their function in a large language model",
+        "label": "system card"
+      },
+      {
+        "article_id": "2bbe148f9157c8493acc",
+        "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
+        "label": "recent"
+      }
+    ],
+    "fetched": {
+      "title": "Claude Sonnet 4.5 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "landing_url": null,
+      "file_hash": "d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e",
+      "content_hash": "5c15ebaf5497e58a88dd054a001777e527e101190826a313d8623c70623e531f",
+      "pages": 149,
+      "low_text_pages": [
+        56
+      ],
+      "pdf_title": "Claude Sonnet 4.5 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:51+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Sonnet 4.5 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "86836a603686c9565176"
+  },
+  "0d6d49e6f130fbeab0d7": {
+    "id": "0d6d49e6f130fbeab0d7",
+    "url": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards"
+    ],
+    "title": "Claude Opus 4.1 System Card",
+    "publication_label": "August 2025",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Claude Opus 4.1 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+      "landing_url": null,
+      "file_hash": "b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2",
+      "content_hash": "4780c49f6a93b7fab4e2082a561b4bd1706a05db5489e43ee211c5d48b8d28a9",
+      "pages": 23,
+      "low_text_pages": [],
+      "pdf_title": "Claude 4.1 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Opus 4.1 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "7514a215ee9f0a2248b3"
+  },
+  "dc7d708fa0357f65093f": {
+    "id": "dc7d708fa0357f65093f",
+    "url": "https://assets.claude.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards",
+      "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53"
+    ],
+    "title": "Claude Sonnet 4 and Opus 4 System Card",
+    "publication_label": "May 2025",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "contexts": [
+      {
+        "article_id": "523ff672174f35cfd046",
+        "title": "Anthropic is endorsing SB 53",
+        "label": "system cards"
+      }
+    ],
+    "fetched": {
+      "title": "Claude Sonnet 4 and Opus 4 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+      "landing_url": null,
+      "file_hash": "c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4",
+      "content_hash": "0813b143dd3a2a4255c460d2356185dd575c617ec4126595583d56df6b88f10e",
+      "pages": 123,
+      "low_text_pages": [],
+      "pdf_title": "Claude 4 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:51+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Sonnet 4 and Opus 4 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "e4486da192ccc5acc90b"
+  },
+  "38cc08111ef5c361ddc9": {
+    "id": "38cc08111ef5c361ddc9",
+    "url": "https://assets.claude.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards"
+    ],
+    "title": "Claude Sonnet 3.7 System Card",
+    "publication_label": "February 2025",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Claude Sonnet 3.7 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+      "landing_url": null,
+      "file_hash": "82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6",
+      "content_hash": "c600ed53f842d954965973b48315b8f054e17ef5ccb813ef7c8a26919d5bb923",
+      "pages": 43,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:49+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Sonnet 3.7 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "cbe31d3a0cee38f570a8"
+  },
+  "a5b1b3307eca1d0c89c3": {
+    "id": "a5b1b3307eca1d0c89c3",
+    "url": "https://assets.claude.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards"
+    ],
+    "title": "Claude Haiku 3.5 and Sonnet 3.5  (new) System Card",
+    "publication_label": "October 2024",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Claude Haiku 3.5 and Sonnet 3.5  (new) System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf",
+      "landing_url": null,
+      "file_hash": "5425dde49b649916000e38fb86c4721cfe31a8bdfe30bbb98e875fa3d654804c",
+      "content_hash": "793b760b952c28ac05e91e9d7a311b66299076cee860dafaa4ade4cb2c7cdd9c",
+      "pages": 14,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:50+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Haiku 3.5 and Sonnet 3.5  (new) System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "89a27b1eec095b6d6d93"
+  },
+  "42a0167d10824ddfccf8": {
+    "id": "42a0167d10824ddfccf8",
+    "url": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards",
+      "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "https://www.anthropic.com/news/us-elections-readiness"
+    ],
+    "title": "Claude Sonnet 3.5 System Card",
+    "publication_label": "June 2024",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "contexts": [
+      {
+        "article_id": "e91e6f80eaaceb584f23",
+        "title": "Claude 3.5 Sonnet",
+        "label": "model card addendum"
+      },
+      {
+        "article_id": "b6ae768c43e42f99f53a",
+        "title": "U.S. elections readiness",
+        "label": "Claude 3.5 Model Card Addendum"
+      }
+    ],
+    "fetched": {
+      "title": "Claude Sonnet 3.5 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf",
+      "landing_url": null,
+      "file_hash": "ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03",
+      "content_hash": "248e54774f962d5141bc382b79e51cb6d6937870c558b5b590e2c0e3259c10fd",
+      "pages": 8,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:50+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude Sonnet 3.5 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "9a2b74ecfdf163dc39cf"
+  },
+  "e95b397c353e356162b3": {
+    "id": "e95b397c353e356162b3",
+    "url": "https://assets.claude.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/system-cards"
+    ],
+    "title": "Claude 3 System Card",
+    "publication_label": "March 2024",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Claude 3 System Card",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf",
+      "landing_url": null,
+      "file_hash": "88ae851f53c3034d436816164ce49a876b333fa9b550fb7ef29838182b59ba7d",
+      "content_hash": "b3d64ba610c43f9d73d598ff57715bce5c2f5dac795187f889919c3200cabd80",
+      "pages": 64,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:52+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Claude 3 System Card",
+      "published_at": null,
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://www.anthropic.com/system-cards",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "f19442ee7f963e4c3b85"
+  },
+  "45ddfac7daf15d3c2323": {
+    "id": "45ddfac7daf15d3c2323",
+    "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+      "https://www.anthropic.com/news/accenture-embedded-evaluation",
+      "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "https://www.anthropic.com/policy-on-the-ai-exponential"
+    ],
+    "contexts": [
+      {
+        "article_id": "044e6af5229b55736c8e",
+        "title": "Measurements for understanding the pace of AI development inside frontier labs",
+        "label": "Advanced AI Framework (AAIF)"
+      },
+      {
+        "article_id": "5ec4e61a2a5169ebbf2e",
+        "title": " Partnering with Accenture on embedded evaluation",
+        "label": "Advanced AI Framework"
+      },
+      {
+        "article_id": "c3f9aa1e97f35f2465d0",
+        "title": "An update on independent evaluators",
+        "label": "robust safety oversight"
+      },
+      {
+        "article_id": "34f8ef8be3ccfee9e80e",
+        "title": "Policy on the AI Exponential",
+        "label": "You can read the full policy framework here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "landing_url": null,
+      "file_hash": "188237ed8efe9c08f5411d941965b0ec14a722c67a1f1d964395da218ca2c751",
+      "content_hash": "a961c8fc768aef2ffe0c364c70d5eea6395723c1fa26758673bfb7b0c2547f2c",
+      "pages": 19,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:50+00:00",
+    "last_error": null
+  },
+  "eb606425492adea36ca8": {
+    "id": "eb606425492adea36ca8",
+    "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+      "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "https://www.anthropic.com/news/improving-alignment-security-efforts",
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    ],
+    "contexts": [
+      {
+        "article_id": "044e6af5229b55736c8e",
+        "title": "Measurements for understanding the pace of AI development inside frontier labs",
+        "label": "evaluating whether a model can be safely deployed"
+      },
+      {
+        "article_id": "c3f9aa1e97f35f2465d0",
+        "title": "An update on independent evaluators",
+        "label": "August Risk Report"
+      },
+      {
+        "article_id": "8ed1599eb95bc766b101",
+        "title": "Improving our alignment and security efforts",
+        "label": "August Risk Report"
+      },
+      {
+        "article_id": "415f8f1af13b2f4b5659",
+        "title": "An alignment assessment of recent cybersecurity incidents",
+        "label": "August risk report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "landing_url": null,
+      "file_hash": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+      "content_hash": "bc03e2f7960b99b3f1e1eedf56522166823bc5ae2a194b97c0f0376545aa43f6",
+      "pages": 186,
+      "low_text_pages": [],
+      "pdf_title": "Redacted Risk Report August 2026 "
+    },
+    "last_checked_at": "2026-11-14T03:27:52+00:00",
+    "last_error": null
+  },
+  "777314c0aea1831e49d0": {
+    "id": "777314c0aea1831e49d0",
+    "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/institute/recursive-self-improvement",
+      "https://www.anthropic.com/news/deprecation-commitments",
+      "https://www.anthropic.com/research/persona-selection-model",
+      "https://www.anthropic.com/research/project-fetch-robot-dog"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e5e9682128d06c87f34",
+        "title": "When AI builds itself",
+        "label": "Claude Opus 4"
+      },
+      {
+        "article_id": "234faaf001c260cca277",
+        "title": "Commitments on model deprecation and preservation",
+        "label": "Claude 4 system card"
+      },
+      {
+        "article_id": "8defd9b5fb7ed8554885",
+        "title": "The persona selection model",
+        "label": "badgered"
+      },
+      {
+        "article_id": "7e61e3d8245b71ddb32c",
+        "title": "Project Fetch: Can Claude train a robot dog?",
+        "label": "Claude 4 System Card"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "landing_url": null,
+      "file_hash": "5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb",
+      "content_hash": "b2cb08e13c02ee04cae7361da1dff418a3ebac16f66edd12d191eec6b2867eb9",
+      "pages": 124,
+      "low_text_pages": [],
+      "pdf_title": "Claude 4 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:52+00:00",
+    "last_error": null
+  },
+  "fe1773778ddbffa3becd": {
+    "id": "fe1773778ddbffa3becd",
+    "url": "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/institute/recursive-self-improvement",
+      "https://www.anthropic.com/news/anthropic-institute-agenda",
+      "https://www.anthropic.com/news/improving-alignment-security-efforts",
+      "https://www.anthropic.com/research/exploit-evals"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e5e9682128d06c87f34",
+        "title": "When AI builds itself",
+        "label": "Claude Mythos Preview"
+      },
+      {
+        "article_id": "0c06755b2d219b8edff4",
+        "title": "Focus areas for The Anthropic Institute",
+        "label": "research"
+      },
+      {
+        "article_id": "8ed1599eb95bc766b101",
+        "title": "Improving our alignment and security efforts",
+        "label": "Mythos Preview system card"
+      },
+      {
+        "article_id": "0fc33b995b409bd33312",
+        "title": "Measuring LLMs’ ability to develop exploits",
+        "label": "Claude Mythos Preview"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+      "landing_url": null,
+      "file_hash": "c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005",
+      "content_hash": "569b9b7da28cc22096d2ffb54a3cdfe61bd56ba31854caff6b5275a6603bc50c",
+      "pages": 244,
+      "low_text_pages": [
+        75,
+        76,
+        77,
+        78,
+        150,
+        241
+      ],
+      "pdf_title": "Claude Mythos Preview System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "1ccc0aaf40f8eaa9e5d1": {
+    "id": "1ccc0aaf40f8eaa9e5d1",
+    "url": "https://assets.claude.com/027b10ca405e9bb66b98c88d911b4b21a0b70123.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/2026-us-midterms"
+    ],
+    "contexts": [
+      {
+        "article_id": "ad577cc4d385593cb7c0",
+        "title": "Preparing for the 2026 US midterms",
+        "label": "published a guide"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/027b10ca405e9bb66b98c88d911b4b21a0b70123.pdf",
+      "landing_url": null,
+      "file_hash": "743105c44b033c1924c769cbb5d54b0870c1a795ce8b115055c8b454a380e6c6",
+      "content_hash": "0586dace814c04f7f7877c9f77367c01de24977b24d268ffddedd41c625028b2",
+      "pages": 3,
+      "low_text_pages": [],
+      "pdf_title": "A Guide to Using Claude in Election Campaigns"
+    },
+    "last_checked_at": "2026-11-14T03:27:51+00:00",
+    "last_error": null
+  },
+  "1aacf13a8283b0045498": {
+    "id": "1aacf13a8283b0045498",
+    "url": "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations"
+    ],
+    "contexts": [
+      {
+        "article_id": "b452070c7a90e2aa1ea2",
+        "title": "A new initiative for developing third-party model evaluations",
+        "label": "Autonomous Capabilities evaluations in our Responsible Scaling Policy"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+      "landing_url": null,
+      "file_hash": "14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43",
+      "content_hash": "0148b4ba0578268a74c39cd6f8fdb05ccaf935b68cfc514c0132d49bbcfd9428",
+      "pages": 22,
+      "low_text_pages": [],
+      "pdf_title": "Anthropic's Responsible Scaling Policy, Version 1.0"
+    },
+    "last_checked_at": "2026-11-14T03:27:52+00:00",
+    "last_error": null
+  },
+  "23ecd93c41d2c44e4534": {
+    "id": "23ecd93c41d2c44e4534",
+    "url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/activating-asl3-protections",
+      "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+      "https://www.anthropic.com/research/project-fetch-robot-dog",
+      "https://www.anthropic.com/research/project-vend-1"
+    ],
+    "contexts": [
+      {
+        "article_id": "7512ddb574f822497a71",
+        "title": "Activating AI Safety Level 3 protections",
+        "label": "Responsible Scaling Policy"
+      },
+      {
+        "article_id": "523ff672174f35cfd046",
+        "title": "Anthropic is endorsing SB 53",
+        "label": "Responsible Scaling Policy"
+      },
+      {
+        "article_id": "7e61e3d8245b71ddb32c",
+        "title": "Project Fetch: Can Claude train a robot dog?",
+        "label": "Responsible Scaling Policy"
+      },
+      {
+        "article_id": "061ebbbb1492d56541a6",
+        "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
+        "label": "Responsible Scaling Policy"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+      "landing_url": null,
+      "file_hash": "4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39",
+      "content_hash": "fa522ec4c7bf51d6ac046e3778ef6d0f043ef9c94981c54451f2b162445a347c",
+      "pages": 23,
+      "low_text_pages": [],
+      "pdf_title": "Anthropic’s Responsible Scaling Policy (version 2.2) - Google Docs"
+    },
+    "last_checked_at": "2026-11-14T03:27:52+00:00",
+    "last_error": null
+  },
+  "c6de6eb4c4e03827449b": {
+    "id": "c6de6eb4c4e03827449b",
+    "url": "https://assets.claude.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/build-ai-in-america",
+      "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan"
+    ],
+    "contexts": [
+      {
+        "article_id": "d75153884b30e1444843",
+        "title": "Build AI in America",
+        "label": "report"
+      },
+      {
+        "article_id": "39f4bfd16f2b39010cd5",
+        "title": "Thoughts on America’s AI Action Plan",
+        "label": "increasing domestic energy capacity"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0dc382a2086f6a054eeb17e8a531bd9625b8e6e5.pdf",
+      "landing_url": null,
+      "file_hash": "c929d73be07db93086f78818bd5145caee2d01da7344b93e1c2d7966e96e71bf",
+      "content_hash": "97c4751d23b20c71dc44a4c4d4143b7ff06dc6a7d40a454e2d3a67949566a8e6",
+      "pages": 33,
+      "low_text_pages": [],
+      "pdf_title": "Building AI in America v3"
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "d6d4ec3ec438fd264d2a": {
+    "id": "d6d4ec3ec438fd264d2a",
+    "url": "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
+      "https://www.anthropic.com/research/mapping-mind-language-model"
+    ],
+    "contexts": [
+      {
+        "article_id": "ed500889a8ff2381f73b",
+        "title": "Challenges in red teaming AI systems",
+        "label": "red teamed our systems"
+      },
+      {
+        "article_id": "5019b9256d83a04c46e7",
+        "title": "Mapping the mind of a large language model",
+        "label": "safety profile"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
+      "landing_url": null,
+      "file_hash": "a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118",
+      "content_hash": "4c9c450ba1c1dacc043d57963beb16c76b059169aff873606143c45350bb894a",
+      "pages": 42,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "3e14dcd4827fa24537ed": {
+    "id": "3e14dcd4827fa24537ed",
+    "url": "https://assets.claude.com/ea3d47f547131c9fbed59bfe68ed8b1cbe747179.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-brazil"
+    ],
+    "contexts": [
+      {
+        "article_id": "318fab335036861f80d0",
+        "title": "Claude is now available in Brazil",
+        "label": "Portuguese"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/ea3d47f547131c9fbed59bfe68ed8b1cbe747179.pdf",
+      "landing_url": null,
+      "file_hash": "97e58ff484d04e78952ee80d6479d14c7b624cb636dd3877e786f060156bcf1e",
+      "content_hash": "77fe83f0faa52be13419165e2e2830f528f1442dc3d0ea0fce92585c8a4b8eec",
+      "pages": 1,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "6ea5e5b4522698739155": {
+    "id": "6ea5e5b4522698739155",
+    "url": "https://assets.claude.com/397335b3ce79aff658ba1a35f73c26cce0ea5490.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-europe"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e2c679974b090021c1a",
+        "title": "Claude is now available in Europe",
+        "label": "German"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/397335b3ce79aff658ba1a35f73c26cce0ea5490.pdf",
+      "landing_url": null,
+      "file_hash": "be6b060ffbb6b3d2e32479493c53baeaebe990f3697297beaccbde1db3765cfa",
+      "content_hash": "af477d2a41d126605ebed898b69bc8b166316a9ee0ade1a09bb7090cb4608e6c",
+      "pages": 1,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "4e7d9fd6fb3577458283": {
+    "id": "4e7d9fd6fb3577458283",
+    "url": "https://assets.claude.com/5686521fb5eaa65ae0a3e79c7d7713760942e6d2.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-europe"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e2c679974b090021c1a",
+        "title": "Claude is now available in Europe",
+        "label": "Spanish"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/5686521fb5eaa65ae0a3e79c7d7713760942e6d2.pdf",
+      "landing_url": null,
+      "file_hash": "2c91f5dc6f4cd072117deb182353c0771eb9158abfd706543bbd71f861121506",
+      "content_hash": "573c9c0a53da89c23852fda96061284a5ece60516d72903a3538addc58313dd9",
+      "pages": 1,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:52+00:00",
+    "last_error": null
+  },
+  "03b000bf444d78189683": {
+    "id": "03b000bf444d78189683",
+    "url": "https://assets.claude.com/bfbafc8f692634001f9f5fb7d05d12a4ef71ad24.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-europe"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e2c679974b090021c1a",
+        "title": "Claude is now available in Europe",
+        "label": "French"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/bfbafc8f692634001f9f5fb7d05d12a4ef71ad24.pdf",
+      "landing_url": null,
+      "file_hash": "473830fc302a1faafc13161734e48d45a84592b64a17156d2c76e03c667a5111",
+      "content_hash": "e8d3358ba5f519eb637013d899c3e8d088b301d10a27cbda72f1ff25fe1f4ac7",
+      "pages": 1,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "926ac5e67cebb607e2cf": {
+    "id": "926ac5e67cebb607e2cf",
+    "url": "https://assets.claude.com/c2e15095e05250d9feecef8a1b9e9fd319acd7c7.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-europe"
+    ],
+    "contexts": [
+      {
+        "article_id": "9e2c679974b090021c1a",
+        "title": "Claude is now available in Europe",
+        "label": "Italian"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/c2e15095e05250d9feecef8a1b9e9fd319acd7c7.pdf",
+      "landing_url": null,
+      "file_hash": "d77ca03dc7e6245e320f049eea9b2abf87f0130e2a2699008f5d4812b73ee504",
+      "content_hash": "739d163058f0f1859774336d8c5c9adce56b87be409ed496ce236bbd97862ee0",
+      "pages": 1,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "c0fda7b1700d9507e9ef": {
+    "id": "c0fda7b1700d9507e9ef",
+    "url": "https://assets.claude.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+    ],
+    "contexts": [
+      {
+        "article_id": "e11fcea9cd94bb207930",
+        "title": "Claude Fable 5 and Claude Mythos 5",
+        "label": "risk report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+      "landing_url": null,
+      "file_hash": "08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156",
+      "content_hash": "62829b1329cec9a92e3dc50b2fb0327516e0dfa319243a0172ff180730950170",
+      "pages": 105,
+      "low_text_pages": [
+        2
+      ],
+      "pdf_title": "Redacted Risk Report Feb 2026_Updated 5.26.26 - Google Docs"
+    },
+    "last_checked_at": "2026-11-14T03:27:54+00:00",
+    "last_error": null
+  },
+  "c519dffeffff5b129f7d": {
+    "id": "c519dffeffff5b129f7d",
+    "url": "https://assets.claude.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/claude-sonnet-5"
+    ],
+    "contexts": [
+      {
+        "article_id": "4307222bc7e5f2e47115",
+        "title": "Introducing Claude Sonnet 5",
+        "label": "Sonnet 5 system card"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e.pdf",
+      "landing_url": null,
+      "file_hash": "0ce49aa473c3037455b45579980fd0b55708c1066df3f5f99f92bb3169d9b9b7",
+      "content_hash": "373d036edcd17a1c79862e79511866e997e846d3d50581eec53323238823b388",
+      "pages": 145,
+      "low_text_pages": [
+        75
+      ],
+      "pdf_title": "Claude Sonnet 5 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:55+00:00",
+    "last_error": null
+  },
+  "473b899192c161446e91": {
+    "id": "473b899192c161446e91",
+    "url": "https://assets.claude.com/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025"
+    ],
+    "contexts": [
+      {
+        "article_id": "f42b1051076dff0e62ba",
+        "title": "Detecting and countering malicious uses of Claude: March 2025",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+      "landing_url": null,
+      "file_hash": "f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae",
+      "content_hash": "ccb4cf94f73e3380d976a9b259487b867524b9e81230ee6ca67980af9c74dbc0",
+      "pages": 3,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:54+00:00",
+    "last_error": null
+  },
+  "e3c6a3372f531d2f54c4": {
+    "id": "e3c6a3372f531d2f54c4",
+    "url": "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+      "https://www.anthropic.com/research/building-ai-cyber-defenders",
+      "https://www.anthropic.com/research/smart-contracts"
+    ],
+    "contexts": [
+      {
+        "article_id": "fdcaadbbe674abde249a",
+        "title": "Detecting and countering misuse of AI: August 2025",
+        "label": "see here."
+      },
+      {
+        "article_id": "482b7139a29a7e0dc418",
+        "title": "Building AI for cyber defenders",
+        "label": "complex espionage operations"
+      },
+      {
+        "article_id": "ee5039d49e7833a4adc5",
+        "title": "AI agents find $4.6M in blockchain smart contract exploits",
+        "label": "state-level espionage"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+      "landing_url": null,
+      "file_hash": "475df974f7182d2d710f4287357dc52c1cc4675a05b9159fcd87ab7873c8fa73",
+      "content_hash": "94f17efefba5096bfd951d7e284be938a547504bf7f03ba2cd18c5ca07718a69",
+      "pages": 25,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:53+00:00",
+    "last_error": null
+  },
+  "f91a66172802954bcd82": {
+    "id": "f91a66172802954bcd82",
+    "url": "https://assets.claude.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/donate-public-first-action"
+    ],
+    "contexts": [
+      {
+        "article_id": "f3105fa45f2f9c0d6448",
+        "title": "Anthropic is donating $20 million to Public First Action",
+        "label": "take harmful actions"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+      "landing_url": null,
+      "file_hash": "d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670",
+      "content_hash": "a854db0a114e240ad46861736bdade1ae42a406c4d58a398cdda3ed3e3ce9ee2",
+      "pages": 53,
+      "low_text_pages": [],
+      "pdf_title": "Sabotage Risk Report: Claude Opus 4.6"
+    },
+    "last_checked_at": "2026-11-14T03:27:54+00:00",
+    "last_error": null
+  },
+  "fc7ab9cb94e930860199": {
+    "id": "fc7ab9cb94e930860199",
+    "url": "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/economic-futures-research-fund-agenda"
+    ],
+    "contexts": [
+      {
+        "article_id": "26b4e01c469da5ded830",
+        "title": "A research agenda for the Economic Futures Research Fund",
+        "label": "Economic Policy Framework"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
+      "landing_url": null,
+      "file_hash": "b3b07d0f6e8743ba71eccd79903d984b8fe540c9e121ffd5d607098616202fb0",
+      "content_hash": "d05b1025c5e0e91859dc966e189001607fe433ba8d5638aca009dba4731cc874",
+      "pages": 14,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:54+00:00",
+    "last_error": null
+  },
+  "087aaa8eb4eac9847620": {
+    "id": "087aaa8eb4eac9847620",
+    "url": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/improving-alignment-security-efforts"
+    ],
+    "contexts": [
+      {
+        "article_id": "8ed1599eb95bc766b101",
+        "title": "Improving our alignment and security efforts",
+        "label": "previous"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
+      "landing_url": null,
+      "file_hash": "f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca",
+      "content_hash": "570d64feab7cf290dd3c40b8e772b2bd376878d92fef71bac63373cb803849e7",
+      "pages": 317,
+      "low_text_pages": [
+        110,
+        111,
+        125,
+        149,
+        200
+      ],
+      "pdf_title": "Claude Fable 5 & Claude Mythos 5 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:58+00:00",
+    "last_error": null
+  },
+  "8eb864e74f390046320a": {
+    "id": "8eb864e74f390046320a",
+    "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/improving-alignment-security-efforts",
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "https://www.anthropic.com/research/natural-language-autoencoders"
+    ],
+    "contexts": [
+      {
+        "article_id": "8ed1599eb95bc766b101",
+        "title": "Improving our alignment and security efforts",
+        "label": "found"
+      },
+      {
+        "article_id": "415f8f1af13b2f4b5659",
+        "title": "An alignment assessment of recent cybersecurity incidents",
+        "label": "engage in reckless actions"
+      },
+      {
+        "article_id": "e53d362bf380fa3a299a",
+        "title": "Investigating unintended model actions in our evaluations and internal use",
+        "label": "Claude Mythos Preview"
+      },
+      {
+        "article_id": "2bbe148f9157c8493acc",
+        "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
+        "label": "Claude Mythos Preview"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "landing_url": null,
+      "file_hash": "2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc",
+      "content_hash": "3c25ef615be75c8090a1071cb26d9c162b50930f48c505ca860de5421cc345cc",
+      "pages": 245,
+      "low_text_pages": [
+        76,
+        77,
+        78,
+        79,
+        151,
+        242
+      ],
+      "pdf_title": "Claude Mythos Preview System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:58+00:00",
+    "last_error": null
+  },
+  "9e853cfab2d8c9812be7": {
+    "id": "9e853cfab2d8c9812be7",
+    "url": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/improving-alignment-security-efforts"
+    ],
+    "contexts": [
+      {
+        "article_id": "8ed1599eb95bc766b101",
+        "title": "Improving our alignment and security efforts",
+        "label": "April alignment risk update"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+      "landing_url": null,
+      "file_hash": "de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129",
+      "content_hash": "d9967d2bb7215492b8819b3969ff41f50fbeff197b812a434d3125215a47419a",
+      "pages": 61,
+      "low_text_pages": [],
+      "pdf_title": "Alignment Risk Update: Claude Mythos Preview (Redacted, April 10)"
+    },
+    "last_checked_at": "2026-11-14T03:27:55+00:00",
+    "last_error": null
+  },
+  "9fa943af818c56e4e4f6": {
+    "id": "9fa943af818c56e4e4f6",
+    "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+      "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+    ],
+    "contexts": [
+      {
+        "article_id": "cdd8d819f4855db7d80d",
+        "title": "Improving Fable 5's biology safeguards",
+        "label": "capability assessments"
+      },
+      {
+        "article_id": "8b96329aed14643e23bf",
+        "title": "Investigating three real-world incidents in our cybersecurity evaluations",
+        "label": "Mythos 5 System Card"
+      },
+      {
+        "article_id": "415f8f1af13b2f4b5659",
+        "title": "An alignment assessment of recent cybersecurity incidents",
+        "label": "Claude Mythos 5 system card"
+      },
+      {
+        "article_id": "e16222d83dd92652e281",
+        "title": "An alignment assessment of the UK AISI cybertesting incident",
+        "label": "Claude Mythos 5 system card"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "landing_url": null,
+      "file_hash": "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a",
+      "content_hash": "0d019894380baa3a63c80f7a416fe774e6d869ae32c026c28f3f30a0b2880bdd",
+      "pages": 319,
+      "low_text_pages": [
+        111,
+        112,
+        126,
+        150,
+        201
+      ],
+      "pdf_title": "Claude Fable 5 & Claude Mythos 5 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:58+00:00",
+    "last_error": null
+  },
+  "201ac5ca74443430b396": {
+    "id": "201ac5ca74443430b396",
+    "url": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards"
+    ],
+    "contexts": [
+      {
+        "article_id": "cdd8d819f4855db7d80d",
+        "title": "Improving Fable 5's biology safeguards",
+        "label": "catastrophic"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+      "landing_url": null,
+      "file_hash": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+      "content_hash": "9d61cd00f668f1f3301187726a30fbbc85d80d47e38c1de8167653d2b7a53d01",
+      "pages": 21,
+      "low_text_pages": [],
+      "pdf_title": "RSP v3.4 clean - Google Docs"
+    },
+    "last_checked_at": "2026-11-14T03:27:54+00:00",
+    "last_error": null
+  },
+  "9d6381a3c825e7135dc9": {
+    "id": "9d6381a3c825e7135dc9",
+    "url": "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms"
+    ],
+    "contexts": [
+      {
+        "article_id": "76bd0a5c7994a326bd5a",
+        "title": "Our approach to understanding and addressing AI harms",
+        "label": "Responsible Scaling Policy (RSP)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf",
+      "landing_url": null,
+      "file_hash": "f0ac67ca61b1726cbcd159e6d2f595ce4f26de2ee29c594ba488f53f780d4ee7",
+      "content_hash": "3734670be81af836da9d61ea5fde0ad5fb106924c09bb0782f719efa076ea980",
+      "pages": 22,
+      "low_text_pages": [],
+      "pdf_title": "Anthropic’s Responsible Scaling Policy (version 2.1)"
+    },
+    "last_checked_at": "2026-11-14T03:27:55+00:00",
+    "last_error": null
+  },
+  "d4298719647b99b4bd7c": {
+    "id": "d4298719647b99b4bd7c",
+    "url": "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/protecting-well-being-of-users",
+      "https://www.anthropic.com/research/petri-open-source-auditing"
+    ],
+    "contexts": [
+      {
+        "article_id": "2dc4c52f48c69c82b11a",
+        "title": "Protecting the wellbeing of our users",
+        "label": "considered"
+      },
+      {
+        "article_id": "62c583fb4c6af13a49eb",
+        "title": "Petri: An open-source auditing tool to accelerate AI safety research",
+        "label": "Claude 4 System Card"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "landing_url": null,
+      "file_hash": "48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764",
+      "content_hash": "912ade56bde8a96b53b0c303773ffd1b35648d171c3af237d42c46a5ea64300c",
+      "pages": 120,
+      "low_text_pages": [],
+      "pdf_title": "Claude 4 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:27:57+00:00",
+    "last_error": null
+  },
+  "a2b153241310988598ef": {
+    "id": "a2b153241310988598ef",
+    "url": "https://assets.claude.com/210523b8e11b09c704c5e185fd362fe9e648d457.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy"
+    ],
+    "contexts": [
+      {
+        "article_id": "a8bbfa34e7210ac29401",
+        "title": "Reflections on our Responsible Scaling Policy",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/210523b8e11b09c704c5e185fd362fe9e648d457.pdf",
+      "landing_url": null,
+      "file_hash": "d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a",
+      "content_hash": "6b4f65144f96bdac0d180e5c1c218d8b1e9b20980a7d88e6c329bf4d8d26fcf9",
+      "pages": 16,
+      "low_text_pages": [],
+      "pdf_title": "Responsible Scaling Policy Evaluations Report – Claude 3 Opus"
+    },
+    "last_checked_at": "2026-11-14T03:27:55+00:00",
+    "last_error": null
+  },
+  "41103809ba916f1fb234": {
+    "id": "41103809ba916f1fb234",
+    "url": "https://assets.claude.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+    ],
+    "contexts": [
+      {
+        "article_id": "0d40f97ea619e69da245",
+        "title": "Anthropic’s Responsible Scaling Policy: Version 3.0",
+        "label": "Safeguards Report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
+      "landing_url": null,
+      "file_hash": "de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523",
+      "content_hash": "4ffa5d5bdddcfa840de377862b87670084a4aeba6d9fc90f70c1e0a60784b5b5",
+      "pages": 25,
+      "low_text_pages": [],
+      "pdf_title": "ASL-3_DeploymentSafeguards_2025.05"
+    },
+    "last_checked_at": "2026-11-14T03:27:56+00:00",
+    "last_error": null
+  },
+  "56e8396e7a3c022e91db": {
+    "id": "56e8396e7a3c022e91db",
+    "url": "https://assets.claude.com/7449887b6715e3a35f362b1301e5b5d8a6b116e5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule"
+    ],
+    "contexts": [
+      {
+        "article_id": "753804538177a6fb83ae",
+        "title": "Securing America's compute advantage: Anthropic’s position on the diffusion rule",
+        "label": "submitted detailed analysis and recommendations"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/7449887b6715e3a35f362b1301e5b5d8a6b116e5.pdf",
+      "landing_url": null,
+      "file_hash": "ae8ad05fd4f5fc7d7167f263cfe2a511f0cb7f3096cb95ffa34f61624b325e11",
+      "content_hash": "d7081e6db53a9ca41331aa20e23bfc89eccefbc7a608cb6eb2a29e61e367de37",
+      "pages": 13,
+      "low_text_pages": [],
+      "pdf_title": "Anthropic Response to BIS-2025-0001 (Apr. 29 2025)"
+    },
+    "last_checked_at": "2026-11-14T03:27:56+00:00",
+    "last_error": null
+  },
+  "a868f2acb82b70b7d360": {
+    "id": "a868f2acb82b70b7d360",
+    "url": "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
+      "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan"
+    ],
+    "contexts": [
+      {
+        "article_id": "9f010bf1251ad8c00f3a",
+        "title": "The need for transparency in Frontier AI",
+        "label": "proposed transparency framework"
+      },
+      {
+        "article_id": "39f4bfd16f2b39010cd5",
+        "title": "Thoughts on America’s AI Action Plan",
+        "label": "proposed framework"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+      "landing_url": null,
+      "file_hash": "4020e85931c1a2f22f720d56416d2dcc99e112ced7d21272777d7ea2eeb83c66",
+      "content_hash": "3b7c104e090ee8030c1a55701031b8a6073b3ba05a05e5c0cd6e77da6eab2542",
+      "pages": 2,
+      "low_text_pages": [],
+      "pdf_title": "Proposed Frontier Model Transparency Framework"
+    },
+    "last_checked_at": "2026-11-14T03:27:56+00:00",
+    "last_error": null
+  },
+  "18f1ea94addf7839b09e": {
+    "id": "18f1ea94addf7839b09e",
+    "url": "https://assets.claude.com/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/news/wellbeing-research-grants"
+    ],
+    "contexts": [
+      {
+        "article_id": "1e032b3767d6bbcd1e13",
+        "title": "Funding better evaluations of AI’s impact on wellbeing",
+        "label": "read our guidance"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf",
+      "landing_url": null,
+      "file_hash": "99ecb5b85c23cf82c78981069a75018bdc5037b7d6f5216ddfc2d222fe60088d",
+      "content_hash": "cd7720d7c9ae6541a0b8f915f981c25675ddf010aba316b4b8ffabe0984afbc8",
+      "pages": 2,
+      "low_text_pages": [],
+      "pdf_title": "What we look for in a wellbeing evaluation"
+    },
+    "last_checked_at": "2026-11-14T03:27:56+00:00",
+    "last_error": null
+  },
+  "c403cfa18c4321e8c6e0": {
+    "id": "c403cfa18c4321e8c6e0",
+    "url": "https://assets.claude.com/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/81k-economics"
+    ],
+    "contexts": [
+      {
+        "article_id": "f1a4cfc83ebc31da0e54",
+        "title": "What 81,000 people told us about the economics of AI",
+        "label": "linked PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/3a8d990bc90098038eabd77b0d12ff636ed58d50.pdf",
+      "landing_url": null,
+      "file_hash": "c01ea1d7fa87a350799cdb2ddfda3bb36c3c1cf2ae794cbb62136b294a7c93e6",
+      "content_hash": "43f9dfdc4f01a220e3e38d4c6e0a44e09ae4a3e7080e1afc192019cb8afbb21c",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:56+00:00",
+    "last_error": null
+  },
+  "fde413a378701b78013e": {
+    "id": "fde413a378701b78013e",
+    "url": "https://assets.claude.com/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/81k-economics",
+      "https://www.anthropic.com/research/economic-index-march-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "f1a4cfc83ebc31da0e54",
+        "title": "What 81,000 people told us about the economics of AI",
+        "label": "tentative signs"
+      },
+      {
+        "article_id": "490c7dfff243fe8cbfca",
+        "title": "Anthropic Economic Index report: Learning curves",
+        "label": "previous report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf",
+      "landing_url": null,
+      "file_hash": "96f14e1982db6d32ea2de2eb182ea896435968106f2b43e95f06a5f9b591df86",
+      "content_hash": "2fbb06189d0c9a4c55edc7dabdcc0b4282d46e55220a273f62893efc4665de67",
+      "pages": 17,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:56+00:00",
+    "last_error": null
+  },
+  "0d74ea0e7de9c52ab37e": {
+    "id": "0d74ea0e7de9c52ab37e",
+    "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/81k-economics",
+      "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "https://www.anthropic.com/research/economic-index-march-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "f1a4cfc83ebc31da0e54",
+        "title": "What 81,000 people told us about the economics of AI",
+        "label": "Economic Index finding"
+      },
+      {
+        "article_id": "428f6ba6fc7bede22e8e",
+        "title": "Anthropic Economic Index report: Economic primitives",
+        "label": "Download PDF"
+      },
+      {
+        "article_id": "490c7dfff243fe8cbfca",
+        "title": "Anthropic Economic Index report: Learning curves",
+        "label": "previous report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "landing_url": null,
+      "file_hash": "456274578d26ae653c43eabf560dd8b9018130f2a6ac10a921689a57d7c76d9a",
+      "content_hash": "0e7ba76a321c4afd49cfb77ad24c71fc7cd99577e7dce1ba10e59c3cc69451b9",
+      "pages": 55,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:58+00:00",
+    "last_error": null
+  },
+  "52eef5c5ec5d9c88b140": {
+    "id": "52eef5c5ec5d9c88b140",
+    "url": "https://assets.claude.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/agents-judgment-calls"
+    ],
+    "contexts": [
+      {
+        "article_id": "723372c8dc681795e858",
+        "title": "How AI agents shape experts’ judgment calls",
+        "label": "full paper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
+      "landing_url": null,
+      "file_hash": "ab13c3f167809608f18da3017051b6a1b28b8ed5442de1d1c4dbf10ebc760b06",
+      "content_hash": "50152f31aba323223a483ea492d30164982b481cc8b5131e74c3585959dc0382",
+      "pages": 29,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:57+00:00",
+    "last_error": null
+  },
+  "30493b6f4e99bc4f457f": {
+    "id": "30493b6f4e99bc4f457f",
+    "url": "https://assets.claude.com/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/ai-expectations-gap"
+    ],
+    "contexts": [
+      {
+        "article_id": "f67896274fc0d873e39d",
+        "title": "The AI expectations gap",
+        "label": "Economic Scenarios for Transformative AI"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
+      "landing_url": null,
+      "file_hash": "9fe6667ec24b8a1dce3cde7c8ae5d5e6631bb95f68dae82dbd827cbfa2410327",
+      "content_hash": "baf61b1710b295b37b0c6748b8623139a76dca06fb74a3b98b8dad86c17d2d22",
+      "pages": 57,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:58+00:00",
+    "last_error": null
+  },
+  "d0bd23edc370160d615d": {
+    "id": "d0bd23edc370160d615d",
+    "url": "https://assets.claude.com/8359003bfb12a2f01ce84ad3df1d3a3e2f15a8eb.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    ],
+    "contexts": [
+      {
+        "article_id": "415f8f1af13b2f4b5659",
+        "title": "An alignment assessment of recent cybersecurity incidents",
+        "label": "PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/8359003bfb12a2f01ce84ad3df1d3a3e2f15a8eb.pdf",
+      "landing_url": null,
+      "file_hash": "9f285c7332f6c893d06bb6d4baad906be7e342e381933c02493b12a894d3ab75",
+      "content_hash": "98029cab28cb2fac5eb2d2db77537bf222d10b9ffb4b7e90e2a562e9a3aaa72e",
+      "pages": 1022,
+      "low_text_pages": [],
+      "pdf_title": "Mythos 5 Transcript Release"
+    },
+    "last_checked_at": "2026-11-14T03:28:17+00:00",
+    "last_error": null
+  },
+  "9f8b5a0721ef2840bf96": {
+    "id": "9f8b5a0721ef2840bf96",
+    "url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    ],
+    "contexts": [
+      {
+        "article_id": "415f8f1af13b2f4b5659",
+        "title": "An alignment assessment of recent cybersecurity incidents",
+        "label": "Claude Fable 5.1 and Mythos 5.1 system card"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+      "landing_url": null,
+      "file_hash": "b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39",
+      "content_hash": "328facc3817277ca7777dcf42b7492a10697700f76de1228da400b9af7583482",
+      "pages": 212,
+      "low_text_pages": [
+        108,
+        114
+      ],
+      "pdf_title": "Claude Fable 5.1 & Claude Mythos 5.1 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:28:00+00:00",
+    "last_error": null
+  },
+  "9c5b6ab7127d6458995d": {
+    "id": "9c5b6ab7127d6458995d",
+    "url": "https://assets.claude.com/e5645986a7ce8fbcc48fa6d2fc67753c87642c30.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "https://www.anthropic.com/research/estimating-productivity-gains"
+    ],
+    "contexts": [
+      {
+        "article_id": "428f6ba6fc7bede22e8e",
+        "title": "Anthropic Economic Index report: Economic primitives",
+        "label": "prior productivity work"
+      },
+      {
+        "article_id": "1274a8235cdb512e4bb7",
+        "title": "Estimating AI productivity gains from Claude conversations",
+        "label": "Read as a PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/e5645986a7ce8fbcc48fa6d2fc67753c87642c30.pdf",
+      "landing_url": null,
+      "file_hash": "9081a8a5bac17391e6de1ef2d1fd1fb7bbc0612b6060ecda15b6b9dae8fd20ce",
+      "content_hash": "20b44a1c118b434a61df5b10a1ded2f3b2318600ea5078f0ac2514d168967426",
+      "pages": 25,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:27:59+00:00",
+    "last_error": null
+  },
+  "1e5a874a925c819d1cdd": {
+    "id": "1e5a874a925c819d1cdd",
+    "url": "https://assets.claude.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
+    ],
+    "contexts": [
+      {
+        "article_id": "a9acbff7bd542e61d9b0",
+        "title": "Automated researchers can reliably mitigate alignment failures",
+        "label": "misbehavior attempts still tend to appear in its reasoning"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+      "landing_url": null,
+      "file_hash": "97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a",
+      "content_hash": "edf5801dc6bf740119448bdfe2947edcf60bbf43aa98c472e4ea06d3c120681a",
+      "pages": 246,
+      "low_text_pages": [
+        176
+      ],
+      "pdf_title": "Claude Opus 4.8 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:28:01+00:00",
+    "last_error": null
+  },
+  "0f49f5d15510ffc03f75": {
+    "id": "0f49f5d15510ffc03f75",
+    "url": "https://assets.claude.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/biorisk"
+    ],
+    "contexts": [
+      {
+        "article_id": "bbf7ca6d9478c92a7c22",
+        "title": "Why do we take LLMs seriously as a potential source of biorisk?",
+        "label": "report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+      "landing_url": null,
+      "file_hash": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+      "content_hash": "ab94bb109dfbbe7d01099562f47468eccd634f3b90e4cbf680d000d50aa43360",
+      "pages": 25,
+      "low_text_pages": [],
+      "pdf_title": "ActivatingASL-3_2025.05"
+    },
+    "last_checked_at": "2026-11-14T03:27:59+00:00",
+    "last_error": null
+  },
+  "379ef1d1d1f205095529": {
+    "id": "379ef1d1d1f205095529",
+    "url": "https://assets.claude.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+    ],
+    "contexts": [
+      {
+        "article_id": "a52e9d71e445a46231be",
+        "title": "How Claude is accelerating protein design and analytical chemistry",
+        "label": "Protein design technical report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+      "landing_url": null,
+      "file_hash": "2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0",
+      "content_hash": "b1a044a28eaadf7ee31281f77988a37b90718675bcf4131982e85b596ce2040d",
+      "pages": 29,
+      "low_text_pages": [],
+      "pdf_title": "Autonomous de novo protein binder design with Claude"
+    },
+    "last_checked_at": "2026-11-14T03:27:59+00:00",
+    "last_error": null
+  },
+  "fb047440482edfff4255": {
+    "id": "fb047440482edfff4255",
+    "url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+    ],
+    "contexts": [
+      {
+        "article_id": "a52e9d71e445a46231be",
+        "title": "How Claude is accelerating protein design and analytical chemistry",
+        "label": "Chemical analysis technical report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+      "landing_url": null,
+      "file_hash": "1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e",
+      "content_hash": "0fbf4efdfdcc87a87c675a7e011b1cd80b7fc27cdde36e467ead929bded99d7a",
+      "pages": 9,
+      "low_text_pages": [],
+      "pdf_title": "Automated processing of raw NMR and LC-MS data with Claude Opus 5 on Claude Science"
+    },
+    "last_checked_at": "2026-11-14T03:27:59+00:00",
+    "last_error": null
+  },
+  "996d67fc3c54a895eaee": {
+    "id": "996d67fc3c54a895eaee",
+    "url": "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-code-auto-mode",
+      "https://www.anthropic.com/research/natural-language-autoencoders"
+    ],
+    "contexts": [
+      {
+        "article_id": "aeba4a5ac745f0d1771c",
+        "title": "How we built Claude Code auto mode: a safer way to skip permissions",
+        "label": "Claude Opus 4.6 system card"
+      },
+      {
+        "article_id": "2bbe148f9157c8493acc",
+        "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
+        "label": "Claude Opus 4.6"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+      "landing_url": null,
+      "file_hash": "75130eefef08af5b37eb356f59ccfbe64985d54cb3184be2568db9fe287841f5",
+      "content_hash": "362ecc6039c143cf538ea576bbd642de6f02f079dd14f6f131bbbe09af136e4a",
+      "pages": 213,
+      "low_text_pages": [
+        111,
+        112,
+        206,
+        207,
+        208,
+        211
+      ],
+      "pdf_title": "Claude Opus 4.6 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:28:01+00:00",
+    "last_error": null
+  },
+  "3726988df0eb8b51b9e8": {
+    "id": "3726988df0eb8b51b9e8",
+    "url": "https://assets.claude.com/a94728142a45694292336165947f8d6e3e1a357e.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-code-expertise"
+    ],
+    "contexts": [
+      {
+        "article_id": "a6ebb163a6c3bf175c39",
+        "title": "Agentic coding and persistent returns to expertise ",
+        "label": "Appendix."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/a94728142a45694292336165947f8d6e3e1a357e.pdf",
+      "landing_url": null,
+      "file_hash": "43139a8128eddfadc8d739a0d1faa3550a65057a730fa3cdc5e536ce8f7b2e8a",
+      "content_hash": "280966704847a31cef86b50736e565fecd14e09a16d3f419b3c36062cd333914",
+      "pages": 27,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:00+00:00",
+    "last_error": null
+  },
+  "0bb688ae78532478edd9": {
+    "id": "0bb688ae78532478edd9",
+    "url": "https://assets.claude.com/433472e34b60db1a52ebf0b8c6600f057b6908c5.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-code-expertise"
+    ],
+    "contexts": [
+      {
+        "article_id": "a6ebb163a6c3bf175c39",
+        "title": "Agentic coding and persistent returns to expertise ",
+        "label": "Read in PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/433472e34b60db1a52ebf0b8c6600f057b6908c5.pdf",
+      "landing_url": null,
+      "file_hash": "644d0e3fe30c350d10217f4db0051f4e36bc4cceaa3e5d27cd3efdcee2e444f0",
+      "content_hash": "44a623b80a48970f46315956bdb472dc715c85c1c4870ba5086e31e4f0d30e6c",
+      "pages": 18,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:00+00:00",
+    "last_error": null
+  },
+  "1ccedee874285d6bbd62": {
+    "id": "1ccedee874285d6bbd62",
+    "url": "https://assets.claude.com/7426c33b0e75ab4771c465d30d5bc1019bdd0c9c.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-code-expertise"
+    ],
+    "contexts": [
+      {
+        "article_id": "a6ebb163a6c3bf175c39",
+        "title": "Agentic coding and persistent returns to expertise ",
+        "label": "."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/7426c33b0e75ab4771c465d30d5bc1019bdd0c9c.pdf",
+      "landing_url": null,
+      "file_hash": "8b34631d4f5e21526d42e986cca168656c378a4711277cc67f6131384725b934",
+      "content_hash": "6e113055c4b4c2fb9e5a4f5336f6e7c2692b7e576e804064225200f05fefab1a",
+      "pages": 27,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:00+00:00",
+    "last_error": null
+  },
+  "25f460b136a8437285d3": {
+    "id": "25f460b136a8437285d3",
+    "url": "https://assets.claude.com/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-personal-guidance"
+    ],
+    "contexts": [
+      {
+        "article_id": "3e464efbb0b4dffd8b6f",
+        "title": "How people ask Claude for personal guidance",
+        "label": "here."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+      "landing_url": null,
+      "file_hash": "01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925",
+      "content_hash": "85ec99b8bf1625a9dd9163a9372b82bd415b5dd011fcd1102aa1b4e48eec67d7",
+      "pages": 11,
+      "low_text_pages": [],
+      "pdf_title": "Appendix Guidance - Google Docs"
+    },
+    "last_checked_at": "2026-11-14T03:28:00+00:00",
+    "last_error": null
+  },
+  "a4877cca471c76a713c6": {
+    "id": "a4877cca471c76a713c6",
+    "url": "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
+    ],
+    "contexts": [
+      {
+        "article_id": "ac67a5f12ec971da5378",
+        "title": "How Claude designed protein binders against scorpion neurotoxins",
+        "label": "Technical report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "landing_url": null,
+      "file_hash": "4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3",
+      "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
+      "pages": 69,
+      "low_text_pages": [],
+      "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
+    },
+    "last_checked_at": "2026-11-14T03:28:07+00:00",
+    "last_error": null
+  },
+  "903e7045063c3b400cd3": {
+    "id": "903e7045063c3b400cd3",
+    "url": "https://assets.claude.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling"
+    ],
+    "contexts": [
+      {
+        "article_id": "b44c829b27028fd75a53",
+        "title": "How Claude is uplifting biomolecular modeling",
+        "label": "Technical report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+      "landing_url": null,
+      "file_hash": "b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7",
+      "content_hash": "ebd8fb448d54726859630bb646a074d9b23cf3cfa49df9c2960c8153a065b32b",
+      "pages": 140,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:08+00:00",
+    "last_error": null
+  },
+  "7930eb2a84fb97b1cbe3": {
+    "id": "7930eb2a84fb97b1cbe3",
+    "url": "https://assets.claude.com/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/claude-values-models-languages"
+    ],
+    "contexts": [
+      {
+        "article_id": "dbe42569b9cac6f135ab",
+        "title": "Claude’s values across models and languages",
+        "label": "here."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
+      "landing_url": null,
+      "file_hash": "19f46911fcdef2d41d27bc8706c3656aaf3b6c89997df028d170c05ff6e1e050",
+      "content_hash": "60dba7bded60f6503eda4431471fe8bfb950e5f260350d8e755508829d37dadc",
+      "pages": 19,
+      "low_text_pages": [],
+      "pdf_title": "Values Across Models and Languages Appendix"
+    },
+    "last_checked_at": "2026-11-14T03:28:01+00:00",
+    "last_error": null
+  },
+  "3e9a3bba7f994d37476b": {
+    "id": "3e9a3bba7f994d37476b",
+    "url": "https://assets.claude.com/403415e54964751190003985896630e56829e797.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/coding-agents-social-sciences"
+    ],
+    "contexts": [
+      {
+        "article_id": "efe2b5110c7bf124752b",
+        "title": "Coding agents in the social sciences",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/403415e54964751190003985896630e56829e797.pdf",
+      "landing_url": null,
+      "file_hash": "cdf4267a37de45532ee8a09a7c332b1586a79a361919c1171a23c2a3237a22f4",
+      "content_hash": "082cdb1495dbd3e5a1fcd9182200c01a559dffdb51eb775373f0aafc5c18e8a5",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": "Appendix: Coding Agents in the Social Sciences"
+    },
+    "last_checked_at": "2026-11-14T03:28:01+00:00",
+    "last_error": null
+  },
+  "374fd04e9aa1f3967925": {
+    "id": "374fd04e9aa1f3967925",
+    "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/cyber-competitions",
+      "https://www.anthropic.com/research/project-vend-1"
+    ],
+    "contexts": [
+      {
+        "article_id": "0b1dcee4cb5d7740eb81",
+        "title": "Claude is competitive with humans in (some) cyber competitions",
+        "label": "system card"
+      },
+      {
+        "article_id": "061ebbbb1492d56541a6",
+        "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
+        "label": "Claude 4 system card"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "landing_url": null,
+      "file_hash": "2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799",
+      "content_hash": "f0e17b8c5cda752c4cee036eb96d5ab865dfab29be42a993cccf3ad06f1c7b31",
+      "pages": 123,
+      "low_text_pages": [],
+      "pdf_title": "Claude 4 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:28:03+00:00",
+    "last_error": null
+  },
+  "51c16268a3f6aa5661a2": {
+    "id": "51c16268a3f6aa5661a2",
+    "url": "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/early-progress-drug-development"
+    ],
+    "contexts": [
+      {
+        "article_id": "dcad83d827337ce853e7",
+        "title": "Early progress on accelerating drug development with Claude",
+        "label": "our technical report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+      "landing_url": null,
+      "file_hash": "ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56",
+      "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
+      "pages": 38,
+      "low_text_pages": [],
+      "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
+    },
+    "last_checked_at": "2026-11-14T03:28:05+00:00",
+    "last_error": null
+  },
+  "b40c5d59a8670521c24e": {
+    "id": "b40c5d59a8670521c24e",
+    "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-june-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "41879d61cf677babbbad",
+        "title": "Anthropic Economic Index report: Cadences",
+        "label": "here."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "landing_url": null,
+      "file_hash": "771ad63f5867478dddf31a44b95e80c59b3059cda3543ecba229da3fe72618fc",
+      "content_hash": "f2fdeaea3a089b4e3e67500703abbc654c87865fba061fd873d6da0c84dedd82",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:02+00:00",
+    "last_error": null
+  },
+  "d762471c0a8446154599": {
+    "id": "d762471c0a8446154599",
+    "url": "https://assets.claude.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-june-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "41879d61cf677babbbad",
+        "title": "Anthropic Economic Index report: Cadences",
+        "label": "earlier work"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/7b76335c444876a93fa22a63aabb4aeb820aff25.pdf",
+      "landing_url": null,
+      "file_hash": "42c34a517e9184ff06d5e3ab084e8a70c013c6fda60db4c97407bfbd582fde42",
+      "content_hash": "928814c1f8e8ac69af02dc2c931801ded8221c64b5cc6958b115d40a03f5acea",
+      "pages": 47,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:08+00:00",
+    "last_error": null
+  },
+  "5630a2aba9182ad4845c": {
+    "id": "5630a2aba9182ad4845c",
+    "url": "https://assets.claude.com/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-june-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "41879d61cf677babbbad",
+        "title": "Anthropic Economic Index report: Cadences",
+        "label": "Appendix."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf",
+      "landing_url": null,
+      "file_hash": "064e71a051c199fab795aba0e0c5ffd6878bb692d1058481d319e4d14a061754",
+      "content_hash": "341066e9a26e86ebf30022ffbc9e5572a172f8a40ecd81885dcdae0d6eafcced",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:04+00:00",
+    "last_error": null
+  },
+  "75b041c7feccc69083f5": {
+    "id": "75b041c7feccc69083f5",
+    "url": "https://assets.claude.com/9e0eadc8097864886c5d5060ebb1f89b02ea29d6.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-june-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "41879d61cf677babbbad",
+        "title": "Anthropic Economic Index report: Cadences",
+        "label": "Read in PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9e0eadc8097864886c5d5060ebb1f89b02ea29d6.pdf",
+      "landing_url": null,
+      "file_hash": "5215ed71fc9f95c67a0fabdf57f35e15462943405c9a7b7278cc8c32d8455828",
+      "content_hash": "b99c64a05c1797a0052d9221d2811036bd98b95f857f20ca22eeb754e3605cb8",
+      "pages": 33,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:04+00:00",
+    "last_error": null
+  },
+  "f39cdaff3f1bb9fb7ef2": {
+    "id": "f39cdaff3f1bb9fb7ef2",
+    "url": "https://assets.claude.com/f065d6e6f92c65df8244042c83d48872ea308c3a.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-march-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "490c7dfff243fe8cbfca",
+        "title": "Anthropic Economic Index report: Learning curves",
+        "label": "Claude.ai,"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/f065d6e6f92c65df8244042c83d48872ea308c3a.pdf",
+      "landing_url": null,
+      "file_hash": "2b5ba0c061ea205836894fcfc3b3385259f920429705567331235ce48264f3e1",
+      "content_hash": "68d8de8624f6f99d9a79b7360b1e3e1b50684ee007f4293a79c913c0b32a8aed",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:05+00:00",
+    "last_error": null
+  },
+  "acdf93bc0114e3a007b8": {
+    "id": "acdf93bc0114e3a007b8",
+    "url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-march-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "490c7dfff243fe8cbfca",
+        "title": "Anthropic Economic Index report: Learning curves",
+        "label": "here."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+      "landing_url": null,
+      "file_hash": "cef3e0c236c5cd10ecf5ef5b9a8b55fa19dcf3038772fe2d77f9adb76938ca8c",
+      "content_hash": "ecd637ca1d48a19b795f1bb58c30ec7d475f8e80b1d1dbe0196115d9f5dbe456",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:05+00:00",
+    "last_error": null
+  },
+  "fdc5910ceda2a8ad2718": {
+    "id": "fdc5910ceda2a8ad2718",
+    "url": "https://assets.claude.com/4053bf3440c0c85b8852052770c5b4cf882689c3.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/economic-index-march-2026-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "490c7dfff243fe8cbfca",
+        "title": "Anthropic Economic Index report: Learning curves",
+        "label": "Read in PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/4053bf3440c0c85b8852052770c5b4cf882689c3.pdf",
+      "landing_url": null,
+      "file_hash": "adf4c8d0636038b8b8ceb45593724609d8b68f5412e662105c3dc3bde6e121f2",
+      "content_hash": "b420e6829aedbd56086f4ebaaa1e64eab7a3ed8e15f0b9865f2d6f461b93d3e4",
+      "pages": 20,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:06+00:00",
+    "last_error": null
+  },
+  "88eafef69feccd575f90": {
+    "id": "88eafef69feccd575f90",
+    "url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/enabling-independent-research"
+    ],
+    "contexts": [
+      {
+        "article_id": "f4efc55098543f59e5e3",
+        "title": "Enabling independent research on how people use Claude",
+        "label": "available here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+      "landing_url": null,
+      "file_hash": "80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9",
+      "content_hash": "3c13a375956cbf6e8f2ca28d4e96839ce11708e1bb66de91e536ee4b2df7e5be",
+      "pages": 12,
+      "low_text_pages": [],
+      "pdf_title": "Enabling independent research appendix"
+    },
+    "last_checked_at": "2026-11-14T03:28:05+00:00",
+    "last_error": null
+  },
+  "dad5dc6dc0f01d23571c": {
+    "id": "dad5dc6dc0f01d23571c",
+    "url": "https://assets.claude.com/f2986af8d052f26236f6251da62d16172cfabd6e.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/evaluating-feature-steering"
+    ],
+    "contexts": [
+      {
+        "article_id": "a0db77b024e6281c55a1",
+        "title": "Evaluating feature steering: A case study in mitigating social biases",
+        "label": "model cards"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/f2986af8d052f26236f6251da62d16172cfabd6e.pdf",
+      "landing_url": null,
+      "file_hash": "d769fb9ca6e11298935745f93e89ca992d3fcbca4892abc0ac383d88e51ae586",
+      "content_hash": "189cf806ae8cde75109a5976407872bc95a56d232a523281d589598bf1ee55e1",
+      "pages": 50,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:07+00:00",
+    "last_error": null
+  },
+  "6dd7001895634fb8f86b": {
+    "id": "6dd7001895634fb8f86b",
+    "url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/formal-verification"
+    ],
+    "contexts": [
+      {
+        "article_id": "f6a301346a05e615cdbc",
+        "title": "LLMs are making formal software verification feasible at a much larger scale",
+        "label": "Read the full appendix."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "landing_url": null,
+      "file_hash": "5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a",
+      "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": "Appendix: LLMs are making formal software verification feasible at a much larger scale "
+    },
+    "last_checked_at": "2026-11-14T03:28:06+00:00",
+    "last_error": null
+  },
+  "464a5848f5e33b7e8763": {
+    "id": "464a5848f5e33b7e8763",
+    "url": "https://assets.claude.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+    ],
+    "contexts": [
+      {
+        "article_id": "e94fc2f0f03f56919cc9",
+        "title": "Formalizing Fermat's Last Theorem ",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+      "landing_url": null,
+      "file_hash": "0e469ae87a0318cef9aa9fc653aabaeead0d5ebd3e31f3f1fa9b077be746a118",
+      "content_hash": "c75d18cb0fcc3d35d48873e745c3cece03491b52b1168015298dd2421157f4be",
+      "pages": 17,
+      "low_text_pages": [],
+      "pdf_title": "Formalizing Fermat’s Last Theorem in Lean"
+    },
+    "last_checked_at": "2026-11-14T03:28:06+00:00",
+    "last_error": null
+  },
+  "67e93577bd4712fa0ae1": {
+    "id": "67e93577bd4712fa0ae1",
+    "url": "https://assets.claude.com/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/global-workspace"
+    ],
+    "contexts": [
+      {
+        "article_id": "b36169a44d2ecc6a9ad1",
+        "title": "A global workspace in language models",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
+      "landing_url": null,
+      "file_hash": "d202214e25ddff879d5b1a81c494cbc1a5e82af9c67a4b43af1e1d9dd2a3ccd7",
+      "content_hash": "1cf4c9bfe83e2ec456aeaccaac43c25622634de1bb311e650d54eb6672a249ac",
+      "pages": 53,
+      "low_text_pages": [],
+      "pdf_title": "External commentary for global workspace paper -- final final"
+    },
+    "last_checked_at": "2026-11-14T03:28:07+00:00",
+    "last_error": null
+  },
+  "a7dfe02f07503b20e7d3": {
+    "id": "a7dfe02f07503b20e7d3",
+    "url": "https://assets.claude.com/bd374a9430babc8f165af95c0db9799bdaf64900.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship"
+    ],
+    "contexts": [
+      {
+        "article_id": "cd349dc891ab2a343d16",
+        "title": "How people use Claude for support, advice, and companionship ",
+        "label": "PDF Appendix"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/bd374a9430babc8f165af95c0db9799bdaf64900.pdf",
+      "landing_url": null,
+      "file_hash": "441a93dbd0f50c9e8ddc0787a2748c24e1eb8ae6752d1d0f73dc24ed2a7b49da",
+      "content_hash": "48c9d49407884bf0cd9de244b83ba316cad2812e8951d2393fea6cf8215e193d",
+      "pages": 24,
+      "low_text_pages": [
+        11
+      ],
+      "pdf_title": "Appendix to “How People Use Claude for Support, Advice, and Companionship”"
+    },
+    "last_checked_at": "2026-11-14T03:28:07+00:00",
+    "last_error": null
+  },
+  "b02565029b93efabff67": {
+    "id": "b02565029b93efabff67",
+    "url": "https://assets.claude.com/fafb3d4237f9b53fe114fef4fb5109b9cf5b5e60.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/how-researchers-use-claude"
+    ],
+    "contexts": [
+      {
+        "article_id": "7951c5b8003d194fd80a",
+        "title": "AI for scientific discovery: How researchers use Claude",
+        "label": "Appendix"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/fafb3d4237f9b53fe114fef4fb5109b9cf5b5e60.pdf",
+      "landing_url": null,
+      "file_hash": "aedef44cc9f0127774986624f49e9315fb8c7ba0639a221eae04e4d4f69f95d4",
+      "content_hash": "d20eeb33822fd751cc26d81949993d922d7b341f891bdbaab52b3bbd30bc5775",
+      "pages": 45,
+      "low_text_pages": [],
+      "pdf_title": "untitled"
+    },
+    "last_checked_at": "2026-11-14T03:28:08+00:00",
+    "last_error": null
+  },
+  "af7400c33cf48e31409c": {
+    "id": "af7400c33cf48e31409c",
+    "url": "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/labor-market-impacts"
+    ],
+    "contexts": [
+      {
+        "article_id": "24d6782bb608a7d95d92",
+        "title": "Labor market impacts of AI: A new measure and early evidence",
+        "label": "Appendix"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+      "landing_url": null,
+      "file_hash": "25f3333efae2766a67f3ffaea0431a5e417b89bb680ac1f2587f11ab67a3643e",
+      "content_hash": "6528e474d6b2828b4dd2c1f41619a64cf1e1a99ac27036f0412e9b1c8dfa9721",
+      "pages": 11,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:08+00:00",
+    "last_error": null
+  },
+  "3b988370e4a429b55844": {
+    "id": "3b988370e4a429b55844",
+    "url": "https://assets.claude.com/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/labor-market-impacts"
+    ],
+    "contexts": [
+      {
+        "article_id": "24d6782bb608a7d95d92",
+        "title": "Labor market impacts of AI: A new measure and early evidence",
+        "label": "Read in PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
+      "landing_url": null,
+      "file_hash": "48c941dbdc1053456ec72f893c6a27630559507d3882895bb036d034b6972450",
+      "content_hash": "e177626fa5f669879dc82d2ac09b32153cfc1d8e4ad02b21d0ecc09eee53260b",
+      "pages": 17,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:08+00:00",
+    "last_error": null
+  },
+  "7eca8f6bf8c74f527270": {
+    "id": "7eca8f6bf8c74f527270",
+    "url": "https://assets.claude.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/making-claude-a-chemist"
+    ],
+    "contexts": [
+      {
+        "article_id": "a6e9531697eed5e301ab",
+        "title": "Making Claude a chemist",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+      "landing_url": null,
+      "file_hash": "accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe",
+      "content_hash": "ecbf4116ac241845ff3c0c537380e712bbffd2cdd0a5e958894fbe71c718ba55",
+      "pages": 13,
+      "low_text_pages": [],
+      "pdf_title": "Claude vs. ChemDraw on NMR prediction and structure elucidation"
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "f1b7a1c6e301404f492e": {
+    "id": "f1b7a1c6e301404f492e",
+    "url": "https://assets.claude.com/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/mapping-mind-language-model"
+    ],
+    "contexts": [
+      {
+        "article_id": "5019b9256d83a04c46e7",
+        "title": "Mapping the mind of a large language model",
+        "label": "Mapping the Mind of a Large Language Model"
+      }
+    ],
+    "last_error": "ValueError: PDF text extraction incomplete; OCR or source review required"
+  },
+  "a068addc8f201576eb1f": {
+    "id": "a068addc8f201576eb1f",
+    "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/measuring-agent-autonomy"
+    ],
+    "contexts": [
+      {
+        "article_id": "9f90189258f9cd5ea7ed",
+        "title": "Measuring AI agent autonomy in practice",
+        "label": "Appendix."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "landing_url": null,
+      "file_hash": "ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6",
+      "content_hash": "326d5610eaafff06d46a38d91ca4335da1e34ccf6da106734bb071b6955064ec",
+      "pages": 29,
+      "low_text_pages": [],
+      "pdf_title": "Agents report appendix"
+    },
+    "last_checked_at": "2026-11-14T03:28:08+00:00",
+    "last_error": null
+  },
+  "84fabf01f67ee4ecc866": {
+    "id": "84fabf01f67ee4ecc866",
+    "url": "https://assets.claude.com/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/measuring-model-persuasiveness"
+    ],
+    "contexts": [
+      {
+        "article_id": "23665cecf2453df6f4aa",
+        "title": "Measuring the persuasiveness of language models",
+        "label": "Measuring the Persuasiveness of Language Models"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf",
+      "landing_url": null,
+      "file_hash": "3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc",
+      "content_hash": "71a1db82672a7b6bada7e16e74c044ed572b25ea2db5bfddedb8de600a387643",
+      "pages": 2,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "d80b0adbed6d3773b530": {
+    "id": "d80b0adbed6d3773b530",
+    "url": "https://assets.claude.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/natural-language-autoencoders"
+    ],
+    "contexts": [
+      {
+        "article_id": "2bbe148f9157c8493acc",
+        "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
+        "label": "models"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+      "landing_url": null,
+      "file_hash": "dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177",
+      "content_hash": "a324001ad9e3761019df53d68d1c22a639f50a30c8384ed453317290e233ba6f",
+      "pages": 212,
+      "low_text_pages": [
+        110,
+        111,
+        205,
+        206,
+        207,
+        210
+      ],
+      "pdf_title": "Claude Opus 4.6 System Card"
+    },
+    "last_checked_at": "2026-11-14T03:28:12+00:00",
+    "last_error": null
+  },
+  "fb816d2b8655e30cd5c8": {
+    "id": "fb816d2b8655e30cd5c8",
+    "url": "https://assets.claude.com/7dcd7d8de6e132048f391f5201439c5e11b9fb2c.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/project-swap"
+    ],
+    "contexts": [
+      {
+        "article_id": "c4f6b71acc4936ffd81d",
+        "title": "Project Swap: What happens when agents trade for us?",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/7dcd7d8de6e132048f391f5201439c5e11b9fb2c.pdf",
+      "landing_url": null,
+      "file_hash": "5b6eaaccef4c22f708f5c9c30123a19ba4933a6dd1d0db30da80af8e8c5799a5",
+      "content_hash": "970fdbfb8f7aa69ad8f2d0b7d757ddc52859912ea0c4c20ba90bdfdbdac98cc3",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": "Appendix to “Project Swap: What happens when agents trade for us?”"
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "d45c858a54defe7780d1": {
+    "id": "d45c858a54defe7780d1",
+    "url": "https://arxiv.org/pdf/2503.14499",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/project-vend-1"
+    ],
+    "contexts": [
+      {
+        "article_id": "061ebbbb1492d56541a6",
+        "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
+        "label": "https://arxiv.org/abs/2503.14499"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2503.14499",
+      "landing_url": null,
+      "file_hash": "29216eb3af4daa417666757a462ab7c7b5f8c18c188ee5a56e258b04116211f7",
+      "content_hash": "d28ff7966e0c7703984956eea27728a198b5ace92e9b0726836527e1865bc85d",
+      "pages": 45,
+      "low_text_pages": [],
+      "pdf_title": "Measuring AI Ability to Complete Long Software Tasks"
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "978ec07637ff7f290123": {
+    "id": "978ec07637ff7f290123",
+    "url": "https://assets.claude.com/bed8f247538cdfdd0caf8368f557adb73df0cb16.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/reward-tampering"
+    ],
+    "contexts": [
+      {
+        "article_id": "ac5f8a05b1ace50cea59",
+        "title": "Sycophancy to subterfuge: Investigating reward tampering in language models ",
+        "label": "Investigating Reward Tampering in Language Models Policy Memo"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/bed8f247538cdfdd0caf8368f557adb73df0cb16.pdf",
+      "landing_url": null,
+      "file_hash": "4818658da7f0c8f9396356920a412c0efb298f0fa45eeb11e9f4b6290ecb6034",
+      "content_hash": "82035810689b49bdbe211f547937c44636cc339e2d11ac8a17649f1f8fc3f5a2",
+      "pages": 2,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "9a54f5a009c5901aca5e": {
+    "id": "9a54f5a009c5901aca5e",
+    "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/riemann-zeta"
+    ],
+    "contexts": [
+      {
+        "article_id": "ad55208f067fb11b6a51",
+        "title": "Learning more about Claude's mathematical capabilities",
+        "label": "s paper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "landing_url": null,
+      "file_hash": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+      "content_hash": "9b9ab190b50fc0a797837b356927a0955973109e790f0321a1017988ee2c5361",
+      "pages": 17,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "5d2352d202f58c4af82f": {
+    "id": "5d2352d202f58c4af82f",
+    "url": "https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/riemann-zeta"
+    ],
+    "contexts": [
+      {
+        "article_id": "ad55208f067fb11b6a51",
+        "title": "Learning more about Claude's mathematical capabilities",
+        "label": "s informal note stating the proof more concisely"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+      "landing_url": null,
+      "file_hash": "45e0330ad37965e5531fa1f4f11e5bebcae147a5237a3e5b3d029efa7ddf759d",
+      "content_hash": "41f9778da825680792b47aa07ba5451897976c9f5f27da6fc099e8262bb4193e",
+      "pages": 5,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:09+00:00",
+    "last_error": null
+  },
+  "d660a509934f0abb29f4": {
+    "id": "d660a509934f0abb29f4",
+    "url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/riemann-zeta"
+    ],
+    "contexts": [
+      {
+        "article_id": "ad55208f067fb11b6a51",
+        "title": "Learning more about Claude's mathematical capabilities",
+        "label": "Claude’s explanation of how it arrived at its result"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "landing_url": null,
+      "file_hash": "271aba2d2083ffa778a53c2994f2061fad7fdda450bc296ec49c7cc41e91dd2d",
+      "content_hash": "5a2fc7c085c7aed355a13ebabdaaf8caf42fe6d86037afc315223ef79fe5127a",
+      "pages": 95,
+      "low_text_pages": [
+        83
+      ],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:12+00:00",
+    "last_error": null
+  },
+  "036366b593f994f30763": {
+    "id": "036366b593f994f30763",
+    "url": "https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:48+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/riemann-zeta"
+    ],
+    "contexts": [
+      {
+        "article_id": "ad55208f067fb11b6a51",
+        "title": "Learning more about Claude's mathematical capabilities",
+        "label": "Detailed transcripts of Claude's process"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf",
+      "landing_url": null,
+      "file_hash": "ebb34c5ed65b1dc96a72bdf76068814a34da9ceb1675624f68a2088180123ada",
+      "content_hash": "25b3d562a27bc0513851f61c3088d9f554ea23381d2adde5041aae19d2a9142c",
+      "pages": 116,
+      "low_text_pages": [],
+      "pdf_title": "Transcripts of Claude sub-agents E2 and E2-pairs, typeset and annotated"
+    },
+    "last_checked_at": "2026-11-14T03:28:11+00:00",
+    "last_error": null
+  },
+  "030409db0abfc00e64f2": {
+    "id": "030409db0abfc00e64f2",
+    "url": "https://assets.claude.com/43ec7e770925deabc3f0bc1dbf0133769fd03812.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/trustworthy-agents"
+    ],
+    "contexts": [
+      {
+        "article_id": "ceee0da278a4d968792b",
+        "title": "Trustworthy agents in practice",
+        "label": "our submission"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/43ec7e770925deabc3f0bc1dbf0133769fd03812.pdf",
+      "landing_url": null,
+      "file_hash": "4655cbb7113c38bf2fc6ca67e4ddb22d90dbe2a297544f351b3dc4df85c574e9",
+      "content_hash": "a7491803fbaaf6ba725c04b4056c37a71b87d4c3d60e1836beacd1aabfc9690a",
+      "pages": 19,
+      "low_text_pages": [],
+      "pdf_title": "NIST RFI on Agentic Security"
+    },
+    "last_checked_at": "2026-11-14T03:28:10+00:00",
+    "last_error": null
+  },
+  "0623529109c02ada3552": {
+    "id": "0623529109c02ada3552",
+    "url": "https://assets.claude.com/2595299ccf7f8b9a9c74823c24faaa5d9b216804.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/vibe-physics"
+    ],
+    "contexts": [
+      {
+        "article_id": "a88ccd9cde45b630e326",
+        "title": "Vibe physics: The AI grad student",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/2595299ccf7f8b9a9c74823c24faaa5d9b216804.pdf",
+      "landing_url": null,
+      "file_hash": "14a67b39a1841190b4aae27b1d21efb3baa892f70816695b3d127864fdae6f83",
+      "content_hash": "8a81c9bf967a63e822a7a5d1b051ad8e626f00f1928aa0b6bb91b1220c3323b8",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:10+00:00",
+    "last_error": null
+  },
+  "3c0109f866e27fa38983": {
+    "id": "3c0109f866e27fa38983",
+    "url": "https://assets.claude.com/c993ead637f1a102fe1f5346e89f59e82c579b37.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/vibe-physics"
+    ],
+    "contexts": [
+      {
+        "article_id": "a88ccd9cde45b630e326",
+        "title": "Vibe physics: The AI grad student",
+        "label": "Task 1.1: Review BSZ Paper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/c993ead637f1a102fe1f5346e89f59e82c579b37.pdf",
+      "landing_url": null,
+      "file_hash": "fa7cd59c8f476756119f43a39789e760e2b9758842bad1b7a3c3197a73b1c0de",
+      "content_hash": "2fdd5ef1f2bbe4e06812118dc988793e480d2160536d4e7e5a173180abada0a5",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": "mattschwartz691.github.io/vibe-physics-blog/Task_1_1_Review_BSZ_Paper.md"
+    },
+    "last_checked_at": "2026-11-14T03:28:10+00:00",
+    "last_error": null
+  },
+  "0974b19442ace08684a8": {
+    "id": "0974b19442ace08684a8",
+    "url": "https://assets.claude.com/94b3c41e52e19ba450fe5e804400ebcf0a88f3d0.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/vibe-physics"
+    ],
+    "contexts": [
+      {
+        "article_id": "a88ccd9cde45b630e326",
+        "title": "Vibe physics: The AI grad student",
+        "label": "Task 1.2: Review Catani—Webber"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/94b3c41e52e19ba450fe5e804400ebcf0a88f3d0.pdf",
+      "landing_url": null,
+      "file_hash": "6a36a22fb74e3d7117d246be1b96e9365b87983ca88229589ddbd6cb53a99465",
+      "content_hash": "0610eff93e993d8fbb660bff7c229e6b48e6e91279d9e22db6d3a07d50dc4072",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": "mattschwartz691.github.io/vibe-physics-blog/Task_1_2_Review_Catani_Webber.md"
+    },
+    "last_checked_at": "2026-11-14T03:28:10+00:00",
+    "last_error": null
+  },
+  "3b378cfbbfda912065e9": {
+    "id": "3b378cfbbfda912065e9",
+    "url": "https://assets.claude.com/f6381ceefdfb6ead62ae185c4bd4b555c8a584fc.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/vibe-physics"
+    ],
+    "contexts": [
+      {
+        "article_id": "a88ccd9cde45b630e326",
+        "title": "Vibe physics: The AI grad student",
+        "label": "the draft"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/f6381ceefdfb6ead62ae185c4bd4b555c8a584fc.pdf",
+      "landing_url": null,
+      "file_hash": "12e493ab0be8b398806dd7603d9a0dd042737bc11fd42053cb766dc2455b2690",
+      "content_hash": "82d1cb09a1bf8f32c4adfd8890f056d4e573449ff1d63c995f03fefbb2121338",
+      "pages": 72,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-14T03:28:12+00:00",
+    "last_error": null
+  },
+  "b1b5cde81e646bb0aff0": {
+    "id": "b1b5cde81e646bb0aff0",
+    "url": "https://assets.claude.com/d27288375b0ac486cb9da0a30a94423b36ff0443.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/what-work-can-robots-do"
+    ],
+    "contexts": [
+      {
+        "article_id": "ce43ddffc7da364d903a",
+        "title": "What work can robots do?",
+        "label": "here"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/d27288375b0ac486cb9da0a30a94423b36ff0443.pdf",
+      "landing_url": null,
+      "file_hash": "b3be35866701246872bbf4fccd0a5bfe5d8a751b19a20a523dd2da32c4804337",
+      "content_hash": "b00de800c002ab5c43aee9e44f880353d6066057930521aac5cf516a7901c4da",
+      "pages": 56,
+      "low_text_pages": [],
+      "pdf_title": "untitled"
+    },
+    "last_checked_at": "2026-11-14T03:28:12+00:00",
+    "last_error": null
+  },
+  "40a51fa73e46439f1fb9": {
+    "id": "40a51fa73e46439f1fb9",
+    "url": "https://assets.claude.com/401a473469db99fd39bba1ca6d9a5653a70e2f12.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/what-work-can-robots-do"
+    ],
+    "contexts": [
+      {
+        "article_id": "ce43ddffc7da364d903a",
+        "title": "What work can robots do?",
+        "label": "Download the PDF"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/401a473469db99fd39bba1ca6d9a5653a70e2f12.pdf",
+      "landing_url": null,
+      "file_hash": "3046dbc8e71e228460a1bd7b4830ddf862b841d92e87597bda8ff0b6a1e34ddb",
+      "content_hash": "474e5e48239f9c12c81c95e2c6b8063fdef95627bb9a3b9fad54a18c9bce3bed",
+      "pages": 44,
+      "low_text_pages": [],
+      "pdf_title": "untitled"
+    },
+    "last_checked_at": "2026-11-14T03:28:13+00:00",
+    "last_error": null
+  },
+  "ad4b1ba64b78c076596d": {
+    "id": "ad4b1ba64b78c076596d",
+    "url": "https://arxiv.org/pdf/2611.10110",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://alignment.anthropic.com/2026/homeopathic-learning"
+    ],
+    "contexts": [
+      {
+        "article_id": "a91f693ccfefbc443422",
+        "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
+        "label": "Paper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2611.10110",
+      "landing_url": null,
+      "file_hash": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
+      "content_hash": "09e959c0b52b513fcbecfa7310fa63a1a3b71e15a9c837bbc4e649d785d74f31",
+      "pages": 46,
+      "low_text_pages": [],
+      "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
+    },
+    "last_checked_at": "2026-11-14T03:28:13+00:00",
+    "last_error": null
+  },
+  "7d796e4a4ee91b0b1f27": {
+    "id": "7d796e4a4ee91b0b1f27",
+    "url": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-11-14T03:27:49+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/building-strong-safety-evaluations"
+    ],
+    "contexts": [
+      {
+        "article_id": "3007f82c38138e35a867",
+        "title": "Building strong safety evaluations",
+        "label": "multi-turn evaluations for suicide and self-harm"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+      "landing_url": null,
+      "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
+      "content_hash": "dcfd154cf0d2dd9c2155a455e7c082b5afd8030ae33161c084a26172bd8ab0e9",
+      "pages": 146,
+      "low_text_pages": [
+        76
+      ],
+      "pdf_title": "Claude Sonnet 5 System Card - Google Docs"
+    },
+    "last_checked_at": "2026-11-14T03:28:13+00:00",
+    "last_error": null
   }
 }

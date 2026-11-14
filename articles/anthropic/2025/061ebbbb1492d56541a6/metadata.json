@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:34.000Z",
-  "last_attempt_at": "2026-11-13T05:03:53+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.640Z",
+  "last_attempt_at": "2026-11-14T03:25:21+00:00",
   "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
   "published_at": "2025-06-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/project-vend-1",
   "description": "We let Claude run a small shop in the Anthropic office. Here's what happened.",
   "author": {
@@ -24,26 +24,41 @@
   "resources": [
     "https://arxiv.org/abs/2502.15840",
     "https://arxiv.org/abs/2503.14499",
-    "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
-    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+    "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+    "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
   ],
   "language": "en",
-  "content_hash": "06fbc3c12234e85a8d418d1c6ad9650919e71f4e5b0ecf52b0872b85b4645f6f",
+  "content_hash": "dea3f515577458d986234489e01b3124399b3fdc92110f72927d0caf85b3481c",
   "word_count": 2371,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Sonnet 3.7, running for a long period of time"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/project-vend-1",
-  "last_checked_at": "2026-11-13T05:03:54+00:00",
+  "last_checked_at": "2026-11-14T03:25:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:54+00:00",
-  "content_updated_at": "2026-11-13T05:03:54+00:00",
+  "content_updated_at": "2026-11-14T03:25:21+00:00",
   "path": "articles/anthropic/2025/061ebbbb1492d56541a6",
-  "classification_input_hash": "de4ff74c1023c8d62729d58c3f862e3205de94d14d352665d356eec5517a6adb"
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2502.15840",
+      "label": "Vending-Bench"
+    },
+    {
+      "url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+      "label": "Responsible Scaling Policy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14499",
+      "label": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "Claude 4 system card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

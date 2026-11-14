@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-02T10:11:06.000Z",
-  "last_attempt_at": "2026-11-13T05:10:19+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.601Z",
+  "last_attempt_at": "2026-11-14T03:26:38+00:00",
   "title": "How Claude is accelerating protein design and analytical chemistry",
   "published_at": "2026-08-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-02",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
   "description": "Two results show how Claude helps life sciences researchers speed up their work: designing protein binders from scratch and analyzing NMR and LC-MS data to speed chemical analysis.",
   "author": {
@@ -22,28 +22,59 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://assets.claude.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+    "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
     "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/tree/main",
-    "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf"
+    "https://www.biorxiv.org/content/10.1101/2025.08.14.670059v2"
   ],
   "language": "en",
-  "content_hash": "4e9910ec34e24dd534dcf6af1c5ff96f54e009443e69a50af8523c338828259d",
+  "content_hash": "266c4b6fe8a98fc7e653d2c5d079aa767141ffd0791cb3be39ad4baa2985d7c2",
   "word_count": 3226,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Claude conducted all of the work that goes into designing a binder, which can take a human operator weeks. It chose where on each protein target to design against",
-    "life-sciences": "Claude (Mythos Preview and Opus 4.8) designed protein binders against 15 targets, and succeeded against 14 of them."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
-  "last_checked_at": "2026-11-13T05:10:20+00:00",
+  "last_checked_at": "2026-11-14T03:26:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:20+00:00",
-  "content_updated_at": "2026-11-13T05:10:20+00:00",
+  "content_updated_at": "2026-11-14T03:26:38+00:00",
   "path": "articles/anthropic/2026/a52e9d71e445a46231be",
-  "classification_input_hash": "22a5c6d2c707d1439739444ff805c7686f6eeddaa747ffdb5bc6fd6395e25168"
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/tree/main",
+      "label": "link"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.08.14.670059v2",
+      "label": "Overath et al."
+    },
+    {
+      "url": "https://assets.claude.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+      "label": "link"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/tree/main",
+      "label": "Prompts and data for the protein design campaign"
+    },
+    {
+      "url": "https://assets.claude.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+      "label": "Protein design technical report"
+    },
+    {
+      "url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+      "label": "Chemical analysis technical report"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/tree/main",
+      "label": "here"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/tree/main",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

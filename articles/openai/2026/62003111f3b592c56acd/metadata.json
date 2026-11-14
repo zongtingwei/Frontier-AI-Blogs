@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-11T00:15:49.178Z",
+  "sitemap_lastmod": "2026-11-13T19:48:00.812Z",
   "title": "Disrupting a new covert influence campaign from Russia",
   "published_at": "2026-08-25",
-  "last_attempt_at": "2026-11-13T05:07:43+00:00",
+  "last_attempt_at": "2026-11-14T03:26:05+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
@@ -38,12 +38,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
   "last_checked_at": "2026-11-13T05:07:46+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:46+00:00",
   "content_updated_at": "2026-11-13T05:07:46+00:00",
   "path": "articles/openai/2026/62003111f3b592c56acd",
   "feed_published_at": "2026-08-25",
-  "classification_input_hash": "7460743558f6dec6830290ed91ce7bf16b4fc3d249f79fccad965d00873e9982"
+  "classification_input_hash": "7460743558f6dec6830290ed91ce7bf16b4fc3d249f79fccad965d00873e9982",
+  "needs_recheck": true
 }

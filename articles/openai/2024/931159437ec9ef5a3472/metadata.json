@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-05T11:24:39.872Z",
+  "sitemap_lastmod": "2026-11-13T19:47:24.199Z",
   "title": "Expanding on how Voice Engine works and our safety research",
   "published_at": "2024-06-07",
-  "last_attempt_at": "2026-11-13T05:09:38+00:00",
+  "last_attempt_at": "2026-11-14T03:26:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expanding-on-how-voice-engine-works-and-our-safety-research",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-on-how-voice-engine-works-and-our-safety-research",
   "last_checked_at": "2026-11-13T05:09:41+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/expanding-on-how-voice-engine-works-and-our-safety-research",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:41+00:00",
   "content_updated_at": "2026-11-13T05:09:41+00:00",
   "path": "articles/openai/2024/931159437ec9ef5a3472",
   "feed_published_at": "2024-06-07",
-  "classification_input_hash": "4c2aa90fcf733523eea5707f57c6bac1f2670feb59eaddcf9c32bdaf47777f40"
+  "classification_input_hash": "4c2aa90fcf733523eea5707f57c6bac1f2670feb59eaddcf9c32bdaf47777f40",
+  "needs_recheck": true
 }

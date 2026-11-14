@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T05:08:36.000Z",
-  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.598Z",
+  "last_attempt_at": "2026-11-14T03:25:36+00:00",
   "title": "Funding better evaluations of AI’s impact on wellbeing",
   "published_at": "2026-08-25",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/wellbeing-research-grants",
   "description": "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
   "author": {
@@ -22,25 +22,32 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf"
+    "https://assets.claude.com/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf"
   ],
   "language": "en",
-  "content_hash": "e4e9f2ef9bb138ad97e3815d6b107b575b6cd0b076f7f2a3180f29c36d0cf086",
+  "content_hash": "de2be8908348d9b054ea2bb14bc41227388971402457eb986dda4bbde6257393",
   "word_count": 545,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "funding the creation of independent evaluations and benchmarks of user wellbeing"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/wellbeing-research-grants",
-  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_checked_at": "2026-11-14T03:25:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:53+00:00",
-  "content_updated_at": "2026-11-13T05:04:53+00:00",
+  "content_updated_at": "2026-11-14T03:25:36+00:00",
   "path": "articles/anthropic/2026/1e032b3767d6bbcd1e13",
-  "classification_input_hash": "c65a862d9fb5aa2ed20d4342f280e502bda3ee5791ff47aa655214e1863fae06"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf",
+      "label": "sharing guidance"
+    },
+    {
+      "url": "https://assets.claude.com/5ecb637cb206057cb93cf4a9e72e843fda5e9892.pdf",
+      "label": "read our guidance"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

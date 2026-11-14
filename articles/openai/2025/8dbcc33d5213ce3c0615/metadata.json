@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:26.990Z",
+  "sitemap_lastmod": "2026-11-13T19:47:15.177Z",
   "title": "Strengthening our safety ecosystem with external testing",
   "published_at": "2025-11-19",
-  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "last_attempt_at": "2026-11-14T03:26:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/strengthening-safety-with-external-testing",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/strengthening-safety-with-external-testing",
   "last_checked_at": "2026-11-13T05:09:29+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/strengthening-safety-with-external-testing",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:29+00:00",
   "content_updated_at": "2026-11-13T05:09:29+00:00",
   "path": "articles/openai/2025/8dbcc33d5213ce3c0615",
   "feed_published_at": "2025-11-19",
-  "classification_input_hash": "5c300a623de2252003b1d48436dd3095b0f1bf679b792471ec0da9257f331dfc"
+  "classification_input_hash": "5c300a623de2252003b1d48436dd3095b0f1bf679b792471ec0da9257f331dfc",
+  "needs_recheck": true
 }

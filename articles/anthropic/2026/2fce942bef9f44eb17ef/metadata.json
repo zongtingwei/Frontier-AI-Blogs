@@ -1,0 +1,44 @@
+{
+  "id": "2fce942bef9f44eb17ef",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-14T03:25:15+00:00",
+  "url": "https://claude.com/resources/articles/building-always-on-agents",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Building always-on agents",
+  "last_attempt_at": "2026-11-14T03:25:18+00:00",
+  "published_at": "2026-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/building-always-on-agents",
+  "description": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "William Hu",
+      "jobTitle": "Applied AI @ Anthropic"
+    }
+  ],
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "68c5a4671693d60eb0e4dd678b6115f2bf03ae4e44e6b675d7de071a2295587e",
+  "word_count": 2592,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/building-always-on-agents",
+  "last_checked_at": "2026-11-14T03:25:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-14T03:25:19+00:00",
+  "content_updated_at": "2026-11-14T03:25:19+00:00",
+  "path": "articles/anthropic/2026/2fce942bef9f44eb17ef"
+}

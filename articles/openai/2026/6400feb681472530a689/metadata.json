@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/ai-adoption/",
     "https://openai.com/sitemap.xml/learn-guides/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:41.318Z",
+  "sitemap_lastmod": "2026-11-13T22:12:23.905Z",
   "title": "What FDE means at OpenAI",
   "published_at": "2026-10-22",
-  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "last_attempt_at": "2026-11-14T03:26:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/forward-deployed-engineering-means",
@@ -37,12 +37,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/forward-deployed-engineering-means",
   "last_checked_at": "2026-11-13T05:07:50+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/forward-deployed-engineering-means",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/openai/2026/6400feb681472530a689",
   "feed_published_at": "2026-10-22",
-  "classification_input_hash": "fa895fe57eaef4034cc26d14b68aec7b849a0db7eef0245ecd2a346d94fefd47"
+  "classification_input_hash": "fa895fe57eaef4034cc26d14b68aec7b849a0db7eef0245ecd2a346d94fefd47",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:28.000Z",
-  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.630Z",
+  "last_attempt_at": "2026-11-14T03:25:54+00:00",
   "title": "Anthropic Economic Index report: Economic primitives",
   "published_at": "2026-01-15",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
   "description": "New metrics of AI usage provide a rich portrait of interactions with Claude in November 2025, just prior to the release of Opus 4.5.",
   "author": {
@@ -27,33 +27,104 @@
     "https://arxiv.org/abs/2503.14499",
     "https://arxiv.org/pdf/2507.07935",
     "https://assets.anthropic.com/m/2e23255f1e84ca97/original/Economic_Tasks_AI_Paper.pdf",
+    "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+    "https://assets.claude.com/e5645986a7ce8fbcc48fa6d2fc67753c87642c30.pdf",
+    "https://doi.org/10.3982/ECTA15202",
+    "https://doi.org/10.48550/arXiv.2412.13678",
     "https://economics.mit.edu/sites/default/files/2025-06/Expertise-Autor-Thompson-20250618.pdf",
     "https://huggingface.co/datasets/Anthropic/EconomicIndex",
-    "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
-    "https://www-cdn.anthropic.com/e5645986a7ce8fbcc48fa6d2fc67753c87642c30.pdf",
     "https://www.hbs.edu/ris/Publication%20Files/26-011_04dcb593-c32b-4e4e-80fc-b51030cf8a12.pdf",
     "https://www.michaelwebb.co/webb_ai.pdf",
     "https://www.nber.org/system/files/working_papers/w32966/w32966.pdf"
   ],
   "language": "en",
-  "content_hash": "b29a0edb342c3a314880207379235caddd0ec6a992a8ba1e486db6b9874ad8cb",
+  "content_hash": "a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e",
   "word_count": 13779,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "success rates drop from around 60% for sub-hour tasks to roughly 45% for tasks estimated to take humans 5+ hours",
-    "productivity": "we revisit that analysis, incorporating the task success primitive introduced in this report and a richer treatment of task complementarity"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
-  "last_checked_at": "2026-11-13T05:06:28+00:00",
+  "last_checked_at": "2026-11-14T03:25:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:28+00:00",
-  "content_updated_at": "2026-11-13T05:06:28+00:00",
+  "content_updated_at": "2026-11-14T03:25:55+00:00",
   "path": "articles/anthropic/2026/428f6ba6fc7bede22e8e",
-  "classification_input_hash": "dd14dc63c6b8f5abfd8984928a2dbf8409013bf452e810950b452da99c681d5c"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14499",
+      "label": "prominent evals measuring the longest tasks that AIs can reliably perform"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+    },
+    {
+      "url": "https://www.hbs.edu/ris/Publication%20Files/26-011_04dcb593-c32b-4e4e-80fc-b51030cf8a12.pdf",
+      "label": "Vendraminell et al., 2025"
+    },
+    {
+      "url": "https://assets.claude.com/e5645986a7ce8fbcc48fa6d2fc67753c87642c30.pdf",
+      "label": "prior productivity work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.13678",
+      "label": "privacy-preserving tooling"
+    },
+    {
+      "url": "http://microsoft.com/en-us/research/wp-content/uploads/2025/12/New-Future-Of-Work-Report-2025.pdf",
+      "label": "recent work by Microsoft"
+    },
+    {
+      "url": "http://microsoft.com/en-us/research/wp-content/uploads/2025/12/New-Future-Of-Work-Report-2025.pdf",
+      "label": "recent work by Microsoft"
+    },
+    {
+      "url": "https://doi.org/10.48550/arXiv.2412.13678",
+      "label": "past work"
+    },
+    {
+      "url": "https://economics.mit.edu/sites/default/files/2025-06/Expertise-Autor-Thompson-20250618.pdf",
+      "label": "Autor and Thompson (2025)"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w32966/w32966.pdf",
+      "label": "Bick et al 2025"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/2e23255f1e84ca97/original/Economic_Tasks_AI_Paper.pdf",
+      "label": "earlier work"
+    },
+    {
+      "url": "https://economics.mit.edu/sites/default/files/2025-06/Expertise-Autor-Thompson-20250618.pdf",
+      "label": "Autor and Thompson 2025"
+    },
+    {
+      "url": "https://economics.mit.edu/sites/default/files/2025-06/Expertise-Autor-Thompson-20250618.pdf",
+      "label": "Autor and Thompson"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.07935",
+      "label": "Tomlinson et al (2025)"
+    },
+    {
+      "url": "https://www.michaelwebb.co/webb_ai.pdf",
+      "label": "Webb 2020"
+    },
+    {
+      "url": "https://doi.org/10.3982/ECTA15202",
+      "label": "Hulten’s Theorem"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

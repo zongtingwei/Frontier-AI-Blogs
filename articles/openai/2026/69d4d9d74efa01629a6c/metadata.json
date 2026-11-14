@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T22:04:58.188Z",
+  "sitemap_lastmod": "2026-11-13T22:12:10.026Z",
   "title": "Closing the AI guidance gap in education",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-11-13T05:08:03+00:00",
+  "last_attempt_at": "2026-11-14T03:26:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/closing-ai-guidance-gap-education",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/closing-ai-guidance-gap-education",
   "last_checked_at": "2026-11-13T05:08:04+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/closing-ai-guidance-gap-education",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:04+00:00",
   "content_updated_at": "2026-11-13T05:08:04+00:00",
   "path": "articles/openai/2026/69d4d9d74efa01629a6c",
   "feed_published_at": "2026-11-10",
-  "classification_input_hash": "9e4083916af3256506887510cdcaa5c5e47027611b3e4983ee25eb6e5eebabc9"
+  "classification_input_hash": "9e4083916af3256506887510cdcaa5c5e47027611b3e4983ee25eb6e5eebabc9",
+  "needs_recheck": true
 }

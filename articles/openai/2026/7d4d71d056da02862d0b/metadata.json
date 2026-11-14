@@ -1,0 +1,20 @@
+{
+  "id": "7d4d71d056da02862d0b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-14T03:25:09+00:00",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-13T22:14:13.813Z",
+  "title": "Introducing ChatGPT Wallet",
+  "published_at": "2026-11-13",
+  "feed_published_at": "2026-11-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-14T03:25:18+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-wallet",
+  "path": "articles/openai/2026/7d4d71d056da02862d0b"
+}

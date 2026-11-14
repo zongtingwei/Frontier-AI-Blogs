@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-09T16:52:55.000Z",
-  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.632Z",
+  "last_attempt_at": "2026-11-14T03:25:19+00:00",
   "title": "Many-shot jailbreaking",
   "published_at": "2024-04-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-09",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
   "description": "A long-context jailbreak that overrides safety training with hundreds of faux dialogues, and the mitigations that reduce its effectiveness.",
   "author": {
@@ -24,26 +24,40 @@
   "resources": [
     "https://arxiv.org/abs/2305.14965",
     "https://arxiv.org/abs/2310.06387",
-    "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf",
-    "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf"
+    "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf"
   ],
   "language": "en",
-  "content_hash": "73ece3665054246083be305bbc87bf3c57577d18175d5f167c77e24e0411bc46",
+  "content_hash": "43ee16ca39f6accc161ad4c73b74baa31d6266b00601f3ca7afb9491f64e071b",
   "word_count": 1412,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "By including large amounts of text in a specific configuration, this technique can force LLMs to produce potentially harmful responses, despite their being trained not to do so."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
-  "last_checked_at": "2026-11-13T05:03:42+00:00",
+  "last_checked_at": "2026-11-14T03:25:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:42+00:00",
-  "content_updated_at": "2026-11-13T05:03:42+00:00",
+  "content_updated_at": "2026-11-14T03:25:20+00:00",
   "path": "articles/anthropic/2024/018fb3abd44d6fe71e6b",
-  "classification_input_hash": "a30fda464b96d65261cf6d4f61093e1e0c0803ebf0b9f98f2d2af552a268f82f"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06387",
+      "label": "been"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.14965",
+      "label": "studied"
+    },
+    {
+      "url": "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf",
+      "label": "full paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

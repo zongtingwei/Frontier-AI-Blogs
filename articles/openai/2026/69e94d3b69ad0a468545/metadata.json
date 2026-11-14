@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Building a retro handheld game with Codex and ModRetro Chromatic",
-  "last_attempt_at": "2026-11-13T05:19:39+00:00",
+  "last_attempt_at": "2026-11-14T03:27:31+00:00",
   "published_at": "2026-11-09",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,14 +33,20 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/build-a-game-with-modretro-chromatic",
-  "last_checked_at": "2026-11-13T05:19:42+00:00",
+  "last_checked_at": "2026-11-14T03:27:32+00:00",
   "last_error": null,
-  "etag": "W/\"899fa872fb9d15be8a613263fa497ff1\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:30:13 GMT",
+  "etag": "W/\"8e62af4e97884db2b70e3a938814c090\"",
+  "http_last_modified": "Sat, 14 Nov 2026 03:27:32 GMT",
   "first_archived_at": "2026-11-13T05:08:04+00:00",
   "content_updated_at": "2026-11-13T05:08:04+00:00",
   "path": "articles/openai/2026/69e94d3b69ad0a468545",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "97f78a5178c70f98af95882367df2506851e00491381cb4fc4c9cfd1f6950584"
+  "classification_input_hash": "97f78a5178c70f98af95882367df2506851e00491381cb4fc4c9cfd1f6950584",
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

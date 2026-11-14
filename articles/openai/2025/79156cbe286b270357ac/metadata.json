@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:32.581Z",
+  "sitemap_lastmod": "2026-11-13T22:13:39.577Z",
   "title": "Introducing data residency in Asia",
   "published_at": "2025-05-07",
-  "last_attempt_at": "2026-11-13T05:08:36+00:00",
+  "last_attempt_at": "2026-11-14T03:26:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-data-residency-in-asia",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-data-residency-in-asia",
   "last_checked_at": "2026-11-13T05:08:38+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-data-residency-in-asia",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:38+00:00",
   "content_updated_at": "2026-11-13T05:08:38+00:00",
   "path": "articles/openai/2025/79156cbe286b270357ac",
   "feed_published_at": "2025-05-07",
-  "classification_input_hash": "7eb1da585f54ea8b66a6f5377c2bd126d711801116623768f42d245b4d2e975c"
+  "classification_input_hash": "7eb1da585f54ea8b66a6f5377c2bd126d711801116623768f42d245b4d2e975c",
+  "needs_recheck": true
 }

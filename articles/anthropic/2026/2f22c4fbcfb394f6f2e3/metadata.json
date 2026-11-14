@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-09T02:12:05.000Z",
-  "last_attempt_at": "2026-11-13T05:05:35+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.605Z",
+  "last_attempt_at": "2026-11-14T03:25:45+00:00",
   "title": "Emotion concepts and their function in a large language model",
   "published_at": "2026-04-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-09",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/emotion-concepts-function",
   "description": "All modern language models sometimes act like they have emotions. What’s behind these behaviors? Our interpretability team investigates.",
   "author": {
@@ -22,25 +22,51 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
+    "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+    "https://transformer-circuits.pub/2026/emotions/index.html"
   ],
   "language": "en",
-  "content_hash": "241a14d509d4545e242cf023109e39bc9514179268da3b7f6a609af29124d735",
+  "content_hash": "34a00a7381da715b8da118420e0ed5266546fb77ce12eb6cc08491680820491c",
   "word_count": 2840,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we analyzed the internal mechanisms of Claude Sonnet 4.5 and found emotion-related representations that shape its behavior"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/emotion-concepts-function",
-  "last_checked_at": "2026-11-13T05:05:36+00:00",
+  "last_checked_at": "2026-11-14T03:25:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:36+00:00",
-  "content_updated_at": "2026-11-13T05:05:36+00:00",
+  "content_updated_at": "2026-11-14T03:25:45+00:00",
   "path": "articles/anthropic/2026/2f22c4fbcfb394f6f2e3",
-  "classification_input_hash": "bc7cd453cdb3c7d3513abe1daa5e96577aa1c88df06ed0f4b84ed3fefbdcd971"
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/index.html",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "label": "internal"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "representations"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/index.html",
+      "label": "full paper"
+    },
+    {
+      "url": "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "system card"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/index.html",
+      "label": "the full paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

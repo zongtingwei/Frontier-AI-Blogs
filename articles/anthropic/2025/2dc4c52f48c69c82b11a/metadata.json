@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T23:53:33.000Z",
-  "last_attempt_at": "2026-11-13T05:05:31+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.622Z",
+  "last_attempt_at": "2026-11-14T03:25:43+00:00",
   "title": "Protecting the wellbeing of our users",
   "published_at": "2025-12-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/protecting-well-being-of-users",
   "description": "New safeguards include a crisis classifier that routes users to 170+ helplines worldwide and models that are far less sycophantic.",
   "author": {
@@ -24,25 +24,36 @@
   "resources": [
     "https://arxiv.org/abs/2212.09251",
     "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
-    "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf"
+    "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf"
   ],
   "language": "en",
-  "content_hash": "6ba8b736d99fa87ed369279e088c35cebcc4fe4067caed5b0a47c7a68c7f79ec",
+  "content_hash": "5087765b051c022121b1ad4f96aab69759ba1fb4aab9f37b683c276433479496",
   "word_count": 1774,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We shape Claude’s behavior in these situations through two ways. One is through our “system prompt”"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/protecting-well-being-of-users",
-  "last_checked_at": "2026-11-13T05:05:32+00:00",
+  "last_checked_at": "2026-11-14T03:25:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:32+00:00",
-  "content_updated_at": "2026-11-13T05:05:32+00:00",
+  "content_updated_at": "2026-11-14T03:25:44+00:00",
   "path": "articles/anthropic/2025/2dc4c52f48c69c82b11a",
-  "classification_input_hash": "5549935ef8c01e84944354935802617cab50407bae6394e4e3fc158d0a58615e"
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "label": "evaluating"
+    },
+    {
+      "url": "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "label": "considered"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "label": "Claude Opus 4.5 system card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-10T19:24:23.645Z",
+  "sitemap_lastmod": "2026-11-13T22:12:42.960Z",
   "title": "Reimagining advertising with AI",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-11-13T05:08:06+00:00",
+  "last_attempt_at": "2026-11-14T03:26:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/reimagining-advertising-with-ai",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reimagining-advertising-with-ai",
   "last_checked_at": "2026-11-13T05:08:08+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/reimagining-advertising-with-ai",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:08+00:00",
   "content_updated_at": "2026-11-13T05:08:08+00:00",
   "path": "articles/openai/2026/6ac27c68838b29eeea89",
   "feed_published_at": "2026-09-16",
-  "classification_input_hash": "81964f3d9666a8823d480a04c0cb116ddc6b4192f774d25ceaec858d033f5210"
+  "classification_input_hash": "81964f3d9666a8823d480a04c0cb116ddc6b4192f774d25ceaec858d033f5210",
+  "needs_recheck": true
 }

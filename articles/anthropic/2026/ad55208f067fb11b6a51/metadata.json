@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-09T00:27:24.000Z",
-  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.606Z",
+  "last_attempt_at": "2026-11-14T03:26:42+00:00",
   "title": "Learning more about Claude's mathematical capabilities",
   "published_at": "2026-08-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-09",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/riemann-zeta",
   "description": "An unreleased Claude model improved the lower bound for the fraction of zeroes of the Riemann zeta function that satisfy the hypothesis, raising it from 41.6% to 67.2%.",
   "author": {
@@ -25,30 +25,113 @@
     "https://arxiv.org/abs/1902.05473",
     "https://arxiv.org/abs/2306.04799",
     "https://arxiv.org/abs/2501.14545",
+    "https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+    "https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf",
+    "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+    "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
     "https://github.com/anthropics/zeta-23-lean",
-    "https://github.com/leanprover/comparator",
-    "https://www-cdn.anthropic.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
-    "https://www-cdn.anthropic.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf",
-    "https://www-cdn.anthropic.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
-    "https://www-cdn.anthropic.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf"
+    "https://github.com/leanprover/comparator"
   ],
   "language": "en",
-  "content_hash": "ccc03c503f5ace6b5c62ba6085d8a9796d509220babd9ecc6ba17cd7435bcdab",
+  "content_hash": "ff19ae09480e4c1cf838f4a582aca8b1cfda00fcc704b521680a5afdeb33e2ac",
   "word_count": 1079,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "An unreleased research version of Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/riemann-zeta",
-  "last_checked_at": "2026-11-13T05:10:38+00:00",
+  "last_checked_at": "2026-11-14T03:26:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:38+00:00",
-  "content_updated_at": "2026-11-13T05:10:38+00:00",
+  "content_updated_at": "2026-11-14T03:26:43+00:00",
   "path": "articles/anthropic/2026/ad55208f067fb11b6a51",
-  "classification_input_hash": "3f75ee9d33774653b06d3b3450dbd7a145efc776cec783e9b84a1a5f0d49d418"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+      "label": "informal note"
+    },
+    {
+      "url": "https://github.com/anthropics/zeta-23-lean",
+      "label": "formally verifiable proof"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.05473",
+      "label": "Aryan"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.04799",
+      "label": "series"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.14545",
+      "label": "works"
+    },
+    {
+      "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/anthropics/zeta-23-lean",
+      "label": "Lean formalization"
+    },
+    {
+      "url": "https://github.com/leanprover/comparator",
+      "label": "comparator"
+    },
+    {
+      "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "label": "Claude"
+    },
+    {
+      "url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "label": "’"
+    },
+    {
+      "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "label": "s paper"
+    },
+    {
+      "url": "https://github.com/anthropics/zeta-23-lean",
+      "label": "Claude"
+    },
+    {
+      "url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "label": "’"
+    },
+    {
+      "url": "https://github.com/anthropics/zeta-23-lean",
+      "label": "s formalization"
+    },
+    {
+      "url": "https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+      "label": "Anthropic"
+    },
+    {
+      "url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "label": "’"
+    },
+    {
+      "url": "https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf",
+      "label": "s informal note stating the proof more concisely"
+    },
+    {
+      "url": "https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "label": "Claude’s explanation of how it arrived at its result"
+    },
+    {
+      "url": "https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf",
+      "label": "Detailed transcripts of Claude's process"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

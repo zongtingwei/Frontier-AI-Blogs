@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:18.000Z",
-  "last_attempt_at": "2026-11-13T05:06:42+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.602Z",
+  "last_attempt_at": "2026-11-14T03:25:56+00:00",
   "title": "Anthropic Economic Index report: Learning curves",
   "published_at": "2026-03-24",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/economic-index-march-2026-report",
   "description": "The March 2026 Anthropic Economic Index report finds Claude use cases diversifying and experienced users seeing higher conversation success rates.",
   "author": {
@@ -23,32 +23,93 @@
   },
   "resources": [
     "https://arxiv.org/abs/2412.13678",
-    "https://cdn.sanity.io/files/4zrzovbb/website/4053bf3440c0c85b8852052770c5b4cf882689c3.pdf",
-    "https://huggingface.co/datasets/Anthropic/EconomicIndex",
-    "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/f065d6e6f92c65df8244042c83d48872ea308c3a.pdf"
+    "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+    "https://assets.claude.com/4053bf3440c0c85b8852052770c5b4cf882689c3.pdf",
+    "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+    "https://assets.claude.com/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf",
+    "https://assets.claude.com/f065d6e6f92c65df8244042c83d48872ea308c3a.pdf",
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex"
   ],
   "language": "en",
-  "content_hash": "cb4ed680df604b195c74d2022e05531ad651086df606268f48819dad2a26b5e1",
+  "content_hash": "0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b",
   "word_count": 4093,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "For example, among paying Claude.ai users, Opus is used 4 percentage points more than average for coding tasks and 7 percentage points less than average for tutoring-related tasks.",
-    "productivity": "Coding remains the most common use on our platforms, with tasks associated with Computer and Mathematical occupations accounting for 35% of conversations on Claude.ai"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/economic-index-march-2026-report",
-  "last_checked_at": "2026-11-13T05:06:43+00:00",
+  "last_checked_at": "2026-11-14T03:25:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:43+00:00",
-  "content_updated_at": "2026-11-13T05:06:43+00:00",
+  "content_updated_at": "2026-11-14T03:25:57+00:00",
   "path": "articles/anthropic/2026/490c7dfff243fe8cbfca",
-  "classification_input_hash": "12648f56e81af59b06b41c9b5c898ce68543245157ef86b5bf70cb9b27077f15"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/4053bf3440c0c85b8852052770c5b4cf882689c3.pdf",
+      "label": "Read in PDF"
+    },
+    {
+      "url": "https://assets.claude.com/f065d6e6f92c65df8244042c83d48872ea308c3a.pdf",
+      "label": "than"
+    },
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "Economic Index report"
+    },
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "previous report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.13678",
+      "label": "privacy-preserving system"
+    },
+    {
+      "url": "https://assets.claude.com/f065d6e6f92c65df8244042c83d48872ea308c3a.pdf",
+      "label": "Claude.ai,"
+    },
+    {
+      "url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/a42bc3fc08283562f08fd8bdee8f6f9a3d506e87.pdf",
+      "label": "previous report"
+    },
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "previous report"
+    },
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "described in our previous report"
+    },
+    {
+      "url": "https://assets.claude.com/a3cdcd9e67c3c4c51440429dd016cacba514b35b.pdf",
+      "label": "here."
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "here"
+    },
+    {
+      "url": "https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+      "label": "previous report"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-06T18:36:30.000Z",
-  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.586Z",
+  "last_attempt_at": "2026-11-14T03:26:15+00:00",
   "title": "Activating AI Safety Level 3 protections",
   "published_at": "2025-05-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-06",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/activating-asl3-protections",
   "description": "We've activated ASL-3 Deployment and Security Standards from our Responsible Scaling Policy alongside the launch of Claude Opus 4.",
   "author": {
@@ -24,25 +24,36 @@
   "resources": [
     "https://arxiv.org/abs/2411.07494",
     "https://arxiv.org/abs/2504.16137",
-    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+    "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
   ],
   "language": "en",
-  "content_hash": "ba0d68dd60d32baac7319d6962e9e6e4d5d8de1f4510b53e1ac0ccf62f6f784c",
+  "content_hash": "78a9e6ed65f519bdff7e9e2c36fc05e0b2b68f1b6bf3c1d17647be8355331b78",
   "word_count": 1174,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "real-time classifier guards, trained on synthetic data representing harmful and harmless CBRN-related prompts and completions, monitor model inputs and outputs"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/activating-asl3-protections",
-  "last_checked_at": "2026-11-13T05:08:30+00:00",
+  "last_checked_at": "2026-11-14T03:26:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
-  "content_updated_at": "2026-11-13T05:08:30+00:00",
+  "content_updated_at": "2026-11-14T03:26:15+00:00",
   "path": "articles/anthropic/2025/7512ddb574f822497a71",
-  "classification_input_hash": "1247dc5c95de1bbbadb2c8edc269e052441cb030ed15a1997399953ff5862462"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+      "label": "Responsible Scaling Policy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.07494",
+      "label": "generating synthetic jailbreaks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.16137",
+      "label": "Virology Capabilities Test"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

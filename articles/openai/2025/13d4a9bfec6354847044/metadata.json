@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:40:27.281Z",
+  "sitemap_lastmod": "2026-11-13T19:47:27.897Z",
   "title": "GPT‑5.1‑Codex‑Max System Card",
   "published_at": "2025-11-19",
-  "last_attempt_at": "2026-11-13T05:04:28+00:00",
+  "last_attempt_at": "2026-11-14T03:25:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
   "last_checked_at": "2026-11-13T05:04:31+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-5-1-codex-max-system-card",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:31+00:00",
   "content_updated_at": "2026-11-13T05:04:31+00:00",
   "path": "articles/openai/2025/13d4a9bfec6354847044",
   "feed_published_at": "2025-11-19",
-  "classification_input_hash": "c55f354cdde5a52749f37db5c450684d68656cf78ce52d3a3872fffbd04b34eb"
+  "classification_input_hash": "c55f354cdde5a52749f37db5c450684d68656cf78ce52d3a3872fffbd04b34eb",
+  "needs_recheck": true
 }

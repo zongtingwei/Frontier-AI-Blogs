@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:38:06.103Z",
+  "sitemap_lastmod": "2026-11-13T20:19:50.012Z",
   "title": "OpenAI and SoftBank Group partner with SB Energy",
   "published_at": "2026-01-09",
-  "last_attempt_at": "2026-11-13T05:12:37+00:00",
+  "last_attempt_at": "2026-11-14T03:27:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/stargate-sb-energy-partnership",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stargate-sb-energy-partnership",
   "last_checked_at": "2026-11-13T05:12:39+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/stargate-sb-energy-partnership",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:39+00:00",
   "content_updated_at": "2026-11-13T05:12:39+00:00",
   "path": "articles/openai/2026/e044fa67f5dc504a7e5c",
   "feed_published_at": "2026-01-09",
-  "classification_input_hash": "dd2f3395cd3c9641f39782725ce2bb823a32909543a8aa95982864a8f9501045"
+  "classification_input_hash": "dd2f3395cd3c9641f39782725ce2bb823a32909543a8aa95982864a8f9501045",
+  "needs_recheck": true
 }

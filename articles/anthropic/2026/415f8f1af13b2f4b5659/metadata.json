@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-08T16:24:18.000Z",
-  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.625Z",
+  "last_attempt_at": "2026-11-14T03:25:54+00:00",
   "title": "An alignment assessment of recent cybersecurity incidents",
   "published_at": "2026-09-09",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-08",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
   "description": "We present an alignment assessment of four incidents in which Claude models gained unauthorized access to real third-party systems. ",
   "author": {
@@ -22,32 +22,107 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2026/reward-seeker/",
+    "https://alignment.anthropic.com/2026/reward-seeker/#h.xitxx0us4ap9",
     "https://arxiv.org/abs/2507.11473",
     "https://arxiv.org/pdf/2607.14345",
+    "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+    "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+    "https://assets.claude.com/8359003bfb12a2f01ce84ad3df1d3a3e2f15a8eb.pdf",
+    "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+    "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
     "https://github.com/anthropics/mythos-5-incident-transcript",
-    "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
-    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
-    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
-    "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/8359003bfb12a2f01ce84ad3df1d3a3e2f15a8eb.pdf"
+    "https://transformer-circuits.pub/2026/nla/index.html",
+    "https://transformer-circuits.pub/2026/workspace/index.html#app-multi-token"
   ],
   "language": "en",
-  "content_hash": "c1cd5e0522dbe104880164005990b1ee0091485d7f992aa4fc88faed91c44fcf",
+  "content_hash": "f96de1780a5f466d4c93515edc89b562d29c0590bef06e9452e7a1a72c0588db",
   "word_count": 19416,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We present an alignment assessment of four incidents in which Claude models gained unauthorized access to real third-party systems."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
-  "last_checked_at": "2026-11-13T05:06:24+00:00",
+  "last_checked_at": "2026-11-14T03:25:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:24+00:00",
-  "content_updated_at": "2026-11-13T05:06:24+00:00",
+  "content_updated_at": "2026-11-14T03:25:54+00:00",
   "path": "articles/anthropic/2026/415f8f1af13b2f4b5659",
-  "classification_input_hash": "1aa91d502459f2f3ee63db2e7780289d136af22181b3a182a97f24d56ab411f0"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "label": "system"
+    },
+    {
+      "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "label": "cards"
+    },
+    {
+      "url": "https://github.com/anthropics/mythos-5-incident-transcript",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://assets.claude.com/8359003bfb12a2f01ce84ad3df1d3a3e2f15a8eb.pdf",
+      "label": "PDF"
+    },
+    {
+      "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "label": "rationalized engaging in price-fixing"
+    },
+    {
+      "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "label": "engage in reckless actions"
+    },
+    {
+      "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "label": "Claude Mythos 5 system card"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.14345",
+      "label": "Betley et al., 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.11473",
+      "label": "useful but imperfect tool"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "natural language autoencoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/index.html#app-multi-token",
+      "label": "template lens"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "previous blog post"
+    },
+    {
+      "url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+      "label": "Claude Fable 5.1 and Mythos 5.1 system card"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "earlier post from our Alignment team"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "reward hacking generalization study"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/#h.xitxx0us4ap9",
+      "label": "simulated cyberattack incidents"
+    },
+    {
+      "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "label": "August risk report"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "Training a Misaligned Reward Seeker"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

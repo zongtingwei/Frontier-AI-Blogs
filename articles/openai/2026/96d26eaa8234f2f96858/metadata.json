@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:40:35.363Z",
+  "sitemap_lastmod": "2026-11-13T22:12:35.879Z",
   "title": "The Sora feed philosophy",
   "published_at": "2026-02-03",
-  "last_attempt_at": "2026-11-13T05:09:48+00:00",
+  "last_attempt_at": "2026-11-14T03:26:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/sora-feed-philosophy",
@@ -30,12 +30,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-feed-philosophy",
   "last_checked_at": "2026-11-13T05:09:50+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/sora-feed-philosophy",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:50+00:00",
   "content_updated_at": "2026-11-13T05:09:50+00:00",
   "path": "articles/openai/2026/96d26eaa8234f2f96858",
   "feed_published_at": "2026-02-03",
-  "classification_input_hash": "08877dc167f7aed9065ead8412ff649af26db58d01968ad468fb9f1e696ae40d"
+  "classification_input_hash": "08877dc167f7aed9065ead8412ff649af26db58d01968ad468fb9f1e696ae40d",
+  "needs_recheck": true
 }

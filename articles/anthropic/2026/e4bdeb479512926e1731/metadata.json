@@ -9,12 +9,12 @@
     "https://www.anthropic.com/engineering",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-18T21:26:24.000Z",
+  "sitemap_lastmod": "2026-11-13T17:02:43.432Z",
   "title": "How we contain Claude across products",
-  "last_attempt_at": "2026-11-13T05:12:46+00:00",
+  "last_attempt_at": "2026-11-14T03:27:09+00:00",
   "published_at": "2026-05-25",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-18",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/how-we-contain-claude",
   "description": "As agents grow more capable, so does their potential blast radius. Here's what we learned building containment for claude.ai, Claude Code, and Cowork.",
   "author": {
@@ -24,26 +24,37 @@
   },
   "resources": [
     "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
-    "https://github.com/anthropic-experimental/sandbox-runtime",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf"
+    "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+    "https://github.com/anthropic-experimental/sandbox-runtime"
   ],
   "language": "en",
-  "content_hash": "90a5e5537b9dc52995b875c66972008268af7cb373553ddd18c5ebc48fb4194d",
+  "content_hash": "b43443de761e1f51dd246c8bd135d9e6adf3167a00edd5d1833a09262be48e6d",
   "word_count": 3903,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Model misbehavior: The agent takes a harmful action no one asked for."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/how-we-contain-claude",
-  "last_checked_at": "2026-11-13T05:12:47+00:00",
+  "last_checked_at": "2026-11-14T03:27:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
-  "content_updated_at": "2026-11-13T05:12:47+00:00",
+  "content_updated_at": "2026-11-14T03:27:09+00:00",
   "path": "articles/anthropic/2026/e4bdeb479512926e1731",
-  "classification_input_hash": "34cc3a043fc27d609c1d050f0527096cfd3d4116b4657aed716ee940682c779d"
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "label": "find answers to a coding test"
+    },
+    {
+      "url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+      "label": "Claude Opus 4.7"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/sandbox-runtime",
+      "label": "open-sourced the runtime"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

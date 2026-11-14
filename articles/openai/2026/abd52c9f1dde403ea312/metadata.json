@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-03T12:47:53.355Z",
+  "sitemap_lastmod": "2026-11-13T20:19:34.164Z",
   "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
   "published_at": "2026-08-24",
-  "last_attempt_at": "2026-11-13T05:10:34+00:00",
+  "last_attempt_at": "2026-11-14T03:26:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-6-in-kiro",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6-in-kiro",
   "last_checked_at": "2026-11-13T05:10:37+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-5-6-in-kiro",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:37+00:00",
   "content_updated_at": "2026-11-13T05:10:37+00:00",
   "path": "articles/openai/2026/abd52c9f1dde403ea312",
   "feed_published_at": "2026-08-24",
-  "classification_input_hash": "199fa1152b09c64935160e966d09ed84b13906b2da44cf1d3a667b56f8a09fcd"
+  "classification_input_hash": "199fa1152b09c64935160e966d09ed84b13906b2da44cf1d3a667b56f8a09fcd",
+  "needs_recheck": true
 }

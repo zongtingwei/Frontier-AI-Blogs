@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-03T11:39:35.952Z",
+  "sitemap_lastmod": "2026-11-13T20:19:33.488Z",
   "title": "HP Inc. launches Frontier strategic partnership with OpenAI",
   "published_at": "2026-06-28",
-  "last_attempt_at": "2026-11-13T05:17:42+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-14T03:27:28+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/hp-frontier-partnership",
   "path": "articles/openai/2026/5f8ae94d3d52ae74dcc0",
   "feed_published_at": "2026-06-28",
   "date_source": "official_feed",
@@ -45,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:45+00:00",
   "content_updated_at": "2026-11-13T05:17:45+00:00",
-  "classification_input_hash": "115f9ead7cc404318cb5ecd0cee1fe764cbe55a72648461d132951ebf8b8e18c"
+  "classification_input_hash": "115f9ead7cc404318cb5ecd0cee1fe764cbe55a72648461d132951ebf8b8e18c",
+  "needs_recheck": true
 }

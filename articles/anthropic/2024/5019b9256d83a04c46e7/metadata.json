@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-13T18:00:10.000Z",
-  "last_attempt_at": "2026-11-13T05:06:57+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.592Z",
+  "last_attempt_at": "2026-11-14T03:25:59+00:00",
   "title": "Mapping the mind of a large language model",
   "published_at": "2024-05-21",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-13",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/mapping-mind-language-model",
   "description": "We identified how millions of concepts are represented inside Claude Sonnet, the first detailed look inside a production-grade language model.",
   "author": {
@@ -27,27 +27,67 @@
     "https://arxiv.org/abs/2310.13548",
     "https://arxiv.org/abs/2403.19647",
     "https://arxiv.org/abs/2404.16014",
+    "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
+    "https://assets.claude.com/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf",
     "https://github.com/openai/transformer-debugger",
-    "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf"
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
   ],
   "language": "en",
-  "content_hash": "e8f42502fb9a6d04bf7ca1b19b370a14e996912b611aca2bf8c5e388c71d361c",
+  "content_hash": "b37372e3e4f0f83e9f28641f3669ed077bd849af9817ace25ed9da9d7e3e8891",
   "word_count": 1767,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We have identified how millions of concepts are represented inside Claude Sonnet, one of our deployed large language models."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/mapping-mind-language-model",
-  "last_checked_at": "2026-11-13T05:06:58+00:00",
+  "last_checked_at": "2026-11-14T03:25:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:58+00:00",
-  "content_updated_at": "2026-11-13T05:06:58+00:00",
+  "content_updated_at": "2026-11-14T03:25:59+00:00",
   "path": "articles/anthropic/2024/5019b9256d83a04c46e7",
-  "classification_input_hash": "f49973337033cf76f8e1f02fc451b700b6628a210a89605f9e3f99b532d604a3"
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://github.com/openai/transformer-debugger",
+      "label": "researchers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.19647",
+      "label": "subsequently"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16014",
+      "label": "applied"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "label": "scaling law"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": "studied sycophancy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.03693",
+      "label": "much simpler ways"
+    },
+    {
+      "url": "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
+      "label": "safety profile"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet"
+    },
+    {
+      "url": "https://assets.claude.com/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf",
+      "label": "Mapping the Mind of a Large Language Model"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

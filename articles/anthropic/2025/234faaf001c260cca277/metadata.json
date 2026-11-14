@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-09-28T03:21:36.000Z",
-  "last_attempt_at": "2026-11-13T05:05:04+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.607Z",
+  "last_attempt_at": "2026-11-14T03:25:39+00:00",
   "title": "Commitments on model deprecation and preservation",
   "published_at": "2025-11-04",
   "date_source": "structured_metadata",
-  "modified_at": "2026-09-28",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/deprecation-commitments",
   "description": "Anthropic commits to preserving the weights of all publicly released Claude models and interviewing retiring models about their preferences.",
   "author": {
@@ -22,25 +22,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
+    "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
   ],
   "language": "en",
-  "content_hash": "ed58ed56702452f35974fc53aecdf15fbd338fa97aff366af53cf59eeab87bb4",
+  "content_hash": "194611d6a338606c46fcce357b3536d172c52bbd666210c613c32ec3879d1075",
   "word_count": 848,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "some Claude models have been motivated to take misaligned actions when faced with the possibility of replacement with an updated version and not given any other means of recourse"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/deprecation-commitments",
-  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_checked_at": "2026-11-14T03:25:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:05+00:00",
-  "content_updated_at": "2026-11-13T05:05:05+00:00",
+  "content_updated_at": "2026-11-14T03:25:39+00:00",
   "path": "articles/anthropic/2025/234faaf001c260cca277",
-  "classification_input_hash": "13bdc715c39ff708d7fcec3aae4d789f7665032581a24c89bd8f8ac4a4dadfe4"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "label": "Claude 4 system card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

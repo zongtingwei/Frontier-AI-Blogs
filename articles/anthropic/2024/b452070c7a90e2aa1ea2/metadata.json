@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T17:32:38.000Z",
-  "last_attempt_at": "2026-11-13T05:10:53+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.626Z",
+  "last_attempt_at": "2026-11-14T03:26:46+00:00",
   "title": "A new initiative for developing third-party model evaluations",
   "published_at": "2024-07-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations",
   "description": "A new initiative to fund evaluations developed by third-party organizations that can effectively measure advanced AI capabilities.",
   "author": {
@@ -23,26 +23,37 @@
   },
   "resources": [
     "https://arxiv.org/abs/2311.12022",
-    "https://github.com/METR/public-tasks",
-    "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf"
+    "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+    "https://github.com/METR/public-tasks"
   ],
   "language": "en",
-  "content_hash": "14e64918cb8bcff8d2735bbf976283fddd271104fe2f328fc8ac170cb65a525d",
+  "content_hash": "185742031689cec11d52308518532bb1fe48e7df361cbb9f035351582d065cb1",
   "word_count": 1875,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a new initiative to fund evaluations developed by third-party organizations that can effectively measure advanced capabilities in AI models"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations",
-  "last_checked_at": "2026-11-13T05:10:54+00:00",
+  "last_checked_at": "2026-11-14T03:26:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:54+00:00",
-  "content_updated_at": "2026-11-13T05:10:54+00:00",
+  "content_updated_at": "2026-11-14T03:26:46+00:00",
   "path": "articles/anthropic/2024/b452070c7a90e2aa1ea2",
-  "classification_input_hash": "44bb5ef3b9fdeb34ab63b5ea1b907369d3d7201c6ac9642b0a023fccbe7bc060"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+      "label": "Autonomous Capabilities evaluations in our Responsible Scaling Policy"
+    },
+    {
+      "url": "https://github.com/METR/public-tasks",
+      "label": "METR's public task suite."
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "Google-Proof Q&A (GPQA)"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

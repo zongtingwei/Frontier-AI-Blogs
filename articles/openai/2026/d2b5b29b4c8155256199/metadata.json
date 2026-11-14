@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:56.139Z",
+  "sitemap_lastmod": "2026-11-13T19:47:19.884Z",
   "title": "Our approach to EU text provenance rules",
   "published_at": "2026-10-05",
-  "last_attempt_at": "2026-11-13T05:12:02+00:00",
+  "last_attempt_at": "2026-11-14T03:27:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/eu-text-provenance",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/eu-text-provenance",
   "last_checked_at": "2026-11-13T05:12:05+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/eu-text-provenance",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:05+00:00",
   "content_updated_at": "2026-11-13T05:12:05+00:00",
   "path": "articles/openai/2026/d2b5b29b4c8155256199",
   "feed_published_at": "2026-10-05",
-  "classification_input_hash": "b2e19d08f3a7d896de896d6234879491d90a9be32ee0dcf07a4935e0dd73d46d"
+  "classification_input_hash": "b2e19d08f3a7d896de896d6234879491d90a9be32ee0dcf07a4935e0dd73d46d",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:34.000Z",
-  "last_attempt_at": "2026-11-13T05:10:06+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.445Z",
+  "last_attempt_at": "2026-11-14T03:26:35+00:00",
   "title": "Measuring AI agent autonomy in practice",
   "published_at": "2026-02-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
   "description": "Analysis of millions of human-agent interactions shows agent turns getting longer, with software engineering making up nearly half of tool calls.",
   "author": {
@@ -31,28 +31,98 @@
     "https://arxiv.org/pdf/2302.10329",
     "https://arxiv.org/pdf/2401.13138",
     "https://arxiv.org/pdf/2504.21848",
-    "https://cdn.sanity.io/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+    "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
     "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-    "https://github.com/anthropics/claude-code/issues/535",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf"
+    "https://github.com/anthropics/claude-code/issues/535"
   ],
   "language": "en",
-  "content_hash": "711a41a799f12e3ed1c3754f6151f8854e0c95bddf277567ba4c61405f84ec7f",
+  "content_hash": "8999fca6058cdfe5e2d2c8dd8a7402dd12c4bb4604311ab4005c5e1ff1c6a4fd",
   "word_count": 3971,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "the length of time Claude Code works before stopping has nearly doubled in three months, from under 25 minutes to over 45 minutes"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
-  "last_checked_at": "2026-11-13T05:10:07+00:00",
+  "last_checked_at": "2026-11-14T03:26:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:07+00:00",
-  "content_updated_at": "2026-11-13T05:10:07+00:00",
+  "content_updated_at": "2026-11-14T03:26:36+00:00",
   "path": "articles/anthropic/2026/9f90189258f9cd5ea7ed",
-  "classification_input_hash": "b8a8122ae7fb74b785ce4953a77d7f8a99a65ee545cf7369b0adf7ec1251d976"
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "label": "daily"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/535",
+      "label": "real-time steering"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "PDF Appendix"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.21848",
+      "label": "Kasirzadeh and Gabriel (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.02462",
+      "label": "Morris et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.12469",
+      "label": "Feng, McDonald, and Zhang (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.02649",
+      "label": "Mitchell et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.10329",
+      "label": "Chan et al. (2023)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2401.13138",
+      "label": "Chan et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.01502",
+      "label": "Kapoor et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.04123",
+      "label": "Pan et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.07828",
+      "label": "Yang et al. (2025)"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+      "label": "Appendix."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-05T11:53:20.924Z",
+  "sitemap_lastmod": "2026-11-13T19:47:00.135Z",
   "title": "Announcing OpenAI’s Bug Bounty Program",
   "published_at": "2023-04-11",
-  "last_attempt_at": "2026-11-13T05:08:42+00:00",
+  "last_attempt_at": "2026-11-14T03:26:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bug-bounty-program",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bug-bounty-program",
   "last_checked_at": "2026-11-13T05:08:44+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/bug-bounty-program",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:44+00:00",
   "content_updated_at": "2026-11-13T05:08:44+00:00",
   "path": "articles/openai/2023/7b7c824de80067f5d763",
   "feed_published_at": "2023-04-11",
-  "classification_input_hash": "5fdd45187b93de015ad9e1ab8be2a310ddc23d57ffaccc7fb3c0d53492fc6ba3"
+  "classification_input_hash": "5fdd45187b93de015ad9e1ab8be2a310ddc23d57ffaccc7fb3c0d53492fc6ba3",
+  "needs_recheck": true
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:47.150Z",
+  "sitemap_lastmod": "2026-11-13T20:19:32.108Z",
   "title": "OpenAI and Malta partner to bring ChatGPT Plus to all citizens",
   "published_at": "2026-05-16",
-  "last_attempt_at": "2026-11-13T05:04:56+00:00",
+  "last_attempt_at": "2026-11-14T03:25:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/malta-chatgpt-plus-partnership",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/malta-chatgpt-plus-partnership",
   "last_checked_at": "2026-11-13T05:04:59+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/malta-chatgpt-plus-partnership",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:59+00:00",
   "content_updated_at": "2026-11-13T05:04:59+00:00",
   "path": "articles/openai/2026/20383a0947db90dd7911",
   "feed_published_at": "2026-05-16",
-  "classification_input_hash": "3467abc4c9271b59a75aed35e023e0a1c80001149b37cf38d6fe0b3927d5b6f6"
+  "classification_input_hash": "3467abc4c9271b59a75aed35e023e0a1c80001149b37cf38d6fe0b3927d5b6f6",
+  "needs_recheck": true
 }

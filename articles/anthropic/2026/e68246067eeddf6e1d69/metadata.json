@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T04:53:09.000Z",
-  "last_attempt_at": "2026-11-13T05:12:54+00:00",
+  "sitemap_lastmod": "2026-11-13T18:29:31.569Z",
+  "last_attempt_at": "2026-11-14T03:27:10+00:00",
   "title": "How Claude’s text watermark works",
   "published_at": "2026-08-14",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/claude-text-watermark",
   "description": "Future Claude models will generate text that contains a watermark to comply with the EU AI Act. We answer questions about how it works and whether it affects outputs.",
   "author": {
@@ -23,22 +23,20 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "e296f907c5a2c35a6c77886a89616379233cfc228ef63234a4c7382217b55993",
-  "word_count": 2202,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Instead of using an arbitrary random number generator to pick the next word, watermarking uses the key and a few words that come before to settle what word the model should pick."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b868c175077e927c9baa096a38cd3362855c1ca8df509c84698d1d0356db5447",
+  "word_count": 2203,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-text-watermark",
-  "last_checked_at": "2026-11-13T05:12:54+00:00",
+  "last_checked_at": "2026-11-14T03:27:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:54+00:00",
-  "content_updated_at": "2026-11-13T05:12:54+00:00",
+  "content_updated_at": "2026-11-14T03:27:10+00:00",
   "path": "articles/anthropic/2026/e68246067eeddf6e1d69",
-  "classification_input_hash": "9570025dab80ecce9ad72a14c01817727a80c80a854bcaa26fe6a362e1a2786c"
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

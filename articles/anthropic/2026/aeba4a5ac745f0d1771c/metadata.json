@@ -9,12 +9,12 @@
     "https://www.anthropic.com/engineering",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-18T21:26:28.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.589Z",
   "title": "How we built Claude Code auto mode: a safer way to skip permissions",
-  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "last_attempt_at": "2026-11-14T03:26:43+00:00",
   "published_at": "2026-03-25",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-18",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/claude-code-auto-mode",
   "description": "Claude Code users approve 93% of permission prompts. See how auto mode uses classifiers to cut approval fatigue while keeping developers safe.",
   "author": {
@@ -23,25 +23,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf"
+    "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf"
   ],
   "language": "en",
-  "content_hash": "cf14961f0cf3fc78b73480ab23506053b26bd0bfbca3a041ba12790b714055ee",
+  "content_hash": "3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3",
   "word_count": 3481,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Auto mode uses two layers of defense: one for what Claude reads, one for what Claude does."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-code-auto-mode",
-  "last_checked_at": "2026-11-13T05:10:40+00:00",
+  "last_checked_at": "2026-11-14T03:26:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
-  "content_updated_at": "2026-11-13T05:10:40+00:00",
+  "content_updated_at": "2026-11-14T03:26:44+00:00",
   "path": "articles/anthropic/2026/aeba4a5ac745f0d1771c",
-  "classification_input_hash": "0b6176beed8398db6b09fc70221e7265c609d3eb8dcc57ed36d3fe598fad6a71"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+      "label": "Claude Opus 4.6 system card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

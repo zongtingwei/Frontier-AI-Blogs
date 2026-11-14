@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T16:48:19.000Z",
-  "last_attempt_at": "2026-11-13T05:13:10+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.436Z",
+  "last_attempt_at": "2026-11-14T03:27:12+00:00",
   "title": "Claude's new constitution",
   "published_at": "2026-01-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/claude-new-constitution",
   "description": "A new approach to a foundational document that expresses and shapes who Claude is",
   "author": {
@@ -35,12 +35,20 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-new-constitution",
-  "last_checked_at": "2026-11-13T05:13:11+00:00",
+  "last_checked_at": "2026-11-14T03:27:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:11+00:00",
   "content_updated_at": "2026-11-13T05:13:11+00:00",
   "path": "articles/anthropic/2026/ed45b16af9c96651aaec",
-  "classification_input_hash": "cba4c8184c911b2d898edd46f5b67c4d0b221b65f90c0ae13df4785f45a6afee"
+  "classification_input_hash": "cba4c8184c911b2d898edd46f5b67c4d0b221b65f90c0ae13df4785f45a6afee",
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "label": "our system cards"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

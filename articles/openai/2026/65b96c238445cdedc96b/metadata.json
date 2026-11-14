@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-12T18:49:09.905Z",
+  "sitemap_lastmod": "2026-11-13T23:04:27.825Z",
   "title": "Gilbert + Tobin rethinks the business of law with AI",
   "published_at": "2026-11-12",
-  "last_attempt_at": "2026-11-13T05:07:53+00:00",
+  "last_attempt_at": "2026-11-14T03:26:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gilbert-tobin-sam-nickless",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gilbert-tobin-sam-nickless",
   "last_checked_at": "2026-11-13T05:07:55+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gilbert-tobin-sam-nickless",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:55+00:00",
   "content_updated_at": "2026-11-13T05:07:55+00:00",
   "path": "articles/openai/2026/65b96c238445cdedc96b",
   "feed_published_at": "2026-11-12",
-  "classification_input_hash": "012eba433a16111624b58da29f1b8f384047ace53de03cb3a4f433d6fb802e4d"
+  "classification_input_hash": "012eba433a16111624b58da29f1b8f384047ace53de03cb3a4f433d6fb802e4d",
+  "needs_recheck": true
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/engineering/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:35.325Z",
+  "sitemap_lastmod": "2026-11-13T22:12:18.197Z",
   "title": "Beyond rate limits: scaling access to Codex and Sora",
   "published_at": "2026-02-13",
-  "last_attempt_at": "2026-11-13T05:05:47+00:00",
+  "last_attempt_at": "2026-11-14T03:25:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/beyond-rate-limits",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/beyond-rate-limits",
   "last_checked_at": "2026-11-13T05:05:49+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/beyond-rate-limits",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:49+00:00",
   "content_updated_at": "2026-11-13T05:05:49+00:00",
   "path": "articles/openai/2026/338aaf898d6c024266e3",
   "feed_published_at": "2026-02-13",
-  "classification_input_hash": "de2310ee890ce8e9b8548659aabdd9e6c5d6f733ed41775e3f894e6833cae5ba"
+  "classification_input_hash": "de2310ee890ce8e9b8548659aabdd9e6c5d6f733ed41775e3f894e6833cae5ba",
+  "needs_recheck": true
 }

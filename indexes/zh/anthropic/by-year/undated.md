@@ -4,14 +4,14 @@
 
 [Anthropic 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/anthropic/by-year/undated.md)
 
-**391 篇博客** · 中文摘要与原文链接
+**388 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
-| [🧠 大模型技术与能力](#llm) | 260 |
+| [🧠 大模型技术与能力](#llm) | 258 |
 | [💼 办公与生产力](#productivity) | 295 |
 | [🧬 生物医药与生命科学](#life-sciences) | 25 |
-| [📁 其他博客](#other) | 6 |
+| [📁 其他博客](#other) | 5 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -20,7 +20,7 @@
 ## 🧠 大模型技术与能力
 
 <details>
-<summary><strong>未标注日期（1–25 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -53,7 +53,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -86,7 +86,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -119,7 +119,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -139,7 +139,6 @@
 | — | [自动化研究员可缓解已有明确刻画的对齐失败](../../../../articles/anthropic/undated/9f49e2c2ea792062125a/README.md) | [↗](https://alignment.anthropic.com/2026/automated-alignment-researchers) |
 | — | [机制忠实与失真的玩具模型](../../../../articles/anthropic/undated/9f11f478810c180c900b/README.md) | [↗](https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html) |
 | — | [大语言模型中的情绪概念及其功能](../../../../articles/anthropic/undated/9eb8ae43396a802acf0c/README.md) | [↗](https://transformer-circuits.pub/2026/emotions/index.html) |
-| — | [当 AI 开始构建自身：递归自我改进的证据与可能未来](../../../../articles/anthropic/undated/9e5e9682128d06c87f34/README.md) | [↗](https://www.anthropic.com/institute/recursive-self-improvement) |
 | — | [2026年夏季智能体失配研究](../../../../articles/anthropic/undated/9d4c214942a2462f60d8/README.md) | [↗](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026) |
 | — | [神经网络回路研究动态：2024年3月](../../../../articles/anthropic/undated/9c142e72650b33ba7861/README.md) | [↗](https://transformer-circuits.pub/2024/march-update/index.html) |
 | — | [训练一个失准的奖励追逐模型](../../../../articles/anthropic/undated/9b8561d9322b2262d0fa/README.md) | [↗](https://alignment.anthropic.com/2026/reward-seeker) |
@@ -148,15 +147,15 @@
 | — | [GitLab 借助 Claude 支持稳定、安全的软件开发](../../../../articles/anthropic/undated/998ccb28de62a1f50207/README.md) | [↗](https://claude.com/customers/gitlab) |
 | — | [Descript 借助 Claude 将创意判断融入智能体视频剪辑](../../../../articles/anthropic/undated/982e9690679f44fcb6ba/README.md) | [↗](https://claude.com/customers/descript) |
 | — | [Law&amp;Company 借助 Claude 改进韩国法律服务](../../../../articles/anthropic/undated/96e52799c7c80cf16f67/README.md) | [↗](https://claude.com/customers/law-and-company) |
+| — | [Spotify 报告借助 Claude Agent SDK 将代码迁移工程耗时最多减少90%](../../../../articles/anthropic/undated/959e43c14a971156829a/README.md) | [↗](https://claude.com/customers/spotify) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [Spotify 报告借助 Claude Agent SDK 将代码迁移工程耗时最多减少90%](../../../../articles/anthropic/undated/959e43c14a971156829a/README.md) | [↗](https://claude.com/customers/spotify) |
 | — | [SK Telecom 通过 Amazon Bedrock 上的 Claude 增强韩国客户服务](../../../../articles/anthropic/undated/94d8c7eeacfbaa0a90c6/README.md) | [↗](https://claude.com/customers/skt) |
 | — | [Genspark 的 Super Agent 借助 Claude 编排超过150种工具](../../../../articles/anthropic/undated/9163481f40dde2776b79/README.md) | [↗](https://claude.com/customers/genspark) |
 | — | [电路研究动态：2025年10月可解释性实验](../../../../articles/anthropic/undated/91278540ba0226570b0c/README.md) | [↗](https://transformer-circuits.pub/2025/october-update/index.html) |
@@ -181,15 +180,15 @@
 | — | [HeadVis：交互式探索注意力头的研究工具](../../../../articles/anthropic/undated/813d4035b2a5d4a3f556/README.md) | [↗](https://transformer-circuits.pub/2026/headvis/index.html) |
 | — | [构建有效 AI 智能体：架构模式与实施框架](../../../../articles/anthropic/undated/7f4448c84f0146c4240b/README.md) | [↗](https://claude.com/resources/guides/building-effective-ai-agents) |
 | — | [DXC 将 Claude 融入承载数十亿份保单的保险平台](../../../../articles/anthropic/undated/7e3bc4021aef0b668771/README.md) | [↗](https://claude.com/customers/dxc) |
+| — | [癫痫基金会如何在组织工作中使用 Claude](../../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [癫痫基金会如何在组织工作中使用 Claude](../../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) |
 | — | [刻画微型语言模型中的干扰权重](../../../../articles/anthropic/undated/7ad561be51ffa64b50b1/README.md) | [↗](https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html) |
 | — | [不愿做还是做不到：Claude 模型中类似隐藏能力的行为](../../../../articles/anthropic/undated/77472f60bf698d3615c7/README.md) | [↗](https://alignment.anthropic.com/2025/wont-vs-cant) |
 | — | [Harvey 如何借助 Claude 改进法律工作](../../../../articles/anthropic/undated/75a3feaa72a1a2573e09/README.md) | [↗](https://claude.com/customers/harvey) |
@@ -214,15 +213,15 @@
 | — | [Gambit Robotics 用 Claude 构建实时烹饪助手](../../../../articles/anthropic/undated/65b9a3ecfd54d306cf54/README.md) | [↗](https://claude.com/customers/gambit) |
 | — | [干扰权重的玩具模型研究](../../../../articles/anthropic/undated/6555836f2afd29e217d7/README.md) | [↗](https://transformer-circuits.pub/2025/interference-weights/index.html) |
 | — | [Bubble 借助 Claude 将自然语言提示转化为可持续编辑的应用](../../../../articles/anthropic/undated/647d41ade032e2c40d68/README.md) | [↗](https://claude.com/customers/bubble) |
+| — | [Base44 借助 Claude 帮助非技术用户在数小时内构建应用](../../../../articles/anthropic/undated/6440f339242b45ca928f/README.md) | [↗](https://claude.com/customers/base44) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [Base44 借助 Claude 帮助非技术用户在数小时内构建应用](../../../../articles/anthropic/undated/6440f339242b45ca928f/README.md) | [↗](https://claude.com/customers/base44) |
 | — | [Bolt 基于 Claude Agent SDK 构建自主设计系统智能体](../../../../articles/anthropic/undated/63d5b4aa76197c11f7c7/README.md) | [↗](https://claude.com/customers/bolt) |
 | — | [Vambe 借助 Claude 在拉丁美洲开展对话式商务](../../../../articles/anthropic/undated/6360581afac135bda0d0/README.md) | [↗](https://claude.com/customers/vambe) |
 | — | [Crosscoder 模型差异分析的新观察](../../../../articles/anthropic/undated/62ebbe7c2968cb254c22/README.md) | [↗](https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html) |
@@ -247,15 +246,15 @@
 | — | [Anthropic AI 安全研究 Fellows 项目开放后续批次申请](../../../../articles/anthropic/undated/546068986a6a1b90bd29/README.md) | [↗](https://alignment.anthropic.com/2025/anthropic-fellows-program-2026) |
 | — | [Pressmaster 如何将十分钟访谈转化为内容策略](../../../../articles/anthropic/undated/540e3a5da7969be12cb5/README.md) | [↗](https://claude.com/customers/pressmaster) |
 | — | [CircleCI 如何借助 Claude 构建代码验证智能体](../../../../articles/anthropic/undated/5404a2a01c6725f37668/README.md) | [↗](https://claude.com/customers/circleci) |
+| — | [神经网络回路研究进展：2024 年 9 月](../../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [神经网络回路研究进展：2024 年 9 月](../../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) |
 | — | [Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务](../../../../articles/anthropic/undated/518636e51810e5fee529/README.md) | [↗](https://claude.com/customers/zingage) |
 | — | [Cyera 借助 Claude Enterprise 向一千五百名员工推广智能体](../../../../articles/anthropic/undated/4f39dc66674f7a460b31/README.md) | [↗](https://claude.com/customers/cyera) |
 | — | [Claude Sonnet 5.5：面向日常任务的速度、成本与能力升级](../../../../articles/anthropic/undated/4e3ca8a95d36633072bd/README.md) | [↗](https://www.anthropic.com/claude-sonnet-5-5) |
@@ -280,15 +279,15 @@
 | — | [Zoom 借助 Claude 改善 AI Companion 的会议体验](../../../../articles/anthropic/undated/3e0938efd75da31aa84a/README.md) | [↗](https://claude.com/customers/zoom) |
 | — | [构建自主 AI 工程师：与 Cognition 的问答](../../../../articles/anthropic/undated/3c576bd7a1fee951196f/README.md) | [↗](https://claude.com/customers/cognition) |
 | — | [通过复用模型表征降低宪法分类器成本](../../../../articles/anthropic/undated/38f17493608fcccd1445/README.md) | [↗](https://alignment.anthropic.com/2025/cheap-monitors) |
+| — | [电路研究更新：2025年8月](../../../../articles/anthropic/undated/37fc52c0e256b7ecb389/README.md) | [↗](https://transformer-circuits.pub/2025/august-update/index.html) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [电路研究更新：2025年8月](../../../../articles/anthropic/undated/37fc52c0e256b7ecb389/README.md) | [↗](https://transformer-circuits.pub/2025/august-update/index.html) |
 | — | [Sentry 如何借助 Claude Managed Agents 构建端到端缺陷修复](../../../../articles/anthropic/undated/3690547d3dfd3d80e37f/README.md) | [↗](https://claude.com/customers/sentry) |
 | — | [可解释性研究的愿景](../../../../articles/anthropic/undated/354a4b2d32fc245ec26b/README.md) | [↗](https://transformer-circuits.pub/2023/interpretability-dreams/index.html) |
 | — | [Box 借助 Claude 为 AI 代理加入文档生成功能](../../../../articles/anthropic/undated/33c1c24c3252934a0087/README.md) | [↗](https://claude.com/customers/box) |
@@ -313,15 +312,15 @@
 | — | [Claude 参与支持 Alexa+](../../../../articles/anthropic/undated/21f29fdd1a5fa80a5a38/README.md) | [↗](https://claude.com/customers/alexa-plus) |
 | — | [Vapi 借助 Claude 将自然语言转为可部署的语音代理](../../../../articles/anthropic/undated/219997257ca4689c894a/README.md) | [↗](https://claude.com/customers/vapi) |
 | — | [NRI 借助 Amazon Bedrock 中的 Claude 将文档审核时间减半](../../../../articles/anthropic/undated/216095db046c25db93f3/README.md) | [↗](https://claude.com/customers/nri) |
+| — | [Rocket Money 如何借助 Claude 构建个人财务智能体](../../../../articles/anthropic/undated/1f0252bf99a87e8b1408/README.md) | [↗](https://claude.com/customers/rocket-money) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 260）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 258）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [Rocket Money 如何借助 Claude 构建个人财务智能体](../../../../articles/anthropic/undated/1f0252bf99a87e8b1408/README.md) | [↗](https://claude.com/customers/rocket-money) |
 | — | [Parcha 如何用 Claude Agent SDK 在两周内构建通用客户尽调智能体](../../../../articles/anthropic/undated/1e7731daa375fb73b48b/README.md) | [↗](https://claude.com/customers/parcha) |
 | — | [Apollo 借助 Claude 扩大个性化主动销售触达](../../../../articles/anthropic/undated/1c819c7a7ffe6745ece3/README.md) | [↗](https://claude.com/customers/apollo) |
 | — | [稀疏线性变换混合：更高效地解释模型计算](../../../../articles/anthropic/undated/1a8bbcbd05a5ad8a5edb/README.md) | [↗](https://transformer-circuits.pub/2025/bulk-update/index.html) |
@@ -346,20 +345,19 @@
 | — | [通过特征交互追踪注意力计算](../../../../articles/anthropic/undated/0c515b61075130364d6d/README.md) | [↗](https://transformer-circuits.pub/2025/attention-qk/index.html) |
 | — | [Nevis 借助 Claude 提升财富管理顾问工作效率](../../../../articles/anthropic/undated/0b432b35687d7adf8da0/README.md) | [↗](https://claude.com/customers/nevis) |
 | — | [神经回路研究动态：2025 年 7 月](../../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.md) | [↗](https://transformer-circuits.pub/2025/july-update/index.html) |
+| — | [走向单义性：用字典学习分解语言模型](../../../../articles/anthropic/undated/0946f0572a4879141749/README.md) | [↗](https://transformer-circuits.pub/2023/monosemantic-features/index.html) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（251–260 / 260）</strong> · 10 篇</summary>
+<summary><strong>未标注日期（251–258 / 258）</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [走向单义性：用字典学习分解语言模型](../../../../articles/anthropic/undated/0946f0572a4879141749/README.md) | [↗](https://transformer-circuits.pub/2023/monosemantic-features/index.html) |
 | — | [Copy.ai 借助 Claude 加快内容创作并降低成本](../../../../articles/anthropic/undated/07e86769b8d77d53b2af/README.md) | [↗](https://claude.com/customers/copy-ai) |
 | — | [Campfire 借助 Claude 加速会计工作](../../../../articles/anthropic/undated/06296c12eb4e8785ba15/README.md) | [↗](https://claude.com/customers/campfire) |
 | — | [Greptile 使用 Claude Agent SDK 构建自主调查式代码审查](../../../../articles/anthropic/undated/05db8ce19b960411a866/README.md) | [↗](https://claude.com/customers/greptile) |
 | — | [Cove 借助 Claude 构建可视化 AI 协作空间](../../../../articles/anthropic/undated/05db6fa465718617e413/README.md) | [↗](https://claude.com/customers/cove) |
-| — | [衡量前沿实验室内部 AI 开发速度的方法](../../../../articles/anthropic/undated/044e6af5229b55736c8e/README.md) | [↗](https://www.anthropic.com/institute/measuring-pace-of-ai-development) |
 | — | [ChatAndBuild 借助 Claude 推广多语言无代码 AI 开发](../../../../articles/anthropic/undated/03363175290605090f85/README.md) | [↗](https://claude.com/customers/chatandbuild) |
 | — | [将字典学习特征用于分类器的初步研究](../../../../articles/anthropic/undated/0264f4af9f563f242d43/README.md) | [↗](https://transformer-circuits.pub/2024/features-as-classifiers/index.html) |
 | — | [Lindy 使用 Claude 驱动 AI 代理协助团队扩展工作能力](../../../../articles/anthropic/undated/023e6549a80a8d2a0fbf/README.md) | [↗](https://claude.com/customers/lindy) |
@@ -816,7 +814,7 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期</strong> · 6 篇</summary>
+<summary><strong>未标注日期</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -825,7 +823,6 @@
 | — | [Anthropic 专题报道索引](../../../../articles/anthropic/undated/71c778fc837a506c9836/README.md) | [↗](https://www.anthropic.com/news/features) |
 | — | [Anthropic 公告索引](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.md) | [↗](https://www.anthropic.com/news/announcements) |
 | — | [Anthropic 政策文章索引](../../../../articles/anthropic/undated/47324c7aa82a31984b94/README.md) | [↗](https://www.anthropic.com/news/policy) |
-| — | [应对 AI 指数级发展的政策框架](../../../../articles/anthropic/undated/34f8ef8be3ccfee9e80e/README.md) | [↗](https://www.anthropic.com/policy-on-the-ai-exponential) |
 
 </details>
 

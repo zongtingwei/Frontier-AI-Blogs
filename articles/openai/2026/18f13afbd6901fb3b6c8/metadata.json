@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:05.015Z",
+  "sitemap_lastmod": "2026-11-13T22:13:03.350Z",
   "title": "Work with Codex from anywhere",
   "published_at": "2026-05-14",
-  "last_attempt_at": "2026-11-13T05:04:39+00:00",
+  "last_attempt_at": "2026-11-14T03:25:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/work-with-codex-from-anywhere",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/work-with-codex-from-anywhere",
   "last_checked_at": "2026-11-13T05:04:42+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/work-with-codex-from-anywhere",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:42+00:00",
   "content_updated_at": "2026-11-13T05:04:42+00:00",
   "path": "articles/openai/2026/18f13afbd6901fb3b6c8",
   "feed_published_at": "2026-05-14",
-  "classification_input_hash": "5a18b4550a08d841a44bc15bedb4fd518e2a623059485677c13b9e5a5f3f5aeb"
+  "classification_input_hash": "5a18b4550a08d841a44bc15bedb4fd518e2a623059485677c13b9e5a5f3f5aeb",
+  "needs_recheck": true
 }

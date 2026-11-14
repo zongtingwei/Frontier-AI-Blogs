@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:28.497Z",
+  "sitemap_lastmod": "2026-11-13T22:12:34.801Z",
   "title": "Start using ChatGPT instantly",
   "published_at": "2024-04-01",
-  "last_attempt_at": "2026-11-13T05:15:45+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-14T03:27:25+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/start-using-chatgpt-instantly",
   "path": "articles/openai/2024/a028cc7ae9bd695cb41d",
   "feed_published_at": "2024-04-01",
   "date_source": "official_feed",
@@ -39,5 +39,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:48+00:00",
   "content_updated_at": "2026-11-13T05:15:48+00:00",
-  "classification_input_hash": "ed978262edad7ca840b65678ed0fd2ec8aa9d143659949bd8e9c56df45002a5d"
+  "classification_input_hash": "ed978262edad7ca840b65678ed0fd2ec8aa9d143659949bd8e9c56df45002a5d",
+  "needs_recheck": true
 }

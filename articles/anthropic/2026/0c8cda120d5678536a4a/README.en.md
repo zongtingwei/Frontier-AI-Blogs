@@ -2,7 +2,7 @@
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
-Published: 2026-11-12
+Published: 2026-11-13
 
 Based on interviews with eight startups, the article describes the beta-stage Claude Tag, which combines Slack context with connectors to support alert triage, turning discussions into draft PRs, knowledge queries, self-serve data analysis, and recurring reports. Interviewed companies reported cases such as faster fixes and shorter report preparation, and deployment advice stresses unified metric definitions, providing sources, distinguishing verified facts from inference, and human review of code merges and external content.
 

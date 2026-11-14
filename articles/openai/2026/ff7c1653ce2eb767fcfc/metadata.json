@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T19:39:48.985Z",
+  "sitemap_lastmod": "2026-11-13T19:46:53.635Z",
   "title": "Disrupting a Cambodia-based criminal scam operation",
   "published_at": "2026-07-31",
-  "last_attempt_at": "2026-11-13T05:13:50+00:00",
+  "last_attempt_at": "2026-11-14T03:27:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
@@ -38,12 +38,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
   "last_checked_at": "2026-11-13T05:13:53+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:53+00:00",
   "content_updated_at": "2026-11-13T05:13:53+00:00",
   "path": "articles/openai/2026/ff7c1653ce2eb767fcfc",
   "feed_published_at": "2026-07-31",
-  "classification_input_hash": "c26bcc3b4692ea269e90751706479ca02e1626bc50bd1d3f9df4432d5d006611"
+  "classification_input_hash": "c26bcc3b4692ea269e90751706479ca02e1626bc50bd1d3f9df4432d5d006611",
+  "needs_recheck": true
 }

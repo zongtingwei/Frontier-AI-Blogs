@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:32.892Z",
+  "sitemap_lastmod": "2026-11-13T22:12:26.938Z",
   "title": "Preparing our next security sprint to harden OpenAI",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-13T05:04:12+00:00",
+  "last_attempt_at": "2026-11-14T03:25:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
   "last_checked_at": "2026-11-13T05:04:13+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:13+00:00",
   "content_updated_at": "2026-11-13T05:04:13+00:00",
   "path": "articles/openai/2026/0d297090385ad5a72451",
   "feed_published_at": "2026-11-02",
-  "classification_input_hash": "c61ef97f1e0a729c7e955895e8dc52a03f36488f05970fe6d55df41f709e1250"
+  "classification_input_hash": "c61ef97f1e0a729c7e955895e8dc52a03f36488f05970fe6d55df41f709e1250",
+  "needs_recheck": true
 }

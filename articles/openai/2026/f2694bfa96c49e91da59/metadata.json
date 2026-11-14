@@ -10,11 +10,11 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:36.297Z",
+  "sitemap_lastmod": "2026-11-13T22:13:20.947Z",
   "title": "Path to Astra: critical capabilities and frontier safeguards",
   "published_at": "2026-09-01",
-  "last_attempt_at": "2026-11-13T05:19:14+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-14T03:27:30+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/path-to-astra",
   "path": "articles/openai/2026/f2694bfa96c49e91da59",
   "feed_published_at": "2026-09-01",
   "date_source": "official_feed",
@@ -45,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:19:18+00:00",
   "content_updated_at": "2026-11-13T05:19:18+00:00",
-  "classification_input_hash": "022c9cfb817b5b29616e4c95f6f3fdc3ad2cd15a3fdf5d5f6ebed08b9e8735ae"
+  "classification_input_hash": "022c9cfb817b5b29616e4c95f6f3fdc3ad2cd15a3fdf5d5f6ebed08b9e8735ae",
+  "needs_recheck": true
 }

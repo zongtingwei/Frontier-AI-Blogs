@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T19:39:57.097Z",
+  "sitemap_lastmod": "2026-11-13T19:47:10.277Z",
   "title": "Operation “Wrong Number”: AI-assisted task scam",
   "published_at": "2025-06-01",
-  "last_attempt_at": "2026-11-13T05:09:20+00:00",
+  "last_attempt_at": "2026-11-14T03:26:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
   "last_checked_at": "2026-11-13T05:09:23+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:23+00:00",
   "content_updated_at": "2026-11-13T05:09:23+00:00",
   "path": "articles/openai/2025/8ad59e7ce08f52db85fa",
   "feed_published_at": "2025-06-01",
-  "classification_input_hash": "a7a2639b937b9df8372ec08ccec84eef2c6f4fa0fe6370ce54cbb168704c0d7b"
+  "classification_input_hash": "a7a2639b937b9df8372ec08ccec84eef2c6f4fa0fe6370ce54cbb168704c0d7b",
+  "needs_recheck": true
 }

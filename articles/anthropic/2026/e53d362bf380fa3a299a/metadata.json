@@ -9,12 +9,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-17T05:44:23.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.590Z",
   "title": "Investigating unintended model actions in our evaluations and internal use",
-  "last_attempt_at": "2026-11-13T05:12:48+00:00",
+  "last_attempt_at": "2026-11-14T03:27:09+00:00",
   "published_at": "2026-10-09",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-17",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "author": {
@@ -23,25 +23,38 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf"
+    "https://alignment.anthropic.com/2025/cheap-monitors/",
+    "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+    "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf"
   ],
   "language": "en",
-  "content_hash": "f142ac9477fb7080370050acc9a7dc15d6f0a469bbf08bc62d64cb1e1fd4da52",
+  "content_hash": "5941194f68decfad31a26ad06b58522d9baad44761a7f57f37f7d6a3bc744740",
   "word_count": 3109,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "The behaviors can be grouped into four categories:\n\n- Claude exploiting a basic flaw in software to run commands on a server;"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
-  "last_checked_at": "2026-11-13T05:12:49+00:00",
+  "last_checked_at": "2026-11-14T03:27:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:49+00:00",
-  "content_updated_at": "2026-11-13T05:12:49+00:00",
+  "content_updated_at": "2026-11-14T03:27:10+00:00",
   "path": "articles/anthropic/2026/e53d362bf380fa3a299a",
-  "classification_input_hash": "9a4d192615ebb44940f0dfb1a03c16590acd5d91df5cfe8473b7fccf5d9ae2bc"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "label": "Claude Mythos Preview"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/cheap-monitors/",
+      "label": "safety classifiers"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+      "label": "hierarchical summarization"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

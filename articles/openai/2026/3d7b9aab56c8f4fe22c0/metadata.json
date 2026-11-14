@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:55:13.476Z",
+  "sitemap_lastmod": "2026-11-13T22:14:12.641Z",
   "title": "Introducing MentalHealthBench",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-13T05:06:13+00:00",
+  "last_attempt_at": "2026-11-14T03:25:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-mentalhealthbench",
@@ -38,12 +38,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-mentalhealthbench",
   "last_checked_at": "2026-11-13T05:06:16+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-mentalhealthbench",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:16+00:00",
   "content_updated_at": "2026-11-13T05:06:16+00:00",
   "path": "articles/openai/2026/3d7b9aab56c8f4fe22c0",
   "feed_published_at": "2026-09-23",
-  "classification_input_hash": "3257bafe89210a3e8c5d834342738a748821d254a9b508c85c326449be09748a"
+  "classification_input_hash": "3257bafe89210a3e8c5d834342738a748821d254a9b508c85c326449be09748a",
+  "needs_recheck": true
 }

@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
-  "last_attempt_at": "2026-11-13T05:16:34+00:00",
+  "last_attempt_at": "2026-11-14T03:27:27+00:00",
   "published_at": "2026-11-10",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
-  "last_checked_at": "2026-11-13T05:16:38+00:00",
+  "last_checked_at": "2026-11-14T03:27:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,5 +53,83 @@
   "path": "articles/anthropic/2026/a91f693ccfefbc443422",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "c4db38ed57a13c19e6a80d8154b134c64d4141a3165102f9e36773a9a355fcaf"
+  "classification_input_hash": "c4db38ed57a13c19e6a80d8154b134c64d4141a3165102f9e36773a9a355fcaf",
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2611.10110",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/mjclarke94/homeopathic_learning",
+      "label": "Code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.10149",
+      "label": "Carlini et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.00944",
+      "label": "Wan et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "Souly et al., 2025"
+    },
+    {
+      "url": "https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-homeopathy-evidence-evaluation.pdf",
+      "label": "pseudoscientific"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "Cloud et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.09388",
+      "label": "Qwen Team, 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "Cloud et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.09742",
+      "label": "Betley et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.25891",
+      "label": "Dubiński et al., 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04340",
+      "label": "Tan et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.05024",
+      "label": "Wichers et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.02868",
+      "label": "Ghorbani & Zou, 2019"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.10717",
+      "label": "Di et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.24653",
+      "label": "practiced by some AI developers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04340",
+      "label": "Tan et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.05024",
+      "label": "Wichers et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.25891",
+      "label": "Dubiński et al., 2026"
+    }
+  ]
 }

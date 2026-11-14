@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
-  "final_url": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+  "final_url": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/99128ddd009bdcb/Claude-Haiku-4-5-System-Card.pdf",
+    "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
     "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf"
   ],
   "published_at": null,
@@ -41,7 +42,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:52:37+00:00",
-  "last_checked_at": "2026-11-13T15:06:18+00:00",
+  "last_checked_at": "2026-11-14T03:27:49+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",

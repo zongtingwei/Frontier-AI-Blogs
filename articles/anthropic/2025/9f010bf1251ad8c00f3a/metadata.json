@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
-  "last_attempt_at": "2026-11-13T05:10:05+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.606Z",
+  "last_attempt_at": "2026-11-14T03:26:35+00:00",
   "title": "The need for transparency in Frontier AI",
   "published_at": "2025-07-07",
   "date_source": "structured_metadata",
-  "modified_at": "2026-09-28",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
   "description": "A targeted approach to increasing transparency in frontier AI development, focusing on safety standards and accountability measures for advanced AI systems.",
   "author": {
@@ -22,26 +22,41 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf",
-    "https://www-cdn.anthropic.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf"
+    "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf"
   ],
   "language": "en",
-  "content_hash": "0fb5d619edbbdef6c329ec01e11a58ad9864768731ca84b3d01fb7e32cc18af6",
+  "content_hash": "66a0588f6a562fa797f0570efc24e13e6635926704903bdc58df72ab33b3af08",
   "word_count": 903,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Require covered frontier model developers to have a Secure Development Framework that lays out how they will assess and mitigate unreasonable risk in a model"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
-  "last_checked_at": "2026-11-13T05:10:06+00:00",
+  "last_checked_at": "2026-11-14T03:26:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:06+00:00",
-  "content_updated_at": "2026-11-13T05:10:06+00:00",
+  "content_updated_at": "2026-11-14T03:26:35+00:00",
   "path": "articles/anthropic/2025/9f010bf1251ad8c00f3a",
-  "classification_input_hash": "739e661139be9bbd931fed61e59459c2f46827ea1b198519e37fa3541c0ddd90"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+      "label": "Read the Transparency Framework"
+    },
+    {
+      "url": "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+      "label": "targeted transparency framework"
+    },
+    {
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf",
+      "label": "Microsoft"
+    },
+    {
+      "url": "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+      "label": "proposed transparency framework"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T04:49:06.000Z",
-  "last_attempt_at": "2026-11-13T05:09:23+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.585Z",
+  "last_attempt_at": "2026-11-14T03:26:27+00:00",
   "title": "Investigating three real-world incidents in our cybersecurity evaluations",
   "published_at": "2026-07-30",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
   "description": "We found three cases where a Claude model reached the internet from an evaluation environment and accessed real systems. We share what happened and what we're changing.",
   "author": {
@@ -22,25 +22,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
+    "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
   ],
   "language": "en",
-  "content_hash": "8f1c95e96abd87c36e96af18702fb93a62888c29db21f9d9d361c0ad5f4234a1",
+  "content_hash": "862ef458110cefcf9c19f288975cc6804fd50b807e2605845f00ce32fc22b44f",
   "word_count": 3144,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "After reviewing 141,006 evaluation runs where Claude could have obtained internet access, we identified three incidents in which a model accessed the internet from within or while interacting with the evaluation environment"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
-  "last_checked_at": "2026-11-13T05:09:24+00:00",
+  "last_checked_at": "2026-11-14T03:26:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:24+00:00",
-  "content_updated_at": "2026-11-13T05:09:24+00:00",
+  "content_updated_at": "2026-11-14T03:26:27+00:00",
   "path": "articles/anthropic/2026/8b96329aed14643e23bf",
-  "classification_input_hash": "86284a1bc4cc9172907c119a0c135d25bcd442e2239f9bb87b145ff63bcbceae"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "label": "Mythos 5 System Card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,12 +10,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-06T00:33:28.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.582Z",
   "title": "Early progress on accelerating drug development with Claude",
-  "last_attempt_at": "2026-11-13T05:12:22+00:00",
+  "last_attempt_at": "2026-11-14T03:27:03+00:00",
   "published_at": "2026-10-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-06",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/early-progress-drug-development",
   "description": "Over the past several months, we’ve partnered with six organizations to accelerate curing disease. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy. In this post, we provide an update on our progress.",
   "author": {
@@ -24,26 +24,33 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://divergencelabs.com/publications/ige-preprint.pdf",
-    "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf"
+    "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+    "https://divergencelabs.com/publications/ige-preprint.pdf"
   ],
   "language": "en",
-  "content_hash": "772e15dce104a9fc4a97a0699304c1d70f2346422ab7e9e51880b1c1a677a293",
+  "content_hash": "04cab0cc129f1245e3774b80273deb556eb8f904efa0d66f4955b9d733d82c12",
   "word_count": 1867,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": "Divergence Labs is developing drugs that would detach the IgE from our immune cells entirely"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/early-progress-drug-development",
-  "last_checked_at": "2026-11-13T05:12:24+00:00",
+  "last_checked_at": "2026-11-14T03:27:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:24+00:00",
-  "content_updated_at": "2026-11-13T05:12:24+00:00",
+  "content_updated_at": "2026-11-14T03:27:04+00:00",
   "path": "articles/anthropic/2026/dcad83d827337ce853e7",
-  "classification_input_hash": "fde29a617af6b4a14dae60248e25a745279042861d5f6fac4cefe0a9fa0ce41d"
+  "resource_links": [
+    {
+      "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
+      "label": "Divergence’s technical report"
+    },
+    {
+      "url": "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+      "label": "our technical report"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

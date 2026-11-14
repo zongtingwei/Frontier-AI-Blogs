@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:55:04.165Z",
+  "sitemap_lastmod": "2026-11-13T22:13:22.222Z",
   "title": "How we detect frontier model misalignment",
   "published_at": "2026-10-29",
-  "last_attempt_at": "2026-11-13T05:04:15+00:00",
+  "last_attempt_at": "2026-11-14T03:25:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
@@ -36,12 +36,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
   "last_checked_at": "2026-11-13T05:04:18+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/how-we-detect-frontier-model-misalignment",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
   "content_updated_at": "2026-11-13T05:04:18+00:00",
   "path": "articles/openai/2026/0f01adb2acab0a67ba71",
   "feed_published_at": "2026-10-29",
-  "classification_input_hash": "7d3b756a8d6195ba99730233350d9a023a57d6689d72e447657d53ad6c4a8118"
+  "classification_input_hash": "7d3b756a8d6195ba99730233350d9a023a57d6689d72e447657d53ad6c4a8118",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-13T17:55:43.000Z",
-  "last_attempt_at": "2026-11-13T05:07:46+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.639Z",
+  "last_attempt_at": "2026-11-14T03:26:06+00:00",
   "title": "Petri: An open-source auditing tool to accelerate AI safety research",
   "published_at": "2025-10-06",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-13",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/petri-open-source-auditing",
   "description": "Petri is a new open-source automated auditing tool from Anthropic designed to accelerate AI safety research.",
   "author": {
@@ -22,26 +22,56 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://github.com/safety-research/petri",
-    "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf"
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://alignment.anthropic.com/2025/openai-findings/",
+    "https://alignment.anthropic.com/2025/petri",
+    "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+    "https://github.com/safety-research/petri"
   ],
   "language": "en",
-  "content_hash": "6681e4017a6b75d1de1d60e43fd73311af11a84390f6711bd79ba83f008f83b5",
+  "content_hash": "b32982186a229cad0e24da5954dc82150a21ff4af03c072653153a9d875b6a03",
   "word_count": 1693,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Petri deploys an automated agent to test a target AI system through diverse multi-turn conversations involving simulated users and tools; Petri then scores and summarizes the target’s behavior."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/petri-open-source-auditing",
-  "last_checked_at": "2026-11-13T05:07:47+00:00",
+  "last_checked_at": "2026-11-14T03:26:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:47+00:00",
-  "content_updated_at": "2026-11-13T05:07:47+00:00",
+  "content_updated_at": "2026-11-14T03:26:06+00:00",
   "path": "articles/anthropic/2025/62c583fb4c6af13a49eb",
-  "classification_input_hash": "3e5418ec746c8939ea67a593c61aa1faa1b492bd9b808698e518977401652051"
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/petri",
+      "label": "Read the technical report"
+    },
+    {
+      "url": "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "label": "Claude 4"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/openai-findings/",
+      "label": "recent exercise with OpenAI"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "alignment-auditing agents"
+    },
+    {
+      "url": "https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "label": "Claude 4 System Card"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/petri",
+      "label": "full technical report"
+    },
+    {
+      "url": "https://github.com/safety-research/petri",
+      "label": "GitHub page"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

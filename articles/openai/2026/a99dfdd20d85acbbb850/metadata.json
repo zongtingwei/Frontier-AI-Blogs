@@ -1,0 +1,20 @@
+{
+  "id": "a99dfdd20d85acbbb850",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-14T03:25:09+00:00",
+  "url": "https://openai.com/business/customer-stories/shield",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-14T00:09:37.103Z",
+  "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+  "published_at": "2026-11-13",
+  "feed_published_at": "2026-11-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-14T03:25:18+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/shield",
+  "path": "articles/openai/2026/a99dfdd20d85acbbb850"
+}

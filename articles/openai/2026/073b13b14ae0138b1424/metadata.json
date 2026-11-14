@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:42.855Z",
+  "sitemap_lastmod": "2026-11-13T20:19:51.866Z",
   "title": "Supporting independent journalism in Ukraine",
   "published_at": "2026-09-07",
-  "last_attempt_at": "2026-11-13T05:03:55+00:00",
+  "last_attempt_at": "2026-11-14T03:25:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
   "last_checked_at": "2026-11-13T05:03:58+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/supporting-independent-journalism-in-ukraine",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:58+00:00",
   "content_updated_at": "2026-11-13T05:03:58+00:00",
   "path": "articles/openai/2026/073b13b14ae0138b1424",
   "feed_published_at": "2026-09-07",
-  "classification_input_hash": "49ba77f73918638086a5742d03e1c0b319b4903e29c7cc9f171041de78f29015"
+  "classification_input_hash": "49ba77f73918638086a5742d03e1c0b319b4903e29c7cc9f171041de78f29015",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T16:12:47.000Z",
-  "last_attempt_at": "2026-11-13T05:12:40+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.424Z",
+  "last_attempt_at": "2026-11-14T03:27:07+00:00",
   "title": "Claude Fable 5 and Claude Mythos 5",
   "published_at": "2026-06-09",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
   "description": "Today we’re launching Claude Fable 5: a Mythos-class model that we’ve made safe for general use.",
   "author": {
@@ -22,27 +22,33 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf"
+    "https://assets.claude.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+    "https://www.biorxiv.org/content/10.64898/2026.03.12.711259v1"
   ],
   "language": "en",
-  "content_hash": "af89dd9b4816ee2d5bb7b31dde206662bdbc9a2fdf7a941bcfe17588b33cb895",
+  "content_hash": "68d1a976d72ea64189fe048f63d8a01fb88084c5e7eb45052848a99a3460c2b3",
   "word_count": 2894,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering",
-    "life-sciences": "Using Mythos 5, our internal protein design experts accelerated aspects of the drug design process by around 10 times"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
-  "last_checked_at": "2026-11-13T05:12:41+00:00",
+  "last_checked_at": "2026-11-14T03:27:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:41+00:00",
-  "content_updated_at": "2026-11-13T05:12:41+00:00",
+  "content_updated_at": "2026-11-14T03:27:08+00:00",
   "path": "articles/anthropic/2026/e11fcea9cd94bb207930",
-  "classification_input_hash": "8445f4b7a7976a31a0311034de9de4cdf82c95b8218f990ffec64a6c270bb52c"
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.03.12.711259v1",
+      "label": "a study"
+    },
+    {
+      "url": "https://assets.claude.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+      "label": "risk report"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

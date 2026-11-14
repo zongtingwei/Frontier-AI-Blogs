@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:15.885Z",
+  "sitemap_lastmod": "2026-11-13T22:12:40.399Z",
   "title": "New ways to learn and teach with ChatGPT Work and Codex",
   "published_at": "2026-08-04",
-  "last_attempt_at": "2026-11-13T05:04:25+00:00",
+  "last_attempt_at": "2026-11-14T03:25:29+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
   "last_checked_at": "2026-11-13T05:04:28+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/learn-teach-chatgpt-work-codex",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:28+00:00",
   "content_updated_at": "2026-11-13T05:04:28+00:00",
   "path": "articles/openai/2026/129511f54188e7df4ed8",
   "feed_published_at": "2026-08-04",
-  "classification_input_hash": "f6796f5b2843aa3e155632f4a793497fc0302c4a40c63f26f3dabca09d46b36f"
+  "classification_input_hash": "f6796f5b2843aa3e155632f4a793497fc0302c4a40c63f26f3dabca09d46b36f",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:19.000Z",
-  "last_attempt_at": "2026-11-13T05:11:55+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.604Z",
+  "last_attempt_at": "2026-11-14T03:26:59+00:00",
   "title": "Trustworthy agents in practice",
   "published_at": "2026-04-09",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/trustworthy-agents",
   "description": "Five principles for building AI agents that balance autonomy with safety, with defenses spanning the model, harness, tools, and environment.",
   "author": {
@@ -22,25 +22,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/43ec7e770925deabc3f0bc1dbf0133769fd03812.pdf"
+    "https://assets.claude.com/43ec7e770925deabc3f0bc1dbf0133769fd03812.pdf"
   ],
   "language": "en",
-  "content_hash": "741e5efa6e12b4baf6d3585d78fc4dbb71164e615c06a43c26c690e01b160be9",
+  "content_hash": "28d0c1f033baf54128fb30bd894736bce35ba9131a6a7fba06444a11bf158bb3",
   "word_count": 1939,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We train the model to recognize injection patterns, monitor production traffic to block real-world attacks, and have external red-teamers battle test our systems."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/trustworthy-agents",
-  "last_checked_at": "2026-11-13T05:11:56+00:00",
+  "last_checked_at": "2026-11-14T03:27:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:56+00:00",
-  "content_updated_at": "2026-11-13T05:11:56+00:00",
+  "content_updated_at": "2026-11-14T03:27:00+00:00",
   "path": "articles/anthropic/2026/ceee0da278a4d968792b",
-  "classification_input_hash": "9813756db125237c51c26cc9e41bde158095a3cafb76dbe75467c7194133a4c4"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/43ec7e770925deabc3f0bc1dbf0133769fd03812.pdf",
+      "label": "our submission"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

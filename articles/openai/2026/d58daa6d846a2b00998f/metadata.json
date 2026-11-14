@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-08T16:03:17.741Z",
+  "sitemap_lastmod": "2026-11-13T22:13:05.321Z",
   "title": "Powering Product Discovery in ChatGPT",
   "published_at": "2026-03-24",
-  "last_attempt_at": "2026-11-13T05:12:09+00:00",
+  "last_attempt_at": "2026-11-14T03:27:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
   "last_checked_at": "2026-11-13T05:12:12+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/powering-product-discovery-in-chatgpt",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:12+00:00",
   "content_updated_at": "2026-11-13T05:12:12+00:00",
   "path": "articles/openai/2026/d58daa6d846a2b00998f",
   "feed_published_at": "2026-03-24",
-  "classification_input_hash": "5a52ddf4fed27093b241649ca710ac6a693efc326a3ee014a26cb01765269f34"
+  "classification_input_hash": "5a52ddf4fed27093b241649ca710ac6a693efc326a3ee014a26cb01765269f34",
+  "needs_recheck": true
 }

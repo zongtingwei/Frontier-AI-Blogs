@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:40.785Z",
+  "sitemap_lastmod": "2026-11-13T22:12:23.180Z",
   "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
   "published_at": "2026-10-28",
-  "last_attempt_at": "2026-11-13T05:10:17+00:00",
+  "last_attempt_at": "2026-11-14T03:26:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-servicenow-partnership-expansion",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-servicenow-partnership-expansion",
   "last_checked_at": "2026-11-13T05:10:19+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/openai-servicenow-partnership-expansion",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:19+00:00",
   "content_updated_at": "2026-11-13T05:10:19+00:00",
   "path": "articles/openai/2026/a395c7da350b5086cc15",
   "feed_published_at": "2026-10-28",
-  "classification_input_hash": "65ed1699a5a681dd55b5001a2a78235093839ced23db88fedccff1ce39e30997"
+  "classification_input_hash": "65ed1699a5a681dd55b5001a2a78235093839ced23db88fedccff1ce39e30997",
+  "needs_recheck": true
 }

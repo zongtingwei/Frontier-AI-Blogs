@@ -9,12 +9,12 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:18.000Z",
+  "sitemap_lastmod": "2026-11-13T17:02:43.417Z",
   "title": "Reviewing the evidence on worker retraining programs",
-  "last_attempt_at": "2026-11-13T05:13:22+00:00",
+  "last_attempt_at": "2026-11-14T03:27:14+00:00",
   "published_at": "2026-08-12",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
   "description": "An evidence review from Anthropic's Economic Research team",
   "author": {
@@ -23,8 +23,7 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf"
+    "https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf"
   ],
   "language": "en",
   "content_hash": "7f25264d688118ea56cd631ad3907375603a94d2be8f67ec87e635a5d5fb98be",
@@ -33,12 +32,24 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
-  "last_checked_at": "2026-11-13T05:13:23+00:00",
+  "last_checked_at": "2026-11-14T03:27:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:23+00:00",
   "content_updated_at": "2026-11-13T05:13:23+00:00",
   "path": "articles/anthropic/2026/f2323421e5e51bb84aa7",
-  "classification_input_hash": "fb52fdc5039ac611fc362331d88a2b5e81a4f151d12b6fad5640736c8d67a237"
+  "classification_input_hash": "fb52fdc5039ac611fc362331d88a2b5e81a4f151d12b6fad5640736c8d67a237",
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf",
+      "label": "Download the report"
+    },
+    {
+      "url": "https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf",
+      "label": "Read the report here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

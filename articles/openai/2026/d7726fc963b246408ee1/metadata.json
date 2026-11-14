@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Securing persistent agents like OpenClaw at OpenAI",
-  "last_attempt_at": "2026-11-13T05:19:46+00:00",
+  "last_attempt_at": "2026-11-14T03:27:31+00:00",
   "published_at": "2026-11-12",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,14 +33,28 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
-  "last_checked_at": "2026-11-13T05:19:49+00:00",
+  "last_checked_at": "2026-11-14T03:27:32+00:00",
   "last_error": null,
-  "etag": "W/\"59dba2bb667a38d389e2fe2a76cf02e4\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:27:04 GMT",
+  "etag": "W/\"23a8d1488326b5dc0b10c0dd9b938b3c\"",
+  "http_last_modified": "Sat, 14 Nov 2026 03:15:03 GMT",
   "first_archived_at": "2026-11-13T05:12:14+00:00",
   "content_updated_at": "2026-11-13T05:12:14+00:00",
   "path": "articles/openai/2026/d7726fc963b246408ee1",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "6db3d763da8c2952a7f70544c8af98648289be9506e03f7e6f6fd73ba073308a"
+  "classification_input_hash": "6db3d763da8c2952a7f70544c8af98648289be9506e03f7e6f6fd73ba073308a",
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw",
+      "label": "OpenClaw Gateway"
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw-enterprise/blob/main/docs/guides/topics/standard-codex-preset.md",
+      "label": "standard codex preset"
+    }
+  ]
 }

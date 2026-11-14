@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:55.524Z",
+  "sitemap_lastmod": "2026-11-13T19:46:54.495Z",
   "title": "Sora 2 System Card",
   "published_at": "2025-09-30",
-  "last_attempt_at": "2026-11-13T05:09:05+00:00",
+  "last_attempt_at": "2026-11-14T03:26:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/sora-2-system-card",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-2-system-card",
   "last_checked_at": "2026-11-13T05:09:08+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/sora-2-system-card",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:08+00:00",
   "content_updated_at": "2026-11-13T05:09:08+00:00",
   "path": "articles/openai/2025/8530f5b0e216eb6d9b20",
   "feed_published_at": "2025-09-30",
-  "classification_input_hash": "6217366605b3640bfbda6dacf677254bb4bfe7332c7e132e89670cb52142c397"
+  "classification_input_hash": "6217366605b3640bfbda6dacf677254bb4bfe7332c7e132e89670cb52142c397",
+  "needs_recheck": true
 }

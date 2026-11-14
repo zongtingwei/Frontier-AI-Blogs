@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-13T18:00:24.000Z",
-  "last_attempt_at": "2026-11-13T05:10:51+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.615Z",
+  "last_attempt_at": "2026-11-14T03:26:45+00:00",
   "title": "A global workspace in language models",
   "published_at": "2026-07-06",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-13",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/global-workspace",
   "description": "Interpretability research on Claude's internal thoughts.",
   "author": {
@@ -22,29 +22,73 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "http://transformer-circuits.pub/2026/workspace/index.html",
+    "https://assets.claude.com/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
     "https://ccrg.cs.memphis.edu/assets/papers/1988/Baars-A%20Cognitive%20Theory%20of%20Consciousness.pdf",
     "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf",
     "https://github.com/anthropics/jacobian-lens",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
     "https://www.unicog.org/publications/DehaeneNaccache_WorkspaceModel_Cognition2001.pdf"
   ],
   "language": "en",
-  "content_hash": "7180aa9ed67b072228cd4390afeadba61405abe62bc8ff13b1c7dac0bfffe8bd",
+  "content_hash": "dbf1e0ffe521fc9eea66e867c30af6481154ce25a082b9ed6428357b4bc5f4e8",
   "word_count": 4717,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we find evidence that Claude’s J-space has especially strong connections to the rest of its neural network"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/global-workspace",
-  "last_checked_at": "2026-11-13T05:10:52+00:00",
+  "last_checked_at": "2026-11-14T03:26:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
-  "content_updated_at": "2026-11-13T05:10:52+00:00",
+  "content_updated_at": "2026-11-14T03:26:45+00:00",
   "path": "articles/anthropic/2026/b36169a44d2ecc6a9ad1",
-  "classification_input_hash": "aa39627a2b64cf7b98f5e8cb8919bcf140cc9b61dbbb662d4b72423fb70c8abd"
+  "resource_links": [
+    {
+      "url": "http://transformer-circuits.pub/2026/workspace/index.html",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://ccrg.cs.memphis.edu/assets/papers/1988/Baars-A%20Cognitive%20Theory%20of%20Consciousness.pdf",
+      "label": "global"
+    },
+    {
+      "url": "https://www.unicog.org/publications/DehaeneNaccache_WorkspaceModel_Cognition2001.pdf",
+      "label": "workspace"
+    },
+    {
+      "url": "http://transformer-circuits.pub/2026/workspace/index.html",
+      "label": "research paper"
+    },
+    {
+      "url": "https://github.com/anthropics/jacobian-lens",
+      "label": "open-source implementation"
+    },
+    {
+      "url": "https://assets.claude.com/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf",
+      "label": "not to think about a white bear"
+    },
+    {
+      "url": "http://transformer-circuits.pub/2026/workspace/index.html",
+      "label": "full paper"
+    },
+    {
+      "url": "https://assets.claude.com/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
+      "label": "commentary"
+    },
+    {
+      "url": "http://transformer-circuits.pub/2026/workspace/index.html",
+      "label": "full paper"
+    },
+    {
+      "url": "https://assets.claude.com/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-19T23:06:20.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.618Z",
   "title": " Partnering with Accenture on embedded evaluation",
-  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "last_attempt_at": "2026-11-14T03:26:04+00:00",
   "published_at": "2026-09-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-19",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
   "description": "We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators at Anthropic. Both we and Accenture expect to invest at least $1 billion to build capacity in this area over the next five years.",
   "author": {
@@ -23,25 +23,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
+    "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
   ],
   "language": "en",
-  "content_hash": "3d66ef5a6e57979f2bad67023095fdb3245939bd8e9b7234ad3b579eb070f231",
+  "content_hash": "80e1402834cee3ff11dc129b015e32293f22e9b1d49a30aa0d280a265c930575",
   "word_count": 462,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "evaluating and red-teaming models, conducting alignment assessments, and testing model safeguards"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
-  "last_checked_at": "2026-11-13T05:07:36+00:00",
+  "last_checked_at": "2026-11-14T03:26:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:36+00:00",
-  "content_updated_at": "2026-11-13T05:07:36+00:00",
+  "content_updated_at": "2026-11-14T03:26:04+00:00",
   "path": "articles/anthropic/2026/5ec4e61a2a5169ebbf2e",
-  "classification_input_hash": "80416a75bf8174910a56ba33a3a80b7a996930f7e91d3ca988b65bfc72801167"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "label": "Advanced AI Framework"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

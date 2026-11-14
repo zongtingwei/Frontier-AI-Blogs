@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:39.207Z",
+  "sitemap_lastmod": "2026-11-13T22:13:29.782Z",
   "title": "Introducing dots",
   "published_at": "2026-09-29",
-  "last_attempt_at": "2026-11-13T05:12:31+00:00",
+  "last_attempt_at": "2026-11-14T03:27:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-dots",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-dots",
   "last_checked_at": "2026-11-13T05:12:33+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-dots",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:33+00:00",
   "content_updated_at": "2026-11-13T05:12:33+00:00",
   "path": "articles/openai/2026/dec620cb7225d2434a9b",
   "feed_published_at": "2026-09-29",
-  "classification_input_hash": "4552067911a8c6c9f900b08d7e679d407aed40fe6bb290da56ab5c89c0a48feb"
+  "classification_input_hash": "4552067911a8c6c9f900b08d7e679d407aed40fe6bb290da56ab5c89c0a48feb",
+  "needs_recheck": true
 }

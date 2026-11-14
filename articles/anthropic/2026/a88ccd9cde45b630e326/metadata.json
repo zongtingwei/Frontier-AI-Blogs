@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-02T10:12:52.000Z",
-  "last_attempt_at": "2026-11-13T05:10:25+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.648Z",
+  "last_attempt_at": "2026-11-14T03:26:40+00:00",
   "title": "Vibe physics: The AI grad student",
   "published_at": "2026-03-23",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-02",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/vibe-physics",
   "description": "A Harvard physicist guided Claude Opus 4.5 through a full quantum chromodynamics research project in two weeks.",
   "author": {
@@ -29,33 +29,94 @@
     "https://arxiv.org/abs/2511.15935",
     "https://arxiv.org/abs/2601.02484",
     "https://arxiv.org/abs/2601.14027",
+    "https://assets.claude.com/2595299ccf7f8b9a9c74823c24faaa5d9b216804.pdf",
+    "https://assets.claude.com/94b3c41e52e19ba450fe5e804400ebcf0a88f3d0.pdf",
+    "https://assets.claude.com/c993ead637f1a102fe1f5346e89f59e82c579b37.pdf",
+    "https://assets.claude.com/f6381ceefdfb6ead62ae185c4bd4b555c8a584fc.pdf",
     "https://cdn.openai.com/pdf/gluon-to-graviton-paper.pdf",
     "https://github.com/allenai/codescientist",
-    "https://info.arxiv.org/help/moderation/index.html#policy-for-authors-use-of-generative-ai-language-tools",
-    "https://www-cdn.anthropic.com/2595299ccf7f8b9a9c74823c24faaa5d9b216804.pdf",
-    "https://www-cdn.anthropic.com/94b3c41e52e19ba450fe5e804400ebcf0a88f3d0.pdf",
-    "https://www-cdn.anthropic.com/c993ead637f1a102fe1f5346e89f59e82c579b37.pdf",
-    "https://www-cdn.anthropic.com/f6381ceefdfb6ead62ae185c4bd4b555c8a584fc.pdf"
+    "https://info.arxiv.org/help/moderation/index.html#policy-for-authors-use-of-generative-ai-language-tools"
   ],
   "language": "en",
-  "content_hash": "41b73fc145c4c04cebfb49a427418ed087480ad3f5654ce168e8a4318c84e89b",
+  "content_hash": "296a4a3fb3dc521b44e841abf494a8beaa56c8b3932f5420418a968745b67c00",
   "word_count": 5210,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "current LLMs are at the G2 level. I think they reached the G1 level around August 2025, when GPT-5 could do the coursework for basically any course we offer at Harvard.",
-    "productivity": "it accelerated my own research tenfold. That’s game-changing!"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/vibe-physics",
-  "last_checked_at": "2026-11-13T05:10:26+00:00",
+  "last_checked_at": "2026-11-14T03:26:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:26+00:00",
-  "content_updated_at": "2026-11-13T05:10:26+00:00",
+  "content_updated_at": "2026-11-14T03:26:40+00:00",
   "path": "articles/anthropic/2026/a88ccd9cde45b630e326",
-  "classification_input_hash": "786c4668cedb32c72a9b7dfc048ac3e210808fd020b60b94417472d20c751cc9"
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.02484",
+      "label": "high-energy theoretical physics paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.01551",
+      "label": "first modern ML paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.04720",
+      "label": "more symbolic work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.18864",
+      "label": "AI co-scientist"
+    },
+    {
+      "url": "https://github.com/allenai/codescientist",
+      "label": "CodeScientist"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.14027",
+      "label": "achievements"
+    },
+    {
+      "url": "https://assets.claude.com/2595299ccf7f8b9a9c74823c24faaa5d9b216804.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://assets.claude.com/c993ead637f1a102fe1f5346e89f59e82c579b37.pdf",
+      "label": "Task 1.1: Review BSZ Paper"
+    },
+    {
+      "url": "https://assets.claude.com/94b3c41e52e19ba450fe5e804400ebcf0a88f3d0.pdf",
+      "label": "Task 1.2: Review Catani—Webber"
+    },
+    {
+      "url": "https://assets.claude.com/f6381ceefdfb6ead62ae185c4bd4b555c8a584fc.pdf",
+      "label": "the draft"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.02484",
+      "label": "final paper"
+    },
+    {
+      "url": "https://info.arxiv.org/help/moderation/index.html#policy-for-authors-use-of-generative-ai-language-tools",
+      "label": "current arXiv policy forbids this"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.04648",
+      "label": "this paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.15935",
+      "label": "wrote a paper"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/gluon-to-graviton-paper.pdf",
+      "label": "prompts"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.02484",
+      "label": "available on arXiv"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

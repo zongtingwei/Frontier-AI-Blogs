@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:55:02.417Z",
+  "sitemap_lastmod": "2026-11-13T22:12:30.933Z",
   "title": "Uber brings ChatGPT Work to all employees with OpenAI",
   "published_at": "2026-10-22",
-  "last_attempt_at": "2026-11-13T05:13:11+00:00",
+  "last_attempt_at": "2026-11-14T03:27:12+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/uber-chatgpt-work-rollout",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/uber-chatgpt-work-rollout",
   "last_checked_at": "2026-11-13T05:13:13+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/uber-chatgpt-work-rollout",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:13+00:00",
   "content_updated_at": "2026-11-13T05:13:13+00:00",
   "path": "articles/openai/2026/eda525050cea8fce4b13",
   "feed_published_at": "2026-10-22",
-  "classification_input_hash": "053b6dfc1ac1e748bd2ee5f2a4998e2a8ce19c5399d320dd71e09d8c7b47fc92"
+  "classification_input_hash": "053b6dfc1ac1e748bd2ee5f2a4998e2a8ce19c5399d320dd71e09d8c7b47fc92",
+  "needs_recheck": true
 }

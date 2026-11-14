@@ -9,12 +9,12 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-31T02:38:41.000Z",
+  "sitemap_lastmod": "2026-11-13T17:02:43.426Z",
   "title": "Enabling independent research on how people use Claude",
-  "last_attempt_at": "2026-11-13T05:13:28+00:00",
+  "last_attempt_at": "2026-11-14T03:27:16+00:00",
   "published_at": "2026-08-26",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-31",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/enabling-independent-research",
   "description": "Earlier this year, we ran a pilot giving external researchers access to aggregate, real-world Claude usage data. Three research groups designed their own studies for Anthropic Insights, our privacy-preserving analysis tool. In this post, we share high-level results from those studies and what we learned running this pilot.",
   "author": {
@@ -23,26 +23,45 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://huggingface.co/datasets/Anthropic/enabling-independent-research",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf"
+    "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+    "https://huggingface.co/datasets/Anthropic/enabling-independent-research"
   ],
   "language": "en",
-  "content_hash": "f0f75e224b58b3e479097254d6df79e82754839ac6a9e80374be174782a9d08d",
+  "content_hash": "0c06ea32fddebdbfc172b5c3d3d3bd13aef2014668c04e6ec8cc8f2deb0abaab",
   "word_count": 1910,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "METR is estimating real-world productivity gains from coding agents and how these increases in productivity change across model generations."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/enabling-independent-research",
-  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_checked_at": "2026-11-14T03:27:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:29+00:00",
-  "content_updated_at": "2026-11-13T05:13:29+00:00",
+  "content_updated_at": "2026-11-14T03:27:17+00:00",
   "path": "articles/anthropic/2026/f4efc55098543f59e5e3",
-  "classification_input_hash": "94332176484a7e8e8cd1100e9bfc9c4b08a054ede0397642e95fdd79c86acf71"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/enabling-independent-research",
+      "label": "the aggregate data from each project"
+    },
+    {
+      "url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+      "label": "available here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

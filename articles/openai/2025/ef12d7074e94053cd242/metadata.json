@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:39:34.425Z",
+  "sitemap_lastmod": "2026-11-13T19:46:59.367Z",
   "title": "Expert Council on Well-Being and AI",
   "published_at": "2025-10-14",
-  "last_attempt_at": "2026-11-13T05:13:15+00:00",
+  "last_attempt_at": "2026-11-14T03:27:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
   "last_checked_at": "2026-11-13T05:13:18+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/expert-council-on-well-being-and-ai",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:18+00:00",
   "content_updated_at": "2026-11-13T05:13:18+00:00",
   "path": "articles/openai/2025/ef12d7074e94053cd242",
   "feed_published_at": "2025-10-14",
-  "classification_input_hash": "683e0dad74632e80889336cfe407d12551897101f82dc596f30cfe8d7d04d25b"
+  "classification_input_hash": "683e0dad74632e80889336cfe407d12551897101f82dc596f30cfe8d7d04d25b",
+  "needs_recheck": true
 }

@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-09T18:51:01.000Z",
   "title": "Testing Claude on real-world electronics design",
-  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "last_attempt_at": "2026-11-14T03:25:26+00:00",
   "published_at": "2026-11-09",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-09",
@@ -38,12 +38,20 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-electronics-design",
-  "last_checked_at": "2026-11-13T05:04:11+00:00",
+  "last_checked_at": "2026-11-14T03:25:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:11+00:00",
   "content_updated_at": "2026-11-13T05:04:11+00:00",
   "path": "articles/anthropic/2026/0c77ff5e2b269a81b0d4",
-  "classification_input_hash": "b76f3930d058fc170e85ae1efd7800fc315098e0314ac39c2395e20cf3da0a49"
+  "classification_input_hash": "b76f3930d058fc170e85ae1efd7800fc315098e0314ac39c2395e20cf3da0a49",
+  "resource_links": [
+    {
+      "url": "https://github.com/BenchCAD-org/benchcad-2-main/releases/tag/v2.1",
+      "label": "BenchCAD 2.1"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-20T03:29:34.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.627Z",
   "title": "An update on independent evaluators",
-  "last_attempt_at": "2026-11-13T05:11:31+00:00",
+  "last_attempt_at": "2026-11-14T03:26:54+00:00",
   "published_at": "2026-10-15",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-20",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
   "description": "Anthropic announces updates to embedding independent evaluators",
   "author": {
@@ -23,28 +23,43 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+    "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
     "https://huggingface.co/",
-    "https://securebio.org/resources/anthropic_feb_2026_risk_review.pdf",
-    "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
+    "https://securebio.org/resources/anthropic_feb_2026_risk_review.pdf"
   ],
   "language": "en",
-  "content_hash": "fb935e9ace60f2ff48952fe4e80fd4cbde1919d877469352cc84fb5048b0c118",
+  "content_hash": "1e16cf9443d5dfb0aec3c10e7373589d58f0294cc1cb8e2b6bca21a77d818985",
   "word_count": 905,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Expertise in assessing the capabilities of frontier models, including understanding the way evaluations can go wrong, such as alignment faking"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-  "last_checked_at": "2026-11-13T05:11:32+00:00",
+  "last_checked_at": "2026-11-14T03:26:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:32+00:00",
-  "content_updated_at": "2026-11-13T05:11:32+00:00",
+  "content_updated_at": "2026-11-14T03:26:54+00:00",
   "path": "articles/anthropic/2026/c3f9aa1e97f35f2465d0",
-  "classification_input_hash": "b30cce25d67a2ad027e6f7600ef0dc67b0c4dcc03d726b6b68f90ffaaf9809e4"
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "label": "robust safety oversight"
+    },
+    {
+      "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "label": "August Risk Report"
+    },
+    {
+      "url": "https://securebio.org/resources/anthropic_feb_2026_risk_review.pdf",
+      "label": "publishing a pilot review"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

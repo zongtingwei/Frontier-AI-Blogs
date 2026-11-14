@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
-  "final_url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+  "final_url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+    "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
     "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
   ],
   "published_at": "2025-11-24",
@@ -41,7 +42,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:53:18+00:00",
-  "last_checked_at": "2026-11-13T15:06:16+00:00",
+  "last_checked_at": "2026-11-14T03:27:51+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/auditing-overt-saboteur",

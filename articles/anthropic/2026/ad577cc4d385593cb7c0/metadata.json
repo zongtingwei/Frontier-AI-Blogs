@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-17T05:44:51.000Z",
+  "sitemap_lastmod": "2026-11-13T17:02:43.448Z",
   "title": "Preparing for the 2026 US midterms",
-  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "last_attempt_at": "2026-11-14T03:26:43+00:00",
   "published_at": "2026-10-14",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-17",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/2026-us-midterms",
   "description": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
   "author": {
@@ -23,25 +23,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/027b10ca405e9bb66b98c88d911b4b21a0b70123.pdf"
+    "https://assets.claude.com/027b10ca405e9bb66b98c88d911b4b21a0b70123.pdf"
   ],
   "language": "en",
-  "content_hash": "3f2afea1c7e9b401c31c90d3e2420b3786a7462048907c2d544ece7fcf5a59a1",
+  "content_hash": "2bc39c30809a5848ff3241dcad3fff7f317025c5df08e40069b69cf931cb8e18",
   "word_count": 1713,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We deploy automated classifiers that are trained to detect election-related abuse."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/2026-us-midterms",
-  "last_checked_at": "2026-11-13T05:10:39+00:00",
+  "last_checked_at": "2026-11-14T03:26:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:39+00:00",
-  "content_updated_at": "2026-11-13T05:10:39+00:00",
+  "content_updated_at": "2026-11-14T03:26:43+00:00",
   "path": "articles/anthropic/2026/ad577cc4d385593cb7c0",
-  "classification_input_hash": "d54815df0351064b7383f185203736abbec5e2a854fc63f98222a95f247053c3"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/027b10ca405e9bb66b98c88d911b4b21a0b70123.pdf",
+      "label": "published a guide"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

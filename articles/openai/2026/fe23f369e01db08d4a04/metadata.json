@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:42.697Z",
+  "sitemap_lastmod": "2026-11-13T22:12:24.668Z",
   "title": "Expanding OpenAI’s presence in Brazil",
   "published_at": "2026-08-27",
-  "last_attempt_at": "2026-11-13T05:13:47+00:00",
+  "last_attempt_at": "2026-11-14T03:27:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expanding-our-presence-in-brazil",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-our-presence-in-brazil",
   "last_checked_at": "2026-11-13T05:13:49+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/expanding-our-presence-in-brazil",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:49+00:00",
   "content_updated_at": "2026-11-13T05:13:49+00:00",
   "path": "articles/openai/2026/fe23f369e01db08d4a04",
   "feed_published_at": "2026-08-27",
-  "classification_input_hash": "4dba941318a01d22e7d75e16cb444c7a913f7891e7a2aebd39b1a56244d79abb"
+  "classification_input_hash": "4dba941318a01d22e7d75e16cb444c7a913f7891e7a2aebd39b1a56244d79abb",
+  "needs_recheck": true
 }

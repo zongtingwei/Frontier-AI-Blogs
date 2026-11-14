@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-13T16:17:05+00:00",
+  "generated_at": "2026-11-14T03:28:32+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-13T05:24:11+00:00",
-    "finished_at": "2026-11-13T05:24:45+00:00",
+    "started_at": "2026-11-14T03:24:48+00:00",
+    "finished_at": "2026-11-14T03:27:36+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 2711,
-    "archived": 2709,
-    "pending": 8,
-    "new": 0,
-    "updated": 0,
-    "failures": 8
+    "discovered": 3071,
+    "archived": 3067,
+    "pending": 302,
+    "new": 9,
+    "updated": 89,
+    "failures": 302
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -121,34 +121,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/efcd29611b5022c67331/README.md",
       "summary_en_path": "articles/anthropic/2026/efcd29611b5022c67331/README.en.md"
-    },
-    {
-      "id": "6d32c6450e41928930d3",
-      "source": "claude-developers",
-      "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
-      "description": "Which Claude model to pick, what they cost, and how to use them together.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:19+00:00",
-      "content_updated_at": "2026-11-13T05:08:14+00:00",
-      "canonical_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
-      "content_hash": "0c089a4ba91c7b03536eceefb7598061499364d0266780eb77fe2a83d0a4ab0e",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6d32c6450e41928930d3",
-      "word_count": 3448,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.md",
-      "summary_en_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.en.md"
     },
     {
       "id": "2480d0f34bf4850ed842",
@@ -439,34 +411,6 @@
       "summary_en_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.en.md"
     },
     {
-      "id": "723372c8dc681795e858",
-      "source": "anthropic",
-      "title": "How AI agents shape experts’ judgment calls",
-      "description": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:08:23+00:00",
-      "canonical_url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "content_hash": "1419d45b5cfff7e864fa4692be9c53cbae307a85d87227954077cb3e68a423a5",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/723372c8dc681795e858",
-      "word_count": 3431,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/723372c8dc681795e858/README.md",
-      "summary_en_path": "articles/anthropic/2026/723372c8dc681795e858/README.en.md"
-    },
-    {
       "id": "65ec4e9c8cacc3f6910f",
       "source": "claude",
       "title": "Claude for Financial Advisors",
@@ -627,33 +571,6 @@
       "summary_en_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.en.md"
     },
     {
-      "id": "e16222d83dd92652e281",
-      "source": "anthropic",
-      "title": "An alignment assessment of the UK AISI cybertesting incident",
-      "description": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
-      "published_at": "2026-10-23",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:12:42+00:00",
-      "canonical_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-      "content_hash": "845611773ec52f6976114e2fdd6c01b282a991f04a460644ade05924da67e097",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/e16222d83dd92652e281",
-      "word_count": 8834,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e16222d83dd92652e281/README.md",
-      "summary_en_path": "articles/anthropic/2026/e16222d83dd92652e281/README.en.md"
-    },
-    {
       "id": "970f67a75a07d0df0726",
       "source": "claude",
       "title": "Claude Cowork and chat come together for Enterprise",
@@ -704,33 +621,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.md",
       "summary_en_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.en.md"
-    },
-    {
-      "id": "f6a301346a05e615cdbc",
-      "source": "anthropic",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:13:33+00:00",
-      "canonical_url": "https://www.anthropic.com/research/formal-verification",
-      "content_hash": "2ad67c512661e3768869ffc3cdf272cd84ba144ccee6ffbeba125517ca3fc68b",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
-      "word_count": 3834,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.md",
-      "summary_en_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md"
     },
     {
       "id": "bdc7b775ab8d2106278d",
@@ -973,34 +863,6 @@
       "summary_en_path": "articles/anthropic/2026/4e2150af12a97398f6e5/README.en.md"
     },
     {
-      "id": "ac67a5f12ec971da5378",
-      "source": "anthropic",
-      "title": "How Claude designed protein binders against scorpion neurotoxins",
-      "description": "We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
-      "published_at": "2026-10-20",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:10:36+00:00",
-      "canonical_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
-      "content_hash": "de171444c38d03d8a682a8d774debc97d209a3d2f319e8426d5c8ab8e2542992",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
-      "word_count": 2381,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ac67a5f12ec971da5378/README.md",
-      "summary_en_path": "articles/anthropic/2026/ac67a5f12ec971da5378/README.en.md"
-    },
-    {
       "id": "76b298fcbda2dde93a3b",
       "source": "model-reports",
       "title": "De novo design of protein binders against scorpion toxins with Claude",
@@ -1080,6 +942,143 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/72929198783211b1d499/README.md",
       "summary_en_path": "articles/anthropic/2026/72929198783211b1d499/README.en.md"
+    },
+    {
+      "id": "e91e7ecea9af19108128",
+      "source": "claude",
+      "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
+      "description": "How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:12:59+00:00",
+      "canonical_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+      "content_hash": "0100c06fc85519ecf7abd8fb76f88e24cb1c087d4c1a5272bbfde301accc0e41",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/e91e7ecea9af19108128",
+      "word_count": 2455,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e91e7ecea9af19108128/README.md",
+      "summary_en_path": "articles/anthropic/2026/e91e7ecea9af19108128/README.en.md"
+    },
+    {
+      "id": "d0817155767aa3ab4345",
+      "source": "anthropic",
+      "title": "Designing more efficient quantum circuits with Claude",
+      "description": "Working largely on its own, Claude designed quantum circuits that improve on the best published versions, in some cases by an order of magnitude or more.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:11:59+00:00",
+      "canonical_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
+      "content_hash": "79a742ccb5b64816416ca2c3eb05c361e7f1239d011567c6624bc49cfc158ad0",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/d0817155767aa3ab4345",
+      "word_count": 3357,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.md",
+      "summary_en_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.en.md"
+    },
+    {
+      "id": "ac92bb3d5c094aced476",
+      "source": "anthropic",
+      "title": "How employment is changing at Anthropic",
+      "description": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:10:37+00:00",
+      "canonical_url": "https://www.anthropic.com/research/employment-at-anthropic",
+      "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
+      "word_count": 5163,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.md",
+      "summary_en_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.en.md"
+    },
+    {
+      "id": "918cdd953ecffda0b678",
+      "source": "anthropic",
+      "title": "Claude reveals ECDSA curve origins",
+      "description": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:09:35+00:00",
+      "canonical_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "content_hash": "6151ce574fa9912927bc8ffa11e373a894762d5cfb3f450ef18f9625e9f368ef",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/918cdd953ecffda0b678",
+      "word_count": 1773,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/918cdd953ecffda0b678/README.md",
+      "summary_en_path": "articles/anthropic/2026/918cdd953ecffda0b678/README.en.md"
+    },
+    {
+      "id": "674c86d905c0f32e3408",
+      "source": "anthropic",
+      "title": "Working at the frontier shapes expectations for the future",
+      "description": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
+      "published_at": "2026-10-16",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:07:59+00:00",
+      "canonical_url": "https://www.anthropic.com/research/expectations-for-the-future",
+      "content_hash": "a17335a1f77830c4b2399e697d572a578e703fef7c93d5527bc7fb8c5701516f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/674c86d905c0f32e3408",
+      "word_count": 547,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/674c86d905c0f32e3408/README.md",
+      "summary_en_path": "articles/anthropic/2026/674c86d905c0f32e3408/README.en.md"
     }
   ],
   "report_candidates": [

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-19T23:05:50.000Z",
-  "last_attempt_at": "2026-11-13T05:11:51+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.620Z",
+  "last_attempt_at": "2026-11-14T03:26:58+00:00",
   "title": "How people use Claude for support, advice, and companionship ",
   "published_at": "2025-06-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-19",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
   "description": "Only 2.9% of Claude conversations involve emotional support, advice, or companionship. We share research on affective use and how we're building safeguards.",
   "author": {
@@ -23,26 +23,41 @@
   },
   "resources": [
     "https://arxiv.org/abs/2412.13678",
-    "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
-    "https://www-cdn.anthropic.com/bd374a9430babc8f165af95c0db9799bdaf64900.pdf"
+    "https://assets.claude.com/bd374a9430babc8f165af95c0db9799bdaf64900.pdf",
+    "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf"
   ],
   "language": "en",
-  "content_hash": "69bf42259e8d6c73dbbd8e6b593a3485013265df5255b7836672aaea025dd1d9",
+  "content_hash": "ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1",
   "word_count": 2894,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Only 2.9% of Claude.ai interactions are affective conversations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
-  "last_checked_at": "2026-11-13T05:11:52+00:00",
+  "last_checked_at": "2026-11-14T03:26:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:52+00:00",
-  "content_updated_at": "2026-11-13T05:11:52+00:00",
+  "content_updated_at": "2026-11-14T03:26:58+00:00",
   "path": "articles/anthropic/2025/cd349dc891ab2a343d16",
-  "classification_input_hash": "4abcff15fc0e4f6bc6bae27a73e97ba4ca14cb61626fa76ee9e66c0c7ca5a780"
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+      "label": "findings"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.13678",
+      "label": "previous research"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+      "label": "found"
+    },
+    {
+      "url": "https://assets.claude.com/bd374a9430babc8f165af95c0db9799bdaf64900.pdf",
+      "label": "PDF Appendix"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

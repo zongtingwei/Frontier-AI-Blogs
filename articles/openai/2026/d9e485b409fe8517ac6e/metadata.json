@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-11T00:15:36.632Z",
+  "sitemap_lastmod": "2026-11-13T19:49:05.309Z",
   "title": "Disrupting AI-enabled “false front” operations",
   "published_at": "2026-10-08",
-  "last_attempt_at": "2026-11-13T05:12:16+00:00",
+  "last_attempt_at": "2026-11-14T03:27:02+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
@@ -36,12 +36,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
   "last_checked_at": "2026-11-13T05:12:20+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-ai-enabled-false-front-operations",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:20+00:00",
   "content_updated_at": "2026-11-13T05:12:20+00:00",
   "path": "articles/openai/2026/d9e485b409fe8517ac6e",
   "feed_published_at": "2026-10-08",
-  "classification_input_hash": "230c8472e51d9579debb59ec4e544c2b019899a3ee212d3d5e26660ddf06a42e"
+  "classification_input_hash": "230c8472e51d9579debb59ec4e544c2b019899a3ee212d3d5e26660ddf06a42e",
+  "needs_recheck": true
 }

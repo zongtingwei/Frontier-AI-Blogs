@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-04T23:00:35.005Z",
-  "last_attempt_at": "2026-11-13T05:14:55+00:00",
+  "sitemap_lastmod": "2026-11-13T17:38:58.897Z",
+  "last_attempt_at": "2026-11-14T03:27:21+00:00",
   "title": "PHP2Shell: What to know now and prepare for next",
   "published_at": null,
   "date_source": null,
@@ -34,11 +34,12 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/php2shell-webinar",
   "last_checked_at": "2026-11-13T05:14:57+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/learn/php2shell-webinar",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:14:57+00:00",
   "content_updated_at": "2026-11-13T05:14:57+00:00",
   "path": "articles/openai/undated/08a57cad4d3f8a3ed61a",
-  "classification_input_hash": "fbbcedf50b78e6caae57feb668dc5f1f59d5db85b26c32e684dc0ec2a357d3cb"
+  "classification_input_hash": "fbbcedf50b78e6caae57feb668dc5f1f59d5db85b26c32e684dc0ec2a357d3cb",
+  "needs_recheck": true
 }

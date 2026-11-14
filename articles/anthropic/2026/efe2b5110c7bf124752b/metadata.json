@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-28T04:28:52.000Z",
-  "last_attempt_at": "2026-11-13T05:13:18+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.420Z",
+  "last_attempt_at": "2026-11-14T03:27:14+00:00",
   "title": "Coding agents in the social sciences",
   "published_at": "2026-05-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-28",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
   "description": "Results from a survey of 1,260 social scientists about AI and coding agent use.",
   "author": [
@@ -31,27 +31,32 @@
     }
   ],
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/403415e54964751190003985896630e56829e797.pdf"
+    "https://assets.claude.com/403415e54964751190003985896630e56829e797.pdf"
   ],
   "language": "en",
-  "content_hash": "9169027e3f9de52c1ab1ae477dbc9ea79ecb5a605e3f787794e4670b8018427e",
+  "content_hash": "a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e",
   "word_count": 2614,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Agentic coding platforms like Claude Code and Codex can take a research idea and a dataset, write and run an analysis, interpret the output, and iterate autonomously.",
-    "productivity": "Coding agent users are starting more projects, posting more working papers, submitting more grants, and possibly sending out more conference submissions."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
-  "last_checked_at": "2026-11-13T05:13:19+00:00",
+  "last_checked_at": "2026-11-14T03:27:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:19+00:00",
-  "content_updated_at": "2026-11-13T05:13:19+00:00",
+  "content_updated_at": "2026-11-14T03:27:14+00:00",
   "path": "articles/anthropic/2026/efe2b5110c7bf124752b",
-  "classification_input_hash": "2fdd7fa360b1afb12180add77ed00e4a41ae70759be75fde33bf13a2ca4633e7"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/403415e54964751190003985896630e56829e797.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/403415e54964751190003985896630e56829e797.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

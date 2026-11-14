@@ -10,11 +10,11 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:16.671Z",
+  "sitemap_lastmod": "2026-11-13T22:12:55.527Z",
   "title": "Introducing next-generation audio models in the API",
   "published_at": "2025-03-20",
-  "last_attempt_at": "2026-11-13T05:16:11+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-14T03:27:26+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-our-next-generation-audio-models",
   "path": "articles/openai/2025/ef935fda21318cae55da",
   "feed_published_at": "2025-03-20",
   "date_source": "official_feed",
@@ -44,5 +44,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:15+00:00",
   "content_updated_at": "2026-11-13T05:16:15+00:00",
-  "classification_input_hash": "5312f85ce4fad17aa0f6ab015de53de57a054759ab3a5d12ebf197a23f18e14b"
+  "classification_input_hash": "5312f85ce4fad17aa0f6ab015de53de57a054759ab3a5d12ebf197a23f18e14b",
+  "needs_recheck": true
 }

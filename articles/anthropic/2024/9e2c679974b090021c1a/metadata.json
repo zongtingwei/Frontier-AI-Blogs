@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T06:19:48.000Z",
-  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.435Z",
+  "last_attempt_at": "2026-11-14T03:26:35+00:00",
   "title": "Claude is now available in Europe",
   "published_at": "2024-05-14",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/claude-europe",
   "description": "Claude, Anthropic's trusted AI assistant, is now available for people and businesses across Europe.",
   "author": {
@@ -22,10 +22,10 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/397335b3ce79aff658ba1a35f73c26cce0ea5490.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/5686521fb5eaa65ae0a3e79c7d7713760942e6d2.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/bfbafc8f692634001f9f5fb7d05d12a4ef71ad24.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/c2e15095e05250d9feecef8a1b9e9fd319acd7c7.pdf"
+    "https://assets.claude.com/397335b3ce79aff658ba1a35f73c26cce0ea5490.pdf",
+    "https://assets.claude.com/5686521fb5eaa65ae0a3e79c7d7713760942e6d2.pdf",
+    "https://assets.claude.com/bfbafc8f692634001f9f5fb7d05d12a4ef71ad24.pdf",
+    "https://assets.claude.com/c2e15095e05250d9feecef8a1b9e9fd319acd7c7.pdf"
   ],
   "language": "en",
   "content_hash": "bb3390484852e850ce304a4fbcd38f0c659477f3b8993fedc0632d2b58adbc5e",
@@ -34,12 +34,32 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-europe",
-  "last_checked_at": "2026-11-13T05:10:04+00:00",
+  "last_checked_at": "2026-11-14T03:26:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:04+00:00",
   "content_updated_at": "2026-11-13T05:10:04+00:00",
   "path": "articles/anthropic/2024/9e2c679974b090021c1a",
-  "classification_input_hash": "cf35dbb1e61cefda7256eede5cd424d82e94ec1b9a76a99235a294ca08a8fa49"
+  "classification_input_hash": "cf35dbb1e61cefda7256eede5cd424d82e94ec1b9a76a99235a294ca08a8fa49",
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/bfbafc8f692634001f9f5fb7d05d12a4ef71ad24.pdf",
+      "label": "French"
+    },
+    {
+      "url": "https://assets.claude.com/397335b3ce79aff658ba1a35f73c26cce0ea5490.pdf",
+      "label": "German"
+    },
+    {
+      "url": "https://assets.claude.com/c2e15095e05250d9feecef8a1b9e9fd319acd7c7.pdf",
+      "label": "Italian"
+    },
+    {
+      "url": "https://assets.claude.com/5686521fb5eaa65ae0a3e79c7d7713760942e6d2.pdf",
+      "label": "Spanish"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

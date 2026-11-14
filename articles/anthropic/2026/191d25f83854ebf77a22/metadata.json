@@ -9,12 +9,12 @@
     "https://www.anthropic.com/engineering",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-18T21:26:35.000Z",
+  "sitemap_lastmod": "2026-11-13T17:02:43.423Z",
   "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
-  "last_attempt_at": "2026-11-13T05:04:39+00:00",
+  "last_attempt_at": "2026-11-14T03:25:33+00:00",
   "published_at": "2026-03-06",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-18",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
   "description": "Evaluating Claude Opus 4.6 on BrowseComp, we found cases where the model recognized the test and decrypted its answers, raising eval integrity questions.",
   "author": {
@@ -34,12 +34,15 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
-  "last_checked_at": "2026-11-13T05:04:42+00:00",
+  "last_checked_at": "2026-11-14T03:25:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:42+00:00",
   "content_updated_at": "2026-11-13T05:04:42+00:00",
   "path": "articles/anthropic/2026/191d25f83854ebf77a22",
-  "classification_input_hash": "9318f6b0e0b4396babe9a97f70aea32887c36712f0b1a2d20505e2e3e0c29e9a"
+  "classification_input_hash": "9318f6b0e0b4396babe9a97f70aea32887c36712f0b1a2d20505e2e3e0c29e9a",
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

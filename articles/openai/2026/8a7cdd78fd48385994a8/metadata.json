@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:26.236Z",
+  "sitemap_lastmod": "2026-11-13T22:12:51.376Z",
   "title": "A milestone in expanding access to AI",
   "published_at": "2026-08-31",
-  "last_attempt_at": "2026-11-13T05:09:19+00:00",
+  "last_attempt_at": "2026-11-14T03:26:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
   "last_checked_at": "2026-11-13T05:09:21+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:21+00:00",
   "content_updated_at": "2026-11-13T05:09:21+00:00",
   "path": "articles/openai/2026/8a7cdd78fd48385994a8",
   "feed_published_at": "2026-08-31",
-  "classification_input_hash": "b564de5f0a99b2207ed4d5e36a2a9dbc59361ab84f9a6137b502ed04951b0f2b"
+  "classification_input_hash": "b564de5f0a99b2207ed4d5e36a2a9dbc59361ab84f9a6137b502ed04951b0f2b",
+  "needs_recheck": true
 }

@@ -7,4 +7,4 @@
 | 公司 | 已归档博客 |
 | :--- | ---: |
 | [OpenAI](../zh/openai/by-year/undated.md) | 44 |
-| [Anthropic](../zh/anthropic/by-year/undated.md) | 391 |
+| [Anthropic](../zh/anthropic/by-year/undated.md) | 398 |

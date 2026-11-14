@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:35.867Z",
+  "sitemap_lastmod": "2026-11-13T22:12:20.878Z",
   "title": "Safety overview: GPT‑6 Astra",
   "published_at": "2026-09-03",
-  "last_attempt_at": "2026-11-13T05:06:04+00:00",
+  "last_attempt_at": "2026-11-14T03:25:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-overview-gpt-6-astra",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/safety-overview-gpt-6-astra",
   "last_checked_at": "2026-11-13T05:06:06+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/safety-overview-gpt-6-astra",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:06+00:00",
   "content_updated_at": "2026-11-13T05:06:06+00:00",
   "path": "articles/openai/2026/39210f987919e80e66f6",
   "feed_published_at": "2026-09-03",
-  "classification_input_hash": "80e4a21bc57376be498bc6c723510cec447122ff49a6dc786c2f64e9eb5e0d4d"
+  "classification_input_hash": "80e4a21bc57376be498bc6c723510cec447122ff49a6dc786c2f64e9eb5e0d4d",
+  "needs_recheck": true
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:22.000Z",
-  "last_attempt_at": "2026-11-13T05:06:16+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.425Z",
+  "last_attempt_at": "2026-11-14T03:25:51+00:00",
   "title": "How people ask Claude for personal guidance",
   "published_at": "2026-04-30",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/claude-personal-guidance",
   "description": "We look at what types of guidance people ask of Claude, and describe how this research shaped the training of our newest models.",
   "author": {
@@ -23,25 +23,40 @@
   },
   "resources": [
     "https://arxiv.org/abs/2511.15352",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf"
+    "https://assets.claude.com/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf"
   ],
   "language": "en",
-  "content_hash": "9bc2c385399f6dc288cf8568308b0bf153481baf6122b2f33cd108fafe95a12a",
+  "content_hash": "7b1a832834fce23261b5e8478b66ff6e5677d693563d8c5ce368faf93f732ebb",
   "word_count": 1952,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We saw half the sycophancy rate in Opus 4.7 compared to Opus 4.6 in relationship guidance"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-personal-guidance",
-  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_checked_at": "2026-11-14T03:25:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
-  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-11-14T03:25:52+00:00",
   "path": "articles/anthropic/2026/3e464efbb0b4dffd8b6f",
-  "classification_input_hash": "cf0a81760b91fe000237d262e9504e4b636dad07ecff0b48e9ec87e0580afe8f"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.15352",
+      "label": "recent UK AI Security Institute study"
+    },
+    {
+      "url": "https://assets.claude.com/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+      "label": "here."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

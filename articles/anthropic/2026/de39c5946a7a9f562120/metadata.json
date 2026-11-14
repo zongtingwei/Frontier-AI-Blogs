@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "J. Crew brings its signature approach to styling to life with Claude",
-  "last_attempt_at": "2026-11-13T05:12:30+00:00",
+  "last_attempt_at": "2026-11-14T03:27:05+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -31,12 +31,15 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-  "last_checked_at": "2026-11-13T05:12:31+00:00",
+  "last_checked_at": "2026-11-14T03:27:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:31+00:00",
   "content_updated_at": "2026-11-13T05:12:31+00:00",
   "path": "articles/anthropic/2026/de39c5946a7a9f562120",
-  "classification_input_hash": "c463fe6ce39b9b1baf54bc3a4008d76406300f360c15c2ecfe28f4bcf85f4664"
+  "classification_input_hash": "c463fe6ce39b9b1baf54bc3a4008d76406300f360c15c2ecfe28f4bcf85f4664",
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

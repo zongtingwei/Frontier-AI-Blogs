@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:17.000Z",
-  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.599Z",
+  "last_attempt_at": "2026-11-14T03:25:28+00:00",
   "title": "Measuring LLMs’ ability to develop exploits",
   "published_at": "2026-05-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/exploit-evals",
   "description": "Two new academic benchmarks measure AI models' ability to develop exploits, plus an updated benchmark for smart contract exploitation.",
   "author": {
@@ -23,30 +23,57 @@
   },
   "resources": [
     "https://arxiv.org/abs/2605.11086",
+    "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
     "https://exploitbench.ai/exploitbench.pdf",
     "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main/src/test/2026-01",
     "https://github.com/anthropics/scone-bench",
     "https://github.com/google/oss-fuzz",
-    "https://github.com/leesh3288",
-    "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+    "https://github.com/leesh3288"
   ],
   "language": "en",
-  "content_hash": "348c575d9bee5b38c124f2593ccea816c1871202d3e935a65042afc96a571543",
+  "content_hash": "bdaa8317e119ffbedb4bd0bcb4021d055e62aa089f02c78eb18b7fd16efacb7b",
   "word_count": 2156,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we have seen the development of two new, more challenging academic benchmarks: ExploitBench and ExploitGym"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/exploit-evals",
-  "last_checked_at": "2026-11-13T05:04:18+00:00",
+  "last_checked_at": "2026-11-14T03:25:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
-  "content_updated_at": "2026-11-13T05:04:18+00:00",
+  "content_updated_at": "2026-11-14T03:25:28+00:00",
   "path": "articles/anthropic/2026/0fc33b995b409bd33312",
-  "classification_input_hash": "df93f01519f61edb0fcc95f904cf56d6e804083392829d89a857766708b1fe48"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+      "label": "Claude Mythos Preview"
+    },
+    {
+      "url": "https://github.com/leesh3288",
+      "label": "Seunghyun Lee"
+    },
+    {
+      "url": "https://exploitbench.ai/exploitbench.pdf",
+      "label": "preprint"
+    },
+    {
+      "url": "https://github.com/google/oss-fuzz",
+      "label": "OSS-Fuzz"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.11086",
+      "label": "preprint"
+    },
+    {
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/tree/main/src/test/2026-01",
+      "label": "DefiHackLabs dataset"
+    },
+    {
+      "url": "https://github.com/anthropics/scone-bench",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

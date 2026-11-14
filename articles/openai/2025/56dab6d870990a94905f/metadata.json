@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T19:39:45.272Z",
+  "sitemap_lastmod": "2026-11-13T19:47:06.186Z",
   "title": "Task scam: AI-assisted fake review jobs",
   "published_at": "2025-02-01",
-  "last_attempt_at": "2026-11-13T05:07:14+00:00",
+  "last_attempt_at": "2026-11-14T03:26:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
   "last_checked_at": "2026-11-13T05:07:17+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:17+00:00",
   "content_updated_at": "2026-11-13T05:07:17+00:00",
   "path": "articles/openai/2025/56dab6d870990a94905f",
   "feed_published_at": "2025-02-01",
-  "classification_input_hash": "72ae1f3777f3409e2d7052cd2c29974481027f38c99d73973075992f7887a872"
+  "classification_input_hash": "72ae1f3777f3409e2d7052cd2c29974481027f38c99d73973075992f7887a872",
+  "needs_recheck": true
 }

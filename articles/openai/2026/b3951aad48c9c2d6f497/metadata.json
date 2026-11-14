@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:17.136Z",
+  "sitemap_lastmod": "2026-11-13T22:13:39.364Z",
   "title": "Introducing Prism",
   "published_at": "2026-01-27",
-  "last_attempt_at": "2026-11-13T05:10:52+00:00",
+  "last_attempt_at": "2026-11-14T03:26:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-prism",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-prism",
   "last_checked_at": "2026-11-13T05:10:54+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-prism",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:54+00:00",
   "content_updated_at": "2026-11-13T05:10:54+00:00",
   "path": "articles/openai/2026/b3951aad48c9c2d6f497",
   "feed_published_at": "2026-01-27",
-  "classification_input_hash": "153efad214032ad9c88269d24b37715dd65eef6d45ba0481d7f9aa2da97c6aa8"
+  "classification_input_hash": "153efad214032ad9c88269d24b37715dd65eef6d45ba0481d7f9aa2da97c6aa8",
+  "needs_recheck": true
 }

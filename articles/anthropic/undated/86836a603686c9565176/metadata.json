@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
-  "final_url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd/Claude%20Sonnet%204.5%20System%20Card.pdf",
+  "final_url": "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+    "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
     "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
     "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd/Claude%20Sonnet%204.5%20System%20Card.pdf"
   ],
@@ -42,7 +43,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:24+00:00",
-  "last_checked_at": "2026-11-13T15:06:54+00:00",
+  "last_checked_at": "2026-11-14T03:27:51+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/bloom-auto-evals",

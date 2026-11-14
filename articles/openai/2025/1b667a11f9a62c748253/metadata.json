@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:40:42.788Z",
+  "sitemap_lastmod": "2026-11-13T19:48:37.215Z",
   "title": "Estimating worst case frontier risks of open weight LLMs",
   "published_at": "2025-08-05",
-  "last_attempt_at": "2026-11-13T05:04:45+00:00",
+  "last_attempt_at": "2026-11-14T03:25:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
@@ -37,12 +37,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
   "last_checked_at": "2026-11-13T05:04:48+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:48+00:00",
   "content_updated_at": "2026-11-13T05:04:48+00:00",
   "path": "articles/openai/2025/1b667a11f9a62c748253",
   "feed_published_at": "2025-08-05",
-  "classification_input_hash": "1ecfb622240c94b9ba9591984c4ccc574de816652910a9d5661289f6c158273a"
+  "classification_input_hash": "1ecfb622240c94b9ba9591984c4ccc574de816652910a9d5661289f6c158273a",
+  "needs_recheck": true
 }

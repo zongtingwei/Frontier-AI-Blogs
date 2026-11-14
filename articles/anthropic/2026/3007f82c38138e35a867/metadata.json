@@ -1,0 +1,96 @@
+{
+  "id": "3007f82c38138e35a867",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-14T03:25:13+00:00",
+  "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+  "discovered_via": [
+    "https://www.anthropic.com/engineering",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-13T22:37:05.581Z",
+  "title": "Building strong safety evaluations",
+  "last_attempt_at": "2026-11-14T03:25:18+00:00",
+  "published_at": "2026-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-13",
+  "canonical_url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+  "description": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2306.05685",
+    "https://arxiv.org/abs/2306.07951",
+    "https://arxiv.org/abs/2402.16786",
+    "https://arxiv.org/abs/2404.13076",
+    "https://arxiv.org/abs/2411.12990",
+    "https://arxiv.org/abs/2504.20879",
+    "https://arxiv.org/abs/2511.04703",
+    "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+    "https://doi.org/10.1126/science.aac4716",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/f316275b44ee2de533102913828a8107-Paper-Datasets_and_Benchmarks_Track.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2504.20879",
+      "label": "easy to"
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f316275b44ee2de533102913828a8107-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "label": "game"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.12990",
+      "label": "documented well enough to reproduce"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.16786",
+      "label": "multiple-choice or open-ended"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.07951",
+      "label": "how answer options are ordered"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.aac4716",
+      "label": "large-scale replication projects"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.04703",
+      "label": "construct validity"
+    },
+    {
+      "url": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+      "label": "multi-turn evaluations for suicide and self-harm"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.13076",
+      "label": "recognize and favor their own outputs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.05685",
+      "label": "favor longer responses"
+    }
+  ],
+  "language": "en",
+  "content_hash": "80a536f4d4e1b3fdcc71b3c16562dd1a60183f9eab71a32624ab02aae21a545c",
+  "word_count": 4990,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+  "last_checked_at": "2026-11-14T03:25:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-14T03:25:18+00:00",
+  "content_updated_at": "2026-11-14T03:25:18+00:00",
+  "path": "articles/anthropic/2026/3007f82c38138e35a867"
+}

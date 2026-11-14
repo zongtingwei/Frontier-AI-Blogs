@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
-  "last_attempt_at": "2026-11-13T05:10:09+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.636Z",
+  "last_attempt_at": "2026-11-14T03:26:36+00:00",
   "title": "Evaluating feature steering: A case study in mitigating social biases",
   "published_at": "2024-10-25",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/evaluating-feature-steering",
   "description": "A case study from Anthropic on using feature steering to mitigate social biases in language models.",
   "author": {
@@ -30,26 +30,114 @@
     "https://arxiv.org/pdf/2110.08193",
     "https://arxiv.org/pdf/2110.08193v2",
     "https://assets.anthropic.com/m/6a464113e31f55d5/original/Appendix-to-Evaluating-Feature-Steering-A-Case-Study-in-Mitigating-Social-Biases.pdf",
+    "https://assets.claude.com/f2986af8d052f26236f6251da62d16172cfabd6e.pdf",
     "https://huggingface.co/datasets/Anthropic/model-written-evals",
-    "https://www-cdn.anthropic.com/f2986af8d052f26236f6251da62d16172cfabd6e/claude-3-model-card.pdf"
+    "https://transformer-circuits.pub/2024/july-update/index.html#feature-sensitivity",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#appendix-methods-steering",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#appendix-more-safety-features",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#assessing-interp",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#assessing-tour-influence",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#feature-survey-categories-code",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#feature-survey-categories-people",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#safety-relevant-bias"
   ],
   "language": "en",
-  "content_hash": "35a032896f6e07ccd51dc291d2c55ac1c723d43384344e980e8cab061508c899",
+  "content_hash": "6aff0b43a02ab855fb72bfaebdbfa4fca5f342bd8f76bfab8bc5e47b2c111469",
   "word_count": 3224,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "feature steering works as follows. First, we use a technique called dictionary learning, which identifies a large number of interpretable directions"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
-  "last_checked_at": "2026-11-13T05:10:10+00:00",
+  "last_checked_at": "2026-11-14T03:26:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:10+00:00",
-  "content_updated_at": "2026-11-13T05:10:10+00:00",
+  "content_updated_at": "2026-11-14T03:26:37+00:00",
   "path": "articles/anthropic/2024/a0db77b024e6281c55a1",
-  "classification_input_hash": "996d9bb1e56c0620893e6245e43dfa6f30dbdc524a71f2cb7e4c334d0b720d6b"
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#assessing-interp",
+      "label": "interpretable features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#feature-survey-categories-people",
+      "label": "famous individuals"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#feature-survey-categories-code",
+      "label": "computer code"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#assessing-tour-influence",
+      "label": "feature steering"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#safety-relevant-bias",
+      "label": "features related to social biases"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.07459",
+      "label": "bias"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "label": "evaluations"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#appendix-more-safety-features",
+      "label": "initial set"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#appendix-methods-steering",
+      "label": "original paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1909.06146",
+      "label": "PubMedQA"
+    },
+    {
+      "url": "https://assets.claude.com/f2986af8d052f26236f6251da62d16172cfabd6e.pdf",
+      "label": "model cards"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2110.08193v2",
+      "label": "BBQ (Bias Benchmark for QA) dataset"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/model-written-evals",
+      "label": "model-written evals dataset"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2110.08193",
+      "label": "BBQ benchmark"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/model-written-evals",
+      "label": "model-written evals dataset"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/july-update/index.html#feature-sensitivity",
+      "label": "specificity"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.10248",
+      "label": "activation steering"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/6a464113e31f55d5/original/Appendix-to-Evaluating-Feature-Steering-A-Case-Study-in-Mitigating-Social-Biases.pdf",
+      "label": "at this link"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

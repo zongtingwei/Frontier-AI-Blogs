@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:49.331Z",
+  "sitemap_lastmod": "2026-11-13T19:47:17.726Z",
   "title": "GPT‑5.3‑Codex System Card",
   "published_at": "2026-02-05",
-  "last_attempt_at": "2026-11-13T05:12:25+00:00",
+  "last_attempt_at": "2026-11-14T03:27:05+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-3-codex-system-card",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-3-codex-system-card",
   "last_checked_at": "2026-11-13T05:12:28+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-5-3-codex-system-card",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:28+00:00",
   "content_updated_at": "2026-11-13T05:12:28+00:00",
   "path": "articles/openai/2026/dd64fe3084a4f825eb0e",
   "feed_published_at": "2026-02-05",
-  "classification_input_hash": "1c11bbfc9f9597112ee7676d6447525cc98723817098100c90d007347fc90330"
+  "classification_input_hash": "1c11bbfc9f9597112ee7676d6447525cc98723817098100c90d007347fc90330",
+  "needs_recheck": true
 }

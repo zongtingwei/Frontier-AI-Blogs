@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:26.390Z",
+  "sitemap_lastmod": "2026-11-13T22:12:46.858Z",
   "title": "Introducing GPT‑5.3‑Codex",
   "published_at": "2026-02-05",
-  "last_attempt_at": "2026-11-13T05:09:56+00:00",
+  "last_attempt_at": "2026-11-14T03:26:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-5-3-codex",
@@ -37,12 +37,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-3-codex",
   "last_checked_at": "2026-11-13T05:09:59+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-gpt-5-3-codex",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:59+00:00",
   "content_updated_at": "2026-11-13T05:09:59+00:00",
   "path": "articles/openai/2026/9aba7995b6a5f362ca76",
   "feed_published_at": "2026-02-05",
-  "classification_input_hash": "3c70603e5a9d790b243db2bd8adb997729026e594a53bed10fd7f3ae3be829c9"
+  "classification_input_hash": "3c70603e5a9d790b243db2bd8adb997729026e594a53bed10fd7f3ae3be829c9",
+  "needs_recheck": true
 }

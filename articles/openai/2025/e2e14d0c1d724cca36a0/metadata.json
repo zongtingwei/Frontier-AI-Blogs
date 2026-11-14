@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:42.575Z",
+  "sitemap_lastmod": "2026-11-13T22:12:40.039Z",
   "title": "The new ChatGPT Images is here",
   "published_at": "2025-12-16",
-  "last_attempt_at": "2026-11-13T05:12:43+00:00",
+  "last_attempt_at": "2026-11-14T03:27:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/new-chatgpt-images-is-here",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-chatgpt-images-is-here",
   "last_checked_at": "2026-11-13T05:12:46+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/new-chatgpt-images-is-here",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:46+00:00",
   "content_updated_at": "2026-11-13T05:12:46+00:00",
   "path": "articles/openai/2025/e2e14d0c1d724cca36a0",
   "feed_published_at": "2025-12-16",
-  "classification_input_hash": "d1912988da9862625ba9468062cea0be4e3a50e90cc655f3c3fc327ca25a3fd6"
+  "classification_input_hash": "d1912988da9862625ba9468062cea0be4e3a50e90cc655f3c3fc327ca25a3fd6",
+  "needs_recheck": true
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:29.685Z",
+  "sitemap_lastmod": "2026-11-13T19:46:58.631Z",
   "title": "AI literacy resources for teens and parents",
   "published_at": "2025-12-18",
-  "last_attempt_at": "2026-11-13T05:04:46+00:00",
+  "last_attempt_at": "2026-11-14T03:25:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
   "last_checked_at": "2026-11-13T05:04:49+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:49+00:00",
   "content_updated_at": "2026-11-13T05:04:49+00:00",
   "path": "articles/openai/2025/1c04d5e205f83e52ea8d",
   "feed_published_at": "2025-12-18",
-  "classification_input_hash": "8da69ad14de3c09542b65015ce6afeffd7b5d04a56be6749a7b9e7fe599649c4"
+  "classification_input_hash": "8da69ad14de3c09542b65015ce6afeffd7b5d04a56be6749a7b9e7fe599649c4",
+  "needs_recheck": true
 }

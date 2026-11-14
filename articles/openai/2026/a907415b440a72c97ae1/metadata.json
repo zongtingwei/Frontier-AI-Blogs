@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:42.256Z",
+  "sitemap_lastmod": "2026-11-13T19:47:14.223Z",
   "title": "Why teens deserve access to safe AI",
   "published_at": "2026-07-16",
-  "last_attempt_at": "2026-11-13T05:15:49+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-14T03:27:25+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/why-teens-deserve-access-safe-ai",
   "path": "articles/openai/2026/a907415b440a72c97ae1",
   "feed_published_at": "2026-07-16",
   "date_source": "official_feed",
@@ -46,5 +46,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:52+00:00",
   "content_updated_at": "2026-11-13T05:15:52+00:00",
-  "classification_input_hash": "4beeae0e9031ce05ca995f32c49973d1ce1ec49ee3b0e4ca3e2467b20b8d6c88"
+  "classification_input_hash": "4beeae0e9031ce05ca995f32c49973d1ce1ec49ee3b0e4ca3e2467b20b8d6c88",
+  "needs_recheck": true
 }

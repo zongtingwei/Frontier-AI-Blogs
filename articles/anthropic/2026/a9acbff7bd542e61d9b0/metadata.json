@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-07T21:42:45.000Z",
-  "last_attempt_at": "2026-11-13T05:10:28+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.619Z",
+  "last_attempt_at": "2026-11-14T03:26:40+00:00",
   "title": "Automated researchers can reliably mitigate alignment failures",
   "published_at": "2026-08-28",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-07",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
   "description": "We had Claude autonomously train models to improve their performance on several public benchmarks that measure 10 categories of alignment failure. For all 10, Claude found fixes that improved the target benchmarks without degrading capabilities. ",
   "author": {
@@ -22,30 +22,62 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2026/automated-alignment-researchers/",
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
     "https://arxiv.org/abs/2310.17884",
     "https://arxiv.org/abs/2409.00138",
     "https://arxiv.org/abs/2502.17041",
-    "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
-    "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
-    "https://www-cdn.anthropic.com/7b1c44894e980876479947dcdd40716278aeeffd/automated-alignment-researchers-august-2026.pdf"
+    "https://assets.claude.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+    "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf"
   ],
   "language": "en",
-  "content_hash": "ff9032ed979625f6bc6f55182fb23a9877970455875113f58394718765244728",
+  "content_hash": "937806fd8329189dc489359449f8bf6aa38516092366d37ab103d0ace346bb02",
   "word_count": 1196,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We had Claude autonomously train models to improve their performance on several public benchmarks that measure each of 10 categories of alignment failure."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
-  "last_checked_at": "2026-11-13T05:10:29+00:00",
+  "last_checked_at": "2026-11-14T03:26:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:29+00:00",
-  "content_updated_at": "2026-11-13T05:10:29+00:00",
+  "content_updated_at": "2026-11-14T03:26:41+00:00",
   "path": "articles/anthropic/2026/a9acbff7bd542e61d9b0",
-  "classification_input_hash": "aba031e651034171dab1aaeb8eecd3e687daf81e92a4e64dd7b8662f6b79a01c"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.17884",
+      "label": "ConfAIde"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17041",
+      "label": "PrivaCI-Bench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.00138",
+      "label": "PrivacyLens"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+      "label": "recently learned"
+    },
+    {
+      "url": "https://assets.claude.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+      "label": "misbehavior attempts still tend to appear in its reasoning"
+    },
+    {
+      "url": "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
+      "label": "full report"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-alignment-researchers/",
+      "label": "Alignment Science blog"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:40.494Z",
+  "sitemap_lastmod": "2026-11-13T22:12:43.722Z",
   "title": "Introducing OpenAI Frontier",
   "published_at": "2026-02-05",
-  "last_attempt_at": "2026-11-13T05:04:44+00:00",
+  "last_attempt_at": "2026-11-14T03:25:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-openai-frontier",
@@ -37,12 +37,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-frontier",
   "last_checked_at": "2026-11-13T05:04:46+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-openai-frontier",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:46+00:00",
   "content_updated_at": "2026-11-13T05:04:46+00:00",
   "path": "articles/openai/2026/1ae41af387a9ae9436bf",
   "feed_published_at": "2026-02-05",
-  "classification_input_hash": "7e91333183318cdf5751edc07dd581525abe9c7e842b66bbe4828dba1b62624e"
+  "classification_input_hash": "7e91333183318cdf5751edc07dd581525abe9c7e842b66bbe4828dba1b62624e",
+  "needs_recheck": true
 }

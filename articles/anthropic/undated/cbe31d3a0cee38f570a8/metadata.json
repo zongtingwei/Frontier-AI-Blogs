@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
-  "final_url": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+  "final_url": "https://assets.claude.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+    "https://assets.claude.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
     "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:53:16+00:00",
-  "last_checked_at": "2026-11-13T15:06:17+00:00",
+  "last_checked_at": "2026-11-14T03:27:49+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/bumpers",

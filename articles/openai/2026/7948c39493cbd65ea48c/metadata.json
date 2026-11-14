@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:38:26.572Z",
+  "sitemap_lastmod": "2026-11-13T19:46:55.270Z",
   "title": "Funding grants for new research into AI and teen development",
   "published_at": "2026-09-08",
-  "last_attempt_at": "2026-11-13T05:08:38+00:00",
+  "last_attempt_at": "2026-11-14T03:26:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/teen-development-research-grants",
@@ -29,12 +29,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teen-development-research-grants",
   "last_checked_at": "2026-11-13T05:08:40+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/teen-development-research-grants",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:40+00:00",
   "content_updated_at": "2026-11-13T05:08:40+00:00",
   "path": "articles/openai/2026/7948c39493cbd65ea48c",
   "feed_published_at": "2026-09-08",
-  "classification_input_hash": "3deb5b0496f715824b34c5e6e66c4ba28cdc2fb0b1c8e1069afca4495006c682"
+  "classification_input_hash": "3deb5b0496f715824b34c5e6e66c4ba28cdc2fb0b1c8e1069afca4495006c682",
+  "needs_recheck": true
 }

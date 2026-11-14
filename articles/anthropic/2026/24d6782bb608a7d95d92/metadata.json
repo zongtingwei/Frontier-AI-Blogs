@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:21.000Z",
-  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "sitemap_lastmod": "2026-11-13T17:02:43.422Z",
+  "last_attempt_at": "2026-11-14T03:25:40+00:00",
   "title": "Labor market impacts of AI: A new measure and early evidence",
   "published_at": "2026-03-05",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/labor-market-impacts",
   "description": "We introduce \"observed exposure,\" combining LLM capability with real Claude usage data, and share early evidence on employment effects.",
   "author": [
@@ -27,27 +27,45 @@
     }
   ],
   "resources": [
-    "https://cdn.sanity.io/files/4zrzovbb/website/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
-    "https://cdn.sanity.io/files/4zrzovbb/website/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf"
+    "https://assets.claude.com/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
+    "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf"
   ],
   "language": "en",
-  "content_hash": "c1a5d0dca058063bb3691993a42c31a65c71f5579646f92fea64109789da3d11",
+  "content_hash": "c133137d912afe7a0dcad1cf967f5675f03256c57b66fd2e08384f648dc872a8",
   "word_count": 3613,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our new measure, *observed exposure*, is meant to quantify: of those tasks that LLMs could theoretically speed up, which are actually seeing automated usage"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/labor-market-impacts",
-  "last_checked_at": "2026-11-13T05:05:10+00:00",
+  "last_checked_at": "2026-11-14T03:25:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:10+00:00",
-  "content_updated_at": "2026-11-13T05:05:10+00:00",
+  "content_updated_at": "2026-11-14T03:25:40+00:00",
   "path": "articles/anthropic/2026/24d6782bb608a7d95d92",
-  "classification_input_hash": "be900126883edcbfa8222a2ee847a14598620c222e394870fa1c1ce21cb0d539"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/2b5bbaf2c1eb81dbf6e6fb813c1a24e35a64d376.pdf",
+      "label": "Read in PDF"
+    },
+    {
+      "url": "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+      "label": "Appendix"
+    },
+    {
+      "url": "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+      "label": "here."
+    },
+    {
+      "url": "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf",
+      "label": "Appendix"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

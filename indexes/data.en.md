@@ -8,9 +8,9 @@ English titles and summaries, with original titles and source URLs.
 
 | Dataset | Entries | Download |
 | :--- | ---: | :--- |
-| [Blog index](#articles) | 2,709 | [Download JSONL](public/articles.en.jsonl?raw=1) |
+| [Blog index](#articles) | 2,718 | [Download JSONL](public/articles.en.jsonl?raw=1) |
 | [OpenAI English summaries](#openai) | 1,487 | [Download JSONL](public/openai.en.jsonl?raw=1) |
-| [Anthropic English summaries](#anthropic) | 1,222 | [Download JSONL](public/anthropic.en.jsonl?raw=1) |
+| [Anthropic English summaries](#anthropic) | 1,133 | [Download JSONL](public/anthropic.en.jsonl?raw=1) |
 
 <a id="articles"></a>
 

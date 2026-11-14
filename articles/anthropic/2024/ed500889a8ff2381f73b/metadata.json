@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T06:24:03.000Z",
-  "last_attempt_at": "2026-11-13T05:13:10+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.608Z",
+  "last_attempt_at": "2026-11-14T03:27:12+00:00",
   "title": "Challenges in red teaming AI systems",
   "published_at": "2024-06-12",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
   "description": "In this post we detail insights from a sample of red teaming approaches that we’ve used to test our AI systems. Through this practice, we’ve begun to gather empirical data about the appropriate tool to reach for in a given situation, and the associated benefits and challenges with each approach. We hope this post is helpful for other companies trying to red team their AI systems, policymakers curious about how red teaming works in practice, and organizations that want to red team AI technology.",
   "author": {
@@ -22,25 +22,28 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf"
+    "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf"
   ],
   "language": "en",
-  "content_hash": "da8b1e085850fb18d5731a4450c3658b15ef25d8a4003d45bffc6628e99a24c0",
+  "content_hash": "4af4cd8f9a2c1cb235e27672bcf4beb3b14140635a6b0b530d6689b83cebd800",
   "word_count": 2029,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we employ a red team / blue team dynamic, where we use a model to generate attacks that are likely to elicit the target behavior (red team) and then fine-tune a model on those red teamed outputs"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
-  "last_checked_at": "2026-11-13T05:13:11+00:00",
+  "last_checked_at": "2026-11-14T03:27:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:11+00:00",
-  "content_updated_at": "2026-11-13T05:13:11+00:00",
+  "content_updated_at": "2026-11-14T03:27:13+00:00",
   "path": "articles/anthropic/2024/ed500889a8ff2381f73b",
-  "classification_input_hash": "f4f19224ea4ea9ab2f28f306b008ad34dc8fd0d0af4c3625dd2ff9252fc6b442"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
+      "label": "red teamed our systems"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

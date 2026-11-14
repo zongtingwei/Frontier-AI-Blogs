@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:42.456Z",
+  "sitemap_lastmod": "2026-11-13T20:19:28.704Z",
   "title": "Stargate Community",
   "published_at": "2026-01-20",
-  "last_attempt_at": "2026-11-13T05:05:39+00:00",
+  "last_attempt_at": "2026-11-14T03:25:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/stargate-community",
@@ -30,12 +30,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stargate-community",
   "last_checked_at": "2026-11-13T05:05:41+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/stargate-community",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:41+00:00",
   "content_updated_at": "2026-11-13T05:05:41+00:00",
   "path": "articles/openai/2026/3064a6581310062820cc",
   "feed_published_at": "2026-01-20",
-  "classification_input_hash": "3e8f13215d657f07acc489a531cb05be0d2ca49190cac155909bcb364e164ba7"
+  "classification_input_hash": "3e8f13215d657f07acc489a531cb05be0d2ca49190cac155909bcb364e164ba7",
+  "needs_recheck": true
 }

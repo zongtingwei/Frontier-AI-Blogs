@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:42.186Z",
+  "sitemap_lastmod": "2026-11-13T22:12:41.002Z",
   "title": "Introducing upgrades to Codex",
   "published_at": "2025-09-15",
-  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "last_attempt_at": "2026-11-14T03:26:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-upgrades-to-codex",
@@ -38,12 +38,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-upgrades-to-codex",
   "last_checked_at": "2026-11-13T05:08:15+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-upgrades-to-codex",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:15+00:00",
   "content_updated_at": "2026-11-13T05:08:15+00:00",
   "path": "articles/openai/2025/6deeebce1719b9f21b32",
   "feed_published_at": "2025-09-15",
-  "classification_input_hash": "e8c87875daabc8fbf9b98dfe86ce22b30bdb3d17cce08e0900af8053e1a2741f"
+  "classification_input_hash": "e8c87875daabc8fbf9b98dfe86ce22b30bdb3d17cce08e0900af8053e1a2741f",
+  "needs_recheck": true
 }

@@ -9,12 +9,12 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-05T14:10:48.000Z",
+  "sitemap_lastmod": "2026-11-13T22:37:05.654Z",
   "title": "An alignment assessment of the UK AISI cybertesting incident",
-  "last_attempt_at": "2026-11-13T05:12:41+00:00",
+  "last_attempt_at": "2026-11-14T03:27:08+00:00",
   "published_at": "2026-10-23",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-05",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
   "description": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
   "author": {
@@ -25,25 +25,36 @@
   "resources": [
     "https://arxiv.org/abs/2507.11473",
     "https://arxiv.org/pdf/2607.14345",
-    "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
+    "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
   ],
   "language": "en",
-  "content_hash": "845611773ec52f6976114e2fdd6c01b282a991f04a460644ade05924da67e097",
+  "content_hash": "5648d95b7fbe821107151a76fbafd87f099f234d78db4837ebe38c378509b3ea",
   "word_count": 8834,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-  "last_checked_at": "2026-11-13T05:12:42+00:00",
+  "last_checked_at": "2026-11-14T03:27:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
-  "content_updated_at": "2026-11-13T05:12:42+00:00",
+  "content_updated_at": "2026-11-14T03:27:08+00:00",
   "path": "articles/anthropic/2026/e16222d83dd92652e281",
-  "classification_input_hash": "2a6397307566d488a91ecc4bdc3eeedae42f6817dc8070d2c8b53f2860faf429"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "label": "Claude Mythos 5 system card"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.14345",
+      "label": "Betley et al., 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.11473",
+      "label": "useful but imperfect tool"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

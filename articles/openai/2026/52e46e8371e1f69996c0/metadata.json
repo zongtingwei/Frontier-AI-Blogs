@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:44.540Z",
+  "sitemap_lastmod": "2026-11-13T22:12:26.465Z",
   "title": "Two years of OpenAI Academy",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "last_attempt_at": "2026-11-14T03:26:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/two-years-of-openai-academy",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/two-years-of-openai-academy",
   "last_checked_at": "2026-11-13T05:07:06+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/two-years-of-openai-academy",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:06+00:00",
   "content_updated_at": "2026-11-13T05:07:06+00:00",
   "path": "articles/openai/2026/52e46e8371e1f69996c0",
   "feed_published_at": "2026-09-23",
-  "classification_input_hash": "525cc41a7e133f1659e8d3a9503f69543dca695ff59e5070e6b56a5edd6c4b2d"
+  "classification_input_hash": "525cc41a7e133f1659e8d3a9503f69543dca695ff59e5070e6b56a5edd6c4b2d",
+  "needs_recheck": true
 }

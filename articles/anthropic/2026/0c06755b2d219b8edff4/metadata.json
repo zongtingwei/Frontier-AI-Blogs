@@ -9,12 +9,12 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T18:07:49.000Z",
-  "last_attempt_at": "2026-11-13T05:04:09+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.584Z",
+  "last_attempt_at": "2026-11-14T03:25:26+00:00",
   "title": "Focus areas for The Anthropic Institute",
   "published_at": "2026-05-07",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
   "description": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.",
   "author": {
@@ -23,31 +23,36 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd2.pdf",
-    "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+    "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd2.pdf"
   ],
   "language": "en",
-  "content_hash": "6c546a9cf3bfd4fee77d183b41f68a9de4493f7e6434ae327e68392daa5be97b",
+  "content_hash": "4a8a120baec5bf2d4cb22dea5f7058aa0cab66c95ff615f9f32428fc6fc635ed",
   "word_count": 2659,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "advances in coding capabilities have led to dual-use cyber capabilities, and advances in scientific capabilities may lead to dual-use bio capabilities",
-    "productivity": "jobs like software engineering are changing radically. We’re watching the internal economy of Anthropic start to shift"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
-  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_checked_at": "2026-11-14T03:25:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:10+00:00",
-  "content_updated_at": "2026-11-13T05:04:10+00:00",
+  "content_updated_at": "2026-11-14T03:25:26+00:00",
   "path": "articles/anthropic/2026/0c06755b2d219b8edff4",
   "aliases": [
     "https://www.anthropic.com/research/anthropic-institute-agenda"
   ],
-  "classification_input_hash": "afa2c8053d19c2fd45adc907e33155a221b1ee9d3ad79ff9fd11f661b95dcbe8"
+  "resource_links": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd2.pdf",
+      "label": "dual-use capabilities"
+    },
+    {
+      "url": "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+      "label": "research"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

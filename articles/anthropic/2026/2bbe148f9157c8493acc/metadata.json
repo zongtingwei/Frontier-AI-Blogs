@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-09T17:01:45.000Z",
-  "last_attempt_at": "2026-11-13T05:05:25+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.588Z",
+  "last_attempt_at": "2026-11-14T03:25:42+00:00",
   "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
   "published_at": "2026-05-07",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-09",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/research/natural-language-autoencoders",
   "description": "AI models like Claude talk in words but think in numbers. In this study, we train Claude to translate its thoughts into human-readable text.",
   "author": {
@@ -22,33 +22,124 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2025/activation-oracles/",
+    "https://alignment.anthropic.com/2025/automated-auditing/",
+    "https://alignment.anthropic.com/2026/introspection-adapters/",
     "https://arxiv.org/abs/2412.08686",
     "https://arxiv.org/abs/2510.05092",
     "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+    "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+    "https://assets.claude.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+    "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+    "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
     "https://github.com/kitft/natural_language_autoencoders",
-    "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
-    "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
-    "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
-    "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf",
-    "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+    "https://transformer-circuits.pub/2026/nla/index.html",
+    "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf"
   ],
   "language": "en",
-  "content_hash": "eba8e4cfb0113b83557820894c6961f4ed6606eeb45a4b9a6fd84e6cf525847f",
+  "content_hash": "a0e58b6db551d4f76b473222c91d774c8ac8c1886dbfbce440ec8622937784bb",
   "word_count": 1574,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our method, Natural Language Autoencoders (NLAs), converts an activation into natural-language text we can read directly."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/natural-language-autoencoders",
-  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_checked_at": "2026-11-14T03:25:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:26+00:00",
-  "content_updated_at": "2026-11-13T05:05:26+00:00",
+  "content_updated_at": "2026-11-14T03:25:42+00:00",
   "path": "articles/anthropic/2026/2bbe148f9157c8493acc",
-  "classification_input_hash": "fc838086ece4ef7d29409339d837d2b0009989787ab4c350cb4e300ef29c950e"
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "sparse"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "label": "autoencoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "attribution"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "graphs"
+    },
+    {
+      "url": "https://github.com/kitft/natural_language_autoencoders",
+      "label": "code"
+    },
+    {
+      "url": "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "recent"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "label": "Claude"
+    },
+    {
+      "url": "https://assets.claude.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+      "label": "models"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf",
+      "label": "increasingly"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "previously"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "previous experiments"
+    },
+    {
+      "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "label": "Claude Mythos Preview"
+    },
+    {
+      "url": "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+      "label": "Claude Opus 4.6"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/introspection-adapters/",
+      "label": "by"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/activation-oracles/",
+      "label": "Anthropic"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.08686",
+      "label": "many"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.05092",
+      "label": "other"
+    },
+    {
+      "url": "https://github.com/kitft/natural_language_autoencoders",
+      "label": "training code"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "full paper"
+    },
+    {
+      "url": "https://github.com/kitft/natural_language_autoencoders",
+      "label": "code"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

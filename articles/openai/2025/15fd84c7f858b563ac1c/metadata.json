@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-03T07:43:19.292Z",
+  "sitemap_lastmod": "2026-11-13T20:19:37.092Z",
   "title": "Accenture and OpenAI accelerate enterprise AI success",
   "published_at": "2025-12-01",
-  "last_attempt_at": "2026-11-13T05:04:31+00:00",
+  "last_attempt_at": "2026-11-14T03:25:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/accenture-partnership",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accenture-partnership",
   "last_checked_at": "2026-11-13T05:04:33+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/accenture-partnership",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:33+00:00",
   "content_updated_at": "2026-11-13T05:04:33+00:00",
   "path": "articles/openai/2025/15fd84c7f858b563ac1c",
   "feed_published_at": "2025-12-01",
-  "classification_input_hash": "20d2475bcbb206aa44652a6344a7965c57426003a84267a05593a01585c8decd"
+  "classification_input_hash": "20d2475bcbb206aa44652a6344a7965c57426003a84267a05593a01585c8decd",
+  "needs_recheck": true
 }

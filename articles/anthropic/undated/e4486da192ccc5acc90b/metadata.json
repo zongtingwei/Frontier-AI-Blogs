@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
-  "final_url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+  "final_url": "https://assets.claude.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
   "aliases": [
+    "https://assets.claude.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
     "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:10+00:00",
-  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "last_checked_at": "2026-11-14T03:27:51+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/subliminal-learning",

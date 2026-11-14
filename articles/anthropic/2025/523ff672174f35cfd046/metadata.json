@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T16:59:30.000Z",
-  "last_attempt_at": "2026-11-13T05:07:02+00:00",
+  "sitemap_lastmod": "2026-11-13T22:37:05.632Z",
+  "last_attempt_at": "2026-11-14T03:26:00+00:00",
   "title": "Anthropic is endorsing SB 53",
   "published_at": "2025-09-08",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-13",
   "canonical_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
   "description": "Anthropic is endorsing SB 53, the California bill that governs powerful AI systems built by frontier AI developers like Anthropic.",
   "author": {
@@ -22,27 +22,38 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
-    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf",
-    "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
-    "https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
+    "https://assets.claude.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+    "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf"
   ],
   "language": "en",
-  "content_hash": "8cff3976c0449c3c8b7f753e7a8758428afd6bd608649a73037a12ca0d1da70e",
+  "content_hash": "0e6976caebae37b511976220ee4ec4cbecbc128525ed75a7001db9dbf98a9f1c",
   "word_count": 696,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Develop and publish safety frameworks, which describe how they manage, assess, and mitigate catastrophic risks"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
-  "last_checked_at": "2026-11-13T05:07:03+00:00",
+  "last_checked_at": "2026-11-14T03:26:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:03+00:00",
-  "content_updated_at": "2026-11-13T05:07:03+00:00",
+  "content_updated_at": "2026-11-14T03:26:00+00:00",
   "path": "articles/anthropic/2025/523ff672174f35cfd046",
-  "classification_input_hash": "acface00dcb64089976bd320eafd581d5c24a8ad5ce449232595891fbc53ccff"
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+      "label": "Responsible Scaling Policy"
+    },
+    {
+      "url": "https://assets.claude.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+      "label": "system cards"
+    },
+    {
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Frontier-Governance-Framework.pdf",
+      "label": "Microsoft"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }
