@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Securing persistent agents like OpenClaw at OpenAI",
-  "last_attempt_at": "2026-11-14T03:27:31+00:00",
+  "last_attempt_at": "2026-11-15T02:51:43+00:00",
   "published_at": "2026-11-12",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
-  "last_checked_at": "2026-11-14T03:27:32+00:00",
+  "last_checked_at": "2026-11-15T02:51:44+00:00",
   "last_error": null,
   "etag": "W/\"23a8d1488326b5dc0b10c0dd9b938b3c\"",
   "http_last_modified": "Sat, 14 Nov 2026 03:15:03 GMT",

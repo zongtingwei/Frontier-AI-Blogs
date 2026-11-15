@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-13T19:48:09.817Z",
+  "sitemap_lastmod": "2026-11-14T12:44:30.387Z",
   "title": "Our framework for reporting model misalignment",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-11-14T03:27:15+00:00",
+  "last_attempt_at": "2026-11-15T02:51:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/model-misalignment-reporting-framework",

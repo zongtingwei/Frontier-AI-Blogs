@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-13T19:46:58.293Z",
+  "sitemap_lastmod": "2026-11-14T12:44:33.558Z",
   "title": "gpt-oss-120b & gpt-oss-20b Model Card",
   "published_at": "2025-08-05",
-  "last_attempt_at": "2026-11-14T03:25:35+00:00",
+  "last_attempt_at": "2026-11-15T02:49:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-oss-model-card",

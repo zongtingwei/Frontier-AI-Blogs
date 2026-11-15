@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-13T19:46:56.125Z",
+  "sitemap_lastmod": "2026-11-14T12:44:30.280Z",
   "title": "Reasoning models struggle to control their chains of thought, and that’s good",
   "published_at": "2026-03-05",
-  "last_attempt_at": "2026-11-14T03:25:41+00:00",
+  "last_attempt_at": "2026-11-15T02:49:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",

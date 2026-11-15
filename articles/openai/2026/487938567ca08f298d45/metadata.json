@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/global-affairs/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:47.979Z",
+  "sitemap_lastmod": "2026-11-14T12:44:53.709Z",
   "title": "Introducing the Child Safety Blueprint",
   "published_at": "2026-04-08",
-  "last_attempt_at": "2026-11-13T05:06:40+00:00",
+  "last_attempt_at": "2026-11-15T02:50:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-child-safety-blueprint",
@@ -35,12 +35,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-child-safety-blueprint",
   "last_checked_at": "2026-11-13T05:06:42+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-child-safety-blueprint",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:42+00:00",
   "content_updated_at": "2026-11-13T05:06:42+00:00",
   "path": "articles/openai/2026/487938567ca08f298d45",
   "feed_published_at": "2026-04-08",
-  "classification_input_hash": "811b6aac08c9b50267ffb2e76ba4b20dfc28698d47b6aefe6e3b98dc5cda0d88"
+  "classification_input_hash": "811b6aac08c9b50267ffb2e76ba4b20dfc28698d47b6aefe6e3b98dc5cda0d88",
+  "needs_recheck": true
 }

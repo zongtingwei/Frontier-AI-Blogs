@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-14T03:28:32+00:00",
+  "generated_at": "2026-11-15T02:53:10+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-14T03:24:48+00:00",
-    "finished_at": "2026-11-14T03:27:36+00:00",
+    "started_at": "2026-11-15T02:48:56+00:00",
+    "finished_at": "2026-11-15T02:51:48+00:00",
     "mode": "daily",
     "status": "partial",
     "discovered": 3071,
     "archived": 3067,
-    "pending": 302,
-    "new": 9,
-    "updated": 89,
-    "failures": 302
+    "pending": 303,
+    "new": 0,
+    "updated": 0,
+    "failures": 303
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -123,6 +123,31 @@
       "summary_en_path": "articles/anthropic/2026/efcd29611b5022c67331/README.en.md"
     },
     {
+      "id": "84757a8b6e04ab0dc5be",
+      "source": "anthropic",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "published_at": "2026-11-10",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:09:04+00:00",
+      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
+      "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
+      "tags": [],
+      "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
+      "word_count": 290,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
+      "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
+    },
+    {
       "id": "2480d0f34bf4850ed842",
       "source": "model-reports",
       "title": "AI Organizations can be more effective but less aligned than individual agents",
@@ -149,31 +174,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.md",
       "summary_en_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md"
-    },
-    {
-      "id": "84757a8b6e04ab0dc5be",
-      "source": "anthropic",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:09:04+00:00",
-      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
-      "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
-      "tags": [],
-      "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
-      "word_count": 290,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
-      "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
     },
     {
       "id": "8ce7eabf07520571d561",
@@ -944,6 +944,81 @@
       "summary_en_path": "articles/anthropic/2026/72929198783211b1d499/README.en.md"
     },
     {
+      "id": "9a064d95901e645ea065",
+      "source": "anthropic",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "published_at": "2026-10-26",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:09:56+00:00",
+      "canonical_url": "https://www.anthropic.com/news/s1-sec",
+      "content_hash": "bea17c9f815f6cf7b2998c2b53388ec96f9558bed9dc8f8bba26fd1b1a8462b5",
+      "tags": [],
+      "path": "articles/anthropic/2026/9a064d95901e645ea065",
+      "word_count": 239,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9a064d95901e645ea065/README.md",
+      "summary_en_path": "articles/anthropic/2026/9a064d95901e645ea065/README.en.md"
+    },
+    {
+      "id": "252684366be4bd9dc11d",
+      "source": "anthropic",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "description": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control.  “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI.  This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.  “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors. ",
+      "published_at": "2026-10-21",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:05:11+00:00",
+      "canonical_url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "content_hash": "b7c9600c46e6c29b87810d3b6b97ed1f22dbee28350801c7182298a90e270dc3",
+      "tags": [],
+      "path": "articles/anthropic/2026/252684366be4bd9dc11d",
+      "word_count": 608,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/252684366be4bd9dc11d/README.md",
+      "summary_en_path": "articles/anthropic/2026/252684366be4bd9dc11d/README.en.md"
+    },
+    {
+      "id": "a0595c813318ccae8c08",
+      "source": "anthropic",
+      "title": "Investing in the public benefit",
+      "description": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+      "published_at": "2026-10-18",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:10:09+00:00",
+      "canonical_url": "https://www.anthropic.com/news/public-benefit-fund",
+      "content_hash": "3d7f29a13d05845cc1bb9ceb5da1ecda13a4eac7f02db057c838cb8c05dc8d26",
+      "tags": [],
+      "path": "articles/anthropic/2026/a0595c813318ccae8c08",
+      "word_count": 439,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a0595c813318ccae8c08/README.md",
+      "summary_en_path": "articles/anthropic/2026/a0595c813318ccae8c08/README.en.md"
+    },
+    {
       "id": "e91e7ecea9af19108128",
       "source": "claude",
       "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
@@ -996,89 +1071,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.md",
       "summary_en_path": "articles/anthropic/2026/d0817155767aa3ab4345/README.en.md"
-    },
-    {
-      "id": "ac92bb3d5c094aced476",
-      "source": "anthropic",
-      "title": "How employment is changing at Anthropic",
-      "description": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:10:37+00:00",
-      "canonical_url": "https://www.anthropic.com/research/employment-at-anthropic",
-      "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
-      "word_count": 5163,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.md",
-      "summary_en_path": "articles/anthropic/2026/ac92bb3d5c094aced476/README.en.md"
-    },
-    {
-      "id": "918cdd953ecffda0b678",
-      "source": "anthropic",
-      "title": "Claude reveals ECDSA curve origins",
-      "description": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:09:35+00:00",
-      "canonical_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-      "content_hash": "6151ce574fa9912927bc8ffa11e373a894762d5cfb3f450ef18f9625e9f368ef",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/918cdd953ecffda0b678",
-      "word_count": 1773,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/918cdd953ecffda0b678/README.md",
-      "summary_en_path": "articles/anthropic/2026/918cdd953ecffda0b678/README.en.md"
-    },
-    {
-      "id": "674c86d905c0f32e3408",
-      "source": "anthropic",
-      "title": "Working at the frontier shapes expectations for the future",
-      "description": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
-      "published_at": "2026-10-16",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:07:59+00:00",
-      "canonical_url": "https://www.anthropic.com/research/expectations-for-the-future",
-      "content_hash": "a17335a1f77830c4b2399e697d572a578e703fef7c93d5527bc7fb8c5701516f",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/674c86d905c0f32e3408",
-      "word_count": 547,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/674c86d905c0f32e3408/README.md",
-      "summary_en_path": "articles/anthropic/2026/674c86d905c0f32e3408/README.en.md"
     }
   ],
   "report_candidates": [

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-15",
+  "new": [],
+  "updated": [],
+  "runs": [
+    {
+      "started_at": "2026-11-15T02:48:56+00:00",
+      "finished_at": "2026-11-15T02:51:48+00:00",
+      "mode": "daily",
+      "status": "partial",
+      "discovered": 3071,
+      "archived": 3067,
+      "pending": 303,
+      "new": 0,
+      "updated": 0,
+      "failures": 303
+    }
+  ]
+}
