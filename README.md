@@ -10,6 +10,15 @@
 
 收录 OpenAI 与 Anthropic 的官方博客、技术报告与模型卡。
 
+【感觉知名的大厂工作都能纳入。中美各三家。很难说Gemini的办公工作没啥价值。
+没有很好的可视化界面啊。不太容易一个个找和浏览。
+缺乏搜索入口。语义理解/模糊匹配。
+有自动Update机制吗。
+建议取消下载入口
+缺少那种趋势分析卡，以及一些insight，本质上还是个爬虫。很难让人获得洞见和总览。建议有那种关键词分析或者趋势分析。例如
+https://artificialanalysis.ai/zh/evaluations/artificial-analysis-intelligence-index，不涉及评测，但是要有方向。
+https://www.anthropic.com/search?topic=cybersecurity】
+
 <a href="#read">开始阅读</a> &nbsp; / &nbsp;
 <a href="#topics">按专题浏览</a> &nbsp; / &nbsp;
 <a href="#reports">报告与模型卡</a> &nbsp; / &nbsp;
