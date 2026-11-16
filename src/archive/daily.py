@@ -201,6 +201,11 @@ def execute(args):
                     if not getattr(args, 'reports_only', False):
                         if stale_archive(work):
                             run_module(work, 'pipeline', '--mode', 'daily', '--limit', '600', '--workers', '6')
+                        # New URLs from a failed run do not exist in the remote
+                        # catalog until discovery finishes; reuse their reviewed
+                        # summaries now that matching originals are available.
+                        if previous != work:
+                            restore_completed(previous, work)
                         run_module(work, 'enrich', *options, '--allow-pending-reports')
                         if not publish(work, 'archive: refresh bilingual blog reading'):
                             previous = work
